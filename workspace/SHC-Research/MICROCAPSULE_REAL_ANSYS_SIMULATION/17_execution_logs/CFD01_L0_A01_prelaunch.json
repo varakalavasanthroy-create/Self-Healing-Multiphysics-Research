@@ -1,0 +1,31 @@
+{
+  "prefect_flow_id": "9f7d7819-89de-4a76-93aa-b53e767c95d8",
+  "case": "CFD01",
+  "attempt": "A01",
+  "level": 0,
+  "steps": 600,
+  "dt_s": 5e-08,
+  "cadence": 20,
+  "approval_basis": "User explicitly requests an actual finite-capsule transient and permits a separately labelled prescribed rupture with parameterized data. This independent demonstration does not pass or override the failed slit verification.",
+  "rupture_computed": false,
+  "physical_validation": "NOT_ESTABLISHED",
+  "command": [
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+    "-E",
+    "-X",
+    "utf8",
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\scripts\\run_capsule_native.py",
+    "CFD01",
+    "--attempt",
+    "A01",
+    "--level",
+    "0",
+    "--steps",
+    "600",
+    "--dt",
+    "5e-08",
+    "--cadence",
+    "20"
+  ],
+  "available_ram_GiB": 11.652427673339844
+}

@@ -1,0 +1,111 @@
+{
+  "scope": "Stationary numerical check of a weighted local interaction integral, 10 nm archived G01_C01_M1 opening. No moving crack, material law transfer, endpoint SIF or pointwise admission.",
+  "quadrature_orders": [
+    5,
+    9
+  ],
+  "analytic_self_tests": {
+    "exact_mode_I_recovered_intensity_Pa_sqrt_m": 2000.0000000000039,
+    "prescribed_auxiliary_intensity_Pa_sqrt_m": 2000.0,
+    "auxiliary_finite_difference_gradient_verified": true,
+    "auxiliary_crack_face_traction_verified": true
+  },
+  "layouts": {
+    "0": {
+      "support_tets": 2241,
+      "minimum_shell_clearance_m": 7.500780620308355e-07
+    },
+    "1": {
+      "support_tets": 5454,
+      "minimum_shell_clearance_m": 7.500439164594418e-07
+    },
+    "2": {
+      "support_tets": 15686,
+      "minimum_shell_clearance_m": 7.614000279437338e-07
+    }
+  },
+  "central_5p25um_25um": [
+    {
+      "level": 0,
+      "radius_um": 5.25,
+      "center_um": 0.0,
+      "axial_half_width_um": 25.0,
+      "interaction_KI_Pa_sqrt_m": 1817.628042163325,
+      "interaction_KI_energy_J_m2": 0.0008526646077795055,
+      "continuous_q_total_J_J_m2": 0.0008461550991348427,
+      "interaction_KI_energy_to_total_J_minus_1": 0.007693044279138084,
+      "V08_discrete_q_total_J_J_m2": 0.0008322240160655018,
+      "lower_quadrature_KI_Pa_sqrt_m": 1817.456921384205,
+      "lower_quadrature_J_J_m2": 0.0008460784100194932,
+      "KI_quadrature_relative_change": 9.415396706602408e-05,
+      "J_quadrature_relative_change": 9.064067164632483e-05,
+      "exact_auxiliary_field_recovery_error": 1.918234226527815e-05
+    },
+    {
+      "level": 1,
+      "radius_um": 5.25,
+      "center_um": 0.0,
+      "axial_half_width_um": 25.0,
+      "interaction_KI_Pa_sqrt_m": 1823.2885479122672,
+      "interaction_KI_energy_J_m2": 0.0008579836590152622,
+      "continuous_q_total_J_J_m2": 0.0008551132303643827,
+      "interaction_KI_energy_to_total_J_minus_1": 0.0033567819429671797,
+      "V08_discrete_q_total_J_J_m2": 0.0008480992806000418,
+      "lower_quadrature_KI_Pa_sqrt_m": 1823.54068202426,
+      "lower_quadrature_J_J_m2": 0.0008552383637907988,
+      "KI_quadrature_relative_change": 0.00013826623912382985,
+      "J_quadrature_relative_change": 0.00014631409407483975,
+      "exact_auxiliary_field_recovery_error": 5.962970023976055e-06
+    },
+    {
+      "level": 2,
+      "radius_um": 5.25,
+      "center_um": 0.0,
+      "axial_half_width_um": 25.0,
+      "interaction_KI_Pa_sqrt_m": 1820.6904544644062,
+      "interaction_KI_energy_J_m2": 0.0008555402349803016,
+      "continuous_q_total_J_J_m2": 0.0008532132903926704,
+      "interaction_KI_energy_to_total_J_minus_1": 0.0027272718484732117,
+      "V08_discrete_q_total_J_J_m2": 0.00085136562379262,
+      "lower_quadrature_KI_Pa_sqrt_m": 1820.7289391181246,
+      "lower_quadrature_J_J_m2": 0.0008532306804326952,
+      "KI_quadrature_relative_change": 2.1136948444966386e-05,
+      "J_quadrature_relative_change": 2.038140496296581e-05,
+      "exact_auxiliary_field_recovery_error": 5.856442046869859e-07
+    }
+  ],
+  "fine_KI_quadrature_relative_change_min_max": [
+    1.6597873186974255e-07,
+    3.743169815395575e-05
+  ],
+  "fine_J_quadrature_relative_change_min_max": [
+    8.352773186448559e-07,
+    3.58294008366844e-05
+  ],
+  "fine_exact_auxiliary_recovery_error_min_max": [
+    2.645551677726843e-08,
+    3.588956015931899e-06
+  ],
+  "fine_interaction_energy_to_J_relative_difference_min_max": [
+    6.850840278960213e-05,
+    0.0028438225731981515
+  ],
+  "sources": [
+    {
+      "path": "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v08/G01_L2_LOCAL_FRACTURE.json",
+      "sha256": "9b7b1889f985ef2162f18f5c34f89d956d91eb8c795d38dcd63e02754232ee65"
+    },
+    {
+      "path": "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v08/G01_L2_LOCAL_FRACTURE_WINDOWS.csv",
+      "sha256": "2bdf510b0f89cca771f590cdae5a94b3c944fd89f585e0e8750a2a631bcaaac3"
+    },
+    {
+      "path": "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04/gap_local_j.py",
+      "sha256": "a28b841c60e84977152c9a4d859f61ef78bf8b092f9ed619769ac6cbc4cb1a92"
+    },
+    {
+      "path": "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v08/g01_l2_local_fracture.py",
+      "sha256": "b051e077a94583eb1dd11d794708e96db13184af29b20e37ea5cdda6b4c1c85c"
+    }
+  ]
+}

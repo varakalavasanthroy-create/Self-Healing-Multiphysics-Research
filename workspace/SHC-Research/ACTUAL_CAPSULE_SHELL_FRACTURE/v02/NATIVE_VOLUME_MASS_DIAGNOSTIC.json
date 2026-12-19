@@ -1,0 +1,18 @@
+{
+  "status": "RAW_TVOL_PRECISION_INSUFFICIENT_FOR_FROZEN_VOLUME_CRITERION",
+  "native_states": 40,
+  "native_states_matching_float32_quantized_exact_volume": 40,
+  "typical_ULP_m3": 2.168404344971009e-19,
+  "peak_exact_volume_delta_m3": 1.8e-17,
+  "half_ULP_as_fraction_of_peak_delta": 0.006023345402697247,
+  "observed_normalized_volume_error": 0.005918528914289067,
+  "frozen_normalized_volume_error_limit": 0.0001,
+  "native_mass_records_all_zero": true,
+  "mass_scope": "The retry lacks MP,DENS for material 242. Zero TMAS makes relative mass drift unobservable.",
+  "sha256": {
+    "retry_inward/Sealed_Blind_Slit_files/dp0/SYS-1/MECH/sealed_slit_native.csv": "240b9af3264a25f578574d4f9d5d03edff22267c1180bd7c3dfc01769f5a81b3",
+    "retry_inward/FROZEN_NATIVE_ACCEPTANCE.json": "8f6ecdbfafc41e6bb3a2b876382f896f5bf4346c969f3b74d2bd3e7ee22bef4a",
+    "retry_inward/NATIVE_CAVITY_VERIFICATION.json": "ee632cfaadaab75e026b619eb9a4717ac706a776ec32a40813b377b4648ce397"
+  },
+  "scope": "Observed output resolution of POST1 NMISC,3 TVOL. This diagnostic does not identify the precision of the equation system. A precision-preserving readback is needed to apply the unchanged frozen criterion."
+}

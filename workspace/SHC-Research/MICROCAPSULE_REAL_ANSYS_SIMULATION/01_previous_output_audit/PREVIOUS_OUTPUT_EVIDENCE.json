@@ -1,0 +1,1620 @@
+{
+  "execution_id": "previous_animation_audit_20261110",
+  "date_utc": "2026-11-10T05:39:50.702105+00:00",
+  "source_directory": "simulation_capsule_healing/v20261109_01/fluent/common_middle_03",
+  "animation_directory": "simulation_capsule_healing/v20261109_01/animations/common_middle_03_v2",
+  "classification": "SEPARATE_SIMPLIFIED_RESERVOIR_SLIT_BENCHMARK_REJECTED_FOR_CAPSULE_OBJECTIVE",
+  "steps_completed": 32000,
+  "saved_field_states": 51,
+  "unique_alpha_states": 51,
+  "distinct_nonzero_saved_times": 50,
+  "samples": [
+    {
+      "step": 0,
+      "time_s": 0.0,
+      "alpha_L1_difference_from_initial": 0.0,
+      "max_speed_m_s": 0.0,
+      "mean_speed_m_s": 0.0,
+      "source_hash_matches": true
+    },
+    {
+      "step": 640,
+      "time_s": 9.999999999999999e-06,
+      "alpha_L1_difference_from_initial": 0.0022881584243341245,
+      "max_speed_m_s": 0.2532766475525486,
+      "mean_speed_m_s": 0.059171154879050905,
+      "source_hash_matches": true
+    },
+    {
+      "step": 1280,
+      "time_s": 2e-05,
+      "alpha_L1_difference_from_initial": 0.003093104782386704,
+      "max_speed_m_s": 0.14135890394398387,
+      "mean_speed_m_s": 0.05673430858734298,
+      "source_hash_matches": true
+    },
+    {
+      "step": 1920,
+      "time_s": 3e-05,
+      "alpha_L1_difference_from_initial": 0.0039477054025315985,
+      "max_speed_m_s": 0.1369758503845304,
+      "mean_speed_m_s": 0.05404496141477583,
+      "source_hash_matches": true
+    },
+    {
+      "step": 2560,
+      "time_s": 4e-05,
+      "alpha_L1_difference_from_initial": 0.005234360358269879,
+      "max_speed_m_s": 0.161758262705532,
+      "mean_speed_m_s": 0.0542994101940705,
+      "source_hash_matches": true
+    },
+    {
+      "step": 3200,
+      "time_s": 5e-05,
+      "alpha_L1_difference_from_initial": 0.006589868614248513,
+      "max_speed_m_s": 0.14480501448665659,
+      "mean_speed_m_s": 0.053808171003078865,
+      "source_hash_matches": true
+    },
+    {
+      "step": 3840,
+      "time_s": 5.999999999999999e-05,
+      "alpha_L1_difference_from_initial": 0.007920583818757095,
+      "max_speed_m_s": 0.14343054181122983,
+      "mean_speed_m_s": 0.05352620446552406,
+      "source_hash_matches": true
+    },
+    {
+      "step": 4480,
+      "time_s": 7e-05,
+      "alpha_L1_difference_from_initial": 0.009251133005300833,
+      "max_speed_m_s": 0.15216112230545734,
+      "mean_speed_m_s": 0.05291890580304812,
+      "source_hash_matches": true
+    },
+    {
+      "step": 5120,
+      "time_s": 7.999999999999999e-05,
+      "alpha_L1_difference_from_initial": 0.01056681855296388,
+      "max_speed_m_s": 0.1323295865200128,
+      "mean_speed_m_s": 0.05300270253793126,
+      "source_hash_matches": true
+    },
+    {
+      "step": 5760,
+      "time_s": 8.999999999999999e-05,
+      "alpha_L1_difference_from_initial": 0.01188078837313035,
+      "max_speed_m_s": 0.15595791919720386,
+      "mean_speed_m_s": 0.052310968154069534,
+      "source_hash_matches": true
+    },
+    {
+      "step": 6400,
+      "time_s": 9.999999999999999e-05,
+      "alpha_L1_difference_from_initial": 0.013184874812865024,
+      "max_speed_m_s": 0.1234636478919445,
+      "mean_speed_m_s": 0.0525100141854252,
+      "source_hash_matches": true
+    },
+    {
+      "step": 7040,
+      "time_s": 0.00011,
+      "alpha_L1_difference_from_initial": 0.014484589093142883,
+      "max_speed_m_s": 0.15798712647902835,
+      "mean_speed_m_s": 0.05180912846494508,
+      "source_hash_matches": true
+    },
+    {
+      "step": 7680,
+      "time_s": 0.00012,
+      "alpha_L1_difference_from_initial": 0.015777667530371343,
+      "max_speed_m_s": 0.1185198644810553,
+      "mean_speed_m_s": 0.05198998978256368,
+      "source_hash_matches": true
+    },
+    {
+      "step": 8320,
+      "time_s": 0.00013,
+      "alpha_L1_difference_from_initial": 0.017063848308353967,
+      "max_speed_m_s": 0.159084136043298,
+      "mean_speed_m_s": 0.051347715523351815,
+      "source_hash_matches": true
+    },
+    {
+      "step": 8960,
+      "time_s": 0.00014,
+      "alpha_L1_difference_from_initial": 0.018345937571525906,
+      "max_speed_m_s": 0.11526436420454443,
+      "mean_speed_m_s": 0.05147156055418121,
+      "source_hash_matches": true
+    },
+    {
+      "step": 9600,
+      "time_s": 0.00015,
+      "alpha_L1_difference_from_initial": 0.01961938160802729,
+      "max_speed_m_s": 0.15974394045027587,
+      "mean_speed_m_s": 0.050918372214979274,
+      "source_hash_matches": true
+    },
+    {
+      "step": 10240,
+      "time_s": 0.00016,
+      "alpha_L1_difference_from_initial": 0.020890426525979118,
+      "max_speed_m_s": 0.12013268503246041,
+      "mean_speed_m_s": 0.0509456739596124,
+      "source_hash_matches": true
+    },
+    {
+      "step": 10880,
+      "time_s": 0.00017,
+      "alpha_L1_difference_from_initial": 0.02215177081854994,
+      "max_speed_m_s": 0.15982953063679622,
+      "mean_speed_m_s": 0.05049564027562404,
+      "source_hash_matches": true
+    },
+    {
+      "step": 11520,
+      "time_s": 0.00018,
+      "alpha_L1_difference_from_initial": 0.023411815577330974,
+      "max_speed_m_s": 0.11961394497831301,
+      "mean_speed_m_s": 0.05046234386606519,
+      "source_hash_matches": true
+    },
+    {
+      "step": 12160,
+      "time_s": 0.00019,
+      "alpha_L1_difference_from_initial": 0.024661670334976158,
+      "max_speed_m_s": 0.15961546817899003,
+      "mean_speed_m_s": 0.05007636310062013,
+      "source_hash_matches": true
+    },
+    {
+      "step": 12800,
+      "time_s": 0.0002,
+      "alpha_L1_difference_from_initial": 0.025910786625900677,
+      "max_speed_m_s": 0.11882526743477129,
+      "mean_speed_m_s": 0.05001003869732069,
+      "source_hash_matches": true
+    },
+    {
+      "step": 13440,
+      "time_s": 0.00021,
+      "alpha_L1_difference_from_initial": 0.027149599906387992,
+      "max_speed_m_s": 0.15927755801206073,
+      "mean_speed_m_s": 0.04966119196373052,
+      "source_hash_matches": true
+    },
+    {
+      "step": 14080,
+      "time_s": 0.00022,
+      "alpha_L1_difference_from_initial": 0.028387917265569253,
+      "max_speed_m_s": 0.11676837924877698,
+      "mean_speed_m_s": 0.04959495945969497,
+      "source_hash_matches": true
+    },
+    {
+      "step": 14720,
+      "time_s": 0.00023,
+      "alpha_L1_difference_from_initial": 0.029616115179143847,
+      "max_speed_m_s": 0.1588373124532135,
+      "mean_speed_m_s": 0.0492471692944601,
+      "source_hash_matches": true
+    },
+    {
+      "step": 15360,
+      "time_s": 0.00024,
+      "alpha_L1_difference_from_initial": 0.03084373590958383,
+      "max_speed_m_s": 0.1123633515996958,
+      "mean_speed_m_s": 0.04921312664802974,
+      "source_hash_matches": true
+    },
+    {
+      "step": 16000,
+      "time_s": 0.00025,
+      "alpha_L1_difference_from_initial": 0.03206174688727768,
+      "max_speed_m_s": 0.15815334094375344,
+      "mean_speed_m_s": 0.048828763890876814,
+      "source_hash_matches": true
+    },
+    {
+      "step": 16640,
+      "time_s": 0.00026,
+      "alpha_L1_difference_from_initial": 0.03327873084586079,
+      "max_speed_m_s": 0.1139619954108346,
+      "mean_speed_m_s": 0.048840958369214406,
+      "source_hash_matches": true
+    },
+    {
+      "step": 17280,
+      "time_s": 0.0002700000000000001,
+      "alpha_L1_difference_from_initial": 0.03448697604514885,
+      "max_speed_m_s": 0.15701606277683344,
+      "mean_speed_m_s": 0.04840753440059167,
+      "source_hash_matches": true
+    },
+    {
+      "step": 17920,
+      "time_s": 0.0002800000000000001,
+      "alpha_L1_difference_from_initial": 0.035693347818453985,
+      "max_speed_m_s": 0.11768390618496453,
+      "mean_speed_m_s": 0.04847962016230298,
+      "source_hash_matches": true
+    },
+    {
+      "step": 18560,
+      "time_s": 0.0002900000000000001,
+      "alpha_L1_difference_from_initial": 0.03689387927825465,
+      "max_speed_m_s": 0.17472201205640114,
+      "mean_speed_m_s": 0.04815757609894881,
+      "source_hash_matches": true
+    },
+    {
+      "step": 19200,
+      "time_s": 0.0003000000000000001,
+      "alpha_L1_difference_from_initial": 0.038093950213107707,
+      "max_speed_m_s": 0.12321967188916186,
+      "mean_speed_m_s": 0.04819736389942606,
+      "source_hash_matches": true
+    },
+    {
+      "step": 19840,
+      "time_s": 0.0003100000000000002,
+      "alpha_L1_difference_from_initial": 0.03928553220723315,
+      "max_speed_m_s": 0.16948827862893975,
+      "mean_speed_m_s": 0.04763148096798736,
+      "source_hash_matches": true
+    },
+    {
+      "step": 20480,
+      "time_s": 0.0003200000000000002,
+      "alpha_L1_difference_from_initial": 0.040474381296152814,
+      "max_speed_m_s": 0.13300548209605345,
+      "mean_speed_m_s": 0.04783701221510892,
+      "source_hash_matches": true
+    },
+    {
+      "step": 21120,
+      "time_s": 0.0003300000000000002,
+      "alpha_L1_difference_from_initial": 0.04165854980045529,
+      "max_speed_m_s": 0.15124382129502406,
+      "mean_speed_m_s": 0.047110350362965236,
+      "source_hash_matches": true
+    },
+    {
+      "step": 21760,
+      "time_s": 0.0003400000000000002,
+      "alpha_L1_difference_from_initial": 0.042834654504825334,
+      "max_speed_m_s": 0.14441923521462105,
+      "mean_speed_m_s": 0.04740736788652512,
+      "source_hash_matches": true
+    },
+    {
+      "step": 22400,
+      "time_s": 0.0003500000000000003,
+      "alpha_L1_difference_from_initial": 0.0440111887812996,
+      "max_speed_m_s": 0.1417997431453866,
+      "mean_speed_m_s": 0.046784242007972626,
+      "source_hash_matches": true
+    },
+    {
+      "step": 23040,
+      "time_s": 0.0003600000000000003,
+      "alpha_L1_difference_from_initial": 0.045178940539455675,
+      "max_speed_m_s": 0.15758965679984177,
+      "mean_speed_m_s": 0.04699835508763174,
+      "source_hash_matches": true
+    },
+    {
+      "step": 23680,
+      "time_s": 0.0003700000000000003,
+      "alpha_L1_difference_from_initial": 0.04634776783995434,
+      "max_speed_m_s": 0.12874528914059297,
+      "mean_speed_m_s": 0.04643061769532393,
+      "source_hash_matches": true
+    },
+    {
+      "step": 24320,
+      "time_s": 0.0003800000000000003,
+      "alpha_L1_difference_from_initial": 0.0475058937641831,
+      "max_speed_m_s": 0.15112477604733246,
+      "mean_speed_m_s": 0.04670141560326412,
+      "source_hash_matches": true
+    },
+    {
+      "step": 24960,
+      "time_s": 0.0003900000000000004,
+      "alpha_L1_difference_from_initial": 0.048666725062662036,
+      "max_speed_m_s": 0.10888349016811759,
+      "mean_speed_m_s": 0.04622804304721681,
+      "source_hash_matches": true
+    },
+    {
+      "step": 25600,
+      "time_s": 0.0004000000000000004,
+      "alpha_L1_difference_from_initial": 0.049821232110933804,
+      "max_speed_m_s": 0.20209362859266916,
+      "mean_speed_m_s": 0.04712423407918733,
+      "source_hash_matches": true
+    },
+    {
+      "step": 26240,
+      "time_s": 0.0004100000000000004,
+      "alpha_L1_difference_from_initial": 0.05099171777019976,
+      "max_speed_m_s": 0.15535811529424462,
+      "mean_speed_m_s": 0.04674757891446401,
+      "source_hash_matches": true
+    },
+    {
+      "step": 26880,
+      "time_s": 0.0004200000000000005,
+      "alpha_L1_difference_from_initial": 0.05212978816720492,
+      "max_speed_m_s": 0.14680937138166628,
+      "mean_speed_m_s": 0.04506071748463813,
+      "source_hash_matches": true
+    },
+    {
+      "step": 27520,
+      "time_s": 0.0004300000000000005,
+      "alpha_L1_difference_from_initial": 0.05325472947044873,
+      "max_speed_m_s": 0.14287832308778406,
+      "mean_speed_m_s": 0.045207692483990536,
+      "source_hash_matches": true
+    },
+    {
+      "step": 28160,
+      "time_s": 0.0004400000000000005,
+      "alpha_L1_difference_from_initial": 0.05440502010314305,
+      "max_speed_m_s": 0.21671464166345905,
+      "mean_speed_m_s": 0.04772886183074115,
+      "source_hash_matches": true
+    },
+    {
+      "step": 28800,
+      "time_s": 0.0004500000000000005,
+      "alpha_L1_difference_from_initial": 0.0555751815239375,
+      "max_speed_m_s": 0.1615949851414228,
+      "mean_speed_m_s": 0.04688376572369041,
+      "source_hash_matches": true
+    },
+    {
+      "step": 29440,
+      "time_s": 0.0004600000000000006,
+      "alpha_L1_difference_from_initial": 0.05670921990648363,
+      "max_speed_m_s": 0.17455750218892443,
+      "mean_speed_m_s": 0.044620391362573314,
+      "source_hash_matches": true
+    },
+    {
+      "step": 30080,
+      "time_s": 0.0004700000000000006,
+      "alpha_L1_difference_from_initial": 0.057812236430332176,
+      "max_speed_m_s": 0.30482792933286684,
+      "mean_speed_m_s": 0.04566098187492087,
+      "source_hash_matches": true
+    },
+    {
+      "step": 30720,
+      "time_s": 0.0004800000000000006,
+      "alpha_L1_difference_from_initial": 0.05894064760562104,
+      "max_speed_m_s": 0.2067997616877267,
+      "mean_speed_m_s": 0.045304089564309764,
+      "source_hash_matches": true
+    },
+    {
+      "step": 31360,
+      "time_s": 0.0004900000000000006,
+      "alpha_L1_difference_from_initial": 0.06004442427968808,
+      "max_speed_m_s": 0.3084227126127634,
+      "mean_speed_m_s": 0.04422891354275367,
+      "source_hash_matches": true
+    },
+    {
+      "step": 32000,
+      "time_s": 0.0005000000000000007,
+      "alpha_L1_difference_from_initial": 0.061140829629191325,
+      "max_speed_m_s": 0.16659569955380524,
+      "mean_speed_m_s": 0.04399738543150526,
+      "source_hash_matches": true
+    }
+  ],
+  "comparison": {
+    "execution_id": "common_middle_03",
+    "date": "2026-11-09",
+    "software": "Fluent2026R1",
+    "inputs": {
+      "name": "common_middle_03",
+      "nx": 400,
+      "ny": 8,
+      "dt": 1.5625e-08,
+      "steps": 32000,
+      "frames": 50
+    },
+    "status": "EXECUTED_UNVERIFIED_REFINEMENT",
+    "physical_validation": "NOT_ESTABLISHED",
+    "final_time_s": 0.0005000000000000007,
+    "volume_equivalent_front_m": 0.000124456331851675,
+    "advance_m": 2.445633185167595e-05,
+    "analytical_advance_m": 2.8813978932913108e-05,
+    "advance_relative_error": 0.15123378452462125,
+    "x_squared_increment_relative_error": 0.16739810996823867,
+    "initial_liquid_volume_unit_depth_m3": 9.999999999999905e-10,
+    "final_liquid_volume_unit_depth_m3": 1.24456331851675e-09,
+    "integrated_net_liquid_influx_unit_depth_m3": 2.4456331863136954e-10,
+    "mass_balance_relative": 1.1461021656743897e-10,
+    "mass_balance_passed": true,
+    "crack_domain_volume_fraction_filled": 0.3111408296291875,
+    "alpha_bounded": true,
+    "max_reported_global_Courant": 0.00854124,
+    "reported_flow_steps": 32000,
+    "last_reported_step": 32000,
+    "converged_announcements": 32001,
+    "analytical_window_sample_count": 45,
+    "analytical_front_relative_error_window_max": 0.03382899214306234,
+    "meaningful_advance_gate": true,
+    "mesh_convergence": "NOT_ESTABLISHED",
+    "time_convergence": "NOT_ESTABLISHED",
+    "notes": "Reservoir-fed 2D slit, not finite capsule release; startup sample count and displacement reported to avoid false passing from large x0.",
+    "interface": {
+      "central_alpha_half_crossings_m": [
+        0.00012294176932246324
+      ],
+      "central_front_m": 0.00012294176932246324,
+      "crossing_count": 1,
+      "spatial_extraction": "Linear interpolation between actual central-row cell values; no temporal interpolation"
+    },
+    "volume_front_minus_centerline_m": 1.5145625292117555e-06
+  },
+  "inventory": [
+    {
+      "path": "simulation_capsule_healing/v20261109_01/geometry/finite_fixture_level0.msh",
+      "bytes": 52486,
+      "sha256": "3f6728d61bd551bf85e69a3cfe93d62d063849705b55404ec7ddff10e3cb750c"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/geometry/finite_fixture_level1.msh",
+      "bytes": 202156,
+      "sha256": "f5f73eea876066b6e0b462b602f52bec245a755522192d9027e07c962aceb41c"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/geometry/finite_fixture_level2.msh",
+      "bytes": 827079,
+      "sha256": "b369abf5a16f25efecca88a174b88c148ebc8c8d05ea2c0f252c12450b27752f"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/logs/common_coarse_03_dispatch_source.py",
+      "bytes": 3801,
+      "sha256": "33e75fc0d0857c952e281755e1714d155d0ca52907648e5771137ecf809a173f"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/logs/common_fine_03_dispatch_source.py",
+      "bytes": 4184,
+      "sha256": "74ce207a1c5293462823e22af1de8e1eb27e6d32a675b0adc4a2f6bc5ea8c8ef"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/logs/common_middle_03_dispatch_source.py",
+      "bytes": 4184,
+      "sha256": "74ce207a1c5293462823e22af1de8e1eb27e6d32a675b0adc4a2f6bc5ea8c8ef"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/logs/guard_smoke_04_dispatch_source.py",
+      "bytes": 4184,
+      "sha256": "74ce207a1c5293462823e22af1de8e1eb27e6d32a675b0adc4a2f6bc5ea8c8ef"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/logs/plot_pilot_01_dispatch_source.py",
+      "bytes": 3800,
+      "sha256": "a08b9b9bacda55f4c0f80db724bfc5a5b07bb74f4aa006cb79543fe4607fc45d"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/logs/quiet_pilot_01_dispatch_source.py",
+      "bytes": 3004,
+      "sha256": "b2fe87df18af93f3865fd7b2b6ce2cff5022862302043d83b63ee59bf54c3e8d"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/logs/quiet_pilot_02_dispatch_source.py",
+      "bytes": 3800,
+      "sha256": "a08b9b9bacda55f4c0f80db724bfc5a5b07bb74f4aa006cb79543fe4607fc45d"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/logs/quiet_pilot_03_dispatch_source.py",
+      "bytes": 3801,
+      "sha256": "33e75fc0d0857c952e281755e1714d155d0ca52907648e5771137ecf809a173f"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/logs/refinement_campaign_01_source.py",
+      "bytes": 5265,
+      "sha256": "dc9d433894c12be39daa9b34e1a95ae71370b074bafc278e43f7597fee207f94"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/logs/refinement_campaign_02_source.py",
+      "bytes": 5337,
+      "sha256": "db8e806d1c01ce1dfe42bf3a4d1beb2fd00bcbe00fbb9adee280d4eb5937191c"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/logs/refinement_campaign_03_loaded_dispatcher.py",
+      "bytes": 3801,
+      "sha256": "33e75fc0d0857c952e281755e1714d155d0ca52907648e5771137ecf809a173f"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/logs/refinement_campaign_03_source.py",
+      "bytes": 5362,
+      "sha256": "b23923ccaa3db5cba4e4b49df69bea165c30b2ac9c332210c7186d7d66e97256"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/logs/refinement_compare_source.py",
+      "bytes": 3916,
+      "sha256": "3093f1c4bf7d9cec06edfb50de5e43541dcd1e3d4087adcbdedf5d5599a63624"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/logs/refinement_equations_source.py",
+      "bytes": 5564,
+      "sha256": "be4505be503576a6197cf9c6535de290b5ce499cc7b3907902bf8bf92d02bf98"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/reports/phone_dashboard_before.py",
+      "bytes": 4625,
+      "sha256": "e372574d47234125d0ac536e11eb8cf5739d562d05848c7bfbcbffea614de22f"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/animations/coarse_01_v2/frame_manifest.json",
+      "bytes": 9140,
+      "sha256": "82a1503fe920bda998696e887932efe2975d5efc20431c7537b5676200cddba0"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/animations/coarse_01_v2/preview.gif",
+      "bytes": 1162153,
+      "sha256": "0c5d607873f3e091e643e3328cfd232d1111881fbc14f2ca399bebd770f8f481"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/animations/coarse_01_v3/computed_capillary.mp4",
+      "bytes": 1698643,
+      "sha256": "961de86b7e4652b42a178dad4f3402402ba730f3b8974fbbf6988ba08e91c349"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/animations/coarse_01_v3/frame_manifest.json",
+      "bytes": 14764,
+      "sha256": "ebb093dd072f87830c7b97a9cb2c5f20e39b569e2049c7a8750f9662e709724f"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/animations/coarse_01_v3/preview.gif",
+      "bytes": 1826962,
+      "sha256": "1a18b342270003710546b2bc5b4ff953385eb498fb0923ea57cc5527d6131293"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/animations/common_middle_03_v2/computed_capillary.mp4",
+      "bytes": 1798809,
+      "sha256": "8207bee7840d253183fa2fcd57787492ccbc0641155b9e86c0f7005befd22efc"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/animations/common_middle_03_v2/frame_manifest.json",
+      "bytes": 15199,
+      "sha256": "71f82e9553d8cfdaa79eddabf0706b9a8dc33064468c2f0eb02b10ddedfd7f6a"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/animations/common_middle_03_v2/preview.gif",
+      "bytes": 1834486,
+      "sha256": "1c4477378c1eb4eb909387bfe5fddfc416a7e7e0abc6fca088060cf1cee8c3a6"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/animations/common_middle_03_v2/render_source_snapshot.py",
+      "bytes": 5589,
+      "sha256": "e3ba7aaf7778601c4e38f10506209b6adc4022bdb09c1d4dc592dd8cb913869a"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/animations/pilot_03_v2/computed_capillary.mp4",
+      "bytes": 300457,
+      "sha256": "fbfc65a2d43ebfa83168cb45b9b685120e8dbfed94e936ca40363c38e8fa8717"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/animations/pilot_03_v2/frame_manifest.json",
+      "bytes": 3077,
+      "sha256": "18029369e62edc535d56f8782731a33c2d8365d863883dfe8a7d774769b2634f"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/animations/pilot_03_v2/preview.gif",
+      "bytes": 382607,
+      "sha256": "99e0f5b505f6a6260e0302227dfb54f051dbb204b597ae8ae65ba063b7098987"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/coarse_01/execution.json",
+      "bytes": 9018,
+      "sha256": "ed6ab213ea26ea5f2927c5dcb17385fab3ce3e3d72574252ce8b0f8a5b82ae5b"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/coarse_01/final.cas.h5",
+      "bytes": 698433,
+      "sha256": "acb460bb31eec3fb7b83d37e2443889c6f0faca106c99101a7a5841d3f417157"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/coarse_01/final.dat.h5",
+      "bytes": 304887,
+      "sha256": "b6aa188e1ef3e1dd1ffe452b2f1c4c426ab8d5c17b8f46a625438dd35d7bd7f1"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/coarse_01/fluent-20261109-130014-45596.trn",
+      "bytes": 3361290,
+      "sha256": "ffd89191cda0d2e6b9b85d796efdbb64b51e1d4a345eb2447021e022758a3221"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/coarse_01/history.json",
+      "bytes": 17090,
+      "sha256": "32bc33a57ef8dd74e33e18461ea3402aadace7a79d36914b59fdb0ca21ea3a9c"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/coarse_01/initialized.cas.h5",
+      "bytes": 697478,
+      "sha256": "93fac66e159c3b53b985d8ebfb5216b2b68b0d50adfccdea444466394d9ea6f4"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/coarse_01/initialized.dat.h5",
+      "bytes": 165367,
+      "sha256": "8dda68a8949ac87a421ef903adf32417ee0670a3dc34e44448cb9e5ae60eabc2"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/coarse_01/mesh-check.trn",
+      "bytes": 1029,
+      "sha256": "0bcd2c650ffca0c0facfd906749ff9e1972d080158cd7b087955d7759996da27"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/coarse_01/mesh_source_snapshot.py",
+      "bytes": 3587,
+      "sha256": "c5d5fd0bb8c51640a30786c6551f36b16ffa255edf5bf2adf8f00a206f50e7db"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/coarse_01/native.trn",
+      "bytes": 3356224,
+      "sha256": "886e7ae1b60cdc92b56162083e91d6f66ee558be62d42f494698e8866633978d"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/coarse_01/native_source_snapshot.py",
+      "bytes": 8981,
+      "sha256": "1e8cb387dbfb0384299cd8bbd2d0092da4945988bcb114d1e084e9f27e620f84"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/coarse_01/setup.json",
+      "bytes": 34589,
+      "sha256": "071608262d207272069bb7cb63f12d6aa40bcb36534798c4a336ce6061d9b8b9"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/coarse_01/slit.msh",
+      "bytes": 77607,
+      "sha256": "09dccd1442dd49dc63ea38d14f749684476bdabd0c92a3e7899d14eecc40c1b8"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_coarse_03/checkpoint_006400.cas.h5",
+      "bytes": 698465,
+      "sha256": "b80fa2f6d2f68d14a21b8cbd6ed4d0d5ae137a5ce8960546c804864d0ae922a6"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_coarse_03/checkpoint_006400.dat.h5",
+      "bytes": 1226927,
+      "sha256": "86949fac1148a7a435282304eb080e8416da6747a01af43067854a8027fcbcb1"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_coarse_03/checkpoint_012800.cas.h5",
+      "bytes": 698434,
+      "sha256": "5ed434056cd7d2adf921d11935007400d3dfea286d6aea5a2a4a0cd600053c55"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_coarse_03/checkpoint_012800.dat.h5",
+      "bytes": 2111832,
+      "sha256": "1b7a9cbee601d0be2a542ca31a4a6bc4aad62824638df9640d40e4e0a10a7f96"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_coarse_03/checkpoint_019200.cas.h5",
+      "bytes": 698470,
+      "sha256": "a13432c5b6b9aaa94f1778fac8aa26945380eecfd30d77d95fba3eb1a100bb0d"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_coarse_03/checkpoint_019200.dat.h5",
+      "bytes": 2993211,
+      "sha256": "14a68ecbc727d26dd1ed23dd01e8f9b12ea24e4c0606a3402d6deffa41e6fe54"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_coarse_03/checkpoint_025600.cas.h5",
+      "bytes": 698470,
+      "sha256": "abb8e5b48e18d18fb2db3f2f8fd94864aab0dc6eabb6635e7de7891c9df26653"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_coarse_03/checkpoint_025600.dat.h5",
+      "bytes": 3895908,
+      "sha256": "40fdc33560b077b64636d594489180971489ee05679717ca8cd0fffa6cf87d39"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_coarse_03/checkpoint_032000.cas.h5",
+      "bytes": 698470,
+      "sha256": "6421b5373b5f45bd416f966843ee460f168f417ce8d531a4c39df93dcf899a6a"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_coarse_03/checkpoint_032000.dat.h5",
+      "bytes": 4810548,
+      "sha256": "c9c250610be3553825fbbc6966a4b5314ed459640edc270c17a8c9fdf562adc3"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_coarse_03/execution.json",
+      "bytes": 9329,
+      "sha256": "fde3108493acb4c0a92ef61361b99136a367a4de1efa713241d5257f4f6264b8"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_coarse_03/final.cas.h5",
+      "bytes": 698470,
+      "sha256": "b631ceeaa28652f60858df830a986f75558271b70ca4bddfc1d84a30aeb6d328"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_coarse_03/final.dat.h5",
+      "bytes": 4810512,
+      "sha256": "8c2f2e72fddf4f515bb46760d57c1a00e621c181d373e273182f4437b6f95b3a"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_coarse_03/fluent-20261109-134824-14024.trn",
+      "bytes": 17420359,
+      "sha256": "4107db07875a2e5dcaf0fa494ffcfaccd727c9169093b8979fe9cc023db992d0"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_coarse_03/history.json",
+      "bytes": 17129,
+      "sha256": "94776a48e1747517e81f145a194487b0e94fb131172cbd13864924a8c4a50146"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_coarse_03/initialized.cas.h5",
+      "bytes": 697492,
+      "sha256": "014270f56ea2450aa2874bec2f90504f2dd0cfd0be915e6d37366d5ef9f402aa"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_coarse_03/initialized.dat.h5",
+      "bytes": 165381,
+      "sha256": "3a85e913f5389b2de71f589cb04cb2610beafa3c06f4de87aadcbde50d1cdc4d"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_coarse_03/mesh-check.trn",
+      "bytes": 1311,
+      "sha256": "9260d230e22fe351782cf5db7515736c50e1e6d70e78a5eea88ec08dfea02bc2"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_coarse_03/mesh_source_snapshot.py",
+      "bytes": 5564,
+      "sha256": "be4505be503576a6197cf9c6535de290b5ce499cc7b3907902bf8bf92d02bf98"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_coarse_03/native.trn",
+      "bytes": 17414997,
+      "sha256": "364f45d61e2b82a7a9a96e3e6d34f9cdf1b70fa086d0d852926ddc6edbe01001"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_coarse_03/native_source_snapshot.py",
+      "bytes": 9756,
+      "sha256": "3ad8543f91587badb22f76b3d9e5bd5a809df2e70d9aece8ccd762e3e5e13778"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_coarse_03/setup.json",
+      "bytes": 34589,
+      "sha256": "071608262d207272069bb7cb63f12d6aa40bcb36534798c4a336ce6061d9b8b9"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_coarse_03/slit.msh",
+      "bytes": 77607,
+      "sha256": "09dccd1442dd49dc63ea38d14f749684476bdabd0c92a3e7899d14eecc40c1b8"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_fine_03/checkpoint_006400.cas.h5",
+      "bytes": 862276,
+      "sha256": "3ca30234196a1cfb3091095ea08af26b9519899b472d1e656d0f9227e7491a37"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_fine_03/checkpoint_006400.dat.h5",
+      "bytes": 3612949,
+      "sha256": "af44e325e7d386ad9812b6ee08d2844f4fe06f50866ce97ce8a709f595a10d9c"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_fine_03/execution.json",
+      "bytes": 9340,
+      "sha256": "48320645bf432bcfda4930ebfd75cf32dafb8c1dca31cd517f856282cd382491"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_fine_03/fluent-20261109-183239-38028.trn",
+      "bytes": 9054521,
+      "sha256": "f71ad681a04eddfcf2266fb16999640f25ec2fe1a1142bf41e5c9eda67ebc721"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_fine_03/history.json",
+      "bytes": 6203,
+      "sha256": "718319f0a810b1d7b2ff9dcd97428de7e16e9ac73eac634774553f85e65db63a"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_fine_03/initialized.cas.h5",
+      "bytes": 861304,
+      "sha256": "fa03860f202d5457633cc10b6bbf31230da0a896bd4a5c566c9a6b169071d176"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_fine_03/initialized.dat.h5",
+      "bytes": 187905,
+      "sha256": "4ca3a980361986f28558135bdf4103f791c0b9c597c21706776ad51587edcce5"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_fine_03/initialized_ready.cas.h5",
+      "bytes": 861406,
+      "sha256": "ca553825cd88550c06ce1bcb2fcd52ed29a49402d1b767db621d3c3ec0413788"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_fine_03/initialized_ready.dat.h5",
+      "bytes": 187931,
+      "sha256": "ed4be824f3ac098374647b473d2cd420e00c55bf6ab1e67fcad259d1e84116dc"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_fine_03/mesh-check.trn",
+      "bytes": 1317,
+      "sha256": "a0c97b7b674a3ea69dde49b2d47071e837b38d64848828c8dbe72d176c453c86"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_fine_03/mesh_source_snapshot.py",
+      "bytes": 5564,
+      "sha256": "be4505be503576a6197cf9c6535de290b5ce499cc7b3907902bf8bf92d02bf98"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_fine_03/native.trn",
+      "bytes": 9048888,
+      "sha256": "7f3a484078095cb881e21328fe0255d060cc27b565986e7044a7b25af8f90628"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_fine_03/native_source_snapshot.py",
+      "bytes": 9834,
+      "sha256": "2d39b3e28aa337ebd2840a978722e3fc7fcd63fe1e4d6f4d384caeb954b8cf87"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_fine_03/setup.json",
+      "bytes": 34589,
+      "sha256": "071608262d207272069bb7cb63f12d6aa40bcb36534798c4a336ce6061d9b8b9"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_fine_03/slit.msh",
+      "bytes": 1183701,
+      "sha256": "627ffc05b6d312a476a3eecfec9cc667a90942b9fc8272670b7a70bb58dcddaa"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/checkpoint_006400.cas.h5",
+      "bytes": 731608,
+      "sha256": "e6ebb9165a8d71e728f3495178faeca81f1c532b845139304a8311c7d1b75e34"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/checkpoint_006400.dat.h5",
+      "bytes": 1928703,
+      "sha256": "4850bf60ac4599f3113a6dcb7fa908050c35ab70eca9004c770efdcb15d2d9af"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/checkpoint_012800.cas.h5",
+      "bytes": 731580,
+      "sha256": "0908d9841fded7de87668230d000416ab47f4a396d09d21c4622d0027e8e125e"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/checkpoint_012800.dat.h5",
+      "bytes": 3246395,
+      "sha256": "4975c10ee24947a82e115df9fdaee9b44879d2b767ed82fa21a56f3568fa10ba"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/checkpoint_019200.cas.h5",
+      "bytes": 731617,
+      "sha256": "8c2615c6f1d08821cdab00ef6776bcb375bc41a5fc7e8c9616c187ca9709da30"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/checkpoint_019200.dat.h5",
+      "bytes": 4593474,
+      "sha256": "d654603777dc4062a5bb339dbf4dd8b31c2432cca4a4c83c8538c9040a6ee810"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/checkpoint_025600.cas.h5",
+      "bytes": 731616,
+      "sha256": "7399195f92c75f172948381efa7eef041d371de216bb6cbdd79775c8aeb32191"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/checkpoint_025600.dat.h5",
+      "bytes": 6032764,
+      "sha256": "d4483cab177d12f7f2a02c92328711bdb96080cd5e81f9a5a3b93f8922855511"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/checkpoint_032000.cas.h5",
+      "bytes": 731616,
+      "sha256": "823d3f202fead681ad9c0ce755c18405caf2dbbd6f923c417ecf7c7695575507"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/checkpoint_032000.dat.h5",
+      "bytes": 7712181,
+      "sha256": "72ca4884ade83902939c1a7ddfd20fd336a98bbb65903880cf831d7953592e5a"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/execution.json",
+      "bytes": 9329,
+      "sha256": "9bfdc2aa7c23f5092836b105da9734c5a0084bf327ff339ecc50f51b47550005"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/final.cas.h5",
+      "bytes": 731616,
+      "sha256": "149ac9bea0d7178bc2b87c977e22aa0235ce1bed1706683511c55755406aac54"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/final.dat.h5",
+      "bytes": 7712145,
+      "sha256": "ac40300cb2a44c9bd71a602ae9a5ee4b912a1421833b6ad7c9d68622b19829ac"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/fluent-20261109-161343-44760.trn",
+      "bytes": 21344583,
+      "sha256": "366e01371b670745f8bef7dc167b4e3d37695b84529fb13a902e486daa04171a"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/history.json",
+      "bytes": 17114,
+      "sha256": "b65afaf0eb93c91fa84ad7c2f33b7ec7e793bcfb9688931754b0300687a2abe2"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/initialized.cas.h5",
+      "bytes": 730638,
+      "sha256": "63919400a663c2227183f79854cbe0674d366ae6f52bcacb9aede97a3b957285"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/initialized.dat.h5",
+      "bytes": 169477,
+      "sha256": "23ffa493adfc1e7d8826dcb8f28724ee9b1ced725bb5ef874bfbb67808ff4f71"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/initialized_ready.cas.h5",
+      "bytes": 730740,
+      "sha256": "2765bf463c8d1aeb1dcdc651ae7c9bf5a5c5f70e266d5e14551c2585081ce095"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/initialized_ready.dat.h5",
+      "bytes": 169503,
+      "sha256": "40bb6500bd2189fe83e34c188da8a379673964a8cd8ed651080fdf8788e0b3b4"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/mesh-check.trn",
+      "bytes": 1313,
+      "sha256": "538b4ae068d293435db67d8f9ecff01b1b39fab9ac76bf21cb03602f252edc74"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/mesh_source_snapshot.py",
+      "bytes": 5564,
+      "sha256": "be4505be503576a6197cf9c6535de290b5ce499cc7b3907902bf8bf92d02bf98"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/native.trn",
+      "bytes": 21339027,
+      "sha256": "967c13fa51cbdf70efb0f7db978c12b440a3892c62139b9840dfb0c1cf31cb24"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/native_source_snapshot.py",
+      "bytes": 9834,
+      "sha256": "2d39b3e28aa337ebd2840a978722e3fc7fcd63fe1e4d6f4d384caeb954b8cf87"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/setup.json",
+      "bytes": 34589,
+      "sha256": "071608262d207272069bb7cb63f12d6aa40bcb36534798c4a336ce6061d9b8b9"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/slit.msh",
+      "bytes": 289517,
+      "sha256": "0996277338138c6626f283a8b82dd79edccd7b42385e4ff53ddc1a7cee70551f"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/guard_smoke_04/checkpoint_000004.cas.h5",
+      "bytes": 698375,
+      "sha256": "a1d98f90df464a09fd604b49d86498a6c47d4055f394f6bd69e1b39be296befe"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/guard_smoke_04/checkpoint_000004.dat.h5",
+      "bytes": 269323,
+      "sha256": "c0cec9d64198dee1e490297df1260d0d5531e99c30d6c0eb35123d17059d6420"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/guard_smoke_04/checkpoint_000008.cas.h5",
+      "bytes": 698376,
+      "sha256": "62973882ce6d747a1f4f103ecaa76cb447d98da05a0f96c1f5d07d9065bd5bcf"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/guard_smoke_04/checkpoint_000008.dat.h5",
+      "bytes": 271577,
+      "sha256": "f4f848ac676831e2b326868c2c42e457df37eb2afca2b75350355425207507b0"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/guard_smoke_04/checkpoint_000012.cas.h5",
+      "bytes": 698390,
+      "sha256": "2dd518662825ce582ef818c6f6f9b79bfae62cd13a628e6e30afa111d51fc9a4"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/guard_smoke_04/checkpoint_000012.dat.h5",
+      "bytes": 272943,
+      "sha256": "1f3cb387b414810f5c0abb25ef5ba58aaca5e9231c9610d6eaa1ea90ad072d09"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/guard_smoke_04/checkpoint_000016.cas.h5",
+      "bytes": 698390,
+      "sha256": "66c8772fa73798012e284582bcec6919cb8b47db68de52d50a2b82e703acb8ea"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/guard_smoke_04/checkpoint_000016.dat.h5",
+      "bytes": 273502,
+      "sha256": "f8f65ea3ee16cc1ab08b1ed53b6875b1e06edc8bdac7c4c3bdaa0a9eabb8fe2d"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/guard_smoke_04/checkpoint_000020.cas.h5",
+      "bytes": 698385,
+      "sha256": "38149f05d86976e9bab2631c66d03cc75a18dc1b11ea5f68a28c29f33935361d"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/guard_smoke_04/checkpoint_000020.dat.h5",
+      "bytes": 274001,
+      "sha256": "99f6375e522f8044cb08ffd82f72e640c7c4a4f0e7917702120f9ba3e131ca2d"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/guard_smoke_04/execution.json",
+      "bytes": 9296,
+      "sha256": "45930559b663256b0ae7f62cd5ea235df1f5ae75d2c7b19e87cd6180e0740d5a"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/guard_smoke_04/final.cas.h5",
+      "bytes": 698385,
+      "sha256": "38149f05d86976e9bab2631c66d03cc75a18dc1b11ea5f68a28c29f33935361d"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/guard_smoke_04/final.dat.h5",
+      "bytes": 273965,
+      "sha256": "ea7a172ac089329668f1d67f77db3b598031eac97b78ff295e1b56fb9ed16523"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/guard_smoke_04/fluent-20261110-005145-43784.trn",
+      "bytes": 26513,
+      "sha256": "52d70a0fb17bf1e1c6555d68f676f0aa8143cfb698fb09f5937bdb26cd4a91cf"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/guard_smoke_04/history.json",
+      "bytes": 1911,
+      "sha256": "9459cf46078be90c640adbcc357aee039b23ab8d71dc064762c70b7f7ee0b8db"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/guard_smoke_04/initialized.cas.h5",
+      "bytes": 697488,
+      "sha256": "7a05fc173edd1eb3db80804fa1e7ad3d67f7d76b6ef73cfe7be16de7895d4dca"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/guard_smoke_04/initialized.dat.h5",
+      "bytes": 165377,
+      "sha256": "61d82ddc89a3403da146381b3ef9154bcaf4fe3371afb882a69ffddbd7b77910"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/guard_smoke_04/initialized_ready.cas.h5",
+      "bytes": 697580,
+      "sha256": "afa7d516e846a4f04fce238470f3c8afc6490f10ca8d4cdee6bbce1f59fc2682"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/guard_smoke_04/initialized_ready.dat.h5",
+      "bytes": 165398,
+      "sha256": "afa5f2f6f6e26a640f7df7fa32d1e2ed1ffc5c5805ef227eee9a9a9ecdac67d9"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/guard_smoke_04/mesh-check.trn",
+      "bytes": 1309,
+      "sha256": "1f5ec4a25cdbe78e95d3b05154c67278b19cce234dc6e9d3c691165381df948f"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/guard_smoke_04/mesh_source_snapshot.py",
+      "bytes": 5564,
+      "sha256": "be4505be503576a6197cf9c6535de290b5ce499cc7b3907902bf8bf92d02bf98"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/guard_smoke_04/native.trn",
+      "bytes": 20973,
+      "sha256": "1c6ea5fd02059c3469b350d6c3dc1f94f69141c7ed1755abc2c5d5a899d0f450"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/guard_smoke_04/native_source_snapshot.py",
+      "bytes": 10179,
+      "sha256": "1158d6bfe8604215932f84c0f9314e205b7b081636c672c82bb7e5cca4f0aa85"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/guard_smoke_04/setup.json",
+      "bytes": 34589,
+      "sha256": "071608262d207272069bb7cb63f12d6aa40bcb36534798c4a336ce6061d9b8b9"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/guard_smoke_04/slit.msh",
+      "bytes": 77607,
+      "sha256": "09dccd1442dd49dc63ea38d14f749684476bdabd0c92a3e7899d14eecc40c1b8"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/pilot_01/execution.json",
+      "bytes": 2083,
+      "sha256": "f83d0b0a01d3e7b4815cb53f4a089f4b4fce69d1c7ac1225734b1ff639d1497f"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/pilot_01/fluent-20261109-095910-44176.trn",
+      "bytes": 6025,
+      "sha256": "6d8ed950b80b66d0e57b8e9086a99f05e9538e684b39d08426365854ee110877"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/pilot_01/mesh-check.trn",
+      "bytes": 1218,
+      "sha256": "2937336bc2f8bf7ad10eedffafdb40ef0c1a38d75fa82925c1c8fab20d223add"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/pilot_01/native.trn",
+      "bytes": 413,
+      "sha256": "2e1b8cf3277c611bd946852b8b5d19e71f88226fa592ee269397f5ef2e525f45"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/pilot_01/native_source_snapshot.py",
+      "bytes": 8261,
+      "sha256": "3738b914bfa4a0f8563301bfc7314a5fea6b326f68ace309e2fef32d672a782e"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/pilot_01/slit.msh",
+      "bytes": 77607,
+      "sha256": "09dccd1442dd49dc63ea38d14f749684476bdabd0c92a3e7899d14eecc40c1b8"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/pilot_02/execution.json",
+      "bytes": 3345,
+      "sha256": "5fb55aea0cdf73e24d52104022f10e3137185ed7537704cc719386a81d26aad3"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/pilot_02/fluent-20261109-100021-47468.trn",
+      "bytes": 6629,
+      "sha256": "b1bd89278682aab448bcd6fdd092d390efa3202015b9e2c066cb0305b0723af9"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/pilot_02/initialized.cas.h5",
+      "bytes": 700172,
+      "sha256": "f2247e52ce44d3378f6431c110ed7552f403cf4aaf36d275ec84f5ef9d93f0d8"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/pilot_02/initialized.dat.h5",
+      "bytes": 165365,
+      "sha256": "06003b2a6fbd82e1c7b39c5912763eb8c61b85c729f273f9ae1dd6f15a1b292b"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/pilot_02/mesh-check.trn",
+      "bytes": 1218,
+      "sha256": "901d9efcca2e12f25fd6d190b5d73f81eea86c6975697c20441bf1dc75a4ed74"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/pilot_02/native.trn",
+      "bytes": 1017,
+      "sha256": "8298eb5d11a42dbf38b5c429fe46f4e8830836f28e9883fa94c64f4a6f995d6c"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/pilot_02/native_source_snapshot.py",
+      "bytes": 8260,
+      "sha256": "4a80f7ad5e69000fc130d143930fd8d469373c7b79e45daf2dd388e1c1e65262"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/pilot_02/setup.json",
+      "bytes": 34589,
+      "sha256": "071608262d207272069bb7cb63f12d6aa40bcb36534798c4a336ce6061d9b8b9"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/pilot_02/slit.msh",
+      "bytes": 77607,
+      "sha256": "09dccd1442dd49dc63ea38d14f749684476bdabd0c92a3e7899d14eecc40c1b8"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/pilot_03/execution.json",
+      "bytes": 3362,
+      "sha256": "16c3233cbffddf7dd4ae39f9ee83507ad1288d91a43360057794f0ae5fd92ca8"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/pilot_03/final.cas.h5",
+      "bytes": 701078,
+      "sha256": "c1853aa35bedb0b6c48d755d8889a76299bd028a5e19e0123986b0d5e24ba677"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/pilot_03/final.dat.h5",
+      "bytes": 303319,
+      "sha256": "2c4e2da576eee492183064536f8f305c7189a29707fa9c6cd4f63fdcb7cc1080"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/pilot_03/fluent-20261109-100135-45388.trn",
+      "bytes": 370555,
+      "sha256": "9e751d2cf4e66af38079e3bc31a58ebde12d61413a20c9b27ff7c79e1f5c5fb5"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/pilot_03/history.json",
+      "bytes": 3557,
+      "sha256": "c3cf41abb0f86daa71484d1cec8b2942ccf44bbf3cc76f7ba78a93efdf3636f5"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/pilot_03/initialized.cas.h5",
+      "bytes": 700172,
+      "sha256": "eac7931d9df26cc9282721b350908ce891312ae5a2944fa843d43fab2bb4ced5"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/pilot_03/initialized.dat.h5",
+      "bytes": 165365,
+      "sha256": "853afbdd41e500ad1b515b9742bfdbd4d5b81bc4364cfaed90466bf38e62b0c8"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/pilot_03/mesh-check.trn",
+      "bytes": 1218,
+      "sha256": "d81400acfd80f5dd38a589769310f1212b2dcbc0c0bd207c496378c83ea35eb8"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/pilot_03/native.trn",
+      "bytes": 364943,
+      "sha256": "42c985aa219df4fbe49e69e49c9be54f10133e13cbaa56d69b01672b4b6b9374"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/pilot_03/native_source_snapshot.py",
+      "bytes": 8366,
+      "sha256": "79bf66cd4257446d05a41fb4542c3cb59dce89f04818606344f92756833f0071"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/pilot_03/setup.json",
+      "bytes": 34589,
+      "sha256": "071608262d207272069bb7cb63f12d6aa40bcb36534798c4a336ce6061d9b8b9"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/pilot_03/slit.msh",
+      "bytes": 77607,
+      "sha256": "09dccd1442dd49dc63ea38d14f749684476bdabd0c92a3e7899d14eecc40c1b8"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/piso_pilot_01/execution.json",
+      "bytes": 8941,
+      "sha256": "ae93073c141faa771769442fc2c29efa19de6c93399aa4e6c0863063ee321124"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/piso_pilot_01/final.cas.h5",
+      "bytes": 701084,
+      "sha256": "08e6fe68ac6369127a042ffe736ee455c1426f746fd4dc88a9efe7aebaf3a9cb"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/piso_pilot_01/final.dat.h5",
+      "bytes": 302826,
+      "sha256": "5d977eb16810aee0954f246bebb37aa212418fd6420cf7fc99e9aa488e7da087"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/piso_pilot_01/fluent-20261109-125641-41624.trn",
+      "bytes": 146546,
+      "sha256": "31b2c07c360812380cfb4317726152c20c5dd6e30e921dabf3373fa32acbe6c2"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/piso_pilot_01/history.json",
+      "bytes": 3563,
+      "sha256": "80f1ac2b4969bcd3533fa3acce8273e12418bff71471deb368be14485c0361ae"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/piso_pilot_01/initialized.cas.h5",
+      "bytes": 700182,
+      "sha256": "aebef71e461817d87afec1b3679ed0164dc63ae67c6dcc8563833fb44a6d91fc"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/piso_pilot_01/initialized.dat.h5",
+      "bytes": 165375,
+      "sha256": "7d42deb04f4dd2c4f846b75d4af94c58b4ee330ca568d4a8e81cac329a9c5ba1"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/piso_pilot_01/mesh-check.trn",
+      "bytes": 1223,
+      "sha256": "41979267f69d7a5619939bea2c01c14c98e9369a1d6be360b25b3dbe6a193c9d"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/piso_pilot_01/native.trn",
+      "bytes": 140920,
+      "sha256": "2937d01a8ab7d02b05e0618aace760feac0b233e9c2ccab78937748d02f2d1f0"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/piso_pilot_01/setup.json",
+      "bytes": 34589,
+      "sha256": "071608262d207272069bb7cb63f12d6aa40bcb36534798c4a336ce6061d9b8b9"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/piso_pilot_01/slit.msh",
+      "bytes": 77607,
+      "sha256": "09dccd1442dd49dc63ea38d14f749684476bdabd0c92a3e7899d14eecc40c1b8"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/plot_pilot_01/execution.json",
+      "bytes": 9296,
+      "sha256": "39f8dd7f02a4d17917f608fbb4a878484ff7db8ee00875de1c889c8c634540d1"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/plot_pilot_01/final.cas.h5",
+      "bytes": 698392,
+      "sha256": "eca4779a07139eeb481369ba10fcbaccbcca3858c640a239fe5dea6e4faf174b"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/plot_pilot_01/final.dat.h5",
+      "bytes": 321660,
+      "sha256": "ae67133d08182907ed7cab29d8599705f9da73f460b34f09a88f609883326e58"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/plot_pilot_01/fluent-20261109-133851-38040.trn",
+      "bytes": 146108,
+      "sha256": "e3b3c6b7ad61565dd77f3cde0646e49b39733422b413c77a2fbaa9c8b7a2933a"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/plot_pilot_01/history.json",
+      "bytes": 3561,
+      "sha256": "00b7cd5fcabc2ae2051210799dd91e2cfc330a6e12322ecb44b9292e2fd5648d"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/plot_pilot_01/initialized.cas.h5",
+      "bytes": 697486,
+      "sha256": "c6b7f6f28547c3b4aece78bb6f26b7bea40e67a1ea32235e9d9c42b9b7ede32b"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/plot_pilot_01/initialized.dat.h5",
+      "bytes": 165375,
+      "sha256": "56acd2ab9f5ea5cc7040571e4c16b91c58b010e1d3d5975b5b2a3fd34fd9e91d"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/plot_pilot_01/mesh-check.trn",
+      "bytes": 1308,
+      "sha256": "ac67ebd1db1fa37fcb54ce030a5e3fd6ce232580a26fda6e768e30d7dcb7f939"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/plot_pilot_01/mesh_source_snapshot.py",
+      "bytes": 5564,
+      "sha256": "be4505be503576a6197cf9c6535de290b5ce499cc7b3907902bf8bf92d02bf98"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/plot_pilot_01/native.trn",
+      "bytes": 140572,
+      "sha256": "9b4ac76f21a7001aadae1f3a25bebab6473015b6b9157993e4d69cab70137321"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/plot_pilot_01/native_source_snapshot.py",
+      "bytes": 9609,
+      "sha256": "5f43e16815df98efd382aac7b9d92b43d40dcb1405803f5597b687718e1bc6d7"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/plot_pilot_01/setup.json",
+      "bytes": 34589,
+      "sha256": "071608262d207272069bb7cb63f12d6aa40bcb36534798c4a336ce6061d9b8b9"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/plot_pilot_01/slit.msh",
+      "bytes": 77607,
+      "sha256": "09dccd1442dd49dc63ea38d14f749684476bdabd0c92a3e7899d14eecc40c1b8"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_02/execution.json",
+      "bytes": 9324,
+      "sha256": "863c4676a2e541cef4d28928be32e97d808f0eff7799ce6961c505bdd2ae9dee"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_02/final.cas.h5",
+      "bytes": 698344,
+      "sha256": "b108f8c90e9f9c48f3488dc08c0635a04c63bc6dd54c67ebe7c3851e52e43ee1"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_02/final.dat.h5",
+      "bytes": 564789,
+      "sha256": "a86548fc0c57db0f7177b058b0214482d21849b1bbbfb6afccd7f2306706ffec"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_02/fluent-20261109-133437-41480.trn",
+      "bytes": 67540,
+      "sha256": "f889c47ab6d0c337dcc0b30129ab12966f6cfa58018c5d672dace26ef9377ee5"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_02/history.json",
+      "bytes": 3557,
+      "sha256": "69865e08a1f9005e9d16c4eccd5bc61565905b2e04fa381716a51f1040155a38"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_02/initialized.cas.h5",
+      "bytes": 697488,
+      "sha256": "12344aa2919a50004e18c32d2f0ba7454fb0c1a4bc443bce0b4a70fcbdd0d5c4"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_02/initialized.dat.h5",
+      "bytes": 165377,
+      "sha256": "9940acd13cf460a21341fa5a44c33fd44cf27820ec472d4aeb78fb37a8d9d4f8"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_02/mesh-check.trn",
+      "bytes": 1309,
+      "sha256": "8831dccb505d2e470709341644409a9997074b42427cda5dc4ed0266753a0203"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_02/mesh_source_snapshot.py",
+      "bytes": 5564,
+      "sha256": "be4505be503576a6197cf9c6535de290b5ce499cc7b3907902bf8bf92d02bf98"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_02/native.trn",
+      "bytes": 62001,
+      "sha256": "79cf1d1388f29e93347eaaf1957624081bcc1c30ce60d472ae19b9c1500d26d3"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_02/native_source_snapshot.py",
+      "bytes": 9556,
+      "sha256": "02d63df1c1a24a63c07e833a74ede28b15bbe7353757f05c224fa2dbdd805d98"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_02/setup.json",
+      "bytes": 34589,
+      "sha256": "071608262d207272069bb7cb63f12d6aa40bcb36534798c4a336ce6061d9b8b9"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_02/slit.msh",
+      "bytes": 77607,
+      "sha256": "09dccd1442dd49dc63ea38d14f749684476bdabd0c92a3e7899d14eecc40c1b8"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_03/checkpoint_000040.cas.h5",
+      "bytes": 698387,
+      "sha256": "cba71db248e73237015b3f73fb54bc2ea9502575f1ccaa72d5c2e855befc11d8"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_03/checkpoint_000040.dat.h5",
+      "bytes": 282085,
+      "sha256": "463ea673cb311ed83fc19bf4840de20d1ce8ab34b102a92a464d122362882717"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_03/checkpoint_000080.cas.h5",
+      "bytes": 698401,
+      "sha256": "c33d232530211f04d61247fabbd6d57726daae2dd337a96b291187a5fe2873ce"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_03/checkpoint_000080.dat.h5",
+      "bytes": 294833,
+      "sha256": "346ff6c6d1fd49c34ccb2f5ae647bdbfc1db047f5d751008255581ecda31bb72"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_03/checkpoint_000120.cas.h5",
+      "bytes": 698399,
+      "sha256": "854d9000d09f114fa696e182fab8eb2716eca96f150b69af25f09e17e9a347f4"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_03/checkpoint_000120.dat.h5",
+      "bytes": 304412,
+      "sha256": "a50f40d07d5d668fc935f70898f4fbe8135693007a8919c405d37438ca8ec786"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_03/checkpoint_000160.cas.h5",
+      "bytes": 698400,
+      "sha256": "e75034aff488f51fa40ab96ef6b1ff67500948bd41ab489791eb6dc093163f1d"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_03/checkpoint_000160.dat.h5",
+      "bytes": 314278,
+      "sha256": "19d5766c1efd47ccc7a82f8752fc5cbcb25038c3ad9446ff60c9f45c81c4390a"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_03/checkpoint_000200.cas.h5",
+      "bytes": 698394,
+      "sha256": "5e4a5c668f162f3d2a08f3b14e7068164943883249b11643e8521d480cec3160"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_03/checkpoint_000200.dat.h5",
+      "bytes": 321698,
+      "sha256": "7fef07e60e755e9ac0f62be2e52e2b851699f384c6992c08eb8c1575b306161c"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_03/execution.json",
+      "bytes": 9299,
+      "sha256": "155d5a6f62704c954ec8d94f218a5ef7eb8fc626f648e8d2df3806f3b1dfd1cf"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_03/final.cas.h5",
+      "bytes": 698394,
+      "sha256": "c3dcc1428f4f29e447adee297d4c154be173fe6cb0e8de239b9184638bf5c9a6"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_03/final.dat.h5",
+      "bytes": 321662,
+      "sha256": "3a532a98ccbaab92f4c17987e9626151f6f7db97d9af64b9c42240c48d46279d"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_03/fluent-20261109-134550-43080.trn",
+      "bytes": 149247,
+      "sha256": "29f527354e9fe14153073c0c7bf74e2b349b3d51891629b9255cf1cadce3b011"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_03/history.json",
+      "bytes": 3561,
+      "sha256": "00b7cd5fcabc2ae2051210799dd91e2cfc330a6e12322ecb44b9292e2fd5648d"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_03/initialized.cas.h5",
+      "bytes": 697488,
+      "sha256": "c3a5186bcc4b60cb8d407bdb047111e4cdcba446c000a004041203229195967d"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_03/initialized.dat.h5",
+      "bytes": 165377,
+      "sha256": "1d789a37d7f320a7a31efa6aa0fc7c60dd3469e84ce8c1d413555cab5c0f1e7e"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_03/mesh-check.trn",
+      "bytes": 1309,
+      "sha256": "b15b496de84450319adc653b898bb6340b41e115d52edb4cfb4586c42b0d1bac"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_03/mesh_source_snapshot.py",
+      "bytes": 5564,
+      "sha256": "be4505be503576a6197cf9c6535de290b5ce499cc7b3907902bf8bf92d02bf98"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_03/native.trn",
+      "bytes": 143707,
+      "sha256": "b39fb2d5fc840af58fe7bac0f5d270ac4f49ec7fd286a3468404c9537549497b"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_03/native_source_snapshot.py",
+      "bytes": 9756,
+      "sha256": "3ad8543f91587badb22f76b3d9e5bd5a809df2e70d9aece8ccd762e3e5e13778"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_03/setup.json",
+      "bytes": 34589,
+      "sha256": "071608262d207272069bb7cb63f12d6aa40bcb36534798c4a336ce6061d9b8b9"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/fluent/quiet_pilot_03/slit.msh",
+      "bytes": 77607,
+      "sha256": "09dccd1442dd49dc63ea38d14f749684476bdabd0c92a3e7899d14eecc40c1b8"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/geometry/audit_recovery_01/finite_fixture_level0.msh",
+      "bytes": 52486,
+      "sha256": "3f6728d61bd551bf85e69a3cfe93d62d063849705b55404ec7ddff10e3cb750c"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/geometry/audit_recovery_01/finite_fixture_level1.msh",
+      "bytes": 202156,
+      "sha256": "f5f73eea876066b6e0b462b602f52bec245a755522192d9027e07c962aceb41c"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/geometry/audit_recovery_01/finite_fixture_level2.msh",
+      "bytes": 827079,
+      "sha256": "b369abf5a16f25efecca88a174b88c148ebc8c8d05ea2c0f252c12450b27752f"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/validation/restart_01/fluent-20261109-134333-49848.trn",
+      "bytes": 5775,
+      "sha256": "7429e11a936a36f79ad33199352f6e2d55f6fa7ad47be1a712777a3f1ed56cb2"
+    },
+    {
+      "path": "simulation_capsule_healing/v20261109_01/validation/restart_01/native_restart.trn",
+      "bytes": 1544,
+      "sha256": "0bb7a59e745583afccab541a682d89055ebd9c94fb87defed663211901ac95c0"
+    },
+    {
+      "path": "scripts/run_healing_native.py",
+      "bytes": 10179,
+      "sha256": "1158d6bfe8604215932f84c0f9314e205b7b081636c672c82bb7e5cca4f0aa85"
+    },
+    {
+      "path": "scripts/render_healing_fields.py",
+      "bytes": 5589,
+      "sha256": "e3ba7aaf7778601c4e38f10506209b6adc4022bdb09c1d4dc592dd8cb913869a"
+    },
+    {
+      "path": "shc/healing_benchmark.py",
+      "bytes": 5564,
+      "sha256": "be4505be503576a6197cf9c6535de290b5ce499cc7b3907902bf8bf92d02bf98"
+    },
+    {
+      "path": "scripts/run_healing_flow.py",
+      "bytes": 4184,
+      "sha256": "74ce207a1c5293462823e22af1de8e1eb27e6d32a675b0adc4a2f6bc5ea8c8ef"
+    },
+    {
+      "path": "scripts/run_finite_healing_native.py",
+      "bytes": 9481,
+      "sha256": "cd10d3b30e3e154a80f1e4d55ab61c26b30ccf5b3af1cae530eea83e858ee046"
+    },
+    {
+      "path": "shc/finite_capsule_mesh.py",
+      "bytes": 4978,
+      "sha256": "f6164a53321b8c3f54b5aa7076bd4e4bebe28ddd6fcd5385012f3fe92fa46a08"
+    }
+  ],
+  "native_animation_definition_configured": false,
+  "reason_native_animation_statement": "Reviewed original adapter and renderer; original movie uses exported native NPZ cells, not native solution-animation recording",
+  "capsule_in_solved_domain": false,
+  "shell_opening_in_solved_domain": false,
+  "mechanical_failure_in_this_run": false
+}

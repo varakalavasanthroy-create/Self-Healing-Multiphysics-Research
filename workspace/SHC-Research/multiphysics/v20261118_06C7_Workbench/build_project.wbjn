@@ -1,0 +1,33 @@
+import os
+import traceback
+
+folder = r"C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\multiphysics\v20261118_06C7_Workbench"
+project = os.path.join(folder,"Stage6_Mechanical.wbpj")
+receipt = os.path.join(folder,"workbench_import.log")
+def log(value):
+    with open(receipt,"a") as f:
+        f.write(str(value)+"\n")
+if os.path.exists(project):
+    raise Exception("Use an unused project")
+
+ext_template = GetTemplate(TemplateName="External Model")
+static = GetTemplate(TemplateName="Static Structural", Solver="ANSYS")
+for basename, title, two_dimensional in (
+        ("Hertz_N08","Hertz N08 - axisymmetric input", True),
+        ("Prism_H3_terminal","Cracked prism H3 - terminal load", False)):
+    try:
+        ext=ext_template.CreateSystem()
+        ext.DisplayText=basename+" source"
+        ext_container=ext.GetContainer(ComponentName="Setup")
+        imported=ext_container.AddDataFile(FilePath=os.path.join(folder,basename+".cdb"))
+        log(basename+" file data attributes "+str(dir(imported)))
+        ss=static.CreateSystem(Position="Right",RelativeTo=ext)
+        ss.DisplayText=title
+        component=ss.GetComponent(Name="Model")
+        log(basename+" model component attributes "+str(dir(component)))
+        ext.GetComponent(Name="Setup").TransferData(TargetComponent=component)
+        Save(FilePath=project,Overwrite=True)
+        log("SETUP_LINKED "+basename)
+    except Exception:
+        log(traceback.format_exc())
+Save(FilePath=project,Overwrite=True)

@@ -1,0 +1,32 @@
+import os
+import traceback
+folder = r"C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\multiphysics\v20261118_06C7_Workbench"
+with open(os.path.join(folder,"configure_imports.log"),"w") as log:
+    for system in GetAllSystems():
+        if system.DisplayText.endswith(" source"):
+            try:
+                container = system.GetContainer(ComponentName="Setup")
+                files = container.GetExternalModelData().FilesData
+                if len(files) != 1:
+                    raise Exception("Expected exactly one CDB")
+                prop = files[0].GetDataProperty()
+                prop.SetUnitSystem(System="NMM_STANDARD")
+                log.write(system.DisplayText+" UnitSystem="+str(prop.UnitSystem)+"\n")
+                if str(prop.UnitSystem) != "NMM_STANDARD":
+                    raise Exception("Unexpected import units")
+                prop.ProcessModelData=True
+                system.GetComponent(Name="Setup").Update(AllDependencies=True)
+                log.write("SOURCE_UPDATED "+system.DisplayText+"\n")
+            except Exception:
+                log.write(traceback.format_exc())
+        if system.DisplayText.startswith("Hertz N08 -"):
+            try:
+                comp=system.GetComponent(Name="Model")
+                log.write("Hertz properties "+str(comp.GetProperties())+"\n")
+                conv=comp.GetProperty(Name="MeshConversionOptions")
+                conv.GeometryImportAnalysisType=GeometryAttachType.TwoDimensional
+                log.write("HERTZ_2D_SET\n")
+            except Exception:
+                log.write(traceback.format_exc())
+        log.flush()
+Save(Overwrite=True)

@@ -1,0 +1,36 @@
+{
+  "reduction": [
+    {
+      "pair_id": "fixture_a",
+      "mode": "I",
+      "virginGc_J_m2": 100,
+      "healedGc_J_m2": 120,
+      "matchedConditions": true,
+      "modePartitionReviewed": true,
+      "etaG": 1.2,
+      "status": "REDUCED_OBSERVATIONS_NOT_MODEL_VALIDATION"
+    },
+    {
+      "pair_id": "fixture_b",
+      "mode": "II",
+      "virginGc_J_m2": 200,
+      "healedGc_J_m2": 100,
+      "matchedConditions": true,
+      "modePartitionReviewed": true,
+      "etaG": 0.5,
+      "status": "REDUCED_OBSERVATIONS_NOT_MODEL_VALIDATION"
+    },
+    {
+      "pair_id": "fixture_c",
+      "mode": "III",
+      "virginGc_J_m2": 300,
+      "healedGc_J_m2": 60,
+      "matchedConditions": true,
+      "modePartitionReviewed": true,
+      "etaG": 0.2,
+      "status": "REDUCED_OBSERVATIONS_NOT_MODEL_VALIDATION"
+    }
+  ],
+  "provenance": "SYNTHETIC_DEMONSTRATION",
+  "targetValidation": "NOT_ESTABLISHED"
+}

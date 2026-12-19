@@ -1,0 +1,55 @@
+{
+  "case": "G01_C01_M1",
+  "target_material_calibrated": false,
+  "coarse_native_cavity_increment_at_10nm_Pa": -29820.72845546419,
+  "fine_stationary_window_energy_at_10nm_J_m2": 0.0008480453707979197,
+  "assumed_initial_pressure_example_Pa": 101325,
+  "zero_absolute_pressure_under_example_and_linear_scaling_nm": 33.97804320954935,
+  "diagnostic_pressure_examples": [
+    {
+      "support_separation_nm": 10,
+      "linearized_increment_Pa": -29820.72845546419,
+      "example_absolute_pressure_Pa": 71504.27154453582
+    },
+    {
+      "support_separation_nm": 15,
+      "linearized_increment_Pa": -44731.092683196286,
+      "example_absolute_pressure_Pa": 56593.907316803714
+    },
+    {
+      "support_separation_nm": 20,
+      "linearized_increment_Pa": -59641.45691092838,
+      "example_absolute_pressure_Pa": 41683.54308907162
+    },
+    {
+      "support_separation_nm": 25,
+      "linearized_increment_Pa": -74551.82113866047,
+      "example_absolute_pressure_Pa": 26773.178861339533
+    },
+    {
+      "support_separation_nm": 30,
+      "linearized_increment_Pa": -89462.18536639257,
+      "example_absolute_pressure_Pa": 11862.814633607428
+    }
+  ],
+  "comparator_plane_strain_resistance_envelope_J_m2": [
+    65.21078571428572,
+    92.56295454545455
+  ],
+  "formal_comparator_fracture_displacement_um": [
+    2.7730019346920574,
+    3.3037643336116695
+  ],
+  "experimental_uncertainty": "The comparator extrema are independent sensitivity bounds. Target material properties and vapor pressure are unknown.",
+  "source_sha256": {
+    "multiphysics/v20261115_02/runs/G01_C01_M1/L0_A03/model.inp": "53f73cfac19933c1bb65fe3e059f04656d6ce0298f2612dc51fec9b645e88763",
+    "multiphysics/v20261115_02/runs/G01_C01_M1/L0_A03/input.json": "697485c5ebda61a164a1232bfdd63573af372bedd4515650d7dbc7fe5df25d44",
+    "multiphysics/v20261115_02/runs/G01_C01_M1/L0_A03/metrics.json": "f50c721db580279977ad30b1a58875b5580d046e2e4e3c66528a857995ea8b22",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/G01_Mode_I_V06_files/dp0/SYS-6/ENGD/EngineeringData.xml": "7c7882b2894693d37e87d928b99461d2e55cecb20e444dad1de92659211cf959",
+    "imports/analytical-9e20085dd0f6/research/PAPER_BY_PAPER_EXTRACTION/F22_B_JMSC.0000016173.73733.dc.pdf.md": "00a419664404004fd19573e75cc70a980fe2ace89de535e0e91fa6fb7ceebdf4",
+    "config/matlab18_target_inputs.template.json": "27e8460a1c64291f9066f9c08234bc1b76751e38bb8c115eab47c9d966512142",
+    "materials/candidates.json": "d46983cfa4dfb58ef902c90b911fcf8b00b5148597c8c3e569925de5bff4f858",
+    "research/engineering/v20261106_01/PARAMETER_EVIDENCE_REGISTER.csv": "e45166a740190255413fd89919d00c624fd370b35ac4ee3c7e9be567afe9f48c",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/MODE_I_NUMERICAL_ADMISSION.json": "e0431c6a031684e3fa0f6fd85bfdec6af2040cb3adb78bffe09937a5930d9f47"
+  }
+}

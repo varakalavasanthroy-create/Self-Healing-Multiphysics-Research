@@ -1,0 +1,19 @@
+{
+  "Windows": {
+    "tests": 6,
+    "exit_code": 0
+  },
+  "POSIX": {
+    "status": "UNTESTED",
+    "wsl_exit_code": 1,
+    "reason": "WSL not installed; no POSIX runtime confirmed"
+  },
+  "integrity": {
+    "backups_verified": 255,
+    "live_originals_verified": 255
+  },
+  "clean_zip_extraction": {
+    "exit_code": 0,
+    "output": "{\"backups_verified\": 255, \"live_originals_verified\": 0}"
+  }
+}

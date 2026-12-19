@@ -1,0 +1,61 @@
+{
+  "fluid": {
+    "fluid": {
+      "name": "fluid",
+      "phase": {
+        "mixture": {
+          "general": {},
+          "reference_frame": {
+            "frame_motion": false,
+            "reference_frame_axis_origin": [
+              {
+                "option": "value",
+                "value": 0
+              },
+              {
+                "option": "value",
+                "value": 0
+              }
+            ]
+          },
+          "mesh_motion": {
+            "enable": false
+          },
+          "zonal_models": {},
+          "porous_zone": {
+            "porous": false
+          },
+          "sources": {
+            "enable": false
+          },
+          "fixed_values": {
+            "enable": false
+          },
+          "multiphase": {}
+        },
+        "phase-1": {
+          "general": {},
+          "reference_frame": {},
+          "mesh_motion": {},
+          "zonal_models": {},
+          "porous_zone": {},
+          "sources": {
+            "enable": false
+          },
+          "multiphase": {}
+        },
+        "phase-2": {
+          "general": {},
+          "reference_frame": {},
+          "mesh_motion": {},
+          "zonal_models": {},
+          "porous_zone": {},
+          "sources": {
+            "enable": false
+          },
+          "multiphase": {}
+        }
+      }
+    }
+  }
+}

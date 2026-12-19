@@ -1,0 +1,75 @@
+{
+  "matlab_version": "26.1.0.3346908 (R2026a) Update 5",
+  "checks": "PASS",
+  "trials": [
+    {
+      "trial": "A03_VOF_EACH_ITERATION_01",
+      "time0_s": 1.5E-8,
+      "time1_s": 1.65E-8,
+      "liquid_then_gas_inventory_change_kg_m": [
+        4.9996778328524055E-18,
+        -6.3140262874790909E-21
+      ],
+      "signed_outward_liquid_then_gas_flux_kg_m": [
+        [
+          -0,
+          0,
+          0
+        ],
+        [
+          -6.1084727784069685E-17,
+          6.10698627682978E-17,
+          0
+        ]
+      ],
+      "boundary_order": [
+        "gas_vent",
+        "crack_exit",
+        "solid_wall"
+      ],
+      "liquid_then_gas_closure_kg_m": [
+        4.9996778328524055E-18,
+        -2.1179042059358476E-20
+      ],
+      "independent_closure_mismatch_kg_m": [
+        2.2157130675395169E-28,
+        6.1629758220391547E-32
+      ]
+    },
+    {
+      "trial": "A03_VOF_IMPLICIT_COMPRESSIVE_02",
+      "time0_s": 1.5E-8,
+      "time1_s": 1.65E-8,
+      "liquid_then_gas_inventory_change_kg_m": [
+        1.4360419376973606E-17,
+        -1.8135581018844397E-20
+      ],
+      "signed_outward_liquid_then_gas_flux_kg_m": [
+        [
+          -0,
+          0,
+          0
+        ],
+        [
+          -6.1083732113141741E-17,
+          6.1069333157700376E-17,
+          0
+        ]
+      ],
+      "boundary_order": [
+        "gas_vent",
+        "crack_exit",
+        "solid_wall"
+      ],
+      "liquid_then_gas_closure_kg_m": [
+        1.4360419376973606E-17,
+        -3.25345364602097E-20
+      ],
+      "independent_closure_mismatch_kg_m": [
+        1.0861628588761806E-28,
+        1.72611471265706E-32
+      ]
+    }
+  ],
+  "scope": "MATLAB quadrature of native endpoint face samples and cell inventories for rejected A03 states."
+}

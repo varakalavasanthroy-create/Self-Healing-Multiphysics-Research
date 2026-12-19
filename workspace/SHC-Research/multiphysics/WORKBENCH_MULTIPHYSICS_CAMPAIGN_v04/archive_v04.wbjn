@@ -1,0 +1,8 @@
+import os
+
+here = r"C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04"
+archive = os.path.join(here, "G01_Mode_I_V04.wbpz")
+if os.path.exists(archive):
+    raise Exception("Refusing to overwrite the Workbench archive")
+Save(Overwrite=True)
+Archive(FilePath=archive, IncludeExternalImportedFiles=True, IncludeSkippedFiles=True, IncludeUserFiles=True)

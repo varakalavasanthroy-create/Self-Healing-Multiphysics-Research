@@ -1,0 +1,26 @@
+{
+  "case": "G01",
+  "application_import_status": "EXECUTED_IMPORT",
+  "actual_solid_bodies": 4,
+  "actual_auxiliary_surface_bodies": 17,
+  "expected_solid_volumes_mm3": [
+    0.00017957775891068234,
+    0.0028740503003785957,
+    0.013741326266801752,
+    0.013741326266801752
+  ],
+  "reported_Mechanical_solid_volumes_mm3": [
+    0.00017939754699382142,
+    0.0028711659608357666,
+    0.01374287183076276,
+    0.01374287250431412
+  ],
+  "relative_individual_volume_differences": [
+    0.0010035313835859982,
+    0.0010035800495381553,
+    0.00011247560322757977,
+    0.00011252461970157057
+  ],
+  "status": "IMPORT_EXECUTED_GEOMETRY_EQUIVALENCE_REQUIRES_REVIEW",
+  "warning": "Mechanical reported body volumes may reflect approximate tessellation. Do not claim exact per-body geometry equivalence at the 2e-6 OCC round-trip tolerance. Suppress auxiliary sheets and verify named selections and units before analysis. No solve performed."
+}

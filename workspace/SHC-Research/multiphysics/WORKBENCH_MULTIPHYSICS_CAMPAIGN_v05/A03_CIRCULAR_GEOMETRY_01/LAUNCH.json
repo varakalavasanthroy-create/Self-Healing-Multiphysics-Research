@@ -1,0 +1,22 @@
+{
+  "active_solver_guard": "logs/heavy-solver.lock",
+  "memory_at_launch_bytes": 16508477440,
+  "prior_terminal_checkpoint_qualification": {
+    "step": 10,
+    "time_s": 1.5e-08,
+    "last_iteration": 596,
+    "iteration_delta": 34,
+    "residuals": [
+      9.8533e-06,
+      9.1413e-09,
+      6.6683e-09
+    ],
+    "terminal_converged_marker": true,
+    "passed": true
+  },
+  "engine": "Fluent 2026 R1 bundled PyFluent, GUI, double precision, 2 processors",
+  "checkpoint_input_sha256": {
+    "FLUENT_PRESSURE_AMG_PROBE/accepted_step_10.cas.h5": "86de8624b97aeab884e5fd2df0e7e7c291bec6738544026ffe805f753f54f127",
+    "FLUENT_PRESSURE_AMG_PROBE/accepted_step_10.dat.h5": "7cd2707a04b1e844959cdceb96dd22846886555668ea84cf50f12c6a231591fd"
+  }
+}

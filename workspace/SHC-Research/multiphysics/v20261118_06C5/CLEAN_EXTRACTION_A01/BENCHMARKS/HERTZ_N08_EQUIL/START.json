@@ -1,0 +1,25 @@
+{
+  "utc": "2026-11-18T11:17:15.941145+00:00",
+  "command": [
+    "C:\\Program Files\\ANSYS Inc\\v261\\ansys\\bin\\winx64\\ANSYS261.exe",
+    "-b",
+    "-smp",
+    "-np",
+    "2",
+    "-m",
+    "1024",
+    "-j",
+    "case",
+    "-i",
+    "case.inp",
+    "-o",
+    "solver.out"
+  ],
+  "cwd": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C5\\BENCHMARKS\\HERTZ_N08_EQUIL",
+  "kind": "DIAGNOSTIC_FE",
+  "deck_sha256": "e94258961daa2491128f17abfb6184584bcc866c28f2658da9765884effedfdd",
+  "criteria_sha256": "7f6897bd009d322fa8e5ab10f16f26994c2ed88d93bb83887633b1f51a75d832",
+  "available_RAM_bytes": 19150757888,
+  "logical_CPUs": 28,
+  "processes": []
+}

@@ -1,0 +1,404 @@
+{
+  "interface_initialization_comparison": {
+    "v04_fluent_patch_fractional_cells": 102,
+    "statically_initialized_new_fractional_cells": 102,
+    "v04_discrete_area_relative_surplus": 0.0005786332937489647,
+    "v04_vs_new_area_l1_difference_m2": 2.114909676597963e-12,
+    "v04_vs_new_area_l1_difference_relative_to_circle": 0.0007479962871632168,
+    "v04_actual_liquid_area_m2": 2.8290694353251015e-09,
+    "geometric_liquid_area_m2": 2.8274333882308137e-09
+  },
+  "pressure_init_native_fields_identical": {
+    "alpha": true,
+    "phase2_SV_VOF_CURVATURE": true,
+    "net_mass_flux": true,
+    "liquid_net_flux": true
+  },
+  "uniform_vs_laplace_final_pressure_jump_difference_Pa": 3.1664995049141e-05,
+  "uniform_vs_laplace_max_native_pressure_difference_Pa": 0.0036220741778834054,
+  "pressure_region_sensitivity": {
+    "V04 native fractional patch": [
+      {
+        "liquid_max_radius_over_r": 0.4,
+        "gas_radius_interval_over_r": [
+          1.3,
+          1.6
+        ],
+        "liquid_point_count": 63,
+        "gas_point_count": 359,
+        "median_pressure_jump_Pa": 1172.2553741380939,
+        "relative_pressure_error": 0.09898941325446287,
+        "liquid_p05_p95_Pa": [
+          1168.3323120798495,
+          1176.3347006872082
+        ],
+        "gas_p05_p95_Pa": [
+          -0.01191912531157133,
+          0.047649964850682805
+        ]
+      },
+      {
+        "liquid_max_radius_over_r": 0.6,
+        "gas_radius_interval_over_r": [
+          1.4,
+          2.0
+        ],
+        "liquid_point_count": 146,
+        "gas_point_count": 847,
+        "median_pressure_jump_Pa": 1172.202252981381,
+        "relative_pressure_error": 0.09893961217004454,
+        "liquid_p05_p95_Pa": [
+          1165.39169798984,
+          1177.8595735758308
+        ],
+        "gas_p05_p95_Pa": [
+          -0.007931142897819491,
+          0.036108357124957434
+        ]
+      },
+      {
+        "liquid_max_radius_over_r": 0.8,
+        "gas_radius_interval_over_r": [
+          1.6,
+          2.4
+        ],
+        "liquid_point_count": 264,
+        "gas_point_count": 1593,
+        "median_pressure_jump_Pa": 1173.081241327871,
+        "relative_pressure_error": 0.0997636637448791,
+        "liquid_p05_p95_Pa": [
+          1156.992493495087,
+          1182.6877926935927
+        ],
+        "gas_p05_p95_Pa": [
+          -0.005634000583458284,
+          0.029100706795539007
+        ]
+      }
+    ],
+    "V05 exact geometry, uniform pressure": [
+      {
+        "liquid_max_radius_over_r": 0.4,
+        "gas_radius_interval_over_r": [
+          1.3,
+          1.6
+        ],
+        "liquid_point_count": 63,
+        "gas_point_count": 359,
+        "median_pressure_jump_Pa": 1172.8702940463008,
+        "relative_pressure_error": 0.09956590066840687,
+        "liquid_p05_p95_Pa": [
+          1168.9933217851149,
+          1177.1394547142672
+        ],
+        "gas_p05_p95_Pa": [
+          -0.011606127016146406,
+          0.04454884268605739
+        ]
+      },
+      {
+        "liquid_max_radius_over_r": 0.6,
+        "gas_radius_interval_over_r": [
+          1.4,
+          2.0
+        ],
+        "liquid_point_count": 146,
+        "gas_point_count": 847,
+        "median_pressure_jump_Pa": 1172.8538526687803,
+        "relative_pressure_error": 0.09955048687698143,
+        "liquid_p05_p95_Pa": [
+          1165.996439265047,
+          1178.7373743059957
+        ],
+        "gas_p05_p95_Pa": [
+          -0.00789670386246403,
+          0.03553808605665375
+        ]
+      },
+      {
+        "liquid_max_radius_over_r": 0.8,
+        "gas_radius_interval_over_r": [
+          1.6,
+          2.4
+        ],
+        "liquid_point_count": 264,
+        "gas_point_count": 1593,
+        "median_pressure_jump_Pa": 1173.5468183455337,
+        "relative_pressure_error": 0.1002001421989378,
+        "liquid_p05_p95_Pa": [
+          1158.7303088261924,
+          1183.327385512584
+        ],
+        "gas_p05_p95_Pa": [
+          -0.005915749040485374,
+          0.029634933320647445
+        ]
+      }
+    ],
+    "V05 exact geometry, Young\u2013Laplace pressure": [
+      {
+        "liquid_max_radius_over_r": 0.4,
+        "gas_radius_interval_over_r": [
+          1.3,
+          1.6
+        ],
+        "liquid_point_count": 63,
+        "gas_point_count": 359,
+        "median_pressure_jump_Pa": 1172.8702910898762,
+        "relative_pressure_error": 0.09956589789675885,
+        "liquid_p05_p95_Pa": [
+          1168.9934471521906,
+          1177.13944793623
+        ],
+        "gas_p05_p95_Pa": [
+          -0.011604763318949437,
+          0.044549523737579144
+        ]
+      },
+      {
+        "liquid_max_radius_over_r": 0.6,
+        "gas_radius_interval_over_r": [
+          1.4,
+          2.0
+        ],
+        "liquid_point_count": 146,
+        "gas_point_count": 847,
+        "median_pressure_jump_Pa": 1172.8538843337753,
+        "relative_pressure_error": 0.09955051656291425,
+        "liquid_p05_p95_Pa": [
+          1165.9967288804455,
+          1178.73735563826
+        ],
+        "gas_p05_p95_Pa": [
+          -0.007896618112134261,
+          0.03554087031065499
+        ]
+      },
+      {
+        "liquid_max_radius_over_r": 0.8,
+        "gas_radius_interval_over_r": [
+          1.6,
+          2.4
+        ],
+        "liquid_point_count": 264,
+        "gas_point_count": 1593,
+        "median_pressure_jump_Pa": 1173.5468752332717,
+        "relative_pressure_error": 0.1002001955311922,
+        "liquid_p05_p95_Pa": [
+          1158.730334274994,
+          1183.3274833804298
+        ],
+        "gas_p05_p95_Pa": [
+          -0.005915304025298178,
+          0.02963894121417646
+        ]
+      }
+    ],
+    "Locally refined mesh, A03_CIRCULAR_REFINED_01": [
+      {
+        "liquid_max_radius_over_r": 0.4,
+        "gas_radius_interval_over_r": [
+          1.3,
+          1.6
+        ],
+        "liquid_point_count": 63,
+        "gas_point_count": 359,
+        "median_pressure_jump_Pa": 1117.744473230467,
+        "relative_pressure_error": 0.04788544365356273,
+        "liquid_p05_p95_Pa": [
+          1117.0909385666212,
+          1118.4099338256297
+        ],
+        "gas_p05_p95_Pa": [
+          -0.005986966729389787,
+          0.016598483621702593
+        ]
+      },
+      {
+        "liquid_max_radius_over_r": 0.6,
+        "gas_radius_interval_over_r": [
+          1.4,
+          2.0
+        ],
+        "liquid_point_count": 146,
+        "gas_point_count": 847,
+        "median_pressure_jump_Pa": 1117.8009503612689,
+        "relative_pressure_error": 0.04793839096368946,
+        "liquid_p05_p95_Pa": [
+          1116.2477230724628,
+          1119.3352226834656
+        ],
+        "gas_p05_p95_Pa": [
+          -0.004274783330038146,
+          0.011563078852724857
+        ]
+      },
+      {
+        "liquid_max_radius_over_r": 0.8,
+        "gas_radius_interval_over_r": [
+          1.6,
+          2.4
+        ],
+        "liquid_point_count": 289,
+        "gas_point_count": 1593,
+        "median_pressure_jump_Pa": 1117.8201856191415,
+        "relative_pressure_error": 0.04795642401794509,
+        "liquid_p05_p95_Pa": [
+          1113.8952040359152,
+          1121.2936295043326
+        ],
+        "gas_p05_p95_Pa": [
+          -0.003557942114560965,
+          0.009027481838221458
+        ]
+      }
+    ],
+    "Coarse modified pressure interpolation, A03_CIRCULAR_GEOMETRY_MBFW_01": [
+      {
+        "liquid_max_radius_over_r": 0.4,
+        "gas_radius_interval_over_r": [
+          1.3,
+          1.6
+        ],
+        "liquid_point_count": 63,
+        "gas_point_count": 359,
+        "median_pressure_jump_Pa": 1172.8748522340784,
+        "relative_pressure_error": 0.09957017396944834,
+        "liquid_p05_p95_Pa": [
+          1169.005248641251,
+          1177.1422499504101
+        ],
+        "gas_p05_p95_Pa": [
+          -0.011668862445527036,
+          0.044678251400897324
+        ]
+      },
+      {
+        "liquid_max_radius_over_r": 0.6,
+        "gas_radius_interval_over_r": [
+          1.4,
+          2.0
+        ],
+        "liquid_point_count": 146,
+        "gas_point_count": 847,
+        "median_pressure_jump_Pa": 1172.8590759506408,
+        "relative_pressure_error": 0.09955538370372574,
+        "liquid_p05_p95_Pa": [
+          1166.0195146109743,
+          1178.7397672239692
+        ],
+        "gas_p05_p95_Pa": [
+          -0.00800650385150272,
+          0.03549269387216972
+        ]
+      },
+      {
+        "liquid_max_radius_over_r": 0.8,
+        "gas_radius_interval_over_r": [
+          1.6,
+          2.4
+        ],
+        "liquid_point_count": 264,
+        "gas_point_count": 1593,
+        "median_pressure_jump_Pa": 1173.5519590469235,
+        "relative_pressure_error": 0.10020496160649062,
+        "liquid_p05_p95_Pa": [
+          1158.7453138876317,
+          1183.3350564721252
+        ],
+        "gas_p05_p95_Pa": [
+          -0.00596643692541479,
+          0.029646843382696336
+        ]
+      }
+    ]
+  },
+  "results": [
+    {
+      "case": "V04 native fractional patch",
+      "cells": 14981,
+      "pressure_jump_Pa": 1172.202252981381,
+      "reference_pressure_jump_Pa": 1066.6666666666667,
+      "relative_pressure_error": 0.09893961217004454,
+      "pressure_criterion_pass": false,
+      "continuity_residual": 9.6239e-06,
+      "native_convergence": true,
+      "full_diagnostic_pass": false,
+      "peak_speed_m_s": 9.305821636169182e-05,
+      "mean_abs_curvature_m_inv": 33300.63778591743,
+      "median_abs_curvature_m_inv": 33531.349746126834,
+      "curvature_rms_relative_magnitude_error": 0.10842090307533161,
+      "mixed_samples_for_curvature": 95,
+      "liquid_area_m2": 2.8290694353251015e-09
+    },
+    {
+      "case": "V05 exact geometry, uniform pressure",
+      "cells": 14981,
+      "pressure_jump_Pa": 1172.8538526687803,
+      "reference_pressure_jump_Pa": 1066.6666666666667,
+      "relative_pressure_error": 0.09955048687698143,
+      "pressure_criterion_pass": false,
+      "continuity_residual": 7.9201e-06,
+      "native_convergence": true,
+      "full_diagnostic_pass": false,
+      "peak_speed_m_s": 8.945026450612908e-05,
+      "mean_abs_curvature_m_inv": 33316.53688103091,
+      "median_abs_curvature_m_inv": 33657.47596553564,
+      "curvature_rms_relative_magnitude_error": 0.1078765410253988,
+      "mixed_samples_for_curvature": 95,
+      "liquid_area_m2": 2.8274333882308137e-09
+    },
+    {
+      "case": "V05 exact geometry, Young\u2013Laplace pressure",
+      "cells": 14981,
+      "pressure_jump_Pa": 1172.8538843337753,
+      "reference_pressure_jump_Pa": 1066.6666666666667,
+      "relative_pressure_error": 0.09955051656291425,
+      "pressure_criterion_pass": false,
+      "continuity_residual": 7.4937e-06,
+      "native_convergence": true,
+      "full_diagnostic_pass": false,
+      "peak_speed_m_s": 8.894564936142598e-05,
+      "mean_abs_curvature_m_inv": 33316.53688103091,
+      "median_abs_curvature_m_inv": 33657.47596553564,
+      "curvature_rms_relative_magnitude_error": 0.1078765410253988,
+      "mixed_samples_for_curvature": 95,
+      "liquid_area_m2": 2.8274333882308137e-09
+    },
+    {
+      "case": "Locally refined mesh, A03_CIRCULAR_REFINED_01",
+      "cells": 15905,
+      "pressure_jump_Pa": 1117.8009503612689,
+      "reference_pressure_jump_Pa": 1066.6666666666667,
+      "relative_pressure_error": 0.04793839096368946,
+      "pressure_criterion_pass": true,
+      "continuity_residual": 9.1291e-06,
+      "native_convergence": true,
+      "full_diagnostic_pass": true,
+      "peak_speed_m_s": 0.00029640698846313565,
+      "mean_abs_curvature_m_inv": 33330.13638050518,
+      "median_abs_curvature_m_inv": 33403.43867633409,
+      "curvature_rms_relative_magnitude_error": 0.1412153270486935,
+      "mixed_samples_for_curvature": 183,
+      "liquid_area_m2": 2.827433388230814e-09
+    },
+    {
+      "case": "Coarse modified pressure interpolation, A03_CIRCULAR_GEOMETRY_MBFW_01",
+      "cells": 14981,
+      "pressure_jump_Pa": 1172.8590759506408,
+      "reference_pressure_jump_Pa": 1066.6666666666667,
+      "relative_pressure_error": 0.09955538370372574,
+      "pressure_criterion_pass": false,
+      "continuity_residual": 7.3372e-06,
+      "native_convergence": true,
+      "full_diagnostic_pass": false,
+      "peak_speed_m_s": 9.432983951504766e-05,
+      "mean_abs_curvature_m_inv": 33316.53688103091,
+      "median_abs_curvature_m_inv": 33657.47596553564,
+      "curvature_rms_relative_magnitude_error": 0.1078765410253988,
+      "mixed_samples_for_curvature": 95,
+      "liquid_area_m2": 2.8274333882308137e-09
+    }
+  ],
+  "scope": "2D static interface diagnostic at 1.5 ns; separate from A03 transport"
+}

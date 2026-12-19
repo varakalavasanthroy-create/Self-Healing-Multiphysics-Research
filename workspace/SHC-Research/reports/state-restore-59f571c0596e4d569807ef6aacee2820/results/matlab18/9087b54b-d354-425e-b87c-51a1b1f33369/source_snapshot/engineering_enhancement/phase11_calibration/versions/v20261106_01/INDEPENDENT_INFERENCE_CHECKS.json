@@ -1,0 +1,37 @@
+{
+  "status": "PASSED",
+  "count": 5,
+  "checks": [
+    {
+      "quantity": "exact nonuniform likelihood",
+      "actual": -0.7107477892634136,
+      "expected": -0.7107477892634163,
+      "passed": true
+    },
+    {
+      "quantity": "right nonuniform likelihood",
+      "actual": -5.273437499999973,
+      "expected": -5.273437499999998,
+      "passed": true
+    },
+    {
+      "quantity": "interval nonuniform likelihood",
+      "actual": -0.4894455236098361,
+      "expected": -0.4894455236098347,
+      "passed": true
+    },
+    {
+      "quantity": "MLE m",
+      "actual": 4.012323832358598,
+      "expected": 4.012323923119796,
+      "passed": true
+    },
+    {
+      "quantity": "MLE sigma0_Pa",
+      "actual": 119995502.40711266,
+      "expected": 119995501.79795016,
+      "passed": true
+    }
+  ],
+  "provenance": "SYNTHETIC_TEST_ONLY"
+}

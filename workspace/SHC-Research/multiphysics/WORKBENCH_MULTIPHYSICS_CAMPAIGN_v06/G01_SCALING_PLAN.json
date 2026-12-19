@@ -1,0 +1,28 @@
+{
+  "frozen_relative_G_quadratic_mismatch": 0.05,
+  "hypothesis": "Test approximate load-squared response below the approved 10 nm configuration, using new 2.5 and 5 nm native equilibria. No damage law or physical advance.",
+  "same_paired_L0_crack_shapes": true,
+  "load_end_displacement_m": 5e-09,
+  "reference_G_10nm_J_m2": 0.0008317693286543831,
+  "one_face_delta_area_m2": 9.143074707253315e-12,
+  "cases": [
+    {
+      "label": "less",
+      "job": "v06less",
+      "deck": "g01_v06_less.inp",
+      "sha256": "f3b58c5d442534f85dc1a8bae4bf1484c8abee94d12341a35ca013f82ba1a50e",
+      "source_sha256": "687ef7516cb5d3738d2e48645988fdb40734dc5e5e9f36f1ae5d2649213ee98b",
+      "source_area_m2": 1.8837373551471655e-08,
+      "changed_axial_D_entries": 6862
+    },
+    {
+      "label": "more",
+      "job": "v06more",
+      "deck": "g01_v06_more.inp",
+      "sha256": "c3e99a803bc7bc70ea67e9c7b37687104955e98b419bc1ef6b82665699df3e0a",
+      "source_sha256": "583210c22946ec2d00c95af8535aa9a44c9e8a81d818901b681e710b95b18763",
+      "source_area_m2": 1.8846516626178908e-08,
+      "changed_axial_D_entries": 6862
+    }
+  ]
+}

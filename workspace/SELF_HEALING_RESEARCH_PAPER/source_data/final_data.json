@@ -1,0 +1,258 @@
+{
+  "matlab_relative_error": 0.0047592939317681205,
+  "matched": [
+    {
+      "case": "CFD01_L0_A07",
+      "time_s": "9.000000000000009e-06",
+      "liquid_in_fixed_ROI_m3": "3.938090874667955e-16",
+      "filling_fraction_fixed_ROI": "0.0016743583650799128",
+      "liquid_weighted_pressure_Pa": "-269.2959862781454",
+      "max_speed_in_ROI_m_s": "0.36916492735075374",
+      "global_inventory_relative_drift": "1.8351986597053838e-13",
+      "source": "MICROCAPSULE_REAL_ANSYS_SIMULATION\\10_raw_field_exports\\CFD01_L0_A07\\field_000360.npz",
+      "independent_total_m3": 2.8740085751790747e-12,
+      "independent_relative_drift": 1.835377958755675e-13,
+      "source_sha256": "a9c808d5d897f97a3669a28dcf579ca95ff9dd2ef3501d5eca9f0fe6fc6d40c2"
+    },
+    {
+      "case": "CFD01_L1_A01",
+      "time_s": "9.000000000000151e-06",
+      "liquid_in_fixed_ROI_m3": "1.3864465898899221e-17",
+      "filling_fraction_fixed_ROI": "5.8947559093959256e-05",
+      "liquid_weighted_pressure_Pa": "-527.7932264616663",
+      "max_speed_in_ROI_m_s": "0.3076487965942404",
+      "global_inventory_relative_drift": "2.2719159886719353e-11",
+      "source": "MICROCAPSULE_REAL_ANSYS_SIMULATION\\10_raw_field_exports\\CFD01_L1_A01\\field_001800.npz",
+      "independent_total_m3": 2.8742187476561372e-12,
+      "independent_relative_drift": 2.2719221535506695e-11,
+      "source_sha256": "7555f81e5a979335888723d719fe39b603dcf27cad33b96969f39f3a79a96225"
+    },
+    {
+      "case": "CFD01_L1_A02",
+      "time_s": "9.000000000000063e-06",
+      "liquid_in_fixed_ROI_m3": "1.3889932022056765e-17",
+      "filling_fraction_fixed_ROI": "5.905583342711209e-05",
+      "liquid_weighted_pressure_Pa": "-530.2710376614767",
+      "max_speed_in_ROI_m_s": "0.3080347171641934",
+      "global_inventory_relative_drift": "3.5693670241698783e-13",
+      "source": "MICROCAPSULE_REAL_ANSYS_SIMULATION\\10_raw_field_exports\\CFD01_L1_A02\\field_001200.npz",
+      "independent_total_m3": 2.8742187475898113e-12,
+      "independent_relative_drift": 3.5693102025784444e-13,
+      "source_sha256": "a999c07f110151298d86f16616dd86de868a6cb48da6a671187da2d80795667b"
+    }
+  ],
+  "structural": [
+    {
+      "case": "crack_I_0",
+      "mode": "I",
+      "elements": 768,
+      "nodes": 1005,
+      "SIF_error_percent": 0.8476137852646557,
+      "J_error_percent": 1.8894767155293937,
+      "native_rst_exists": true,
+      "comparison_matches": true,
+      "native_source": "SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_I_0\\crack.rst",
+      "warnings": 490
+    },
+    {
+      "case": "crack_I_1",
+      "mode": "I",
+      "elements": 6144,
+      "nodes": 7065,
+      "SIF_error_percent": 0.22885578359423228,
+      "J_error_percent": 0.5223937200678773,
+      "native_rst_exists": true,
+      "comparison_matches": true,
+      "native_source": "SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_I_1\\crack.rst",
+      "warnings": 2122
+    },
+    {
+      "case": "crack_I_2",
+      "mode": "I",
+      "elements": 20736,
+      "nodes": 22789,
+      "SIF_error_percent": 0.11070245121825206,
+      "J_error_percent": 0.26235725306197655,
+      "native_rst_exists": true,
+      "comparison_matches": true,
+      "native_source": "SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_I_2\\crack.rst",
+      "warnings": 7114
+    },
+    {
+      "case": "crack_II_0",
+      "mode": "II",
+      "elements": 768,
+      "nodes": 1005,
+      "SIF_error_percent": 0.5102534421902455,
+      "J_error_percent": 1.5642411334496409,
+      "native_rst_exists": true,
+      "comparison_matches": true,
+      "native_source": "SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_II_0\\crack.rst",
+      "warnings": 490
+    },
+    {
+      "case": "crack_II_1",
+      "mode": "II",
+      "elements": 6144,
+      "nodes": 7065,
+      "SIF_error_percent": 0.0633329297032927,
+      "J_error_percent": 0.5198237110804697,
+      "native_rst_exists": true,
+      "comparison_matches": true,
+      "native_source": "SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_II_1\\crack.rst",
+      "warnings": 2122
+    },
+    {
+      "case": "crack_II_2",
+      "mode": "II",
+      "elements": 20736,
+      "nodes": 22789,
+      "SIF_error_percent": 0.1718067792030657,
+      "J_error_percent": 0.32225436525318196,
+      "native_rst_exists": true,
+      "comparison_matches": true,
+      "native_source": "SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_II_2\\crack.rst",
+      "warnings": 7114
+    },
+    {
+      "case": "crack_III_0",
+      "mode": "III",
+      "elements": 768,
+      "nodes": 1005,
+      "SIF_error_percent": 0.3922227497840038,
+      "J_error_percent": 0.9292807418665632,
+      "native_rst_exists": true,
+      "comparison_matches": true,
+      "native_source": "SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_III_0\\crack.rst",
+      "warnings": 490
+    },
+    {
+      "case": "crack_III_1",
+      "mode": "III",
+      "elements": 6144,
+      "nodes": 7065,
+      "SIF_error_percent": 0.03296185245905107,
+      "J_error_percent": 0.23649036444931623,
+      "native_rst_exists": true,
+      "comparison_matches": true,
+      "native_source": "SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_III_1\\crack.rst",
+      "warnings": 2122
+    },
+    {
+      "case": "crack_III_2",
+      "mode": "III",
+      "elements": 20736,
+      "nodes": 22789,
+      "SIF_error_percent": 0.06939351470329307,
+      "J_error_percent": 0.03696772704215209,
+      "native_rst_exists": true,
+      "comparison_matches": true,
+      "native_source": "SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_III_2\\crack.rst",
+      "warnings": 7114
+    },
+    {
+      "case": "crack_I_II_1",
+      "mode": "I_II",
+      "elements": 6144,
+      "nodes": 7065,
+      "SIF_error_percent": 0.22885578359423228,
+      "J_error_percent": 0.5211087155741813,
+      "native_rst_exists": true,
+      "comparison_matches": true,
+      "native_source": "SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_I_II_1\\crack.rst",
+      "warnings": 2122
+    },
+    {
+      "case": "crack_I_III_1",
+      "mode": "I_III",
+      "elements": 6144,
+      "nodes": 7065,
+      "SIF_error_percent": 0.22885578359423228,
+      "J_error_percent": 0.3491189590894975,
+      "native_rst_exists": true,
+      "comparison_matches": true,
+      "native_source": "SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_I_III_1\\crack.rst",
+      "warnings": 2122
+    },
+    {
+      "case": "crack_II_III_1",
+      "mode": "II_III",
+      "elements": 6144,
+      "nodes": 7065,
+      "SIF_error_percent": 0.0633329297032927,
+      "J_error_percent": 0.34810653130315145,
+      "native_rst_exists": true,
+      "comparison_matches": true,
+      "native_source": "SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_II_III_1\\crack.rst",
+      "warnings": 2122
+    },
+    {
+      "case": "crack_I_II_III_1",
+      "mode": "I_II_III",
+      "elements": 6144,
+      "nodes": 7065,
+      "SIF_error_percent": 0.22885578359423228,
+      "J_error_percent": 0.3973616063886771,
+      "native_rst_exists": true,
+      "comparison_matches": true,
+      "native_source": "SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_I_II_III_1\\crack.rst",
+      "warnings": 2122
+    }
+  ],
+  "materials": [
+    {
+      "parameter": "Matrix modulus",
+      "MATLAB": "3.40 GPa",
+      "CFD": "Fixed wall",
+      "quality": "Configured; no target experimental calibration"
+    },
+    {
+      "parameter": "Matrix Poisson ratio",
+      "MATLAB": "0.35",
+      "CFD": "Not applicable",
+      "quality": "Configured"
+    },
+    {
+      "parameter": "Shell modulus / Poisson ratio",
+      "MATLAB": "3.12 GPa / 0.37",
+      "CFD": "Fixed wall",
+      "quality": "Configured PMMA surrogate"
+    },
+    {
+      "parameter": "Core bulk modulus",
+      "MATLAB": "1.5 GPa",
+      "CFD": "Incompressible fixture",
+      "quality": "Configured"
+    },
+    {
+      "parameter": "Liquid density",
+      "MATLAB": "980 kg/m\u00b3",
+      "CFD": "970 kg/m\u00b3",
+      "quality": "Distinct conditional inputs"
+    },
+    {
+      "parameter": "Viscosity",
+      "MATLAB": "0.008 Pa s",
+      "CFD": "0.004 Pa s",
+      "quality": "Distinct assumed working points"
+    },
+    {
+      "parameter": "Surface tension",
+      "MATLAB": "0.032 N/m",
+      "CFD": "0.032 N/m",
+      "quality": "Assumed"
+    },
+    {
+      "parameter": "Contact angle",
+      "MATLAB": "25\u00b0",
+      "CFD": "60\u00b0",
+      "quality": "Uncalibrated; not interchangeable"
+    },
+    {
+      "parameter": "Shell rupture / interface fracture",
+      "MATLAB": "Not calibrated",
+      "CFD": "Opening prescribed",
+      "quality": "No target failure law"
+    }
+  ]
+}

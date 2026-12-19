@@ -1,0 +1,26 @@
+{
+  "exit_code": 0,
+  "plugin": {
+    "id": "shc-phone-research",
+    "status": "loaded",
+    "enabled": true,
+    "source": "C:\\Users\\Public\\SHC-Research-AI\\plugins\\shc-phone-research\\index.mjs",
+    "error": null
+  },
+  "typedHooks": [
+    {
+      "name": "before_dispatch"
+    },
+    {
+      "name": "message_received"
+    }
+  ],
+  "commands": [
+    "system",
+    "job"
+  ],
+  "services": [
+    "shc-phone-staged-media"
+  ],
+  "diagnostics": []
+}

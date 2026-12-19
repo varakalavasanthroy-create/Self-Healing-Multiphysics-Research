@@ -1,0 +1,82 @@
+{
+  "files": [
+    {
+      "path": "D:/SHC-Research-Backups/STAGE7_MODE_I_COMPLETION_v02/G01_COMPOSITE16/G01_Composite16_Equilibrium.wbpj",
+      "bytes": 60054,
+      "sha256": "d60d0b064bb6467cd7bb49e57641579f65e51e6be49eba9a038a79d96b5cfd34"
+    },
+    {
+      "path": "D:/SHC-Research-Backups/STAGE7_MODE_I_COMPLETION_v02/G01_COMPOSITE16/G01_Composite16_Equilibrium.wbpz",
+      "bytes": 581961144,
+      "sha256": "42239f4134d46ef8bb1a9316dfadb6f7d6f0d45dda5c7dc2a0da7999088ada78"
+    },
+    {
+      "path": "D:/SHC-Research-Backups/STAGE7_MODE_I_COMPLETION_v02/G01_COMPOSITE16/G01_Composite16_Equilibrium_files/dp0/SYS-1/MECH/file.rst",
+      "bytes": 714014720,
+      "sha256": "c4f18c6818bf27993ca38a79f1039447832fcc5f38d5cbce9de528186c61ef17"
+    },
+    {
+      "path": "D:/SHC-Research-Backups/STAGE7_MODE_I_COMPLETION_v02/G01_COMPOSITE16/G01_Composite16_Equilibrium_files/dp0/SYS-1/MECH/solve.out",
+      "bytes": 165351611,
+      "sha256": "e999ec22617a23643d1b23908a8a6295c66cf313f7ac9bc21db9e1158f82bb3d"
+    },
+    {
+      "path": "D:/SHC-Research-Backups/STAGE7_MODE_I_COMPLETION_v02/G01_COMPOSITE16/G01_Composite16_Equilibrium_files/dp0/SYS-1/MECH/ds.dat",
+      "bytes": 85348995,
+      "sha256": "c642c745397bad1b9e25215016f5d99fdb5bf1140d4701a99549f1b1e4de3ce6"
+    },
+    {
+      "path": "D:/SHC-Research-Backups/STAGE7_MODE_I_COMPLETION_v02/G01_COMPOSITE64/G01_Composite64_Equilibrium.wbpj",
+      "bytes": 60054,
+      "sha256": "eff75e362982ad2f81abbcb264e00e0e3fe83c61e9b84e8bade4520eb9bd67bb"
+    },
+    {
+      "path": "D:/SHC-Research-Backups/STAGE7_MODE_I_COMPLETION_v02/G01_COMPOSITE64/G01_Composite64_Equilibrium.wbpz",
+      "bytes": 760141563,
+      "sha256": "63e42ed60013b95ae7e227989f7e374e506752736d0bc17ec6e8c13445733373"
+    },
+    {
+      "path": "D:/SHC-Research-Backups/STAGE7_MODE_I_COMPLETION_v02/G01_COMPOSITE64/G01_Composite64_Equilibrium_files/dp0/SYS-1/MECH/file.rst",
+      "bytes": 885850112,
+      "sha256": "67a34ff98a1d0da3dfb3636d9127444cd62023eb6d07c15ddf6a05ff828ca76a"
+    },
+    {
+      "path": "D:/SHC-Research-Backups/STAGE7_MODE_I_COMPLETION_v02/G01_COMPOSITE64/G01_Composite64_Equilibrium_files/dp0/SYS-1/MECH/solve.out",
+      "bytes": 746889031,
+      "sha256": "5c941031f815cbb888d8ea0ccf46888f323812194692f19f09d5827807d38d95"
+    },
+    {
+      "path": "D:/SHC-Research-Backups/STAGE7_MODE_I_COMPLETION_v02/G01_COMPOSITE64/G01_Composite64_Equilibrium_files/dp0/SYS-1/MECH/ds.dat",
+      "bytes": 234139412,
+      "sha256": "3e25dbe2df7c1c635ca8296c2e849d0ea0e5e080f0821689082b1a0e8253340a"
+    }
+  ],
+  "native_monitors": [
+    {
+      "children": 16,
+      "native_completed_saved_states": 5,
+      "cumulative_equilibrium_iterations": 16,
+      "native_monitor_elapsed_s": 3816.1,
+      "native_monitor_memory_GB": 3.1552,
+      "source": {
+        "path": "D:/SHC-Research-Backups/STAGE7_MODE_I_COMPLETION_v02/G01_COMPOSITE16/G01_Composite16_Equilibrium_files/dp0/SYS-1/MECH/file.mntr",
+        "bytes": 1375,
+        "sha256": "0c7fd2402ab9b91dc42cb15d455b8cbd3e7fb5e223ff6f8ab9c5fa8a7f5e69e0"
+      }
+    },
+    {
+      "children": 64,
+      "native_completed_saved_states": 5,
+      "cumulative_equilibrium_iterations": 16,
+      "native_monitor_elapsed_s": 4336.1,
+      "native_monitor_memory_GB": 3.5287,
+      "source": {
+        "path": "D:/SHC-Research-Backups/STAGE7_MODE_I_COMPLETION_v02/G01_COMPOSITE64/G01_Composite64_Equilibrium_files/dp0/SYS-1/MECH/file.mntr",
+        "bytes": 1375,
+        "sha256": "dd779638b2114d15bc0d53fdb7722972ff3aca84b2b1b718c76d2a6d61146329"
+      }
+    }
+  ],
+  "large_files_in_portable_package": false,
+  "historical_native_files_overwritten": false
+}

@@ -1,0 +1,18 @@
+{
+  "before_mesh_solves": true,
+  "levels": [
+    1,
+    2,
+    3
+  ],
+  "radius_m": 0.001,
+  "depth_m": 0.002,
+  "radial_change": "Quadratic radius spacing -> uniform radii; boundary coordinates updated with same affine strain, preserving physical geometry and loading.",
+  "force_unit_N": 1000000.0,
+  "FTOLN_absolute_m": 5e-10,
+  "FKN": 1,
+  "acceptance_limit_m": 1.5625e-09,
+  "limit_rule": "min(original absolute limit,1e-4*actual smallest radial cell); no coarser-mesh relaxation",
+  "mesh_pressure_change_max": 0.05,
+  "enforcement_followup": "Only if mesh study and conditioning acceptable: one FKN0.5 trial at finest mesh; compare physical response with unchanged FTOLN"
+}

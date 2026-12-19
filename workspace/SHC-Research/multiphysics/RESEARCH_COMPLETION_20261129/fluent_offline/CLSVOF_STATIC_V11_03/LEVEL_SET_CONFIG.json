@@ -1,0 +1,331 @@
+{
+  "before": {
+    "model": "vof",
+    "hybrid_models": {
+      "coupled_level_set": {
+        "level_set": false
+      }
+    },
+    "number_of_phases": {
+      "number_of_eulerian_phases": 2
+    },
+    "vof_sub_models": {
+      "open_channel_flow": false,
+      "open_channel_flow_wave_bc": false
+    },
+    "vof_parameters": {
+      "vof_formulation": "explicit",
+      "vof_cutoff": 1e-06,
+      "vof_courant_number": 0.25,
+      "interface_modeling_options": {
+        "interface_type": "sharp",
+        "anti_diffusion": false
+      }
+    },
+    "advanced_formulation": {
+      "implicit_body_force": true,
+      "explicit_expert_options": {
+        "sub_time_step_method": "hybrid",
+        "solve_vof_every_iter": false,
+        "vof_filtering": {
+          "enable_vof_filtering": false
+        }
+      }
+    },
+    "phases": {
+      "phase-1": {
+        "name": "phase-1",
+        "material": "air"
+      },
+      "phase-2": {
+        "name": "phase-2",
+        "material": "parameterized-healing-liquid"
+      }
+    },
+    "phase_interaction": {
+      "forces": {
+        "surface_tension_model": true,
+        "surface_tension_model_type": "Continuum Surface Force",
+        "wall_adhesion": true,
+        "jump_adhesion": false,
+        "surface_tension": [
+          {
+            "ppt_methods": "constant",
+            "ppt_constant": 0.032
+          }
+        ]
+      },
+      "mass_transfer_list": []
+    }
+  },
+  "after": {
+    "model": "vof",
+    "hybrid_models": {
+      "coupled_level_set": {
+        "level_set": true,
+        "weighting": "none"
+      }
+    },
+    "number_of_phases": {
+      "number_of_eulerian_phases": 2
+    },
+    "vof_sub_models": {
+      "open_channel_flow": false,
+      "open_channel_flow_wave_bc": false
+    },
+    "vof_parameters": {
+      "vof_formulation": "explicit",
+      "vof_cutoff": 1e-06,
+      "vof_courant_number": 0.25,
+      "interface_modeling_options": {
+        "interface_type": "sharp",
+        "anti_diffusion": false
+      }
+    },
+    "advanced_formulation": {
+      "implicit_body_force": true,
+      "explicit_expert_options": {
+        "sub_time_step_method": "hybrid",
+        "solve_vof_every_iter": false,
+        "vof_filtering": {
+          "enable_vof_filtering": false
+        }
+      }
+    },
+    "phases": {
+      "phase-1": {
+        "name": "phase-1",
+        "material": "air"
+      },
+      "phase-2": {
+        "name": "phase-2",
+        "material": "parameterized-healing-liquid"
+      }
+    },
+    "phase_interaction": {
+      "forces": {
+        "surface_tension_model": true,
+        "surface_tension_model_type": "Continuum Surface Force",
+        "wall_adhesion": true,
+        "jump_adhesion": false,
+        "surface_tension": [
+          {
+            "ppt_methods": "constant",
+            "ppt_constant": 0.032
+          }
+        ]
+      },
+      "mass_transfer_list": []
+    }
+  },
+  "controls": {
+    "surface_tension_method": "Continuum Surface Force",
+    "surface_tension_on": true,
+    "wall_adhesion": true,
+    "surface_tension_coefficient_method": "constant",
+    "surface_tension_coefficient": 0.032,
+    "contact_angle": 1.047197551196598,
+    "contact_angle_method": "value",
+    "fluid_materials": {
+      "phase-1": {
+        "name": "air",
+        "density": {
+          "option": "value",
+          "value": 1.225
+        },
+        "viscosity": {
+          "option": "value",
+          "value": 1.7894e-05
+        }
+      },
+      "phase-2": {
+        "name": "parameterized-healing-liquid",
+        "density": {
+          "option": "value",
+          "value": 970.0
+        },
+        "viscosity": {
+          "option": "value",
+          "value": 0.004
+        }
+      }
+    },
+    "multiphase_model": "vof",
+    "dt_s": 1.5e-09,
+    "spatial_discretization": {
+      "gradient_scheme": "least-square-cell-based",
+      "discretization_scheme": {
+        "mom": "second-order-upwind",
+        "mp": "geo-reconstruct",
+        "pressure": "presto!"
+      }
+    },
+    "transient_formulation": "unsteady-1st-order",
+    "p_v_coupling": {
+      "flow_scheme": "PISO",
+      "skewness_correction_itr_count": 1,
+      "neighbor_correction_itr_count": 1,
+      "skewness_neighbor_coupling": true
+    },
+    "implicit_body_force": true,
+    "pressure_amg": {
+      "cycle_type": "v-cycle",
+      "termination_criteria": 0.001,
+      "stabilization": "none"
+    },
+    "under_relaxation": {
+      "body-force": 1.0,
+      "density": 1,
+      "mom": 0.98,
+      "pressure": 0.98
+    },
+    "thresholds": {
+      "continuity": 1e-05,
+      "x-velocity": 1e-05,
+      "y-velocity": 1e-05
+    }
+  },
+  "boundary": {
+    "pressure_outlet": {
+      "crack_exit": {
+        "name": "crack_exit",
+        "phase": {
+          "mixture": {
+            "momentum": {
+              "pressure_spec": "Gauge Pressure",
+              "gauge_pressure": {
+                "option": "value",
+                "value": 0
+              },
+              "pressure_profile_multiplier": 1.0,
+              "backflow_dir_spec_method": "From Neighboring Cell",
+              "backflow_pressure_spec": "Total Pressure"
+            },
+            "multiphase": {}
+          },
+          "phase-1": {
+            "momentum": {},
+            "multiphase": {}
+          },
+          "phase-2": {
+            "momentum": {},
+            "multiphase": {
+              "volume_frac_spec_method": "Backflow Volume Fraction",
+              "backflow_volume_fraction": {
+                "option": "value",
+                "value": 0
+              }
+            }
+          }
+        }
+      },
+      "gas_vent": {
+        "name": "gas_vent",
+        "phase": {
+          "mixture": {
+            "momentum": {
+              "pressure_spec": "Gauge Pressure",
+              "gauge_pressure": {
+                "option": "value",
+                "value": 0
+              },
+              "pressure_profile_multiplier": 1.0,
+              "backflow_dir_spec_method": "From Neighboring Cell",
+              "backflow_pressure_spec": "Total Pressure"
+            },
+            "multiphase": {}
+          },
+          "phase-1": {
+            "momentum": {},
+            "multiphase": {}
+          },
+          "phase-2": {
+            "momentum": {},
+            "multiphase": {
+              "volume_frac_spec_method": "Backflow Volume Fraction",
+              "backflow_volume_fraction": {
+                "option": "value",
+                "value": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "wall": {
+      "solid_wall": {
+        "name": "solid_wall",
+        "phase": {
+          "mixture": {
+            "momentum": {
+              "wall_motion": "Stationary Wall",
+              "shear_condition": "No Slip"
+            },
+            "multiphase": {
+              "contact_angles": {
+                "phase-2-phase-1": {
+                  "option": "value",
+                  "value": 1.047197551196598
+                }
+              }
+            }
+          },
+          "phase-1": {
+            "momentum": {},
+            "multiphase": {}
+          },
+          "phase-2": {
+            "momentum": {},
+            "multiphase": {}
+          }
+        }
+      }
+    },
+    "non_reflecting_bc": {
+      "general_nrbc": {
+        "sigma": 0.15,
+        "sigma2": 5.0
+      },
+      "turbo_specific_nrbc": {
+        "enable": false
+      }
+    },
+    "perforated_wall": {
+      "setup_method": "None",
+      "model_setup": {
+        "ninjections": 1,
+        "urf": 1,
+        "injection": [
+          {
+            "injection_thread": false,
+            "coupled": true,
+            "extraction_thread": false,
+            "uniform": "Uniform",
+            "static": "Dynamic",
+            "formulation": "Incompressible",
+            "dynamic_setup": {
+              "method": ""
+            }
+          }
+        ]
+      }
+    },
+    "settings": {
+      "mass_flow": true,
+      "pressure_outlet": {
+        "blending_factor": 0.0,
+        "bin_count": 65,
+        "average_pressure": false
+      },
+      "target_mass_flow_rate_settings": {
+        "under_relaxation_factor": 0.05,
+        "verbosity": false
+      },
+      "advanced": {
+        "delay_model_change_update": false,
+        "batch_thread_update": false
+      }
+    }
+  },
+  "documented_new_equation_settings": {}
+}

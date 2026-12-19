@@ -1,0 +1,135 @@
+{
+  "source_cdb": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/FULL_NEWTON_RETRY/G01_L0_native_solids.cdb",
+  "solid_nodes": 155241,
+  "original_epoxy_and_pmma_solid_elements": [
+    94125,
+    11466
+  ],
+  "crack_tip_x_m": -9.6e-05,
+  "initial_duplicate_face_count_each_side": [
+    836,
+    836
+  ],
+  "initial_crack_area_m2_each_side": [
+    1.8841945088824666e-08,
+    1.884194508882467e-08
+  ],
+  "initial_intact_shared_front_nodes": 211,
+  "initial_front_z_span_m": [
+    -0.00015628191236034,
+    0.00015628191236034
+  ],
+  "matrix_conforming_ahead_facets_total": 1552,
+  "matrix_unpaired_facets_ahead": 0,
+  "planar_facet_groups": {
+    "(1, (1,))": 1672,
+    "(2, (1, 1))": 1552,
+    "(2, (2, 2))": 145
+  },
+  "bounded_strips": [
+    {
+      "requested_maximum_advance_um": 2.0,
+      "facet_count": 2,
+      "geometric_advance_max_um": 1.947073170679002,
+      "y0_polygon_area_m2": 5.7750438878173246e-12,
+      "represented_native_front_nodes": 6,
+      "connected_components_edge_adjacency": [
+        1,
+        1
+      ],
+      "unique_node_count": 12,
+      "support_or_core_node_count": 0,
+      "minimum_nodal_clearance_from_ideal_PMMA_outer_radius_m": 2.132474991450971e-05,
+      "facet_edge_min_median_max_um": [
+        2.353195876906086,
+        2.497752890402672,
+        2.976798330672999
+      ]
+    },
+    {
+      "requested_maximum_advance_um": 3.0,
+      "facet_count": 199,
+      "geometric_advance_max_um": 2.9770147968189984,
+      "y0_polygon_area_m2": 7.411225610087942e-10,
+      "represented_native_front_nodes": 207,
+      "connected_components_edge_adjacency": [
+        94,
+        52,
+        19,
+        17,
+        17
+      ],
+      "unique_node_count": 612,
+      "support_or_core_node_count": 0,
+      "minimum_nodal_clearance_from_ideal_PMMA_outer_radius_m": 3.2113583426538833e-06,
+      "facet_edge_min_median_max_um": [
+        2.353195876906086,
+        2.9767983306730055,
+        3.5046067076274574
+      ]
+    },
+    {
+      "requested_maximum_advance_um": 4.0,
+      "facet_count": 211,
+      "geometric_advance_max_um": 3.2221115633620006,
+      "y0_polygon_area_m2": 7.947638092376112e-10,
+      "represented_native_front_nodes": 211,
+      "connected_components_edge_adjacency": [
+        211
+      ],
+      "unique_node_count": 636,
+      "support_or_core_node_count": 0,
+      "minimum_nodal_clearance_from_ideal_PMMA_outer_radius_m": 3.2113583426538833e-06,
+      "facet_edge_min_median_max_um": [
+        2.353195876906086,
+        2.9767983306730055,
+        3.777377593072453
+      ]
+    },
+    {
+      "requested_maximum_advance_um": 5.0,
+      "facet_count": 226,
+      "geometric_advance_max_um": 4.980201993890997,
+      "y0_polygon_area_m2": 8.467285229052878e-10,
+      "represented_native_front_nodes": 211,
+      "connected_components_edge_adjacency": [
+        226
+      ],
+      "unique_node_count": 667,
+      "support_or_core_node_count": 0,
+      "minimum_nodal_clearance_from_ideal_PMMA_outer_radius_m": 3.2113583426538833e-06,
+      "facet_edge_min_median_max_um": [
+        2.353195876906086,
+        2.9767983306730055,
+        4.130327275280613
+      ]
+    }
+  ],
+  "scope": "Preinserted prospective path. Matrix is initially intact through the assumed cohesive law, within the 0-50 nm conditional screening range. The remaining ligament, shell and interface are preserved.",
+  "active_attempt": "OFFLINE_TOPOLOGY_VERIFIED_NATIVE_WORKBENCH_NOT_EXECUTED",
+  "cohesive_elements": 211,
+  "positive_y_epoxy_solids_remapped": 1138,
+  "duplicated_upper_epoxy_plane_nodes": 636,
+  "prospective_strip_rim_nodes_with_equal_displacement": 213,
+  "original_tip_nodes_allowed_to_open_only_through_cohesive_law": 211,
+  "shell_remapped": 0,
+  "cavity_surface_remapped": 0,
+  "support_nodes_remapped": 0,
+  "conservative_x_clearance_to_pmma_solid_m": 2.7779664986689974e-06,
+  "solid_attribute_retention": "EMODIF negative starting locations alter nodes only.",
+  "inter204_orientation": "Positive global y from bottom to top. Node order follows documented K=L=S and O=P=W triangular degeneration.",
+  "native_C1_to_C5": [
+    39000000.0,
+    4.0036764705882355e-06,
+    -39000000.0,
+    4.0036764705882355e-06,
+    2.5e-05
+  ],
+  "reference": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/ans_elem/Hlp_E_INTER204.html",
+  "file_sha256": {
+    "G01_L0_native_solids.cdb": "1abb739755752b0f12d95e535e64b4504723fc6502fe6d48fd5306eb3325ae58",
+    "MATLAB_V11_FRACTURE_SCREEN.json": "82104ce12cabfc5738b14f67278cbe40c965238169b63c858f0b69f3e6ae41e6",
+    "G01_COHESIVE_INTERFACE.inp": "82078d9ae23dc246063fdf62fd5bbcb387651d79d3934156af827ba99479f1e4",
+    "G01_COHESIVE_FACETS.csv": "a18fb962181e93c3806d5061d20c46f1b493c28f4e269f1cf2a32fdf5e986479"
+  }
+}

@@ -1,0 +1,3 @@
+Increment v20261118_06C4_02; 2026-11-18T07:26:28.178214+00:00. Native source/manifests: SOURCE_MANIFEST.json, NATIVE_MATRIX_EXPORTS/*/SOURCE_PINS.json. This increment exports saved matrices; it does not re-solve models. Experimental validation NONE.
+
+No new patch solve. Actual inherited force-controlled two-cube models,decks,raw fields and verification are in ../baseline/Stage6C4/NATIVE_CONTACT_ATTEMPTS/. Current native matrix exports and equation maps are in ../NATIVE_MATRIX_EXPORTS/. N4/N8/N12 exported systems come from those actual source FULL files,whose absolute local paths and hashes are indexed. Reference p1MPa,F1N,E3.4GPa,nu.35 remain benchmark properties,not calibrated shell data.

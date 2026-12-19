@@ -1,0 +1,49 @@
+{
+  "artifacts": [
+    {
+      "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-f6eb87cffbff4b50adc50184e6eccd0e\\01-matlab-implementation.json",
+      "sha256": "769d732ff2dbccb08f37efe5234a08e7603dd9f5902880f4d90428c4e3e11c8f"
+    },
+    {
+      "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-f6eb87cffbff4b50adc50184e6eccd0e\\attempt-01.json",
+      "sha256": "d5c708923d13d7e1b3d634c56ef9b11869dac6ef362c2aaa39549eb4896c528a"
+    }
+  ],
+  "attempts": [
+    {
+      "agent": "matlab-implementation",
+      "attempt": 1,
+      "ended_at": "2026-10-12T19:12:56.549696+00:00",
+      "error": {
+        "class": "ContractError",
+        "message": "Evidence record requires nonempty passage_id"
+      },
+      "inputs": {
+        "evidence": {
+          "path": "11_agent_system\\examples\\matlab_source_evidence.json",
+          "sha256": "0f03f3b18a5f6b4dfb85bade4ea051645967ed5b5980d0de50b497d6401be955"
+        },
+        "spec": {
+          "path": "11_agent_system\\examples\\matlab_spec_source.json",
+          "sha256": "26397c89650f4c6be7ca26cf931ff080aabaa38c7386807b1a8ac98e0a173a33"
+        }
+      },
+      "output": {
+        "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-f6eb87cffbff4b50adc50184e6eccd0e\\01-matlab-implementation.json",
+        "sha256": "769d732ff2dbccb08f37efe5234a08e7603dd9f5902880f4d90428c4e3e11c8f"
+      },
+      "run_id": "run-f6eb87cffbff4b50adc50184e6eccd0e",
+      "started_at": "2026-10-12T19:12:56.541344+00:00",
+      "status": "FAILED"
+    }
+  ],
+  "bundle_dir": null,
+  "ended_at": "2026-10-12T19:12:56.567081+00:00",
+  "implementation_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-f6eb87cffbff4b50adc50184e6eccd0e\\01-matlab-implementation.json",
+  "provider_mode": "offline",
+  "reason": "MATLAB bundle staged for code and benchmark review",
+  "run_id": "run-f6eb87cffbff4b50adc50184e6eccd0e",
+  "scientific_validation": "NOT_EXECUTED",
+  "started_at": "2026-10-12T19:12:56.536353+00:00",
+  "status": "FAILED"
+}

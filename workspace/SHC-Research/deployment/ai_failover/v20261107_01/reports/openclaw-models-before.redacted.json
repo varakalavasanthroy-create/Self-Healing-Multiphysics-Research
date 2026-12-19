@@ -1,0 +1,169 @@
+{
+  "mode": "merge",
+  "providers": {
+    "ollama": {
+      "baseUrl": "http://127.0.0.1:11434",
+      "apiKey": "[REDACTED]",
+      "api": "ollama",
+      "models": [
+        {
+          "id": "gemma4",
+          "name": "gemma4",
+          "api": "ollama",
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 128000,
+          "contextTokens": "[REDACTED]",
+          "maxTokens": "[REDACTED]",
+          "compat": {
+            "supportsUsageInStreaming": true,
+            "supportsTools": true,
+            "supportsJsonSchemaResponseFormat": true
+          }
+        },
+        {
+          "id": "minimax-m2.7:cloud",
+          "name": "minimax-m2.7:cloud",
+          "api": "ollama",
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 196608,
+          "maxTokens": "[REDACTED]",
+          "compat": {
+            "supportsUsageInStreaming": true,
+            "supportsTools": true,
+            "supportsJsonSchemaResponseFormat": false
+          }
+        },
+        {
+          "id": "minimax-m3:cloud",
+          "name": "minimax-m3:cloud",
+          "api": "ollama",
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 524288,
+          "maxTokens": "[REDACTED]",
+          "compat": {
+            "supportsUsageInStreaming": true,
+            "supportsTools": true,
+            "supportsJsonSchemaResponseFormat": false
+          }
+        },
+        {
+          "id": "kimi-k3:cloud",
+          "name": "kimi-k3:cloud",
+          "api": "ollama",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 1048576,
+          "maxTokens": "[REDACTED]",
+          "compat": {
+            "supportsUsageInStreaming": true,
+            "supportsTools": true,
+            "supportsJsonSchemaResponseFormat": false
+          }
+        },
+        {
+          "id": "glm-5.1:cloud",
+          "name": "glm-5.1:cloud",
+          "api": "ollama",
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 202752,
+          "maxTokens": "[REDACTED]",
+          "compat": {
+            "supportsUsageInStreaming": true,
+            "supportsTools": true,
+            "supportsJsonSchemaResponseFormat": false
+          }
+        },
+        {
+          "id": "glm-5.2:cloud",
+          "name": "glm-5.2:cloud",
+          "api": "ollama",
+          "reasoning": true,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 1000000,
+          "maxTokens": "[REDACTED]",
+          "compat": {
+            "supportsUsageInStreaming": true,
+            "supportsTools": true,
+            "supportsJsonSchemaResponseFormat": false
+          }
+        },
+        {
+          "id": "gemma4:e4b",
+          "name": "gemma4:e4b",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 131072,
+          "contextTokens": "[REDACTED]",
+          "maxTokens": "[REDACTED]",
+          "compat": {
+            "supportsUsageInStreaming": true,
+            "supportsTools": true,
+            "supportsJsonSchemaResponseFormat": true
+          },
+          "api": "ollama"
+        }
+      ]
+    }
+  }
+}

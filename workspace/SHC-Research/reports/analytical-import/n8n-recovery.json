@@ -1,0 +1,17 @@
+{
+  "status": "LOCAL_RESTART_VERIFIED",
+  "version": "2.46.6",
+  "listener": "127.0.0.1:5678",
+  "healthz": {"status": "ok"},
+  "verified_restarted_process_id": 36100,
+  "active_data_directory": "n8n/desktop-data/.n8n",
+  "previous_data_preserved": "n8n/data/.n8n",
+  "previous_failure": "Deployment signing key cannot be decrypted by either saved local instance key",
+  "previous_configured_users": 0,
+  "previous_workflows": 0,
+  "previous_credentials": 0,
+  "old_encryption_material_recovered": false,
+  "owner_setup_required": true,
+  "workflow_notifications_configured": false,
+  "windows_reboot_tested": false
+}

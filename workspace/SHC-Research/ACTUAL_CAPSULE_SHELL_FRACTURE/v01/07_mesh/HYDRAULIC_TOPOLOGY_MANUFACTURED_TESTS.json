@@ -1,0 +1,40 @@
+{
+  "scope": "MANUFACTURED_CONNECTIVITY_TESTS_ON_ACTUAL_MESH",
+  "checks": [
+    "point-only meeting rejected",
+    "co-noded bonded baseline rejected",
+    "shell-only and matrix-only opening rejected",
+    "complete opening connects two domains",
+    "tied cavity seam rejected",
+    "tied original-crack entrance rejected"
+  ],
+  "meshes": [
+    {
+      "mesh": "coarse",
+      "candidate_faces": 1347,
+      "cavity_anchor_faces": 67,
+      "original_crack_anchor_faces": 30,
+      "manufactured_all_faces_open_shortest_path_count": 25,
+      "native_faces_qualified_open": 0,
+      "hydraulic_admission": "NOT_EVALUATED"
+    },
+    {
+      "mesh": "medium",
+      "candidate_faces": 3861,
+      "cavity_anchor_faces": 134,
+      "original_crack_anchor_faces": 30,
+      "manufactured_all_faces_open_shortest_path_count": 35,
+      "native_faces_qualified_open": 0,
+      "hydraulic_admission": "NOT_EVALUATED"
+    },
+    {
+      "mesh": "fine",
+      "candidate_faces": 7944,
+      "cavity_anchor_faces": 201,
+      "original_crack_anchor_faces": 30,
+      "manufactured_all_faces_open_shortest_path_count": 45,
+      "native_faces_qualified_open": 0,
+      "hydraulic_admission": "NOT_EVALUATED"
+    }
+  ]
+}

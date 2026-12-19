@@ -1,0 +1,28 @@
+import os
+import traceback
+
+here = r"C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11"
+folder = os.path.join(here, "INTER204_VERIFICATION_02")
+project = os.path.join(folder, "INTER204_Mode_I_Verification.wbpj")
+log_path = os.path.join(folder, "WORKBENCH_NATIVE_EXECUTION.log")
+assert os.path.exists(project) and not os.path.exists(log_path)
+with open(log_path, "w") as out:
+    try:
+        if not GetAllSystems():
+            Open(FilePath=project)
+        system = next(s for s in GetAllSystems() if s.DisplayText == "Mode I INTER204 law verification")
+        model = system.GetContainer(ComponentName="Model")
+        model.Edit(Interactive=True)
+        command = "v11=r'" + folder + "';execfile(r'" + here + "/solve_inter204_mechanical.py')"
+        model.SendCommand(Language="Python", Command=command)
+        Save(Overwrite=True)
+        out.write("Native Mechanical action returned and workbench project was saved.\n")
+        out.flush()
+        if "Mechanical completion state: Solved" in open(os.path.join(folder, "MECHANICAL_NATIVE_SOLVE.log")).read():
+            archive = os.path.join(folder, "INTER204_Mode_I_Verification.wbpz")
+            assert not os.path.exists(archive)
+            Archive(FilePath=archive, IncludeExternalImportedFiles=True, IncludeSkippedFiles=True, IncludeUserFiles=True)
+            out.write("Editable native project archived.\n")
+    except Exception:
+        out.write(traceback.format_exc())
+        raise

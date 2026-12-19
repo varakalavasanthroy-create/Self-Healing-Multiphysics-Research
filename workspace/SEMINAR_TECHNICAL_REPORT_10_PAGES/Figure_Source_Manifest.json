@@ -1,0 +1,168 @@
+{
+  "atlas": "MATLAB_IMAGE_ATLAS/ti.pdf",
+  "atlas_sha256": "81948fe2900198caa3a8457de121fea09279f1f4be70eda9a02a9375bb9e96bb",
+  "colour_policy": "The archived plots retain their original colours, labels and quantitative scales.",
+  "transformations": "A pixel crop isolates the original crack–capsule section from the adjoining aperture plot.",
+  "figures": [
+    {
+      "figure": 1,
+      "panel": "",
+      "atlas_page": null,
+      "source": "Original workflow diagram based on accepted MATLAB driver and engineering report",
+      "source_sha256": null,
+      "layout_file": "Report_Generation_Scripts/figures_for_layout/Fig1_workflow.png",
+      "layout_sha256": "4c2f37ee2b133fffc23328b3281d70c00c37e0c521dbca56cbe6b97cda223d01",
+      "kind": "Explanatory diagram",
+      "drawing_script": "Report_Generation_Scripts/prepare_report_figures.py"
+    },
+    {
+      "figure": 2,
+      "panel": "a",
+      "atlas_page": 2,
+      "kind": "Archived project geometry panel",
+      "source": "SHC-Research/imports/analytical-9e20085dd0f6/06_computational_workflow/visualizations/2d_figures/01_geometry.png",
+      "archived_copy": "Original_MATLAB_Figures/01_geometry.png",
+      "source_sha256": "a503d84a9ce883aa9f6d66b55660af46d9c85df9c73fd1595636fe154cbc2f9d",
+      "source_pixels": [
+        2136,
+        1057
+      ],
+      "layout_file": "Report_Generation_Scripts/figures_for_layout/Fig2a_01_geometry.png",
+      "layout_sha256": "bfcf7dc9a2f3e3e64912d7fd75caf738d15553c2978121ebd8da648b1736aa1a",
+      "layout_crop_pixels": [
+        0,
+        209,
+        1080,
+        850
+      ]
+    },
+    {
+      "figure": 2,
+      "panel": "b",
+      "atlas_page": 3,
+      "kind": "Archived MATLAB Williams result",
+      "source": "SHC-Research/imports/analytical-9e20085dd0f6/06_computational_workflow/visualizations/2d_figures/02_crack_field.png",
+      "archived_copy": "Original_MATLAB_Figures/02_crack_field.png",
+      "source_sha256": "1292552f8b088b0d933888846a38b19ee215c952600912f2651841e0916c04f4",
+      "source_pixels": [
+        1878,
+        1003
+      ],
+      "layout_file": "Original_MATLAB_Figures/02_crack_field.png",
+      "layout_sha256": "1292552f8b088b0d933888846a38b19ee215c952600912f2651841e0916c04f4",
+      "layout_crop_pixels": null
+    },
+    {
+      "figure": 3,
+      "panel": "",
+      "atlas_page": 7,
+      "kind": "Archived MATLAB shell stresses",
+      "source": "SHC-Research/imports/analytical-9e20085dd0f6/06_computational_workflow/visualizations/2d_figures/06_three_region_stress.png",
+      "archived_copy": "Original_MATLAB_Figures/06_three_region_stress.png",
+      "source_sha256": "4f7711ef5662f7ce44f104979295b5e59bab31408142d3f72f75aba311c038f3",
+      "source_pixels": [
+        1862,
+        1001
+      ],
+      "layout_file": "Original_MATLAB_Figures/06_three_region_stress.png",
+      "layout_sha256": "4f7711ef5662f7ce44f104979295b5e59bab31408142d3f72f75aba311c038f3",
+      "layout_crop_pixels": null
+    },
+    {
+      "figure": 4,
+      "panel": "",
+      "atlas_page": 9,
+      "kind": "Archived MATLAB point rupture law",
+      "source": "SHC-Research/imports/analytical-9e20085dd0f6/06_computational_workflow/visualizations/2d_figures/08_shell_failure_probability.png",
+      "archived_copy": "Original_MATLAB_Figures/08_shell_failure_probability.png",
+      "source_sha256": "15ae2926fcadf7522cef7b41e67439f6cd6496615b39f2336cb2174c56774d90",
+      "source_pixels": [
+        1897,
+        1007
+      ],
+      "layout_file": "Original_MATLAB_Figures/08_shell_failure_probability.png",
+      "layout_sha256": "15ae2926fcadf7522cef7b41e67439f6cd6496615b39f2336cb2174c56774d90",
+      "layout_crop_pixels": null
+    },
+    {
+      "figure": 5,
+      "panel": "a",
+      "atlas_page": 133,
+      "kind": "Report rendering of archived MATLAB population CSV",
+      "source": "MATLAB_ONLY_REPORT/figures/population_convergence.png",
+      "archived_copy": "Original_MATLAB_Figures/population_convergence.png",
+      "source_sha256": "0423bd462b91921d76a661651031fddfa7acd4a0afd6259e2709b91797e9377a",
+      "source_pixels": [
+        2370,
+        795
+      ],
+      "layout_file": "Original_MATLAB_Figures/population_convergence.png",
+      "layout_sha256": "0423bd462b91921d76a661651031fddfa7acd4a0afd6259e2709b91797e9377a",
+      "layout_crop_pixels": null
+    },
+    {
+      "figure": 5,
+      "panel": "b",
+      "atlas_page": 135,
+      "kind": "Report rendering of archived MATLAB sensitivity CSVs",
+      "source": "MATLAB_ONLY_REPORT/figures/rupture_sensitivity.png",
+      "archived_copy": "Original_MATLAB_Figures/rupture_sensitivity.png",
+      "source_sha256": "280deee3a7063950c9bbf765499f5920b31bf719101bf5b8f87009003e2b7af1",
+      "source_pixels": [
+        2430,
+        930
+      ],
+      "layout_file": "Original_MATLAB_Figures/rupture_sensitivity.png",
+      "layout_sha256": "280deee3a7063950c9bbf765499f5920b31bf719101bf5b8f87009003e2b7af1",
+      "layout_crop_pixels": null
+    },
+    {
+      "figure": 6,
+      "panel": "",
+      "atlas_page": 129,
+      "kind": "Report rendering of archived and desktop MATLAB designs",
+      "source": "MATLAB_ONLY_REPORT/figures/design_screen.png",
+      "archived_copy": "Original_MATLAB_Figures/design_screen.png",
+      "source_sha256": "6d2b63cc5ab1b64bfb47bcac2e2f04d401c849b60d3c743504ba794272905872",
+      "source_pixels": [
+        2430,
+        840
+      ],
+      "layout_file": "Original_MATLAB_Figures/design_screen.png",
+      "layout_sha256": "6d2b63cc5ab1b64bfb47bcac2e2f04d401c849b60d3c743504ba794272905872",
+      "layout_crop_pixels": null
+    },
+    {
+      "figure": 7,
+      "panel": "",
+      "atlas_page": 139,
+      "kind": "Report rendering of desktop MATLAB synthetic fit and residuals",
+      "source": "MATLAB_ONLY_REPORT/figures/synthetic_rates.png",
+      "archived_copy": "Original_MATLAB_Figures/synthetic_rates.png",
+      "source_sha256": "4731de87da1169519e2153cfcfab6c5cada709356f55b7524b637106ef81b385",
+      "source_pixels": [
+        2430,
+        840
+      ],
+      "layout_file": "Original_MATLAB_Figures/synthetic_rates.png",
+      "layout_sha256": "4731de87da1169519e2153cfcfab6c5cada709356f55b7524b637106ef81b385",
+      "layout_crop_pixels": null
+    },
+    {
+      "figure": 8,
+      "panel": "",
+      "atlas_page": 137,
+      "kind": "Report rendering of desktop MATLAB saved shell arrays",
+      "source": "MATLAB_ONLY_REPORT/figures/shell_loading_angles.png",
+      "archived_copy": "Original_MATLAB_Figures/shell_loading_angles.png",
+      "source_sha256": "fc75557502888f68f177babf33fec8d66f0fa9fb9e4aa32f78355a5618172e71",
+      "source_pixels": [
+        2430,
+        795
+      ],
+      "layout_file": "Original_MATLAB_Figures/shell_loading_angles.png",
+      "layout_sha256": "fc75557502888f68f177babf33fec8d66f0fa9fb9e4aa32f78355a5618172e71",
+      "layout_crop_pixels": null
+    }
+  ]
+}

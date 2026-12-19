@@ -1,0 +1,10 @@
+# Reproducibility and recovery
+Root scripts run with the existing SHC-Research/.venv/Scripts/python.exe, not an unverified local-LLM shell loop. Sources/data remain at their original absolute paths. Use the recorded config, adapter SHA and Prefect job ID. Do not regenerate into existing output directories or submit a second campaign while CAMPAIGN_STATE is waiting/running.
+
+Native readback: remaining_native_flux_20261116.py loads31saved L0 DATs and retrieves public native phase-specific SV_FLUX; zero iterations. Do not run it alongside active native jobs. Source hash checks and native transcript support every state.
+
+Main study: run_three_grid_study_v2_20261116.py waits for all MATLAB/ANSYS applications to exit voluntarily, then launches three cases sequentially with the strict existing Prefect/OS lock and zero retries. It uses the existing20GiB minimum free-disk policy before each case. The earlier waiting-only30GiB preflight was cancelled before any native case launch; that correction and cancelled state are archived. It performs fresh starts on frozen physical geometry, common numerical settings and captured initial conditions. It never force-closes MATLAB or kills an active solver. On failure it stops dependent claims and preserves files. A completed process without a completed native status/end time/conservation check is not accepted.
+
+On a crash, inspect source/native JSON, Prefect state, actual processes and checkpoints. Do not auto-resubmit. A case directory already present blocks replay; any reviewed recovery must use a new ID and explicit checkpoint/source hashes. Scientific acceptance and material calibration cannot be overridden by a restart.
+
+Verification: verify_remaining_diagnostics_20261116.py checks real-data invariants only. report_remaining_stages_20261116.py and finalize_remaining_workstream_20261116.py regenerate derived diagnostics/reports; their source scripts are rooted at SHC-Research (archived copies are references, not relocated stand-alone entry points). No new Windows startup, public service, package installation or credential setting is involved.

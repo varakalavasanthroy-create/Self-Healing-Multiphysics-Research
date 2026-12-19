@@ -1,0 +1,801 @@
+[
+  {
+    "Path": "01_literature/full_corpus/FULL_CORPUS_KEYWORD_SCAN.csv",
+    "rows": 39,
+    "columns": 7,
+    "header": [
+      "Doc_ID",
+      "Folder",
+      "Filename",
+      "Extraction_Tier",
+      "Chars",
+      "Title_Guess",
+      "Keyword_Hits"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "01_literature/full_corpus/FULL_CORPUS_MATLAB_TRACEABILITY.csv",
+    "rows": 9,
+    "columns": 8,
+    "header": [
+      "Equation_or_Parameter",
+      "Doc_ID",
+      "MATLAB_File",
+      "MATLAB_Function",
+      "Current_Implementation",
+      "Literature_Match",
+      "Status",
+      "Notes"
+    ],
+    "malformed": [
+      {
+        "line": 6,
+        "fields": 9
+      },
+      {
+        "line": 8,
+        "fields": 10
+      },
+      {
+        "line": 9,
+        "fields": 10
+      },
+      {
+        "line": 10,
+        "fields": 9
+      }
+    ]
+  },
+  {
+    "Path": "01_literature/full_corpus/MASTER_PDF_INVENTORY.csv",
+    "rows": 39,
+    "columns": 6,
+    "header": [
+      "Doc_ID",
+      "Folder",
+      "Filename",
+      "Absolute_Path",
+      "Size_Bytes",
+      "SHA256"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "01_literature/full_corpus/RESEARCH_PAPER_REGISTER.csv",
+    "rows": 39,
+    "columns": 7,
+    "header": [
+      "Doc_ID",
+      "Folder",
+      "Filename",
+      "Extraction_Tier",
+      "Chars",
+      "Title_Guess",
+      "Keyword_Hits"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "01_literature/pilot/archived_conflicting_run/PILOT_FILE_HASHES.csv",
+    "rows": 4,
+    "columns": 6,
+    "header": [
+      "Pilot_ID",
+      "Filename",
+      "Absolute_Path",
+      "Size_Bytes",
+      "Modified_Time",
+      "SHA256"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "01_literature/pilot/archived_conflicting_run/PILOT_LITERATURE_CONFLICTS.csv",
+    "rows": 1,
+    "columns": 6,
+    "header": [
+      "Parameter",
+      "Value_A",
+      "Source_A",
+      "Value_B",
+      "Source_B",
+      "Resolution"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "01_literature/pilot/archived_conflicting_run/PILOT_MATLAB_LITERATURE_TRACEABILITY.csv",
+    "rows": 3,
+    "columns": 5,
+    "header": [
+      "MATLAB_Parameter",
+      "Literature_Source",
+      "Extracted_Value",
+      "Difference",
+      "Status"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "01_literature/pilot/archived_conflicting_run/PILOT_SCIENTIFIC_EVIDENCE.csv",
+    "rows": 3,
+    "columns": 6,
+    "header": [
+      "Parameter",
+      "Value",
+      "Unit",
+      "Paper",
+      "Context",
+      "Notes"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "01_literature/pilot/PILOT_FILE_HASHES.csv",
+    "rows": 5,
+    "columns": 6,
+    "header": [
+      "Paper_ID",
+      "Filename",
+      "Absolute_Path",
+      "Size_Bytes",
+      "Modified_Time",
+      "SHA256"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "01_literature/pilot/PILOT_LITERATURE_CONFLICTS.csv",
+    "rows": 2,
+    "columns": 11,
+    "header": [
+      "Topic",
+      "Paper_A",
+      "Value_A",
+      "Paper_B",
+      "Value_B",
+      "Possible_reason",
+      "Temperature_difference",
+      "Material_difference",
+      "Geometry_difference",
+      "Method_difference",
+      "Recommended_handling"
+    ],
+    "malformed": [
+      {
+        "line": 2,
+        "fields": 13
+      }
+    ]
+  },
+  {
+    "Path": "01_literature/pilot/PILOT_MATLAB_LITERATURE_TRACEABILITY.csv",
+    "rows": 7,
+    "columns": 12,
+    "header": [
+      "Equation_or_Parameter",
+      "Paper_ID",
+      "Source_Page",
+      "MATLAB_File",
+      "MATLAB_Function",
+      "Line_Range",
+      "Current_Implementation",
+      "Literature_Supported",
+      "Unit_Consistency",
+      "Assumption_Match",
+      "Status",
+      "Notes"
+    ],
+    "malformed": [
+      {
+        "line": 7,
+        "fields": 13
+      },
+      {
+        "line": 8,
+        "fields": 11
+      }
+    ]
+  },
+  {
+    "Path": "02_scientific_audit/STAGE2_CODE_EQUATION_AUDIT.csv",
+    "rows": 8,
+    "columns": 8,
+    "header": [
+      "Equation_Or_Module",
+      "MATLAB_File",
+      "Physics",
+      "Literature_Support",
+      "Dimensional_Consistency",
+      "Assumptions_Documented",
+      "Status",
+      "Notes"
+    ],
+    "malformed": [
+      {
+        "line": 2,
+        "fields": 12
+      },
+      {
+        "line": 5,
+        "fields": 10
+      },
+      {
+        "line": 6,
+        "fields": 9
+      },
+      {
+        "line": 7,
+        "fields": 10
+      },
+      {
+        "line": 9,
+        "fields": 10
+      }
+    ]
+  },
+  {
+    "Path": "02_scientific_audit/STAGE2_HISTORICAL_ISSUE_AUDIT.csv",
+    "rows": 10,
+    "columns": 6,
+    "header": [
+      "Issue_ID",
+      "Historical_Claim",
+      "File_Checked",
+      "Finding",
+      "Status",
+      "Evidence"
+    ],
+    "malformed": [
+      {
+        "line": 4,
+        "fields": 7
+      },
+      {
+        "line": 9,
+        "fields": 8
+      },
+      {
+        "line": 11,
+        "fields": 7
+      }
+    ]
+  },
+  {
+    "Path": "02_scientific_audit/STAGE2_LITERATURE_DATABASE_CROSSCHECK.csv",
+    "rows": 10,
+    "columns": 6,
+    "header": [
+      "MATLAB_Evidence_ID",
+      "MATLAB_Citation",
+      "What_It_Supplies_Per_MATLAB",
+      "Stage1_Doc_ID",
+      "Cross_Check_Result",
+      "Confidence"
+    ],
+    "malformed": [
+      {
+        "line": 7,
+        "fields": 7
+      },
+      {
+        "line": 9,
+        "fields": 7
+      },
+      {
+        "line": 11,
+        "fields": 7
+      }
+    ]
+  },
+  {
+    "Path": "05_integration/literature_freeze_manifest.csv",
+    "rows": 33,
+    "columns": 4,
+    "header": [
+      "Filename",
+      "Size_Bytes",
+      "SHA256",
+      "Duplicate_Of"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "06_computational_workflow/PHASE_EXECUTION_MATRIX.csv",
+    "rows": 12,
+    "columns": 8,
+    "header": [
+      "phase",
+      "entryFunction",
+      "dependsOn",
+      "executedThisSession",
+      "status",
+      "symbol",
+      "elapsedNote",
+      "keyOutput"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "06_computational_workflow/visualizations/2d_figures/FIGURE_MANIFEST.csv",
+    "rows": 32,
+    "columns": 4,
+    "header": [
+      "name",
+      "generated",
+      "reason",
+      "file"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "06_computational_workflow/visualizations/3d_figures/3D_03_realization_table.csv",
+    "rows": 193,
+    "columns": 5,
+    "header": [
+      "capsuleIndex",
+      "x_m",
+      "y_m",
+      "z_m",
+      "state"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "06_computational_workflow/visualizations/animations/ANIMATION_MANIFEST.csv",
+    "rows": 12,
+    "columns": 4,
+    "header": [
+      "name",
+      "generated",
+      "file",
+      "reason"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "07_multiphysics_validation/STAGE7_ansys_exportedParameters.csv",
+    "rows": 10,
+    "columns": 3,
+    "header": [
+      "parameterName",
+      "parameterValue",
+      "parameterUnit"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "07_multiphysics_validation/STAGE7_ansys_meshPlan.csv",
+    "rows": 4,
+    "columns": 2,
+    "header": [
+      "meshLevel",
+      "elementSizeFactor"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "07_multiphysics_validation/STAGE7_pde_comparison.csv",
+    "rows": 5,
+    "columns": 5,
+    "header": [
+      "quantity",
+      "analyticalValue",
+      "pdeValue",
+      "absoluteDifference",
+      "relativeDifference"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "07_multiphysics_validation/STAGE7_pde_convergence.csv",
+    "rows": 4,
+    "columns": 11,
+    "header": [
+      "meshScale",
+      "shellElementSize",
+      "elements",
+      "degreesOfFreedom",
+      "peakShellStress",
+      "peakAngleDeg",
+      "peakRadiusOverOuter",
+      "interfaceC0",
+      "interfaceC2",
+      "solveSeconds",
+      "relativeChange"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "08_uncertainty_sensitivity_reliability/p10_morris.csv",
+    "rows": 9,
+    "columns": 4,
+    "header": [
+      "parameter",
+      "mu",
+      "muStar",
+      "sigma"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "08_uncertainty_sensitivity_reliability/p10_morrisTransport.csv",
+    "rows": 9,
+    "columns": 4,
+    "header": [
+      "parameter",
+      "mu",
+      "muStar",
+      "sigma"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "08_uncertainty_sensitivity_reliability/p10_propagation.csv",
+    "rows": 3,
+    "columns": 6,
+    "header": [
+      "response",
+      "mean",
+      "sd",
+      "p05",
+      "p50",
+      "p95"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "08_uncertainty_sensitivity_reliability/p10_sobol.csv",
+    "rows": 5,
+    "columns": 3,
+    "header": [
+      "parameter",
+      "firstOrder",
+      "totalOrder"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "08_uncertainty_sensitivity_reliability/p7_chain_summary.csv",
+    "rows": 6,
+    "columns": 2,
+    "header": [
+      "quantity",
+      "value"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "08_uncertainty_sensitivity_reliability/p7_correlationSensitivity.csv",
+    "rows": 4,
+    "columns": 6,
+    "header": [
+      "requested",
+      "recovered",
+      "meanDiameter",
+      "p95Diameter",
+      "p95Thickness",
+      "meanThicknessRatio"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "08_uncertainty_sensitivity_reliability/p7_distributionShapeSensitivity.csv",
+    "rows": 3,
+    "columns": 6,
+    "header": [
+      "family",
+      "mean",
+      "p95",
+      "p99",
+      "p999",
+      "negativeFraction"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "08_uncertainty_sensitivity_reliability/p7_monteCarloConvergence.csv",
+    "rows": 4,
+    "columns": 6,
+    "header": [
+      "sampleCount",
+      "meanDiameter",
+      "ci95HalfWidth",
+      "p95Diameter",
+      "sampleCorrelation",
+      "relativeChange"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "08_uncertainty_sensitivity_reliability/p7_population_ci.csv",
+    "rows": 1,
+    "columns": 5,
+    "header": [
+      "diameterMean_um",
+      "diameterCv",
+      "sampleCorrelation",
+      "meanCi95HalfWidth_m",
+      "admissible"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "09_optimization_engineering_design/gridSearch.csv",
+    "rows": 1620,
+    "columns": 4,
+    "header": [
+      "diameter",
+      "thickness",
+      "numberDensity",
+      "objective"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "09_optimization_engineering_design/map_apertureTransport.csv",
+    "rows": 45,
+    "columns": 3,
+    "header": [
+      "apertureScale",
+      "fillOverD",
+      "transportTime"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "09_optimization_engineering_design/map_densityCoverage.csv",
+    "rows": 45,
+    "columns": 3,
+    "header": [
+      "numberDensity",
+      "coverage",
+      "volumeFraction"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "09_optimization_engineering_design/map_diameterSpacing.csv",
+    "rows": 45,
+    "columns": 2,
+    "header": [
+      "diameter",
+      "spacing"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "09_optimization_engineering_design/map_loadRupture.csv",
+    "rows": 45,
+    "columns": 5,
+    "header": [
+      "loadRatio",
+      "shellStress",
+      "ruptureNominal",
+      "ruptureLower",
+      "ruptureUpper"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "09_optimization_engineering_design/map_reservoirFill.csv",
+    "rows": 45,
+    "columns": 2,
+    "header": [
+      "reservoirVolume",
+      "fillOverD"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "09_optimization_engineering_design/map_thicknessRupture.csv",
+    "rows": 45,
+    "columns": 3,
+    "header": [
+      "thickness",
+      "shellStress",
+      "ruptureProbability"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "09_optimization_engineering_design/paretoDesigns.csv",
+    "rows": 21,
+    "columns": 3,
+    "header": [
+      "diameter",
+      "thickness",
+      "numberDensity"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "09_optimization_engineering_design/paretoObjectives.csv",
+    "rows": 21,
+    "columns": 2,
+    "header": [
+      "negativeCoverage",
+      "volumeFraction"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "09_optimization_engineering_design/refined.csv",
+    "rows": 1,
+    "columns": 5,
+    "header": [
+      "diameter",
+      "thickness",
+      "numberDensity",
+      "objectiveValue",
+      "exitFlag"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "09_optimization_engineering_design/refinedMetrics.csv",
+    "rows": 14,
+    "columns": 2,
+    "header": [
+      "metric",
+      "value"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "10_final_verification_validation_handover/environmentAudit_products.csv",
+    "rows": 17,
+    "columns": 7,
+    "header": [
+      "productName",
+      "licenceFeature",
+      "installed",
+      "licensed",
+      "usable",
+      "installedVersion",
+      "licenceNote"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "10_final_verification_validation_handover/environmentAudit_summary.csv",
+    "rows": 11,
+    "columns": 2,
+    "header": [
+      "field",
+      "value"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "10_final_verification_validation_handover/finalGate_questions.csv",
+    "rows": 8,
+    "columns": 2,
+    "header": [
+      "question",
+      "answer"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "10_final_verification_validation_handover/finalGate_table.csv",
+    "rows": 8,
+    "columns": 4,
+    "header": [
+      "gateId",
+      "gateName",
+      "status",
+      "evidence"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "10_final_verification_validation_handover/frozen_benchmark_crosscheck.csv",
+    "rows": 4,
+    "columns": 4,
+    "header": [
+      "quantity",
+      "frozenBenchmark_MPa",
+      "freshRecompute_MPa",
+      "relError"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "10_final_verification_validation_handover/gateSummary.csv",
+    "rows": 10,
+    "columns": 3,
+    "header": [
+      "gate",
+      "status",
+      "worstRelativeError"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "10_final_verification_validation_handover/reproducibility_comparison.csv",
+    "rows": 29,
+    "columns": 6,
+    "header": [
+      "name",
+      "baselinePassed",
+      "freshPassed",
+      "baselineDetail",
+      "freshDetail",
+      "identicalDetail"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "10_final_verification_validation_handover/stage10_fresh_test_results.csv",
+    "rows": 29,
+    "columns": 4,
+    "header": [
+      "name",
+      "passed",
+      "detail",
+      "elapsed"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "10_final_verification_validation_handover/validationHierarchy.csv",
+    "rows": 6,
+    "columns": 4,
+    "header": [
+      "level",
+      "status",
+      "evidence",
+      "note"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "research/EQUATION_EVIDENCE_REGISTER.csv",
+    "rows": 0,
+    "columns": 14,
+    "header": [
+      "Equation_ID",
+      "Paper_ID",
+      "Page",
+      "Section",
+      "Equation_Number",
+      "Original_Extraction",
+      "Normalized_Equation",
+      "Variables",
+      "Units",
+      "Assumptions",
+      "Applicability",
+      "Evidence_Strength",
+      "Extraction_Tool",
+      "Confidence"
+    ],
+    "malformed": []
+  },
+  {
+    "Path": "research/PARAMETER_EVIDENCE_REGISTER.csv",
+    "rows": 0,
+    "columns": 17,
+    "header": [
+      "Parameter_ID",
+      "Paper_ID",
+      "Symbol",
+      "Name",
+      "Value",
+      "Unit",
+      "Range",
+      "Temperature",
+      "Material",
+      "Geometry",
+      "Method",
+      "Experimental_or_Assumed",
+      "Page",
+      "Table/Figure",
+      "Uncertainty",
+      "Applicability",
+      "Confidence"
+    ],
+    "malformed": []
+  }
+]

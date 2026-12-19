@@ -1,0 +1,16 @@
+{
+  "results": [
+    {
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "The config file changed while this command was writing (config changed since last load), so nothing was changed. Re-run the same command to pick up the new file and try again.\n"
+    },
+    {
+      "exit_code": 0,
+      "stdout": "Removed models.providers.shc-simulator-70d02964. Change will apply without restarting the gateway.\n",
+      "stderr": ""
+    }
+  ],
+  "fixture_agent_retained_for_raw_history": true,
+  "retired_model": "strict local model; no tools or channel bindings"
+}

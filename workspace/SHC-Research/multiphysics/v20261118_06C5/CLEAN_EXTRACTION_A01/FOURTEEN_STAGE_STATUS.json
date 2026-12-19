@@ -1,0 +1,118 @@
+[
+  {
+    "stage": 1,
+    "status": "HISTORICAL_SCOPED_IMPLEMENTATION",
+    "reason": "240 identities and analytical fixtures retained; no new MATLAB execution",
+    "evidence": "CORRECTED_240_CASE_REGISTRY.csv; STAGE6C4_CONTACT_ADMISSION.json; historical toolchain roadmap",
+    "new_physical_validation": false,
+    "current_increment": "v20261118_06C5"
+  },
+  {
+    "stage": 2,
+    "status": "CONDITIONAL_EXECUTIONS_ONLY",
+    "reason": "Four historical capsule structural IDs, no physical fracture admission",
+    "evidence": "CORRECTED_240_CASE_REGISTRY.csv; STAGE6C4_CONTACT_ADMISSION.json; historical toolchain roadmap",
+    "new_physical_validation": false,
+    "current_increment": "v20261118_06C5"
+  },
+  {
+    "stage": 3,
+    "status": "INTEGRITY_REVERIFIED",
+    "reason": "Historical/source/native hashes, portable replay; field validity remains separately assessed",
+    "evidence": "CORRECTED_240_CASE_REGISTRY.csv; STAGE6C4_CONTACT_ADMISSION.json; historical toolchain roadmap",
+    "new_physical_validation": false,
+    "current_increment": "v20261118_06C5"
+  },
+  {
+    "stage": 4,
+    "status": "HISTORICAL_SCOPED_BENCHMARKS",
+    "reason": "Native CINT domain limitations retained",
+    "evidence": "CORRECTED_240_CASE_REGISTRY.csv; STAGE6C4_CONTACT_ADMISSION.json; historical toolchain roadmap",
+    "new_physical_validation": false,
+    "current_increment": "v20261118_06C5"
+  },
+  {
+    "stage": 5,
+    "status": "HISTORICAL_SCOPED_J_METHOD",
+    "reason": "Homogeneous stationary reference scope; no contact/heterogeneous inheritance",
+    "evidence": "CORRECTED_240_CASE_REGISTRY.csv; STAGE6C4_CONTACT_ADMISSION.json; historical toolchain roadmap",
+    "new_physical_validation": false,
+    "current_increment": "v20261118_06C5"
+  },
+  {
+    "stage": 6,
+    "status": "REJECTED_ORIGINAL; PROPOSED_NOT_APPROVED; STAGE6D_BLOCKED",
+    "reason": "Scoped lifting and flat cycle checks pass. Hertz balance and cracked-prism opening fail.",
+    "evidence": "REVISED_CONTACT_ADMISSION_PROPOSAL.json",
+    "new_physical_validation": false,
+    "current_increment": "v20261118_06C5",
+    "current_native_FE_solves": 6,
+    "current_native_AUX2_exports": 1,
+    "current_gate": "REJECTED",
+    "current_native_operator_evidence": "Native active row count21/45; conditioning exported and assessed; pressure criteria not waived"
+  },
+  {
+    "stage": 7,
+    "status": "BLOCKED",
+    "reason": "Original contact and contact-compatible fracture prerequisites unsatisfied",
+    "evidence": "CORRECTED_240_CASE_REGISTRY.csv; STAGE6C4_CONTACT_ADMISSION.json; historical toolchain roadmap",
+    "new_physical_validation": false,
+    "current_increment": "v20261118_06C5"
+  },
+  {
+    "stage": 8,
+    "status": "BLOCKED",
+    "reason": "No calibrated shell/interface damage and breach evidence",
+    "evidence": "CORRECTED_240_CASE_REGISTRY.csv; STAGE6C4_CONTACT_ADMISSION.json; historical toolchain roadmap",
+    "new_physical_validation": false,
+    "current_increment": "v20261118_06C5"
+  },
+  {
+    "stage": 9,
+    "status": "BLOCKED",
+    "reason": "No physical breach/core-to-crack connected release geometry",
+    "evidence": "CORRECTED_240_CASE_REGISTRY.csv; STAGE6C4_CONTACT_ADMISSION.json; historical toolchain roadmap",
+    "new_physical_validation": false,
+    "current_increment": "v20261118_06C5"
+  },
+  {
+    "stage": 10,
+    "status": "BLOCKED",
+    "reason": "Zero production Fluent admission; prescribed opening is not rupture",
+    "evidence": "CORRECTED_240_CASE_REGISTRY.csv; STAGE6C4_CONTACT_ADMISSION.json; historical toolchain roadmap",
+    "new_physical_validation": false,
+    "current_increment": "v20261118_06C5"
+  },
+  {
+    "stage": 11,
+    "status": "BLOCKED_FOR_PRODUCTION",
+    "reason": "Target wetting, retention and delivery validation incomplete",
+    "evidence": "CORRECTED_240_CASE_REGISTRY.csv; STAGE6C4_CONTACT_ADMISSION.json; historical toolchain roadmap",
+    "new_physical_validation": false,
+    "current_increment": "v20261118_06C5"
+  },
+  {
+    "stage": 12,
+    "status": "BLOCKED",
+    "reason": "Target catalyst/formulation kinetics/rheology uncalibrated",
+    "evidence": "CORRECTED_240_CASE_REGISTRY.csv; STAGE6C4_CONTACT_ADMISSION.json; historical toolchain roadmap",
+    "new_physical_validation": false,
+    "current_increment": "v20261118_06C5"
+  },
+  {
+    "stage": 13,
+    "status": "BLOCKED",
+    "reason": "No admitted cure/healed-material law or independent recovery data",
+    "evidence": "CORRECTED_240_CASE_REGISTRY.csv; STAGE6C4_CONTACT_ADMISSION.json; historical toolchain roadmap",
+    "new_physical_validation": false,
+    "current_increment": "v20261118_06C5"
+  },
+  {
+    "stage": 14,
+    "status": "PENDING_EXPERIMENTAL_EVIDENCE",
+    "reason": "No matched independent experiments or validated design recommendation",
+    "evidence": "CORRECTED_240_CASE_REGISTRY.csv; STAGE6C4_CONTACT_ADMISSION.json; historical toolchain roadmap",
+    "new_physical_validation": false,
+    "current_increment": "v20261118_06C5"
+  }
+]

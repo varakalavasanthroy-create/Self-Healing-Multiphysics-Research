@@ -1,0 +1,15 @@
+{
+  "results": [
+    {
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "Config write would drop agent roster entries without an explicit deletion: shc-failover-test.\n"
+    },
+    {
+      "exit_code": 0,
+      "stdout": "Removed models.providers.shc-simulator. Change will apply without restarting the gateway.\n",
+      "stderr": ""
+    }
+  ],
+  "native_agent_history_retained": true
+}

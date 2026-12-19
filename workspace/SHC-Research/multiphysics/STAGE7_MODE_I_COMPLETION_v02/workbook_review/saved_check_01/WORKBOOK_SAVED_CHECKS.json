@@ -1,0 +1,33 @@
+{
+  "status": "STOPPED_FOR_REVIEW",
+  "formatter": {
+    "check": "WORKBOOK_FORMAT_AGENT_02",
+    "exit_code": 0,
+    "log": "WORKBOOK_FORMAT_AGENT_02.log"
+  },
+  "checks": [
+    {
+      "check": "WORKBOOK_STYLE_AGENT",
+      "exit_code": 1,
+      "log": "WORKBOOK_STYLE_AGENT.log"
+    },
+    {
+      "check": "WORKBOOK_FORMULAS_AGENT",
+      "exit_code": 0,
+      "log": "WORKBOOK_FORMULAS_AGENT.log"
+    },
+    {
+      "check": "WORKBOOK_SOURCES_AGENT",
+      "exit_code": 0,
+      "log": "WORKBOOK_SOURCES_AGENT.log"
+    },
+    {
+      "check": "WORKBOOK_XML_ORDER_AGENT",
+      "exit_code": 0,
+      "log": "WORKBOOK_XML_ORDER_AGENT.log"
+    }
+  ],
+  "workbook_sha256": "c96212f4056180d1f4def7fb75e9e7e38cd6e5271457b7e07fc305b70f6fb9e5",
+  "native_Excel_application_used": false,
+  "formatter_compatibility": "Process-only Windows writable-flag check for missing os.fchmod; bundled helper unchanged."
+}

@@ -1,0 +1,21 @@
+{
+  "exit_code": 0,
+  "session_id": "9009eaec-aeef-4b88-8f70-02342f0d9a84",
+  "status": "ok",
+  "expected_marker": false,
+  "trace": {
+    "winnerProvider": "shc-omniroute",
+    "winnerModel": "shc-local",
+    "attempts": [
+      {
+        "provider": "shc-omniroute",
+        "model": "shc-local",
+        "result": "success",
+        "stage": "assistant"
+      }
+    ],
+    "fallbackUsed": false,
+    "runner": "embedded"
+  },
+  "error": null
+}

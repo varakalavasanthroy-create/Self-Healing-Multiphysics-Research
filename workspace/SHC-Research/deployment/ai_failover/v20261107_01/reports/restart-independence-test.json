@@ -1,0 +1,21 @@
+{
+  "test_class": "CONTROLLED ROUTER/MONITOR PROCESS RESTART; real independent Prefect run",
+  "flow_run_id": "d8b2c9d7-a5cc-420a-80b7-43a0c1f1a6d1",
+  "flow_before": "RUNNING",
+  "flow_after": "COMPLETED",
+  "stopped_only_new_components": [
+    {
+      "port": 20130,
+      "pid": 1344
+    },
+    {
+      "port": 20128,
+      "pid": 40084
+    }
+  ],
+  "router_recovered": true,
+  "solver_processes_terminated": false,
+  "overlap_verified": false,
+  "independence_passed": true,
+  "interpretation": "The same Prefect run completed during router recovery; simultaneous RUNNING at both observation points was not required."
+}

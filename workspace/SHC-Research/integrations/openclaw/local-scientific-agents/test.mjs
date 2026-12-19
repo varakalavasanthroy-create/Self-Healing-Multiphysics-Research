@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';
+import {reply,authorized,register} from './index.mjs';
+const cfg={authorizedUsers:['1438344444'],authorizedChats:['1438344444']};
+const owner={channel:'telegram',senderId:'1438344444',from:'telegram:1438344444',isAuthorizedSender:true};
+assert(authorized(owner,cfg));assert(!authorized({...owner,isGroup:true},cfg));assert(!authorized({...owner,senderId:'9999999'},cfg));
+let count=0;const reader=async()=>{count++;return JSON.stringify({run_id:'11111111-1111-4111-8111-111111111111',prefect_run_id:'22222222-2222-4222-8222-222222222222',observed_at:'2026-11-09T00:00:00Z',role_states:{science:'EXECUTED_PROPOSAL_REQUIRES_SCIENTIFIC_REVIEW'}});};
+const fetcher=async url=>{assert(url.startsWith('http://127.0.0.1:4200/api/flow_runs/'));return {ok:true,json:async()=>({state:{type:'COMPLETED'}})};};
+const denied=await reply({...owner,senderId:'9999999'},cfg,reader,fetcher);assert.match(denied.text,/authorized/);assert.equal(count,0);
+const good=await reply(owner,cfg,reader,fetcher);assert.match(good.text,/COMPLETED/);assert.match(good.text,/Physical validation remains open/);
+const unavailable=await reply(owner,cfg,async()=>{throw Error('absent')},fetcher);assert.match(unavailable.text,/unavailable/);
+const invalid=await reply(owner,cfg,async()=>'{}',fetcher);assert.match(invalid.text,/failed validation/);
+let command;register({pluginConfig:cfg,registerCommand:x=>command=x});assert.equal(command.name,'scientific_agents');assert.equal(command.requiresAuth,true);
+console.log('7 controlled authorization, read-only status, malformed/missing snapshot and native registration checks passed. No Telegram message was sent.');

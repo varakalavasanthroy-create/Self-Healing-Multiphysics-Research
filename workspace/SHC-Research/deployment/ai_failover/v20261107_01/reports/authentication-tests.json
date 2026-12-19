@@ -1,0 +1,21 @@
+[
+  {
+    "headers": [],
+    "status": 401,
+    "pass": true
+  },
+  {
+    "headers": [
+      "Authorization"
+    ],
+    "status": 401,
+    "pass": true
+  },
+  {
+    "headers": [
+      "x-internal-test"
+    ],
+    "status": 401,
+    "pass": true
+  }
+]

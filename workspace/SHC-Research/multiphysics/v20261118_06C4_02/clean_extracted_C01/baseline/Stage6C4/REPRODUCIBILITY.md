@@ -1,0 +1,6 @@
+Execution v20261118_06C4; 2026-11-18T06:20:43.944124+00:00. Software/environment: ENVIRONMENT.json. Inputs/criteria: FROZEN_PLAN.json; source hashes: SOURCE_MANIFEST.json. All new native mesh/field records are scoped benchmarks. Experimental validation: NONE.
+
+Read-only replay from project root: `rtk proxy .venv\Scripts\python.exe -B multiphysics\v20261118_06C4\verify.py --live-root .`.
+After clean extraction: use an existing compatible Python with numpy/scipy, `python -B verify.py`; no solver/license/network is required. Tests import native-reader functions lazily and use preserved exported fields. Native RST/DB/FULL are deliberately omitted and indexed in NATIVE_BINARY_INDEX.json by exact local path,size,SHA256. Optional live-root checks verify original sources and local native binaries if present.
+
+Production/native execution is not part of replay. All new run names refuse overwrite, screen budget4, followup whitelist3, original diagnostic budget1 and resource locks are explicit. No solver callable is in Prefect tasks. Clean Windows extraction replay is recorded by seal.py; POSIX execution is untested unless expressly recorded otherwise. Relative manifest paths normalize both separators and reject absolute/traversal paths.

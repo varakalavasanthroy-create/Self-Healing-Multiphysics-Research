@@ -1,0 +1,8 @@
+Item,Status,Observed,Required,Evidence
+Original cylinder,REJECTED,"Full-patch errors 12.7341532%, 17.4856842%, 55.1986318%",Each ≤5%,INTEGRATION_NUMERICAL_CHECKS.json
+Original prism H3,REJECTED,118.577 µN terminal residual force at zero reference gap points,≤10 µN,H3_ARCHIVED_ACTIVE_PERIMETER.csv
+Revised method,PROPOSED_NOT_APPROVED,Changed manufactured load uses identical topology and no initial opening. Native warnings persist.,Review scope and qualify contact-aware 3D fracture before case admission,STAGE6_CONTACT_QUALIFICATION.json
+Fluent 1.5 ns / 0.75 ns,STOPPED_AT_NATIVE_NONCONVERGENCE,"Continuity 1.6452e-5 / 1.0189e-5 at 16.5 ns, reversed flow on 15 outlet faces",≤1e-5 and verified conservation,FLUENT_PRESSURE_HALF_STEP_RESTART/probe_native.trn
+Fluent grid/timestep studies,INCOMPLETE,No common accepted comparison endpoint,Run the existing grids and timesteps to matched qualified times,INTEGRATION_NUMERICAL_CHECKS.json
+G01 release,BLOCKED,Intact approximately 6 µm ligament and no admitted rupture,"Qualified fracture, real breach and verified connectivity",SCIENTIFIC_ADMISSION_STATUS.json
+Experimental validation,PENDING_EXPERIMENTAL_EVIDENCE,No matched data,Independent target experiments,SCIENTIFIC_ADMISSION_STATUS.json

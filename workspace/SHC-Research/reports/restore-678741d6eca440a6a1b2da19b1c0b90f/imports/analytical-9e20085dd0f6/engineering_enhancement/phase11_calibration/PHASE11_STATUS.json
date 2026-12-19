@@ -1,0 +1,26 @@
+{
+  "phase": "11 — Experimental parameter identification and calibration",
+  "status": "PREPARED_AWAITING_FORMULATION_AND_REAL_OBSERVATIONS",
+  "governing_model_change": false,
+  "optimizer_change": false,
+  "new_experimental_observations": 0,
+  "target_formulation": "OPEN",
+  "target_parameters_fitted": 0,
+  "target_calibration": "NOT_STARTED",
+  "held_out_experimental_validation": "NOT_STARTED",
+  "ANSYS": "DEFERRED_BY_USER",
+  "first_dependency": "Lab-selected formulation and F01–F09 evidence; actual experimental acquisition",
+  "work_packages": {
+    "WP1": "Paired PMMA geometry, mechanics, processing survival and Weibull statistics",
+    "WP2": "Capsule activation and competing crack/interface failure",
+    "WP3": "DCPD release, rheology, wetting, access and conservation",
+    "WP4": "Selected-formulation ROMP, gelation and chemorheology",
+    "WP5": "Separate I/II/III and withheld mixed-mode fracture recovery"
+  },
+  "existing_measurement_contracts": "../priority_validation/calibration_experiments/templates",
+  "existing_import_validator": "../priority_validation/calibration_experiments/validate_measurements.py",
+  "acceptance_limits": "UNSET_PENDING_PILOT_AND_LAB_REVIEW",
+  "calibration_batch_assignment": null,
+  "held_out_batch_assignment": null,
+  "calibrated_parameter_package": null
+}

@@ -1,0 +1,65 @@
+{
+  "role": "cfd",
+  "observed_at": "2026-11-10T11:29:36.038139+00:00",
+  "model": {
+    "name": "qwen3:4b",
+    "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "weight_bytes": 2497293931,
+    "capabilities": [
+      "completion",
+      "tools",
+      "thinking"
+    ],
+    "context_configured": 4096,
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "4.0B",
+      "quantization_level": "Q4_K_M"
+    }
+  },
+  "backend": "NATIVE_OLLAMA_WITH_HERMES_PROPOSAL_CONTRACT",
+  "prompt_sha256": "5653fb10a2a2875195e5576818c19e0054c04d3763d8ea9fd8525bdcab122d9a",
+  "execution_rights": [],
+  "scientific_approval": false,
+  "automatic_retries": 0,
+  "status": "PROPOSAL_SCHEMA_VERIFIED",
+  "proposal": {
+    "role": "cfd",
+    "decision": "REQUIRES_REVIEW",
+    "evidence_ids": [
+      "CFD01_EXECUTION_0",
+      "CFD01_EXECUTION_1",
+      "CFD01_EXECUTION_2"
+    ],
+    "gaps": [
+      "Missing contact-angle data for wetting analysis in finite-capsule transport",
+      "No curing or mechanical rupture evidence to validate material behavior",
+      "Quantitative transport accuracy not established despite refinement diagnostics"
+    ],
+    "proposed_next_role": "independent_validation"
+  },
+  "metrics": {
+    "load_duration": 2544545400,
+    "eval_count": 125,
+    "eval_duration": 6803937000,
+    "prompt_eval_count": 976,
+    "prompt_eval_duration": 1441080000,
+    "done_reason": "stop"
+  },
+  "scope": "Schema-verified local proposal; scientific conclusions remain unreviewed",
+  "skill_sources": [
+    {
+      "path": "skills/healing-agent-flow/SKILL.md",
+      "sha256": "04f8cad2d9cbc046f6c1ffac1b31c2011c174215dde5fb2b6649c7945a471f54"
+    },
+    {
+      "path": "skills/microcapsule-mesh-validator/SKILL.md",
+      "sha256": "ebbb87ec922d181caa3433eb4c1176398f0196f0eed759deca5fc532385e4631"
+    }
+  ]
+}

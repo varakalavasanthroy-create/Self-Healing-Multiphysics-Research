@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "enabled": false,
+  "mode": "TARGET_CALIBRATION_NOT_CONFIGURED",
+  "formulation": {
+    "id": null,
+    "status": "OPEN",
+    "matrix": "epoxy",
+    "shell": "PMMA",
+    "proposed_core": "DCPD",
+    "DCPD_grade_and_composition": null,
+    "catalyst_identity_generation_loading_location": null,
+    "processing_history_artifact": null
+  },
+  "phase11": {
+    "paired_geometry_failure_observations": null,
+    "verified_stress_mapping_manifest": null,
+    "fixed_reference_volume_m3": null,
+    "measurement_uncertainty_and_competing_risks": null
+  },
+  "phase12": {
+    "measured_viscosity_tension_wetting": null,
+    "crack_neck_vent_and_liquid_replacement_geometry": null,
+    "nonoverlapping_mass_ledger_artifact": null
+  },
+  "phase13": {
+    "conversion_network_temperature_time_observations": null,
+    "catalyst_activity_evidence": null,
+    "rheology_gel_and_heat_observations": null,
+    "identifiable_effective_rate_model": null
+  },
+  "phase14": {
+    "matched_virgin_healed_mode_specific_critical_energies": null,
+    "mode_partition_and_friction_review": null,
+    "bonded_area_and_elastic_property_observations": null
+  },
+  "phase15": {
+    "parameter_coordinate_definitions": null,
+    "measurement_covariance_and_batch_structure": null
+  },
+  "phase16": {
+    "versioned_parameter_evidence_manifest": null,
+    "units_formulation_temperature_uncertainty_review": null
+  },
+  "phase17": {
+    "processing_survival_matrix_integrity_and_manufacturing_constraints": null,
+    "calibrated_objectives_and_validity_domain": null
+  },
+  "phase18": {
+    "locked_independent_held_out_batch_manifest": null,
+    "predeclared_acceptance_criteria_and_prediction_intervals": null
+  }
+}

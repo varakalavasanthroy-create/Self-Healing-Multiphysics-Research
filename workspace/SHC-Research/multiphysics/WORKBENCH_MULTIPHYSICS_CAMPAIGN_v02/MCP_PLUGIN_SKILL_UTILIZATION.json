@@ -1,0 +1,46 @@
+{
+  "MATLAB_MCP": {
+    "connection": "OPERATIONAL",
+    "actual_calls": ["evaluate_matlab_code"],
+    "execution": "Installed MATLAB R2026a Update 5 ran the numerical reference implementation",
+    "evidence": "MATLAB_MCP_ATTEMPT_02.json"
+  },
+  "Mechanical_MCP": {
+    "connection": "OPERATIONAL_DISCOVERY_NO_ATTACHABLE_GRPC_PORT",
+    "actual_calls": ["list_mechanical_instances"],
+    "execution": "Graphical Workbench journals, Mechanical scripting and authorized native command objects",
+    "evidence": ["MCP_READ_ONLY_RECEIPTS.json", "MECHANICAL_PRE_SOLVE_RECEIPT.json", "WORKBENCH_SCHEMATIC.png"]
+  },
+  "Fluent_MCP": {
+    "connection": "STATUS_TOOL_RESPONDED_NO_SOLVER_ATTACHED",
+    "actual_calls": ["session_status"],
+    "execution": "Bundled PyFluent 26.1 graphical launch, case-data load, field extraction and bounded iterations",
+    "evidence": ["MCP_READ_ONLY_RECEIPTS.json", "FLUENT_A02_NATIVE_REOPEN/FLUENT_REOPEN_RESULT.json", "FLUENT_PRESSURE_AMG_PROBE/PROBE_RESULT.json", "FLUENT_PRESSURE_HALF_STEP_RESTART/PROBE_RESULT.json"]
+  },
+  "Workbench": {
+    "connection": "LIVE_GRAPHICAL_APPLICATION_AND_NATIVE_JOURNALS",
+    "evidence": ["Stage6_Workbench_V02.wbpj", "Stage6_Workbench_V02_Final.wbpz"]
+  },
+  "shc_evidence": {
+    "actual_calls": ["read_research_evidence"],
+    "scope": "Local read-only blocker evidence",
+    "evidence": "MCP_READ_ONLY_RECEIPTS.json"
+  },
+  "shc_local_scientific_agents": {
+    "actual_calls": ["scientific_agent_profiles"],
+    "scope": "Capability discovery without agent process dispatch",
+    "evidence": "MCP_READ_ONLY_RECEIPTS.json"
+  },
+  "workflow": {
+    "execution": "Existing research_workflow.run_dry.evaluate deterministic branch",
+    "Prefect_dispatch": "AUTOMATED_HEAVY_DISPATCH_DISABLED",
+    "evidence": "INTEGRATION_NUMERICAL_CHECKS.json"
+  },
+  "plugins_and_skills": [
+    {"name": "computer-use", "scope": "Graphical Workbench and Fluent operations"},
+    {"name": "spreadsheets", "scope": "Validation workbook export and visual review"}
+  ],
+  "database": "No database mutation or new database attachment",
+  "external_upload": false,
+  "global_configuration_modified": false
+}

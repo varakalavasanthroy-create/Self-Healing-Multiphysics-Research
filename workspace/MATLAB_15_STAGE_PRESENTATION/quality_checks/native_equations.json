@@ -1,0 +1,394 @@
+{
+  "EQ_4_1": {
+    "tex": "b=D/2\\quad a=b-h\\quad V_{\\mathrm{core}}=4\\pi a^3/3",
+    "plain": "b = D/2     a = b − h     Vcore = 4πa³/3",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>b</mi>\n  <mo>=</mo>\n  <mi>D</mi>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo>/</mo>\n  </mrow>\n  <mn>2</mn>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <mi>a</mi>\n  <mo>=</mo>\n  <mi>b</mi>\n  <mo>&#x2212;</mo>\n  <mi>h</mi>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <msub>\n    <mi>V</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mrow data-mjx-texclass=\"ORD\">\n        <mi data-mjx-auto-op=\"false\">core</mi>\n      </mrow>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <mn>4</mn>\n  <mi>&#x3C0;</mi>\n  <msup>\n    <mi>a</mi>\n    <mn>3</mn>\n  </msup>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo>/</mo>\n  </mrow>\n  <mn>3</mn>\n</math>",
+    "fontSize": 19,
+    "slide": 4
+  },
+  "EQ_4_2": {
+    "tex": "V_{\\mathrm{shell}}=4\\pi(b^3-a^3)/3",
+    "plain": "Vshell = 4π(b³−a³)/3",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>V</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mrow data-mjx-texclass=\"ORD\">\n        <mi data-mjx-auto-op=\"false\">shell</mi>\n      </mrow>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <mn>4</mn>\n  <mi>&#x3C0;</mi>\n  <mo stretchy=\"false\">(</mo>\n  <msup>\n    <mi>b</mi>\n    <mn>3</mn>\n  </msup>\n  <mo>&#x2212;</mo>\n  <msup>\n    <mi>a</mi>\n    <mn>3</mn>\n  </msup>\n  <mo stretchy=\"false\">)</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo>/</mo>\n  </mrow>\n  <mn>3</mn>\n</math>",
+    "fontSize": 19,
+    "slide": 4
+  },
+  "EQ_4_3": {
+    "tex": "\\phi_{\\mathrm{mono}}=n\\pi D^3/6\\quad \\phi_{\\mathrm{pop}}=n\\cdot\\operatorname{mean}(\\pi D_i^3/6)",
+    "plain": "φmono = nπD³/6     φpop = n · mean(πDᵢ³/6)",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>&#x3D5;</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mrow data-mjx-texclass=\"ORD\">\n        <mi data-mjx-auto-op=\"false\">mono</mi>\n      </mrow>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <mi>n</mi>\n  <mi>&#x3C0;</mi>\n  <msup>\n    <mi>D</mi>\n    <mn>3</mn>\n  </msup>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo>/</mo>\n  </mrow>\n  <mn>6</mn>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <msub>\n    <mi>&#x3D5;</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mrow data-mjx-texclass=\"ORD\">\n        <mi data-mjx-auto-op=\"false\">pop</mi>\n      </mrow>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <mi>n</mi>\n  <mo>&#x22C5;</mo>\n  <mi>mean</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>&#x3C0;</mi>\n  <msubsup>\n    <mi>D</mi>\n    <mi>i</mi>\n    <mn>3</mn>\n  </msubsup>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo>/</mo>\n  </mrow>\n  <mn>6</mn>\n  <mo stretchy=\"false\">)</mo>\n</math>",
+    "fontSize": 18,
+    "slide": 4
+  },
+  "EQ_5_4": {
+    "tex": "\\boldsymbol\\varepsilon=(\\nabla\\mathbf u+(\\nabla\\mathbf u)^T)/2\\quad \\boldsymbol\\sigma=\\lambda\\operatorname{tr}(\\boldsymbol\\varepsilon)\\mathbf I+2G\\boldsymbol\\varepsilon",
+    "plain": "ε = (∇u + (∇u)ᵀ)/2     σ = λ tr(ε) I + 2Gε",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi mathvariant=\"bold-italic\">&#x3B5;</mi>\n  <mo>=</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi mathvariant=\"normal\">&#x2207;</mi>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"bold\">u</mi>\n  </mrow>\n  <mo>+</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi mathvariant=\"normal\">&#x2207;</mi>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"bold\">u</mi>\n  </mrow>\n  <msup>\n    <mo stretchy=\"false\">)</mo>\n    <mi>T</mi>\n  </msup>\n  <mo stretchy=\"false\">)</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo>/</mo>\n  </mrow>\n  <mn>2</mn>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <mi mathvariant=\"bold-italic\">&#x3C3;</mi>\n  <mo>=</mo>\n  <mi>&#x3BB;</mi>\n  <mi>tr</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi mathvariant=\"bold-italic\">&#x3B5;</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"bold\">I</mi>\n  </mrow>\n  <mo>+</mo>\n  <mn>2</mn>\n  <mi>G</mi>\n  <mi mathvariant=\"bold-italic\">&#x3B5;</mi>\n</math>",
+    "fontSize": 16.8,
+    "slide": 5
+  },
+  "EQ_5_5": {
+    "tex": "G=\\frac{E}{2(1+\\nu)}\\quad K=\\frac{E}{3(1-2\\nu)}\\quad\\lambda=K-2G/3",
+    "plain": "G = E/[2(1+ν)]     K = E/[3(1−2ν)]     λ = K−2G/3",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>G</mi>\n  <mo>=</mo>\n  <mfrac>\n    <mi>E</mi>\n    <mrow>\n      <mn>2</mn>\n      <mo stretchy=\"false\">(</mo>\n      <mn>1</mn>\n      <mo>+</mo>\n      <mi>&#x3BD;</mi>\n      <mo stretchy=\"false\">)</mo>\n    </mrow>\n  </mfrac>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <mi>K</mi>\n  <mo>=</mo>\n  <mfrac>\n    <mi>E</mi>\n    <mrow>\n      <mn>3</mn>\n      <mo stretchy=\"false\">(</mo>\n      <mn>1</mn>\n      <mo>&#x2212;</mo>\n      <mn>2</mn>\n      <mi>&#x3BD;</mi>\n      <mo stretchy=\"false\">)</mo>\n    </mrow>\n  </mfrac>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <mi>&#x3BB;</mi>\n  <mo>=</mo>\n  <mi>K</mi>\n  <mo>&#x2212;</mo>\n  <mn>2</mn>\n  <mi>G</mi>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo>/</mo>\n  </mrow>\n  <mn>3</mn>\n</math>",
+    "fontSize": 16.8,
+    "slide": 5
+  },
+  "EQ_5_6": {
+    "tex": "\\nabla\\cdot\\boldsymbol\\sigma=0\\quad G\\nabla^2\\mathbf u+(\\lambda+G)\\nabla(\\nabla\\cdot\\mathbf u)=0",
+    "plain": "∇·σ = 0     G∇²u + (λ+G)∇(∇·u) = 0",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi mathvariant=\"normal\">&#x2207;</mi>\n  <mo>&#x22C5;</mo>\n  <mi mathvariant=\"bold-italic\">&#x3C3;</mi>\n  <mo>=</mo>\n  <mn>0</mn>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <mi>G</mi>\n  <msup>\n    <mi mathvariant=\"normal\">&#x2207;</mi>\n    <mn>2</mn>\n  </msup>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"bold\">u</mi>\n  </mrow>\n  <mo>+</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>&#x3BB;</mi>\n  <mo>+</mo>\n  <mi>G</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mi mathvariant=\"normal\">&#x2207;</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi mathvariant=\"normal\">&#x2207;</mi>\n  <mo>&#x22C5;</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"bold\">u</mi>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mn>0</mn>\n</math>",
+    "fontSize": 16.7,
+    "slide": 5
+  },
+  "EQ_5_7": {
+    "tex": "p=\\frac{K_I}{\\sqrt{2\\pi r}}\\quad\\sigma_{xx}=pc(1-sS)\\quad\\sigma_{yy}=pc(1+sS)",
+    "plain": "p = KⅠ/√(2πr)     σxx = pc(1−sS)     σyy = pc(1+sS)",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>p</mi>\n  <mo>=</mo>\n  <mfrac>\n    <msub>\n      <mi>K</mi>\n      <mi>I</mi>\n    </msub>\n    <msqrt>\n      <mn>2</mn>\n      <mi>&#x3C0;</mi>\n      <mi>r</mi>\n    </msqrt>\n  </mfrac>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <msub>\n    <mi>&#x3C3;</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mi>x</mi>\n      <mi>x</mi>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <mi>p</mi>\n  <mi>c</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mn>1</mn>\n  <mo>&#x2212;</mo>\n  <mi>s</mi>\n  <mi>S</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <msub>\n    <mi>&#x3C3;</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mi>y</mi>\n      <mi>y</mi>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <mi>p</mi>\n  <mi>c</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mn>1</mn>\n  <mo>+</mo>\n  <mi>s</mi>\n  <mi>S</mi>\n  <mo stretchy=\"false\">)</mo>\n</math>",
+    "fontSize": 16.5,
+    "slide": 5
+  },
+  "EQ_5_8": {
+    "tex": "\\sigma_{xy}=pcsC\\quad u_x=Lc(\\kappa-1+2s^2)\\quad u_y=Ls(\\kappa+1-2c^2)",
+    "plain": "σxy = pcsC     ux = Lc(κ−1+2s²)     uy = Ls(κ+1−2c²)",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>&#x3C3;</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mi>x</mi>\n      <mi>y</mi>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <mi>p</mi>\n  <mi>c</mi>\n  <mi>s</mi>\n  <mi>C</mi>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <msub>\n    <mi>u</mi>\n    <mi>x</mi>\n  </msub>\n  <mo>=</mo>\n  <mi>L</mi>\n  <mi>c</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>&#x3BA;</mi>\n  <mo>&#x2212;</mo>\n  <mn>1</mn>\n  <mo>+</mo>\n  <mn>2</mn>\n  <msup>\n    <mi>s</mi>\n    <mn>2</mn>\n  </msup>\n  <mo stretchy=\"false\">)</mo>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <msub>\n    <mi>u</mi>\n    <mi>y</mi>\n  </msub>\n  <mo>=</mo>\n  <mi>L</mi>\n  <mi>s</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>&#x3BA;</mi>\n  <mo>+</mo>\n  <mn>1</mn>\n  <mo>&#x2212;</mo>\n  <mn>2</mn>\n  <msup>\n    <mi>c</mi>\n    <mn>2</mn>\n  </msup>\n  <mo stretchy=\"false\">)</mo>\n</math>",
+    "fontSize": 16.2,
+    "slide": 5
+  },
+  "EQ_5_9": {
+    "tex": "\\sigma_m=\\operatorname{tr}(\\boldsymbol\\sigma)/3\\quad\\mathbf d=\\boldsymbol\\sigma-\\sigma_m\\mathbf I\\quad\\sigma_v=\\sqrt{(3/2)\\mathbf d:\\mathbf d}",
+    "plain": "σm = tr(σ)/3     d = σ−σmI     σv = √[(3/2)d:d]",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>&#x3C3;</mi>\n    <mi>m</mi>\n  </msub>\n  <mo>=</mo>\n  <mi>tr</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi mathvariant=\"bold-italic\">&#x3C3;</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo>/</mo>\n  </mrow>\n  <mn>3</mn>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"bold\">d</mi>\n  </mrow>\n  <mo>=</mo>\n  <mi mathvariant=\"bold-italic\">&#x3C3;</mi>\n  <mo>&#x2212;</mo>\n  <msub>\n    <mi>&#x3C3;</mi>\n    <mi>m</mi>\n  </msub>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"bold\">I</mi>\n  </mrow>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <msub>\n    <mi>&#x3C3;</mi>\n    <mi>v</mi>\n  </msub>\n  <mo>=</mo>\n  <msqrt>\n    <mo stretchy=\"false\">(</mo>\n    <mn>3</mn>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mo>/</mo>\n    </mrow>\n    <mn>2</mn>\n    <mo stretchy=\"false\">)</mo>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mi mathvariant=\"bold\">d</mi>\n    </mrow>\n    <mo>:</mo>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mi mathvariant=\"bold\">d</mi>\n    </mrow>\n  </msqrt>\n</math>",
+    "fontSize": 16.2,
+    "slide": 5
+  },
+  "EQ_5_10": {
+    "tex": "K_I=0.4213\\,\\mathrm{MPa}\\sqrt{\\mathrm m}\\quad r=201.4\\,\\mu\\mathrm m",
+    "plain": "K_I = 0.4213 MPa√m     r = 201.4 µm",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>K</mi>\n    <mi>I</mi>\n  </msub>\n  <mo>=</mo>\n  <mn>0.4213</mn>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.167em\"></mspace>\n  </mstyle>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi data-mjx-auto-op=\"false\">MPa</mi>\n  </mrow>\n  <msqrt>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mi mathvariant=\"normal\">m</mi>\n    </mrow>\n  </msqrt>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <mi>r</mi>\n  <mo>=</mo>\n  <mn>201.4</mn>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.167em\"></mspace>\n  </mstyle>\n  <mi>&#x3BC;</mi>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"normal\">m</mi>\n  </mrow>\n</math>",
+    "fontSize": 15.3,
+    "slide": 5
+  },
+  "EQ_6_11": {
+    "tex": "u_r=Ar+B/r^2\\quad \\sigma_{rr}=3KA-4GB/r^3",
+    "plain": "ur = Ar + B/r²     σrr = 3KA − 4GB/r³",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>u</mi>\n    <mi>r</mi>\n  </msub>\n  <mo>=</mo>\n  <mi>A</mi>\n  <mi>r</mi>\n  <mo>+</mo>\n  <mi>B</mi>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo>/</mo>\n  </mrow>\n  <msup>\n    <mi>r</mi>\n    <mn>2</mn>\n  </msup>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <msub>\n    <mi>&#x3C3;</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mi>r</mi>\n      <mi>r</mi>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <mn>3</mn>\n  <mi>K</mi>\n  <mi>A</mi>\n  <mo>&#x2212;</mo>\n  <mn>4</mn>\n  <mi>G</mi>\n  <mi>B</mi>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo>/</mo>\n  </mrow>\n  <msup>\n    <mi>r</mi>\n    <mn>3</mn>\n  </msup>\n</math>",
+    "fontSize": 18,
+    "slide": 6
+  },
+  "EQ_6_12": {
+    "tex": "\\sigma_{\\theta\\theta}=\\sigma_{\\phi\\phi}=3KA+2GB/r^3",
+    "plain": "σθθ = σφφ = 3KA + 2GB/r³",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>&#x3C3;</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mi>&#x3B8;</mi>\n      <mi>&#x3B8;</mi>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <msub>\n    <mi>&#x3C3;</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mi>&#x3D5;</mi>\n      <mi>&#x3D5;</mi>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <mn>3</mn>\n  <mi>K</mi>\n  <mi>A</mi>\n  <mo>+</mo>\n  <mn>2</mn>\n  <mi>G</mi>\n  <mi>B</mi>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo>/</mo>\n  </mrow>\n  <msup>\n    <mi>r</mi>\n    <mn>3</mn>\n  </msup>\n</math>",
+    "fontSize": 18,
+    "slide": 6
+  },
+  "EQ_6_13": {
+    "tex": "-\\alpha p_c/(3K_c)-\\alpha A_s-\\widetilde B_s/\\alpha^2=0",
+    "plain": "−αpc/(3Kc) − αAs − B̃s/α² = 0",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mo>&#x2212;</mo>\n  <mi>&#x3B1;</mi>\n  <msub>\n    <mi>p</mi>\n    <mi>c</mi>\n  </msub>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo>/</mo>\n  </mrow>\n  <mo stretchy=\"false\">(</mo>\n  <mn>3</mn>\n  <msub>\n    <mi>K</mi>\n    <mi>c</mi>\n  </msub>\n  <mo stretchy=\"false\">)</mo>\n  <mo>&#x2212;</mo>\n  <mi>&#x3B1;</mi>\n  <msub>\n    <mi>A</mi>\n    <mi>s</mi>\n  </msub>\n  <mo>&#x2212;</mo>\n  <msub>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mover>\n        <mi>B</mi>\n        <mo>~</mo>\n      </mover>\n    </mrow>\n    <mi>s</mi>\n  </msub>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo>/</mo>\n  </mrow>\n  <msup>\n    <mi>&#x3B1;</mi>\n    <mn>2</mn>\n  </msup>\n  <mo>=</mo>\n  <mn>0</mn>\n</math>",
+    "fontSize": 16.6,
+    "slide": 6
+  },
+  "EQ_6_14": {
+    "tex": "p_c+3K_s A_s-4G_s\\widetilde B_s/\\alpha^3=0",
+    "plain": "pc + 3KsAs − 4GsB̃s/α³ = 0",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>p</mi>\n    <mi>c</mi>\n  </msub>\n  <mo>+</mo>\n  <mn>3</mn>\n  <msub>\n    <mi>K</mi>\n    <mi>s</mi>\n  </msub>\n  <msub>\n    <mi>A</mi>\n    <mi>s</mi>\n  </msub>\n  <mo>&#x2212;</mo>\n  <mn>4</mn>\n  <msub>\n    <mi>G</mi>\n    <mi>s</mi>\n  </msub>\n  <msub>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mover>\n        <mi>B</mi>\n        <mo>~</mo>\n      </mover>\n    </mrow>\n    <mi>s</mi>\n  </msub>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo>/</mo>\n  </mrow>\n  <msup>\n    <mi>&#x3B1;</mi>\n    <mn>3</mn>\n  </msup>\n  <mo>=</mo>\n  <mn>0</mn>\n</math>",
+    "fontSize": 16.6,
+    "slide": 6
+  },
+  "EQ_6_15": {
+    "tex": "A_s+\\widetilde B_s-\\widetilde D_m=\\varepsilon_\\infty",
+    "plain": "As + B̃s − D̃m = ε∞",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>A</mi>\n    <mi>s</mi>\n  </msub>\n  <mo>+</mo>\n  <msub>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mover>\n        <mi>B</mi>\n        <mo>~</mo>\n      </mover>\n    </mrow>\n    <mi>s</mi>\n  </msub>\n  <mo>&#x2212;</mo>\n  <msub>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mover>\n        <mi>D</mi>\n        <mo>~</mo>\n      </mover>\n    </mrow>\n    <mi>m</mi>\n  </msub>\n  <mo>=</mo>\n  <msub>\n    <mi>&#x3B5;</mi>\n    <mi mathvariant=\"normal\">&#x221E;</mi>\n  </msub>\n</math>",
+    "fontSize": 16.6,
+    "slide": 6
+  },
+  "EQ_6_16": {
+    "tex": "3K_s A_s-4G_s\\widetilde B_s+4G_m\\widetilde D_m=3K_m\\varepsilon_\\infty",
+    "plain": "3KsAs − 4GsB̃s + 4GmD̃m = 3Kmε∞",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mn>3</mn>\n  <msub>\n    <mi>K</mi>\n    <mi>s</mi>\n  </msub>\n  <msub>\n    <mi>A</mi>\n    <mi>s</mi>\n  </msub>\n  <mo>&#x2212;</mo>\n  <mn>4</mn>\n  <msub>\n    <mi>G</mi>\n    <mi>s</mi>\n  </msub>\n  <msub>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mover>\n        <mi>B</mi>\n        <mo>~</mo>\n      </mover>\n    </mrow>\n    <mi>s</mi>\n  </msub>\n  <mo>+</mo>\n  <mn>4</mn>\n  <msub>\n    <mi>G</mi>\n    <mi>m</mi>\n  </msub>\n  <msub>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mover>\n        <mi>D</mi>\n        <mo>~</mo>\n      </mover>\n    </mrow>\n    <mi>m</mi>\n  </msub>\n  <mo>=</mo>\n  <mn>3</mn>\n  <msub>\n    <mi>K</mi>\n    <mi>m</mi>\n  </msub>\n  <msub>\n    <mi>&#x3B5;</mi>\n    <mi mathvariant=\"normal\">&#x221E;</mi>\n  </msub>\n</math>",
+    "fontSize": 16.6,
+    "slide": 6
+  },
+  "EQ_7_17": {
+    "tex": "P=P_2(\\cos\\theta)=(3\\cos^2\\theta-1)/2\\quad u_r=r^kP\\quad u_\\theta=c_kr^kP'",
+    "plain": "P = (3cos²θ−1)/2     ur = rᵏP     uθ = ckrᵏP′",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>P</mi>\n  <mo>=</mo>\n  <msub>\n    <mi>P</mi>\n    <mn>2</mn>\n  </msub>\n  <mo stretchy=\"false\">(</mo>\n  <mi>cos</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mi>&#x3B8;</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mn>3</mn>\n  <msup>\n    <mi>cos</mi>\n    <mn>2</mn>\n  </msup>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mi>&#x3B8;</mi>\n  <mo>&#x2212;</mo>\n  <mn>1</mn>\n  <mo stretchy=\"false\">)</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo>/</mo>\n  </mrow>\n  <mn>2</mn>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <msub>\n    <mi>u</mi>\n    <mi>r</mi>\n  </msub>\n  <mo>=</mo>\n  <msup>\n    <mi>r</mi>\n    <mi>k</mi>\n  </msup>\n  <mi>P</mi>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <msub>\n    <mi>u</mi>\n    <mi>&#x3B8;</mi>\n  </msub>\n  <mo>=</mo>\n  <msub>\n    <mi>c</mi>\n    <mi>k</mi>\n  </msub>\n  <msup>\n    <mi>r</mi>\n    <mi>k</mi>\n  </msup>\n  <msup>\n    <mi>P</mi>\n    <mo data-mjx-alternate=\"1\">&#x2032;</mo>\n  </msup>\n</math>",
+    "fontSize": 16.1,
+    "slide": 7
+  },
+  "EQ_7_18": {
+    "tex": "c_1=\\frac{1}{2}\\quad c_3=\\frac{7-4\\nu}{12\\nu}\\quad c_{-2}=\\frac{2\\nu-1}{4\\nu-5}\\quad c_{-4}=-\\frac{1}{3}",
+    "plain": "c₁ = 1/2     c₃ = (7−4ν)/(12ν)     c₋₂ = (2ν−1)/(4ν−5)     c₋₄ = −1/3",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>c</mi>\n    <mn>1</mn>\n  </msub>\n  <mo>=</mo>\n  <mfrac>\n    <mn>1</mn>\n    <mn>2</mn>\n  </mfrac>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <msub>\n    <mi>c</mi>\n    <mn>3</mn>\n  </msub>\n  <mo>=</mo>\n  <mfrac>\n    <mrow>\n      <mn>7</mn>\n      <mo>&#x2212;</mo>\n      <mn>4</mn>\n      <mi>&#x3BD;</mi>\n    </mrow>\n    <mrow>\n      <mn>12</mn>\n      <mi>&#x3BD;</mi>\n    </mrow>\n  </mfrac>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <msub>\n    <mi>c</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mo>&#x2212;</mo>\n      <mn>2</mn>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <mfrac>\n    <mrow>\n      <mn>2</mn>\n      <mi>&#x3BD;</mi>\n      <mo>&#x2212;</mo>\n      <mn>1</mn>\n    </mrow>\n    <mrow>\n      <mn>4</mn>\n      <mi>&#x3BD;</mi>\n      <mo>&#x2212;</mo>\n      <mn>5</mn>\n    </mrow>\n  </mfrac>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <msub>\n    <mi>c</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mo>&#x2212;</mo>\n      <mn>4</mn>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <mo>&#x2212;</mo>\n  <mfrac>\n    <mn>1</mn>\n    <mn>3</mn>\n  </mfrac>\n</math>",
+    "fontSize": 16.2,
+    "slide": 7
+  },
+  "EQ_7_19": {
+    "tex": "H=\\lambda(k+2-6c_k)P",
+    "plain": "H = λ(k+2−6cₖ)P",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>H</mi>\n  <mo>=</mo>\n  <mi>&#x3BB;</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>k</mi>\n  <mo>+</mo>\n  <mn>2</mn>\n  <mo>&#x2212;</mo>\n  <mn>6</mn>\n  <msub>\n    <mi>c</mi>\n    <mi>k</mi>\n  </msub>\n  <mo stretchy=\"false\">)</mo>\n  <mi>P</mi>\n</math>",
+    "fontSize": 16.4,
+    "slide": 7
+  },
+  "EQ_7_20": {
+    "tex": "\\sigma_{rr}=r^{k-1}(H+2GkP)\\quad \\sigma_{r\\theta}=Gr^{k-1}[1+c_k(k-1)]P'",
+    "plain": "σrr = rᵏ⁻¹(H+2GkP)     σrθ = Grᵏ⁻¹[1+cₖ(k−1)]P′",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>&#x3C3;</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mi>r</mi>\n      <mi>r</mi>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <msup>\n    <mi>r</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mi>k</mi>\n      <mo>&#x2212;</mo>\n      <mn>1</mn>\n    </mrow>\n  </msup>\n  <mo stretchy=\"false\">(</mo>\n  <mi>H</mi>\n  <mo>+</mo>\n  <mn>2</mn>\n  <mi>G</mi>\n  <mi>k</mi>\n  <mi>P</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <msub>\n    <mi>&#x3C3;</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mi>r</mi>\n      <mi>&#x3B8;</mi>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <mi>G</mi>\n  <msup>\n    <mi>r</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mi>k</mi>\n      <mo>&#x2212;</mo>\n      <mn>1</mn>\n    </mrow>\n  </msup>\n  <mo stretchy=\"false\">[</mo>\n  <mn>1</mn>\n  <mo>+</mo>\n  <msub>\n    <mi>c</mi>\n    <mi>k</mi>\n  </msub>\n  <mo stretchy=\"false\">(</mo>\n  <mi>k</mi>\n  <mo>&#x2212;</mo>\n  <mn>1</mn>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">]</mo>\n  <msup>\n    <mi>P</mi>\n    <mo data-mjx-alternate=\"1\">&#x2032;</mo>\n  </msup>\n</math>",
+    "fontSize": 15.8,
+    "slide": 7
+  },
+  "EQ_7_21": {
+    "tex": "\\sigma_{\\theta\\theta}=r^{k-1}[H+2G(P+c_kP'')]",
+    "plain": "σθθ = rᵏ⁻¹[H+2G(P+cₖP″)]",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>&#x3C3;</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mi>&#x3B8;</mi>\n      <mi>&#x3B8;</mi>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <msup>\n    <mi>r</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mi>k</mi>\n      <mo>&#x2212;</mo>\n      <mn>1</mn>\n    </mrow>\n  </msup>\n  <mo stretchy=\"false\">[</mo>\n  <mi>H</mi>\n  <mo>+</mo>\n  <mn>2</mn>\n  <mi>G</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>P</mi>\n  <mo>+</mo>\n  <msub>\n    <mi>c</mi>\n    <mi>k</mi>\n  </msub>\n  <msup>\n    <mi>P</mi>\n    <mo data-mjx-alternate=\"1\">&#x2033;</mo>\n  </msup>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">]</mo>\n</math>",
+    "fontSize": 16,
+    "slide": 7
+  },
+  "EQ_7_22": {
+    "tex": "\\sigma_{\\phi\\phi}=r^{k-1}[H+2G(P+c_k\\cot\\theta\\,P')]",
+    "plain": "σφφ = rᵏ⁻¹[H+2G(P+cₖcotθ P′)]",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>&#x3C3;</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mi>&#x3D5;</mi>\n      <mi>&#x3D5;</mi>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <msup>\n    <mi>r</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mi>k</mi>\n      <mo>&#x2212;</mo>\n      <mn>1</mn>\n    </mrow>\n  </msup>\n  <mo stretchy=\"false\">[</mo>\n  <mi>H</mi>\n  <mo>+</mo>\n  <mn>2</mn>\n  <mi>G</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>P</mi>\n  <mo>+</mo>\n  <msub>\n    <mi>c</mi>\n    <mi>k</mi>\n  </msub>\n  <mi>cot</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mi>&#x3B8;</mi>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.167em\"></mspace>\n  </mstyle>\n  <msup>\n    <mi>P</mi>\n    <mo data-mjx-alternate=\"1\">&#x2032;</mo>\n  </msup>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">]</mo>\n</math>",
+    "fontSize": 16,
+    "slide": 7
+  },
+  "EQ_7_23": {
+    "tex": "w_{ijk}=w_i^G w_j^G\\frac{b^3-a^3}{6}\\frac{2\\pi}{n_\\phi}",
+    "plain": "wᵢⱼₖ = wᵢᴳwⱼᴳ [(b³−a³)/6] [2π/nφ]",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>w</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mi>i</mi>\n      <mi>j</mi>\n      <mi>k</mi>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <msubsup>\n    <mi>w</mi>\n    <mi>i</mi>\n    <mi>G</mi>\n  </msubsup>\n  <msubsup>\n    <mi>w</mi>\n    <mi>j</mi>\n    <mi>G</mi>\n  </msubsup>\n  <mfrac>\n    <mrow>\n      <msup>\n        <mi>b</mi>\n        <mn>3</mn>\n      </msup>\n      <mo>&#x2212;</mo>\n      <msup>\n        <mi>a</mi>\n        <mn>3</mn>\n      </msup>\n    </mrow>\n    <mn>6</mn>\n  </mfrac>\n  <mfrac>\n    <mrow>\n      <mn>2</mn>\n      <mi>&#x3C0;</mi>\n    </mrow>\n    <msub>\n      <mi>n</mi>\n      <mi>&#x3D5;</mi>\n    </msub>\n  </mfrac>\n</math>",
+    "fontSize": 18,
+    "slide": 7
+  },
+  "EQ_8_24": {
+    "tex": "\\mu=2nR_aA\\quad P_{\\mathrm{enc}}=1-e^{-\\mu}",
+    "plain": "μ = 2nRₐA     Penc = 1 − e⁻ᵘ",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>&#x3BC;</mi>\n  <mo>=</mo>\n  <mn>2</mn>\n  <mi>n</mi>\n  <msub>\n    <mi>R</mi>\n    <mi>a</mi>\n  </msub>\n  <mi>A</mi>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <msub>\n    <mi>P</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mrow data-mjx-texclass=\"ORD\">\n        <mi data-mjx-auto-op=\"false\">enc</mi>\n      </mrow>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <mn>1</mn>\n  <mo>&#x2212;</mo>\n  <msup>\n    <mi>e</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mo>&#x2212;</mo>\n      <mi>&#x3BC;</mi>\n    </mrow>\n  </msup>\n</math>",
+    "fontSize": 18,
+    "slide": 8
+  },
+  "EQ_8_25": {
+    "tex": "H=V_{\\mathrm{ref}}^{-1}\\!\\int_{\\mathrm{shell}}(\\sigma_+/\\sigma_0)^m\\,dV\\quad P_r=1-e^{-H}",
+    "plain": "H = (1/Vref) ∫shell (σ₊/σ₀)ᵐ dV     Pr = 1 − e⁻ᴴ",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>H</mi>\n  <mo>=</mo>\n  <msubsup>\n    <mi>V</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mrow data-mjx-texclass=\"ORD\">\n        <mi data-mjx-auto-op=\"false\">ref</mi>\n      </mrow>\n    </mrow>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mo>&#x2212;</mo>\n      <mn>1</mn>\n    </mrow>\n  </msubsup>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"-0.167em\"></mspace>\n  </mstyle>\n  <msub>\n    <mo data-mjx-texclass=\"OP\">&#x222B;</mo>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mrow data-mjx-texclass=\"ORD\">\n        <mi data-mjx-auto-op=\"false\">shell</mi>\n      </mrow>\n    </mrow>\n  </msub>\n  <mo stretchy=\"false\">(</mo>\n  <msub>\n    <mi>&#x3C3;</mi>\n    <mo>+</mo>\n  </msub>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo>/</mo>\n  </mrow>\n  <msub>\n    <mi>&#x3C3;</mi>\n    <mn>0</mn>\n  </msub>\n  <msup>\n    <mo stretchy=\"false\">)</mo>\n    <mi>m</mi>\n  </msup>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.167em\"></mspace>\n  </mstyle>\n  <mi>d</mi>\n  <mi>V</mi>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <msub>\n    <mi>P</mi>\n    <mi>r</mi>\n  </msub>\n  <mo>=</mo>\n  <mn>1</mn>\n  <mo>&#x2212;</mo>\n  <msup>\n    <mi>e</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mo>&#x2212;</mo>\n      <mi>H</mi>\n    </mrow>\n  </msup>\n</math>",
+    "fontSize": 17.6,
+    "slide": 8
+  },
+  "EQ_8_26": {
+    "tex": "\\sigma_+=\\max(\\sigma_1,0)\\quad \\sigma_{0,\\mathrm{eff}}=\\sigma_0(V_{\\mathrm{ref}}/V_{\\mathrm{loaded}})^{1/m}",
+    "plain": "σ₊ = max(σ₁,0)     σ₀,eff = σ₀(Vref/Vloaded)^(1/m)",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>&#x3C3;</mi>\n    <mo>+</mo>\n  </msub>\n  <mo>=</mo>\n  <mo data-mjx-texclass=\"OP\" movablelimits=\"true\">max</mo>\n  <mo stretchy=\"false\">(</mo>\n  <msub>\n    <mi>&#x3C3;</mi>\n    <mn>1</mn>\n  </msub>\n  <mo>,</mo>\n  <mn>0</mn>\n  <mo stretchy=\"false\">)</mo>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <msub>\n    <mi>&#x3C3;</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mn>0</mn>\n      <mo>,</mo>\n      <mrow data-mjx-texclass=\"ORD\">\n        <mi data-mjx-auto-op=\"false\">eff</mi>\n      </mrow>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <msub>\n    <mi>&#x3C3;</mi>\n    <mn>0</mn>\n  </msub>\n  <mo stretchy=\"false\">(</mo>\n  <msub>\n    <mi>V</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mrow data-mjx-texclass=\"ORD\">\n        <mi data-mjx-auto-op=\"false\">ref</mi>\n      </mrow>\n    </mrow>\n  </msub>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo>/</mo>\n  </mrow>\n  <msub>\n    <mi>V</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mrow data-mjx-texclass=\"ORD\">\n        <mi data-mjx-auto-op=\"false\">loaded</mi>\n      </mrow>\n    </mrow>\n  </msub>\n  <msup>\n    <mo stretchy=\"false\">)</mo>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mn>1</mn>\n      <mrow data-mjx-texclass=\"ORD\">\n        <mo>/</mo>\n      </mrow>\n      <mi>m</mi>\n    </mrow>\n  </msup>\n</math>",
+    "fontSize": 16.4,
+    "slide": 8
+  },
+  "EQ_8_27": {
+    "tex": "K_{\\mathrm{eff}}=K_m+\\frac{\\sum_i f_i(K_i-K_m)A_{Ki}}{f_m+\\sum_i f_i A_{Ki}}",
+    "plain": "Keff = Km + Σᵢ fᵢ(Kᵢ−Km)AKᵢ / (fm+Σᵢ fᵢAKᵢ)",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>K</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mrow data-mjx-texclass=\"ORD\">\n        <mi data-mjx-auto-op=\"false\">eff</mi>\n      </mrow>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <msub>\n    <mi>K</mi>\n    <mi>m</mi>\n  </msub>\n  <mo>+</mo>\n  <mfrac>\n    <mrow>\n      <munder>\n        <mo data-mjx-texclass=\"OP\">&#x2211;</mo>\n        <mi>i</mi>\n      </munder>\n      <msub>\n        <mi>f</mi>\n        <mi>i</mi>\n      </msub>\n      <mo stretchy=\"false\">(</mo>\n      <msub>\n        <mi>K</mi>\n        <mi>i</mi>\n      </msub>\n      <mo>&#x2212;</mo>\n      <msub>\n        <mi>K</mi>\n        <mi>m</mi>\n      </msub>\n      <mo stretchy=\"false\">)</mo>\n      <msub>\n        <mi>A</mi>\n        <mrow data-mjx-texclass=\"ORD\">\n          <mi>K</mi>\n          <mi>i</mi>\n        </mrow>\n      </msub>\n    </mrow>\n    <mrow>\n      <msub>\n        <mi>f</mi>\n        <mi>m</mi>\n      </msub>\n      <mo>+</mo>\n      <munder>\n        <mo data-mjx-texclass=\"OP\">&#x2211;</mo>\n        <mi>i</mi>\n      </munder>\n      <msub>\n        <mi>f</mi>\n        <mi>i</mi>\n      </msub>\n      <msub>\n        <mi>A</mi>\n        <mrow data-mjx-texclass=\"ORD\">\n          <mi>K</mi>\n          <mi>i</mi>\n        </mrow>\n      </msub>\n    </mrow>\n  </mfrac>\n</math>",
+    "fontSize": 15.5,
+    "slide": 8
+  },
+  "EQ_8_28": {
+    "tex": "G_{\\mathrm{eff}}=G_m+\\frac{\\sum_i f_i(G_i-G_m)A_{Gi}}{f_m+\\sum_i f_i A_{Gi}}",
+    "plain": "Geff = Gm + Σᵢ fᵢ(Gᵢ−Gm)AGᵢ / (fm+Σᵢ fᵢAGᵢ)",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>G</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mrow data-mjx-texclass=\"ORD\">\n        <mi data-mjx-auto-op=\"false\">eff</mi>\n      </mrow>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <msub>\n    <mi>G</mi>\n    <mi>m</mi>\n  </msub>\n  <mo>+</mo>\n  <mfrac>\n    <mrow>\n      <munder>\n        <mo data-mjx-texclass=\"OP\">&#x2211;</mo>\n        <mi>i</mi>\n      </munder>\n      <msub>\n        <mi>f</mi>\n        <mi>i</mi>\n      </msub>\n      <mo stretchy=\"false\">(</mo>\n      <msub>\n        <mi>G</mi>\n        <mi>i</mi>\n      </msub>\n      <mo>&#x2212;</mo>\n      <msub>\n        <mi>G</mi>\n        <mi>m</mi>\n      </msub>\n      <mo stretchy=\"false\">)</mo>\n      <msub>\n        <mi>A</mi>\n        <mrow data-mjx-texclass=\"ORD\">\n          <mi>G</mi>\n          <mi>i</mi>\n        </mrow>\n      </msub>\n    </mrow>\n    <mrow>\n      <msub>\n        <mi>f</mi>\n        <mi>m</mi>\n      </msub>\n      <mo>+</mo>\n      <munder>\n        <mo data-mjx-texclass=\"OP\">&#x2211;</mo>\n        <mi>i</mi>\n      </munder>\n      <msub>\n        <mi>f</mi>\n        <mi>i</mi>\n      </msub>\n      <msub>\n        <mi>A</mi>\n        <mrow data-mjx-texclass=\"ORD\">\n          <mi>G</mi>\n          <mi>i</mi>\n        </mrow>\n      </msub>\n    </mrow>\n  </mfrac>\n</math>",
+    "fontSize": 15.5,
+    "slide": 8
+  },
+  "EQ_8_29": {
+    "tex": "E_{\\mathrm{eff}}=\\frac{9K_{\\mathrm{eff}}G_{\\mathrm{eff}}}{3K_{\\mathrm{eff}}+G_{\\mathrm{eff}}}\\quad\\nu_{\\mathrm{eff}}=\\frac{3K_{\\mathrm{eff}}-2G_{\\mathrm{eff}}}{2(3K_{\\mathrm{eff}}+G_{\\mathrm{eff}})}",
+    "plain": "Eeff = 9KeffGeff/(3Keff+Geff)     νeff = (3Keff−2Geff)/[2(3Keff+Geff)]",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>E</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mrow data-mjx-texclass=\"ORD\">\n        <mi data-mjx-auto-op=\"false\">eff</mi>\n      </mrow>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <mfrac>\n    <mrow>\n      <mn>9</mn>\n      <msub>\n        <mi>K</mi>\n        <mrow data-mjx-texclass=\"ORD\">\n          <mrow data-mjx-texclass=\"ORD\">\n            <mi data-mjx-auto-op=\"false\">eff</mi>\n          </mrow>\n        </mrow>\n      </msub>\n      <msub>\n        <mi>G</mi>\n        <mrow data-mjx-texclass=\"ORD\">\n          <mrow data-mjx-texclass=\"ORD\">\n            <mi data-mjx-auto-op=\"false\">eff</mi>\n          </mrow>\n        </mrow>\n      </msub>\n    </mrow>\n    <mrow>\n      <mn>3</mn>\n      <msub>\n        <mi>K</mi>\n        <mrow data-mjx-texclass=\"ORD\">\n          <mrow data-mjx-texclass=\"ORD\">\n            <mi data-mjx-auto-op=\"false\">eff</mi>\n          </mrow>\n        </mrow>\n      </msub>\n      <mo>+</mo>\n      <msub>\n        <mi>G</mi>\n        <mrow data-mjx-texclass=\"ORD\">\n          <mrow data-mjx-texclass=\"ORD\">\n            <mi data-mjx-auto-op=\"false\">eff</mi>\n          </mrow>\n        </mrow>\n      </msub>\n    </mrow>\n  </mfrac>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <msub>\n    <mi>&#x3BD;</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mrow data-mjx-texclass=\"ORD\">\n        <mi data-mjx-auto-op=\"false\">eff</mi>\n      </mrow>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <mfrac>\n    <mrow>\n      <mn>3</mn>\n      <msub>\n        <mi>K</mi>\n        <mrow data-mjx-texclass=\"ORD\">\n          <mrow data-mjx-texclass=\"ORD\">\n            <mi data-mjx-auto-op=\"false\">eff</mi>\n          </mrow>\n        </mrow>\n      </msub>\n      <mo>&#x2212;</mo>\n      <mn>2</mn>\n      <msub>\n        <mi>G</mi>\n        <mrow data-mjx-texclass=\"ORD\">\n          <mrow data-mjx-texclass=\"ORD\">\n            <mi data-mjx-auto-op=\"false\">eff</mi>\n          </mrow>\n        </mrow>\n      </msub>\n    </mrow>\n    <mrow>\n      <mn>2</mn>\n      <mo stretchy=\"false\">(</mo>\n      <mn>3</mn>\n      <msub>\n        <mi>K</mi>\n        <mrow data-mjx-texclass=\"ORD\">\n          <mrow data-mjx-texclass=\"ORD\">\n            <mi data-mjx-auto-op=\"false\">eff</mi>\n          </mrow>\n        </mrow>\n      </msub>\n      <mo>+</mo>\n      <msub>\n        <mi>G</mi>\n        <mrow data-mjx-texclass=\"ORD\">\n          <mrow data-mjx-texclass=\"ORD\">\n            <mi data-mjx-auto-op=\"false\">eff</mi>\n          </mrow>\n        </mrow>\n      </msub>\n      <mo stretchy=\"false\">)</mo>\n    </mrow>\n  </mfrac>\n</math>",
+    "fontSize": 15.2,
+    "slide": 8
+  },
+  "EQ_9_30": {
+    "tex": "z_2=\\rho z+\\sqrt{1-\\rho^2}\\,\\xi\\quad X=e^{\\mu_X+s_X z}",
+    "plain": "z₂ = ρz + √(1−ρ²) ξ     X = exp(μX + sX z)",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>z</mi>\n    <mn>2</mn>\n  </msub>\n  <mo>=</mo>\n  <mi>&#x3C1;</mi>\n  <mi>z</mi>\n  <mo>+</mo>\n  <msqrt>\n    <mn>1</mn>\n    <mo>&#x2212;</mo>\n    <msup>\n      <mi>&#x3C1;</mi>\n      <mn>2</mn>\n    </msup>\n  </msqrt>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"0.167em\"></mspace>\n  </mstyle>\n  <mi>&#x3BE;</mi>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <mi>X</mi>\n  <mo>=</mo>\n  <msup>\n    <mi>e</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <msub>\n        <mi>&#x3BC;</mi>\n        <mi>X</mi>\n      </msub>\n      <mo>+</mo>\n      <msub>\n        <mi>s</mi>\n        <mi>X</mi>\n      </msub>\n      <mi>z</mi>\n    </mrow>\n  </msup>\n</math>",
+    "fontSize": 17.6,
+    "slide": 9
+  },
+  "EQ_9_31": {
+    "tex": "s_X^2=\\ln(1+CV_X^2)\\quad\\mu_X=\\ln(\\mathbb E[X])-s_X^2/2",
+    "plain": "sX² = ln(1+CVX²)     μX = ln(E[X])−sX²/2",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msubsup>\n    <mi>s</mi>\n    <mi>X</mi>\n    <mn>2</mn>\n  </msubsup>\n  <mo>=</mo>\n  <mi>ln</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mn>1</mn>\n  <mo>+</mo>\n  <mi>C</mi>\n  <msubsup>\n    <mi>V</mi>\n    <mi>X</mi>\n    <mn>2</mn>\n  </msubsup>\n  <mo stretchy=\"false\">)</mo>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <msub>\n    <mi>&#x3BC;</mi>\n    <mi>X</mi>\n  </msub>\n  <mo>=</mo>\n  <mi>ln</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"double-struck\">E</mi>\n  </mrow>\n  <mo stretchy=\"false\">[</mo>\n  <mi>X</mi>\n  <mo stretchy=\"false\">]</mo>\n  <mo stretchy=\"false\">)</mo>\n  <mo>&#x2212;</mo>\n  <msubsup>\n    <mi>s</mi>\n    <mi>X</mi>\n    <mn>2</mn>\n  </msubsup>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo>/</mo>\n  </mrow>\n  <mn>2</mn>\n</math>",
+    "fontSize": 16.6,
+    "slide": 9
+  },
+  "EQ_9_32": {
+    "tex": "n=N/L^3\\quad SE=s/\\sqrt N\\quad h_{95}=1.96s/\\sqrt N",
+    "plain": "n = N/L³     SE = s/√N     h₉₅ = 1.96s/√N",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>n</mi>\n  <mo>=</mo>\n  <mi>N</mi>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo>/</mo>\n  </mrow>\n  <msup>\n    <mi>L</mi>\n    <mn>3</mn>\n  </msup>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <mi>S</mi>\n  <mi>E</mi>\n  <mo>=</mo>\n  <mi>s</mi>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo>/</mo>\n  </mrow>\n  <msqrt>\n    <mi>N</mi>\n  </msqrt>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <msub>\n    <mi>h</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mn>95</mn>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <mn>1.96</mn>\n  <mi>s</mi>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo>/</mo>\n  </mrow>\n  <msqrt>\n    <mi>N</mi>\n  </msqrt>\n</math>",
+    "fontSize": 17,
+    "slide": 9
+  },
+  "EQ_10_33": {
+    "tex": "z_{ij}=(\\pi_{ij}-1+u_{ij})/N",
+    "plain": "zᵢⱼ = (πᵢⱼ−1+uᵢⱼ)/N",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>z</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mi>i</mi>\n      <mi>j</mi>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <mo stretchy=\"false\">(</mo>\n  <msub>\n    <mi>&#x3C0;</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mi>i</mi>\n      <mi>j</mi>\n    </mrow>\n  </msub>\n  <mo>&#x2212;</mo>\n  <mn>1</mn>\n  <mo>+</mo>\n  <msub>\n    <mi>u</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mi>i</mi>\n      <mi>j</mi>\n    </mrow>\n  </msub>\n  <mo stretchy=\"false\">)</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo>/</mo>\n  </mrow>\n  <mi>N</mi>\n</math>",
+    "fontSize": 17,
+    "slide": 10
+  },
+  "EQ_10_34": {
+    "tex": "EE_j=\\frac{f(z+\\delta e_j)-f(z)}{\\delta}",
+    "plain": "EEⱼ = [f(z+δeⱼ)−f(z)]/δ",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>E</mi>\n  <msub>\n    <mi>E</mi>\n    <mi>j</mi>\n  </msub>\n  <mo>=</mo>\n  <mfrac>\n    <mrow>\n      <mi>f</mi>\n      <mo stretchy=\"false\">(</mo>\n      <mi>z</mi>\n      <mo>+</mo>\n      <mi>&#x3B4;</mi>\n      <msub>\n        <mi>e</mi>\n        <mi>j</mi>\n      </msub>\n      <mo stretchy=\"false\">)</mo>\n      <mo>&#x2212;</mo>\n      <mi>f</mi>\n      <mo stretchy=\"false\">(</mo>\n      <mi>z</mi>\n      <mo stretchy=\"false\">)</mo>\n    </mrow>\n    <mi>&#x3B4;</mi>\n  </mfrac>\n</math>",
+    "fontSize": 17,
+    "slide": 10
+  },
+  "EQ_10_35": {
+    "tex": "\\mu_j^*=\\operatorname{mean}(|EE_j|)",
+    "plain": "μⱼ* = mean(|EEⱼ|)",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msubsup>\n    <mi>&#x3BC;</mi>\n    <mi>j</mi>\n    <mo>&#x2217;</mo>\n  </msubsup>\n  <mo>=</mo>\n  <mi>mean</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo stretchy=\"false\">|</mo>\n  </mrow>\n  <mi>E</mi>\n  <msub>\n    <mi>E</mi>\n    <mi>j</mi>\n  </msub>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo stretchy=\"false\">|</mo>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n</math>",
+    "fontSize": 17,
+    "slide": 10
+  },
+  "EQ_10_36": {
+    "tex": "S_j=\\frac{\\operatorname{mean}[y_B(y_{AB}-y_A)]}{V}",
+    "plain": "Sⱼ = mean[yB(yAB−yA)]/V",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>S</mi>\n    <mi>j</mi>\n  </msub>\n  <mo>=</mo>\n  <mfrac>\n    <mrow>\n      <mi>mean</mi>\n      <mo stretchy=\"false\">[</mo>\n      <msub>\n        <mi>y</mi>\n        <mi>B</mi>\n      </msub>\n      <mo stretchy=\"false\">(</mo>\n      <msub>\n        <mi>y</mi>\n        <mrow data-mjx-texclass=\"ORD\">\n          <mi>A</mi>\n          <mi>B</mi>\n        </mrow>\n      </msub>\n      <mo>&#x2212;</mo>\n      <msub>\n        <mi>y</mi>\n        <mi>A</mi>\n      </msub>\n      <mo stretchy=\"false\">)</mo>\n      <mo stretchy=\"false\">]</mo>\n    </mrow>\n    <mi>V</mi>\n  </mfrac>\n</math>",
+    "fontSize": 16.7,
+    "slide": 10
+  },
+  "EQ_10_37": {
+    "tex": "ST_j=\\frac{\\operatorname{mean}[(y_A-y_{AB})^2]}{2V}",
+    "plain": "STⱼ = mean[(yA−yAB)²]/(2V)",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>S</mi>\n  <msub>\n    <mi>T</mi>\n    <mi>j</mi>\n  </msub>\n  <mo>=</mo>\n  <mfrac>\n    <mrow>\n      <mi>mean</mi>\n      <mo stretchy=\"false\">[</mo>\n      <mo stretchy=\"false\">(</mo>\n      <msub>\n        <mi>y</mi>\n        <mi>A</mi>\n      </msub>\n      <mo>&#x2212;</mo>\n      <msub>\n        <mi>y</mi>\n        <mrow data-mjx-texclass=\"ORD\">\n          <mi>A</mi>\n          <mi>B</mi>\n        </mrow>\n      </msub>\n      <msup>\n        <mo stretchy=\"false\">)</mo>\n        <mn>2</mn>\n      </msup>\n      <mo stretchy=\"false\">]</mo>\n    </mrow>\n    <mrow>\n      <mn>2</mn>\n      <mi>V</mi>\n    </mrow>\n  </mfrac>\n</math>",
+    "fontSize": 16.7,
+    "slide": 10
+  },
+  "EQ_11_38": {
+    "tex": "\\mathbf x=[D,h,n]",
+    "plain": "x = [D, h, n]",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"bold\">x</mi>\n  </mrow>\n  <mo>=</mo>\n  <mo stretchy=\"false\">[</mo>\n  <mi>D</mi>\n  <mo>,</mo>\n  <mi>h</mi>\n  <mo>,</mo>\n  <mi>n</mi>\n  <mo stretchy=\"false\">]</mo>\n</math>",
+    "fontSize": 17.8,
+    "slide": 11
+  },
+  "EQ_11_39": {
+    "tex": "J=-(C+0.6P_r)+0.8\\frac{\\max(\\phi-0.05,0)}{0.05}",
+    "plain": "J = −(C+0.6Pr) + 0.8 max(φ−0.05,0)/0.05",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>J</mi>\n  <mo>=</mo>\n  <mo>&#x2212;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>C</mi>\n  <mo>+</mo>\n  <mn>0.6</mn>\n  <msub>\n    <mi>P</mi>\n    <mi>r</mi>\n  </msub>\n  <mo stretchy=\"false\">)</mo>\n  <mo>+</mo>\n  <mn>0.8</mn>\n  <mfrac>\n    <mrow>\n      <mo data-mjx-texclass=\"OP\" movablelimits=\"true\">max</mo>\n      <mo stretchy=\"false\">(</mo>\n      <mi>&#x3D5;</mi>\n      <mo>&#x2212;</mo>\n      <mn>0.05</mn>\n      <mo>,</mo>\n      <mn>0</mn>\n      <mo stretchy=\"false\">)</mo>\n    </mrow>\n    <mn>0.05</mn>\n  </mfrac>\n</math>",
+    "fontSize": 16.6,
+    "slide": 11
+  },
+  "EQ_11_40": {
+    "tex": "\\mathbf c=[(h_{\\min}-h)/\\Delta h,(h-h_{\\max})/\\Delta h,(\\phi-\\phi_{\\max})/\\phi_{\\max}]^T\\leq0",
+    "plain": "c = [(hmin−h)/Δh, (h−hmax)/Δh, (φ−φmax)/φmax]ᵀ ≤ 0",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"bold\">c</mi>\n  </mrow>\n  <mo>=</mo>\n  <mo stretchy=\"false\">[</mo>\n  <mo stretchy=\"false\">(</mo>\n  <msub>\n    <mi>h</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mo data-mjx-texclass=\"OP\" movablelimits=\"true\">min</mo>\n    </mrow>\n  </msub>\n  <mo>&#x2212;</mo>\n  <mi>h</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo>/</mo>\n  </mrow>\n  <mi mathvariant=\"normal\">&#x394;</mi>\n  <mi>h</mi>\n  <mo>,</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>h</mi>\n  <mo>&#x2212;</mo>\n  <msub>\n    <mi>h</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mo data-mjx-texclass=\"OP\" movablelimits=\"true\">max</mo>\n    </mrow>\n  </msub>\n  <mo stretchy=\"false\">)</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo>/</mo>\n  </mrow>\n  <mi mathvariant=\"normal\">&#x394;</mi>\n  <mi>h</mi>\n  <mo>,</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>&#x3D5;</mi>\n  <mo>&#x2212;</mo>\n  <msub>\n    <mi>&#x3D5;</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mo data-mjx-texclass=\"OP\" movablelimits=\"true\">max</mo>\n    </mrow>\n  </msub>\n  <mo stretchy=\"false\">)</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo>/</mo>\n  </mrow>\n  <msub>\n    <mi>&#x3D5;</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mo data-mjx-texclass=\"OP\" movablelimits=\"true\">max</mo>\n    </mrow>\n  </msub>\n  <msup>\n    <mo stretchy=\"false\">]</mo>\n    <mi>T</mi>\n  </msup>\n  <mo>&#x2264;</mo>\n  <mn>0</mn>\n</math>",
+    "fontSize": 14,
+    "slide": 11
+  },
+  "EQ_12_41": {
+    "tex": "H_i(F)=\\sum_j \\frac{w_{ij}}{V_{\\mathrm{ref}}}\\left(\\frac{q_{ij}F}{\\sigma_0F_{i,\\mathrm{ref}}}\\right)^m",
+    "plain": "Hᵢ(F) = Σⱼ (wᵢⱼ/Vref)[qᵢⱼ F/(σ₀Fᵢ,ref)]ᵐ",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>H</mi>\n    <mi>i</mi>\n  </msub>\n  <mo stretchy=\"false\">(</mo>\n  <mi>F</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <munder>\n    <mo data-mjx-texclass=\"OP\">&#x2211;</mo>\n    <mi>j</mi>\n  </munder>\n  <mfrac>\n    <msub>\n      <mi>w</mi>\n      <mrow data-mjx-texclass=\"ORD\">\n        <mi>i</mi>\n        <mi>j</mi>\n      </mrow>\n    </msub>\n    <msub>\n      <mi>V</mi>\n      <mrow data-mjx-texclass=\"ORD\">\n        <mrow data-mjx-texclass=\"ORD\">\n          <mi data-mjx-auto-op=\"false\">ref</mi>\n        </mrow>\n      </mrow>\n    </msub>\n  </mfrac>\n  <msup>\n    <mrow data-mjx-texclass=\"INNER\">\n      <mo data-mjx-texclass=\"OPEN\">(</mo>\n      <mfrac>\n        <mrow>\n          <msub>\n            <mi>q</mi>\n            <mrow data-mjx-texclass=\"ORD\">\n              <mi>i</mi>\n              <mi>j</mi>\n            </mrow>\n          </msub>\n          <mi>F</mi>\n        </mrow>\n        <mrow>\n          <msub>\n            <mi>&#x3C3;</mi>\n            <mn>0</mn>\n          </msub>\n          <msub>\n            <mi>F</mi>\n            <mrow data-mjx-texclass=\"ORD\">\n              <mi>i</mi>\n              <mo>,</mo>\n              <mrow data-mjx-texclass=\"ORD\">\n                <mi data-mjx-auto-op=\"false\">ref</mi>\n              </mrow>\n            </mrow>\n          </msub>\n        </mrow>\n      </mfrac>\n      <mo data-mjx-texclass=\"CLOSE\">)</mo>\n    </mrow>\n    <mi>m</mi>\n  </msup>\n</math>",
+    "fontSize": 17.4,
+    "slide": 12
+  },
+  "EQ_12_42": {
+    "tex": "\\ell_{\\mathrm{exact}}=\\ln(m)+\\ln H(F)-\\ln F-H(F)",
+    "plain": "ℓexact = ln m + ln H(F) − ln F − H(F)",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>&#x2113;</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mrow data-mjx-texclass=\"ORD\">\n        <mi data-mjx-auto-op=\"false\">exact</mi>\n      </mrow>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <mi>ln</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>m</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>+</mo>\n  <mi>ln</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mi>H</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>F</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>&#x2212;</mo>\n  <mi>ln</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mi>F</mi>\n  <mo>&#x2212;</mo>\n  <mi>H</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>F</mi>\n  <mo stretchy=\"false\">)</mo>\n</math>",
+    "fontSize": 17.1,
+    "slide": 12
+  },
+  "EQ_12_43": {
+    "tex": "\\ell_{\\mathrm{right}}=-H(F_L)\\quad S(F)=e^{-H(F)}",
+    "plain": "ℓright = −H(FL)     S(F) = e⁻ᴴ⁽ᶠ⁾",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>&#x2113;</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mrow data-mjx-texclass=\"ORD\">\n        <mi data-mjx-auto-op=\"false\">right</mi>\n      </mrow>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <mo>&#x2212;</mo>\n  <mi>H</mi>\n  <mo stretchy=\"false\">(</mo>\n  <msub>\n    <mi>F</mi>\n    <mi>L</mi>\n  </msub>\n  <mo stretchy=\"false\">)</mo>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <mi>S</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>F</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <msup>\n    <mi>e</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mo>&#x2212;</mo>\n      <mi>H</mi>\n      <mo stretchy=\"false\">(</mo>\n      <mi>F</mi>\n      <mo stretchy=\"false\">)</mo>\n    </mrow>\n  </msup>\n</math>",
+    "fontSize": 17.1,
+    "slide": 12
+  },
+  "EQ_12_44": {
+    "tex": "\\ell_{\\mathrm{interval}}=\\ln[S(F_L)-S(F_U)]",
+    "plain": "ℓinterval = ln[S(FL)−S(FU)]",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>&#x2113;</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mrow data-mjx-texclass=\"ORD\">\n        <mi data-mjx-auto-op=\"false\">interval</mi>\n      </mrow>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <mi>ln</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mo stretchy=\"false\">[</mo>\n  <mi>S</mi>\n  <mo stretchy=\"false\">(</mo>\n  <msub>\n    <mi>F</mi>\n    <mi>L</mi>\n  </msub>\n  <mo stretchy=\"false\">)</mo>\n  <mo>&#x2212;</mo>\n  <mi>S</mi>\n  <mo stretchy=\"false\">(</mo>\n  <msub>\n    <mi>F</mi>\n    <mi>U</mi>\n  </msub>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">]</mo>\n</math>",
+    "fontSize": 17.1,
+    "slide": 12
+  },
+  "EQ_12_45": {
+    "tex": "\\ell_{\\mathrm{interval}}=-H(F_L)+\\ln(1-e^{-\\Delta H})\\quad\\Delta H=H(F_U)-H(F_L)",
+    "plain": "ℓinterval = −H(FL)+ln(1−exp(−ΔH))     ΔH = H(FU)−H(FL)",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>&#x2113;</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mrow data-mjx-texclass=\"ORD\">\n        <mi data-mjx-auto-op=\"false\">interval</mi>\n      </mrow>\n    </mrow>\n  </msub>\n  <mo>=</mo>\n  <mo>&#x2212;</mo>\n  <mi>H</mi>\n  <mo stretchy=\"false\">(</mo>\n  <msub>\n    <mi>F</mi>\n    <mi>L</mi>\n  </msub>\n  <mo stretchy=\"false\">)</mo>\n  <mo>+</mo>\n  <mi>ln</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mn>1</mn>\n  <mo>&#x2212;</mo>\n  <msup>\n    <mi>e</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mo>&#x2212;</mo>\n      <mi mathvariant=\"normal\">&#x394;</mi>\n      <mi>H</mi>\n    </mrow>\n  </msup>\n  <mo stretchy=\"false\">)</mo>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <mi mathvariant=\"normal\">&#x394;</mi>\n  <mi>H</mi>\n  <mo>=</mo>\n  <mi>H</mi>\n  <mo stretchy=\"false\">(</mo>\n  <msub>\n    <mi>F</mi>\n    <mi>U</mi>\n  </msub>\n  <mo stretchy=\"false\">)</mo>\n  <mo>&#x2212;</mo>\n  <mi>H</mi>\n  <mo stretchy=\"false\">(</mo>\n  <msub>\n    <mi>F</mi>\n    <mi>L</mi>\n  </msub>\n  <mo stretchy=\"false\">)</mo>\n</math>",
+    "fontSize": 15.2,
+    "slide": 12
+  },
+  "EQ_12_46": {
+    "tex": "F_L",
+    "plain": "F_L",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>F</mi>\n    <mi>L</mi>\n  </msub>\n</math>",
+    "fontSize": 11.2,
+    "slide": 12
+  },
+  "EQ_12_47": {
+    "tex": "F_L",
+    "plain": "F_L",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>F</mi>\n    <mi>L</mi>\n  </msub>\n</math>",
+    "fontSize": 11.2,
+    "slide": 12
+  },
+  "EQ_12_48": {
+    "tex": "F_U",
+    "plain": "F_U",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mi>F</mi>\n    <mi>U</mi>\n  </msub>\n</math>",
+    "fontSize": 11.2,
+    "slide": 12
+  },
+  "EQ_13_49": {
+    "tex": "\\mathbf y=[\\alpha,\\beta,c_p,c_a,T]^T\\quad k(T)=A\\exp[-E_a/(RT)]",
+    "plain": "y = [α, β, cp, ca, T]ᵀ     k(T) = A exp[−Ea/(RT)]",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"bold\">y</mi>\n  </mrow>\n  <mo>=</mo>\n  <mo stretchy=\"false\">[</mo>\n  <mi>&#x3B1;</mi>\n  <mo>,</mo>\n  <mi>&#x3B2;</mi>\n  <mo>,</mo>\n  <msub>\n    <mi>c</mi>\n    <mi>p</mi>\n  </msub>\n  <mo>,</mo>\n  <msub>\n    <mi>c</mi>\n    <mi>a</mi>\n  </msub>\n  <mo>,</mo>\n  <mi>T</mi>\n  <msup>\n    <mo stretchy=\"false\">]</mo>\n    <mi>T</mi>\n  </msup>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <mi>k</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>T</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mi>A</mi>\n  <mi>exp</mi>\n  <mo data-mjx-texclass=\"NONE\">&#x2061;</mo>\n  <mo stretchy=\"false\">[</mo>\n  <mo>&#x2212;</mo>\n  <msub>\n    <mi>E</mi>\n    <mi>a</mi>\n  </msub>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo>/</mo>\n  </mrow>\n  <mo stretchy=\"false\">(</mo>\n  <mi>R</mi>\n  <mi>T</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo stretchy=\"false\">]</mo>\n</math>",
+    "fontSize": 17.1,
+    "slide": 13
+  },
+  "EQ_13_50": {
+    "tex": "\\dot\\alpha=k_pc_a(1-\\alpha)^{n_R}\\quad \\dot\\beta=k_xc_a\\max(\\alpha-\\beta,0)",
+    "plain": "α̇ = kp ca (1−α)ⁿᴿ     β̇ = kx ca max(α−β,0)",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mrow data-mjx-texclass=\"ORD\">\n    <mover>\n      <mi>&#x3B1;</mi>\n      <mo>&#x2D9;</mo>\n    </mover>\n  </mrow>\n  <mo>=</mo>\n  <msub>\n    <mi>k</mi>\n    <mi>p</mi>\n  </msub>\n  <msub>\n    <mi>c</mi>\n    <mi>a</mi>\n  </msub>\n  <mo stretchy=\"false\">(</mo>\n  <mn>1</mn>\n  <mo>&#x2212;</mo>\n  <mi>&#x3B1;</mi>\n  <msup>\n    <mo stretchy=\"false\">)</mo>\n    <mrow data-mjx-texclass=\"ORD\">\n      <msub>\n        <mi>n</mi>\n        <mi>R</mi>\n      </msub>\n    </mrow>\n  </msup>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mover>\n      <mi>&#x3B2;</mi>\n      <mo>&#x2D9;</mo>\n    </mover>\n  </mrow>\n  <mo>=</mo>\n  <msub>\n    <mi>k</mi>\n    <mi>x</mi>\n  </msub>\n  <msub>\n    <mi>c</mi>\n    <mi>a</mi>\n  </msub>\n  <mo data-mjx-texclass=\"OP\" movablelimits=\"true\">max</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>&#x3B1;</mi>\n  <mo>&#x2212;</mo>\n  <mi>&#x3B2;</mi>\n  <mo>,</mo>\n  <mn>0</mn>\n  <mo stretchy=\"false\">)</mo>\n</math>",
+    "fontSize": 17,
+    "slide": 13
+  },
+  "EQ_13_51": {
+    "tex": "\\dot c_p=-k_ac_p\\quad \\dot c_a=k_ac_p-k_dc_a",
+    "plain": "ċp = −ka cp     ċa = ka cp − kd ca",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <msub>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mover>\n        <mi>c</mi>\n        <mo>&#x2D9;</mo>\n      </mover>\n    </mrow>\n    <mi>p</mi>\n  </msub>\n  <mo>=</mo>\n  <mo>&#x2212;</mo>\n  <msub>\n    <mi>k</mi>\n    <mi>a</mi>\n  </msub>\n  <msub>\n    <mi>c</mi>\n    <mi>p</mi>\n  </msub>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <msub>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mover>\n        <mi>c</mi>\n        <mo>&#x2D9;</mo>\n      </mover>\n    </mrow>\n    <mi>a</mi>\n  </msub>\n  <mo>=</mo>\n  <msub>\n    <mi>k</mi>\n    <mi>a</mi>\n  </msub>\n  <msub>\n    <mi>c</mi>\n    <mi>p</mi>\n  </msub>\n  <mo>&#x2212;</mo>\n  <msub>\n    <mi>k</mi>\n    <mi>d</mi>\n  </msub>\n  <msub>\n    <mi>c</mi>\n    <mi>a</mi>\n  </msub>\n</math>",
+    "fontSize": 17,
+    "slide": 13
+  },
+  "EQ_13_52": {
+    "tex": "\\dot T=(Q_\\alpha\\dot\\alpha+Q_\\beta\\dot\\beta)/C_p-(T-T_{\\mathrm{amb}})/\\tau_T",
+    "plain": "Ṫ = (Qαα̇+Qββ̇)/Cp − (T−Tamb)/τT",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mrow data-mjx-texclass=\"ORD\">\n    <mover>\n      <mi>T</mi>\n      <mo>&#x2D9;</mo>\n    </mover>\n  </mrow>\n  <mo>=</mo>\n  <mo stretchy=\"false\">(</mo>\n  <msub>\n    <mi>Q</mi>\n    <mi>&#x3B1;</mi>\n  </msub>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mover>\n      <mi>&#x3B1;</mi>\n      <mo>&#x2D9;</mo>\n    </mover>\n  </mrow>\n  <mo>+</mo>\n  <msub>\n    <mi>Q</mi>\n    <mi>&#x3B2;</mi>\n  </msub>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mover>\n      <mi>&#x3B2;</mi>\n      <mo>&#x2D9;</mo>\n    </mover>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo>/</mo>\n  </mrow>\n  <msub>\n    <mi>C</mi>\n    <mi>p</mi>\n  </msub>\n  <mo>&#x2212;</mo>\n  <mo stretchy=\"false\">(</mo>\n  <mi>T</mi>\n  <mo>&#x2212;</mo>\n  <msub>\n    <mi>T</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mrow data-mjx-texclass=\"ORD\">\n        <mi data-mjx-auto-op=\"false\">amb</mi>\n      </mrow>\n    </mrow>\n  </msub>\n  <mo stretchy=\"false\">)</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo>/</mo>\n  </mrow>\n  <msub>\n    <mi>&#x3C4;</mi>\n    <mi>T</mi>\n  </msub>\n</math>",
+    "fontSize": 17,
+    "slide": 13
+  },
+  "EQ_13_53": {
+    "tex": "\\alpha(t)=1-e^{-at}\\quad \\beta(t)=1-\\frac{be^{-at}-ae^{-bt}}{b-a}",
+    "plain": "α(t) = 1−e⁻ᵃᵗ     β(t) = 1−(be⁻ᵃᵗ−ae⁻ᵇᵗ)/(b−a)",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi>&#x3B1;</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>t</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mn>1</mn>\n  <mo>&#x2212;</mo>\n  <msup>\n    <mi>e</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mo>&#x2212;</mo>\n      <mi>a</mi>\n      <mi>t</mi>\n    </mrow>\n  </msup>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <mi>&#x3B2;</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mi>t</mi>\n  <mo stretchy=\"false\">)</mo>\n  <mo>=</mo>\n  <mn>1</mn>\n  <mo>&#x2212;</mo>\n  <mfrac>\n    <mrow>\n      <mi>b</mi>\n      <msup>\n        <mi>e</mi>\n        <mrow data-mjx-texclass=\"ORD\">\n          <mo>&#x2212;</mo>\n          <mi>a</mi>\n          <mi>t</mi>\n        </mrow>\n      </msup>\n      <mo>&#x2212;</mo>\n      <mi>a</mi>\n      <msup>\n        <mi>e</mi>\n        <mrow data-mjx-texclass=\"ORD\">\n          <mo>&#x2212;</mo>\n          <mi>b</mi>\n          <mi>t</mi>\n        </mrow>\n      </msup>\n    </mrow>\n    <mrow>\n      <mi>b</mi>\n      <mo>&#x2212;</mo>\n      <mi>a</mi>\n    </mrow>\n  </mfrac>\n</math>",
+    "fontSize": 18,
+    "slide": 13
+  },
+  "EQ_14_54": {
+    "tex": "\\boldsymbol\\Sigma=Q\\Lambda Q^T\\quad \\mathbf x=\\boldsymbol\\mu+Q\\Lambda^{1/2}\\mathbf z",
+    "plain": "Σ = QΛQᵀ     x = μ + QΛ¹ᐟ²z",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mi mathvariant=\"bold\">&#x3A3;</mi>\n  <mo>=</mo>\n  <mi>Q</mi>\n  <mi mathvariant=\"normal\">&#x39B;</mi>\n  <msup>\n    <mi>Q</mi>\n    <mi>T</mi>\n  </msup>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"bold\">x</mi>\n  </mrow>\n  <mo>=</mo>\n  <mi mathvariant=\"bold-italic\">&#x3BC;</mi>\n  <mo>+</mo>\n  <mi>Q</mi>\n  <msup>\n    <mi mathvariant=\"normal\">&#x39B;</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mn>1</mn>\n      <mrow data-mjx-texclass=\"ORD\">\n        <mo>/</mo>\n      </mrow>\n      <mn>2</mn>\n    </mrow>\n  </msup>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi mathvariant=\"bold\">z</mi>\n  </mrow>\n</math>",
+    "fontSize": 19,
+    "slide": 14
+  },
+  "EQ_14_55": {
+    "tex": "\\mathrm{RMSE}=\\sqrt{\\operatorname{mean}(e_i^2)}\\quad \\mathrm{MAE}=\\operatorname{mean}(|e_i|)",
+    "plain": "RMSE = √mean(eᵢ²)     MAE = mean(|eᵢ|)",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi data-mjx-auto-op=\"false\">RMSE</mi>\n  </mrow>\n  <mo>=</mo>\n  <msqrt>\n    <mi>mean</mi>\n    <mo stretchy=\"false\">(</mo>\n    <msubsup>\n      <mi>e</mi>\n      <mi>i</mi>\n      <mn>2</mn>\n    </msubsup>\n    <mo stretchy=\"false\">)</mo>\n  </msqrt>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi data-mjx-auto-op=\"false\">MAE</mi>\n  </mrow>\n  <mo>=</mo>\n  <mi>mean</mi>\n  <mo stretchy=\"false\">(</mo>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo stretchy=\"false\">|</mo>\n  </mrow>\n  <msub>\n    <mi>e</mi>\n    <mi>i</mi>\n  </msub>\n  <mrow data-mjx-texclass=\"ORD\">\n    <mo stretchy=\"false\">|</mo>\n  </mrow>\n  <mo stretchy=\"false\">)</mo>\n</math>",
+    "fontSize": 17.7,
+    "slide": 14
+  },
+  "EQ_14_56": {
+    "tex": "\\mathrm{MARE}=\\operatorname*{mean}_{y_i\\ne0}\\left|e_i/y_i\\right|\\quad e_i=\\hat y_i-y_i",
+    "plain": "MARE = mean over yᵢ≠0 of |eᵢ/yᵢ|     eᵢ = ŷᵢ−yᵢ",
+    "mml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\">\n  <mrow data-mjx-texclass=\"ORD\">\n    <mi data-mjx-auto-op=\"false\">MARE</mi>\n  </mrow>\n  <mo>=</mo>\n  <msub>\n    <mi>mean</mi>\n    <mrow data-mjx-texclass=\"ORD\">\n      <msub>\n        <mi>y</mi>\n        <mi>i</mi>\n      </msub>\n      <mo>&#x2260;</mo>\n      <mn>0</mn>\n    </mrow>\n  </msub>\n  <mrow data-mjx-texclass=\"INNER\">\n    <mo data-mjx-texclass=\"OPEN\">|</mo>\n    <msub>\n      <mi>e</mi>\n      <mi>i</mi>\n    </msub>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mo>/</mo>\n    </mrow>\n    <msub>\n      <mi>y</mi>\n      <mi>i</mi>\n    </msub>\n    <mo data-mjx-texclass=\"CLOSE\">|</mo>\n  </mrow>\n  <mstyle scriptlevel=\"0\">\n    <mspace width=\"1em\"></mspace>\n  </mstyle>\n  <msub>\n    <mi>e</mi>\n    <mi>i</mi>\n  </msub>\n  <mo>=</mo>\n  <msub>\n    <mrow data-mjx-texclass=\"ORD\">\n      <mover>\n        <mi>y</mi>\n        <mo stretchy=\"false\">^</mo>\n      </mover>\n    </mrow>\n    <mi>i</mi>\n  </msub>\n  <mo>&#x2212;</mo>\n  <msub>\n    <mi>y</mi>\n    <mi>i</mi>\n  </msub>\n</math>",
+    "fontSize": 17.4,
+    "slide": 14
+  }
+}

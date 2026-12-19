@@ -1,0 +1,119 @@
+{
+  "id": "REF_BROWN_2004_NEAT_EPON828_DETA12_G01_GEOMETRY",
+  "reference_scope": "Neat matrix fracture reference applied conditionally to a preserved G01 geometry. G01 shell and cavity are numerical assignments.",
+  "nominal_material": {
+    "matrix_resin": "EPON 828 DGEBA",
+    "matrix_hardener": "Ancamine DETA",
+    "mix_ratio_mass_resin_to_hardener": [
+      100,
+      12
+    ],
+    "cure": [
+      {
+        "temperature": "room, numerical value unreported",
+        "duration_h": 24
+      },
+      {
+        "temperature_degC": 30,
+        "duration_h": 24
+      }
+    ],
+    "nominal_young_modulus_Pa": 3400000000.0,
+    "young_modulus_reported_spread_Pa": 100000000.0,
+    "ultimate_tensile_strength_Pa": 39000000.0,
+    "ultimate_tensile_reported_spread_Pa": 4000000.0,
+    "density_kg_m3": 1160,
+    "mode_I_toughness_Pa_sqrt_m": 550000.0,
+    "mode_I_toughness_reported_spread_Pa_sqrt_m": 40000.0,
+    "test": "Razor-precracked, pin-loaded TDCB, displacement control at 5 um/s.",
+    "precrack_plastic_zone_reported_um": 37.5,
+    "poisson_assumed": 0.35,
+    "plane_strain_GI_nominal_J_m2": 78.0716911764706,
+    "plane_strain_GI_sensitivity_J_m2": [
+      65.21078571428572,
+      92.56295454545455
+    ],
+    "plane_strain_GI_sensitivity_scope": "Independent reported E and KIc corner combinations at fixed assumed Poisson ratio. Not a confidence interval.",
+    "capsules_in_matrix_property_baseline": 0,
+    "catalyst_in_matrix_property_baseline": 0,
+    "sources": [
+      "https://doi.org/10.1023/B:JMSC.0000016173.73733.dc",
+      "https://www.ideals.illinois.edu/items/306/bitstreams/2135/data.pdf",
+      "Figures 1 and 7, published Tables I and II, Sections 2.1 and 2.2"
+    ]
+  },
+  "liquid_reference": {
+    "id": "DCPD94_X2340_20C_CONDITIONAL",
+    "initial_absolute_pressure_Pa": null,
+    "equilibrium_vapor_pressure_Pa_at_20C": 186,
+    "melting_interval_degC": [
+      10,
+      15
+    ],
+    "dynamic_viscosity_Pa_s_at_20C": 0.004,
+    "density_kg_m3_at_30C": [
+      965,
+      980
+    ],
+    "supplier_reference": "https://www.shell.com/content/dam/shell/assets/en/business-functions/product/chemical/documents/v1/chs-dicyclopentadiene-94-pct-rev-7.pdf",
+    "liquid_bulk_modulus_fixture_Pa": 1500000000.0,
+    "cavitation_onset_pressure_Pa": null,
+    "liquid_fill_fraction": null,
+    "dissolved_gas_concentration": null,
+    "qualification": "Supplier reference only. Vapor pressure gives equilibrium liquid-vapor coexistence, without identifying capsule nucleation or cavitation threshold."
+  },
+  "G01_actual_records": {
+    "matrix_young_modulus_assignment_Pa": 3400000000.0,
+    "matrix_poisson_assignment": 0.35,
+    "nominal_shell_family": "PMMA",
+    "shell_modulus_assignment_Pa": 3120000000.0,
+    "shell_poisson_assignment": 0.37,
+    "core_bulk_assignment_Pa": 1500000000.0,
+    "core_density_assignment_kg_m3": 970,
+    "liquid_candidate": "DCPD",
+    "physical_matrix_identity": null,
+    "physical_cure": null,
+    "shell_failure_calibration": null,
+    "interface_fracture_calibration": null,
+    "physical_transfer_approved": false,
+    "selection": "Conditional material screen; 3.40 GPa agrees with the nominal Brown matrix modulus already used in G01. A change to material-name metadata alone is not a new mechanical prediction.",
+    "native_model_note": "The Brown capsules used a urea-formaldehyde shell with reported thickness 190 \u00b1 30 nm. Their composite strength and shell behavior do not calibrate the 1.8 um nominal PMMA shell."
+  },
+  "source_records": [
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v08/MATERIAL_PROPERTY_TRACEABILITY.csv",
+      "sha256": "29491cdf82b58110e51f5cb9bf4754409cd731378e6898ae3eb5fe281bb0c2bb",
+      "bytes": 16116
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v08/MECHANICAL_V08_FINAL_PREVIEW.dat",
+      "sha256": "98db4243d9b9e35f41b32a3f96f27c7d4d92b091dd0b7fe074c35868c7b645a4",
+      "bytes": 22569574
+    },
+    {
+      "path": "config/matlab18_target_inputs.template.json",
+      "sha256": "27e8460a1c64291f9066f9c08234bc1b76751e38bb8c115eab47c9d966512142",
+      "bytes": 1716
+    },
+    {
+      "path": "materials/candidates.json",
+      "sha256": "d46983cfa4dfb58ef902c90b911fcf8b00b5148597c8c3e569925de5bff4f858",
+      "bytes": 532
+    },
+    {
+      "path": "imports/analytical-9e20085dd0f6/research/PAPER_BY_PAPER_EXTRACTION/F22_B_JMSC.0000016173.73733.dc.pdf.md",
+      "sha256": "00a419664404004fd19573e75cc70a980fe2ace89de535e0e91fa6fb7ceebdf4",
+      "bytes": 31926
+    },
+    {
+      "path": "research/phase11/v20261106_desktop_02/sources/Shell_DCPD94_rev7.pdf",
+      "sha256": "9f5eb51460c4f97d78333130aa0d55d260fc2e6f9e72d0f8d43649e61a9a58f2",
+      "bytes": 348444
+    },
+    {
+      "path": "research/literature/v20261109_master_01/FULL_CORPUS_REVIEW_RESULT.json",
+      "sha256": "e39cdb90e80c8e9aa2c5fabae0ca423a653b97e5198cd7f7a2aaefa38ceba352",
+      "bytes": 17664
+    }
+  ]
+}

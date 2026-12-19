@@ -1,0 +1,168 @@
+{
+  "exit_code": 0,
+  "result": {
+    "ts": 1794114129679,
+    "channelOrder": [
+      "telegram",
+      "whatsapp"
+    ],
+    "channelLabels": {
+      "telegram": "Telegram",
+      "whatsapp": "WhatsApp"
+    },
+    "channelDetailLabels": {
+      "telegram": "Telegram Bot",
+      "whatsapp": "WhatsApp Web"
+    },
+    "channelSystemImages": {
+      "telegram": "paperplane",
+      "whatsapp": "message"
+    },
+    "channelMeta": [
+      {
+        "id": "telegram",
+        "label": "Telegram",
+        "detailLabel": "Telegram Bot",
+        "systemImage": "paperplane"
+      },
+      {
+        "id": "whatsapp",
+        "label": "WhatsApp",
+        "detailLabel": "WhatsApp Web",
+        "systemImage": "message"
+      }
+    ],
+    "eventLoop": {
+      "degraded": false,
+      "degradedSinceMs": null,
+      "reasons": [],
+      "intervalMs": 1006.4135000035167,
+      "delayP99Ms": 144,
+      "delayMaxMs": 144,
+      "utilization": 0.242,
+      "cpuCoreRatio": 0.279,
+      "cpuBreakdown": {
+        "mainThreadCoreRatio": 0.218,
+        "hostUtilization": 0.138,
+        "hostCpuCount": 28,
+        "workerCoreRatio": 0,
+        "otherThreadsCoreRatio": 0.061
+      }
+    },
+    "channels": {
+      "telegram": {
+        "lastStartAt": 1794056817085,
+        "lastStopAt": 1794056818770,
+        "restartPending": false,
+        "reconnectAttempts": 0,
+        "lifecycle": "blocked",
+        "terminalDisconnect": true,
+        "lastInboundAt": null,
+        "lastOutboundAt": null,
+        "mode": "polling",
+        "allowUnmentionedGroups": false,
+        "tokenSource": "config",
+        "tokenStatus": "available",
+        "accountId": "default",
+        "enabled": true,
+        "configured": true,
+        "running": false,
+        "lastError": "Telegram bot token unauthorized for account \"default\" (getMe returned 404 from Telegram; source: config token). Update channels.telegram.botToken, channels.telegram.tokenFile, or TELEGRAM_BOT_TOKEN with the current BotFather token.",
+        "healthState": "terminal-disconnect"
+      },
+      "whatsapp": {
+        "lastStartAt": null,
+        "lastStopAt": null,
+        "restartPending": false,
+        "reconnectAttempts": 0,
+        "healthState": "stopped",
+        "lifecycle": "stopped",
+        "busy": false,
+        "lastInboundAt": null,
+        "lastOutboundAt": null,
+        "accountId": "default",
+        "lastConnectedAt": null,
+        "lastDisconnect": null,
+        "lastMessageAt": null,
+        "lastEventAt": null,
+        "lastRunActivityAt": null,
+        "enabled": true,
+        "configured": true,
+        "linked": false,
+        "running": false,
+        "stateReason": "not linked",
+        "lastError": null
+      }
+    },
+    "channelAccounts": {
+      "telegram": [
+        {
+          "lastStartAt": 1794056817085,
+          "lastStopAt": 1794056818770,
+          "restartPending": false,
+          "reconnectAttempts": 0,
+          "lifecycle": "blocked",
+          "terminalDisconnect": true,
+          "lastInboundAt": null,
+          "lastOutboundAt": null,
+          "mode": "polling",
+          "allowUnmentionedGroups": false,
+          "tokenSource": "config",
+          "tokenStatus": "available",
+          "accountId": "default",
+          "enabled": true,
+          "configured": true,
+          "running": false,
+          "lastError": "Telegram bot token unauthorized for account \"default\" (getMe returned 404 from Telegram; source: config token). Update channels.telegram.botToken, channels.telegram.tokenFile, or TELEGRAM_BOT_TOKEN with the current BotFather token.",
+          "healthState": "terminal-disconnect"
+        }
+      ],
+      "whatsapp": [
+        {
+          "lastStartAt": null,
+          "lastStopAt": null,
+          "restartPending": false,
+          "reconnectAttempts": 0,
+          "healthState": "stopped",
+          "lifecycle": "stopped",
+          "busy": false,
+          "lastInboundAt": null,
+          "lastOutboundAt": null,
+          "accountId": "default",
+          "lastConnectedAt": null,
+          "lastDisconnect": null,
+          "lastMessageAt": null,
+          "lastEventAt": null,
+          "lastRunActivityAt": null,
+          "enabled": true,
+          "configured": true,
+          "linked": false,
+          "running": false,
+          "stateReason": "not linked",
+          "lastError": null
+        }
+      ]
+    },
+    "channelDefaultAccountId": {
+      "telegram": "default",
+      "whatsapp": "default"
+    },
+    "statusIssues": [
+      {
+        "channel": "telegram",
+        "accountId": "default",
+        "kind": "runtime",
+        "message": "Telegram bot token unauthorized for account \"default\" (getMe returned 404 from Telegram; source: config token). Update channels.telegram.botToken, channels.telegram.tokenFile, or TELEGRAM_BOT_TOKEN with the current BotFather token.",
+        "fix": "resolve the reported channel error, then restart the channel"
+      },
+      {
+        "channel": "whatsapp",
+        "accountId": "default",
+        "kind": "auth",
+        "message": "Not linked (no WhatsApp Web session).",
+        "fix": "Run: openclaw channels login (scan QR on the gateway host)."
+      }
+    ]
+  },
+  "error": null
+}

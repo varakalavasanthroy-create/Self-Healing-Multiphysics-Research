@@ -1,0 +1,102 @@
+{
+  "status": "OFFLINE_GEOMETRY_CANDIDATE_VERIFIED",
+  "initially_intact": true,
+  "material_separation_executed": false,
+  "candidate_path_contains_no_air_gap": true,
+  "source_archive_BREP": "multiphysics/v20261115_02/meshes/L0/geometry.brep",
+  "source_archive_BREP_sha256": "28b2ff788b1302ec63bae157ea9c81641ba2d8b690e909f53f9617f3f49c3221",
+  "output_BREP_sha256": "7e0fbb6f075aa9af2e10c51d50776e91e0a7190ced7b6820bafc8bc801ec89ca",
+  "gmsh_version": "4.15.2",
+  "plane_units": "mm",
+  "y_plane": 0.0,
+  "x_limits": [
+    -0.096,
+    -0.0865
+  ],
+  "z_limits": [
+    -0.015,
+    0.015
+  ],
+  "OCC": {
+    "matrix_volumes": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "PMMA_volumes": [
+      5,
+      6
+    ],
+    "intact_prospective_epoxy_plane": [
+      1
+    ],
+    "intact_prospective_PMMA_through_thickness_plane": [
+      2
+    ],
+    "bonded_epoxy_PMMA_interfaces_possible_competitive_paths": [
+      20,
+      24
+    ],
+    "initial_crack_faces_scope": [
+      6
+    ],
+    "closed_inner_cavity_faces": [
+      27,
+      28
+    ],
+    "external_loading_support_faces": [
+      8,
+      12,
+      18,
+      25
+    ],
+    "initial_crack_prospective_epoxy_common_edges": [
+      4
+    ],
+    "epoxy_PMMA_and_bonded_interface_common_edges": [
+      2
+    ],
+    "prospective_PMMA_cavity_common_edges": [
+      6
+    ],
+    "source_volumes_mm3": [
+      0.002944655211070155,
+      0.0029446552110701553,
+      0.01079667105573158,
+      0.01079667105573162,
+      8.978887945534138e-05,
+      8.978887945534182e-05
+    ],
+    "partitioned_volumes_mm3": [
+      0.0029446552110701544,
+      0.002944655211070155,
+      0.010796671055731583,
+      0.010796671055731623,
+      8.97888794553416e-05,
+      8.978887945534182e-05
+    ],
+    "max_relative_volume_change": 2.4424906541753444e-15,
+    "epoxy_plane_area_um2": 192.55260712310553,
+    "PMMA_plane_area_um2": 54.25841233942513,
+    "PMMA_ideal_annular_sector_intersection_area_um2": 54.258412339423195,
+    "PMMA_plane_OCC_area_minus_analytic_fraction": 3.574918139293004e-14,
+    "registered_circle_seams": {
+      "outer": {
+        "max_radius_error_mm": 1.3877787807814457e-17,
+        "trace_sample_count": 301
+      },
+      "inner": {
+        "max_radius_error_mm": 1.3877787807814457e-17,
+        "trace_sample_count": 301
+      }
+    },
+    "closed_inner_cavity_area_um2": 97756.81293804744,
+    "bonded_outer_capsule_area_um2": 101787.60197630929,
+    "crack_seed_registration_length_um": 30.0,
+    "epoxy_PMMA_registration_length_um": 30.140654259544956,
+    "PMMA_cavity_registration_length_um": 30.146530958205716
+  },
+  "closure_rule": "HSFLD242 may follow the verified original closed boundary only while it remains closed. A candidate path touching the surface is geometric preparation. A split cavity seam needs coincident deformed traces or a separately verified fluid boundary. Stop before admitting any state with a positive connected fluid opening.",
+  "limits": "The path is predefined and local to the upstream cap. The original crack is identified geometrically here; duplicate its opposing node sets during meshing. CAD face IDs are from the generated OCC session and may change on BREP import."
+}

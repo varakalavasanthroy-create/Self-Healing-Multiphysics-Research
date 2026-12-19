@@ -1,0 +1,15 @@
+
+import os
+import traceback
+here=r"C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v08"
+with open(os.path.join(here,"MECHANICAL_COUPLED_SETUP.log"),"w") as out:
+    try:
+        if not GetAllSystems(): Open(FilePath=os.path.join(here,"G01_Mode_I_V08.wbpj"))
+        structural=next(s for s in GetAllSystems() if s.DisplayText=="G01 V08 Mechanical coupling verification")
+        model=structural.GetContainer(ComponentName="Model")
+        model.Edit(Interactive=True)
+        model.SendCommand(Language="Python",Command="v08=r'"+here+"';execfile(r'"+here+"/configure_v08_cavity.py')")
+        Save(Overwrite=True)
+        out.write("Installed coupling Commands and exported the native solver preview.\n")
+    except Exception:
+        out.write(traceback.format_exc())

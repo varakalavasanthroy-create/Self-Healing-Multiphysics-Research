@@ -1,0 +1,1 @@
+Same physical dimensions; ellipsoid surfaces represented by exact affine spherical octants. Core and shell are partitioned into adjacent solids. Review shared topology and materials in ANSYS. No rupture or flow simulated. Read REPAIR_CHECKS.json before using these exports. Original v6 is preserved.

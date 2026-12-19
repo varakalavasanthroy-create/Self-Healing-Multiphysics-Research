@@ -1,0 +1,57 @@
+{
+  "label": "weibull_inference",
+  "matlabVersion": "26.1.0.3346908 (R2026a) Update 5",
+  "executedAtUTC": "2026-11-06T15:06:31Z",
+  "total": 6,
+  "passed": 6,
+  "failed": 0,
+  "incomplete": 0,
+  "status": "PASSED",
+  "scientificValidation": "NOT_EXECUTED",
+  "criteria": [
+    {
+      "names": "testPhase11Weibull/testExactRightIntervalClosedForms",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.13035280000000002
+    },
+    {
+      "names": "testPhase11Weibull/testNonuniformVolumeQuadrature",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0324973
+    },
+    {
+      "names": "testPhase11Weibull/testRareIntervalAvoidsSubtractiveCancellation",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.015127100000000001
+    },
+    {
+      "names": "testPhase11Weibull/testHeldOutAndIncompleteRealInputRejected",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0212104
+    },
+    {
+      "names": "testPhase11Weibull/testAllCensoredFitRejected",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0183182
+    },
+    {
+      "names": "testPhase11Weibull/testSyntheticFitRecoversDeterministicQuantileFixture",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 1.0724826
+    }
+  ],
+  "csvPath": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\engineering\\v20261106_01\\analytical_checks\\exec_37821e6dae\\regression\\weibull_inference_e1cc5770-dae1-4573-b60a-0eba06165ab7.csv",
+  "jsonPath": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\engineering\\v20261106_01\\analytical_checks\\exec_37821e6dae\\regression\\weibull_inference_e1cc5770-dae1-4573-b60a-0eba06165ab7.json"
+}

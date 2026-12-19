@@ -1,0 +1,299 @@
+{
+  "scope": "Read-only saved-state reconciliation, conditional G01 law and refined triangular INTER204 archive.",
+  "source_RST": {
+    "path": "D:/SHC-Research-Backups/STAGE7_MODE_I_COMPLETION_v01/REFINED_NATIVE/G01_Mode_I_Matched_Refinement_files/dp0/SYS-1/MECH/file.rst",
+    "bytes": 660537344,
+    "sha256": "b615f67c3561d9ce0a263aca2fe5e5ee64cc25ed51c2f8c70f4ec4a6b3d40fe9"
+  },
+  "source_sha256": {
+    "G01_COHESIVE_WORKBENCH_PLAN.json": "0fcb61c2e27efb63721a26fb674e4aaffc3acec151ff4155596dfe7ac42e4273",
+    "REFINED_NATIVE_READBACK.json": "98d29381b082cc206ca304fe332e98bc6c8d30af27058b428386027388627f7c",
+    "REFINED_COHESIVE_QUADRATURE_DIAGNOSTICS.json": "7bc5934f78f324ae99771bc025b35e2d84cea7ac1b6093dcb1ad63aa59fd606a",
+    "REFINED_INTEGRATION_POINTS.csv": "89905ea07fc9da9db063259885d3364c81d84c7d3a537b1d09fc20f53c32f918"
+  },
+  "positions": {
+    "facet_count": 881,
+    "geometric_points_per_facet": 3,
+    "geometric_points_per_saved_state": 2643,
+    "position_matches_for_both_record_types": 13215,
+    "native_slots_in_1based_geometric_point_order": [
+      1,
+      2,
+      3,
+      3,
+      1,
+      2,
+      3,
+      3
+    ],
+    "geometric_barycentric_coordinates": [
+      [
+        0.6666666666666666,
+        0.16666666666666666,
+        0.16666666666666666
+      ],
+      [
+        0.16666666666666666,
+        0.6666666666666666,
+        0.16666666666666666
+      ],
+      [
+        0.16666666666666666,
+        0.16666666666666666,
+        0.6666666666666666
+      ]
+    ],
+    "comparison": "Compare the first three raw slots directly in the same facet and same geometric point order. Also test all five alternate point permutations and check exact repeat slots. No sorting or back-interpolation."
+  },
+  "virgin_opening_threshold_m": 1.000919117647059e-10,
+  "all_saved_virgin_and_zero_damage": true,
+  "frozen_shear_limit_Pa": 3900000.0,
+  "frozen_maximum_relative_work_energy_error": 0.005,
+  "states": [
+    {
+      "saved_set": 1,
+      "support_separation_m": 0.0,
+      "normal_opening_to_virgin_onset": 5.380331683261675e-23,
+      "paired_raw_slot_cohesive_elastic_energy_J": 0.0,
+      "paired_raw_slot_plus_solid_and_cavity_relative_work_energy_error": null,
+      "native_reported_nonzero_damage_rows": 0,
+      "ENS_Pa": {
+        "raw_normal_maximum": 2.0983295210028974e-15,
+        "corotational_normal_maximum": 2.0983294249743258e-15,
+        "positional_normal_error_absolute_maximum": 2.0915800690842097e-22,
+        "positional_normal_error_absolute_median": 1.5292854353170914e-23,
+        "raw_shear_magnitude_maximum": 1.8664814361556836e-16,
+        "corotational_shear_magnitude_maximum": 1.866481374919098e-16,
+        "positional_shear_magnitude_error_absolute_maximum": 1.2844424606881837e-23,
+        "positional_shear_magnitude_error_absolute_median": 5.602011162398737e-25,
+        "normal_rms_error_by_candidate_slot_permutation": {
+          "123": 3.922452587067013e-23,
+          "132": 1.9464671723462052e-15,
+          "213": 1.9405134792125186e-15,
+          "231": 2.0866321061976527e-15,
+          "312": 2.086632109113106e-15,
+          "321": 1.074122939597585e-15
+        },
+        "identity_has_smallest_normal_rms_error": true,
+        "eight_slot_repeat_pattern_exact": true
+      },
+      "EEL_m": {
+        "raw_normal_maximum": 5.385276841058791e-33,
+        "corotational_normal_maximum": 5.3852770168670835e-33,
+        "positional_normal_error_absolute_maximum": 3.6644520561610716e-40,
+        "positional_normal_error_absolute_median": 4.0276693160263853e-41,
+        "raw_shear_magnitude_maximum": 0.0,
+        "corotational_shear_magnitude_maximum": 4.7902484381761355e-34,
+        "positional_shear_magnitude_error_absolute_maximum": 4.7902484381761355e-34,
+        "positional_shear_magnitude_error_absolute_median": 6.516375616820946e-35,
+        "normal_rms_error_by_candidate_slot_permutation": {
+          "123": 9.346053801048166e-41,
+          "132": 4.995528734927827e-33,
+          "213": 4.9802488132944336e-33,
+          "231": 5.355256328576694e-33,
+          "312": 5.355256327865148e-33,
+          "321": 2.756692782681853e-33
+        },
+        "identity_has_smallest_normal_rms_error": true,
+        "eight_slot_repeat_pattern_exact": true
+      }
+    },
+    {
+      "saved_set": 2,
+      "support_separation_m": 1.25e-08,
+      "normal_opening_to_virgin_onset": 0.1536253829994236,
+      "paired_raw_slot_cohesive_elastic_energy_J": 4.060226232771436e-15,
+      "paired_raw_slot_plus_solid_and_cavity_relative_work_energy_error": 0.0007291445545251367,
+      "native_reported_nonzero_damage_rows": 0,
+      "ENS_Pa": {
+        "raw_normal_maximum": 5991389.5,
+        "corotational_normal_maximum": 5991389.716953365,
+        "positional_normal_error_absolute_maximum": 4.035363079980016,
+        "positional_normal_error_absolute_median": 0.0598467867821455,
+        "raw_shear_magnitude_maximum": 245977.421875,
+        "corotational_shear_magnitude_maximum": 245981.37343391607,
+        "positional_shear_magnitude_error_absolute_maximum": 97.39189413323766,
+        "positional_shear_magnitude_error_absolute_median": 1.3880528313711693,
+        "normal_rms_error_by_candidate_slot_permutation": {
+          "123": 0.28858564230643874,
+          "132": 2553481.265470438,
+          "213": 2547588.317120217,
+          "231": 2738242.817756802,
+          "312": 2738242.79685659,
+          "321": 1409068.677140283
+        },
+        "identity_has_smallest_normal_rms_error": true,
+        "eight_slot_repeat_pattern_exact": true
+      },
+      "EEL_m": {
+        "raw_normal_maximum": 1.5376658279997457e-11,
+        "corotational_normal_maximum": 1.537665771531442e-11,
+        "positional_normal_error_absolute_maximum": 1.0027712638784994e-17,
+        "positional_normal_error_absolute_median": 1.5518563331298236e-19,
+        "raw_shear_magnitude_maximum": 6.312910263983618e-13,
+        "corotational_shear_magnitude_maximum": 6.313011775771461e-13,
+        "positional_shear_magnitude_error_absolute_maximum": 2.4995952775300693e-16,
+        "positional_shear_magnitude_error_absolute_median": 3.55838836530182e-18,
+        "normal_rms_error_by_candidate_slot_permutation": {
+          "123": 7.442420699455399e-19,
+          "132": 6.553405671112486e-12,
+          "213": 6.538281659993097e-12,
+          "231": 7.027588672832354e-12,
+          "312": 7.027588617895672e-12,
+          "321": 3.6163173784013426e-12
+        },
+        "identity_has_smallest_normal_rms_error": true,
+        "eight_slot_repeat_pattern_exact": true
+      }
+    },
+    {
+      "saved_set": 3,
+      "support_separation_m": 2.5e-08,
+      "normal_opening_to_virgin_onset": 0.3080764987062385,
+      "paired_raw_slot_cohesive_elastic_energy_J": 1.632269678413866e-14,
+      "paired_raw_slot_plus_solid_and_cavity_relative_work_energy_error": 0.0003501424707970107,
+      "native_reported_nonzero_damage_rows": 0,
+      "ENS_Pa": {
+        "raw_normal_maximum": 12014983.0,
+        "corotational_normal_maximum": 12014982.958866594,
+        "positional_normal_error_absolute_maximum": 15.556940153241158,
+        "positional_normal_error_absolute_median": 0.20247329212725163,
+        "raw_shear_magnitude_maximum": 493073.375,
+        "corotational_shear_magnitude_maximum": 493089.25451217435,
+        "positional_shear_magnitude_error_absolute_maximum": 391.6075910936779,
+        "positional_shear_magnitude_error_absolute_median": 5.568137345915602,
+        "normal_rms_error_by_candidate_slot_permutation": {
+          "123": 1.1501839938613314,
+          "132": 5119704.186365356,
+          "213": 5107879.413036589,
+          "231": 5490144.690262685,
+          "312": 5490144.603300853,
+          "321": 2825167.85893589
+        },
+        "identity_has_smallest_normal_rms_error": true,
+        "eight_slot_repeat_pattern_exact": true
+      },
+      "EEL_m": {
+        "raw_normal_maximum": 3.0835965725284353e-11,
+        "corotational_normal_maximum": 3.0835964465982566e-11,
+        "positional_normal_error_absolute_maximum": 4.0342333766689885e-17,
+        "positional_normal_error_absolute_median": 5.212770905871296e-19,
+        "raw_shear_magnitude_maximum": 1.2654526948888134e-12,
+        "corotational_shear_magnitude_maximum": 1.2654934911476196e-12,
+        "positional_shear_magnitude_error_absolute_maximum": 1.0050315686728175e-15,
+        "positional_shear_magnitude_error_absolute_median": 1.429351233320743e-17,
+        "normal_rms_error_by_candidate_slot_permutation": {
+          "123": 2.9635084786835814e-18,
+          "132": 1.3139512290943307e-11,
+          "213": 1.3109164502285147e-11,
+          "231": 1.4090232760421755e-11,
+          "312": 1.4090232539541518e-11,
+          "321": 7.250678248922834e-12
+        },
+        "identity_has_smallest_normal_rms_error": true,
+        "eight_slot_repeat_pattern_exact": true
+      }
+    },
+    {
+      "saved_set": 4,
+      "support_separation_m": 3.75e-08,
+      "normal_opening_to_virgin_onset": 0.46327670808862353,
+      "paired_raw_slot_cohesive_elastic_energy_J": 3.68992691095621e-14,
+      "paired_raw_slot_plus_solid_and_cavity_relative_work_energy_error": 0.00021003930578700997,
+      "native_reported_nonzero_damage_rows": 0,
+      "ENS_Pa": {
+        "raw_normal_maximum": 18067792.0,
+        "corotational_normal_maximum": 18067790.995517697,
+        "positional_normal_error_absolute_maximum": 35.73468513973057,
+        "positional_normal_error_absolute_median": 0.44200631929561496,
+        "raw_shear_magnitude_maximum": 741184.0625,
+        "corotational_shear_magnitude_maximum": 741219.9528244532,
+        "positional_shear_magnitude_error_absolute_maximum": 885.3977590792347,
+        "positional_shear_magnitude_error_absolute_median": 12.610017159866402,
+        "normal_rms_error_by_candidate_slot_permutation": {
+          "123": 2.5951065380337206,
+          "132": 7697486.730386646,
+          "213": 7679694.8727076985,
+          "231": 8254438.483641667,
+          "312": 8254438.287154149,
+          "321": 4247645.325859515
+        },
+        "identity_has_smallest_normal_rms_error": true,
+        "eight_slot_repeat_pattern_exact": true
+      },
+      "EEL_m": {
+        "raw_normal_maximum": 4.637025138864992e-11,
+        "corotational_normal_maximum": 4.6370249797602694e-11,
+        "positional_normal_error_absolute_maximum": 9.125739679703254e-17,
+        "positional_normal_error_absolute_median": 1.1362122133249359e-18,
+        "raw_shear_magnitude_maximum": 1.9022186169975752e-12,
+        "corotational_shear_magnitude_maximum": 1.9023108234960163e-12,
+        "positional_shear_magnitude_error_absolute_maximum": 2.2723473893037273e-15,
+        "positional_shear_magnitude_error_absolute_median": 3.236403676941073e-17,
+        "normal_rms_error_by_candidate_slot_permutation": {
+          "123": 6.663025725966587e-18,
+          "132": 1.9755286212059306e-11,
+          "213": 1.970962412906961e-11,
+          "231": 2.1184680207061898e-11,
+          "312": 2.1184679700702927e-11,
+          "321": 1.0901408756088152e-11
+        },
+        "identity_has_smallest_normal_rms_error": true,
+        "eight_slot_repeat_pattern_exact": true
+      }
+    },
+    {
+      "saved_set": 5,
+      "support_separation_m": 5e-08,
+      "normal_opening_to_virgin_onset": 0.619085038309665,
+      "paired_raw_slot_cohesive_elastic_energy_J": 6.587451439115192e-14,
+      "paired_raw_slot_plus_solid_and_cavity_relative_work_energy_error": 0.0001371028330987773,
+      "native_reported_nonzero_damage_rows": 0,
+      "ENS_Pa": {
+        "raw_normal_maximum": 24144316.0,
+        "corotational_normal_maximum": 24144314.9114787,
+        "positional_normal_error_absolute_maximum": 64.31130024045706,
+        "positional_normal_error_absolute_median": 0.7524307235144079,
+        "raw_shear_magnitude_maximum": 990118.5,
+        "corotational_shear_magnitude_maximum": 990182.5545480526,
+        "positional_shear_magnitude_error_absolute_maximum": 1580.8218456331524,
+        "positional_shear_magnitude_error_absolute_median": 22.5669680092833,
+        "normal_rms_error_by_candidate_slot_permutation": {
+          "123": 4.638363691902069,
+          "132": 10284653.446265599,
+          "213": 10260865.890955055,
+          "231": 11028792.127387082,
+          "312": 11028791.777598554,
+          "321": 5675300.742763728
+        },
+        "identity_has_smallest_normal_rms_error": true,
+        "eight_slot_repeat_pattern_exact": true
+      },
+      "EEL_m": {
+        "raw_normal_maximum": 6.196540502934056e-11,
+        "corotational_normal_maximum": 6.196540096766663e-11,
+        "positional_normal_error_absolute_maximum": 1.6540100471279596e-16,
+        "positional_normal_error_absolute_median": 1.9591903056953195e-18,
+        "raw_shear_magnitude_maximum": 2.541098841762901e-12,
+        "corotational_shear_magnitude_maximum": 2.541263202071148e-12,
+        "positional_shear_magnitude_error_absolute_maximum": 4.057143562230912e-15,
+        "positional_shear_magnitude_error_absolute_median": 5.785819443053083e-17,
+        "normal_rms_error_by_candidate_slot_permutation": {
+          "123": 1.1897110257382285e-17,
+          "132": 2.6395144227508575e-11,
+          "213": 2.6334094435740412e-11,
+          "231": 2.8304945846619357e-11,
+          "312": 2.8304944954969312e-11,
+          "321": 1.4565428237527574e-11
+        },
+        "identity_has_smallest_normal_rms_error": true,
+        "eight_slot_repeat_pattern_exact": true
+      }
+    }
+  ],
+  "limits": "The observed positional pattern applies to this source RST, element configuration and reader. Shear comparisons use magnitude without deriving a global in-plane basis. The work comparison combines raw local traction and separation with independently reconstructed current areas. Pointwise whole-face initiation, mesh or stiffness convergence, unsaved states and physical calibration require separate evidence.",
+  "reference": [
+    "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/ans_elem/Hlp_E_INTER204.html",
+    "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/ans_thry/thy_el204.html"
+  ]
+}

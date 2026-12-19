@@ -1,0 +1,103 @@
+{
+  "scope": "Read-only native V11, Workbench v03 fixed-topology benchmark, matched Fluent static-fixture diagnostics and published gel-time comparator",
+  "case_registry": {
+    "cases": 240,
+    "historical_conditional_structural_cases": 4,
+    "sha256": "ce6951fa6debd727936a77cdff116b1b76745c411532f6796a4a3d47aaf7dea3"
+  },
+  "Gate_6A_original": "REJECTED",
+  "stationary_Mode_I_10nm": "RETAINED",
+  "G01_shell_fracture_level": 1,
+  "A03_last_qualified_time_s": 1.5e-8,
+  "A03_production_checkpoint_advanced": false,
+  "production_Fluent_admitted": false,
+  "experimentally_validated_cases": 0,
+  "remaining_physical_gates": [
+    "Calibration of the target epoxy, the thin PMMA shell and the curved epoxy–PMMA bond.",
+    "Supported local fracture method and simulated propagation, rupture and connected opening.",
+    "Fluent wall-force qualification, A03 continuation and numerical resolution.",
+    "Target DCPD formulation, catalyst, cure data and healed-material mechanical response.",
+    "Independent experiments for target validation and optimization."
+  ],
+  "stages": {
+    "1": {
+      "status": "EXISTING_SCOPED_ANALYTICAL_VERIFICATION",
+      "evidence": "multiphysics/v20261115_01/ANALYSIS_AND_RUN_STATUS.md"
+    },
+    "2": {
+      "status": "FOUR_HISTORICAL_CONDITIONAL_STRUCTURAL_CASES",
+      "evidence": "ACTUAL_CAPSULE_SHELL_FRACTURE/v01/20_validation/UPDATED_240_CASE_REGISTRY.csv"
+    },
+    "3": {
+      "status": "CASE_REGISTRY_AND_NEW_NATIVE_MANIFEST_VERIFIED",
+      "evidence": "multiphysics/RESEARCH_COMPLETION_20261129/verify_and_package.py"
+    },
+    "4": {
+      "status": "EXISTING_HOMOGENEOUS_STATIONARY_REFERENCE_SCOPE",
+      "evidence": "ACTUAL_CAPSULE_SHELL_FRACTURE/v01/20_validation/SCIENTIFIC_ADMISSION_STATUS.json"
+    },
+    "5": {
+      "status": "EXISTING_STATIONARY_WINDOW_AVERAGED_SCOPE",
+      "evidence": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/MODE_I_NUMERICAL_ADMISSION.json"
+    },
+    "6": {
+      "status": "ORIGINAL_REJECTED_LIMITED_10NM_MODE_I_RETAINED",
+      "evidence": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/DETERMINISTIC_GATE_READBACK.json"
+    },
+    "7": {
+      "status": "CONDITIONAL_FIXED_PATH_ARCHIVED_NATIVE_NO_PHYSICAL_GROWTH",
+      "evidence": "ACTUAL_CAPSULE_SHELL_FRACTURE/v01/04_original_baseline/V11_BASELINE_REPRODUCTION.json"
+    },
+    "8": {
+      "status": "BULK_COUPON_VERIFIED_TARGET_THIN_SHELL_FAILURE_UNQUALIFIED",
+      "evidence": "ACTUAL_CAPSULE_SHELL_FRACTURE/v01/05_cohesive_verification/PMMA_MODE_I_COUPON/INTER204_NATIVE_LAW_VERIFICATION.json"
+    },
+    "9": {
+      "status": "NATIVE_GEOMETRIC_AND_FIXED_TOPOLOGY_DIAGNOSTICS_NO_CONNECTED_TRANSFER",
+      "evidence": [
+        "ACTUAL_CAPSULE_SHELL_FRACTURE/v03/NATIVE_FIXED_TOPOLOGY_DECISION.json",
+        "multiphysics/RESEARCH_COMPLETION_20261129/transfer_geometry/G01_V11_EXTERNAL_CRACK_TRANSFER_DECISION.json"
+      ]
+    },
+    "10": {
+      "status": "ARCHIVED_PRESSURE_SOURCE_DIAGNOSIS_FIRST_STEP_AND_NATIVE_SEED_FAILED",
+      "evidence": [
+        "multiphysics/RESEARCH_COMPLETION_20261129/fluent_offline/FORCE_DIRECTION_SCREEN.json",
+        "multiphysics/RESEARCH_COMPLETION_20261129/fluent_offline/ANALYTIC_LEVEL_SET_REFERENCE.json",
+        "multiphysics/RESEARCH_COMPLETION_20261129/fluent_offline/CLSVOF_STATIC_V11_04/STOP_REASON.json",
+        "multiphysics/RESEARCH_COMPLETION_20261129/fluent_offline/CLSVOF_STATIC_V11_06/NATIVE_SEED_DECISION.json"
+      ]
+    },
+    "11": {
+      "status": "EXISTING_PRESCRIBED_GEOMETRY_ONLY",
+      "evidence": "MICROCAPSULE_REAL_ANSYS_SIMULATION/14_numerical_verification/CFD01_L0_A07_acceptance.json"
+    },
+    "12": {
+      "status": "PUBLISHED_DCPD_COMPARATOR_REPLAYED_TARGET_CURE_UNCALIBRATED",
+      "evidence": "multiphysics/RESEARCH_COMPLETION_20261129/physical_calibration/G2_DCPD_GEL_TIME_REPLAY.json"
+    },
+    "13": {
+      "status": "EXISTING_CONDITIONAL_MODEL_TARGET_RECOVERY_UNCALIBRATED",
+      "evidence": "MICROCAPSULE_REAL_ANSYS_SIMULATION/remaining_stages_validation/v20261116_03/06_mechanical_recovery/CONDITIONAL_RECOVERY_BENCHMARK.md"
+    },
+    "14": {
+      "status": "REGISTRY_AND_CONDITIONAL_SENSITIVITY_NO_EXPERIMENTAL_VALIDATION",
+      "evidence": "multiphysics/RESEARCH_COMPLETION_20261129/physical_calibration/PHYSICAL_GATE_READBACK.json"
+    }
+  },
+  "fluent_guarded_diagnostics": {
+    "pre_step_native_setup_stops": 6,
+    "first_static_step_requested": 1,
+    "completed_static_steps": 0,
+    "trial_04_outcome": "ABORTED_BEFORE_FIRST_STEP_WITH_NATIVE_GENERAL_CAR_CDR_ERROR",
+    "last_admitted_A03_time_s": 1.5e-8,
+    "production_A03_advanced_s": 0,
+    "analytic_signed_distance_cells": 15029,
+    "total_native_fluent_sessions": 7,
+    "canonical_initializer_outcome": "LIVE_TUI_MENU_NOT_FOUND",
+    "legacy_initializer_outcome": "NATIVE_AUTOMATIC_INITIALIZATION_EXECUTED_REJECTED_ZERO_SIGNED_DISTANCE",
+    "legacy_init_near_interface_pure_cell_sign_agreement": 0,
+    "legacy_init_near_interface_pure_cells": 222,
+    "remaining_diagnostic": "Verify Fluent's initialization or patch hook on an isolated documented two-phase fixture before another matched physical step."
+  }
+}

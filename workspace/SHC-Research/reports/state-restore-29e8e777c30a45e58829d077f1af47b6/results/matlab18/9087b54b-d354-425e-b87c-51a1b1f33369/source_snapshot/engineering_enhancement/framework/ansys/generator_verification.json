@@ -1,0 +1,30 @@
+{
+  "status": "INPUT_GENERATOR_CHECKS_PASSED",
+  "solver_executed": false,
+  "capsule_elements_checked": 832,
+  "minimum_positive_meridional_area_m2": 2.6142536200180077e-13,
+  "pressure_resultant_relative_error": 0.0,
+  "pressure_volume_relative_error": 1.814203576255835e-08,
+  "face_jump_absolute_errors_m": {
+    "I": 8.470329472543003e-22,
+    "II": 8.470329472543003e-22,
+    "III": 0.0,
+    "I_II": 8.470329472543003e-22,
+    "I_III": 8.470329472543003e-22,
+    "II_III": 8.470329472543003e-22,
+    "I_II_III": 8.470329472543003e-22
+  },
+  "checks": [
+    "explicit shell/matrix material tags",
+    "positive mesh orientation",
+    "pressure-only cavity work",
+    "seven-family signed displacement jumps",
+    "3D crack duplicate face nodes and positive prisms"
+  ],
+  "not_checked": [
+    "MAPDL parser/runtime",
+    "solver convergence",
+    "interaction-integral accuracy",
+    "FEA/CFD/experimental validation"
+  ]
+}

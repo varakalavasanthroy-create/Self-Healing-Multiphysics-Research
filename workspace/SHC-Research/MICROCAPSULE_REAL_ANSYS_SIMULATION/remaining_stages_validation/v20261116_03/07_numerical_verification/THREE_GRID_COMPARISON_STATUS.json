@@ -1,0 +1,28 @@
+{
+  "status": "BLOCKED_OR_INCOMPLETE_NATIVE_STUDY",
+  "cases": [
+    {
+      "case": "CFD01_L1_A03",
+      "cells": 14981,
+      "status": "BLOCKED_NOT_LAUNCHED",
+      "reason": "No native execution record"
+    },
+    {
+      "case": "CFD01_L2_A03",
+      "cells": 33449,
+      "status": "BLOCKED_NOT_LAUNCHED",
+      "reason": "No native execution record"
+    },
+    {
+      "case": "CFD01_L3_A03",
+      "cells": 75273,
+      "status": "BLOCKED_NOT_LAUNCHED",
+      "reason": "No native execution record"
+    }
+  ],
+  "original30us_filling_gate": "FAILED_UNCHANGED",
+  "original_gate_m": 4e-06,
+  "spatial_uncertainty": "NOT_ESTABLISHED",
+  "temporal_uncertainty": "Existing5/7.5ns pair only;0.150410percent at9us, not a global error bound",
+  "GCI": "NOT_APPLIED_WITHOUT_SUFFICIENT_JUSTIFICATION"
+}

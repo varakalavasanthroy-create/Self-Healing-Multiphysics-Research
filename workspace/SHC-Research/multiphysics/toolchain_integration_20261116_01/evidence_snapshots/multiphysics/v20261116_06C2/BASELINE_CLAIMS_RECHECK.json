@@ -1,0 +1,26 @@
+{
+  "native_field_sets": 6,
+  "per_case_final_penetration_max_nm": {
+    "compression_s1_fkn1": 0.05735569311160482,
+    "compression_s2_fkn1": 0.05740088612760097,
+    "compression_s3_fkn1": 0.05739797873105523,
+    "ENFORCEMENT_FKN0p5_A06": 0.11477620243116604,
+    "FORCE_UNITS_MN_A02": 0.05796755783715746,
+    "FTOL_absolute_0p5nm_A01": 0.05796755783715746
+  },
+  "reported_0p057398_nm_scope": "Fine compression_s3_fkn1 only; not maximum over six variants",
+  "final_native_point_penetration_max_nm": 0.11477620243116604,
+  "native_reconstructed_discrepancy_m": 9.88523281068135e-18,
+  "tangential_projection_residual_m": 3.9091465258659384e-19,
+  "minimum_deformed_scaled_jacobian": 0.9970489217210152,
+  "maximum_work_energy_relative_residual": 2.3694665047368326e-07,
+  "unit_checks": {
+    "displacement_relative_L2": 1.9326102719431467e-16,
+    "reaction_relative_L2": 3.1472776615070657e-16,
+    "units": "N->MN; metre unchanged; modulus,pressure,force,energy numeric values divided1e6; recoverSI multiplying1e6; penetration/FTOLN in m unchanged",
+    "conditioning": "Numeric warning threshold changed; no dimensionless matrix condition number computed or improvement asserted"
+  },
+  "original_test_replay_methods": 23,
+  "original_test_replay_returncode": 0,
+  "scope": "Recomputed aggregations from hash-verified original fields; original23 methods replayed read-only with -B. These are not independent native projected coordinates or experimental measurements."
+}

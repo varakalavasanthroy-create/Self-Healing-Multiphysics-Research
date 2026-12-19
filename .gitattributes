@@ -1,0 +1,5 @@
+# Preserve original research bytes. The restore tool independently verifies SHA-256.
+workspace/** -text -filter -ident
+catalogs/** -text -filter -ident
+README.md -text -filter -ident
+PUBLICATION_STATUS.json -text -filter -ident

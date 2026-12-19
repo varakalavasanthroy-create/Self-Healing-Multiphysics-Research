@@ -1,0 +1,35 @@
+import hashlib
+import json
+import os
+
+here = r"C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07"
+project = os.path.join(here,"G01_Mode_I_V07.wbpj")
+setup_log = os.path.join(here,"WORKBENCH_SCALING_CONFIGURE.log")
+
+if os.path.exists(project) or os.path.exists(setup_log):
+    raise RuntimeError("A V07 setup already exists")
+
+plan = json.load(open(os.path.join(here,"G01_SCALING_PLAN.json")))
+assert any(s.DisplayText == "G01 V06 load scaling more" for s in GetAllSystems())
+Save(FilePath=project)
+with open(setup_log,"w") as log:
+    for variant in plan["cases"]:
+        source = os.path.join(here,variant["deck"])
+        assert hashlib.sha256(open(source,"rb").read()).hexdigest() == variant["sha256"]
+        system = GetTemplate(TemplateName="Mechanical APDL").CreateSystem()
+        system.DisplayText = "G01 V07 load scaling " + variant["label"]
+        session = system.GetContainer(ComponentName="Setup")
+        session.AddInputFile(FilePath=source)
+        setup = session.GetMapdlSetup()
+        settings = session.GetSolutionSettings()
+        restraints = session.GetComponentSettingsForRsmDpUpdate()
+        setup.WorkspaceMemory = 2048
+        setup.JobName = variant["job"]
+        setup.ReadStartAns = False
+        settings.Distributed = False
+        settings.Cores = 2
+        restraints.LimitOnNumberOfCores = 2
+        restraints.UseLimitOnNumberOfCores = True
+        log.write("%s linked %s\n" % (system.DisplayText, variant["deck"]))
+    Save(Overwrite=True)
+    log.write("Two versioned systems configured. No native solve was launched.\n")

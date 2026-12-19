@@ -1,0 +1,22 @@
+{
+  "command": [
+    "C:\\Program Files\\ANSYS Inc\\v261\\ansys\\bin\\winx64\\ANSYS261.exe",
+    "-b",
+    "-smp",
+    "-np",
+    "2",
+    "-m",
+    "1024",
+    "-j",
+    "matrix",
+    "-i",
+    "export.inp",
+    "-o",
+    "export.out"
+  ],
+  "input_sha256": "3e2848f19bab790bbd13764dad493309a6d136ee04caf14ae1189375dfa230a3",
+  "available_RAM_bytes": 19037061120,
+  "heavy_processes": [],
+  "utc": "2026-11-18T07:13:28.491052+00:00",
+  "kind": "READ_ONLY_AUX2_NO_SOLVE"
+}

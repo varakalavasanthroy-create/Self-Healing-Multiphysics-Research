@@ -1,0 +1,25 @@
+{
+  "command": [
+    "C:/Program Files/ANSYS Inc/v261/ansys/bin/winx64/ANSYS261.exe",
+    "-b",
+    "-smp",
+    "-np",
+    "2",
+    "-m",
+    "1024",
+    "-j",
+    "crack",
+    "-i",
+    "crack.inp",
+    "-o",
+    "solver.out"
+  ],
+  "cwd": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_06B\\CORRECTED_NATIVE_CONTACT_ATTEMPTS\\FTOL_absolute_0p5nm_A01",
+  "input_sha256": "ed4bf075131424ac59e81be045e8c9c78be6c3004d3607a7a43f6b9b3ac9bb2b",
+  "utc": "2026-11-16T11:08:10.640197+00:00",
+  "pid": 36704,
+  "exit_code": 0,
+  "errors": 0,
+  "warnings": 583,
+  "status": "SOLVED_NOT_QUALIFIED"
+}

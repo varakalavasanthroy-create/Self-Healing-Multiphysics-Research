@@ -1,0 +1,28 @@
+{
+  "agent": "extraction",
+  "attempt": 2,
+  "ended_at": "2026-10-12T19:10:24.006846+00:00",
+  "error": null,
+  "inputs": {
+    "index": {
+      "coverage": {
+        "complete": true,
+        "duplicate_files": 0,
+        "failed_files": 0,
+        "indexed_unique_documents": 39,
+        "selected_files": 39
+      },
+      "path": "11_agent_system\\runs\\run-edae256e54fb4c44a61012ce3a39ce98\\corpus-index.json",
+      "sha256": "8c6af4bd397705ac04a1fa8b4746f592d7b72c509432461ea8cc17e41f258efe",
+      "status": "INDEXED"
+    },
+    "query": "PMMA shell modulus Young elastic 3.12 40.28"
+  },
+  "output": {
+    "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-90db508534f84629b3603fb6830bc8fe\\02-extraction.json",
+    "sha256": "b313dd56e61b02287a260cc8bf1f2e2a57851855d0c3989ab2227d5be5a7b123"
+  },
+  "run_id": "run-90db508534f84629b3603fb6830bc8fe",
+  "started_at": "2026-10-12T19:10:22.946644+00:00",
+  "status": "DRAFT_READY"
+}

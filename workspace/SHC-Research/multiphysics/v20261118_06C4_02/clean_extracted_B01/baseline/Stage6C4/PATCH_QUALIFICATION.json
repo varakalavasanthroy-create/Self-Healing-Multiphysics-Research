@@ -1,0 +1,44 @@
+{
+  "decision": "PASS",
+  "scope": "CONSTANT_AFFINE_FLAT_FULL_CONTACT_ON_MATCHED_LINEAR_HEX_MESHES_ONLY",
+  "meshes": [
+    4,
+    8,
+    12
+  ],
+  "reference_pressure_Pa": 1000000.0,
+  "full_patch_convergence": [
+    {
+      "coarse": "PURE_LM_NODAL",
+      "fine": "PURE_LM_N8",
+      "L1": 7.837881020779418e-17,
+      "L2": 1.1276298660565307e-16,
+      "Linf": 0.0,
+      "complete_physical_area_m2": 1e-06,
+      "supermesh_cells": 64,
+      "extrema": "All supermesh vertices; unsmoothed element Q1 values, not fixed samples",
+      "status": "PASS"
+    },
+    {
+      "coarse": "PURE_LM_N8",
+      "fine": "PURE_LM_N12",
+      "L1": 7.583816096513693e-17,
+      "L2": 1.1137127053911683e-16,
+      "Linf": 2.328306436538696e-16,
+      "complete_physical_area_m2": 1e-06,
+      "supermesh_cells": 256,
+      "extrema": "All supermesh vertices; unsmoothed element Q1 values, not fixed samples",
+      "status": "PASS"
+    }
+  ],
+  "orientation": {
+    "native_pressure_range_difference_Pa": 0.0,
+    "contact_force_difference_N": 0.0,
+    "scope": "Actual 90deg Y rotation, not contact-side swap or arbitrary curved geometry"
+  },
+  "unsmoothed_native_fields": true,
+  "pressure_space_stability": "CONDITIONAL; three reconstructed finite-mesh beta values decrease; no asymptotic/nonuniform/general inf-sup proof",
+  "native_full_system_condition": "BLOCKED_READER_ACCESS_VIOLATION",
+  "original_Gate6A": "REJECTED",
+  "capsule_admission": false
+}

@@ -1,0 +1,96 @@
+{
+  "label": "GEOMETRIC_UNIFORM_PRESSURE",
+  "initial": {
+    "liquid_median_pressure_Pa": 0.0,
+    "gas_median_pressure_Pa": 0.0,
+    "pressure_jump_Pa": 0.0,
+    "peak_speed_m_s": 0.0,
+    "liquid_equivalent_radius_m": 3.0000000000000004e-05,
+    "relative_pressure_difference": 1.0
+  },
+  "terminal": {
+    "liquid_median_pressure_Pa": 1172.8644900742966,
+    "gas_median_pressure_Pa": 0.010637405516196526,
+    "pressure_jump_Pa": 1172.8538526687803,
+    "peak_speed_m_s": 8.945026450612908e-05,
+    "liquid_equivalent_radius_m": 3.0000000000000004e-05,
+    "relative_pressure_difference": 0.09955048687698143
+  },
+  "native": {
+    "step": 1,
+    "time_s": 1.5e-09,
+    "last_iteration": 16,
+    "iteration_delta": 15,
+    "residuals": [
+      7.9201e-06,
+      8.0828e-07,
+      6.5895e-07
+    ],
+    "terminal_converged_marker": true,
+    "passed": true
+  },
+  "same_native_controls_as_v04_circle": true,
+  "phase_and_local_mass_checks": {
+    "liquid_area_initial_m2": 2.8274333882308146e-09,
+    "liquid_area_terminal_m2": 2.8274333882308146e-09,
+    "liquid_conservation_relative_error": 0.0,
+    "mixture_defect_L1_kg_s_per_m": 5.907330941725986e-16,
+    "mixture_defect_net_kg_s_per_m": 4.594588414488146e-16,
+    "liquid_defect_L1_kg_s_per_m": 5.595811536595904e-16,
+    "liquid_defect_net_kg_s_per_m": 4.3522956660678734e-16,
+    "native_curvature": {
+      "sample_count": 95,
+      "reference_magnitude_m_inv": 33333.333333333336,
+      "absolute_curvature_percentile_values_m_inv": [
+        22341.57535269556,
+        29088.88963847231,
+        33657.47596553564,
+        36496.59410090198,
+        49139.367473779064
+      ],
+      "rms_relative_magnitude_error": 0.10787654102539879,
+      "median_signed_curvature_m_inv": 33657.47596553564,
+      "interface_azimuth_min_max_deg": [
+        -179.21789662533124,
+        176.6892549334263
+      ]
+    }
+  },
+  "interface_metadata": {
+    "mixture": [],
+    "phase-1": [
+      "SV_VOF_CURVATURE"
+    ],
+    "phase-2": [
+      "SV_VOF_CURVATURE"
+    ]
+  },
+  "admission_checks": {
+    "terminal_convergence": true,
+    "pressure_accuracy": false,
+    "spurious_speed": true,
+    "liquid_conservation": true
+  },
+  "diagnostic_passed": false,
+  "native_outlets": {
+    "gas_vent": {
+      "mixture": 0.0,
+      "liquid": 0.0,
+      "gas": 0.0
+    },
+    "crack_exit": {
+      "mixture": 0.0,
+      "liquid": 0.0,
+      "gas": 0.0
+    }
+  },
+  "artifact_sha256": {
+    "circle_initial.cas.h5": "22c497ed81ff329d9ff172dfed00d8f28b89360c1a605c3c0e93bedc878f9ee1",
+    "circle_initial.dat.h5": "66b01057097a07aa0dc987ddf0cb0f313e1494ae371f64fbc5ff1db18b94ebe3",
+    "circle_step01.cas.h5": "7296a23ed2fdd0f73dadf41ff01cdc523f491321d48210f2e487b3fd62b13892",
+    "circle_step01.dat.h5": "601b53637bb4ca7b9c2cc7ecc1c7887fd17d54b07913c9d46f25d2755b6365e3",
+    "circle_initial.npz": "c8e888d7023ae5f4006d931df8fd0ab58c069744f5de5a80923c7f9f33514499",
+    "circle_step01.npz": "3e675c2a1df6f761868b071193838c42efa70f40098179fbb3f03de3af550207"
+  },
+  "interpretation": "One A03-independent planar stationary-circle step on the native mesh"
+}

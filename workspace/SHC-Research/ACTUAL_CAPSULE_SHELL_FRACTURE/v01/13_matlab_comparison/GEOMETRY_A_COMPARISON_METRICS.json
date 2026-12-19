@@ -1,0 +1,106 @@
+{
+  "MATLAB_version": "26.1.0.3346908 (R2026a) Update 5",
+  "executed_UTC": "2026-11-28T13:57:31Z",
+  "ANSYS_execution_id": "engineering_05ae65d5-83d9-479b-ac56-a64f2f11a249",
+  "ANSYS_configuration": {
+    "parameter_status": "Existing uncalibrated verification working points; not measured target-system properties",
+    "outer_radius_m": 2.014E-5,
+    "inner_radius_m": 1.776E-5,
+    "matrix_E_Pa": 3.4E+9,
+    "matrix_nu": 0.35,
+    "shell_E_Pa": 3.12E+9,
+    "shell_nu": 0.37,
+    "core_bulk_Pa": 1.5E+9,
+    "KI_reference_Pa_sqrt_m": 421300,
+    "standoff_m": 0.0002014,
+    "core_initial_absolute_pressure_Pa": [],
+    "core_cavitation_pressure_Pa": [],
+    "domain_factors": [
+      20,
+      40,
+      80
+    ],
+    "shell_layers": [
+      4,
+      8,
+      12
+    ],
+    "matrix_layers": [
+      12,
+      18,
+      24
+    ],
+    "angular_cells": [
+      16,
+      24,
+      32
+    ],
+    "crack_radius_m": 0.001,
+    "crack_refinement_factors": [
+      1,
+      2,
+      3
+    ],
+    "crack_domain_factors": [
+      1,
+      2
+    ],
+    "crack_depth_radius_ratios": [
+      2,
+      4
+    ]
+  },
+  "ANSYS_new_solve_count": 0,
+  "ANSYS_saved_node_count": 1241,
+  "ANSYS_saved_element_count": 384,
+  "incident_tensor_Pa": [
+    [
+      1.1843274404289361E+7,
+      0,
+      0
+    ],
+    [
+      0,
+      1.1843274404289361E+7,
+      0
+    ],
+    [
+      0,
+      0,
+      8.2902920830025524E+6
+    ]
+  ],
+  "virtual_mode_I": {
+    "max_principal_Pa": 1.6800871821819745E+7,
+    "radius_m": 1.776E-5,
+    "theta_deg": 0,
+    "srr_Pa": 7.3173277472114461E+6,
+    "stt_Pa": 1.6800871821819745E+7,
+    "spp_Pa": 1.6800871821819745E+7,
+    "srt_Pa": 0,
+    "C2_Pa": 496024.50764207519,
+    "cavity_gauge_pressure_Pa": -7.31732774721145E+6
+  },
+  "uniform_remote": {
+    "max_principal_Pa": 5.582889142331427E+6,
+    "radius_m": 1.776E-5,
+    "theta_deg": 90,
+    "srr_Pa": 686496.30887752143,
+    "stt_Pa": 5.582889142331427E+6,
+    "spp_Pa": 492286.42081966065,
+    "srt_Pa": 5.169878828456423E-26,
+    "C2_Pa": -418823.79037205095,
+    "cavity_gauge_pressure_Pa": -686496.30887752154
+  },
+  "node_displacement_relative_L2": 2.5716833670710064E-5,
+  "element_stress_relative_RMS": 9.7943367485176452E-5,
+  "MATLAB_cavity_gauge_pressure_Pa": -7.3173277472114479E+6,
+  "ANSYS_cavity_gauge_pressure_Pa": -7.3174460599623E+6,
+  "cavity_pressure_relative_difference": 1.6168846734632481E-5,
+  "native_cavity_closure_residual_Pa": 1.6763806343079E-8,
+  "legacy_capsule_limits": [
+    0.01,
+    0.02,
+    0.005
+  ]
+}

@@ -1,0 +1,166 @@
+SLIDE 1
+Analytical and Simulation Analysis of
+Microcapsule-Based Self-Healing Polymer Composites
+1
+Varakala Vasanth Roy (25MEM4R27) · M.Tech Machine Design
+Supervisor: Dr. Satish Ben · Department of Mechanical Engineering
+National Institute of Technology Warangal
+Internal microcracks weaken polymer composites.
+
+Inaccessible damage is difficult to repair.
+
+Embedded microcapsules enable local repair.
+Can microcapsule geometry and mechanical properties be selected to promote crack-triggered healing?
+Source: White et al. [1], Fig. 1.
+Crack-triggered release and polymerisation.
+Local repair can reach inaccessible internal damage.
+
+SLIDE 2
+Microcapsule-Based Autonomous Healing Mechanism
+2
+1. Polymer matrix
+
+2. Protective capsule shell
+
+3. Encapsulated healing agent
+ηK = KI,healed / KI,virgin
+Matched Mode I fracture recovery;
+notation follows the seminar report [P].
+Published example [1]: DCPD + Grubbs catalyst
+Ring-opening metathesis polymerisation (ROMP)
+Source: MATLAB Engineering Report [P], §1; ti.pdf, p. 203.
+Shell (orange), liquid core (blue); surrounding matrix.
+Crack initiation → capsule encounter → shell rupture → agent release
+→ polymerisation → potential mechanical recovery
+Each step is conditional: an encounter alone does not establish rupture or healing.
+Outline: Introduction • Problem and methodology • Five-paper literature review • Implications and references
+
+SLIDE 3
+Predicting Microcapsule Activation and Healing Performance
+3
+Protect the agent in processing; enable crack-triggered rupture.
+Objectives: shell stresses; encounter and rupture; geometry and concentration; delivery and curing; constrained design screening.
+a = D/2 − h
+p = KI / √(2πr)
+Pr = 1 − exp(−H)
+a: core radius; D: diameter; h: shell thickness
+p: Mode I stress scale; H: Weibull hazard
+MATLAB analytical peak: 16.8009 MPa
+Inner shell surface; specified near-tip loading case
+Source: MATLAB Engineering Report [P], §15.1, Fig. 6 (near-tip panel).
+Nominal D = 40.28 µm; h = 2.38 µm. Calculation, not a measurement.
+Geometry → MATLAB elasticity → rupture
+→ population/design → transport/curing
+→ validation
+Completed: MATLAB mechanics, rupture/population/design screening; synthetic cure/inference.
+Next: matched ANSYS/Fluent verification and physical validation; benchmark trials exist.
+
+SLIDE 4
+Paper 1: Autonomic Healing of Polymer Composites
+4
+S. R. White et al., Nature, vol. 409, pp. 794–797, 2001. [1]
+Aim: 
+Demonstrate autonomous crack repair in a structural polymer.
+Method: 
+DCPD microcapsules and catalyst in epoxy; fracture experiments.
+Findings: 
+Catalytic polymerisation; up to 75% toughness recovery under the reported conditions.
+Source: White et al. [1], Fig. 4(a).
+Virgin and self-healed load–displacement response.
+Source: White et al. [1], Fig. 4(b).
+Polymer film on the healed fracture surface; scale bar 500 µm.
+Relevance: physical basis for capsule activation, ROMP curing and fracture recovery.
+
+SLIDE 5
+Paper 2: Microcapsule Size and Healing Performance
+5
+J. D. Rule, N. R. Sottos and S. R. White, Polymer, vol. 48, no. 12, pp. 3520–3529, 2007. [2]
+Aim: 
+Relate capsule diameter and crack size to agent supply and recovery.
+Method: 
+Compare DCPD capsule sizes and weight fractions in epoxy.
+Findings: 
+At fixed weight fraction, delivered liquid per crack area scales with diameter.
+Insufficient liquid limits recovery; select size and concentration together.
+Source: Rule et al. [2], Fig. 3(a,b). Healed energy to failure and peak load versus capsule loading (wt%).
+Project geometry:  Vcore = 4πa3/3;    φ = nπD3/6
+Relevance: jointly screen D, h and number density n.
+Weight-fraction evidence does not establish a volume-fraction law.
+
+SLIDE 6
+Paper 3: Micromechanical Properties of PMMA Microcapsules
+6
+F. Ahangaran, M. Hayaty, A. H. Navarchian and F. Picchioni, Polymer Testing, vol. 64, pp. 330–336, 2017. [3]
+Aim: 
+Measure the mechanical response of PMMA capsule shells.
+Method: 
+Nanoindentation and experimental design; epoxy or mercaptan cores.
+Findings: 
+Shell response depends on PMMA molecular weight and core type.
+Property
+Published [3]
+MATLAB [P]
+Modulus (GPa)
+2.386–3.495
+3.12
+Hardness (GPa)
+0.064–0.219
+Not assigned
+The nominal 3.12 GPa lies within the literature range.
+This is not formulation-specific calibration.
+Source: Ahangaran et al. [3], Fig. 4.
+Epoxy-filled and mercaptan-filled PMMA capsule indentation.
+Relevance: literature reference for elastic shell inputs; modulus does not determine fracture strength.
+
+SLIDE 7
+Paper 4: Crack–Capsule Interaction and Fracture Modelling
+7
+F. A. Gilabert, D. Garoz and W. Van Paepegem, Materials & Design, vol. 130, pp. 459–478, 2017. [4]
+Aim: 
+Predict polymer crack–capsule interaction.
+Method: 
+Three-dimensional XFEM and cohesive surfaces.
+Findings: 
+Geometry and interface strength govern competing rupture and debonding.
+∇·σ = 0
+σ = λ tr(ε)I + 2Gε
+MATLAB: prescribed-load elasticity.
+Arbitrary crack paths and interface
+debonding require separate modelling.
+Source: Gilabert et al. [4], Fig. 19. Polymer microcapsule model.
+Shell breakage (left) and interface debonding (right).
+Relevance: matched finite-element verification; quantitative agreement is not yet established.
+
+SLIDE 8
+Paper 5: Capsule Activation and Crack Healing
+8
+S. A. McDonald, S. B. Coban, N. R. Sottos and P. J. Withers, Scientific Reports, vol. 9, art. 17773, 2019. [5]
+Aim: 
+Observe activation and liquid release.
+Method: 
+Time-lapse synchrotron phase-contrast CT.
+Findings: 
+Rupture and crack filling can be tracked separately.
+Solvent-based system; not DCPD-ROMP verification.
+Source: McDonald et al. [5], Fig. 3(c), step 2 (cropped).
+Blue: unfilled crack; yellow: further discharge.
+Scale bar 500 µm; CC BY 4.0.
+Relevance: separate encounter, rupture, delivery and recovery.
+Validate mechanics and supply before predicting recovery.
+References
+[1] S. R. White, N. R. Sottos, P. H. Geubelle, J. S. Moore, M. R. Kessler, S. R. Sriram, E. N. Brown, and S. Viswanathan, “Autonomic healing of polymer composites,” Nature, vol. 409, pp. 794–797, 2001. doi: 
+10.1038/35057232
+.
+[2] J. D. Rule, N. R. Sottos, and S. R. White, “Effect of microcapsule size on the performance of self-healing polymers,” Polymer, vol. 48, no. 12, pp. 3520–3529, 2007. doi: 
+10.1016/j.polymer.2007.04.008
+.
+[3] F. Ahangaran, M. Hayaty, A. H. Navarchian, and F. Picchioni, “Micromechanical assessment of PMMA microcapsules containing epoxy and mercaptan as self-healing agents,” Polymer Testing, vol. 64, pp. 330–336, 2017. doi: 
+10.1016/j.polymertesting.2017.10.014
+.
+[4] F. A. Gilabert, D. Garoz, and W. Van Paepegem, “Macro- and micro-modeling of crack propagation in encapsulation-based self-healing materials: Application of XFEM and cohesive surface techniques,” Materials & Design, vol. 130, pp. 459–478, 2017. doi: 
+10.1016/j.matdes.2017.05.050
+.
+[5] S. A. McDonald, S. B. Coban, N. R. Sottos, and P. J. Withers, “Tracking capsule activation and crack healing in a microcapsule-based self-healing polymer,” Scientific Reports, vol. 9, art. 17773, 2019. doi: 
+10.1038/s41598-019-54242-7
+.
+[P] V. V. Roy, MATLAB Engineering Report, §§1, 4, 15.1; MATLAB Self-Healing 15-Stage Original Figures, slides 1, 4, 15; seminar report, §§3.1, 3.6–3.7, 2026.

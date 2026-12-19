@@ -1,0 +1,29 @@
+# TOOL USAGE LOG (Stage 0 / governance level)
+
+This is the Stage-0 governance-level log of tool inspection/invocation. It is separate from `01_literature/pilot/PILOT_TOOL_USAGE_LOG.md`, which logs tools used specifically during the 5-paper pilot.
+
+| Date | Tool | Version | Path | Action | Result | Level | Relevance | Limitations |
+|---|---|---|---|---|---|---|---|---|
+| 2026-09-22 | Git | 2.55.0 | system | `git status --short`, `git log --oneline -1`, `git branch --show-current` on all 3 project repos | Antigravity: dirty (21 changed paths), branch `feature/phase4-implementation`; MATLAB project: clean, branch `master`, HEAD `421862c`; `claude_code project`: confirmed not a git repo | L3 | Path/git verification (0A) | Read-only, no modification |
+| 2026-09-22 | claude-mem | 13.25.3 | `~/.claude/plugins/cache/thedotmack/claude-mem` | Inspected `~/.claude/settings.json` for `enabledPlugins` | `claude-mem@thedotmack: true` | L2 | Claude Code-native ecosystem audit | Enablement confirmed by config; functional read/write not independently smoke-tested |
+| 2026-09-22 | agency-agents | n/a | `~/.claude/agents` | `find ... -iname "*.md" \| wc -l` | 279 files (matches reported count) | L1 | Multi-agent ecosystem audit | Not invoked; see `AGENT_ROLE_MATRIX.md` for selection policy |
+| 2026-09-22 | find-skills / addyosmani agent-skills | n/a | `~/.claude/skills`, `~/agent-skills` | Directory listing both locations | `~/.claude/skills` has only `ultimate-humanizer`; `~/agent-skills` has 25 skill folders + 9 command `.toml` files, not symlinked into `~/.claude` | L1 | Skill ecosystem audit | The 25 skills exist on disk but are not currently invocable in a live Claude Code session |
+| 2026-09-22 | claude-plugins-official | n/a | `~/claude-plugins-official` | Directory listing + `python3` JSON search of `~/.claude.json` for the string | Repo present; only found in a cached feature-flag list (`cachedGrowthBookFeatures.tengu_harbor_ledger`), not an active marketplace registration | L0 | Plugin ecosystem audit | Confirmed blocked/not registered; no bypass attempted |
+| 2026-09-22 | pnpm | 12.5.1 | global npm | `pnpm --version` | `12.5.1` | L3 | CLI tool audit | None |
+| 2026-09-22 | ruflo (global) | 3.42.5 | global npm | `ruflo --version` | `ruflo v3.42.5` | L3 | CLI tool audit | Local repo clone at `~/ruflo` has an uncommitted `package.json` change; "broken upstream" claim not independently confirmed either way |
+| 2026-09-22 | rtk | 0.49.0 | `~/.local/bin/rtk` | `rtk --version` | `rtk 0.49.0` | L3 | CLI tool audit | None |
+| 2026-09-22 | @firecrawl/anydoc | 0.2.4 | global npm | `anydoc --version`, `anydoc --help` | Version confirmed; help text shows real usage ("convert documents to GitHub-Flavored Markdown") | L3 | PDF/document toolchain audit | Not yet run against a real project PDF |
+| 2026-09-22 | zip-mcp | 1.0.7 | global npm | `zip-mcp --version`, `zip-mcp --help` | Process starts, prints "ZIP MCP Server started" + a FastMCP client-capability warning, then exits (stdio MCP server, not a flag-based CLI) | L2 | CLI tool audit | Not registered as an active MCP server; functional behavior with a real MCP client not tested |
+| 2026-09-22 | MinerU | 4.0.6 (pip) | site-packages | `pip show mineru`; `from mineru.cli.common import do_parse` | Package confirmed installed; import raises `ModuleNotFoundError` | L1 | PDF toolchain audit (also verified earlier in the Stage 1 pilot) | Installed package API does not match expected entry point; CLI also not on PATH |
+| 2026-09-22 | PDF-Extract-Kit | repo present | `~/PDF-Extract-Kit` | `import pdf_extract_kit`; filesystem search for cached model weights | Import succeeds; no weights found | L2 | PDF toolchain audit | Would require downloading OCR/layout models — not authorized, not performed |
+| 2026-09-22 | pdffigures2 | cloned only | `~/pdffigures2` | `command -v java`, `command -v sbt` | Both absent from PATH | L0 | PDF toolchain audit | Confirmed blocked, matches prior report |
+| 2026-09-22 | awesome-MATLAB | n/a | `~/awesome-MATLAB` | Directory listing | Only `README.md`/`Contributing.md`/`license.md` | L0 | Reference classification | Confirmed reference-only, not an executable tool |
+| 2026-09-22 | claude-code-best-practice | n/a | `~/claude-code-best-practice` | Directory listing | Documentation folders only | L0 | Reference classification | Confirmed reference-only |
+| 2026-09-22 | Node-based repos (impeccable, claude-task-master, cc-switch, agentmemory, context-mode, claude-context, claude-token-optimizer, caveman, Graft, token-optimizer-mcp, OmniRoute) | various | `~/<repo>` | `ls <repo>/node_modules` presence check | All present with dependencies installed except noted below | L1 | Local tool ecosystem audit | Presence of `node_modules` is not proof of a working CLI/API — none were invoked |
+| 2026-09-22 | superpowers, ponytail | n/a | `~/superpowers`, `~/ponytail` | `ls node_modules` | Both **missing** — dependency install incomplete | L0 | Local tool ecosystem audit | Contradicts a prior "installed" report for these two specifically |
+
+## Distinguishing inspected vs. invoked vs. used
+- **Actually invoked with a real command that produced verifiable output (L3):** Git, pnpm, ruflo (global), rtk, anydoc, zip-mcp (started then exited), PyMuPDF/PyMuPDF4LLM (from the earlier pilot, L4).
+- **Import/config inspected only (L1-2):** claude-mem (config), MinerU, PDF-Extract-Kit.
+- **Filesystem presence check only (L0-1):** agency-agents, skills, claude-plugins-official, all locally cloned Node/Python repos, awesome-MATLAB, claude-code-best-practice.
+- **Not touched at all:** OmniRoute (explicitly not started), browser-use (already known-failed MCP), OpenMontage, headroom's actual document-processing function, context/token-optimizer tools' actual optimization function.

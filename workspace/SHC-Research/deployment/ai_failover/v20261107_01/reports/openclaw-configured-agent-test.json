@@ -1,0 +1,5 @@
+{
+  "exit_code": 1,
+  "stdout": "{\n  \"ok\": false,\n  \"error\": {\n    \"type\": \"cli_error\",\n    \"message\": \"A Gateway is running for this state directory (pid 23668, port 52981). Run without --local to use it, or stop the Gateway first (openclaw gateway stop).\"\n  }\n}\n",
+  "stderr": "[openclaw] The CLI command failed.\n[openclaw] For help, run `openclaw doctor`.\n"
+}

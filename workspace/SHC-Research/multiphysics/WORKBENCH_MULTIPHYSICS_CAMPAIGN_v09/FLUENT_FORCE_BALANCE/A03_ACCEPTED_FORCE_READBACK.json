@@ -1,0 +1,79 @@
+{
+  "read_only_native_accepted_time_s": 1.5e-08,
+  "no_steps_advanced": true,
+  "mesh_centroid_replay_max_m": 5.421672566532815e-20,
+  "checkpoint_sha256": {
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02/FLUENT_PRESSURE_AMG_PROBE/accepted_step_10.cas.h5": "86de8624b97aeab884e5fd2df0e7e7c291bec6738544026ffe805f753f54f127",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02/FLUENT_PRESSURE_AMG_PROBE/accepted_step_10.dat.h5": "7cd2707a04b1e844959cdceb96dd22846886555668ea84cf50f12c6a231591fd"
+  },
+  "reference_replay_sha256": "a7016c61c755de92829f5c1e5dd870ed3af5f9b2d4c22b9c91e83f1e1d7ea579",
+  "geometry_comparison_scope": "A03 moving interface and flux passage. Static-vent force norms are not a qualification threshold for this state.",
+  "alpha_half_vent_crossings": 15,
+  "alpha_half_crack_crossings": 23,
+  "native_boundary_flux_kg_s_m": {
+    "solid_wall": {
+      "face_count": 828,
+      "raw_saved_liquid_flux_kg_s_m": 0.0,
+      "raw_saved_gas_flux_kg_s_m": 0.0
+    },
+    "gas_vent": {
+      "face_count": 15,
+      "raw_saved_liquid_flux_kg_s_m": 0.0,
+      "raw_saved_gas_flux_kg_s_m": -3.672432460981925e-08
+    },
+    "crack_exit": {
+      "face_count": 8,
+      "raw_saved_liquid_flux_kg_s_m": 0.0,
+      "raw_saved_gas_flux_kg_s_m": 3.672432368629268e-08
+    }
+  },
+  "native_bodyforce_and_reconstructed_pressure_regions": {
+    "vent_band": {
+      "cells": 91,
+      "area_m2": 8.145306553699209e-11,
+      "peak_velocity_m_s": 0.09085047363950281,
+      "native_body_force_rms": 4061012893.7990637,
+      "native_body_force_peak": 31260328347.503387,
+      "pressure_gauss_N_m3_rms": 3146638088.4428716,
+      "pressure_gauss_N_m3_peak": 22718712297.871483,
+      "pressure_LS_N_m3_rms": 1543749198.3844285,
+      "pressure_LS_N_m3_peak": 10612404730.867188,
+      "vof_LS_m_inv_rms": 480885.9671961882,
+      "vof_LS_m_inv_peak": 1615440.1880353263,
+      "net_capillary_pressure_N_m3_rms": 1503520070.8780735,
+      "net_capillary_pressure_N_m3_peak": 9108847760.935402,
+      "momentum_accumulation_N_m3_rms": 1046667090.3439214,
+      "momentum_accumulation_N_m3_peak": 4921002269.980428,
+      "momentum_convective_estimate_N_m3_rms": 910700.7445617458,
+      "momentum_convective_estimate_N_m3_peak": 5269528.290702995,
+      "remainder_without_viscous_N_m3_rms": 570600895.7833123,
+      "remainder_without_viscous_N_m3_peak": 4217190885.8614264,
+      "pressure_body_imbalance_ratio": 0.20860056550773834,
+      "momentum_accumulation_over_imbalance": 0.6961444084565199
+    },
+    "crack_band": {
+      "cells": 428,
+      "area_m2": 4.527015846883839e-11,
+      "peak_velocity_m_s": 0.5364812185622433,
+      "native_body_force_rms": 22695151743.91563,
+      "native_body_force_peak": 387855383231.1539,
+      "pressure_gauss_N_m3_rms": 18440768164.593536,
+      "pressure_gauss_N_m3_peak": 287995107275.4715,
+      "pressure_LS_N_m3_rms": 11864779513.558798,
+      "pressure_LS_N_m3_peak": 152146505562.31488,
+      "vof_LS_m_inv_rms": 792660.5769617641,
+      "vof_LS_m_inv_peak": 3967589.4851066205,
+      "net_capillary_pressure_N_m3_rms": 9874916732.718718,
+      "net_capillary_pressure_N_m3_peak": 116663968542.51646,
+      "momentum_accumulation_N_m3_rms": 3128488654.209955,
+      "momentum_accumulation_N_m3_peak": 20144619817.795853,
+      "momentum_convective_estimate_N_m3_rms": 57315991.09760101,
+      "momentum_convective_estimate_N_m3_peak": 814215476.2253782,
+      "remainder_without_viscous_N_m3_rms": 8061760097.541243,
+      "remainder_without_viscous_N_m3_peak": 100214611365.1848,
+      "pressure_body_imbalance_ratio": 0.24005581386490502,
+      "momentum_accumulation_over_imbalance": 0.3168116490384455
+    }
+  },
+  "time_quadrature_scope": "Read only one accepted endpoint. No integrated flux, continuity correction or restart admitted."
+}

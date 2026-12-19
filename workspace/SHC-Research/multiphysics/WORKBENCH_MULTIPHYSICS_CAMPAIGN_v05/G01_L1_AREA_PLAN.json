@@ -1,0 +1,86 @@
+{
+  "scope": "G01_C01_M1 stationary open-crack sensitivity under prescribed \u00b15 nm boundary displacement.",
+  "preserved_model": "Only epoxy reference nodal x coordinates change within the compact support. Crack duplication, shared front, shell, liquid cavity, boundaries, and material properties are unchanged.",
+  "source_native_deck": "multiphysics/v20261115_02/runs/G01_C01_M1/L1_A01/model.inp",
+  "source_native_deck_sha256": "09b0faa91d90c5628ef1490d1ce31108ffee6dc48f3537966d64539e44d5548d",
+  "source_mesh_sha256": "959a0d08294352b1a8e1cef12d264a5974c39214c13abd26e0705a4fff5534cb",
+  "L0_native_reference_J_m2": 0.0008317693286543831,
+  "source_reference_sha256": "99014543652dcd724065ae2f3f1880ea55887090bce2e290e73b9fcf5aef520f",
+  "core_volume_m3": 2.8674139042372263e-12,
+  "core_bulk_modulus_Pa": 1500000000.0,
+  "solid_node_count": 254589,
+  "solid_tet_count": 175663,
+  "pressure_node": 254590,
+  "frozen_diagnostics": {
+    "convergence": "Require terminal equilibrium marker, zero solver errors, correct final time, and native RST/energy outputs for each side.",
+    "relative_limit": 0.05,
+    "relative_checks": [
+      "Native vs fixed-field finite difference on corresponding L1 amplitude",
+      "Native G inferred from energy vs support half-work",
+      "L1 vs L0 stationary G at \u00b1200 nm",
+      "L1 amplitude \u00b1100 vs \u00b1200 nm when both pairs executed"
+    ],
+    "normalization": "Absolute difference divided by magnitude of current finest or named reference quantity.",
+    "frictionless_opening": "Nonnegative physical gap at terminal in each variant, with applicable reference geometry and no sign change below the numerical guard.",
+    "mesh_quality": "Positive orientation, with minimum relative determinant and normalized corner quality at least 0.90 over affected quadratic tetrahedra with affine geometry.",
+    "admission": "Internal checks are necessary for this window only. Independent local front resolution and explicit scientific approval govern Stage 6D."
+  },
+  "cases": [
+    {
+      "label": "less200",
+      "job": "g01less200",
+      "deck": "g01_l1_area_less200.inp",
+      "sha256": "7c87a2c8ce166998f82ff51bea4492c9f757f5a95e9c9e24d025b714ec6a6844",
+      "amplitude_m": -2e-07,
+      "measured_one_face_area_m2": 1.883737363657044e-08,
+      "minimum_determinant_ratio": 0.932169152206694,
+      "minimum_corner_quality": 0.10990658770735343,
+      "minimum_corner_quality_ratio": 0.9410477372817625,
+      "touched_epoxy_tetrahedra": 2182,
+      "changed_solid_nodes": 2877,
+      "minimum_reference_front_to_shell_x_clearance_m": 6.0000439164594415e-06
+    },
+    {
+      "label": "more200",
+      "job": "g01more200",
+      "deck": "g01_l1_area_more200.inp",
+      "sha256": "5433f1e8a1d6ef2af7e82d074bbcba680c32dcb08f014de892208e15fcc18fd5",
+      "amplitude_m": 2e-07,
+      "measured_one_face_area_m2": 1.884651654108012e-08,
+      "minimum_determinant_ratio": 0.9308051390934177,
+      "minimum_corner_quality": 0.10991900388078515,
+      "minimum_corner_quality_ratio": 0.940663762907234,
+      "touched_epoxy_tetrahedra": 2182,
+      "changed_solid_nodes": 2877,
+      "minimum_reference_front_to_shell_x_clearance_m": 5.800993647539878e-06
+    },
+    {
+      "label": "less100",
+      "job": "g01less100",
+      "deck": "g01_l1_area_less100.inp",
+      "sha256": "5a8d6d9281a75fa8de1eaf328445c91497450d66d9e4fd920a9aa61488845c97",
+      "amplitude_m": -1e-07,
+      "measured_one_face_area_m2": 1.883965936269786e-08,
+      "minimum_determinant_ratio": 0.9660845761033416,
+      "minimum_corner_quality": 0.10990969164279782,
+      "minimum_corner_quality_ratio": 0.9699014371755214,
+      "touched_epoxy_tetrahedra": 2182,
+      "changed_solid_nodes": 2877,
+      "minimum_reference_front_to_shell_x_clearance_m": 6.0000439164594415e-06
+    },
+    {
+      "label": "more100",
+      "job": "g01more100",
+      "deck": "g01_l1_area_more100.inp",
+      "sha256": "82bcc2f011f0646bd6b2b93d45d522aa03b0955f6edbc2dc536f271306c769fa",
+      "amplitude_m": 1e-07,
+      "measured_one_face_area_m2": 1.8844230814952703e-08,
+      "minimum_determinant_ratio": 0.9654025695467011,
+      "minimum_corner_quality": 0.1099158997295143,
+      "minimum_corner_quality_ratio": 0.9703632740459092,
+      "touched_epoxy_tetrahedra": 2182,
+      "changed_solid_nodes": 2877,
+      "minimum_reference_front_to_shell_x_clearance_m": 5.9005187819996665e-06
+    }
+  ]
+}

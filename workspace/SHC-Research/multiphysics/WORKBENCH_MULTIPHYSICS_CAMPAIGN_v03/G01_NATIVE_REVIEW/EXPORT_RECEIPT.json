@@ -1,0 +1,26 @@
+{
+  "operation": "MAPDL CDWRITE, no solution",
+  "source": {
+    "model.inp": "53f73cfac19933c1bb65fe3e059f04656d6ce0298f2612dc51fec9b645e88763",
+    "model.rst": "b9a2fe2302bc709de065ea06d866191118ab6b2ebc2cf18000ae31911abe5958"
+  },
+  "command": [
+    "C:\\Program Files\\ANSYS Inc\\v261\\ansys\\bin\\winx64\\ANSYS261.exe",
+    "-b",
+    "-smp",
+    "-np",
+    "2",
+    "-m",
+    "1024",
+    "-j",
+    "G01_export",
+    "-i",
+    "export.inp",
+    "-o",
+    "export.out"
+  ],
+  "copied_rst_sha256": "b9a2fe2302bc709de065ea06d866191118ab6b2ebc2cf18000ae31911abe5958",
+  "cdb_sha256": "1abb739755752b0f12d95e535e64b4504723fc6502fe6d48fd5306eb3325ae58",
+  "core_supported_in_import": false,
+  "scope": "Solid mesh review. Native RST and historical full HSFLD242 deck are separate authoritative analysis evidence."
+}

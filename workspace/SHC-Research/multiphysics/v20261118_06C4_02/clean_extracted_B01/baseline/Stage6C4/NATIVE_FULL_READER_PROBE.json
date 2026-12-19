@@ -1,0 +1,15 @@
+{
+  "command": [
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-u",
+    "-c",
+    "from ansys.mapdl import reader; import sys; print('Opening FULL',flush=True); f=reader.read_binary(sys.argv[1]); print('Header parsed; reading stiffness',flush=True); dof,k,m=f.load_km(); print('Read shape',k.shape,flush=True)",
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C4\\NATIVE_CONTACT_ATTEMPTS\\AL_GAUSS\\patch.full"
+  ],
+  "exit_code": 3221225477,
+  "source_sha256": "9811ef5444e435a687260d077723010e404b76d464530324913601c201b8b17f",
+  "source_unchanged": true,
+  "full_native_conditioning": "BLOCKED",
+  "native_solver_executed": false
+}

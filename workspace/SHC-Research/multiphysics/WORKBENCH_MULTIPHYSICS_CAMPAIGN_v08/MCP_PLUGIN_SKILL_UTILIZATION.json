@@ -1,0 +1,62 @@
+{
+  "MATLAB_MCP": {
+    "used": true,
+    "evidence": "MATLAB_V08_MCP_02.json",
+    "role": "native calculations",
+    "initial_failed_receipt": "MATLAB_V08_MCP_01.json"
+  },
+  "Mechanical_MCP": {
+    "used": true,
+    "evidence": "MCP_READ_ONLY_RECEIPTS.json",
+    "role": "native instance discovery via PyMechanical-MCP",
+    "backend": "Workbench desktop had no attachable gRPC endpoint"
+  },
+  "Mechanical_solver": {
+    "interface": "Workbench RunWB2 journals and Mechanical Solution.Solve(True)",
+    "evidence": "MECHANICAL_NATIVE_SOLVE.log"
+  },
+  "Fluent_MCP": {
+    "used": true,
+    "evidence": "MCP_READ_ONLY_RECEIPTS.json",
+    "role": "backend status",
+    "backend": "standalone MCP probe not attached"
+  },
+  "Fluent_solver": {
+    "interface": "installed PyFluent loopback; actual graphical solver",
+    "evidence": "FLUENT_WALL_CURVATURE/L1_SMOOTH4_01/native.trn"
+  },
+  "scientific_evidence": {
+    "used": true,
+    "tool": "read_research_evidence"
+  },
+  "local_scientific_agents": {
+    "used": true,
+    "tool": "scientific_agent_profiles"
+  },
+  "toolchain_gate": {
+    "used": true,
+    "interface": "read-only deterministic evaluate from existing Prefect workflow",
+    "evidence": "DETERMINISTIC_GATE_READBACK.json",
+    "prefect_dispatch": false
+  },
+  "desktop": {
+    "used": true,
+    "skill": "computer-use",
+    "evidence": "WORKBENCH_V08_SOLVED.png"
+  },
+  "spreadsheet": {
+    "used": true,
+    "skill": "spreadsheets",
+    "evidence": "WORKBOOK_INSPECTION.log"
+  },
+  "Python": {
+    "used": true,
+    "role": "DPF, archive and signed-gap verification, L2 analysis and curvature comparison"
+  },
+  "security": {
+    "native_actor_lock": "logs/heavy-solver.lock",
+    "network": "Fluent automation on loopback",
+    "automated_heavy_prefect_dispatch": false,
+    "historical_evidence_mutated": false
+  }
+}

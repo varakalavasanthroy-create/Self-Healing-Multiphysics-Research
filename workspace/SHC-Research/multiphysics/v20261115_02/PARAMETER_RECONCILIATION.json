@@ -1,0 +1,12 @@
+{
+  "case_family": "G01_C01",
+  "executed_parameter_id": "P_KCORE_2GPa_CONDITIONAL",
+  "executed_outer_diameter_m": 0.00018,
+  "executed_shell_thickness_m": 0.0000018,
+  "executed_core_bulk_modulus_Pa": 2000000000,
+  "historical_analytical_core_bulk_modulus_Pa": 1500000000,
+  "historical_core_property_source": "models/analytical-v1/engineering_enhancement/corrected_model/config/ProjectConfig.m",
+  "scientific_status": "Uncalibrated explicit trial variant. The2GPa choice is not the preserved analytical default or a measured target value. No comparison silently treats these as identical.",
+  "correction": "campaign.deck now accepts explicit bulk and records a parameter_id. matlabBaseline accepts bulk and uses distinct output folders. A1.5GPa rerun can be generated in a NEW attempt after resource release. Do not overwrite2GPa trial evidence.",
+  "earlier_40_28um_47_50um_examples": "Different geometry sets; not reused for180um cracked RVE"
+}

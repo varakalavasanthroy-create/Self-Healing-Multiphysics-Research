@@ -1,0 +1,25 @@
+{
+  "command": [
+    "C:/Program Files/ANSYS Inc/v261/ansys/bin/winx64/ANSYS261.exe",
+    "-b",
+    "-smp",
+    "-np",
+    "2",
+    "-m",
+    "1024",
+    "-j",
+    "crack",
+    "-i",
+    "crack.inp",
+    "-o",
+    "solver.out"
+  ],
+  "cwd": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_06B\\CORRECTED_NATIVE_CONTACT_ATTEMPTS\\FORCE_UNITS_MN_A02",
+  "input_sha256": "a19ce2459d95dc102be4e30eeb8971fc95c97ef9da1f30bf91b13361181d5226",
+  "utc": "2026-11-16T11:09:18.939099+00:00",
+  "pid": 30888,
+  "exit_code": 0,
+  "errors": 0,
+  "warnings": 583,
+  "status": "SOLVED_NOT_QUALIFIED"
+}

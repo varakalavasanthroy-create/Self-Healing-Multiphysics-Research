@@ -1,0 +1,112 @@
+{
+  "outcome": "VERIFIED_ARITHMETIC_ARCHIVED_DEFORMED_CRACK_OPPORTUNITY_ONLY",
+  "manufactured_tests_passed": [
+    "constant aperture",
+    "orientation reversal",
+    "rigid translation",
+    "quadratic aperture",
+    "signed crossing"
+  ],
+  "actual_native_states_read": 5,
+  "original_crack_face_pairs": 836,
+  "native_epoxy_ligament_cohesive_facets": 211,
+  "raw_native_epoxy_damage_energy_zero_all_rows": true,
+  "connected_core_release": "NOT_DEMONSTRATED",
+  "artificial_boundary": "Matched edges are capped solely to define a geometric volume. No new physical opening or supplied fluid domain is created.",
+  "summary": [
+    {
+      "native_set": 1,
+      "solver_pseudo_time": 0.1,
+      "applied_separation_nm": 0.0,
+      "swept_signed_volume_m3": -2.188299357692164e-37,
+      "surface_flux_volume_m3": -2.188299357692164e-37,
+      "reference_plane_opening_integral_m3": -2.188299355006173e-37,
+      "reference_crack_area_m2": 1.884194508882528e-08,
+      "negative_quadrature_volume_m3": -2.188299357692164e-37,
+      "minimum_sampled_determinant_m3": -3.213648931393625e-39,
+      "maximum_relative_face_area_normal_closure": 4.5543863425098605e-15,
+      "swept_volume_pL": -2.188299357692164e-22,
+      "surface_route_absolute_difference_m3": 0.0,
+      "quadrature_order_4_6_difference_m3": 0.0,
+      "mean_equivalent_external_crack_aperture_nm": -1.1613978001612973e-20
+    },
+    {
+      "native_set": 2,
+      "solver_pseudo_time": 0.325,
+      "applied_separation_nm": 12.5,
+      "swept_signed_volume_m3": 1.3407062964213339e-16,
+      "surface_flux_volume_m3": 1.340706296421334e-16,
+      "reference_plane_opening_integral_m3": 1.3407259872747366e-16,
+      "reference_crack_area_m2": 1.884194508882528e-08,
+      "negative_quadrature_volume_m3": 0.0,
+      "minimum_sampled_determinant_m3": 1.119793426986607e-22,
+      "maximum_relative_face_area_normal_closure": 1.0730269897286851e-14,
+      "swept_volume_pL": 0.1340706296421334,
+      "surface_route_absolute_difference_m3": 2.465190328815662e-32,
+      "quadrature_order_4_6_difference_m3": 2.465190328815662e-32,
+      "mean_equivalent_external_crack_aperture_nm": 7.115540832440253
+    },
+    {
+      "native_set": 3,
+      "solver_pseudo_time": 0.55,
+      "applied_separation_nm": 25.0,
+      "swept_signed_volume_m3": 2.689341357662317e-16,
+      "surface_flux_volume_m3": 2.689341357662317e-16,
+      "reference_plane_opening_integral_m3": 2.6894201453255763e-16,
+      "reference_crack_area_m2": 1.884194508882528e-08,
+      "negative_quadrature_volume_m3": 0.0,
+      "minimum_sampled_determinant_m3": 2.2451856572796053e-22,
+      "maximum_relative_face_area_normal_closure": 1.3802284413617363e-14,
+      "swept_volume_pL": 0.2689341357662317,
+      "surface_route_absolute_difference_m3": 0.0,
+      "quadrature_order_4_6_difference_m3": 0.0,
+      "mean_equivalent_external_crack_aperture_nm": 14.273162059352899
+    },
+    {
+      "native_set": 4,
+      "solver_pseudo_time": 0.775,
+      "applied_separation_nm": 37.5,
+      "swept_signed_volume_m3": 4.0451647376699577e-16,
+      "surface_flux_volume_m3": 4.0451647376699577e-16,
+      "reference_plane_opening_integral_m3": 4.0453420536846763e-16,
+      "reference_crack_area_m2": 1.884194508882528e-08,
+      "negative_quadrature_volume_m3": 0.0,
+      "minimum_sampled_determinant_m3": 3.375643537962802e-22,
+      "maximum_relative_face_area_normal_closure": 1.0540516947305267e-14,
+      "swept_volume_pL": 0.4045164737669958,
+      "surface_route_absolute_difference_m3": 0.0,
+      "quadrature_order_4_6_difference_m3": 4.930380657631324e-32,
+      "mean_equivalent_external_crack_aperture_nm": 21.4689339057094
+    },
+    {
+      "native_set": 5,
+      "solver_pseudo_time": 1.0,
+      "applied_separation_nm": 50.0,
+      "swept_signed_volume_m3": 5.406819697732875e-16,
+      "surface_flux_volume_m3": 5.406819697732876e-16,
+      "reference_plane_opening_integral_m3": 5.407134989104387e-16,
+      "reference_crack_area_m2": 1.884194508882528e-08,
+      "negative_quadrature_volume_m3": 0.0,
+      "minimum_sampled_determinant_m3": 4.510191082119145e-22,
+      "maximum_relative_face_area_normal_closure": 9.248739683471329e-15,
+      "swept_volume_pL": 0.5406819697732874,
+      "surface_route_absolute_difference_m3": 9.860761315262648e-32,
+      "quadrature_order_4_6_difference_m3": 9.860761315262648e-32,
+      "mean_equivalent_external_crack_aperture_nm": 28.695655741718163
+    }
+  ],
+  "source_sha256": {
+    "multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11\\G01_COHESIVE_WORKBENCH\\G01_Cohesive_V11_files\\dp0\\SYS-1\\MECH\\file.rst": "1ca391359288cd61598557e3bb2e5772d76e240d9a94d7e35bddd4eb14e30bf4",
+    "multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11\\G01_COHESIVE_WORKBENCH\\G01_Cohesive_V11_files\\dp0\\SYS-1\\MECH\\ds.dat": "b4a9ec75f5245d034b43c39ed2985a1e1678ece6b45c2830c6a59b7503eb36b7",
+    "multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11\\G01_COHESIVE_NATIVE_READBACK.json": "1550365ed3daef32490dac81249e01bc6ce24447c9729ea351c2ab022e240976",
+    "ACTUAL_CAPSULE_SHELL_FRACTURE\\v01\\04_original_baseline\\V11_BASELINE_REPRODUCTION.json": "c32daac96695e1b6f69567437253a4125f930a0c7206eb4f9cb64ed35befac11",
+    "multiphysics\\v20261115_02\\meshes\\L0\\mesh.npz": "27656879376e914286096c4197a1ba0541ee115967957e8cffccc1ebab100896",
+    "multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11\\G01_COHESIVE_WORKBENCH\\G01_Cohesive_V11_files\\dp0\\SYS-1\\MECH\\v11_matrix_czm_results.csv": "4f9e96ab4aa903296edc14d7c04126c1487c6bd03eec23a64a1fd3cae303c86e"
+  },
+  "historical_trace_sha256": {
+    "runs/G01_C01_M1/L0_A03/actual_aperture.npz": "073a086edb7d373a54d08985b439879ee57b920a7eb629886252a0f84999a823",
+    "meshes/L0/mesh.npz": "27656879376e914286096c4197a1ba0541ee115967957e8cffccc1ebab100896",
+    "runs/G01_C01_M1/L0_A03/model.rst": "b9a2fe2302bc709de065ea06d866191118ab6b2ebc2cf18000ae31911abe5958",
+    "runs/G01_C01_M1/L0_A03/displacement.csv": "6faf93e881c5140e3c2223a4f2468bcf39ce3ffa91d01426db70b8ee0f1b6ac5"
+  }
+}

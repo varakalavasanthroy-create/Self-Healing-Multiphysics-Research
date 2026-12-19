@@ -1,0 +1,33 @@
+{
+  "call": {
+    "name": "evaluate_matlab_code",
+    "arguments": {
+      "project_path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v08",
+      "code": "matlab_v08_loading();"
+    }
+  },
+  "protocol": "2025-11-25",
+  "response": {
+    "_meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "                                                                   matlab_version: '26.1.0.3346908 (R2026a) Update 5'\n                                                             native_input_range_m: [2\u00d71 double]\n                                                                    native_G_J_m2: [2\u00d71 double]\n                                                          G_fit_relative_mismatch: [2\u00d71 double]\n                                                          G_quadratic_coefficient: 8.3177e+12\n                                                            matrix_slope_Pa_per_m: 9.7605e+13\n                                                             shell_slope_Pa_per_m: 3.4669e+13\n                                                            cavity_slope_Pa_per_m: -2.9821e+12\n                                                  numerical_screen_displacement_m: [1.0000e-08 1.5000e-08 2.0000e-08 \u2026 ] (1\u00d75 double)\n                                                      coarse_window_G_screen_J_m2: [8.3177e-04 0.0019 0.0033 0.0052 0.0075]\n                                            matrix_element_average_peak_screen_Pa: [9.7605e+05 1.4641e+06 1.9521e+06 \u2026 ] (1\u00d75 double)\n                                             shell_element_average_peak_screen_Pa: [3.4669e+05 5.2003e+05 6.9338e+05 \u2026 ] (1\u00d75 double)\n                                                       cavity_increment_screen_Pa: [-2.9821e+04 -4.4732e+04 -5.9642e+04 \u2026 ] (1\u00d75 double)\n                                                        epoxy_conditional_Gc_J_m2: [3\u00d73 double]\n                                                       bulk_tensile_comparator_Pa: [3\u00d71 double]\n                                          formal_fracture_equality_displacement_m: [3\u00d73 double]\n                                                formal_bulk_comparator_crossing_m: [3\u00d71 double]\n                                       illustrative_initial_absolute_pressures_Pa: [50000 101325 200000 500000 1000000]\n                                              formal_zero_absolute_displacement_m: [1.6767e-08 3.3978e-08 6.7066e-08 \u2026 ] (1\u00d75 double)\n    positive_initial_pressure_needed_to_avoid_formal_zero_at_fracture_equality_Pa: [3\u00d73 double]\n                                      formal_shell_stress_at_fracture_equality_Pa: [3\u00d73 double]\n                                                              qualification_scope: 'The checked low-load fixed-crack states are numerical. The extrapolated order-of-events screen needs target pressure, phase stability, constitutive and local fracture calibration.'\n\n",
+        "annotations": null,
+        "_meta": null
+      }
+    ],
+    "structuredContent": null,
+    "isError": false,
+    "resultType": "complete"
+  },
+  "input_sha256": {
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v08/matlab_v08_loading.m": "986f7e113d8c04df4641f37947eb3e8ffac26d59dd34d9e31e5f16f70e519788",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/G01_V07_NATIVE_LOAD_STUDY.json": "902f5549df1a95b4961937ee516bd9c784c2c1f1e1928ba399f2bcff38ac0635",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/MATLAB_V07_INPUTS.json": "50ac42a55793279d7a4f37746d221490eb91dd3ea40963314012950627bf4c2f"
+  },
+  "inputs_unchanged": true,
+  "available_ram_bytes": 17526116352,
+  "competing_solver_processes": [],
+  "result_sha256": "4ef2ccd97b673cc24a457bfe4a4101dc5c3abad7af93e23be64523f8845a1241"
+}

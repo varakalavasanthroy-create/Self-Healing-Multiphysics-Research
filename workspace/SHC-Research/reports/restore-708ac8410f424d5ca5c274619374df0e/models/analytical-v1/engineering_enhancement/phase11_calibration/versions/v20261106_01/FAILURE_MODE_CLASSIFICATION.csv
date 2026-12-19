@@ -1,0 +1,11 @@
+class_id,event,minimum_evidence,measurement_record,interpretation
+M0,Matrix initiation,Registered first crack advance and synchronized load,Crack front geometry load time,Not shell rupture
+M1,Matrix propagation near intact capsule,Tracked advancing crack and capsule position,Crack path and standoff history,Incident stress calculation applicability check
+C0,Capsule survived maximum load,Confirmed shell intact and finite maximum load,Maximum load and observation resolution,Right censor only after reviewed observation and competing-risk assumptions
+C1,Shell rupture,New shell discontinuity at registered capsule and bracketed load,Fractography video and force interval,Potential shell-failure event not automatic release
+C2,Shell matrix debonding,Registered opening at interface while shell integrity classified,Interface image and load bracket,Competing event not automatic independent shell censor
+C3,Crack deflection,Path diverts around capsule,Registered before after path,Not capsule activation by itself
+C4,Crack penetration,Path crosses capsule shell or core region,Registered path with shell event,Requires separate hydraulic access classification
+H0,Disconnected or retained core,No connected liquid path within detection limit,Neck gap core retention and observation limits,Do not assume zero liquid from a nondetection without detection bounds
+H1,Connected release,Visible connected opening and independent liquid transfer,Neck front and mass volume ledger,Conditional flow model may be evaluated
+U0,Unresolved event,Classification insufficient,Raw record and ambiguity reason,Retain uncertainty or exclude with preregistered justification

@@ -1,0 +1,74 @@
+[
+  {
+    "case": "G12",
+    "level": "coarse",
+    "dimension": 3,
+    "qualification": "NOT_SHELL_STRESS_OR_FRACTURE_QUALIFIED",
+    "status": "EXECUTED_PRELIMINARY",
+    "tetrahedra": 154569,
+    "minSICN": 0.06760724235222262,
+    "solids": 4,
+    "region_map": {
+      "CAPSULE_CORE": [
+        1
+      ],
+      "CAPSULE_SHELL": [
+        2
+      ],
+      "MATRIX_EPOXY": [
+        3,
+        4
+      ]
+    },
+    "shell_surface_target_mm": 0.0054,
+    "topology": "Shared OCC fragments; auxiliary crack sheets excluded; material names recovered from XAO by volume and centroid; review solver import"
+  },
+  {
+    "case": "G12",
+    "level": "medium",
+    "dimension": 3,
+    "qualification": "NOT_SHELL_STRESS_OR_FRACTURE_QUALIFIED",
+    "status": "EXECUTED_PRELIMINARY",
+    "tetrahedra": 483873,
+    "minSICN": 0.060769613429198746,
+    "solids": 4,
+    "region_map": {
+      "CAPSULE_CORE": [
+        1
+      ],
+      "CAPSULE_SHELL": [
+        2
+      ],
+      "MATRIX_EPOXY": [
+        3,
+        4
+      ]
+    },
+    "shell_surface_target_mm": 0.0036,
+    "topology": "Shared OCC fragments; auxiliary crack sheets excluded; material names recovered from XAO by volume and centroid; review solver import"
+  },
+  {
+    "case": "G12",
+    "level": "fine",
+    "dimension": 3,
+    "qualification": "NOT_SHELL_STRESS_OR_FRACTURE_QUALIFIED",
+    "status": "EXECUTED_PRELIMINARY",
+    "tetrahedra": 960349,
+    "minSICN": 0.10445625061441263,
+    "solids": 4,
+    "region_map": {
+      "CAPSULE_CORE": [
+        1
+      ],
+      "CAPSULE_SHELL": [
+        2
+      ],
+      "MATRIX_EPOXY": [
+        3,
+        4
+      ]
+    },
+    "shell_surface_target_mm": 0.0027,
+    "topology": "Shared OCC fragments; auxiliary crack sheets excluded; material names recovered from XAO by volume and centroid; review solver import"
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "scope": "Existing two-rate isothermal nondimensional cure model. Synthetic observation design with equal errors in two state observables. Neither rates nor sampling times are target physical values.",
+  "source_sha256": {
+    "MICROCAPSULE_REAL_ANSYS_SIMULATION/remaining_stages_validation/v20261116_03/05_curing/CURING_EQUATION_VERIFICATION_AND_CALIBRATION.md": "875570c950b8c4e04c97bf97649ee3af39590481c391485e6474b851c26dca58",
+    "MICROCAPSULE_REAL_ANSYS_SIMULATION/remaining_stages_validation/v20261116_03/06_mechanical_recovery/CONDITIONAL_RECOVERY_BENCHMARK.md": "add5e07b08e94aa03981a4b18f482861e0484260061c069d5b1a323747f94bdc"
+  },
+  "tested_tau": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0,
+    1.5,
+    2.0,
+    3.0,
+    4.0
+  ],
+  "record_count": 2,
+  "records": [
+    {
+      "assumed_rate_ratio_b_over_a": 0.5,
+      "alpha_only_rank": 1,
+      "alpha_and_beta_rank": 2,
+      "tau_values_with_largest_minimum_singular_value": [
+        1.0,
+        2.0,
+        3.0
+      ],
+      "singular_values_equal_noise_dimensionless": [
+        0.6337278490678525,
+        0.3348208094354981
+      ],
+      "sensitivity_h_to_h_over_10_max_abs_difference": 6.861178292183467e-10
+    },
+    {
+      "assumed_rate_ratio_b_over_a": 1.0,
+      "alpha_only_rank": 1,
+      "alpha_and_beta_rank": 2,
+      "tau_values_with_largest_minimum_singular_value": [
+        1.0,
+        1.5,
+        2.0
+      ],
+      "singular_values_equal_noise_dimensionless": [
+        0.7511063050275065,
+        0.310924959884061
+      ],
+      "sensitivity_h_to_h_over_10_max_abs_difference": 6.861178292183467e-10
+    }
+  ],
+  "condition": "A physical network-state assay or observation model for beta is required before applying these designs."
+}

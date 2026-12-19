@@ -1,0 +1,19 @@
+[
+  {
+    "case": "G06",
+    "kind": "Mechanical",
+    "volume_abs_tolerance_mm3": 1e-13,
+    "status": "FAILED_SYMMETRIC_DIFFERENCE",
+    "scope": "OCC Boolean differences at native CAD tolerances, not a cross-kernel certificate; compare the two largest matrix partition solids",
+    "old_minus_new_mm3": 0.013909447362090419,
+    "new_minus_old_mm3": 0.013909507280380163
+  },
+  {
+    "case": "G11",
+    "kind": "Fluent",
+    "volume_abs_tolerance_mm3": 1e-13,
+    "status": "FAILED",
+    "scope": "OCC Boolean differences at native CAD tolerances, not a cross-kernel certificate",
+    "reason": "Difference failed - BOPAlgo_AlertBuilderFailed "
+  }
+]

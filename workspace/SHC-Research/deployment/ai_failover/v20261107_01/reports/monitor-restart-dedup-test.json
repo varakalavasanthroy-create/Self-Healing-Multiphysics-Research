@@ -1,0 +1,33 @@
+{
+  "before_outbox_rows": 5,
+  "after_outbox_rows": 5,
+  "duplicate_alerts_created": 0,
+  "passed": true,
+  "durable_rows": [
+    [
+      1,
+      "accepted",
+      "OAUTH_REQUIRED"
+    ],
+    [
+      2,
+      "accepted",
+      "OAUTH_REQUIRED"
+    ],
+    [
+      3,
+      "accepted",
+      "OAUTH_REQUIRED"
+    ],
+    [
+      4,
+      "accepted",
+      "OAUTH_REQUIRED"
+    ],
+    [
+      5,
+      "accepted",
+      "OAUTH_REQUIRED"
+    ]
+  ]
+}

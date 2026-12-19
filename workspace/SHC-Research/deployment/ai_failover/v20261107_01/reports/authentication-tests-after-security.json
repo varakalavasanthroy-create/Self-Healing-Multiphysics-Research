@@ -1,0 +1,22 @@
+[
+  {
+    "test": "missing",
+    "status": 401,
+    "pass": true
+  },
+  {
+    "test": "invalid",
+    "status": 401,
+    "pass": true
+  },
+  {
+    "test": "test-header",
+    "status": 401,
+    "pass": true
+  },
+  {
+    "test": "unapproved-model",
+    "status": 403,
+    "pass": true
+  }
+]

@@ -1,0 +1,74 @@
+{
+  "execution_id": "phone_research_20261108_01",
+  "observed_at": "2026-11-08T06:30:32.962769+00:00",
+  "source": "Actual native authorized Telegram message23 and production bridge/Prefect data; user reported receipt and job ID",
+  "owner_receipts": [
+    {
+      "id": "173c37af-c12a-4077-8519-a0567100a5b5",
+      "sender": "1438344444",
+      "chat": "1438344444",
+      "message_id": "17",
+      "state": "REQUIRES_APPROVAL",
+      "workflow": null,
+      "job_id": null,
+      "created": "2026-11-08T06:26:36.212936+00:00"
+    },
+    {
+      "id": "1465414b-3be8-4544-89ca-885684d3d17e",
+      "sender": "1438344444",
+      "chat": "1438344444",
+      "message_id": "23",
+      "state": "COMPLETED",
+      "workflow": "health",
+      "job_id": "b98b8859-3580-44c9-826f-bf2af7709460",
+      "created": "2026-11-08T06:27:23.452371+00:00"
+    }
+  ],
+  "prefect_job": {
+    "job_id": "b98b8859-3580-44c9-826f-bf2af7709460",
+    "name": "spiritual-bull",
+    "state": "COMPLETED",
+    "state_name": "Completed",
+    "state_timestamp": "2026-11-08T06:27:36.899269Z",
+    "start_time": "2026-11-08T06:27:36.806499Z",
+    "end_time": "2026-11-08T06:27:36.899269Z",
+    "deployment_id": "2182015a-586a-468e-b01f-69738bfbc0b6",
+    "stages": [
+      {
+        "name": "verified_health_checkpoint-7e8",
+        "state": "RUNNING",
+        "start_time": "2026-11-08T06:27:36.865171Z",
+        "end_time": null
+      }
+    ],
+    "simulation_state": "Derived from Prefect run/task evidence; process presence is never a completion or running proof"
+  },
+  "notification_states": [
+    {
+      "event_key": "queued:b98b8859-3580-44c9-826f-bf2af7709460",
+      "state": "DELIVERY_UNKNOWN",
+      "message_id": null,
+      "created": "2026-11-08T06:27:26.428853+00:00"
+    },
+    {
+      "event_key": "started:b98b8859-3580-44c9-826f-bf2af7709460",
+      "state": "SENT_VERIFIED",
+      "message_id": "26",
+      "created": "2026-11-08T06:28:04.756166+00:00"
+    },
+    {
+      "event_key": "stage:b98b8859-3580-44c9-826f-bf2af7709460:verified_health_checkpoint-7e8:started",
+      "state": "SENT_VERIFIED",
+      "message_id": "27",
+      "created": "2026-11-08T06:28:04.757675+00:00"
+    },
+    {
+      "event_key": "terminal:b98b8859-3580-44c9-826f-bf2af7709460:COMPLETED",
+      "state": "SENT_VERIFIED",
+      "message_id": "28",
+      "created": "2026-11-08T06:28:04.765130+00:00"
+    }
+  ],
+  "live_research_health_passed": true,
+  "scope": "Health metadata workflow only. Separate native status commands and file uploads are not proven by this job."
+}

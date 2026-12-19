@@ -1,0 +1,22 @@
+{
+  "status": "UNSET_REQUIRES_LAB_REVIEW_BEFORE_FIT",
+  "formulation_id": null,
+  "reviewer": null,
+  "signed_utc": null,
+  "intended_prediction_and_environment": null,
+  "raw_assignment_manifest_path": null,
+  "assignment_manifest_sha256": null,
+  "pilot_precision_or_power_method_record": null,
+  "batch_and_specimen_counts": null,
+  "censoring_competing_risks_and_exclusion_rules": null,
+  "covariance_uncertainty_and_interval_method": null,
+  "model_freeze_and_held_out_unlock_record": null,
+  "gates": {
+    "G0": {"all_F01_F09_accepted": false, "selection_record": null},
+    "G1": {"failure_quantile_error_N": null, "probability_score_definition_limit": null, "parameter_interval_width_targets": null, "held_out_coverage_target": null},
+    "G2": {"conservation_uncertainty_model": null, "mass_closure_tolerance_kg": null, "front_error_tolerance_m": null, "release_history_error_definition_limit": null, "held_out_coverage_target": null},
+    "G3": {"heat_and_spectral_state_definitions": null, "identifiability_threshold_method": null, "conversion_error_limit": null, "gel_induction_time_tolerance_s": null, "viscosity_error_definition_limit": null, "held_out_coverage_target": null},
+    "G4_G5": {"bulk_or_interface_claim": null, "frontwise_parasitic_mode_fraction_limits": null, "friction_control_acceptance": null, "energy_error_tolerance_J_m2": null, "recovery_ratio_error_limit": null, "bonded_area_measurement_acceptance": null, "held_out_coverage_target": null}
+  },
+  "go_no_go_rule": "Any unset essential threshold, missing prerequisite, unfinalized formulation, unreviewed science gate or failed held-out target keeps that claim NOT_VALIDATED; report failures and replan without tuning the locked held-out dataset"
+}

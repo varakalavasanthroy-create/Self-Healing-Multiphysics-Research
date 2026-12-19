@@ -1,0 +1,36 @@
+{
+  "observed_at": "2026-11-07T07:15:33.577699+00:00",
+  "primary_ai": "CODEX SIGN-IN REQUIRED \u2014 no verified primary connection",
+  "fallback_ai": "LOCAL OLLAMA AVAILABLE",
+  "router": "HEALTHY",
+  "last_failure": {
+    "status": 429,
+    "code": "insufficient_quota",
+    "reset_time": null,
+    "model": "openai/shc-fixture"
+  },
+  "prefect_state": "HEALTHY",
+  "ansys_state": "IDLE / NOT DETECTED",
+  "matlab_state": "IDLE / NOT DETECTED",
+  "n8n_state": "HEALTHY",
+  "last_notification": {
+    "event": {
+      "kind": "provider_recovery",
+      "route": "SHC_CONTROLLED_SIMULATION_NOTIFICATION",
+      "model": "openai/shc-fixture",
+      "primary_model": "openai/shc-fixture",
+      "failure_category": "recovered_after_verified_success",
+      "fallback_succeeded": false,
+      "reset_time": null,
+      "simulation": true,
+      "component": "OmniRoute.native.combo",
+      "request_id": "b0e7d544-c4ef-4975-ab18-b9f3ff7fc667",
+      "transition_id": 2
+    },
+    "n8n": "accepted",
+    "gmail": "OAUTH_REQUIRED",
+    "created": "2026-11-07T06:56:04.022877+00:00"
+  },
+  "startup": "LOGIN REQUIRED; unattended reboot has not been tested",
+  "scientific_validation": "TARGET MATERIAL VALIDATION REMAINS OPEN"
+}

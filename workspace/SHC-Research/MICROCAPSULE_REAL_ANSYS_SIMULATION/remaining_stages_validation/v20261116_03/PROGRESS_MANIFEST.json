@@ -1,0 +1,108 @@
+{
+  "execution_id": "remaining_stages_validation_v20261116_03",
+  "parent": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\remaining_stages_validation\\v20261116_02",
+  "original_filling_criterion_m": 4e-06,
+  "physical_parameter_changes": false,
+  "tasks": {
+    "three_grid_fluent": {
+      "status": "BLOCKED",
+      "state": {
+        "study_id": "controlled_three_grid_20261116_03",
+        "prefect_id": "7b12e267-487b-463e-8b65-46973d2aa8da",
+        "status": "WAITING_FOR_APPLICATION_EXIT_OR_RESOURCES",
+        "started_utc": "2026-11-16T07:05:45.846604+00:00",
+        "case_results": [],
+        "physical_validation": "NOT_ESTABLISHED",
+        "original_4um_gate": "FAILED_UNCHANGED",
+        "force_terminate_allowed": false,
+        "native_adapter_changes": [
+          "New output root only",
+          "Admit reviewed level3 mesh",
+          "Extend bounded steps5000->6000 solely to reach9us at common1.5ns below finest capillary screen",
+          "Read/assert native angle units without changing its intended value",
+          "Add diagnostic phase face-flux sampling each time step; no evolved field edits",
+          "Continuation03: native phase2 cell-VOF inventories and both external phase2 face outflows recorded on EVERY step along with oriented crack-entry flux. Diagnostic-only change."
+        ],
+        "updated_utc": "2026-11-16T07:20:47.432632+00:00",
+        "current_case": "CFD01_L1_A03",
+        "preflight": {
+          "applications": [],
+          "ram_available_GiB": 18.845989227294922,
+          "disk_available_GiB": 18.68149185180664,
+          "cpu_percent": 6.9,
+          "license": "Native checkout must succeed at launch; installed product alone is not entitlement"
+        }
+      },
+      "original9us_scope": "Limited spatial diagnostic; not30us validation"
+    },
+    "shell_benchmark": {
+      "status": "PASSED_MATHEMATICAL_BENCHMARK_ONLY",
+      "scope": "Normalized spherical radial FE versus Lame, not rupture"
+    },
+    "curing_benchmark": {
+      "status": "PASSED_MATHEMATICAL_BENCHMARK_ONLY",
+      "scope": "Nondimensional mathematical verification only"
+    },
+    "recovery_benchmark": {
+      "status": "PASSED_MATHEMATICAL_BENCHMARK_ONLY",
+      "scope": "Normalized axial-bar conditional sensitivity, no target recovery claim"
+    }
+  },
+  "physical_stages": {
+    "filling": "FAILED",
+    "shell_rupture": "BLOCKED",
+    "curing": "BLOCKED",
+    "mechanical_recovery": "BLOCKED"
+  },
+  "existing_results_preserved": true,
+  "controlled_spatial_study": {
+    "prefect_id": "7b12e267-487b-463e-8b65-46973d2aa8da",
+    "status": "FAILED_OR_BLOCKED_REQUIRES_REVIEW",
+    "current_case": "CFD01_L1_A03",
+    "native_progress": null,
+    "state_file": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\remaining_stages_validation\\v20261116_03\\07_numerical_verification\\three_grid_native_study\\CAMPAIGN_STATE.json"
+  },
+  "updated_utc": "2026-11-16T07:20:58.209226+00:00",
+  "parent_prefect": {
+    "id": "6647cd39-cd91-42e7-b9b7-9ebbff600969",
+    "state": "FAILED",
+    "end_time": "2026-11-16T03:14:12.691746Z"
+  },
+  "matlab_execution": {
+    "execution_id": "remaining_stages_validation_v20261116_03",
+    "utc": "16-Nov-2026 02:58:04",
+    "matlab_version": "26.1.0.3346908 (R2026a) Update 5",
+    "status": "PASSED_MATHEMATICAL_CHECKS",
+    "classification": "MATHEMATICAL_BENCHMARK_NOT_MATERIAL_VALIDATION",
+    "target_shell_failure": "BLOCKED",
+    "target_cure": "BLOCKED",
+    "target_recovery": "BLOCKED",
+    "shell_cases": 20,
+    "kinetic_cases": 8,
+    "bar_cases": 18,
+    "tests": {
+      "shell_equilibrium": true,
+      "shell_energy": true,
+      "shell_refinement": true,
+      "kinetics_bounds": true,
+      "kinetics_RK4_order": true,
+      "bar_exact_compliance": true,
+      "bar_equilibrium": true
+    }
+  },
+  "independent_checks": {
+    "status": "PASSED_INDEPENDENT_MATH_COMPARISONS",
+    "checks": 6,
+    "Lame_vs_independent_boundary_solution_max_absolute_difference": 6.661338147750939e-15,
+    "DOP853_vs_exact_max_absolute_difference": 4.597433544972773e-12,
+    "bar_compliance_max_absolute_difference": 9.992007221626409e-16,
+    "source": "independent_checks_v03.py output and actual MATLAB CSVs; normalized mathematical fixtures only"
+  },
+  "resource_now": {
+    "engineering_apps": [],
+    "ram_GiB": 18.76142120361328,
+    "disk_GiB": 18.680145263671875
+  },
+  "storage_backup_status": "VERIFIED_BACKUP_ONLY_NO_C_DRIVE_SPACE_FREED",
+  "unique_reverse_flow_cause": "NOT_IDENTIFIED"
+}

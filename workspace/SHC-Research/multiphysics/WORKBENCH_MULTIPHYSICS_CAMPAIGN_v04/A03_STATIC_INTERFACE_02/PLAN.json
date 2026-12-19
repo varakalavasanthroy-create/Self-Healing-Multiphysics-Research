@@ -1,0 +1,14 @@
+{
+  "benchmark": "2D circular liquid at rest away from both outlets, initialized with the continuum pressure jump",
+  "radius_m": 3e-05,
+  "native_mesh_cells": 14981,
+  "pressure_jump_ref_Pa": 1066.6666666666667,
+  "viscocapillary_speed_ref_m_s": 8.0,
+  "pressure_jump_relative_limit": 0.05,
+  "parasitic_speed_limit_m_s": 0.08,
+  "continuity_limit": 1e-05,
+  "max_iterations": 400,
+  "dt_s": 1.5e-09,
+  "ram_at_launch_bytes": 16273133568,
+  "source_case_sha256": "86de8624b97aeab884e5fd2df0e7e7c291bec6738544026ffe805f753f54f127"
+}

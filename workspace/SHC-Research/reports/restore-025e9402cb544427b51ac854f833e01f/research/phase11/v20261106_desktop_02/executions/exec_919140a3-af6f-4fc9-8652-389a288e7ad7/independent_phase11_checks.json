@@ -1,0 +1,149 @@
+{
+  "status": "PASSED",
+  "count": 23,
+  "checks": [
+    {
+      "name": "exact nonuniform-field likelihood",
+      "actual": -1.5801006087034648,
+      "expected": -1.5801006087034706,
+      "passed": true
+    },
+    {
+      "name": "right nonuniform-field likelihood",
+      "actual": -10.546874999999975,
+      "expected": -10.546874999999998,
+      "passed": true
+    },
+    {
+      "name": "interval nonuniform-field likelihood",
+      "actual": -0.457763782660516,
+      "expected": -0.4577637826605165,
+      "passed": true
+    },
+    {
+      "name": "complete-data MLE shape via monotone score bisection",
+      "actual": 4.0123238340273755,
+      "expected": 4.012323923119796,
+      "passed": true
+    },
+    {
+      "name": "complete-data MLE scale Pa via analytical profile",
+      "actual": 119995502.40478593,
+      "expected": 119995501.79795016,
+      "passed": true
+    },
+    {
+      "name": "score-integral I_eta_eta",
+      "actual": 16,
+      "expected": 16.000000000000004,
+      "passed": true
+    },
+    {
+      "name": "score-integral I_eta_kappa",
+      "actual": -1.6911373403938685,
+      "expected": -1.6911373403939574,
+      "passed": true
+    },
+    {
+      "name": "score-integral I_kappa_kappa",
+      "actual": 1.8236806608528793,
+      "expected": 1.8236806608521103,
+      "passed": true
+    },
+    {
+      "name": "N=20 shape interval illustration",
+      "actual": 0.407353387681197,
+      "expected": 0.4073533876813122,
+      "passed": true
+    },
+    {
+      "name": "N=20 scale interval illustration",
+      "actual": 0.12228275174201435,
+      "expected": 0.12228275174201805,
+      "passed": true
+    },
+    {
+      "name": "N=20 hypothetical two-group power",
+      "actual": 0.5910900215586584,
+      "expected": 0.5910900215586341,
+      "passed": true
+    },
+    {
+      "name": "N=40 shape interval illustration",
+      "actual": 0.2733180128110327,
+      "expected": 0.2733180128111063,
+      "passed": true
+    },
+    {
+      "name": "N=40 scale interval illustration",
+      "actual": 0.08499482765271382,
+      "expected": 0.08499482765271635,
+      "passed": true
+    },
+    {
+      "name": "N=40 hypothetical two-group power",
+      "actual": 0.8723453766898724,
+      "expected": 0.872345376689854,
+      "passed": true
+    },
+    {
+      "name": "N=80 shape interval illustration",
+      "actual": 0.18631926043590685,
+      "expected": 0.1863192604359554,
+      "passed": true
+    },
+    {
+      "name": "N=80 scale interval illustration",
+      "actual": 0.059378474267820086,
+      "expected": 0.05937847426782184,
+      "passed": true
+    },
+    {
+      "name": "N=80 hypothetical two-group power",
+      "actual": 0.9922520753584023,
+      "expected": 0.9922520753583997,
+      "passed": true
+    },
+    {
+      "name": "N=160 shape interval illustration",
+      "actual": 0.12841393682062996,
+      "expected": 0.1284139368206626,
+      "passed": true
+    },
+    {
+      "name": "N=160 scale interval illustration",
+      "actual": 0.04163084999087552,
+      "expected": 0.04163084999087673,
+      "passed": true
+    },
+    {
+      "name": "N=160 hypothetical two-group power",
+      "actual": 0.9999885753672046,
+      "expected": 0.9999885753672046,
+      "passed": true
+    },
+    {
+      "name": "N=320 shape interval illustration",
+      "actual": 0.0891828406819063,
+      "expected": 0.08918284068192857,
+      "passed": true
+    },
+    {
+      "name": "N=320 scale interval illustration",
+      "actual": 0.029261130261810715,
+      "expected": 0.029261130261811562,
+      "passed": true
+    },
+    {
+      "name": "N=320 hypothetical two-group power",
+      "actual": 0.9999999999948096,
+      "expected": 0.9999999999948096,
+      "passed": true
+    }
+  ],
+  "execution_id": "phase11_2fa4ec99-73e1-40cb-a4de-e9fc44bfa2e2",
+  "configuration": "Frozen formal connected_consistent; OPEN PMMA/DCPD/epoxy target; synthetic inference/planning fixtures only",
+  "software": "Python standard library; independent of MATLAB optimizer",
+  "provenance": "SYNTHETIC_INFERENCE_AND_IDEAL_PLANNING_ONLY",
+  "target_calibration": "OPEN"
+}

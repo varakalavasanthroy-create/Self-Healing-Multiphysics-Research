@@ -1,0 +1,15 @@
+{
+  "created_utc": "2026-12-02T20:45:22.030844+00:00",
+  "backup": "D:\\SHC-Research-Backups\\AI-Routing\\ai-routing-7d6862ea181049cd9ed4482594c17ff3.zip",
+  "bytes": 71211893,
+  "sha256": "b49f6232318b743322c7071717e524eae34d6a75c3c297478fb2f1e369f965a8",
+  "files": 2479,
+  "archive_hash_verification": "passed",
+  "sqlite_restores": {
+    "router.sqlite": "ok",
+    "transitions.sqlite": "ok",
+    "n8n.sqlite": "ok"
+  },
+  "dpapi_restore_verification": "passed on original Windows user",
+  "limitations": "Snapshots are individually consistent, not a cross-database transaction. Does not copy base model weights or cached dependencies. Original Windows profile required for DPAPI."
+}

@@ -1,0 +1,100 @@
+{
+  "status": "OFFLINE_QUALIFIED_TOPOLOGY",
+  "structural_solver": "NOT_DISPATCHED_BY_MESHER",
+  "level": "coarse",
+  "target_local_PMMA_spacing_um": 0.45,
+  "solid_tetra10_count": 180952,
+  "PMMA_tetra10_count": 22973,
+  "output_nodes_after_historical_crack_reinstatement": 261485,
+  "existing_open_crack_duplicated_nodes": 1678,
+  "initial_crack_retained_front_nodes": 145,
+  "source_candidate_BREP_sha256": "7e0fbb6f075aa9af2e10c51d50776e91e0a7190ced7b6820bafc8bc801ec89ca",
+  "SI_npz_sha256": "1439ad287b53d76180c10f8418887cb6d2fc78f9ddc0b65264e22a6dacc0c325",
+  "Gmsh_named_mesh_sha256": "64d1975eb056d704053d19ec52d6fd8d88fc69e4e99e8cfad9239ac1dc76c861",
+  "coordinate_units": {
+    "NPZ": "m",
+    "MSH": "mm"
+  },
+  "named_group_triangle_counts": {
+    "matrix_cohesive_tri6": 673,
+    "shell_cohesive_tri6": 674,
+    "bonded_interface_tri6": 6596,
+    "cavity_tri6": 6254,
+    "crack_tri6": 852,
+    "support_positive_tri6": 2326,
+    "support_negative_tri6": 2324
+  },
+  "matrix_and_shell_common_candidate_node_count": 135,
+  "shell_and_closed_cavity_candidate_node_count": 135,
+  "original_front_and_matrix_candidate_node_count": 61,
+  "prospective_shell_TRI6_area_um2": 54.25853097329319,
+  "prospective_matrix_TRI6_area_um2": 192.5582549856981,
+  "closed_cavity_linear_facet_volume_m3": 2.868405133983742e-12,
+  "closed_cavity_analytic_volume_error_fraction": -0.001964184967155891,
+  "closed_cavity_edge_incidence": 2,
+  "minimum_scaled_inverse_condition_number": 0.14933645549884245,
+  "p05_scaled_inverse_condition_number": 0.5072935723637874,
+  "conditional_sample_ray_resolution": [
+    {
+      "y_mm_near_inner": -0.0003,
+      "z_mm_near_inner": -0.012,
+      "sample_count": 141,
+      "distinct_PMMA_solid_elements": 12
+    },
+    {
+      "y_mm_near_inner": -0.0003,
+      "z_mm_near_inner": -0.006,
+      "sample_count": 141,
+      "distinct_PMMA_solid_elements": 10
+    },
+    {
+      "y_mm_near_inner": -0.0003,
+      "z_mm_near_inner": 0.0,
+      "sample_count": 141,
+      "distinct_PMMA_solid_elements": 11
+    },
+    {
+      "y_mm_near_inner": -0.0003,
+      "z_mm_near_inner": 0.006,
+      "sample_count": 141,
+      "distinct_PMMA_solid_elements": 12
+    },
+    {
+      "y_mm_near_inner": -0.0003,
+      "z_mm_near_inner": 0.012,
+      "sample_count": 141,
+      "distinct_PMMA_solid_elements": 13
+    },
+    {
+      "y_mm_near_inner": 0.0003,
+      "z_mm_near_inner": -0.012,
+      "sample_count": 141,
+      "distinct_PMMA_solid_elements": 11
+    },
+    {
+      "y_mm_near_inner": 0.0003,
+      "z_mm_near_inner": -0.006,
+      "sample_count": 141,
+      "distinct_PMMA_solid_elements": 12
+    },
+    {
+      "y_mm_near_inner": 0.0003,
+      "z_mm_near_inner": 0.0,
+      "sample_count": 141,
+      "distinct_PMMA_solid_elements": 12
+    },
+    {
+      "y_mm_near_inner": 0.0003,
+      "z_mm_near_inner": 0.006,
+      "sample_count": 141,
+      "distinct_PMMA_solid_elements": 12
+    },
+    {
+      "y_mm_near_inner": 0.0003,
+      "z_mm_near_inner": 0.012,
+      "sample_count": 141,
+      "distinct_PMMA_solid_elements": 13
+    }
+  ],
+  "native_activation_scope": "All prospective seams are bonded and co-noded. Native INTER204 and sealed-cavity network remain to be generated and verified. Data establish geometry and mesh topology only."
+}

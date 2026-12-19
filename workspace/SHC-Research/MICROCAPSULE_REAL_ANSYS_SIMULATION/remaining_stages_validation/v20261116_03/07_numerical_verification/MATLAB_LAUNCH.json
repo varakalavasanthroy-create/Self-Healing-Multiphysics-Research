@@ -1,0 +1,41 @@
+{
+  "prefect_id": "fdcdfbc9-9f86-4108-a055-2f772b1e700c",
+  "status": "EXECUTED_MATHEMATICAL_CHECKS",
+  "utc": "2026-11-16T02:58:00.064109+00:00",
+  "scope": "Normalized mathematical verification only. No target rupture/curing/recovery data assigned.",
+  "existing_matlab_terminated": false,
+  "solver_processes_terminated": false,
+  "matlab_source_sha256": "d838ec5e2ff842b1d6b940a720e1699ddce90248dc40415a8adfd6630adfa4cc",
+  "command": [
+    "C:\\Program Files\\MATLAB\\R2026a\\bin\\matlab.exe",
+    "-wait",
+    "-singleCompThread",
+    "-batch",
+    "addpath('C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/MICROCAPSULE_REAL_ANSYS_SIMULATION/remaining_stages_validation/v20261116_03/10_reproducibility');runIndependentBenchmarks('C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/MICROCAPSULE_REAL_ANSYS_SIMULATION/remaining_stages_validation/v20261116_03/07_numerical_verification/matlab_actual');"
+  ],
+  "owned_pid": 5112,
+  "return_code": 0,
+  "result": {
+    "execution_id": "remaining_stages_validation_v20261116_03",
+    "utc": "16-Nov-2026 02:58:04",
+    "matlab_version": "26.1.0.3346908 (R2026a) Update 5",
+    "status": "PASSED_MATHEMATICAL_CHECKS",
+    "classification": "MATHEMATICAL_BENCHMARK_NOT_MATERIAL_VALIDATION",
+    "target_shell_failure": "BLOCKED",
+    "target_cure": "BLOCKED",
+    "target_recovery": "BLOCKED",
+    "shell_cases": 20,
+    "kinetic_cases": 8,
+    "bar_cases": 18,
+    "tests": {
+      "shell_equilibrium": true,
+      "shell_energy": true,
+      "shell_refinement": true,
+      "kinetics_bounds": true,
+      "kinetics_RK4_order": true,
+      "bar_exact_compliance": true,
+      "bar_equilibrium": true
+    }
+  },
+  "baseline_files_unchanged": 355
+}

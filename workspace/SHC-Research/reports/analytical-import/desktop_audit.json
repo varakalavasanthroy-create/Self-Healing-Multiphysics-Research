@@ -1,0 +1,95 @@
+{
+  "scope": "Archive audit and desktop mathematical/software verification; no physical validation",
+  "archive_sha256": "9e20085dd0f66244d8d9723be20bee3aefc86f1f59badbcbbe4ab70fb82a5913",
+  "imported_files_verified": 1218,
+  "import_changed_files": [],
+  "working_copy_changes": [
+    "corrected_model/phase4/threeRegionModeKernels.m",
+    "framework/+shm/runStudy.m"
+  ],
+  "matlab_version": "26.1.0.3346908 (R2026a) Update 5",
+  "required_matlab_tests": {
+    "framework": {
+      "total": 51,
+      "passed": 51,
+      "failed": 0,
+      "incomplete": 0
+    },
+    "independent_mechanics": {
+      "total": 16,
+      "passed": 16,
+      "failed": 0,
+      "incomplete": 0
+    },
+    "weibull_inference": {
+      "total": 6,
+      "passed": 6,
+      "failed": 0,
+      "incomplete": 0
+    },
+    "phase12_18": {
+      "total": 11,
+      "passed": 11,
+      "failed": 0,
+      "incomplete": 0
+    },
+    "portable_kernel_checks": {
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "incomplete": 0
+    }
+  },
+  "optional_excluded_tests": [
+    "testDesignOptimization/testNormalizedMapAndPhysicalFeasibility",
+    "testDesignOptimization/testGridIncumbentAndObjectiveArePreserved"
+  ],
+  "latest_output": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\results\\analytical-import\\a19f950f-c664-466e-8978-700c697b88f4",
+  "artifact_sha256": {
+    "aperture_discretization_convergence.csv": "2a0c2600600ab1908f41edb57a562ffde450d5c386ebcc6984f98a3c2f109593",
+    "conditional_sensitivity_elasticities.csv": "bccaf9cbd5c763ed10c5af9e41a7b13c8a8ab738fcfed50b87796ef7ff647818",
+    "corrected_population.mat": "24cd095718d832d4065ada465f0c34ab4f5a8c9d49690bf722ea32bba48ce1d0",
+    "desktop_verification.json": "ee620b3166b02426616f9a90cfa380039312d0a98038c25979941422dbc16c06",
+    "framework_c01bd7b8-0819-48b9-88c6-78e79bcadb73.csv": "1a8910cb6c1d41311f10ae5311ed2219d0d68778446426bb85b32cc72a14726b",
+    "framework_c01bd7b8-0819-48b9-88c6-78e79bcadb73.json": "23b207b3b7cc4a095e0079e6f7e6539df2b37b9660830493d2424eb9931ed5a6",
+    "independent_mechanics_b8bc3199-af1d-4c7f-920d-73ac0859ce35.csv": "84e53d02988bc727243c0ac9e0c78ca996eca9309371b58fad1c1014144cd6aa",
+    "independent_mechanics_b8bc3199-af1d-4c7f-920d-73ac0859ce35.json": "b12e2180d8d676f07a60b692a7c92fb912e530f29a133003ed141664bbfac9b1",
+    "matlab.log": "65011f4455bd0391d618f7968ad84dffe0b8f67d504c78f1e5de1362ac980dec",
+    "ode_tolerance_convergence.csv": "74ccbeba08721889d84b382c2158f594f5e597b17746aa8672a36935a31ab2fd",
+    "phase12_18_f7c411da-7142-4aac-bd9c-c510d3545e32.csv": "cea958e411caf31af53230d11485f132a1898210d3849924756da335a150409e",
+    "phase12_18_f7c411da-7142-4aac-bd9c-c510d3545e32.json": "ab8459c94ecd30f23b1c8d920b65cb80c847e15fe317bdf9cb2fb9f4cb2a0c12",
+    "population_summary.json": "45f80055340ee3cfb73bddf190dcfdd011df5d010c1553766be86f508fa65259",
+    "portable_kernel_checks_87a88874-d638-4758-a1b0-717f33fa7152.csv": "12f606517ef1461f02da8011b4d3f04e82912fc319c527c2bbb964e27f52c266",
+    "portable_kernel_checks_87a88874-d638-4758-a1b0-717f33fa7152.json": "1509e49fe94e7351b18118758c1e23b30df1be983dfe530ec6866c1a44e5ea6b",
+    "sensitivity_assumptions.json": "96b1e59f1b866778c5fccc0e0e31b30cd7af74e4ae13288d6fc2463955abe559",
+    "seven_mode_cases.csv": "f1b24a8576ef3a8cd482bd7ec03c2deb3db4100910d1cf45015e8930836648fc",
+    "seven_mode_fields.mat": "11b1ebbf52eefe72996f1f5bbc2e11a61cd8e0db90b6d77c0313ff538f97a872",
+    "source_hashes.json": "8961c67d62b2d694a1fc577ff82d11f2ca5e5bfe9fc3f4c752875a0a7d4fd330",
+    "state.json": "e15b2b17644267c1bde0b7fd550b64d8614f3fb2b854819d25da4f71b291ba53",
+    "synthetic_cure_recovery.csv": "8a47d3b63806c810e9eb71c26d312bedb5ccd894aa4989ed492a0f0142c84c6a",
+    "weibull_inference_d5d8c55f-f049-47d4-b5dc-4b43b927dfc1.csv": "a39752f83c1e2ea2787dbc6d4c68eefb38299a9cfc1660b4b77dddfcb518bf8d",
+    "weibull_inference_d5d8c55f-f049-47d4-b5dc-4b43b927dfc1.json": "ed6427afc61200ca36146cfa269c38b58d608246c4b58929c06575de0e5d7f4d"
+  },
+  "python_checks": {
+    "desktop_python": {
+      "exit_code": 0,
+      "log": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\analytical-import\\desktop_python.log"
+    },
+    "evidence_pipeline": {
+      "exit_code": 0,
+      "log": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\analytical-import\\evidence_pipeline.log"
+    }
+  },
+  "prefect_flow_run": "9a8f1e5a-01a0-44e7-81d3-1668e5a82f37",
+  "duplicate_status_flow_run": "040b9a39-0f64-437a-a2f5-2b2e8c39d630",
+  "duplicate_request_id": "db5ed5bf-badb-451f-89b8-32fa0b43d2cc",
+  "gmail": {
+    "status": "PROVIDER_ACCEPTED",
+    "message_id": "1a1b0f674a43aaff",
+    "scope": "One app-connector notification; not unattended OAuth provisioning"
+  },
+  "telegram": "NOT_SENT_NO_CONFIGURED_CHAT_ID_OR_ROTATED_TOKEN",
+  "mechanical": "NOT_EXECUTED_FOR_IMPORTED_MODEL",
+  "fluent": "NOT_EXECUTED_FOR_IMPORTED_MODEL",
+  "unattended_analytical_schedule": "NOT_ENABLED_PENDING_SOLVER_AND_NOTIFICATION_ACCEPTANCE"
+}

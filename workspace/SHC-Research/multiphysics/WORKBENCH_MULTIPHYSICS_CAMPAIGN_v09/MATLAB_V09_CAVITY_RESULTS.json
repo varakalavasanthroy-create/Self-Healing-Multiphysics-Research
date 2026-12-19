@@ -1,0 +1,65 @@
+{
+  "matlab_version": "26.1.0.3346908 (R2026a) Update 5",
+  "reference_case": "G01_C01_M1",
+  "native_reference_load_m": 1E-8,
+  "volume_m3": 2.8654115605193751E-12,
+  "native_candidate_gas_fraction": 0.0001,
+  "native_candidate_polytropic_exponent": 1,
+  "native_candidate_initial_absolute_Pa": 101325,
+  "native_candidate_temperature_C": 22,
+  "native_candidate_density_kg_m3": 969.90312000000006,
+  "native_candidate_rows_u_Pabs_dP_VoverV0": [
+    [
+      0,
+      101325,
+      0,
+      1
+    ],
+    [
+      1.2500000000000001E-8,
+      81805.272429954915,
+      -19519.727570045085,
+      1.0000368731447242
+    ],
+    [
+      2.5000000000000002E-8,
+      66222.251738262392,
+      -35102.748261737608,
+      1.0000764072479271
+    ],
+    [
+      3.7500000000000005E-8,
+      54202.569703669789,
+      -47122.430296330211,
+      1.0001183499369113
+    ],
+    [
+      5.0000000000000004E-8,
+      45081.550923787319,
+      -56243.449076212681,
+      1.0001622519342213
+    ]
+  ],
+  "native_candidate_core_potential_J": [
+    0,
+    1.0787226624076367E-12,
+    4.2183498656184204E-12,
+    9.1983444455587884E-12,
+    1.5730239692724442E-11
+  ],
+  "maximum_comparative_volume_residual": 2.2204460492503131E-16,
+  "linear_full_liquid_screen_Pa": [
+    0,
+    100,
+    1000,
+    10000
+  ],
+  "linear_full_liquid_screen_crossings_m": [
+    3.3964124262599813E-8,
+    3.3930604278131422E-8,
+    3.3628924417915877E-8,
+    3.0612125815760458E-8
+  ],
+  "window_G50nm_scale_only_J_m2": 0.020805600401637498,
+  "scope": "Conditional isothermal or polytropic common-pressure gas-liquid volume model, no mass transfer. Variation of absolute pressure and filling are sensitivity inputs only. For gas-free hypothetical liquid the extrapolated negative absolute pressures are arithmetic outputs outside the physical model validity."
+}

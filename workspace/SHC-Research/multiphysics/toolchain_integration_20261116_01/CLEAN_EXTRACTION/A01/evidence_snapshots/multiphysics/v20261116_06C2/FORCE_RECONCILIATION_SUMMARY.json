@@ -1,0 +1,32 @@
+[
+  {
+    "case": "compression_s1_fkn1",
+    "pressure_force_N": 8.67906039301306,
+    "old_native_merged_force_N": 8.431955933570862,
+    "shared_node_cancellation_N": 0.24710449406750207,
+    "restored_derived_force_N": 8.679060427638364,
+    "reconciled_relative_error": 3.989522046055072e-09,
+    "max_nodal_force_residual_N": 7.2896157998769695e-09,
+    "deformed_vs_reference_relative_force": 4.543831533254661e-09
+  },
+  {
+    "case": "compression_s2_fkn1",
+    "pressure_force_N": 9.760133225587197,
+    "old_native_merged_force_N": 9.626408528536558,
+    "shared_node_cancellation_N": 0.1337246884245936,
+    "restored_derived_force_N": 9.760133216961151,
+    "reconciled_relative_error": 8.838041409831021e-10,
+    "max_nodal_force_residual_N": 2.091409163906821e-09,
+    "deformed_vs_reference_relative_force": 6.40941766327785e-09
+  },
+  {
+    "case": "compression_s3_fkn1",
+    "pressure_force_N": 10.138052663093235,
+    "old_native_merged_force_N": 10.046597144566476,
+    "shared_node_cancellation_N": 0.0914555525760173,
+    "restored_derived_force_N": 10.138052697142493,
+    "reconciled_relative_error": 3.358559874655498e-09,
+    "max_nodal_force_residual_N": 1.0515425162560543e-09,
+    "deformed_vs_reference_relative_force": 7.233061705136379e-09
+  }
+]

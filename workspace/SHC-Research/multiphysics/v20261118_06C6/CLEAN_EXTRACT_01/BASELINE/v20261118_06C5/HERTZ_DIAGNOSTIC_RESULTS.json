@@ -1,0 +1,25 @@
+{
+  "decision": "REJECTED_PHYSICAL_FORCE_BALANCE",
+  "a_Hertz_m": 2e-05,
+  "F_Hertz_N": 0.041329534662868005,
+  "p0_Hertz_Pa": 49333498.02962454,
+  "a_over_R": 0.02,
+  "far_boundaries_in_reference_radii": 50.0,
+  "pilot_displacement_m": -4e-07,
+  "pilot_force_N": 0.00016911226143286,
+  "bottom_support_force_N": 0.041436211400649514,
+  "normal_force_imbalance_relative_to_Hertz": 0.9984893243013586,
+  "pressure_quadrature_force_N": 0.00016859876542341367,
+  "raw_pressure_peak_Pa": 20110057.830811,
+  "diagnostic_pressure_area_L2": 0.9952425407490849,
+  "reported_active_radius_bracket_m": [
+    1.971687836487032e-06,
+    3.028312163512968e-06
+  ],
+  "native_penetration_m": 1.4786806501466e-10,
+  "geometric_vertical_penetration_m": 1.478680712278542e-10,
+  "caution": "L2 and radius bracket describe a failed coarse state only. The active set and reaction imbalance preclude Hertz convergence or a contact-radius claim.",
+  "physical_force_tolerance_retry": "HERTZ_N08_EQUIL failed at time 0.486828125, with last converged 0.486578125. Native debug set is excluded.",
+  "mesh_comparison": "Not started. Require one trustworthy coarse state before refining.",
+  "source": "NATIVE_READONLY/A01 native POST1, matched RST and solver.out. RST Python nodal displacement stride for rotational pilot flagged separately."
+}

@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "native_source_sha256": "ad94c3681a3ecb12abfbd685db77f0c6333fdadbf6cbf3fd58e9f275da555193",
+  "mechanical_deck_sha256": "98db4243d9b9e35f41b32a3f96f27c7d4d92b091dd0b7fe074c35868c7b645a4",
+  "deck": "MECHANICAL_V08_COUPLED_PREVIEW.dat",
+  "node_count": 155241,
+  "element_count": 105591,
+  "same_ordered_solid_connectivity_and_material_ids": true,
+  "max_coordinate_difference_m": 5.00034855101944e-14,
+  "inner_surface_nodes": 7406,
+  "normal_and_tangential_constraints": 20586,
+  "pressure_node": 155242,
+  "expected_hsfld242_elements": 3702,
+  "scope": "Pre-solve deck verification. Actual creation and pressure are verified from native output."
+}

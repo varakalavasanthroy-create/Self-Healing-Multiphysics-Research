@@ -1,0 +1,11 @@
+{
+  "tests": [
+    "positive affine opening with independent tangential shifts",
+    "negative affine opening rejects each sample and continuum certificate",
+    "identical zero field retains exact zero across both surfaces"
+  ],
+  "status": "PASS",
+  "positive_affine_absolute_error_m": 3.5155176033503676e-24,
+  "negative_affine_absolute_error_m": 3.5155176033503676e-24,
+  "scope": "Synthetic prescribed affine checks applied to the actual L0 crack chart. They are geometry and software tests, independent of the native solution."
+}

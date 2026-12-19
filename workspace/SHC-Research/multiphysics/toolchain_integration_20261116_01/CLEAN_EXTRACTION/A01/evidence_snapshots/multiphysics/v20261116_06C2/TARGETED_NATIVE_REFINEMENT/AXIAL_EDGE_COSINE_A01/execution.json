@@ -1,0 +1,25 @@
+{
+  "command": [
+    "C:/Program Files/ANSYS Inc/v261/ansys/bin/winx64/ANSYS261.exe",
+    "-b",
+    "-smp",
+    "-np",
+    "2",
+    "-m",
+    "1024",
+    "-j",
+    "crack",
+    "-i",
+    "crack.inp",
+    "-o",
+    "solver.out"
+  ],
+  "cwd": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_06C2\\TARGETED_NATIVE_REFINEMENT\\AXIAL_EDGE_COSINE_A01",
+  "input_sha256": "8c41d8ecdaab731bef97881691f085fefc52045cef2d4c7159a2ba45ce804de1",
+  "utc": "2026-11-16T13:55:29.178207+00:00",
+  "pid": 26512,
+  "exit_code": 0,
+  "errors": 0,
+  "warnings": 4616,
+  "status": "SOLVED_NOT_QUALIFIED"
+}

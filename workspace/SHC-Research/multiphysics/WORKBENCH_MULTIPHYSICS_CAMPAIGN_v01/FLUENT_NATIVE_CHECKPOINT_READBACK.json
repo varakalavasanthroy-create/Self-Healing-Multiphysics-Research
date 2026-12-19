@@ -1,0 +1,66 @@
+{
+  "solver": "Fluent 2026 R1 saved native CFD01_L1_A02",
+  "scope": "Prescribed opening benchmark, independent HDF5 read; no field advance",
+  "native_files": {
+    "final.cas.h5": {
+      "bytes": 942952,
+      "sha256": "fd1f278afa9c32055fdd23a3301dcdccef3022a252092e8c4f36fa4a7a85ed1c"
+    },
+    "final.dat.h5": {
+      "bytes": 3560630,
+      "sha256": "62a5458854c76ff2c6b20c6a620f78d71f4b505738aeff7d7406cca5cc5e9882"
+    }
+  },
+  "datasets": {
+    "results/1/phase-1/cells/SV_P/1": {
+      "count": 14981,
+      "minimum": -4843.50562675942,
+      "maximum": 899.4426366172669
+    },
+    "results/1/phase-1/cells/SV_U/1": {
+      "count": 14981,
+      "minimum": -0.18461508971309565,
+      "maximum": 0.3079909168860377
+    },
+    "results/1/phase-1/cells/SV_V/1": {
+      "count": 14981,
+      "minimum": -0.14727188909012728,
+      "maximum": 0.13022184872042292
+    },
+    "results/1/phase-1/faces/SV_P/1": {
+      "count": 22897,
+      "minimum": -13026.888810300463,
+      "maximum": 4054.383740716547
+    },
+    "results/1/phase-1/faces/SV_U/1": {
+      "count": 851,
+      "minimum": 0.0,
+      "maximum": 0.27108873202333383
+    },
+    "results/1/phase-1/faces/SV_V/1": {
+      "count": 851,
+      "minimum": -0.007031888694543988,
+      "maximum": 0.010785343338647398
+    },
+    "results/1/phase-2/cells/SV_VOF/1": {
+      "count": 14981,
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "results/1/phase-2/faces/SV_VOF/1": {
+      "count": 22897,
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "results/1/phase-3/cells/SV_VOF/1": {
+      "count": 14981,
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "results/1/phase-3/faces/SV_VOF/1": {
+      "count": 22897,
+      "minimum": 0.0,
+      "maximum": 1.0
+    }
+  }
+}

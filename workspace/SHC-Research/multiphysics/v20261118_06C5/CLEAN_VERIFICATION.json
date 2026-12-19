@@ -1,0 +1,53 @@
+{
+  "clean_extract_archive_members": 286,
+  "offline": {
+    "package_hashes_verified": 285,
+    "archive_members_verified": null,
+    "historical_snapshot_files_verified": 99,
+    "historical_originals_checked": 0,
+    "external_native_hashes_checked": 0,
+    "external_native_files_indexed": 63,
+    "canonical_candidates": 240,
+    "verification_tests": "Ran 21 tests in 0.099s",
+    "Gate_6A_original": "REJECTED",
+    "Gate_6A_revised": "PROPOSED_NOT_APPROVED",
+    "stage_6D": "BLOCKED",
+    "campaign": {
+      "candidate_cases": 240,
+      "conditional_capsule_structural_cases": 4,
+      "capsule_contact_qualified": 0,
+      "capsule_fracture_qualified": 0,
+      "capsule_rupture": 0,
+      "capsule_hydraulically_connected": 0,
+      "capsule_CFD_admitted": 0,
+      "production_Fluent_completed": 0,
+      "experimentally_validated_cases": 0
+    },
+    "solver_launches": 0
+  },
+  "live": {
+    "package_hashes_verified": 285,
+    "archive_members_verified": null,
+    "historical_snapshot_files_verified": 99,
+    "historical_originals_checked": 104,
+    "external_native_hashes_checked": 63,
+    "external_native_files_indexed": 63,
+    "canonical_candidates": 240,
+    "verification_tests": "Ran 21 tests in 0.124s",
+    "Gate_6A_original": "REJECTED",
+    "Gate_6A_revised": "PROPOSED_NOT_APPROVED",
+    "stage_6D": "BLOCKED",
+    "campaign": {
+      "candidate_cases": 240,
+      "conditional_capsule_structural_cases": 4,
+      "capsule_contact_qualified": 0,
+      "capsule_fracture_qualified": 0,
+      "capsule_rupture": 0,
+      "capsule_hydraulically_connected": 0,
+      "capsule_CFD_admitted": 0,
+      "production_Fluent_completed": 0,
+      "experimentally_validated_cases": 0
+    },
+    "solver_launches": 0
+  }
+}

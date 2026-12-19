@@ -1,0 +1,58 @@
+{
+  "mode": "independent prescribed-opening CFD numerical diagnostic",
+  "last_qualified_time_s": 1.5e-08,
+  "steps": [
+    {
+      "native": {
+        "step": 11,
+        "time_s": 1.65e-08,
+        "last_iteration": 2996,
+        "iteration_delta": 2400,
+        "residuals": [
+          1.6051e-05,
+          1.1268e-08,
+          1.0138e-08
+        ],
+        "terminal_converged_marker": false,
+        "passed": false
+      },
+      "balance_screen": {
+        "liquid_inventory_closure_relative": -1.3537792155558497e-16,
+        "max_speed_m_s": 0.5608352353395646,
+        "reconstructed_mixture_L1_kg_s_per_m": 7.5162729395678e-07,
+        "reconstructed_mixture_net_kg_s_per_m": -1.0567158642498242e-12,
+        "defect_fraction_within_2um_of_mixed_alpha": 0.9999965319046235,
+        "liquid_volume_per_depth_m2": 2.4440635608765633e-08,
+        "liquid_boundary_kg_s_per_m": 0.0,
+        "passed": true
+      },
+      "outlets": {
+        "gas_vent": {
+          "mixture": -3.949400477069846e-08,
+          "liquid": 0.0,
+          "gas": -3.949400477069846e-08
+        },
+        "crack_exit": {
+          "mixture": 3.949400364488725e-08,
+          "liquid": 0.0,
+          "gas": 3.949400364488725e-08
+        }
+      },
+      "native_curvature_fields": {
+        "mixture": [],
+        "phase-1": [
+          "SV_VOF_CURVATURE"
+        ],
+        "phase-2": [
+          "SV_VOF_CURVATURE"
+        ]
+      },
+      "qualified_chain": false,
+      "case_sha256": "b958fcbcbfb361b9faeb7da4fc45a67272cba60ed7ca2e5faa5c2a0f3b27765b",
+      "data_sha256": "17b76193f4ee780633f4a1d8cf634f3fd6acd0c1c386adafdeb7eff501f685dd"
+    }
+  ],
+  "mesh_convergence": "NOT_TESTED",
+  "timestep_convergence": "NOT_TESTED",
+  "source_unchanged": true
+}

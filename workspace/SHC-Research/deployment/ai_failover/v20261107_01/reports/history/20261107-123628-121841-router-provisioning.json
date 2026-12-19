@@ -1,0 +1,37 @@
+{
+  "base_url": "http://127.0.0.1:20128/v1",
+  "local_provider_id": "openai-compatible-chat-28f4ef10-ef60-4d43-9a8e-7d180b37d946",
+  "local_model": "shc-local/shc-gemma4:16k",
+  "combo": "shc-local",
+  "cloud_connections_configured": 0,
+  "failover_owner": "OpenClaw after supported Codex sign-in; OmniRoute local route has ONE target",
+  "settings": {
+    "cloudEnabled": false,
+    "stickyRoundRobinLimit": 3,
+    "requireLogin": true,
+    "hiddenSidebarItems": [],
+    "alwaysPreserveClientCache": "auto",
+    "idempotencyWindowMs": 5000,
+    "a2aEnabled": false,
+    "call_log_pipeline_enabled": 0,
+    "cliCompatProviders": [],
+    "fallbackStrategy": "fill-first",
+    "mcpEnabled": false,
+    "modelsDevSyncEnabled": false,
+    "requireAuthForModels": true,
+    "setupComplete": true,
+    "hasPassword": true,
+    "runtimePorts": {
+      "port": 20128,
+      "apiPort": 20128,
+      "dashboardPort": 20128,
+      "apiPortExplicit": true,
+      "dashboardPortExplicit": true
+    },
+    "apiPort": 20128,
+    "dashboardPort": 20128,
+    "cloudConfigured": false,
+    "cloudUrl": null,
+    "machineId": "d957a2ca925b09be"
+  }
+}

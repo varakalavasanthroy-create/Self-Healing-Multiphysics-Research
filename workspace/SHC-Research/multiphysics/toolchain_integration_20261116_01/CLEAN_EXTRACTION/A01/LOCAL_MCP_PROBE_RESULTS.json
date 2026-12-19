@@ -1,0 +1,341 @@
+[
+  {
+    "name": "shc_evidence",
+    "source": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\mcp\\restricted_files.py",
+    "command": [
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+      "-B",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\mcp\\restricted_files.py"
+    ],
+    "scope": "INITIALIZE_LIST_TOOLS_READ_ALLOWLISTED_TOOL",
+    "starts_solver": false,
+    "external_services": false,
+    "protocol": "2025-11-25",
+    "tools": [
+      "read_research_evidence"
+    ],
+    "schemas": [
+      {
+        "name": "read_research_evidence",
+        "title": "Read Research Evidence",
+        "description": "Read bounded text evidence from docs, reports or materials.",
+        "inputSchema": {
+          "properties": {
+            "path": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "path"
+          ],
+          "type": "object",
+          "additionalProperties": false
+        },
+        "execution": null,
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "type": "object",
+          "x-fastmcp-wrap-result": true
+        },
+        "icons": null,
+        "annotations": null,
+        "_meta": {
+          "fastmcp": {
+            "tags": []
+          }
+        }
+      }
+    ],
+    "tool_called": "read_research_evidence",
+    "call_is_error": false,
+    "returned_content_blocks": 1,
+    "status": "TESTED_READ_ONLY"
+  },
+  {
+    "name": "shc_scientific_database",
+    "source": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\mcp\\research_database.py",
+    "command": [
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+      "-B",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\mcp\\research_database.py"
+    ],
+    "scope": "INITIALIZE_LIST_TOOLS",
+    "starts_solver": false,
+    "external_services": false,
+    "protocol": "2025-11-25",
+    "tools": [
+      "retrieve_research_evidence",
+      "retrieve_reference_pages"
+    ],
+    "schemas": [
+      {
+        "name": "retrieve_research_evidence",
+        "title": null,
+        "description": "Return original supporting quotes, locations, DOI and verified source hashes.",
+        "inputSchema": {
+          "properties": {
+            "query": {
+              "title": "Query",
+              "type": "string"
+            },
+            "limit": {
+              "default": 5,
+              "title": "Limit",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "query"
+          ],
+          "type": "object",
+          "title": "retrieve_research_evidenceArguments"
+        },
+        "execution": null,
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "items": {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              "title": "Result",
+              "type": "array"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "type": "object",
+          "title": "retrieve_research_evidenceOutput"
+        },
+        "icons": null,
+        "annotations": {
+          "title": null,
+          "readOnlyHint": true,
+          "destructiveHint": false,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "_meta": null
+      },
+      {
+        "name": "retrieve_reference_pages",
+        "title": null,
+        "description": "Retrieve uploaded-reference pages with original hashes; unreviewed, never approved parameters.",
+        "inputSchema": {
+          "properties": {
+            "query": {
+              "title": "Query",
+              "type": "string"
+            },
+            "limit": {
+              "default": 5,
+              "title": "Limit",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "query"
+          ],
+          "type": "object",
+          "title": "retrieve_reference_pagesArguments"
+        },
+        "execution": null,
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "items": {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              "title": "Result",
+              "type": "array"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "type": "object",
+          "title": "retrieve_reference_pagesOutput"
+        },
+        "icons": null,
+        "annotations": {
+          "title": null,
+          "readOnlyHint": true,
+          "destructiveHint": false,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "_meta": null
+      }
+    ],
+    "status": "TESTED_PROTOCOL_ONLY"
+  },
+  {
+    "name": "shc_local_scientific_agents",
+    "source": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\mcp\\local_scientific_agents.py",
+    "command": [
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+      "-B",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\mcp\\local_scientific_agents.py"
+    ],
+    "scope": "INITIALIZE_LIST_TOOLS_READ_ALLOWLISTED_TOOL",
+    "starts_solver": false,
+    "external_services": false,
+    "protocol": "2025-11-25",
+    "tools": [
+      "scientific_role_context",
+      "scientific_agent_profiles",
+      "scientific_evidence_search",
+      "scientific_run_status"
+    ],
+    "schemas": [
+      {
+        "name": "scientific_role_context",
+        "title": null,
+        "description": "Read hash-pinned skills, original source references and restricted role permissions.",
+        "inputSchema": {
+          "properties": {
+            "role": {
+              "enum": [
+                "science",
+                "matlab",
+                "structural",
+                "fluent"
+              ],
+              "title": "Role",
+              "type": "string"
+            }
+          },
+          "required": [
+            "role"
+          ],
+          "type": "object",
+          "title": "scientific_role_contextArguments"
+        },
+        "execution": null,
+        "outputSchema": null,
+        "icons": null,
+        "annotations": {
+          "title": null,
+          "readOnlyHint": true,
+          "destructiveHint": false,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "_meta": null
+      },
+      {
+        "name": "scientific_agent_profiles",
+        "title": null,
+        "description": "List the four local role profiles and approved read-only native MCP operations.",
+        "inputSchema": {
+          "properties": {},
+          "type": "object",
+          "title": "scientific_agent_profilesArguments"
+        },
+        "execution": null,
+        "outputSchema": null,
+        "icons": null,
+        "annotations": {
+          "title": null,
+          "readOnlyHint": true,
+          "destructiveHint": false,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "_meta": null
+      },
+      {
+        "name": "scientific_evidence_search",
+        "title": null,
+        "description": "Retrieve original supporting evidence; not an automatically approved material value.",
+        "inputSchema": {
+          "properties": {
+            "query": {
+              "title": "Query",
+              "type": "string"
+            },
+            "limit": {
+              "default": 3,
+              "title": "Limit",
+              "type": "integer"
+            }
+          },
+          "required": [
+            "query"
+          ],
+          "type": "object",
+          "title": "scientific_evidence_searchArguments"
+        },
+        "execution": null,
+        "outputSchema": {
+          "properties": {
+            "result": {
+              "items": {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              "title": "Result",
+              "type": "array"
+            }
+          },
+          "required": [
+            "result"
+          ],
+          "type": "object",
+          "title": "scientific_evidence_searchOutput"
+        },
+        "icons": null,
+        "annotations": {
+          "title": null,
+          "readOnlyHint": true,
+          "destructiveHint": false,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "_meta": null
+      },
+      {
+        "name": "scientific_run_status",
+        "title": null,
+        "description": "Read one existing local team's UUID record. Does not create or restart work.",
+        "inputSchema": {
+          "properties": {
+            "run_id": {
+              "title": "Run Id",
+              "type": "string"
+            }
+          },
+          "required": [
+            "run_id"
+          ],
+          "type": "object",
+          "title": "scientific_run_statusArguments"
+        },
+        "execution": null,
+        "outputSchema": null,
+        "icons": null,
+        "annotations": {
+          "title": null,
+          "readOnlyHint": true,
+          "destructiveHint": false,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "_meta": null
+      }
+    ],
+    "tool_called": "scientific_agent_profiles",
+    "call_is_error": false,
+    "returned_content_blocks": 1,
+    "status": "TESTED_READ_ONLY"
+  }
+]

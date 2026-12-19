@@ -1,0 +1,125 @@
+{
+  "original_gate": "REJECTED",
+  "revised_gate": "PROPOSED_NOT_APPROVED",
+  "stage_6D": "BLOCKED",
+  "new_interactive_homogeneous_solves": 0,
+  "new_capsule_solves": 0,
+  "registry": {
+    "BLOCKED_MISSING_RUPTURE": 2,
+    "BLOCKED_INVALID_CONTACT": 2,
+    "BLOCKED_BASELINE_FRACTURE_QUALIFICATION": 236
+  },
+  "counts": {
+    "candidate_cases": 240,
+    "conditional_capsule_structural_cases": 4,
+    "capsule_contact_qualified": 0,
+    "capsule_fracture_qualified": 0,
+    "capsule_rupture": 0,
+    "capsule_hydraulically_connected": 0,
+    "capsule_CFD_admitted": 0,
+    "production_Fluent_completed": 0,
+    "experimentally_validated_cases": 0
+  },
+  "stages": [
+    {
+      "stage": 1,
+      "research_stage": "Analytical models",
+      "status": "VERIFIED_WITHIN_BENCHMARK_SCOPE",
+      "scope": "New MATLAB MCP matched-parameter shell, homogeneous crack and rigid finite-slit checks.",
+      "evidence": "MATLAB_MODE_I.json"
+    },
+    {
+      "stage": 2,
+      "research_stage": "Initial structural models",
+      "status": "CONDITIONAL",
+      "scope": "Existing actual G01 Mode I L0/L1 states reopened. Full paired-face quadratic gap evaluated. Finest is condensed.",
+      "evidence": "G01_MODE_I_READBACK.json"
+    },
+    {
+      "stage": 3,
+      "research_stage": "Reproducibility",
+      "status": "VERIFIED_IN_SCOPE",
+      "scope": "Source hashes, native result identity, registry parity and package checks preserved.",
+      "evidence": "NATIVE_MANIFEST.json"
+    },
+    {
+      "stage": 4,
+      "research_stage": "Homogeneous fracture",
+      "status": "OPEN_GLOBAL_REFERENCE_VERIFIED",
+      "scope": "Eight native 3D open-reference models with two meshes and multiple advances. Local fracture remains conditional.",
+      "evidence": "FRACTURE_3D_OPEN_REFERENCE/SUMMARY.json"
+    },
+    {
+      "stage": 5,
+      "research_stage": "Independent J integral",
+      "status": "VERIFIED_IN_SCOPE",
+      "scope": "Stage 5 homogeneous straight-front local J remains scoped. V03 verified an independent global-energy quantity.",
+      "evidence": "FRACTURE_3D_OPEN_REFERENCE/SUMMARY.json"
+    },
+    {
+      "stage": 6,
+      "research_stage": "Nonlinear contact",
+      "status": "BLOCKED_REVISED_METHOD_UNAPPROVED",
+      "scope": "Positive terminal fixed-crack screen. Swept physical gap, separate active-contact modes and explicit review remain pending.",
+      "evidence": "MODE_SPECIFIC_ADMISSION.json"
+    },
+    {
+      "stage": 7,
+      "research_stage": "Heterogeneous propagation",
+      "status": "BLOCKED",
+      "scope": "Case-specific contact/fracture evidence and applicable fracture law required.",
+      "evidence": "multiphysics/v20261118_06C6/STAGE6D_CASE_PLAN.json"
+    },
+    {
+      "stage": 8,
+      "research_stage": "Shell rupture",
+      "status": "BLOCKED",
+      "scope": "No demonstrated breach or calibrated shell and interface damage.",
+      "evidence": "multiphysics/v20261115_02/FRACTURE_ADMISSION.json"
+    },
+    {
+      "stage": 9,
+      "research_stage": "Mechanical–Fluent transfer",
+      "status": "BLOCKED",
+      "scope": "Matched crack-face fields exist. The G01 core is disconnected across the intact ligament.",
+      "evidence": "multiphysics/v20261115_02/runs/G01_C01_M1/L0_A03/transfer.json"
+    },
+    {
+      "stage": 10,
+      "research_stage": "Fluent transport",
+      "status": "CONDITIONAL_BENCHMARK_ONLY",
+      "scope": "15 ns remains accepted. Interface defect localized. 800-iteration half and revised PISO 1.5 ns paths failed.",
+      "evidence": "CFD_STEP_ADMISSION.json"
+    },
+    {
+      "stage": 11,
+      "research_stage": "Filling and wetting",
+      "status": "CONDITIONAL_BENCHMARK_ONLY",
+      "scope": "Prescribed-opening readback had zero liquid in the crack during this interval. Existing ideal slit excludes dynamic gas-entry effects.",
+      "evidence": "A03_LOCAL_BALANCE_SUMMARY.json"
+    },
+    {
+      "stage": 12,
+      "research_stage": "Curing",
+      "status": "BLOCKED",
+      "scope": "Mathematical benchmark exists. Target formulation and kinetics calibration required.",
+      "evidence": "MICROCAPSULE_REAL_ANSYS_SIMULATION/remaining_stages_validation/v20261116_03/05_curing/CURING_EQUATION_VERIFICATION_AND_CALIBRATION.md"
+    },
+    {
+      "stage": 13,
+      "research_stage": "Mechanical recovery",
+      "status": "BLOCKED",
+      "scope": "Conditional calculations. Matched healed interface and fracture evidence required.",
+      "evidence": "MICROCAPSULE_REAL_ANSYS_SIMULATION/remaining_stages_validation/v20261116_03/06_mechanical_recovery/CONDITIONAL_RECOVERY_BENCHMARK.md"
+    },
+    {
+      "stage": 14,
+      "research_stage": "Optimization and experiments",
+      "status": "BLOCKED",
+      "scope": "Historical finite-grid screen. Independent target validation unavailable.",
+      "evidence": "multiphysics/v20261118_06C6/STAGE6C6_ADMISSION.json"
+    }
+  ],
+  "new_fluent_diagnostic_runs": 2,
+  "new_homogeneous_reference_solves": 8
+}

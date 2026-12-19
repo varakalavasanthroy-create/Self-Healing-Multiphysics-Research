@@ -1,0 +1,14 @@
+id,stage,observation,evidence,disposition
+V05-G01-SHAPE,Structural,One native shell tetrahedron exceeded shape warning thresholds 72.50 um from the crack-front line.,G01_NATIVE_SHAPE_WARNINGS.json,RETAINED_WARNING
+V05-G01-NATIVE,Structural,Out-of-core memory sparse pivoting and low force-reference warnings were retained for all four converged runs.,WORKBENCH_L1_SOLVE.log,VERIFIED_IN_SCOPE
+V05-G01-LOCAL,Fracture,Pointwise crack opening asymptote and direct near-tip traction remain mesh dependent.,G01_LOCAL_FRACTURE_AND_ADMISSION_REVIEW.md,UNQUALIFIED_POINTWISE
+V05-STAGE6D,Admission,Original Gate 6A is rejected and application-specific opening route requires explicit approval.,MODE_I_ADMISSION_BASIS.md,PROPOSED_NOT_APPROVED
+V05-STAGE7,Calibration,Target resin and cure-specific initiation and damage calibration unavailable.,MATLAB_EPOXY_FRACTURE_PROVENANCE.md,BLOCKED
+V05-A03-PATCH,Fluent,Exact cell fractions and both pressure initializations retained 9.955% error on the original mesh.,A03_CIRCULAR_GEOMETRY_01/CIRCLE_COMPARISON.json,REJECTED
+V05-A03-REFINE,Fluent,Refined circle passed bulk pressure but increased curvature RMS error and peak parasitic speed.,A03_CIRCULAR_REFINED_01/CIRCLE_COMPARISON.json,VERIFIED_BULK_ONE_STEP_ONLY
+V05-A03-MBFW,Fluent,Same-mesh pressure interpolation retained 9.956% pressure error.,A03_CIRCULAR_GEOMETRY_MBFW_01/CIRCLE_COMPARISON.json,REJECTED
+V05-A03-VENT01,Fluent,The API cell-count control was inactive in 2D hanging-node mode.,A03_CONTINUATION_VENT_REFINEMENT_01/EXECUTION_ERROR.txt,RECOVERED
+V05-A03-VENT02,Fluent,Legacy export path tokenization split the path after the native adapted case and data were preserved at 15 ns.,A03_CONTINUATION_VENT_REFINEMENT_02/native.trn,RECOVERED_GEOMETRY_EXPORT
+V05-A03-VENT03,Fluent,Accepted-state conservation passed but the 16.5 ns continuation exceeded the frozen continuity threshold and had a larger child-cell vent defect.,A03_CONTINUATION_VENT_REFINEMENT_03/EXECUTION.json,REJECTED
+V05-MATLAB01,Analytical,Initial assertion conflated terminal half-work and integrated reaction work. Corrected and reran via MATLAB MCP.,MATLAB_V05_MCP_01.json,RECOVERED
+V05-HEALING,Applicability,G01 remains intact and material and hydraulic admission prerequisites remain open.,SCIENTIFIC_ADMISSION_STATUS.json,BLOCKED

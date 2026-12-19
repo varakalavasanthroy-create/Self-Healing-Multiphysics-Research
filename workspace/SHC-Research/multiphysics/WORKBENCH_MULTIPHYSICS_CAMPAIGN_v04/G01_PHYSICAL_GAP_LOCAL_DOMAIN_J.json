@@ -1,0 +1,55 @@
+{
+  "native_model": "G01 C01 M1 L0 and L1 coupled 1.5 GPa SERE fields",
+  "scope": "Stationary local reference-volume configurational energy integral in the epoxy. Native SOLID187 displacements reconstructed on straight-sided TET10 cells. This diagnostic is outside the already qualified mesh and domain scope.",
+  "q": "Quintic radial cutoff over radius R times (1-((z-zc)/L)^2)^3. Divide by front weight integral 32L/35 for a front-window average. Positive crack advance is +x.",
+  "regions": {
+    "0": {
+      "minimum_epoxy_to_shell_clearance_of_all_tested_cylinders_m": 7.500780620308355e-07,
+      "supporting_tetrahedral_candidates": 3427,
+      "shell_candidates": 0,
+      "minimum_axial_support_clearance_to_end_m": 7.128191236034134e-05,
+      "min_radius_touching_front_edges_m": 2.1040106998696797e-06,
+      "median_radius_touching_front_edges_m": 2.642202431796703e-06,
+      "max_radius_touching_front_edges_m": 3.520267527030607e-06,
+      "edge_touching_tetrahedra": 236,
+      "full_native_solid_energy_J": 4.148810461491778e-11,
+      "independently_reconstructed_solid_energy_J": 4.1488104618164616e-11,
+      "solid_energy_reconstruction_relative_difference": 7.825962100582728e-11,
+      "element_energy_trace_sha256": "5c66f2dd29da5fdbf3ec927724efee8faba77e0b343f4fae41289c5e61a7ecfa",
+      "captured_material_ids": [
+        1
+      ],
+      "crack_faces_recovered_traction_check_candidates": 533
+    },
+    "1": {
+      "minimum_epoxy_to_shell_clearance_of_all_tested_cylinders_m": 7.500439164594418e-07,
+      "supporting_tetrahedral_candidates": 8357,
+      "shell_candidates": 0,
+      "minimum_axial_support_clearance_to_end_m": 7.128191236034134e-05,
+      "min_radius_touching_front_edges_m": 1.700623713522531e-06,
+      "median_radius_touching_front_edges_m": 1.7256726664866552e-06,
+      "max_radius_touching_front_edges_m": 1.8875386599553624e-06,
+      "edge_touching_tetrahedra": 348,
+      "full_native_solid_energy_J": 4.144510709478097e-11,
+      "independently_reconstructed_solid_energy_J": 4.1445107102492714e-11,
+      "solid_energy_reconstruction_relative_difference": 1.860713805257319e-10,
+      "element_energy_trace_sha256": "6364c5c15bdfa4704beeb5a2bbf64205586895239ca97733d3e2ad3ec4ee42a2",
+      "captured_material_ids": [
+        1
+      ],
+      "crack_faces_recovered_traction_check_candidates": 1089
+    }
+  },
+  "z0_25um_profiles": [
+    {
+      "mesh_level": 0,
+      "radial_support_um": 2.5,
+      "z_center_um": 0.0,
+      "axial_half_width_um": 24.999999999999996,
+      "axis_normalization_length_m": 2.2857142857142855e-05,
+      "J_order4_J_m2": 0.0008513518796012024,
+      "J_order7_J_m2": 0.0008530789392847813,
+      "order4_vs_order7_relative": 0.0020245016071160707,
+      "absolute_integral_order7_J_m2": 0.0008568947114767779,
+      "supported_volume_ratio_order7": 0.9987091865886562,
+      "active_quadrature_points_order7": 

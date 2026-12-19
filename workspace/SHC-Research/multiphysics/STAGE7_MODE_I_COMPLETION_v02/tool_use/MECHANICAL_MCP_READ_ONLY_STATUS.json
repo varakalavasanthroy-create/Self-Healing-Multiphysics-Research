@@ -1,0 +1,77 @@
+{
+  "status": "READ_ONLY_MECHANICAL_MCP_CALLS_COMPLETED",
+  "mechanical_solver_launch_requested": false,
+  "mechanical_backend_attachment_requested": false,
+  "configuration_changed": false,
+  "calls": [
+    {
+      "actual_MCP_call": "check_mechanical_installed",
+      "protocol": "2025-11-25",
+      "available_tool_names": [
+        "get_guidelines_for",
+        "check_mechanical_status",
+        "check_mechanical_installed",
+        "launch_mechanical",
+        "connect_to_mechanical",
+        "list_mechanical_instances"
+      ],
+      "response": {
+        "_meta": {
+          "fastmcp": {
+            "wrap_result": true
+          }
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "Mechanical is installed on this system.",
+            "annotations": null,
+            "_meta": null
+          }
+        ],
+        "structuredContent": {
+          "result": "Mechanical is installed on this system."
+        },
+        "isError": false,
+        "resultType": "complete"
+      }
+    },
+    {
+      "actual_MCP_call": "check_mechanical_status",
+      "protocol": "2025-11-25",
+      "available_tool_names": [
+        "get_guidelines_for",
+        "check_mechanical_status",
+        "check_mechanical_installed",
+        "launch_mechanical",
+        "connect_to_mechanical",
+        "list_mechanical_instances"
+      ],
+      "response": {
+        "_meta": {
+          "fastmcp": {
+            "wrap_result": true
+          }
+        },
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"success\": false, \"error_code\": \"not_connected\", \"error\": \"No Mechanical connection available. Use connect_to_mechanical to establish a connection.\", \"details\": {}, \"mechanical_connected\": false, \"mechanical_alive\": false, \"mechanical_launched_by_server\": false, \"operation_in_progress\": null, \"grpc_transport_mode\": null, \"persistent_python\": {\"available\": true, \"running\": true, \"python_executable\": \"C:\\\\Users\\\\Admin\\\\Desktop\\\\vasanth_25mem4r27\\\\SHC-Research\\\\.venv\\\\Scripts\\\\python.exe\"}}",
+            "annotations": null,
+            "_meta": null
+          }
+        ],
+        "structuredContent": {
+          "result": "{\"success\": false, \"error_code\": \"not_connected\", \"error\": \"No Mechanical connection available. Use connect_to_mechanical to establish a connection.\", \"details\": {}, \"mechanical_connected\": false, \"mechanical_alive\": false, \"mechanical_launched_by_server\": false, \"operation_in_progress\": null, \"grpc_transport_mode\": null, \"persistent_python\": {\"available\": true, \"running\": true, \"python_executable\": \"C:\\\\Users\\\\Admin\\\\Desktop\\\\vasanth_25mem4r27\\\\SHC-Research\\\\.venv\\\\Scripts\\\\python.exe\"}}"
+        },
+        "isError": false,
+        "resultType": "complete"
+      }
+    }
+  ],
+  "server_source_sha256": {
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Lib\\site-packages\\ansys\\mechanical\\mcp\\server.py": "b884ce25f669d66ae10e9dfc1ddf8cf0efd84819cd3b9a86b93f23919c615300",
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Lib\\site-packages\\ansys\\mechanical\\mcp\\tools.py": "cdbb7e7d3d28fbee5f2aa3acaad6e3bc553b6d3f565ad67333e254096b009965",
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Lib\\site-packages\\ansys\\mechanical\\mcp\\__main__.py": "aaafc94a0e67410eb752b26ffa211ef3935f6a50741e4c564e46992dfe2da963"
+  }
+}

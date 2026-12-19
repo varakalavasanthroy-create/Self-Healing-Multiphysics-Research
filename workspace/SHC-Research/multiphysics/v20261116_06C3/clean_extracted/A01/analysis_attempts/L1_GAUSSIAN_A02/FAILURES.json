@@ -1,0 +1,18 @@
+{
+  "attempt": "Split Gaussian through128 points",
+  "outcome": "FAILED_NUMERICAL_QUADRATURE_GUARD",
+  "last_128_vs64_change": 5.750715181829236e-11,
+  "required_change": 1e-11,
+  "worst_recorded_corners": [
+    -1,
+    -9.142573774700288e-06,
+    0.474427335270665,
+    -9.265480078761294e-06
+  ],
+  "interval": [
+    0.6782294224194013,
+    1.0
+  ],
+  "debugging_failure": "One diagnostic exception initially referenced undefined old; NameError corrected to recorded change. No native solve or scientific output accepted from that failed path.",
+  "correction": "Increase quadrature order only; retain tolerance,raw inputs,full region and scientific limits."
+}

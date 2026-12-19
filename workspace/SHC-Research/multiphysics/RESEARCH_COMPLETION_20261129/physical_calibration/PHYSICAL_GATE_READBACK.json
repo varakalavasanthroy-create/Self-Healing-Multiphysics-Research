@@ -1,0 +1,74 @@
+{
+  "scope": "Frozen G01 target experimental intake, designated project Phase11 versions and v12 baseline. New G2 literature reduction has comparator scope only.",
+  "formulation_status": "OPEN_TARGET_FORMULATION",
+  "data_table_rows": {
+    "calibrations.csv": 0,
+    "capsule_tests.csv": 0,
+    "catalyst_location_trace.csv": 0,
+    "cure_tests.csv": 0,
+    "fracture_tests.csv": 0,
+    "observations.csv": 0,
+    "protocol_records.csv": 0,
+    "release_tests.csv": 0,
+    "runs.csv": 0,
+    "specimens.csv": 0
+  },
+  "open_formulation_requirements": 9,
+  "target_observations": 0,
+  "calibrated_target_parameters": 0,
+  "candidate_count": 240,
+  "target_independent_experimental_validations": 0,
+  "gates": {
+    "7": {
+      "status": "PHYSICAL_ACTIVATION_CALIBRATION_OPEN",
+      "target_dependency": "Identified epoxy batch and cure with fracture path and local traction-separation evidence matched to the modeled stress and loading."
+    },
+    "8": {
+      "status": "TARGET_SHELL_AND_INTERFACE_CALIBRATION_OPEN",
+      "target_dependency": "Thin PMMA capsule geometry and paired failure measurements at the relevant rate and stress state, plus curved epoxy–PMMA interface separation response."
+    },
+    "12": {
+      "status": "TARGET_CURE_CALIBRATION_OPEN",
+      "comparator_advanced": "G2_DCPD_GEL_TIME_REPLAY.json",
+      "target_dependency": "Phase-specific DCPD formulation, catalyst identity/activity/loading/location, and same-batch conversion-time, thermal and rheology histories. Define observation model and gel criterion."
+    },
+    "13": {
+      "status": "TARGET_MECHANICAL_RECOVERY_OPEN",
+      "target_dependency": "Matched virgin/damaged/healed fracture specimens by mode, independently measured healed constitutive behavior, bonded area and interface resistance."
+    },
+    "14": {
+      "status": "TARGET_HELD_OUT_VALIDATION_OPEN",
+      "target_dependency": "Independent formulation-matched batches, instrument calibration and uncertainty, prespecified tolerances, and traceable raw measurements."
+    }
+  },
+  "evidence": [
+    {
+      "path": "models/analytical-v1/engineering_enhancement/phase11_calibration/PHASE11_STATUS.json",
+      "sha256": "8cc4bb1deccf0e0fc4e3388da3a584d7568b0ffd6af874a6dfde4013016f8798"
+    },
+    {
+      "path": "models/analytical-v1/engineering_enhancement/framework/formulation/open_formulation.json",
+      "sha256": "dd62869f3cba8e9fbf35bedf8280025b136379f224613e9eebbed13d57d38636"
+    },
+    {
+      "path": "config/matlab18_target_inputs.template.json",
+      "sha256": "27e8460a1c64291f9066f9c08234bc1b76751e38bb8c115eab47c9d966512142"
+    },
+    {
+      "path": "ACTUAL_CAPSULE_SHELL_FRACTURE/v01/20_validation/SCIENTIFIC_ADMISSION_STATUS.json",
+      "sha256": "dfd9136cea0fc8bfd9477fb6fb1adb9e7aee4a2636e6d6c3f8238b7d624940d6"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v12/TARGET_INTAKE_AND_CURE_ENERGY_SCREEN.json",
+      "sha256": "1bcea2b15ef4829d45be6603f2239a7a0472b0d6060a69e2ab4cceb59f366b83"
+    },
+    {
+      "path": "multiphysics/RESEARCH_COMPLETION_20261129/physical_calibration/G2_DCPD_GEL_TIME_REPLAY.json",
+      "sha256": "83e865df06071dab040b016f09723d1d4b86d82584d3a75b021f0af4f3fbe2f8"
+    },
+    {
+      "path": "ACTUAL_CAPSULE_SHELL_FRACTURE/v01/20_validation/UPDATED_240_CASE_REGISTRY.csv",
+      "sha256": "ce6951fa6debd727936a77cdff116b1b76745c411532f6796a4a3d47aaf7dea3"
+    }
+  ]
+}

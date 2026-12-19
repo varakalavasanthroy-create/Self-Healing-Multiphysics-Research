@@ -1,0 +1,21 @@
+{
+  "metrics": {
+    "new_cell_count": 15497,
+    "old_cell_count": 14981,
+    "refined_original_cells": 172,
+    "maximum_relative_parent_area_difference": 1.3988810110276972e-14,
+    "relative_liquid_inventory_change": 0.0,
+    "maximum_conservative_parent_alpha_error": 1.4032831091160559e-14,
+    "parent_pressure_velocity_max_differences_relative_to_field_extrema": [
+      3.3188836537921815e-15,
+      1.0286575047374983e-15,
+      8.913192736890558e-16
+    ]
+  },
+  "checks": {
+    "domain_and_parents_match": true,
+    "conservative_liquid_transfer": true,
+    "pressure_velocity_preserved": true
+  },
+  "passed": true
+}

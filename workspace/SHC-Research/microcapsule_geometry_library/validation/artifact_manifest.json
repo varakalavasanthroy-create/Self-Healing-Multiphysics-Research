@@ -1,0 +1,5405 @@
+{
+  "generated_utc": "2026-11-09T13:21:04.665096+00:00",
+  "files": [
+    {
+      "path": "cad/cli_smoke_01/G01/boundary_conditions.json",
+      "bytes": 673,
+      "sha256": "5ac0d226ba08286a6a53f5217b3e47220c02769dd1f1bba80435984072cc8bd1"
+    },
+    {
+      "path": "cad/cli_smoke_01/G01/crack_paths.json",
+      "bytes": 1144,
+      "sha256": "f76e4aa67f866e75b9dcc2d6c122b2dcf3b3f6f1117c47024b1159d23d5cc716"
+    },
+    {
+      "path": "cad/cli_smoke_01/G01/G01_Fluent.brep",
+      "bytes": 12273,
+      "sha256": "1d6875edf8e2d8accd2d391186845790d12b6faeab899a122b495c623e53533f"
+    },
+    {
+      "path": "cad/cli_smoke_01/G01/G01_Fluent.step",
+      "bytes": 38100,
+      "sha256": "3611db4575fe15abc989503ac14f4e2c80f142becf9b1dc8a9e934f3e3ebec4d"
+    },
+    {
+      "path": "cad/cli_smoke_01/G01/G01_Fluent.xao",
+      "bytes": 17004,
+      "sha256": "2a5e5a551e754326588a41d6fc6cebef4a2e58ce40bbecf9ee139957180c717f"
+    },
+    {
+      "path": "cad/cli_smoke_01/G01/G01_Fluent_surface.stl",
+      "bytes": 3043162,
+      "sha256": "da0efee7447f80d08515f647825d488f6f5b21d686ee6bb8daee749ee0a8f848"
+    },
+    {
+      "path": "cad/cli_smoke_01/G01/G01_Mechanical.brep",
+      "bytes": 69766,
+      "sha256": "b9ae93d887b8d9c7f4bf57d574db22e317d2cdfd0215fd7c29d75626f15f4537"
+    },
+    {
+      "path": "cad/cli_smoke_01/G01/G01_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "3d650765ab00c5e61272bbfdf6cd220f34c2cc40674ec7976b28a70c4a4f2596"
+    },
+    {
+      "path": "cad/cli_smoke_01/G01/G01_Mechanical.step",
+      "bytes": 303274,
+      "sha256": "bc92a2562325b4eeb09e12a733484f570206ff37fe21b37b1bddb486b7106f79"
+    },
+    {
+      "path": "cad/cli_smoke_01/G01/G01_Mechanical.xao",
+      "bytes": 101061,
+      "sha256": "e8df128bf66a1640170a1958f20b0ffafb57e803838671b46cf4b0e752a8b795"
+    },
+    {
+      "path": "cad/cli_smoke_01/G01/parameters.json",
+      "bytes": 337,
+      "sha256": "ae6dcc8202d809b0ea35398fbd72aedde069d044041be414adc7448402103566"
+    },
+    {
+      "path": "cad/cli_smoke_01/G01/validation.json",
+      "bytes": 4001,
+      "sha256": "1e4df2d87f8c9398ed5cbf5fb7a3d1395bf12511dee1b5e78f7a3c021d660715"
+    },
+    {
+      "path": "cad/cli_smoke_02/G02/boundary_conditions.json",
+      "bytes": 735,
+      "sha256": "e1a11a66fd357195bfb51dd044c35c43436cf50cfb3d137e051240c0d49a85e3"
+    },
+    {
+      "path": "cad/cli_smoke_02/G02/crack_paths.json",
+      "bytes": 1228,
+      "sha256": "ca9daa429963a739615243483166fa00e12b22e5dce4bc7def1709de0f8398e1"
+    },
+    {
+      "path": "cad/cli_smoke_02/G02/G02_Fluent.brep",
+      "bytes": 18128,
+      "sha256": "6bd3097b805b2725b6e2f3bdcb975af842a4b06674f695d2671736f609a9e03d"
+    },
+    {
+      "path": "cad/cli_smoke_02/G02/G02_Fluent.step",
+      "bytes": 62216,
+      "sha256": "bcdd8241c86ac2b8a6a98c5f826eca654c4570a1081e7e1e547bceb9b3f785e2"
+    },
+    {
+      "path": "cad/cli_smoke_02/G02/G02_Fluent.xao",
+      "bytes": 25153,
+      "sha256": "66a200a03c271629a1fdafd15b894f3d5dc1085bd1a9c00ab8e66ffc5976f7c7"
+    },
+    {
+      "path": "cad/cli_smoke_02/G02/G02_Fluent_surface.stl",
+      "bytes": 3055536,
+      "sha256": "24bfa6f703dcd506ffd569c3c1a000e044f5e2dad8f242b27b99f7ad4ab621e9"
+    },
+    {
+      "path": "cad/cli_smoke_02/G02/G02_Mechanical.brep",
+      "bytes": 77874,
+      "sha256": "4f132b0e01e19f412c8117de8ed5bdaf66452182af5044f70fd96ae766c25360"
+    },
+    {
+      "path": "cad/cli_smoke_02/G02/G02_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "12ff0c1bf9995ba4e4087de75e1e6bdbf509d3c18b9464678a3601d6a5b20262"
+    },
+    {
+      "path": "cad/cli_smoke_02/G02/G02_Mechanical.step",
+      "bytes": 308294,
+      "sha256": "7f30abf4ddcf0641f176f8528066af955db099674aabd28a66994ed8d18d93d4"
+    },
+    {
+      "path": "cad/cli_smoke_02/G02/G02_Mechanical.xao",
+      "bytes": 108347,
+      "sha256": "06777d65990295ab64021f69f1619e469a0344275f4ca5296b1d6ca560a2d641"
+    },
+    {
+      "path": "cad/cli_smoke_02/G02/parameters.json",
+      "bytes": 335,
+      "sha256": "0d7e259e7f18391c921711f56dec5061b718c77dd087b03c7d63ac6975cd18f2"
+    },
+    {
+      "path": "cad/cli_smoke_02/G02/validation.json",
+      "bytes": 3989,
+      "sha256": "eb8e0242506359c54e1fc601d80541909925ca69d06d05d1e4cdff7e4bfc6851"
+    },
+    {
+      "path": "cad/G01/boundary_conditions.json",
+      "bytes": 673,
+      "sha256": "5ac0d226ba08286a6a53f5217b3e47220c02769dd1f1bba80435984072cc8bd1"
+    },
+    {
+      "path": "cad/G01/crack_paths.json",
+      "bytes": 1144,
+      "sha256": "f76e4aa67f866e75b9dcc2d6c122b2dcf3b3f6f1117c47024b1159d23d5cc716"
+    },
+    {
+      "path": "cad/G01/G01_Fluent.brep",
+      "bytes": 12273,
+      "sha256": "1d6875edf8e2d8accd2d391186845790d12b6faeab899a122b495c623e53533f"
+    },
+    {
+      "path": "cad/G01/G01_Fluent.step",
+      "bytes": 38100,
+      "sha256": "e0ca798671a6be27673a0212ffb6fcafda99c4556a88aa08571debb594e108b4"
+    },
+    {
+      "path": "cad/G01/G01_Fluent.xao",
+      "bytes": 17004,
+      "sha256": "2a5e5a551e754326588a41d6fc6cebef4a2e58ce40bbecf9ee139957180c717f"
+    },
+    {
+      "path": "cad/G01/G01_Fluent_coarse.msh",
+      "bytes": 109276,
+      "sha256": "1be69107c166cbb6d381de2f51244f29d558eb8ebbdfca65db16906f34623245"
+    },
+    {
+      "path": "cad/G01/G01_Fluent_surface.stl",
+      "bytes": 3043162,
+      "sha256": "da0efee7447f80d08515f647825d488f6f5b21d686ee6bb8daee749ee0a8f848"
+    },
+    {
+      "path": "cad/G01/G01_Mechanical.brep",
+      "bytes": 67996,
+      "sha256": "c5a09e723375ce3079b6fb4e63bf107e7f904ece0cb78572097ed6067b07fcbb"
+    },
+    {
+      "path": "cad/G01/G01_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "3d650765ab00c5e61272bbfdf6cd220f34c2cc40674ec7976b28a70c4a4f2596"
+    },
+    {
+      "path": "cad/G01/G01_Mechanical.step",
+      "bytes": 288147,
+      "sha256": "43487dfb66a1b42381384845cd5c097ab9310bbd0263ff09e885721af4a0aeb2"
+    },
+    {
+      "path": "cad/G01/G01_Mechanical.xao",
+      "bytes": 97818,
+      "sha256": "da82ac40df8f204c70624d21a26ab57733d60bed70b8323d89be59d998881e8a"
+    },
+    {
+      "path": "cad/G01/G01_Mechanical_coarse.msh",
+      "bytes": 244809,
+      "sha256": "995d2551583f5395b764ceab125e7a43be6a3fa97e771699fedc0656d12ce3b1"
+    },
+    {
+      "path": "cad/G01/parameters.json",
+      "bytes": 337,
+      "sha256": "ae6dcc8202d809b0ea35398fbd72aedde069d044041be414adc7448402103566"
+    },
+    {
+      "path": "cad/G01/validation.json",
+      "bytes": 4210,
+      "sha256": "65d9f8cba09af7467b1de4884307a9958ffbdd92237f6f59e0dbfc6829883519"
+    },
+    {
+      "path": "cad/G02/boundary_conditions.json",
+      "bytes": 735,
+      "sha256": "ba0f96b31a891ce1220029e74d08e1334e5e801c74e61cb56471304a2b8166e6"
+    },
+    {
+      "path": "cad/G02/crack_paths.json",
+      "bytes": 1228,
+      "sha256": "ca9daa429963a739615243483166fa00e12b22e5dce4bc7def1709de0f8398e1"
+    },
+    {
+      "path": "cad/G02/G02_Fluent.brep",
+      "bytes": 18128,
+      "sha256": "6bd3097b805b2725b6e2f3bdcb975af842a4b06674f695d2671736f609a9e03d"
+    },
+    {
+      "path": "cad/G02/G02_Fluent.step",
+      "bytes": 62216,
+      "sha256": "7165ad5e691bb2498ed1871e271a43ea3a995fa52e5d0cab4e11300e99200440"
+    },
+    {
+      "path": "cad/G02/G02_Fluent.xao",
+      "bytes": 25153,
+      "sha256": "66a200a03c271629a1fdafd15b894f3d5dc1085bd1a9c00ab8e66ffc5976f7c7"
+    },
+    {
+      "path": "cad/G02/G02_Fluent_coarse.msh",
+      "bytes": 111995,
+      "sha256": "37d74cf80fe436fe498f6021faaec227396ae2ac2b92161f7b4c3d8172cae91e"
+    },
+    {
+      "path": "cad/G02/G02_Fluent_fine.msh",
+      "bytes": 326964,
+      "sha256": "47941a2b500c8a5fba5bbd277c79e3ec6b5587a0b6e53983712da4349d977d52"
+    },
+    {
+      "path": "cad/G02/G02_Fluent_medium.msh",
+      "bytes": 139593,
+      "sha256": "dc8d9ec212277fe25da29b7d475672c57f312698ce464a9826d88bbe7b9e9758"
+    },
+    {
+      "path": "cad/G02/G02_Fluent_surface.stl",
+      "bytes": 3055536,
+      "sha256": "24bfa6f703dcd506ffd569c3c1a000e044f5e2dad8f242b27b99f7ad4ab621e9"
+    },
+    {
+      "path": "cad/G02/G02_Mechanical.brep",
+      "bytes": 75588,
+      "sha256": "6082838a28e02798ad28f32590aa0ed19324c6b6a804e38a4a8ba61c30d9e139"
+    },
+    {
+      "path": "cad/G02/G02_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "12ff0c1bf9995ba4e4087de75e1e6bdbf509d3c18b9464678a3601d6a5b20262"
+    },
+    {
+      "path": "cad/G02/G02_Mechanical.step",
+      "bytes": 292428,
+      "sha256": "e53903ca24ca91acdbc02bafda57541c287257d0f684f201448fe3a9ccf8e657"
+    },
+    {
+      "path": "cad/G02/G02_Mechanical.xao",
+      "bytes": 104588,
+      "sha256": "303f1ca631b9a673cacb7cb4165759124fc208a2085e638aa6a181da0f13bdb2"
+    },
+    {
+      "path": "cad/G02/G02_Mechanical_coarse.msh",
+      "bytes": 255346,
+      "sha256": "e37eaa4fad9b167a420be23934d9685f825cef50c534f7c8a4ae8db3479b0012"
+    },
+    {
+      "path": "cad/G02/G02_Mechanical_fine.msh",
+      "bytes": 709641,
+      "sha256": "e8e0b79745157badf73fa29c6cadb8ad5935b40cc63026d8635da2e6df90c06c"
+    },
+    {
+      "path": "cad/G02/G02_Mechanical_medium.msh",
+      "bytes": 419299,
+      "sha256": "44cf17419ace084bf7734b5a7d1f660f07fad880c581174a9675f36a80668119"
+    },
+    {
+      "path": "cad/G02/parameters.json",
+      "bytes": 335,
+      "sha256": "0d7e259e7f18391c921711f56dec5061b718c77dd087b03c7d63ac6975cd18f2"
+    },
+    {
+      "path": "cad/G02/validation.json",
+      "bytes": 5082,
+      "sha256": "2b9debaf23d5ad5ae5b0704a4437e69cff48f6d790e1b9bd3d916b5e98aea8d6"
+    },
+    {
+      "path": "cad/G04/boundary_conditions.json",
+      "bytes": 738,
+      "sha256": "2b31e09145b24aec20ab8f17020ea1bd2b4ebb8db7b3c0ef4e07a3044a78fa89"
+    },
+    {
+      "path": "cad/G04/crack_paths.json",
+      "bytes": 1413,
+      "sha256": "7f4a7f4a70303a78ac2b59391b200b5f735869dc8e8d6d36d87d9257db4f7e5a"
+    },
+    {
+      "path": "cad/G04/G04_Fluent.brep",
+      "bytes": 22937,
+      "sha256": "199f0d8c5351ab2d3b9300129f63effa6ab2870ebdfc2c98488adcda47a6233e"
+    },
+    {
+      "path": "cad/G04/G04_Fluent.step",
+      "bytes": 81724,
+      "sha256": "bdfd335631673ee7ebe95562f1ca73b9fe8697fbf45eb4ef6028ce0ea4281399"
+    },
+    {
+      "path": "cad/G04/G04_Fluent.xao",
+      "bytes": 31969,
+      "sha256": "64bc5ce474c69b5eff094589ebc7c93fa8ef9223835c43709fcaaa2c66f4bcaa"
+    },
+    {
+      "path": "cad/G04/G04_Fluent_coarse.msh",
+      "bytes": 86932,
+      "sha256": "c2242c892a8ce54d531c513049e19b915e4343967dabc79797304b2c9d12092f"
+    },
+    {
+      "path": "cad/G04/G04_Fluent_fine.msh",
+      "bytes": 314228,
+      "sha256": "ebeb59752e751018edce8ccaffecfa535caf19a20c194f8b7185597535515ff3"
+    },
+    {
+      "path": "cad/G04/G04_Fluent_medium.msh",
+      "bytes": 146397,
+      "sha256": "d1d4899c482e14fe582f43580533c556739c15eb799dac3ff32039e472eeb7be"
+    },
+    {
+      "path": "cad/G04/G04_Fluent_surface.stl",
+      "bytes": 3060238,
+      "sha256": "e008ae821e40cd63eb7a8c7b5b46476827c3c61c734c2826e5365897ca0366c2"
+    },
+    {
+      "path": "cad/G04/G04_Mechanical.brep",
+      "bytes": 115722,
+      "sha256": "584006631c5562854ee548976078837cdb8e3c83b064bbe6f74026051934f6d8"
+    },
+    {
+      "path": "cad/G04/G04_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "4bcf03ed7fd5c846c9aabd33109f22efdfd233470402068771f2f693712d4bf0"
+    },
+    {
+      "path": "cad/G04/G04_Mechanical.step",
+      "bytes": 362652,
+      "sha256": "0dd79ef8ced0d5435da7984926a3353c64d024995ee065c5d6e9f0f42cf0883d"
+    },
+    {
+      "path": "cad/G04/G04_Mechanical.xao",
+      "bytes": 148590,
+      "sha256": "e90563fe701d6842356e06046a8a86e2d5789c0f3129008d4079268421dbe242"
+    },
+    {
+      "path": "cad/G04/G04_Mechanical_coarse.msh",
+      "bytes": 289664,
+      "sha256": "1c68d45a8bac51b2e37d31985cdd80e3936cb20cf506634a917a55d5ef2a30f6"
+    },
+    {
+      "path": "cad/G04/G04_Mechanical_fine.msh",
+      "bytes": 765092,
+      "sha256": "41824f09d8f1644ce0f9f14045ac0fb63dc4ce45be02510750f3621025651b0a"
+    },
+    {
+      "path": "cad/G04/G04_Mechanical_medium.msh",
+      "bytes": 447646,
+      "sha256": "cbcfd63c103842082a586931cc123141cee33b988590195f9ccff8db46ee6d22"
+    },
+    {
+      "path": "cad/G04/parameters.json",
+      "bytes": 338,
+      "sha256": "ff988602a82a5e9fb189f0ef2e0b25bddda0c523d3d71cddadbf713a7e4bb641"
+    },
+    {
+      "path": "cad/G04/validation.json",
+      "bytes": 5283,
+      "sha256": "3362635844b258f7a6e4ec552ca54973b062918bccb36771a30335495911936b"
+    },
+    {
+      "path": "cad/G09/boundary_conditions.json",
+      "bytes": 673,
+      "sha256": "5ac0d226ba08286a6a53f5217b3e47220c02769dd1f1bba80435984072cc8bd1"
+    },
+    {
+      "path": "cad/G09/crack_paths.json",
+      "bytes": 1933,
+      "sha256": "1ea8d2ea45bcbc0227a071cab48139e1994d4c56ce42ba4eddc569b61b0b2016"
+    },
+    {
+      "path": "cad/G09/G09_Fluent.brep",
+      "bytes": 56130,
+      "sha256": "575d1104cb158ef8ae5bda81a9c0dda02af13ad39087d93a0327808a8bbc44fc"
+    },
+    {
+      "path": "cad/G09/G09_Fluent.step",
+      "bytes": 140574,
+      "sha256": "f8f00dad446c3b92d0c66d0c9504af50711eb5e38327159fcf52d46fe9275b30"
+    },
+    {
+      "path": "cad/G09/G09_Fluent.xao",
+      "bytes": 71463,
+      "sha256": "f0eed69fddbb4f862bf304be6d6328a631d77c18046ca02888d030983053d68c"
+    },
+    {
+      "path": "cad/G09/G09_Fluent_coarse.msh",
+      "bytes": 267301,
+      "sha256": "0689bcca623bd8fe82cb8be086cddc7fcfb4dc1cad7995251cea5391814b5c9a"
+    },
+    {
+      "path": "cad/G09/G09_Fluent_fine.msh",
+      "bytes": 1092332,
+      "sha256": "79adabe619c5a9cbc461b468288c68089a1135cb56cc7746efca377d4deea9ca"
+    },
+    {
+      "path": "cad/G09/G09_Fluent_medium.msh",
+      "bytes": 459469,
+      "sha256": "57c8f470d7b8baeff26cec4b8ca3a716d02673b26d7c8abff5375d387f7c74d0"
+    },
+    {
+      "path": "cad/G09/G09_Fluent_surface.stl",
+      "bytes": 9100042,
+      "sha256": "134cc87d485afdde629cd219d05a88a287391803da2607d5bd52930aa10c96cb"
+    },
+    {
+      "path": "cad/G09/G09_Mechanical.brep",
+      "bytes": 84673,
+      "sha256": "99c1de11837302a07f68f9af148ad211ee29558fc6e636ce94b6a94f13205e69"
+    },
+    {
+      "path": "cad/G09/G09_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "f300e7629b1da800905698d6a61eb184af1509d735f860d6fb8726196e0e65d3"
+    },
+    {
+      "path": "cad/G09/G09_Mechanical.step",
+      "bytes": 324833,
+      "sha256": "ffc2aa2ba894c1371fd11d28a9cd9aed63e56752a78821584e68f47390b39e32"
+    },
+    {
+      "path": "cad/G09/G09_Mechanical.xao",
+      "bytes": 119756,
+      "sha256": "b39a6b86ece463ced0fb922b7158ada6dbe5a81869182ef9d8ec7a1c9a236830"
+    },
+    {
+      "path": "cad/G09/G09_Mechanical_coarse.msh",
+      "bytes": 516965,
+      "sha256": "76f50e2049a8a9f4894d7076c6d395701fb0291febacdca81c3a9b9480211e8c"
+    },
+    {
+      "path": "cad/G09/G09_Mechanical_fine.msh",
+      "bytes": 1567196,
+      "sha256": "d654203ad3802411e1d9e655114f319dc1f9f5c73fdb7ccb9ff5b820ce46ac57"
+    },
+    {
+      "path": "cad/G09/G09_Mechanical_medium.msh",
+      "bytes": 968314,
+      "sha256": "5ca4bb374dcfbbef7bf2805c2aaf4ff161ea206cad9ce2be90660f52641ca445"
+    },
+    {
+      "path": "cad/G09/parameters.json",
+      "bytes": 367,
+      "sha256": "179b8095df6be59babcb780b3db7d3f2ecd1ea68b5483bbdd875a3bc3837fab3"
+    },
+    {
+      "path": "cad/G09/validation.json",
+      "bytes": 5336,
+      "sha256": "d97ae3a349dcce61b7d6c8e02ce63ef8aa41a37f6e9b13ba7292f6d7bde19e2a"
+    },
+    {
+      "path": "cad/G12/boundary_conditions.json",
+      "bytes": 675,
+      "sha256": "e92c41d9b989d29133931e5dea7711d01f4435b1d1421b6610db444f1a046322"
+    },
+    {
+      "path": "cad/G12/crack_paths.json",
+      "bytes": 1144,
+      "sha256": "bf5c5652a896179472ad445fd76d36d9effd147ca871f9593588776bad0ee8a7"
+    },
+    {
+      "path": "cad/G12/G12_Fluent.brep",
+      "bytes": 22106,
+      "sha256": "e748a9a784b0c5609fa4d76aa8c9f59fe5d7fa75474f5e395232da6c783f2b33"
+    },
+    {
+      "path": "cad/G12/G12_Fluent.step",
+      "bytes": 69779,
+      "sha256": "857556b838c8cac9b5a24eb36d1e17cba792fa19e2775a68e0041ad09330fee5"
+    },
+    {
+      "path": "cad/G12/G12_Fluent.xao",
+      "bytes": 30060,
+      "sha256": "6912df57b83d3ce9d0b8e2399841be5d0e419c8e67b676148619945a4526de4d"
+    },
+    {
+      "path": "cad/G12/G12_Fluent_coarse.msh",
+      "bytes": 86074,
+      "sha256": "8be390f8a7c25e1052a3e5c3a7ad7f129d6e1c95a72a6ad107e832c9fb347b96"
+    },
+    {
+      "path": "cad/G12/G12_Fluent_fine.msh",
+      "bytes": 404767,
+      "sha256": "8da33183ff3d18316d5c1c98fc1e982c01cdbe0189f50f8f26e4aa93a224dae2"
+    },
+    {
+      "path": "cad/G12/G12_Fluent_medium.msh",
+      "bytes": 181853,
+      "sha256": "a9100aa64b2c17577e0a72e4f3902bb78a643e57d019b180c1729cbbb38a1173"
+    },
+    {
+      "path": "cad/G12/G12_Fluent_surface.stl",
+      "bytes": 3055675,
+      "sha256": "7a7d6790dbc476e2a9683af7ebfae59fc0a0b052c63a9e620895cb56ac148208"
+    },
+    {
+      "path": "cad/G12/G12_Mechanical.brep",
+      "bytes": 69766,
+      "sha256": "b9ae93d887b8d9c7f4bf57d574db22e317d2cdfd0215fd7c29d75626f15f4537"
+    },
+    {
+      "path": "cad/G12/G12_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "89638b450f3c85a6d82e59326671f9da054a50c351ef38d8cb8505017fddf8d2"
+    },
+    {
+      "path": "cad/G12/G12_Mechanical.step",
+      "bytes": 303274,
+      "sha256": "7c666558e454626f54d5188e4548efbefccd90fbba193489835f3c1f9f5ba959"
+    },
+    {
+      "path": "cad/G12/G12_Mechanical.xao",
+      "bytes": 101004,
+      "sha256": "e215afd959eb03bffa243c9b7f9de1dd4356eec47baa85f9d91419ca9fb7e53e"
+    },
+    {
+      "path": "cad/G12/G12_Mechanical_coarse.msh",
+      "bytes": 253579,
+      "sha256": "d3e4d6da784e2217f3c81f9523761409359b863eae7302895905aefa4efbb5ef"
+    },
+    {
+      "path": "cad/G12/G12_Mechanical_fine.msh",
+      "bytes": 721237,
+      "sha256": "783b7d48b8b1a7a8553dff594d95be4054eaa9e656129ea4ce98e06071c9716d"
+    },
+    {
+      "path": "cad/G12/G12_Mechanical_medium.msh",
+      "bytes": 414042,
+      "sha256": "35a9bf7c5e43a414d2beb6982da8084f72afb92ec88d40b3d0dba4d48691b723"
+    },
+    {
+      "path": "cad/G12/parameters.json",
+      "bytes": 339,
+      "sha256": "8fa4bfde4c66e611e65b034436fbdd8c8aafd35ee1a0c4414305e5ea2eac4509"
+    },
+    {
+      "path": "cad/G12/validation.json",
+      "bytes": 5226,
+      "sha256": "442cf79edc4fdb783d5da16eda38c04ff6f21a5d954e101bc266e25c08b1bfc8"
+    },
+    {
+      "path": "cad/v2/G01/boundary_conditions.json",
+      "bytes": 673,
+      "sha256": "5ac0d226ba08286a6a53f5217b3e47220c02769dd1f1bba80435984072cc8bd1"
+    },
+    {
+      "path": "cad/v2/G01/crack_paths.json",
+      "bytes": 1144,
+      "sha256": "f76e4aa67f866e75b9dcc2d6c122b2dcf3b3f6f1117c47024b1159d23d5cc716"
+    },
+    {
+      "path": "cad/v2/G01/G01_Fluent.brep",
+      "bytes": 12273,
+      "sha256": "1d6875edf8e2d8accd2d391186845790d12b6faeab899a122b495c623e53533f"
+    },
+    {
+      "path": "cad/v2/G01/G01_Fluent.step",
+      "bytes": 38100,
+      "sha256": "b481b95952ea0bcc566618cf717f18bce3b58c636ddc3de2dd8acf6a90acc277"
+    },
+    {
+      "path": "cad/v2/G01/G01_Fluent.xao",
+      "bytes": 17004,
+      "sha256": "2a5e5a551e754326588a41d6fc6cebef4a2e58ce40bbecf9ee139957180c717f"
+    },
+    {
+      "path": "cad/v2/G01/G01_Fluent_coarse.msh",
+      "bytes": 109276,
+      "sha256": "1be69107c166cbb6d381de2f51244f29d558eb8ebbdfca65db16906f34623245"
+    },
+    {
+      "path": "cad/v2/G01/G01_Fluent_fine.msh",
+      "bytes": 328191,
+      "sha256": "3ba9743250796ec0d6d9bcb5f38fff03e9729bcf5677bfa6a6e11a23e63d7935"
+    },
+    {
+      "path": "cad/v2/G01/G01_Fluent_medium.msh",
+      "bytes": 130905,
+      "sha256": "fab412cab62df414f2fdae47804805b2f0a282df1479c69d6a7ce42426b7a3c7"
+    },
+    {
+      "path": "cad/v2/G01/G01_Fluent_surface.stl",
+      "bytes": 3043162,
+      "sha256": "da0efee7447f80d08515f647825d488f6f5b21d686ee6bb8daee749ee0a8f848"
+    },
+    {
+      "path": "cad/v2/G01/G01_Mechanical.brep",
+      "bytes": 69766,
+      "sha256": "b9ae93d887b8d9c7f4bf57d574db22e317d2cdfd0215fd7c29d75626f15f4537"
+    },
+    {
+      "path": "cad/v2/G01/G01_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "3d650765ab00c5e61272bbfdf6cd220f34c2cc40674ec7976b28a70c4a4f2596"
+    },
+    {
+      "path": "cad/v2/G01/G01_Mechanical.step",
+      "bytes": 303274,
+      "sha256": "e09c9c58c7c0cbc6a754a033795d7ea3f0e8d2612d83ec1dd5ea7a892ab3231e"
+    },
+    {
+      "path": "cad/v2/G01/G01_Mechanical.xao",
+      "bytes": 101061,
+      "sha256": "e8df128bf66a1640170a1958f20b0ffafb57e803838671b46cf4b0e752a8b795"
+    },
+    {
+      "path": "cad/v2/G01/G01_Mechanical_coarse.msh",
+      "bytes": 253579,
+      "sha256": "d3e4d6da784e2217f3c81f9523761409359b863eae7302895905aefa4efbb5ef"
+    },
+    {
+      "path": "cad/v2/G01/G01_Mechanical_fine.msh",
+      "bytes": 721237,
+      "sha256": "783b7d48b8b1a7a8553dff594d95be4054eaa9e656129ea4ce98e06071c9716d"
+    },
+    {
+      "path": "cad/v2/G01/G01_Mechanical_medium.msh",
+      "bytes": 414042,
+      "sha256": "35a9bf7c5e43a414d2beb6982da8084f72afb92ec88d40b3d0dba4d48691b723"
+    },
+    {
+      "path": "cad/v2/G01/parameters.json",
+      "bytes": 337,
+      "sha256": "ae6dcc8202d809b0ea35398fbd72aedde069d044041be414adc7448402103566"
+    },
+    {
+      "path": "cad/v2/G01/validation.json",
+      "bytes": 5272,
+      "sha256": "199eab7a1d84929541764f38443cef102d03e158edc569eaad44d39a2f64b0bf"
+    },
+    {
+      "path": "cad/v2/G02/boundary_conditions.json",
+      "bytes": 735,
+      "sha256": "ba0f96b31a891ce1220029e74d08e1334e5e801c74e61cb56471304a2b8166e6"
+    },
+    {
+      "path": "cad/v2/G02/crack_paths.json",
+      "bytes": 1228,
+      "sha256": "ca9daa429963a739615243483166fa00e12b22e5dce4bc7def1709de0f8398e1"
+    },
+    {
+      "path": "cad/v2/G02/G02_Fluent.brep",
+      "bytes": 18128,
+      "sha256": "6bd3097b805b2725b6e2f3bdcb975af842a4b06674f695d2671736f609a9e03d"
+    },
+    {
+      "path": "cad/v2/G02/G02_Fluent.step",
+      "bytes": 62216,
+      "sha256": "5c30b16c5933ace601b3f25e6d9f9b8ece47de2099750c65e0319baa2f68de45"
+    },
+    {
+      "path": "cad/v2/G02/G02_Fluent.xao",
+      "bytes": 25153,
+      "sha256": "66a200a03c271629a1fdafd15b894f3d5dc1085bd1a9c00ab8e66ffc5976f7c7"
+    },
+    {
+      "path": "cad/v2/G02/G02_Fluent_coarse.msh",
+      "bytes": 111995,
+      "sha256": "37d74cf80fe436fe498f6021faaec227396ae2ac2b92161f7b4c3d8172cae91e"
+    },
+    {
+      "path": "cad/v2/G02/G02_Fluent_fine.msh",
+      "bytes": 326964,
+      "sha256": "47941a2b500c8a5fba5bbd277c79e3ec6b5587a0b6e53983712da4349d977d52"
+    },
+    {
+      "path": "cad/v2/G02/G02_Fluent_medium.msh",
+      "bytes": 139593,
+      "sha256": "dc8d9ec212277fe25da29b7d475672c57f312698ce464a9826d88bbe7b9e9758"
+    },
+    {
+      "path": "cad/v2/G02/G02_Fluent_surface.stl",
+      "bytes": 3055536,
+      "sha256": "24bfa6f703dcd506ffd569c3c1a000e044f5e2dad8f242b27b99f7ad4ab621e9"
+    },
+    {
+      "path": "cad/v2/G02/G02_Mechanical.brep",
+      "bytes": 77874,
+      "sha256": "4f132b0e01e19f412c8117de8ed5bdaf66452182af5044f70fd96ae766c25360"
+    },
+    {
+      "path": "cad/v2/G02/G02_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "12ff0c1bf9995ba4e4087de75e1e6bdbf509d3c18b9464678a3601d6a5b20262"
+    },
+    {
+      "path": "cad/v2/G02/G02_Mechanical.step",
+      "bytes": 308303,
+      "sha256": "9c046ff44244a4307f19d9eb81a23d5b004913690c418675170dcfa61ea6606e"
+    },
+    {
+      "path": "cad/v2/G02/G02_Mechanical.xao",
+      "bytes": 108347,
+      "sha256": "06777d65990295ab64021f69f1619e469a0344275f4ca5296b1d6ca560a2d641"
+    },
+    {
+      "path": "cad/v2/G02/G02_Mechanical_coarse.msh",
+      "bytes": 265834,
+      "sha256": "a46c313714947f7d8fe8d9be6ddf432daf46edbe885ac297a0a88af575ef7ab0"
+    },
+    {
+      "path": "cad/v2/G02/G02_Mechanical_fine.msh",
+      "bytes": 728108,
+      "sha256": "c5965f1dbe59490dc9ccf02746a522bddb3d58f18c082ff4fc99daf5974ec433"
+    },
+    {
+      "path": "cad/v2/G02/G02_Mechanical_medium.msh",
+      "bytes": 431755,
+      "sha256": "99c079dd200dc3bf31a8e3ff586cbcc10fc43098913be3f217084010ca02c98e"
+    },
+    {
+      "path": "cad/v2/G02/parameters.json",
+      "bytes": 335,
+      "sha256": "0d7e259e7f18391c921711f56dec5061b718c77dd087b03c7d63ac6975cd18f2"
+    },
+    {
+      "path": "cad/v2/G02/validation.json",
+      "bytes": 5267,
+      "sha256": "27b137fb91019536fca754978918f23b59ad630bf04dc18685b4836f2f177084"
+    },
+    {
+      "path": "cad/v2/G03/boundary_conditions.json",
+      "bytes": 734,
+      "sha256": "7adf5c2a925088d2d179acda2fc5760b4d87b6a04c785972c634c1fe3bf45b9b"
+    },
+    {
+      "path": "cad/v2/G03/crack_paths.json",
+      "bytes": 1391,
+      "sha256": "832ef1064c9b5a68467393a0a131183f40c9bc80a5d63b165edd878c5ad3591e"
+    },
+    {
+      "path": "cad/v2/G03/G03_Fluent.brep",
+      "bytes": 23256,
+      "sha256": "2a0f21880feeec3dc51dbf6beb858fa0eef0d70c2a401967bd54b57b318e2304"
+    },
+    {
+      "path": "cad/v2/G03/G03_Fluent.step",
+      "bytes": 75653,
+      "sha256": "b955406fa2cd24bec93ea0f6b69850586c35adec3cecad3acc962b5329dbc823"
+    },
+    {
+      "path": "cad/v2/G03/G03_Fluent.xao",
+      "bytes": 29225,
+      "sha256": "90091cee167bc99526d12612be24be5ac0f3260a81f17b66f8e23317acf6d993"
+    },
+    {
+      "path": "cad/v2/G03/G03_Fluent_coarse.msh",
+      "bytes": 76654,
+      "sha256": "80a77a096dab31af02227fa49bb87437e31c8d4b67f1766a841089d3c528d338"
+    },
+    {
+      "path": "cad/v2/G03/G03_Fluent_fine.msh",
+      "bytes": 302832,
+      "sha256": "a648396acd13bace2a96de5e3ad5b38172fe2cd071bd08bbf90a55e8d8488993"
+    },
+    {
+      "path": "cad/v2/G03/G03_Fluent_medium.msh",
+      "bytes": 146645,
+      "sha256": "be61584964bbc03574f804554f817321fa0a035d0f3e3390ee5a6e8d2027b524"
+    },
+    {
+      "path": "cad/v2/G03/G03_Fluent_surface.stl",
+      "bytes": 3173016,
+      "sha256": "d425c7961726893445acf199263bef08bf2e78cd85f0121e906848237c6a87d8"
+    },
+    {
+      "path": "cad/v2/G03/G03_Mechanical.brep",
+      "bytes": 96161,
+      "sha256": "814fa504e8c03c84459c27fd814d058cc083cbb573badb6de4918ff087501c62"
+    },
+    {
+      "path": "cad/v2/G03/G03_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "0b99c3eb310937d91a02a8c3f50256609265d3dfe37a4bcd88b7116b726a77e5"
+    },
+    {
+      "path": "cad/v2/G03/G03_Mechanical.step",
+      "bytes": 173774,
+      "sha256": "c41696766392e1e815dfc4c83927b3cfa0022a512c984460e3bdafb2cfe65ccb"
+    },
+    {
+      "path": "cad/v2/G03/G03_Mechanical.xao",
+      "bytes": 106226,
+      "sha256": "0aff93214573ffc22c91357016286a0c6a2c83b5ad50f034cf94945d03d0b177"
+    },
+    {
+      "path": "cad/v2/G03/G03_Mechanical_coarse.msh",
+      "bytes": 172937,
+      "sha256": "008bf7c8da66465ee2a2974eed86d078dc7edadf7c71c531a73766028da35303"
+    },
+    {
+      "path": "cad/v2/G03/G03_Mechanical_fine.msh",
+      "bytes": 573101,
+      "sha256": "42316d8f132c8e3ed89f9f79e304d9e7a792c6a8828830ffa8cd63572b20519a"
+    },
+    {
+      "path": "cad/v2/G03/G03_Mechanical_medium.msh",
+      "bytes": 327536,
+      "sha256": "7b83d92c538a021f682841bda4154b96aa15ad08a21a4b56a29ef3fd8d67faf2"
+    },
+    {
+      "path": "cad/v2/G03/parameters.json",
+      "bytes": 336,
+      "sha256": "8a0fb3dbb9461e3ef34ec97afb70ad414fedc3ce277ad731d4668e95deea8fb2"
+    },
+    {
+      "path": "cad/v2/G03/validation.json",
+      "bytes": 4817,
+      "sha256": "71491a117a8a01cb3597dd7ee3805bd0bfdfca48a750c2ef2f37ebe78243a185"
+    },
+    {
+      "path": "cad/v2/G04/boundary_conditions.json",
+      "bytes": 738,
+      "sha256": "2b31e09145b24aec20ab8f17020ea1bd2b4ebb8db7b3c0ef4e07a3044a78fa89"
+    },
+    {
+      "path": "cad/v2/G04/crack_paths.json",
+      "bytes": 1426,
+      "sha256": "eaa3fdf469c90b0a54efdb234be5b81a14a4cca390e55f31fa8d7a213faf3bd6"
+    },
+    {
+      "path": "cad/v2/G04/G04_Fluent.brep",
+      "bytes": 22937,
+      "sha256": "199f0d8c5351ab2d3b9300129f63effa6ab2870ebdfc2c98488adcda47a6233e"
+    },
+    {
+      "path": "cad/v2/G04/G04_Fluent.step",
+      "bytes": 81724,
+      "sha256": "dfe5213cc873aa2e972504a2595845b05311211575d1e15f9cb0df9e13908187"
+    },
+    {
+      "path": "cad/v2/G04/G04_Fluent.xao",
+      "bytes": 31969,
+      "sha256": "64bc5ce474c69b5eff094589ebc7c93fa8ef9223835c43709fcaaa2c66f4bcaa"
+    },
+    {
+      "path": "cad/v2/G04/G04_Fluent_coarse.msh",
+      "bytes": 86932,
+      "sha256": "c2242c892a8ce54d531c513049e19b915e4343967dabc79797304b2c9d12092f"
+    },
+    {
+      "path": "cad/v2/G04/G04_Fluent_fine.msh",
+      "bytes": 314228,
+      "sha256": "ebeb59752e751018edce8ccaffecfa535caf19a20c194f8b7185597535515ff3"
+    },
+    {
+      "path": "cad/v2/G04/G04_Fluent_medium.msh",
+      "bytes": 146397,
+      "sha256": "d1d4899c482e14fe582f43580533c556739c15eb799dac3ff32039e472eeb7be"
+    },
+    {
+      "path": "cad/v2/G04/G04_Fluent_surface.stl",
+      "bytes": 3060238,
+      "sha256": "e008ae821e40cd63eb7a8c7b5b46476827c3c61c734c2826e5365897ca0366c2"
+    },
+    {
+      "path": "cad/v2/G04/G04_Mechanical.brep",
+      "bytes": 121563,
+      "sha256": "f24fab46e3d42372405842056af6305c5fcab78c820aef0dee6003f6f2f090c9"
+    },
+    {
+      "path": "cad/v2/G04/G04_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "4bcf03ed7fd5c846c9aabd33109f22efdfd233470402068771f2f693712d4bf0"
+    },
+    {
+      "path": "cad/v2/G04/G04_Mechanical.step",
+      "bytes": 410934,
+      "sha256": "25b3fa39197ea7f276329be9d3abeec1c458e976d7d2279f6b741c89df2c017c"
+    },
+    {
+      "path": "cad/v2/G04/G04_Mechanical.xao",
+      "bytes": 157937,
+      "sha256": "45be6d83afb1cb0b2d5c3e160850414834a8d5b44c26dabd80b08e4420b71c68"
+    },
+    {
+      "path": "cad/v2/G04/G04_Mechanical_coarse.msh",
+      "bytes": 317776,
+      "sha256": "57930c0b4d2a8dfbafef64e72fd5d1d18b9197375871f0521adddd5e9d8e381a"
+    },
+    {
+      "path": "cad/v2/G04/G04_Mechanical_fine.msh",
+      "bytes": 816003,
+      "sha256": "a002a461766aa3208d5785bab8d300f4c874ff1c0437bacaf74727e0a5b52db0"
+    },
+    {
+      "path": "cad/v2/G04/G04_Mechanical_medium.msh",
+      "bytes": 484351,
+      "sha256": "ef5af25567ef8624151739d78a225eda29d412e178c9d16fa83bc9e42447ebc4"
+    },
+    {
+      "path": "cad/v2/G04/parameters.json",
+      "bytes": 338,
+      "sha256": "ff988602a82a5e9fb189f0ef2e0b25bddda0c523d3d71cddadbf713a7e4bb641"
+    },
+    {
+      "path": "cad/v2/G04/validation.json",
+      "bytes": 5330,
+      "sha256": "d959bfc6ede7087542ce6837f21e49aa3676578062a3f7ed41391ba533def30f"
+    },
+    {
+      "path": "cad/v2/G05/G05_Fluent.brep",
+      "bytes": 41323,
+      "sha256": "5b0ca288a492f731506743a7f58440225f38288276e1808200afc09970321df1"
+    },
+    {
+      "path": "cad/v2/G05/G05_Fluent.step",
+      "bytes": 71963,
+      "sha256": "c051345d654d059a5972353bb2129151f542b8c59618d937dd1d2806d35e2eb1"
+    },
+    {
+      "path": "cad/v2/G05/G05_Fluent.xao",
+      "bytes": 46154,
+      "sha256": "678796f69400bb5e73e093b4635106fd5c75bfc2f3e5e347d11a8a00d5dbb097"
+    },
+    {
+      "path": "cad/v2/G05/G05_Mechanical.brep",
+      "bytes": 98564,
+      "sha256": "bffbe6ee58ae14966f3ea515b59f48ce22744f67e29ef425ae561021ad578305"
+    },
+    {
+      "path": "cad/v2/G05/G05_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "477cf073a4be17a51fbea46cbd2b42aa705b93285645875f2334484ce0827a9d"
+    },
+    {
+      "path": "cad/v2/G05/G05_Mechanical.step",
+      "bytes": 332474,
+      "sha256": "beaceada0a6ff5855db0d971504941a3d77d73470a0c34f14b845f462801f716"
+    },
+    {
+      "path": "cad/v2/G05/G05_Mechanical.xao",
+      "bytes": 128441,
+      "sha256": "f79151960d948d9b4d04d9a58e17fd68a5794e19b904da50c3b739e213a38338"
+    },
+    {
+      "path": "cad/v2/G05/G05_Mechanical_coarse.msh",
+      "bytes": 279144,
+      "sha256": "d0422b4835f005059b078a5b72ca4614df95540444d4687ae6b5269c26c99882"
+    },
+    {
+      "path": "cad/v2/G05/G05_Mechanical_fine.msh",
+      "bytes": 691894,
+      "sha256": "b38c25ed554c94067aa088330037c4929b7e4083eadc53d609a9a33d29bc72cc"
+    },
+    {
+      "path": "cad/v2/G05/G05_Mechanical_medium.msh",
+      "bytes": 410464,
+      "sha256": "8c6d73dba995151ee9d6c911c33bac263a907c79dce254f4a0534debd63257ab"
+    },
+    {
+      "path": "cad/v3/G01/boundary_conditions.json",
+      "bytes": 673,
+      "sha256": "5ac0d226ba08286a6a53f5217b3e47220c02769dd1f1bba80435984072cc8bd1"
+    },
+    {
+      "path": "cad/v3/G01/crack_paths.json",
+      "bytes": 1144,
+      "sha256": "f76e4aa67f866e75b9dcc2d6c122b2dcf3b3f6f1117c47024b1159d23d5cc716"
+    },
+    {
+      "path": "cad/v3/G01/G01_Fluent.brep",
+      "bytes": 12273,
+      "sha256": "1d6875edf8e2d8accd2d391186845790d12b6faeab899a122b495c623e53533f"
+    },
+    {
+      "path": "cad/v3/G01/G01_Fluent.step",
+      "bytes": 38100,
+      "sha256": "2afcfb19eb292086beb078e5f57a1f8353d3e50ecbd81f87328b15ebe1b654c7"
+    },
+    {
+      "path": "cad/v3/G01/G01_Fluent.xao",
+      "bytes": 17004,
+      "sha256": "2a5e5a551e754326588a41d6fc6cebef4a2e58ce40bbecf9ee139957180c717f"
+    },
+    {
+      "path": "cad/v3/G01/G01_Fluent_coarse.msh",
+      "bytes": 109276,
+      "sha256": "1be69107c166cbb6d381de2f51244f29d558eb8ebbdfca65db16906f34623245"
+    },
+    {
+      "path": "cad/v3/G01/G01_Fluent_fine.msh",
+      "bytes": 328191,
+      "sha256": "3ba9743250796ec0d6d9bcb5f38fff03e9729bcf5677bfa6a6e11a23e63d7935"
+    },
+    {
+      "path": "cad/v3/G01/G01_Fluent_medium.msh",
+      "bytes": 130905,
+      "sha256": "fab412cab62df414f2fdae47804805b2f0a282df1479c69d6a7ce42426b7a3c7"
+    },
+    {
+      "path": "cad/v3/G01/G01_Fluent_surface.stl",
+      "bytes": 3043162,
+      "sha256": "da0efee7447f80d08515f647825d488f6f5b21d686ee6bb8daee749ee0a8f848"
+    },
+    {
+      "path": "cad/v3/G01/G01_Mechanical.brep",
+      "bytes": 69766,
+      "sha256": "b9ae93d887b8d9c7f4bf57d574db22e317d2cdfd0215fd7c29d75626f15f4537"
+    },
+    {
+      "path": "cad/v3/G01/G01_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "3d650765ab00c5e61272bbfdf6cd220f34c2cc40674ec7976b28a70c4a4f2596"
+    },
+    {
+      "path": "cad/v3/G01/G01_Mechanical.step",
+      "bytes": 303274,
+      "sha256": "07336052217f531cc10f42a04352877142a09bc7a6d3692d32e185903d03a9b3"
+    },
+    {
+      "path": "cad/v3/G01/G01_Mechanical.xao",
+      "bytes": 101061,
+      "sha256": "e8df128bf66a1640170a1958f20b0ffafb57e803838671b46cf4b0e752a8b795"
+    },
+    {
+      "path": "cad/v3/G01/G01_Mechanical_coarse.msh",
+      "bytes": 253579,
+      "sha256": "d3e4d6da784e2217f3c81f9523761409359b863eae7302895905aefa4efbb5ef"
+    },
+    {
+      "path": "cad/v3/G01/G01_Mechanical_fine.msh",
+      "bytes": 721237,
+      "sha256": "783b7d48b8b1a7a8553dff594d95be4054eaa9e656129ea4ce98e06071c9716d"
+    },
+    {
+      "path": "cad/v3/G01/G01_Mechanical_medium.msh",
+      "bytes": 414042,
+      "sha256": "35a9bf7c5e43a414d2beb6982da8084f72afb92ec88d40b3d0dba4d48691b723"
+    },
+    {
+      "path": "cad/v3/G01/parameters.json",
+      "bytes": 337,
+      "sha256": "ae6dcc8202d809b0ea35398fbd72aedde069d044041be414adc7448402103566"
+    },
+    {
+      "path": "cad/v3/G01/validation.json",
+      "bytes": 5272,
+      "sha256": "b76a22b5a08338c0cd12eb7e022fb2d2dcd591501bd5196e658ceb0053c1939e"
+    },
+    {
+      "path": "cad/v3/G02/boundary_conditions.json",
+      "bytes": 735,
+      "sha256": "ba0f96b31a891ce1220029e74d08e1334e5e801c74e61cb56471304a2b8166e6"
+    },
+    {
+      "path": "cad/v3/G02/crack_paths.json",
+      "bytes": 1228,
+      "sha256": "ca9daa429963a739615243483166fa00e12b22e5dce4bc7def1709de0f8398e1"
+    },
+    {
+      "path": "cad/v3/G02/G02_Fluent.brep",
+      "bytes": 18128,
+      "sha256": "6bd3097b805b2725b6e2f3bdcb975af842a4b06674f695d2671736f609a9e03d"
+    },
+    {
+      "path": "cad/v3/G02/G02_Fluent.step",
+      "bytes": 62216,
+      "sha256": "1e585436648d330343f57313d818e61403ea32d79781dd4ebe5e9c95b07494cf"
+    },
+    {
+      "path": "cad/v3/G02/G02_Fluent.xao",
+      "bytes": 25153,
+      "sha256": "66a200a03c271629a1fdafd15b894f3d5dc1085bd1a9c00ab8e66ffc5976f7c7"
+    },
+    {
+      "path": "cad/v3/G02/G02_Fluent_coarse.msh",
+      "bytes": 111995,
+      "sha256": "37d74cf80fe436fe498f6021faaec227396ae2ac2b92161f7b4c3d8172cae91e"
+    },
+    {
+      "path": "cad/v3/G02/G02_Fluent_fine.msh",
+      "bytes": 326964,
+      "sha256": "47941a2b500c8a5fba5bbd277c79e3ec6b5587a0b6e53983712da4349d977d52"
+    },
+    {
+      "path": "cad/v3/G02/G02_Fluent_medium.msh",
+      "bytes": 139593,
+      "sha256": "dc8d9ec212277fe25da29b7d475672c57f312698ce464a9826d88bbe7b9e9758"
+    },
+    {
+      "path": "cad/v3/G02/G02_Fluent_surface.stl",
+      "bytes": 3055536,
+      "sha256": "24bfa6f703dcd506ffd569c3c1a000e044f5e2dad8f242b27b99f7ad4ab621e9"
+    },
+    {
+      "path": "cad/v3/G02/G02_Mechanical.brep",
+      "bytes": 77874,
+      "sha256": "4f132b0e01e19f412c8117de8ed5bdaf66452182af5044f70fd96ae766c25360"
+    },
+    {
+      "path": "cad/v3/G02/G02_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "12ff0c1bf9995ba4e4087de75e1e6bdbf509d3c18b9464678a3601d6a5b20262"
+    },
+    {
+      "path": "cad/v3/G02/G02_Mechanical.step",
+      "bytes": 308303,
+      "sha256": "4e14c4f8ffe56f28fb82a6c4d8f92879211016558c9c1beacfdf64fe3c3a8944"
+    },
+    {
+      "path": "cad/v3/G02/G02_Mechanical.xao",
+      "bytes": 108347,
+      "sha256": "06777d65990295ab64021f69f1619e469a0344275f4ca5296b1d6ca560a2d641"
+    },
+    {
+      "path": "cad/v3/G02/G02_Mechanical_coarse.msh",
+      "bytes": 265834,
+      "sha256": "a46c313714947f7d8fe8d9be6ddf432daf46edbe885ac297a0a88af575ef7ab0"
+    },
+    {
+      "path": "cad/v3/G02/G02_Mechanical_fine.msh",
+      "bytes": 728108,
+      "sha256": "c5965f1dbe59490dc9ccf02746a522bddb3d58f18c082ff4fc99daf5974ec433"
+    },
+    {
+      "path": "cad/v3/G02/G02_Mechanical_medium.msh",
+      "bytes": 431755,
+      "sha256": "99c079dd200dc3bf31a8e3ff586cbcc10fc43098913be3f217084010ca02c98e"
+    },
+    {
+      "path": "cad/v3/G02/parameters.json",
+      "bytes": 335,
+      "sha256": "0d7e259e7f18391c921711f56dec5061b718c77dd087b03c7d63ac6975cd18f2"
+    },
+    {
+      "path": "cad/v3/G02/validation.json",
+      "bytes": 5267,
+      "sha256": "60d0d6b13a45b3343fb1a3a1a27a69a19af4553915d349a3064761c2598fd211"
+    },
+    {
+      "path": "cad/v3/G03/boundary_conditions.json",
+      "bytes": 734,
+      "sha256": "7adf5c2a925088d2d179acda2fc5760b4d87b6a04c785972c634c1fe3bf45b9b"
+    },
+    {
+      "path": "cad/v3/G03/crack_paths.json",
+      "bytes": 1391,
+      "sha256": "832ef1064c9b5a68467393a0a131183f40c9bc80a5d63b165edd878c5ad3591e"
+    },
+    {
+      "path": "cad/v3/G03/G03_Fluent.brep",
+      "bytes": 23256,
+      "sha256": "2a0f21880feeec3dc51dbf6beb858fa0eef0d70c2a401967bd54b57b318e2304"
+    },
+    {
+      "path": "cad/v3/G03/G03_Fluent.step",
+      "bytes": 75653,
+      "sha256": "ba75088877f9bca23c77934b06a256dc1ab54af5b9966f3d1a27a2b8bb688b5f"
+    },
+    {
+      "path": "cad/v3/G03/G03_Fluent.xao",
+      "bytes": 29225,
+      "sha256": "90091cee167bc99526d12612be24be5ac0f3260a81f17b66f8e23317acf6d993"
+    },
+    {
+      "path": "cad/v3/G03/G03_Fluent_coarse.msh",
+      "bytes": 76654,
+      "sha256": "80a77a096dab31af02227fa49bb87437e31c8d4b67f1766a841089d3c528d338"
+    },
+    {
+      "path": "cad/v3/G03/G03_Fluent_fine.msh",
+      "bytes": 302832,
+      "sha256": "a648396acd13bace2a96de5e3ad5b38172fe2cd071bd08bbf90a55e8d8488993"
+    },
+    {
+      "path": "cad/v3/G03/G03_Fluent_medium.msh",
+      "bytes": 146645,
+      "sha256": "be61584964bbc03574f804554f817321fa0a035d0f3e3390ee5a6e8d2027b524"
+    },
+    {
+      "path": "cad/v3/G03/G03_Fluent_surface.stl",
+      "bytes": 3173016,
+      "sha256": "d425c7961726893445acf199263bef08bf2e78cd85f0121e906848237c6a87d8"
+    },
+    {
+      "path": "cad/v3/G03/G03_Mechanical.brep",
+      "bytes": 96161,
+      "sha256": "814fa504e8c03c84459c27fd814d058cc083cbb573badb6de4918ff087501c62"
+    },
+    {
+      "path": "cad/v3/G03/G03_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "0b99c3eb310937d91a02a8c3f50256609265d3dfe37a4bcd88b7116b726a77e5"
+    },
+    {
+      "path": "cad/v3/G03/G03_Mechanical.step",
+      "bytes": 173774,
+      "sha256": "26289223ab6c0dd51209d9bfc0badffee0121285b7e3c9d4d41af3b0c60fd471"
+    },
+    {
+      "path": "cad/v3/G03/G03_Mechanical.xao",
+      "bytes": 106226,
+      "sha256": "0aff93214573ffc22c91357016286a0c6a2c83b5ad50f034cf94945d03d0b177"
+    },
+    {
+      "path": "cad/v3/G03/G03_Mechanical_coarse.msh",
+      "bytes": 172937,
+      "sha256": "008bf7c8da66465ee2a2974eed86d078dc7edadf7c71c531a73766028da35303"
+    },
+    {
+      "path": "cad/v3/G03/G03_Mechanical_fine.msh",
+      "bytes": 573101,
+      "sha256": "42316d8f132c8e3ed89f9f79e304d9e7a792c6a8828830ffa8cd63572b20519a"
+    },
+    {
+      "path": "cad/v3/G03/G03_Mechanical_medium.msh",
+      "bytes": 327536,
+      "sha256": "7b83d92c538a021f682841bda4154b96aa15ad08a21a4b56a29ef3fd8d67faf2"
+    },
+    {
+      "path": "cad/v3/G03/parameters.json",
+      "bytes": 336,
+      "sha256": "8a0fb3dbb9461e3ef34ec97afb70ad414fedc3ce277ad731d4668e95deea8fb2"
+    },
+    {
+      "path": "cad/v3/G03/validation.json",
+      "bytes": 4816,
+      "sha256": "f38816eed57ed3b32e0ce81bdb2b4ec40bb3e2c864c62bd9c19f314c7ab323d6"
+    },
+    {
+      "path": "cad/v3/G04/boundary_conditions.json",
+      "bytes": 738,
+      "sha256": "2b31e09145b24aec20ab8f17020ea1bd2b4ebb8db7b3c0ef4e07a3044a78fa89"
+    },
+    {
+      "path": "cad/v3/G04/crack_paths.json",
+      "bytes": 1426,
+      "sha256": "eaa3fdf469c90b0a54efdb234be5b81a14a4cca390e55f31fa8d7a213faf3bd6"
+    },
+    {
+      "path": "cad/v3/G04/G04_Fluent.brep",
+      "bytes": 22937,
+      "sha256": "199f0d8c5351ab2d3b9300129f63effa6ab2870ebdfc2c98488adcda47a6233e"
+    },
+    {
+      "path": "cad/v3/G04/G04_Fluent.step",
+      "bytes": 81724,
+      "sha256": "cf807cace91a6d2e848e87c5dfe56acdfe0c50f858a5689e7aa2e1487e72a0fa"
+    },
+    {
+      "path": "cad/v3/G04/G04_Fluent.xao",
+      "bytes": 31969,
+      "sha256": "64bc5ce474c69b5eff094589ebc7c93fa8ef9223835c43709fcaaa2c66f4bcaa"
+    },
+    {
+      "path": "cad/v3/G04/G04_Fluent_coarse.msh",
+      "bytes": 86932,
+      "sha256": "c2242c892a8ce54d531c513049e19b915e4343967dabc79797304b2c9d12092f"
+    },
+    {
+      "path": "cad/v3/G04/G04_Fluent_fine.msh",
+      "bytes": 314228,
+      "sha256": "ebeb59752e751018edce8ccaffecfa535caf19a20c194f8b7185597535515ff3"
+    },
+    {
+      "path": "cad/v3/G04/G04_Fluent_medium.msh",
+      "bytes": 146397,
+      "sha256": "d1d4899c482e14fe582f43580533c556739c15eb799dac3ff32039e472eeb7be"
+    },
+    {
+      "path": "cad/v3/G04/G04_Fluent_surface.stl",
+      "bytes": 3060238,
+      "sha256": "e008ae821e40cd63eb7a8c7b5b46476827c3c61c734c2826e5365897ca0366c2"
+    },
+    {
+      "path": "cad/v3/G04/G04_Mechanical.brep",
+      "bytes": 121563,
+      "sha256": "f24fab46e3d42372405842056af6305c5fcab78c820aef0dee6003f6f2f090c9"
+    },
+    {
+      "path": "cad/v3/G04/G04_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "4bcf03ed7fd5c846c9aabd33109f22efdfd233470402068771f2f693712d4bf0"
+    },
+    {
+      "path": "cad/v3/G04/G04_Mechanical.step",
+      "bytes": 410934,
+      "sha256": "9a8cd680e96ac38d407be5c2c277168080dec76d61449afca00ca78eb7d8ceed"
+    },
+    {
+      "path": "cad/v3/G04/G04_Mechanical.xao",
+      "bytes": 157937,
+      "sha256": "45be6d83afb1cb0b2d5c3e160850414834a8d5b44c26dabd80b08e4420b71c68"
+    },
+    {
+      "path": "cad/v3/G04/G04_Mechanical_coarse.msh",
+      "bytes": 317776,
+      "sha256": "57930c0b4d2a8dfbafef64e72fd5d1d18b9197375871f0521adddd5e9d8e381a"
+    },
+    {
+      "path": "cad/v3/G04/G04_Mechanical_fine.msh",
+      "bytes": 816003,
+      "sha256": "a002a461766aa3208d5785bab8d300f4c874ff1c0437bacaf74727e0a5b52db0"
+    },
+    {
+      "path": "cad/v3/G04/G04_Mechanical_medium.msh",
+      "bytes": 484351,
+      "sha256": "ef5af25567ef8624151739d78a225eda29d412e178c9d16fa83bc9e42447ebc4"
+    },
+    {
+      "path": "cad/v3/G04/parameters.json",
+      "bytes": 338,
+      "sha256": "ff988602a82a5e9fb189f0ef2e0b25bddda0c523d3d71cddadbf713a7e4bb641"
+    },
+    {
+      "path": "cad/v3/G04/validation.json",
+      "bytes": 5330,
+      "sha256": "e93d7393c1fe875563b58f785c90c598d8e19e742e583ed3740cda64dd5b6686"
+    },
+    {
+      "path": "cad/v3/G05/G05_Mechanical.brep",
+      "bytes": 111225,
+      "sha256": "03b800c1bb292bc76c8a9d6832dc9d13111680a53b4a0a672bbd608c013d5d61"
+    },
+    {
+      "path": "cad/v3/G05/G05_Mechanical.step",
+      "bytes": 360881,
+      "sha256": "7c764c4077a78502013cba5c6b87cf8db78a0649e10e15cc2361230f7273d853"
+    },
+    {
+      "path": "cad/v3/G05/G05_Mechanical.xao",
+      "bytes": 141919,
+      "sha256": "c046af5969efb62fa3bd56bf1aec3271de81216296ae53b1f790d1dc5b429ab7"
+    },
+    {
+      "path": "cad/v4/G01/boundary_conditions.json",
+      "bytes": 673,
+      "sha256": "5ac0d226ba08286a6a53f5217b3e47220c02769dd1f1bba80435984072cc8bd1"
+    },
+    {
+      "path": "cad/v4/G01/crack_paths.json",
+      "bytes": 1144,
+      "sha256": "f76e4aa67f866e75b9dcc2d6c122b2dcf3b3f6f1117c47024b1159d23d5cc716"
+    },
+    {
+      "path": "cad/v4/G01/G01_Fluent.brep",
+      "bytes": 12273,
+      "sha256": "1d6875edf8e2d8accd2d391186845790d12b6faeab899a122b495c623e53533f"
+    },
+    {
+      "path": "cad/v4/G01/G01_Fluent.step",
+      "bytes": 38100,
+      "sha256": "b3390cd1fcd47923f12b86e3d1a23dcc0b135a3d55a60e1da00b815a97ad0c79"
+    },
+    {
+      "path": "cad/v4/G01/G01_Fluent.xao",
+      "bytes": 17004,
+      "sha256": "2a5e5a551e754326588a41d6fc6cebef4a2e58ce40bbecf9ee139957180c717f"
+    },
+    {
+      "path": "cad/v4/G01/G01_Fluent_coarse.msh",
+      "bytes": 109276,
+      "sha256": "1be69107c166cbb6d381de2f51244f29d558eb8ebbdfca65db16906f34623245"
+    },
+    {
+      "path": "cad/v4/G01/G01_Fluent_fine.msh",
+      "bytes": 328191,
+      "sha256": "3ba9743250796ec0d6d9bcb5f38fff03e9729bcf5677bfa6a6e11a23e63d7935"
+    },
+    {
+      "path": "cad/v4/G01/G01_Fluent_medium.msh",
+      "bytes": 130905,
+      "sha256": "fab412cab62df414f2fdae47804805b2f0a282df1479c69d6a7ce42426b7a3c7"
+    },
+    {
+      "path": "cad/v4/G01/G01_Fluent_surface.stl",
+      "bytes": 3043162,
+      "sha256": "da0efee7447f80d08515f647825d488f6f5b21d686ee6bb8daee749ee0a8f848"
+    },
+    {
+      "path": "cad/v4/G01/G01_Mechanical.brep",
+      "bytes": 69766,
+      "sha256": "b9ae93d887b8d9c7f4bf57d574db22e317d2cdfd0215fd7c29d75626f15f4537"
+    },
+    {
+      "path": "cad/v4/G01/G01_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "3d650765ab00c5e61272bbfdf6cd220f34c2cc40674ec7976b28a70c4a4f2596"
+    },
+    {
+      "path": "cad/v4/G01/G01_Mechanical.step",
+      "bytes": 303274,
+      "sha256": "cf924246e81d1aabb913cddbc5ff1a3fc7ce0a5dcb3a0161f847e6a40620a542"
+    },
+    {
+      "path": "cad/v4/G01/G01_Mechanical.xao",
+      "bytes": 101061,
+      "sha256": "e8df128bf66a1640170a1958f20b0ffafb57e803838671b46cf4b0e752a8b795"
+    },
+    {
+      "path": "cad/v4/G01/G01_Mechanical_coarse.msh",
+      "bytes": 253579,
+      "sha256": "d3e4d6da784e2217f3c81f9523761409359b863eae7302895905aefa4efbb5ef"
+    },
+    {
+      "path": "cad/v4/G01/G01_Mechanical_fine.msh",
+      "bytes": 721237,
+      "sha256": "783b7d48b8b1a7a8553dff594d95be4054eaa9e656129ea4ce98e06071c9716d"
+    },
+    {
+      "path": "cad/v4/G01/G01_Mechanical_medium.msh",
+      "bytes": 414042,
+      "sha256": "35a9bf7c5e43a414d2beb6982da8084f72afb92ec88d40b3d0dba4d48691b723"
+    },
+    {
+      "path": "cad/v4/G01/parameters.json",
+      "bytes": 337,
+      "sha256": "ae6dcc8202d809b0ea35398fbd72aedde069d044041be414adc7448402103566"
+    },
+    {
+      "path": "cad/v4/G01/validation.json",
+      "bytes": 5356,
+      "sha256": "61c77020561a2cd2d0cd74ed3b6831324c248ea980f9cd2c7b73366b6a185cac"
+    },
+    {
+      "path": "cad/v4/G02/boundary_conditions.json",
+      "bytes": 735,
+      "sha256": "ba0f96b31a891ce1220029e74d08e1334e5e801c74e61cb56471304a2b8166e6"
+    },
+    {
+      "path": "cad/v4/G02/crack_paths.json",
+      "bytes": 1228,
+      "sha256": "ca9daa429963a739615243483166fa00e12b22e5dce4bc7def1709de0f8398e1"
+    },
+    {
+      "path": "cad/v4/G02/G02_Fluent.brep",
+      "bytes": 18128,
+      "sha256": "6bd3097b805b2725b6e2f3bdcb975af842a4b06674f695d2671736f609a9e03d"
+    },
+    {
+      "path": "cad/v4/G02/G02_Fluent.step",
+      "bytes": 62216,
+      "sha256": "1896c4879752dfd5e720f222a67e919fa4ee2c54649a94c21ced5a3756e1c8ba"
+    },
+    {
+      "path": "cad/v4/G02/G02_Fluent.xao",
+      "bytes": 25153,
+      "sha256": "66a200a03c271629a1fdafd15b894f3d5dc1085bd1a9c00ab8e66ffc5976f7c7"
+    },
+    {
+      "path": "cad/v4/G02/G02_Fluent_coarse.msh",
+      "bytes": 111995,
+      "sha256": "37d74cf80fe436fe498f6021faaec227396ae2ac2b92161f7b4c3d8172cae91e"
+    },
+    {
+      "path": "cad/v4/G02/G02_Fluent_fine.msh",
+      "bytes": 326964,
+      "sha256": "47941a2b500c8a5fba5bbd277c79e3ec6b5587a0b6e53983712da4349d977d52"
+    },
+    {
+      "path": "cad/v4/G02/G02_Fluent_medium.msh",
+      "bytes": 139593,
+      "sha256": "dc8d9ec212277fe25da29b7d475672c57f312698ce464a9826d88bbe7b9e9758"
+    },
+    {
+      "path": "cad/v4/G02/G02_Fluent_surface.stl",
+      "bytes": 3055536,
+      "sha256": "24bfa6f703dcd506ffd569c3c1a000e044f5e2dad8f242b27b99f7ad4ab621e9"
+    },
+    {
+      "path": "cad/v4/G02/G02_Mechanical.brep",
+      "bytes": 77874,
+      "sha256": "4f132b0e01e19f412c8117de8ed5bdaf66452182af5044f70fd96ae766c25360"
+    },
+    {
+      "path": "cad/v4/G02/G02_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "12ff0c1bf9995ba4e4087de75e1e6bdbf509d3c18b9464678a3601d6a5b20262"
+    },
+    {
+      "path": "cad/v4/G02/G02_Mechanical.step",
+      "bytes": 308303,
+      "sha256": "b52283bfcb152c40c18d14c6258845b3620076ddddeb0bbdcb50d1c30c11c04f"
+    },
+    {
+      "path": "cad/v4/G02/G02_Mechanical.xao",
+      "bytes": 108347,
+      "sha256": "06777d65990295ab64021f69f1619e469a0344275f4ca5296b1d6ca560a2d641"
+    },
+    {
+      "path": "cad/v4/G02/G02_Mechanical_coarse.msh",
+      "bytes": 265834,
+      "sha256": "a46c313714947f7d8fe8d9be6ddf432daf46edbe885ac297a0a88af575ef7ab0"
+    },
+    {
+      "path": "cad/v4/G02/G02_Mechanical_fine.msh",
+      "bytes": 728108,
+      "sha256": "c5965f1dbe59490dc9ccf02746a522bddb3d58f18c082ff4fc99daf5974ec433"
+    },
+    {
+      "path": "cad/v4/G02/G02_Mechanical_medium.msh",
+      "bytes": 431755,
+      "sha256": "99c079dd200dc3bf31a8e3ff586cbcc10fc43098913be3f217084010ca02c98e"
+    },
+    {
+      "path": "cad/v4/G02/parameters.json",
+      "bytes": 335,
+      "sha256": "0d7e259e7f18391c921711f56dec5061b718c77dd087b03c7d63ac6975cd18f2"
+    },
+    {
+      "path": "cad/v4/G02/validation.json",
+      "bytes": 5351,
+      "sha256": "5c2c344ac7ae6dff7073f9d3f01abc4111fc1cfb25093ed32944289dff4a0d7e"
+    },
+    {
+      "path": "cad/v4/G03/boundary_conditions.json",
+      "bytes": 734,
+      "sha256": "7adf5c2a925088d2d179acda2fc5760b4d87b6a04c785972c634c1fe3bf45b9b"
+    },
+    {
+      "path": "cad/v4/G03/crack_paths.json",
+      "bytes": 1391,
+      "sha256": "832ef1064c9b5a68467393a0a131183f40c9bc80a5d63b165edd878c5ad3591e"
+    },
+    {
+      "path": "cad/v4/G03/G03_Fluent.brep",
+      "bytes": 23256,
+      "sha256": "2a0f21880feeec3dc51dbf6beb858fa0eef0d70c2a401967bd54b57b318e2304"
+    },
+    {
+      "path": "cad/v4/G03/G03_Fluent.step",
+      "bytes": 75653,
+      "sha256": "03b01b749db0e42b9ccc87d79b53198cef30f72b06e901b12c89b2a6b929a0f4"
+    },
+    {
+      "path": "cad/v4/G03/G03_Fluent.xao",
+      "bytes": 29225,
+      "sha256": "90091cee167bc99526d12612be24be5ac0f3260a81f17b66f8e23317acf6d993"
+    },
+    {
+      "path": "cad/v4/G03/G03_Fluent_coarse.msh",
+      "bytes": 76654,
+      "sha256": "80a77a096dab31af02227fa49bb87437e31c8d4b67f1766a841089d3c528d338"
+    },
+    {
+      "path": "cad/v4/G03/G03_Fluent_fine.msh",
+      "bytes": 302832,
+      "sha256": "a648396acd13bace2a96de5e3ad5b38172fe2cd071bd08bbf90a55e8d8488993"
+    },
+    {
+      "path": "cad/v4/G03/G03_Fluent_medium.msh",
+      "bytes": 146645,
+      "sha256": "be61584964bbc03574f804554f817321fa0a035d0f3e3390ee5a6e8d2027b524"
+    },
+    {
+      "path": "cad/v4/G03/G03_Fluent_surface.stl",
+      "bytes": 3173016,
+      "sha256": "d425c7961726893445acf199263bef08bf2e78cd85f0121e906848237c6a87d8"
+    },
+    {
+      "path": "cad/v4/G03/G03_Mechanical.brep",
+      "bytes": 96161,
+      "sha256": "814fa504e8c03c84459c27fd814d058cc083cbb573badb6de4918ff087501c62"
+    },
+    {
+      "path": "cad/v4/G03/G03_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "0b99c3eb310937d91a02a8c3f50256609265d3dfe37a4bcd88b7116b726a77e5"
+    },
+    {
+      "path": "cad/v4/G03/G03_Mechanical.step",
+      "bytes": 173774,
+      "sha256": "0e35177742c9dc646ef6ca68ab1509ac93b9c37afa2fd91059955ce8e91b8c4f"
+    },
+    {
+      "path": "cad/v4/G03/G03_Mechanical.xao",
+      "bytes": 106226,
+      "sha256": "0aff93214573ffc22c91357016286a0c6a2c83b5ad50f034cf94945d03d0b177"
+    },
+    {
+      "path": "cad/v4/G03/G03_Mechanical_coarse.msh",
+      "bytes": 172937,
+      "sha256": "008bf7c8da66465ee2a2974eed86d078dc7edadf7c71c531a73766028da35303"
+    },
+    {
+      "path": "cad/v4/G03/G03_Mechanical_fine.msh",
+      "bytes": 573101,
+      "sha256": "42316d8f132c8e3ed89f9f79e304d9e7a792c6a8828830ffa8cd63572b20519a"
+    },
+    {
+      "path": "cad/v4/G03/G03_Mechanical_medium.msh",
+      "bytes": 327536,
+      "sha256": "7b83d92c538a021f682841bda4154b96aa15ad08a21a4b56a29ef3fd8d67faf2"
+    },
+    {
+      "path": "cad/v4/G03/parameters.json",
+      "bytes": 336,
+      "sha256": "8a0fb3dbb9461e3ef34ec97afb70ad414fedc3ce277ad731d4668e95deea8fb2"
+    },
+    {
+      "path": "cad/v4/G03/validation.json",
+      "bytes": 4901,
+      "sha256": "c5deffb4d9c92feb1014927c98a22e55da64c320d7e600a52c085c1c1c0d22d3"
+    },
+    {
+      "path": "cad/v4/G04/boundary_conditions.json",
+      "bytes": 738,
+      "sha256": "2b31e09145b24aec20ab8f17020ea1bd2b4ebb8db7b3c0ef4e07a3044a78fa89"
+    },
+    {
+      "path": "cad/v4/G04/crack_paths.json",
+      "bytes": 1426,
+      "sha256": "eaa3fdf469c90b0a54efdb234be5b81a14a4cca390e55f31fa8d7a213faf3bd6"
+    },
+    {
+      "path": "cad/v4/G04/G04_Fluent.brep",
+      "bytes": 22937,
+      "sha256": "199f0d8c5351ab2d3b9300129f63effa6ab2870ebdfc2c98488adcda47a6233e"
+    },
+    {
+      "path": "cad/v4/G04/G04_Fluent.step",
+      "bytes": 81724,
+      "sha256": "5ed24083afafc835d1fa2243c8e767c1da8a19d7d1b687874a94bc2d89152bed"
+    },
+    {
+      "path": "cad/v4/G04/G04_Fluent.xao",
+      "bytes": 31969,
+      "sha256": "64bc5ce474c69b5eff094589ebc7c93fa8ef9223835c43709fcaaa2c66f4bcaa"
+    },
+    {
+      "path": "cad/v4/G04/G04_Fluent_coarse.msh",
+      "bytes": 86932,
+      "sha256": "c2242c892a8ce54d531c513049e19b915e4343967dabc79797304b2c9d12092f"
+    },
+    {
+      "path": "cad/v4/G04/G04_Fluent_fine.msh",
+      "bytes": 314228,
+      "sha256": "ebeb59752e751018edce8ccaffecfa535caf19a20c194f8b7185597535515ff3"
+    },
+    {
+      "path": "cad/v4/G04/G04_Fluent_medium.msh",
+      "bytes": 146397,
+      "sha256": "d1d4899c482e14fe582f43580533c556739c15eb799dac3ff32039e472eeb7be"
+    },
+    {
+      "path": "cad/v4/G04/G04_Fluent_surface.stl",
+      "bytes": 3060238,
+      "sha256": "e008ae821e40cd63eb7a8c7b5b46476827c3c61c734c2826e5365897ca0366c2"
+    },
+    {
+      "path": "cad/v4/G04/G04_Mechanical.brep",
+      "bytes": 121563,
+      "sha256": "f24fab46e3d42372405842056af6305c5fcab78c820aef0dee6003f6f2f090c9"
+    },
+    {
+      "path": "cad/v4/G04/G04_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "4bcf03ed7fd5c846c9aabd33109f22efdfd233470402068771f2f693712d4bf0"
+    },
+    {
+      "path": "cad/v4/G04/G04_Mechanical.step",
+      "bytes": 410934,
+      "sha256": "590084a2a6e825943eedfd6043c5528251ebc1eaead57dc99d0efa6325675df0"
+    },
+    {
+      "path": "cad/v4/G04/G04_Mechanical.xao",
+      "bytes": 157937,
+      "sha256": "45be6d83afb1cb0b2d5c3e160850414834a8d5b44c26dabd80b08e4420b71c68"
+    },
+    {
+      "path": "cad/v4/G04/G04_Mechanical_coarse.msh",
+      "bytes": 317776,
+      "sha256": "57930c0b4d2a8dfbafef64e72fd5d1d18b9197375871f0521adddd5e9d8e381a"
+    },
+    {
+      "path": "cad/v4/G04/G04_Mechanical_fine.msh",
+      "bytes": 816003,
+      "sha256": "a002a461766aa3208d5785bab8d300f4c874ff1c0437bacaf74727e0a5b52db0"
+    },
+    {
+      "path": "cad/v4/G04/G04_Mechanical_medium.msh",
+      "bytes": 484351,
+      "sha256": "ef5af25567ef8624151739d78a225eda29d412e178c9d16fa83bc9e42447ebc4"
+    },
+    {
+      "path": "cad/v4/G04/parameters.json",
+      "bytes": 338,
+      "sha256": "ff988602a82a5e9fb189f0ef2e0b25bddda0c523d3d71cddadbf713a7e4bb641"
+    },
+    {
+      "path": "cad/v4/G04/validation.json",
+      "bytes": 5413,
+      "sha256": "3970bec99a0e3414c6ca0c40d19c928c3ebcd93c70bce821e31258f54e0fa00f"
+    },
+    {
+      "path": "cad/v4/G05/boundary_conditions.json",
+      "bytes": 673,
+      "sha256": "5ac0d226ba08286a6a53f5217b3e47220c02769dd1f1bba80435984072cc8bd1"
+    },
+    {
+      "path": "cad/v4/G05/crack_paths.json",
+      "bytes": 1147,
+      "sha256": "841f76122d27f44b9bedcd7458d701086965485386a55f9746df4e4764c5b4a2"
+    },
+    {
+      "path": "cad/v4/G05/G05_Fluent.brep",
+      "bytes": 51825,
+      "sha256": "4e0d366d84bf27c0fbfe1aa93c2643153f1f33c425e1eb9d1b49ba05bd3bdcf6"
+    },
+    {
+      "path": "cad/v4/G05/G05_Fluent.step",
+      "bytes": 139087,
+      "sha256": "4f81d0449a1cfa03d3bf594eae38c4876eca586c0d2873618a3b43e60769fb66"
+    },
+    {
+      "path": "cad/v4/G05/G05_Fluent.xao",
+      "bytes": 59321,
+      "sha256": "ce48b7f87ddff0c8053e6f2404ef6f62a86d83959c16ce1ca7c45e18cafde7fc"
+    },
+    {
+      "path": "cad/v4/G05/G05_Fluent_coarse.msh",
+      "bytes": 438028,
+      "sha256": "483e16ae5bd2a527964a85ba16c8722fa37d930b783dd9403dca74ff6d15431b"
+    },
+    {
+      "path": "cad/v4/G05/G05_Fluent_fine.msh",
+      "bytes": 783973,
+      "sha256": "660e6727fec16a6206150b76e0c603c3c3f474d2a28c249ae2ee55d5c2e81b8d"
+    },
+    {
+      "path": "cad/v4/G05/G05_Fluent_medium.msh",
+      "bytes": 472402,
+      "sha256": "37bf036e3f9d10a4c44dc72dbe7e045d65c6f47ae35d0ba601a9b6b6b85fd15c"
+    },
+    {
+      "path": "cad/v4/G05/G05_Fluent_surface.stl",
+      "bytes": 4054451,
+      "sha256": "e7325fc081167479eee9008ec1c5bfd29393ffcb721bc0bc8333b480f70815e7"
+    },
+    {
+      "path": "cad/v4/G05/G05_Mechanical.brep",
+      "bytes": 268770,
+      "sha256": "b18ebb70fe297d4bffaf20119beff847075956af43bb7bcb97ed879b3317fabd"
+    },
+    {
+      "path": "cad/v4/G05/G05_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "477cf073a4be17a51fbea46cbd2b42aa705b93285645875f2334484ce0827a9d"
+    },
+    {
+      "path": "cad/v4/G05/G05_Mechanical.step",
+      "bytes": 697882,
+      "sha256": "7488bc522c374c4fac6998499addf2ea506dde7064ee4c4b0888b3c22429964b"
+    },
+    {
+      "path": "cad/v4/G05/G05_Mechanical.xao",
+      "bytes": 305779,
+      "sha256": "ebe1d497502fe703190143f6fd2aad6183f5ac1750bcdca0b38912bd3b835d0f"
+    },
+    {
+      "path": "cad/v4/G05/G05_Mechanical_coarse.msh",
+      "bytes": 466140,
+      "sha256": "6fcab0f5a77ee84799b6363cc9e3a59dc8f5578a721b1cbe2f9f56a8551d09a4"
+    },
+    {
+      "path": "cad/v4/G05/G05_Mechanical_fine.msh",
+      "bytes": 1150099,
+      "sha256": "b0f1a29db8e286cf38f9d00cd30e2b156652074bdeee1a77f002d215e662b659"
+    },
+    {
+      "path": "cad/v4/G05/G05_Mechanical_medium.msh",
+      "bytes": 741477,
+      "sha256": "83c810562cb5ea272f6596c0d588919475d88f654b6097653eb37cd37c90a785"
+    },
+    {
+      "path": "cad/v4/G05/parameters.json",
+      "bytes": 338,
+      "sha256": "af19b9616d336244b90fb42ab40705106072c5357ba47f093f15f8debfc32b91"
+    },
+    {
+      "path": "cad/v4/G05/validation.json",
+      "bytes": 5462,
+      "sha256": "9ae3fc63130c7f6d6731a7a0a1d13dfd4d36cdefb68e7402a8ae64861679fdc6"
+    },
+    {
+      "path": "cad/v4/G06/boundary_conditions.json",
+      "bytes": 736,
+      "sha256": "dbb6ccacf0d96a107e4efed8e802dbe3c673bf07247cd1eb7c3c66fb5b06477d"
+    },
+    {
+      "path": "cad/v4/G06/crack_paths.json",
+      "bytes": 1232,
+      "sha256": "cbd1479afd46ce875832ddf2417fc91c670598a9d3dc1229e2900344a3318d4d"
+    },
+    {
+      "path": "cad/v4/G06/G06_Fluent.brep",
+      "bytes": 63013,
+      "sha256": "16f3fbddbc99f163ceea386009bd1a8698603f06e125734e3c93ba79edb5644c"
+    },
+    {
+      "path": "cad/v4/G06/G06_Fluent.step",
+      "bytes": 172926,
+      "sha256": "7fe23145daa76d114729baeb482ce5825fbb481b72a687568d0b89fc8c66b0f9"
+    },
+    {
+      "path": "cad/v4/G06/G06_Fluent.xao",
+      "bytes": 72823,
+      "sha256": "7770310b4da1c5748e72f2156840a4749b6b7f48c2d5479e2b2181686e417ef1"
+    },
+    {
+      "path": "cad/v4/G06/G06_Fluent_coarse.msh",
+      "bytes": 340336,
+      "sha256": "e8736267776eb90d7b7dfb7da3174d6f33bf9174842ba7bdccf33cb8b0b51330"
+    },
+    {
+      "path": "cad/v4/G06/G06_Fluent_fine.msh",
+      "bytes": 863280,
+      "sha256": "d204503bb3bfc86c51555bd86738d327d6a0e8d6a3ddc66eacef0962ce949c92"
+    },
+    {
+      "path": "cad/v4/G06/G06_Fluent_medium.msh",
+      "bytes": 478176,
+      "sha256": "f48175d8f77b45aa9e8cfb13a1eaf445f867b0cd5589fcea519552147e6c376a"
+    },
+    {
+      "path": "cad/v4/G06/G06_Fluent_surface.stl",
+      "bytes": 4206344,
+      "sha256": "b929b92b12af7e56a8d28341ef9c7b73c83c56d37dc952c9d7a5f0620090e5cc"
+    },
+    {
+      "path": "cad/v4/G06/G06_Mechanical.brep",
+      "bytes": 291981,
+      "sha256": "712c40a66ea8833a94d1900b8791ecb50f44820dddfaa2798a286d0ac973038f"
+    },
+    {
+      "path": "cad/v4/G06/G06_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "5ece6454f97925376be0f7e0bfb262acec2062ba2d16d2b005b9df8619e7023a"
+    },
+    {
+      "path": "cad/v4/G06/G06_Mechanical.step",
+      "bytes": 731994,
+      "sha256": "d4eaa7a122f6ce2d62833c53936e3e648f0dfb0c7528550b9d44ec3907a236d1"
+    },
+    {
+      "path": "cad/v4/G06/G06_Mechanical.xao",
+      "bytes": 328974,
+      "sha256": "149fc7771c647374ad8da581937d276dcc0b9f433ef377a1ac57083f67f848bd"
+    },
+    {
+      "path": "cad/v4/G06/G06_Mechanical_coarse.msh",
+      "bytes": 479535,
+      "sha256": "2c944310f8833dcd724b5fd39df87f73d7778744612923180e62824384c5ee40"
+    },
+    {
+      "path": "cad/v4/G06/G06_Mechanical_fine.msh",
+      "bytes": 1168334,
+      "sha256": "d70c262236349c71aba081bd7e42546e860df247646616ed8d18bfdbc3e75fe9"
+    },
+    {
+      "path": "cad/v4/G06/G06_Mechanical_medium.msh",
+      "bytes": 765457,
+      "sha256": "5e6784e286c6cbb8a82e3482ba709537026db320b0b9bc0ee22d3bfcf3f2718c"
+    },
+    {
+      "path": "cad/v4/G06/parameters.json",
+      "bytes": 337,
+      "sha256": "306f85410d40b456ae254059fbcae969bad0f5d2f187d4d132d20932702faa3e"
+    },
+    {
+      "path": "cad/v4/G06/validation.json",
+      "bytes": 5459,
+      "sha256": "3fd3a6eef0e7950c8b56107918d0fdfe8bc259da7564546784ed3d643a3dfe5a"
+    },
+    {
+      "path": "cad/v6/G01/boundary_conditions.json",
+      "bytes": 673,
+      "sha256": "5ac0d226ba08286a6a53f5217b3e47220c02769dd1f1bba80435984072cc8bd1"
+    },
+    {
+      "path": "cad/v6/G01/crack_paths.json",
+      "bytes": 1144,
+      "sha256": "f76e4aa67f866e75b9dcc2d6c122b2dcf3b3f6f1117c47024b1159d23d5cc716"
+    },
+    {
+      "path": "cad/v6/G01/G01_Fluent.brep",
+      "bytes": 12273,
+      "sha256": "1d6875edf8e2d8accd2d391186845790d12b6faeab899a122b495c623e53533f"
+    },
+    {
+      "path": "cad/v6/G01/G01_Fluent.step",
+      "bytes": 38100,
+      "sha256": "b55a833a7136df93744944ed56c8d6dbb54515678016e2c356e82d7a7d9fae1e"
+    },
+    {
+      "path": "cad/v6/G01/G01_Fluent.xao",
+      "bytes": 17004,
+      "sha256": "2a5e5a551e754326588a41d6fc6cebef4a2e58ce40bbecf9ee139957180c717f"
+    },
+    {
+      "path": "cad/v6/G01/G01_Fluent_coarse.msh",
+      "bytes": 109276,
+      "sha256": "1be69107c166cbb6d381de2f51244f29d558eb8ebbdfca65db16906f34623245"
+    },
+    {
+      "path": "cad/v6/G01/G01_Fluent_fine.msh",
+      "bytes": 328191,
+      "sha256": "3ba9743250796ec0d6d9bcb5f38fff03e9729bcf5677bfa6a6e11a23e63d7935"
+    },
+    {
+      "path": "cad/v6/G01/G01_Fluent_medium.msh",
+      "bytes": 130905,
+      "sha256": "fab412cab62df414f2fdae47804805b2f0a282df1479c69d6a7ce42426b7a3c7"
+    },
+    {
+      "path": "cad/v6/G01/G01_Fluent_surface.stl",
+      "bytes": 3043162,
+      "sha256": "da0efee7447f80d08515f647825d488f6f5b21d686ee6bb8daee749ee0a8f848"
+    },
+    {
+      "path": "cad/v6/G01/G01_Mechanical.brep",
+      "bytes": 69766,
+      "sha256": "b9ae93d887b8d9c7f4bf57d574db22e317d2cdfd0215fd7c29d75626f15f4537"
+    },
+    {
+      "path": "cad/v6/G01/G01_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "3d650765ab00c5e61272bbfdf6cd220f34c2cc40674ec7976b28a70c4a4f2596"
+    },
+    {
+      "path": "cad/v6/G01/G01_Mechanical.step",
+      "bytes": 303274,
+      "sha256": "ff34d2312921e9e43f2cfe6b1382012260d6199a91bbb94c59451fecb064cbdf"
+    },
+    {
+      "path": "cad/v6/G01/G01_Mechanical.xao",
+      "bytes": 101061,
+      "sha256": "e8df128bf66a1640170a1958f20b0ffafb57e803838671b46cf4b0e752a8b795"
+    },
+    {
+      "path": "cad/v6/G01/G01_Mechanical_coarse.msh",
+      "bytes": 253579,
+      "sha256": "d3e4d6da784e2217f3c81f9523761409359b863eae7302895905aefa4efbb5ef"
+    },
+    {
+      "path": "cad/v6/G01/G01_Mechanical_fine.msh",
+      "bytes": 721237,
+      "sha256": "783b7d48b8b1a7a8553dff594d95be4054eaa9e656129ea4ce98e06071c9716d"
+    },
+    {
+      "path": "cad/v6/G01/G01_Mechanical_medium.msh",
+      "bytes": 414042,
+      "sha256": "35a9bf7c5e43a414d2beb6982da8084f72afb92ec88d40b3d0dba4d48691b723"
+    },
+    {
+      "path": "cad/v6/G01/parameters.json",
+      "bytes": 337,
+      "sha256": "ae6dcc8202d809b0ea35398fbd72aedde069d044041be414adc7448402103566"
+    },
+    {
+      "path": "cad/v6/G01/validation.json",
+      "bytes": 5324,
+      "sha256": "40e6b318b496489dc29d2bdb3208e5a001ce80843a179e0f0cfac4deb5cacc60"
+    },
+    {
+      "path": "cad/v6/G02/boundary_conditions.json",
+      "bytes": 735,
+      "sha256": "ba0f96b31a891ce1220029e74d08e1334e5e801c74e61cb56471304a2b8166e6"
+    },
+    {
+      "path": "cad/v6/G02/crack_paths.json",
+      "bytes": 1228,
+      "sha256": "ca9daa429963a739615243483166fa00e12b22e5dce4bc7def1709de0f8398e1"
+    },
+    {
+      "path": "cad/v6/G02/G02_Fluent.brep",
+      "bytes": 18128,
+      "sha256": "6bd3097b805b2725b6e2f3bdcb975af842a4b06674f695d2671736f609a9e03d"
+    },
+    {
+      "path": "cad/v6/G02/G02_Fluent.step",
+      "bytes": 62216,
+      "sha256": "1ce08a60a0690ddf233ee78817758caa1a9f576c0b0a5926a05ab7ee440c084c"
+    },
+    {
+      "path": "cad/v6/G02/G02_Fluent.xao",
+      "bytes": 25153,
+      "sha256": "66a200a03c271629a1fdafd15b894f3d5dc1085bd1a9c00ab8e66ffc5976f7c7"
+    },
+    {
+      "path": "cad/v6/G02/G02_Fluent_coarse.msh",
+      "bytes": 111995,
+      "sha256": "37d74cf80fe436fe498f6021faaec227396ae2ac2b92161f7b4c3d8172cae91e"
+    },
+    {
+      "path": "cad/v6/G02/G02_Fluent_fine.msh",
+      "bytes": 326964,
+      "sha256": "47941a2b500c8a5fba5bbd277c79e3ec6b5587a0b6e53983712da4349d977d52"
+    },
+    {
+      "path": "cad/v6/G02/G02_Fluent_medium.msh",
+      "bytes": 139593,
+      "sha256": "dc8d9ec212277fe25da29b7d475672c57f312698ce464a9826d88bbe7b9e9758"
+    },
+    {
+      "path": "cad/v6/G02/G02_Fluent_surface.stl",
+      "bytes": 3055536,
+      "sha256": "24bfa6f703dcd506ffd569c3c1a000e044f5e2dad8f242b27b99f7ad4ab621e9"
+    },
+    {
+      "path": "cad/v6/G02/G02_Mechanical.brep",
+      "bytes": 77874,
+      "sha256": "4f132b0e01e19f412c8117de8ed5bdaf66452182af5044f70fd96ae766c25360"
+    },
+    {
+      "path": "cad/v6/G02/G02_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "12ff0c1bf9995ba4e4087de75e1e6bdbf509d3c18b9464678a3601d6a5b20262"
+    },
+    {
+      "path": "cad/v6/G02/G02_Mechanical.step",
+      "bytes": 308303,
+      "sha256": "ba7825c99d3bce99c350987679331a88cd105d510ed629fc92e5c6629bd9fb62"
+    },
+    {
+      "path": "cad/v6/G02/G02_Mechanical.xao",
+      "bytes": 108347,
+      "sha256": "06777d65990295ab64021f69f1619e469a0344275f4ca5296b1d6ca560a2d641"
+    },
+    {
+      "path": "cad/v6/G02/G02_Mechanical_coarse.msh",
+      "bytes": 265834,
+      "sha256": "a46c313714947f7d8fe8d9be6ddf432daf46edbe885ac297a0a88af575ef7ab0"
+    },
+    {
+      "path": "cad/v6/G02/G02_Mechanical_fine.msh",
+      "bytes": 728108,
+      "sha256": "c5965f1dbe59490dc9ccf02746a522bddb3d58f18c082ff4fc99daf5974ec433"
+    },
+    {
+      "path": "cad/v6/G02/G02_Mechanical_medium.msh",
+      "bytes": 431755,
+      "sha256": "99c079dd200dc3bf31a8e3ff586cbcc10fc43098913be3f217084010ca02c98e"
+    },
+    {
+      "path": "cad/v6/G02/parameters.json",
+      "bytes": 335,
+      "sha256": "0d7e259e7f18391c921711f56dec5061b718c77dd087b03c7d63ac6975cd18f2"
+    },
+    {
+      "path": "cad/v6/G02/validation.json",
+      "bytes": 5319,
+      "sha256": "5ea5c9f20065b0c5bbfa53c65c1c7a329dd564aa1cbf28a3e75041f39984b8aa"
+    },
+    {
+      "path": "cad/v6/G03/boundary_conditions.json",
+      "bytes": 734,
+      "sha256": "7adf5c2a925088d2d179acda2fc5760b4d87b6a04c785972c634c1fe3bf45b9b"
+    },
+    {
+      "path": "cad/v6/G03/crack_paths.json",
+      "bytes": 1391,
+      "sha256": "832ef1064c9b5a68467393a0a131183f40c9bc80a5d63b165edd878c5ad3591e"
+    },
+    {
+      "path": "cad/v6/G03/G03_Fluent.brep",
+      "bytes": 23256,
+      "sha256": "2a0f21880feeec3dc51dbf6beb858fa0eef0d70c2a401967bd54b57b318e2304"
+    },
+    {
+      "path": "cad/v6/G03/G03_Fluent.step",
+      "bytes": 75653,
+      "sha256": "0215548b315ef24dce70b6f7a3b78e78ecbd786619e23d6bea77d56c5c30a617"
+    },
+    {
+      "path": "cad/v6/G03/G03_Fluent.xao",
+      "bytes": 29225,
+      "sha256": "90091cee167bc99526d12612be24be5ac0f3260a81f17b66f8e23317acf6d993"
+    },
+    {
+      "path": "cad/v6/G03/G03_Fluent_coarse.msh",
+      "bytes": 76654,
+      "sha256": "80a77a096dab31af02227fa49bb87437e31c8d4b67f1766a841089d3c528d338"
+    },
+    {
+      "path": "cad/v6/G03/G03_Fluent_fine.msh",
+      "bytes": 302832,
+      "sha256": "a648396acd13bace2a96de5e3ad5b38172fe2cd071bd08bbf90a55e8d8488993"
+    },
+    {
+      "path": "cad/v6/G03/G03_Fluent_medium.msh",
+      "bytes": 146645,
+      "sha256": "be61584964bbc03574f804554f817321fa0a035d0f3e3390ee5a6e8d2027b524"
+    },
+    {
+      "path": "cad/v6/G03/G03_Fluent_surface.stl",
+      "bytes": 3173016,
+      "sha256": "d425c7961726893445acf199263bef08bf2e78cd85f0121e906848237c6a87d8"
+    },
+    {
+      "path": "cad/v6/G03/G03_Mechanical.brep",
+      "bytes": 96161,
+      "sha256": "814fa504e8c03c84459c27fd814d058cc083cbb573badb6de4918ff087501c62"
+    },
+    {
+      "path": "cad/v6/G03/G03_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "0b99c3eb310937d91a02a8c3f50256609265d3dfe37a4bcd88b7116b726a77e5"
+    },
+    {
+      "path": "cad/v6/G03/G03_Mechanical.step",
+      "bytes": 173774,
+      "sha256": "cdf002d62618c32724f8001a7b448dc0b2272f02eab6e6a6189e9c0d68660741"
+    },
+    {
+      "path": "cad/v6/G03/G03_Mechanical.xao",
+      "bytes": 106226,
+      "sha256": "0aff93214573ffc22c91357016286a0c6a2c83b5ad50f034cf94945d03d0b177"
+    },
+    {
+      "path": "cad/v6/G03/G03_Mechanical_coarse.msh",
+      "bytes": 172937,
+      "sha256": "008bf7c8da66465ee2a2974eed86d078dc7edadf7c71c531a73766028da35303"
+    },
+    {
+      "path": "cad/v6/G03/G03_Mechanical_fine.msh",
+      "bytes": 573101,
+      "sha256": "42316d8f132c8e3ed89f9f79e304d9e7a792c6a8828830ffa8cd63572b20519a"
+    },
+    {
+      "path": "cad/v6/G03/G03_Mechanical_medium.msh",
+      "bytes": 327536,
+      "sha256": "7b83d92c538a021f682841bda4154b96aa15ad08a21a4b56a29ef3fd8d67faf2"
+    },
+    {
+      "path": "cad/v6/G03/parameters.json",
+      "bytes": 336,
+      "sha256": "8a0fb3dbb9461e3ef34ec97afb70ad414fedc3ce277ad731d4668e95deea8fb2"
+    },
+    {
+      "path": "cad/v6/G03/validation.json",
+      "bytes": 4869,
+      "sha256": "3f2e6c13920afd39b60349f03ffa859455c1d06d811a4d4c1ba87ad6d2b962e0"
+    },
+    {
+      "path": "cad/v6/G04/boundary_conditions.json",
+      "bytes": 738,
+      "sha256": "2b31e09145b24aec20ab8f17020ea1bd2b4ebb8db7b3c0ef4e07a3044a78fa89"
+    },
+    {
+      "path": "cad/v6/G04/crack_paths.json",
+      "bytes": 1426,
+      "sha256": "eaa3fdf469c90b0a54efdb234be5b81a14a4cca390e55f31fa8d7a213faf3bd6"
+    },
+    {
+      "path": "cad/v6/G04/G04_Fluent.brep",
+      "bytes": 22937,
+      "sha256": "199f0d8c5351ab2d3b9300129f63effa6ab2870ebdfc2c98488adcda47a6233e"
+    },
+    {
+      "path": "cad/v6/G04/G04_Fluent.step",
+      "bytes": 81724,
+      "sha256": "2137f6275f2befba7cea6702401cfe0a95a003337c80691b4574c6eb0d6810ab"
+    },
+    {
+      "path": "cad/v6/G04/G04_Fluent.xao",
+      "bytes": 31969,
+      "sha256": "64bc5ce474c69b5eff094589ebc7c93fa8ef9223835c43709fcaaa2c66f4bcaa"
+    },
+    {
+      "path": "cad/v6/G04/G04_Fluent_coarse.msh",
+      "bytes": 86932,
+      "sha256": "c2242c892a8ce54d531c513049e19b915e4343967dabc79797304b2c9d12092f"
+    },
+    {
+      "path": "cad/v6/G04/G04_Fluent_fine.msh",
+      "bytes": 314228,
+      "sha256": "ebeb59752e751018edce8ccaffecfa535caf19a20c194f8b7185597535515ff3"
+    },
+    {
+      "path": "cad/v6/G04/G04_Fluent_medium.msh",
+      "bytes": 146397,
+      "sha256": "d1d4899c482e14fe582f43580533c556739c15eb799dac3ff32039e472eeb7be"
+    },
+    {
+      "path": "cad/v6/G04/G04_Fluent_surface.stl",
+      "bytes": 3060238,
+      "sha256": "e008ae821e40cd63eb7a8c7b5b46476827c3c61c734c2826e5365897ca0366c2"
+    },
+    {
+      "path": "cad/v6/G04/G04_Mechanical.brep",
+      "bytes": 121563,
+      "sha256": "f24fab46e3d42372405842056af6305c5fcab78c820aef0dee6003f6f2f090c9"
+    },
+    {
+      "path": "cad/v6/G04/G04_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "4bcf03ed7fd5c846c9aabd33109f22efdfd233470402068771f2f693712d4bf0"
+    },
+    {
+      "path": "cad/v6/G04/G04_Mechanical.step",
+      "bytes": 410934,
+      "sha256": "7f64db88eca907633f2dbc0d597ade9d9cf0202026a14419c7990ffeb4cfc9f3"
+    },
+    {
+      "path": "cad/v6/G04/G04_Mechanical.xao",
+      "bytes": 157937,
+      "sha256": "45be6d83afb1cb0b2d5c3e160850414834a8d5b44c26dabd80b08e4420b71c68"
+    },
+    {
+      "path": "cad/v6/G04/G04_Mechanical_coarse.msh",
+      "bytes": 317776,
+      "sha256": "57930c0b4d2a8dfbafef64e72fd5d1d18b9197375871f0521adddd5e9d8e381a"
+    },
+    {
+      "path": "cad/v6/G04/G04_Mechanical_fine.msh",
+      "bytes": 816003,
+      "sha256": "a002a461766aa3208d5785bab8d300f4c874ff1c0437bacaf74727e0a5b52db0"
+    },
+    {
+      "path": "cad/v6/G04/G04_Mechanical_medium.msh",
+      "bytes": 484351,
+      "sha256": "ef5af25567ef8624151739d78a225eda29d412e178c9d16fa83bc9e42447ebc4"
+    },
+    {
+      "path": "cad/v6/G04/parameters.json",
+      "bytes": 338,
+      "sha256": "ff988602a82a5e9fb189f0ef2e0b25bddda0c523d3d71cddadbf713a7e4bb641"
+    },
+    {
+      "path": "cad/v6/G04/validation.json",
+      "bytes": 5382,
+      "sha256": "dc3a300180dbb18c2a3d0f59ae7f8bded355974a7200456a882a7f6994f52e86"
+    },
+    {
+      "path": "cad/v6/G05/boundary_conditions.json",
+      "bytes": 673,
+      "sha256": "5ac0d226ba08286a6a53f5217b3e47220c02769dd1f1bba80435984072cc8bd1"
+    },
+    {
+      "path": "cad/v6/G05/crack_paths.json",
+      "bytes": 1144,
+      "sha256": "0e630c85842b83c5460591f26a9620a3e1c513d079cf0b5a88a7ad43172c5c00"
+    },
+    {
+      "path": "cad/v6/G05/G05_Fluent.brep",
+      "bytes": 17812,
+      "sha256": "99aab3974098cf1a92ca17840bafcebd23c839dd07c7de6fc9a572813d10f2df"
+    },
+    {
+      "path": "cad/v6/G05/G05_Fluent.step",
+      "bytes": 46935,
+      "sha256": "8595398dcb46dbdcc673b1572ac8881e9c07bc1cf90a1c62268819b5ec38dffc"
+    },
+    {
+      "path": "cad/v6/G05/G05_Fluent.xao",
+      "bytes": 22574,
+      "sha256": "dfe7746497dc59aeb70ba64b356f500e425b37aaa16448e8bd46af890c7bcde1"
+    },
+    {
+      "path": "cad/v6/G05/G05_Fluent_coarse.msh",
+      "bytes": 127250,
+      "sha256": "061bb7d53cb608373ef68cacab5bddfefd0bf4311404672651bbb9f454ef60c2"
+    },
+    {
+      "path": "cad/v6/G05/G05_Fluent_fine.msh",
+      "bytes": 416121,
+      "sha256": "f0adaaba09f511d6da443b9851eef258b1162486216045ca48d7ee434f5cd1f4"
+    },
+    {
+      "path": "cad/v6/G05/G05_Fluent_medium.msh",
+      "bytes": 162733,
+      "sha256": "95932f30b92c260f8acd69312f1b2ef9c157c07ab99c91076671963e9da7c3dd"
+    },
+    {
+      "path": "cad/v6/G05/G05_Fluent_surface.stl",
+      "bytes": 7581760,
+      "sha256": "7234443119e123819935e558941d8c37d42c7c3fbf92ccd8a24bf923842dc3e9"
+    },
+    {
+      "path": "cad/v6/G05/G05_Mechanical.brep",
+      "bytes": 111225,
+      "sha256": "03b800c1bb292bc76c8a9d6832dc9d13111680a53b4a0a672bbd608c013d5d61"
+    },
+    {
+      "path": "cad/v6/G05/G05_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "477cf073a4be17a51fbea46cbd2b42aa705b93285645875f2334484ce0827a9d"
+    },
+    {
+      "path": "cad/v6/G05/G05_Mechanical.step",
+      "bytes": 360881,
+      "sha256": "67ab8349a33f390a7dbd4574f96d5b194a4c68ea0c7fe91e0ff65eb31c37deb1"
+    },
+    {
+      "path": "cad/v6/G05/G05_Mechanical.xao",
+      "bytes": 141919,
+      "sha256": "c046af5969efb62fa3bd56bf1aec3271de81216296ae53b1f790d1dc5b429ab7"
+    },
+    {
+      "path": "cad/v6/G05/G05_Mechanical_coarse.msh",
+      "bytes": 281168,
+      "sha256": "d73ac29e48e5b2902eab64adb0850c769d8a4df348cfdceddaf2277d1c75e36b"
+    },
+    {
+      "path": "cad/v6/G05/G05_Mechanical_fine.msh",
+      "bytes": 704912,
+      "sha256": "9932ad271d3e00da35565d537e858da9d9babf15ffcbc6422128704da15845ea"
+    },
+    {
+      "path": "cad/v6/G05/G05_Mechanical_medium.msh",
+      "bytes": 415157,
+      "sha256": "bfc36f018818286ec2c62f3879f84266e14d34e10ac549c038cab63b3227e5fe"
+    },
+    {
+      "path": "cad/v6/G05/parameters.json",
+      "bytes": 338,
+      "sha256": "af19b9616d336244b90fb42ab40705106072c5357ba47f093f15f8debfc32b91"
+    },
+    {
+      "path": "cad/v6/G05/validation.json",
+      "bytes": 5306,
+      "sha256": "597c4c82fdccdb1b5a2cb2a509761b56c46cbde204b948dfd1c51746ed306dde"
+    },
+    {
+      "path": "cad/v6/G06/boundary_conditions.json",
+      "bytes": 736,
+      "sha256": "d1cc2d07545cca224fd51e3e4b0c89eac6c958cf5e838868c54e6ffd0a422264"
+    },
+    {
+      "path": "cad/v6/G06/crack_paths.json",
+      "bytes": 1228,
+      "sha256": "2fa415325dcfbe94dbc7572fb72f56b34b2199029015d27a3e094a4d3c8525ea"
+    },
+    {
+      "path": "cad/v6/G06/G06_Fluent.brep",
+      "bytes": 29622,
+      "sha256": "5c07a878d2c72a4e2decdbf0a7fb669c4d492dee65505746fc4a4ec4b1a776e1"
+    },
+    {
+      "path": "cad/v6/G06/G06_Fluent.step",
+      "bytes": 80654,
+      "sha256": "177f6d5a2910878337f8f0668181d79f36f2856eaf1678974e8e130f13a3e5dd"
+    },
+    {
+      "path": "cad/v6/G06/G06_Fluent.xao",
+      "bytes": 36679,
+      "sha256": "14671a701f7f569ae0c2a739261734cbd817d016bec6f9e73b6821e07bda01d6"
+    },
+    {
+      "path": "cad/v6/G06/G06_Fluent_coarse.msh",
+      "bytes": 133768,
+      "sha256": "9916e662f0a94b6914eb1e21e7a9b6f8df5926ac5276fe99af20a72e6ff1dbef"
+    },
+    {
+      "path": "cad/v6/G06/G06_Fluent_fine.msh",
+      "bytes": 427740,
+      "sha256": "d682046376b1b0f386a145a961282c7722b827bbcee90c02daba2b61b57d3596"
+    },
+    {
+      "path": "cad/v6/G06/G06_Fluent_medium.msh",
+      "bytes": 183871,
+      "sha256": "8df8be74a18baa22562bedf92621a60af19b3a873a4ac6d63ac105d5d358896f"
+    },
+    {
+      "path": "cad/v6/G06/G06_Fluent_surface.stl",
+      "bytes": 7524236,
+      "sha256": "45c4cad113fe21df144e3cae9e56b8ffb75046bb5f1951dab1c8ec2e141607ba"
+    },
+    {
+      "path": "cad/v6/G06/G06_Mechanical.brep",
+      "bytes": 147535,
+      "sha256": "30dbeeec09fff706f9ae764ca92a42b7cfb3d870aa50909ebb9954de1051bf4d"
+    },
+    {
+      "path": "cad/v6/G06/G06_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "5ece6454f97925376be0f7e0bfb262acec2062ba2d16d2b005b9df8619e7023a"
+    },
+    {
+      "path": "cad/v6/G06/G06_Mechanical.step",
+      "bytes": 412447,
+      "sha256": "273ee317534f8e4b6e65d95715ff82343502913057b4ee7c5b92741c9441d17e"
+    },
+    {
+      "path": "cad/v6/G06/G06_Mechanical.xao",
+      "bytes": 178213,
+      "sha256": "2adbadfb5133bed6417c4415dd89e8e60874c7bbc61033875e29a95e50b48e40"
+    },
+    {
+      "path": "cad/v6/G06/G06_Mechanical_coarse.msh",
+      "bytes": 304303,
+      "sha256": "153f80d7dc697c3e17349263d76fa7722d957b720b93786dee239e4536622cdd"
+    },
+    {
+      "path": "cad/v6/G06/G06_Mechanical_fine.msh",
+      "bytes": 754433,
+      "sha256": "f310688d0e9c52ef57a1151c866ba2ac0de2cfdff32a244d921b52b8a4a4237f"
+    },
+    {
+      "path": "cad/v6/G06/G06_Mechanical_medium.msh",
+      "bytes": 450441,
+      "sha256": "6c45e537ad9ca630216200871f2a72ba2cb180487e71d27811c6f52634f54f29"
+    },
+    {
+      "path": "cad/v6/G06/parameters.json",
+      "bytes": 337,
+      "sha256": "306f85410d40b456ae254059fbcae969bad0f5d2f187d4d132d20932702faa3e"
+    },
+    {
+      "path": "cad/v6/G06/validation.json",
+      "bytes": 5304,
+      "sha256": "10d47814dd23704d2cfd67e2915e88c1299c8c0f0ce4c85a5491611781ad61e9"
+    },
+    {
+      "path": "cad/v6/G07/boundary_conditions.json",
+      "bytes": 735,
+      "sha256": "eae888928c91ec7099696897b9d96e23da14e2243b3791dbe843e3bf55f77f60"
+    },
+    {
+      "path": "cad/v6/G07/crack_paths.json",
+      "bytes": 1392,
+      "sha256": "543f071f15e2e3cb1e524e6cb594c387579fb5aadc0c4f340b3768655ef703ac"
+    },
+    {
+      "path": "cad/v6/G07/G07_Fluent.brep",
+      "bytes": 38503,
+      "sha256": "2bd8b8bf81e4c1a5ba67387dcad360d97ef7943fa5fcf5281202728374caec3a"
+    },
+    {
+      "path": "cad/v6/G07/G07_Fluent.step",
+      "bytes": 101838,
+      "sha256": "b7007de727c929d98b6f3152542fbb38f7f1b03de4c3424ab7afd46def4aab24"
+    },
+    {
+      "path": "cad/v6/G07/G07_Fluent.xao",
+      "bytes": 44798,
+      "sha256": "52f00488e1b22e94ed09f3de87b02e0af0e35c0e8fd10994d7e7439459b54ab2"
+    },
+    {
+      "path": "cad/v6/G07/G07_Fluent_coarse.msh",
+      "bytes": 99521,
+      "sha256": "00cc0cbde2e6ef3011b64a4cf1e59355d93a4195f3c31e58c5554c517de5a37b"
+    },
+    {
+      "path": "cad/v6/G07/G07_Fluent_fine.msh",
+      "bytes": 319367,
+      "sha256": "e5cd6eb46986f62a6c63ee4a881e5c71db43d30cc813a3246db722ddab1019f5"
+    },
+    {
+      "path": "cad/v6/G07/G07_Fluent_medium.msh",
+      "bytes": 163512,
+      "sha256": "3fbf3c6a1234858da0a0953bb6ea29ab76b2eea2c3537d02822ed854e7a26f7c"
+    },
+    {
+      "path": "cad/v6/G07/G07_Fluent_surface.stl",
+      "bytes": 8292983,
+      "sha256": "baade812ecb7241b15ad278f55dc96d7e86bd2bceb274df14ada1cbb96b3ddd7"
+    },
+    {
+      "path": "cad/v6/G07/G07_Mechanical.brep",
+      "bytes": 96199,
+      "sha256": "d0b2f1b089e8d282678e2f70ef443be429c7656bdebc112bc2f10d5bce3e5b7b"
+    },
+    {
+      "path": "cad/v6/G07/G07_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "33cfb15d562a497f27e26bababa5868f84a93bfd6b633dc640a14c983559734c"
+    },
+    {
+      "path": "cad/v6/G07/G07_Mechanical.step",
+      "bytes": 178412,
+      "sha256": "ec0753405be22a1c049aa9a6a9695333c771ff316cb1d1e058a9ed95bcdfc4aa"
+    },
+    {
+      "path": "cad/v6/G07/G07_Mechanical.xao",
+      "bytes": 106896,
+      "sha256": "8a765a0379aeac40a1e4c3303c370c553d8e8bdc7b5440ad747ccbf668e176c7"
+    },
+    {
+      "path": "cad/v6/G07/G07_Mechanical_coarse.msh",
+      "bytes": 215225,
+      "sha256": "bfb4e27e94be83fdf32bdbf433dbf5dc6b53772a5a83abbc2d3ad9debc4033c8"
+    },
+    {
+      "path": "cad/v6/G07/G07_Mechanical_fine.msh",
+      "bytes": 605188,
+      "sha256": "1383700fa486c7442b404591652db574c04943ab33f0fb4ca43f0f945842e14b"
+    },
+    {
+      "path": "cad/v6/G07/G07_Mechanical_medium.msh",
+      "bytes": 351637,
+      "sha256": "9ad8cb3133bb794774316568f20d5928f710143be1ee5b5deae7f4d215e857fe"
+    },
+    {
+      "path": "cad/v6/G07/parameters.json",
+      "bytes": 337,
+      "sha256": "86461bf06db1ea67e691dd99bf5890ab1ca57e5934debed19fb3afb2865e7c1f"
+    },
+    {
+      "path": "cad/v6/G07/validation.json",
+      "bytes": 4870,
+      "sha256": "a5a0ca4770968be2860563c7577e6912a7415387e7a0fd9ed1289b6c15068920"
+    },
+    {
+      "path": "cad/v6/G08/boundary_conditions.json",
+      "bytes": 740,
+      "sha256": "dd08605cec43781fa593bb2d06b145074a3fad7e71bb44ccce2b24c7d5d26222"
+    },
+    {
+      "path": "cad/v6/G08/crack_paths.json",
+      "bytes": 1407,
+      "sha256": "5cb2bea366d130ae4d3d37b179cfb4fec11829b099be175dac61c283b6be9f6d"
+    },
+    {
+      "path": "cad/v6/G08/G08_Fluent.brep",
+      "bytes": 42655,
+      "sha256": "6e174bc65f43076565667a76eedde8e5c158ab47fc9c33b7de9f1607ba0860c7"
+    },
+    {
+      "path": "cad/v6/G08/G08_Fluent.step",
+      "bytes": 143319,
+      "sha256": "3382dd57d5b2b76578fdbd2ecf105d52755bb3c687bf0e52af3d2d9c976b5b38"
+    },
+    {
+      "path": "cad/v6/G08/G08_Fluent.xao",
+      "bytes": 53493,
+      "sha256": "ceb5b02d51bee544aef79c9e3a8b8b9c7523fe03901fbada43a6679811453a1c"
+    },
+    {
+      "path": "cad/v6/G08/G08_Fluent_fine.msh",
+      "bytes": 17176,
+      "sha256": "ca37fab06afc7d5555945ceb58588c0d7e1f22711dfd639e0ff538116eea79d8"
+    },
+    {
+      "path": "cad/v6/G08/G08_Fluent_medium.msh",
+      "bytes": 17176,
+      "sha256": "ca37fab06afc7d5555945ceb58588c0d7e1f22711dfd639e0ff538116eea79d8"
+    },
+    {
+      "path": "cad/v6/G08/G08_Fluent_surface.stl",
+      "bytes": 1475797,
+      "sha256": "3d186ee04778791eb66615616a887b2b91b90435a98d49300b1cfd4bbe5234fe"
+    },
+    {
+      "path": "cad/v6/G08/G08_Mechanical.brep",
+      "bytes": 168481,
+      "sha256": "1bfc8457d6e59e24de522aac1be03a686c0b948fe11c1210b3180cd3893686b5"
+    },
+    {
+      "path": "cad/v6/G08/G08_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "673c60e9954fcee20afe3333b596924ba50703e217712463b9db0ad7b6188c8b"
+    },
+    {
+      "path": "cad/v6/G08/G08_Mechanical.step",
+      "bytes": 500642,
+      "sha256": "ce21b6ebb5c2e0dffd8ebe74d4fd7ecb0dc3ce1e276899cf43de2f93ef2f8ec2"
+    },
+    {
+      "path": "cad/v6/G08/G08_Mechanical.xao",
+      "bytes": 203898,
+      "sha256": "72938a7d97e51c6d420b6640b800fed2d1f8319125e5d6ad8bc6c61a4b434a2b"
+    },
+    {
+      "path": "cad/v6/G08/G08_Mechanical_coarse.msh",
+      "bytes": 325034,
+      "sha256": "8be9d38ecb5fea7de53e2a6109e0c2fe648a70c4623fcbf6f80c3ded7e1c909d"
+    },
+    {
+      "path": "cad/v6/G08/G08_Mechanical_fine.msh",
+      "bytes": 778139,
+      "sha256": "94340125f377bc6629d30dd7130e84eac9e1a98f6ef748b672046b0102bf5c6a"
+    },
+    {
+      "path": "cad/v6/G08/G08_Mechanical_medium.msh",
+      "bytes": 447802,
+      "sha256": "c419c6f77d57fe3a2fecb91a4fa8f36890c6f81cd7b9eaeb3ecbb82266e0083a"
+    },
+    {
+      "path": "cad/v6/G08/parameters.json",
+      "bytes": 341,
+      "sha256": "ecd819ad91185ebe1328d161e64757e19966a877ef79d75b5a588759ac76228d"
+    },
+    {
+      "path": "cad/v6/G08/validation.json",
+      "bytes": 5333,
+      "sha256": "10e2ea5ea203649465d8f1aff1f806798d9bacfb378cd60391c1393372c77edc"
+    },
+    {
+      "path": "cad/v6/G09/boundary_conditions.json",
+      "bytes": 673,
+      "sha256": "5ac0d226ba08286a6a53f5217b3e47220c02769dd1f1bba80435984072cc8bd1"
+    },
+    {
+      "path": "cad/v6/G09/crack_paths.json",
+      "bytes": 1946,
+      "sha256": "8ec82f4efd3a9c734d12832e9eeb92f8e73dec96b8bd8b0347683eee4fcb5c35"
+    },
+    {
+      "path": "cad/v6/G09/G09_Fluent.brep",
+      "bytes": 56130,
+      "sha256": "575d1104cb158ef8ae5bda81a9c0dda02af13ad39087d93a0327808a8bbc44fc"
+    },
+    {
+      "path": "cad/v6/G09/G09_Fluent.step",
+      "bytes": 140576,
+      "sha256": "c374b8f7d12f4a66e7b63f6a734399a626befc2bc617e8317d557329b11fd654"
+    },
+    {
+      "path": "cad/v6/G09/G09_Fluent.xao",
+      "bytes": 71463,
+      "sha256": "f0eed69fddbb4f862bf304be6d6328a631d77c18046ca02888d030983053d68c"
+    },
+    {
+      "path": "cad/v6/G09/G09_Fluent_coarse.msh",
+      "bytes": 23886,
+      "sha256": "ce10e58e96186f3c2140421f4c4e35bbdfe5b18b6508a916b2d1d410b9ec0ab4"
+    },
+    {
+      "path": "cad/v6/G09/G09_Fluent_fine.msh",
+      "bytes": 23886,
+      "sha256": "ce10e58e96186f3c2140421f4c4e35bbdfe5b18b6508a916b2d1d410b9ec0ab4"
+    },
+    {
+      "path": "cad/v6/G09/G09_Fluent_medium.msh",
+      "bytes": 23886,
+      "sha256": "ce10e58e96186f3c2140421f4c4e35bbdfe5b18b6508a916b2d1d410b9ec0ab4"
+    },
+    {
+      "path": "cad/v6/G09/G09_Fluent_surface.stl",
+      "bytes": 9100042,
+      "sha256": "134cc87d485afdde629cd219d05a88a287391803da2607d5bd52930aa10c96cb"
+    },
+    {
+      "path": "cad/v6/G09/G09_Mechanical.brep",
+      "bytes": 87942,
+      "sha256": "08d47cf571849d8bb4e59d5d6cc063f139e9e5774f03bbabf123561e4a8384e4"
+    },
+    {
+      "path": "cad/v6/G09/G09_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "f300e7629b1da800905698d6a61eb184af1509d735f860d6fb8726196e0e65d3"
+    },
+    {
+      "path": "cad/v6/G09/G09_Mechanical.step",
+      "bytes": 360636,
+      "sha256": "574fc0b99dbb33494e46b93e010ec302ccb2b175c284e7615eb59629f1ffcc6f"
+    },
+    {
+      "path": "cad/v6/G09/G09_Mechanical.xao",
+      "bytes": 125822,
+      "sha256": "557489715fa5f66b123f38c108a4b89069e50cf2bacb9a56a63c24d9ae365ea7"
+    },
+    {
+      "path": "cad/v6/G09/G09_Mechanical_coarse.msh",
+      "bytes": 54001,
+      "sha256": "9f3cf4e8c54633627bc4157c79e092068cc5fda6d6f5cd5739b3e3d023921b71"
+    },
+    {
+      "path": "cad/v6/G09/G09_Mechanical_fine.msh",
+      "bytes": 54001,
+      "sha256": "9f3cf4e8c54633627bc4157c79e092068cc5fda6d6f5cd5739b3e3d023921b71"
+    },
+    {
+      "path": "cad/v6/G09/G09_Mechanical_medium.msh",
+      "bytes": 54001,
+      "sha256": "9f3cf4e8c54633627bc4157c79e092068cc5fda6d6f5cd5739b3e3d023921b71"
+    },
+    {
+      "path": "cad/v6/G09/parameters.json",
+      "bytes": 367,
+      "sha256": "179b8095df6be59babcb780b3db7d3f2ecd1ea68b5483bbdd875a3bc3837fab3"
+    },
+    {
+      "path": "cad/v6/G09/validation.json",
+      "bytes": 5324,
+      "sha256": "13acc59eab379aa018d290cd2cc5ed3d31c0736acde4285501d65bcedf397a09"
+    },
+    {
+      "path": "cad/v6/G10/boundary_conditions.json",
+      "bytes": 738,
+      "sha256": "55d3ab7cb3956fcd8aa9b3f4fb63e5287e0b396d5236eacb92ea4a9d3d004a30"
+    },
+    {
+      "path": "cad/v6/G10/crack_paths.json",
+      "bytes": 1820,
+      "sha256": "8842fb874bf3d540b2216267969430a94194836afa7e20c4194d7a40a1df91ab"
+    },
+    {
+      "path": "cad/v6/G10/G10_Fluent.brep",
+      "bytes": 90667,
+      "sha256": "f2764ef2a4f492e3954be357814032850be97ef263b69da2766ce6cf0324918f"
+    },
+    {
+      "path": "cad/v6/G10/G10_Fluent.step",
+      "bytes": 216614,
+      "sha256": "85ce759532897027a2ff1203f34999bc140a0e9262f6e6a60420f835f3e05188"
+    },
+    {
+      "path": "cad/v6/G10/G10_Fluent.xao",
+      "bytes": 105881,
+      "sha256": "c497d0655911eda6eb7dd45f06e18811cf191a47a60a29618ecc026d842d23d9"
+    },
+    {
+      "path": "cad/v6/G10/G10_Fluent_coarse.msh",
+      "bytes": 24218,
+      "sha256": "34fbd86efb64026a91db934ea6df7a7962a6ee7383e4e61bd48f94bca713479d"
+    },
+    {
+      "path": "cad/v6/G10/G10_Fluent_fine.msh",
+      "bytes": 24218,
+      "sha256": "34fbd86efb64026a91db934ea6df7a7962a6ee7383e4e61bd48f94bca713479d"
+    },
+    {
+      "path": "cad/v6/G10/G10_Fluent_medium.msh",
+      "bytes": 24218,
+      "sha256": "34fbd86efb64026a91db934ea6df7a7962a6ee7383e4e61bd48f94bca713479d"
+    },
+    {
+      "path": "cad/v6/G10/G10_Fluent_surface.stl",
+      "bytes": 22880991,
+      "sha256": "b65f33882c1c46b8f25b34ae3dbb3434927793df9d81028a5cf8d6349380de2a"
+    },
+    {
+      "path": "cad/v6/G10/G10_Mechanical.brep",
+      "bytes": 188265,
+      "sha256": "dab51c544ce9cdb500fcf91a484d5adde1e1ef08954763f6bb659127e5adc1ff"
+    },
+    {
+      "path": "cad/v6/G10/G10_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "c2d10f053ba7ec4bebcd40a66d5e6160ddde64c9e64e45d426524acbbc09523a"
+    },
+    {
+      "path": "cad/v6/G10/G10_Mechanical.step",
+      "bytes": 521076,
+      "sha256": "3a3cff4b96b71f46b2b5ab2dfa59f2841947c212f72cf7653f5f4a516b7bbd0a"
+    },
+    {
+      "path": "cad/v6/G10/G10_Mechanical.xao",
+      "bytes": 226818,
+      "sha256": "142db73600081771fb41847473a98dfd1698d406bfe3961f51b8d467c8d2fcbf"
+    },
+    {
+      "path": "cad/v6/G10/G10_Mechanical_coarse.msh",
+      "bytes": 64233,
+      "sha256": "e0ada4da4eeb30ed6209d2b2e1bf65beedddebea947a0f63d55e33b4d1b9c8cb"
+    },
+    {
+      "path": "cad/v6/G10/G10_Mechanical_fine.msh",
+      "bytes": 64233,
+      "sha256": "e0ada4da4eeb30ed6209d2b2e1bf65beedddebea947a0f63d55e33b4d1b9c8cb"
+    },
+    {
+      "path": "cad/v6/G10/G10_Mechanical_medium.msh",
+      "bytes": 64233,
+      "sha256": "e0ada4da4eeb30ed6209d2b2e1bf65beedddebea947a0f63d55e33b4d1b9c8cb"
+    },
+    {
+      "path": "cad/v6/G10/parameters.json",
+      "bytes": 371,
+      "sha256": "156dfd6c106c415cd5990be920ab263cf8142a0b3ba64cd25a29453d3d953080"
+    },
+    {
+      "path": "cad/v6/G10/validation.json",
+      "bytes": 5340,
+      "sha256": "752501beddbfe59d167cd6c2d0cef8cf9c66a67433ffb797683b3e5efcf0dfc3"
+    },
+    {
+      "path": "cad/v6/G11/boundary_conditions.json",
+      "bytes": 680,
+      "sha256": "c9f4ba779af43099fb05258eeb457057b19b4c75c270349d7e92408be5cff50b"
+    },
+    {
+      "path": "cad/v6/G11/crack_paths.json",
+      "bytes": 1947,
+      "sha256": "b3499fc6a95076babce5ac5602222b2b116291a1e6fa01e5af79322bd0d64314"
+    },
+    {
+      "path": "cad/v6/G11/G11_Fluent.brep",
+      "bytes": 151140,
+      "sha256": "9a1861142fc8b6ae1c70d5525a5717176734bb673142b476d4ce3ca57054f4cb"
+    },
+    {
+      "path": "cad/v6/G11/G11_Fluent.step",
+      "bytes": 328089,
+      "sha256": "b2a10dc84deea829443c7d8a2885fe884f3ddf88c312f8524961cd74020c37b0"
+    },
+    {
+      "path": "cad/v6/G11/G11_Fluent.xao",
+      "bytes": 169679,
+      "sha256": "b0ac3ec5ea9339f9f893e72d3c59d1d9e6a1c7b6992f811f10b74cebdf6d385a"
+    },
+    {
+      "path": "cad/v6/G11/G11_Fluent_coarse.msh",
+      "bytes": 28897,
+      "sha256": "955d196d624ca2716165d986d49206bfcc28b02a30e21a4cbd7509f904c34eed"
+    },
+    {
+      "path": "cad/v6/G11/G11_Fluent_fine.msh",
+      "bytes": 28897,
+      "sha256": "955d196d624ca2716165d986d49206bfcc28b02a30e21a4cbd7509f904c34eed"
+    },
+    {
+      "path": "cad/v6/G11/G11_Fluent_medium.msh",
+      "bytes": 28897,
+      "sha256": "955d196d624ca2716165d986d49206bfcc28b02a30e21a4cbd7509f904c34eed"
+    },
+    {
+      "path": "cad/v6/G11/G11_Fluent_surface.stl",
+      "bytes": 18483722,
+      "sha256": "2b5ea88205b1f1bb4e37fdc5ec740208bea919ce286d36d4af469f1964fe4e0f"
+    },
+    {
+      "path": "cad/v6/G11/G11_Mechanical.brep",
+      "bytes": 128868,
+      "sha256": "35e231fc55c12207b1e8736d1e3194d7ce2b7e4ac0fce11e14031a47b8994155"
+    },
+    {
+      "path": "cad/v6/G11/G11_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "fe054824ee443188bd8520bf32cb0d0c1abcfc210caca71d43e3679385675d52"
+    },
+    {
+      "path": "cad/v6/G11/G11_Mechanical.step",
+      "bytes": 441046,
+      "sha256": "433b694cc28ae91c1270868f36959f938e423f8df228bba01faebb1909ed172a"
+    },
+    {
+      "path": "cad/v6/G11/G11_Mechanical.xao",
+      "bytes": 167957,
+      "sha256": "541fad756a7f61067f6091adb2d5ca03017494c3fc3a0322e0778f9247a76d16"
+    },
+    {
+      "path": "cad/v6/G11/G11_Mechanical_coarse.msh",
+      "bytes": 55320,
+      "sha256": "85963237dba76eeea77a7d93c2780b6fc98ef469af561bd7da280b81ac1c39b6"
+    },
+    {
+      "path": "cad/v6/G11/G11_Mechanical_fine.msh",
+      "bytes": 55320,
+      "sha256": "85963237dba76eeea77a7d93c2780b6fc98ef469af561bd7da280b81ac1c39b6"
+    },
+    {
+      "path": "cad/v6/G11/G11_Mechanical_medium.msh",
+      "bytes": 55320,
+      "sha256": "85963237dba76eeea77a7d93c2780b6fc98ef469af561bd7da280b81ac1c39b6"
+    },
+    {
+      "path": "cad/v6/G11/parameters.json",
+      "bytes": 374,
+      "sha256": "7052873ea52a7c06b7141aa97e905f0f4afcef6729517bcb83b1a11f7b0c0bc4"
+    },
+    {
+      "path": "cad/v6/G11/validation.json",
+      "bytes": 5323,
+      "sha256": "f28bb4d518a4df20e6fce43c53897ee092f6f5b71f29c713e133999ad3b6118a"
+    },
+    {
+      "path": "cad/v6/G12/boundary_conditions.json",
+      "bytes": 675,
+      "sha256": "e92c41d9b989d29133931e5dea7711d01f4435b1d1421b6610db444f1a046322"
+    },
+    {
+      "path": "cad/v6/G12/crack_paths.json",
+      "bytes": 1144,
+      "sha256": "bf5c5652a896179472ad445fd76d36d9effd147ca871f9593588776bad0ee8a7"
+    },
+    {
+      "path": "cad/v6/G12/G12_Fluent.brep",
+      "bytes": 22106,
+      "sha256": "e748a9a784b0c5609fa4d76aa8c9f59fe5d7fa75474f5e395232da6c783f2b33"
+    },
+    {
+      "path": "cad/v6/G12/G12_Fluent.step",
+      "bytes": 69781,
+      "sha256": "4405ab3d8157c08e06c070858871967c03bb5372c51855a6e32c3e92d7b47589"
+    },
+    {
+      "path": "cad/v6/G12/G12_Fluent.xao",
+      "bytes": 30060,
+      "sha256": "6912df57b83d3ce9d0b8e2399841be5d0e419c8e67b676148619945a4526de4d"
+    },
+    {
+      "path": "cad/v6/G12/G12_Fluent_coarse.msh",
+      "bytes": 11953,
+      "sha256": "64cd75def26bef80fd00f505bebe7f04329168e279cc0e4bc93f8553648c5327"
+    },
+    {
+      "path": "cad/v6/G12/G12_Fluent_fine.msh",
+      "bytes": 11953,
+      "sha256": "64cd75def26bef80fd00f505bebe7f04329168e279cc0e4bc93f8553648c5327"
+    },
+    {
+      "path": "cad/v6/G12/G12_Fluent_medium.msh",
+      "bytes": 11953,
+      "sha256": "64cd75def26bef80fd00f505bebe7f04329168e279cc0e4bc93f8553648c5327"
+    },
+    {
+      "path": "cad/v6/G12/G12_Fluent_surface.stl",
+      "bytes": 3055675,
+      "sha256": "7a7d6790dbc476e2a9683af7ebfae59fc0a0b052c63a9e620895cb56ac148208"
+    },
+    {
+      "path": "cad/v6/G12/G12_Mechanical.brep",
+      "bytes": 92916,
+      "sha256": "7ff96a226bb6d70cd0789cf8e6f344188f426b17149aacd425cd2fd5bec6fa58"
+    },
+    {
+      "path": "cad/v6/G12/G12_Mechanical.geo",
+      "bytes": 57,
+      "sha256": "89638b450f3c85a6d82e59326671f9da054a50c351ef38d8cb8505017fddf8d2"
+    },
+    {
+      "path": "cad/v6/G12/G12_Mechanical.step",
+      "bytes": 378138,
+      "sha256": "63ff48d27acacf3039a1989f5f139feb13fce9a15bfdeb2121dbd4b70bf4d8b3"
+    },
+    {
+      "path": "cad/v6/G12/G12_Mechanical.xao",
+      "bytes": 131578,
+      "sha256": "7df64e9cf521d45db55c189209fe4266e4021fe799cf08024977086f2f95350a"
+    },
+    {
+      "path": "cad/v6/G12/G12_Mechanical_coarse.msh",
+      "bytes": 54670,
+      "sha256": "5a7ae19136f63a80fc2a3ba0326204760462d00ebbb2ad4b54c6ced2e05fa424"
+    },
+    {
+      "path": "cad/v6/G12/G12_Mechanical_fine.msh",
+      "bytes": 54670,
+      "sha256": "5a7ae19136f63a80fc2a3ba0326204760462d00ebbb2ad4b54c6ced2e05fa424"
+    },
+    {
+      "path": "cad/v6/G12/G12_Mechanical_medium.msh",
+      "bytes": 54670,
+      "sha256": "5a7ae19136f63a80fc2a3ba0326204760462d00ebbb2ad4b54c6ced2e05fa424"
+    },
+    {
+      "path": "cad/v6/G12/parameters.json",
+      "bytes": 339,
+      "sha256": "8fa4bfde4c66e611e65b034436fbdd8c8aafd35ee1a0c4414305e5ea2eac4509"
+    },
+    {
+      "path": "cad/v6/G12/validation.json",
+      "bytes": 5531,
+      "sha256": "c4c2bca22cf36871c88c63357bf2024f792b5276f238016323b29ee3581486ac"
+    },
+    {
+      "path": "comparisons/twelve_designs.png",
+      "bytes": 571343,
+      "sha256": "dbfc1dbdf6e9c22f5739ef78fe1a85be1d9cf8f6f6b89bbdfd8b951678f03328"
+    },
+    {
+      "path": "configurations/all_cases.json",
+      "bytes": 4657,
+      "sha256": "35f80ba7734153fd7cb25a6dae4158774aa5655e38079a0397662bbe420820ee"
+    },
+    {
+      "path": "configurations/G01.json",
+      "bytes": 337,
+      "sha256": "ae6dcc8202d809b0ea35398fbd72aedde069d044041be414adc7448402103566"
+    },
+    {
+      "path": "configurations/G02.json",
+      "bytes": 335,
+      "sha256": "0d7e259e7f18391c921711f56dec5061b718c77dd087b03c7d63ac6975cd18f2"
+    },
+    {
+      "path": "configurations/G03.json",
+      "bytes": 336,
+      "sha256": "8a0fb3dbb9461e3ef34ec97afb70ad414fedc3ce277ad731d4668e95deea8fb2"
+    },
+    {
+      "path": "configurations/G04.json",
+      "bytes": 338,
+      "sha256": "ff988602a82a5e9fb189f0ef2e0b25bddda0c523d3d71cddadbf713a7e4bb641"
+    },
+    {
+      "path": "configurations/G05.json",
+      "bytes": 338,
+      "sha256": "af19b9616d336244b90fb42ab40705106072c5357ba47f093f15f8debfc32b91"
+    },
+    {
+      "path": "configurations/G06.json",
+      "bytes": 337,
+      "sha256": "306f85410d40b456ae254059fbcae969bad0f5d2f187d4d132d20932702faa3e"
+    },
+    {
+      "path": "configurations/G07.json",
+      "bytes": 337,
+      "sha256": "86461bf06db1ea67e691dd99bf5890ab1ca57e5934debed19fb3afb2865e7c1f"
+    },
+    {
+      "path": "configurations/G08.json",
+      "bytes": 341,
+      "sha256": "ecd819ad91185ebe1328d161e64757e19966a877ef79d75b5a588759ac76228d"
+    },
+    {
+      "path": "configurations/G09.json",
+      "bytes": 367,
+      "sha256": "179b8095df6be59babcb780b3db7d3f2ecd1ea68b5483bbdd875a3bc3837fab3"
+    },
+    {
+      "path": "configurations/G10.json",
+      "bytes": 371,
+      "sha256": "156dfd6c106c415cd5990be920ab263cf8142a0b3ba64cd25a29453d3d953080"
+    },
+    {
+      "path": "configurations/G11.json",
+      "bytes": 374,
+      "sha256": "7052873ea52a7c06b7141aa97e905f0f4afcef6729517bcb83b1a11f7b0c0bc4"
+    },
+    {
+      "path": "configurations/G12.json",
+      "bytes": 339,
+      "sha256": "8fa4bfde4c66e611e65b034436fbdd8c8aafd35ee1a0c4414305e5ea2eac4509"
+    },
+    {
+      "path": "fluent/G01/boundary_candidates.json",
+      "bytes": 820,
+      "sha256": "5583eb9c8d7bc0222d8921a5e23d8c3cddc49a9b1f28a7681d19df167255ff55"
+    },
+    {
+      "path": "fluent/G01/G01_Fluent_boundaries.xao",
+      "bytes": 17184,
+      "sha256": "574b6c4549329ab4c1cf8eefab4792958d10aa0c2a39776b65c39b9e24fa4d3f"
+    },
+    {
+      "path": "fluent/G02/boundary_candidates.json",
+      "bytes": 887,
+      "sha256": "d3a56219b1800c5b4e7c78ccb171a8de4b4b97b9c1686c4e6bccf8e8f342fc65"
+    },
+    {
+      "path": "fluent/G02/G02_Fluent_boundaries.xao",
+      "bytes": 25330,
+      "sha256": "1e580c8954efa2bf313e8bb8e06722ecf5619b2142819247e5972e27e3a13194"
+    },
+    {
+      "path": "fluent/G03/boundary_candidates.json",
+      "bytes": 821,
+      "sha256": "820cfe338958d2b270b0e8792c783245a87d3a95de2391b8db4876fa2e554238"
+    },
+    {
+      "path": "fluent/G03/G03_Fluent_boundaries.xao",
+      "bytes": 29407,
+      "sha256": "18d16c7920e367fc274b7ec78e32c39b2bfc1b3ddd72cf96f9a1931b0891594a"
+    },
+    {
+      "path": "fluent/G04/boundary_candidates.json",
+      "bytes": 952,
+      "sha256": "a510377f6e19b84b725e486ff1cf5978adf1349adb1284c6cae3a01cfca21567"
+    },
+    {
+      "path": "fluent/G04/G04_Fluent_boundaries.xao",
+      "bytes": 32152,
+      "sha256": "c55ed8432bdd8346a06b16f0e556d3c06a76930b55545f1d0d6dda3a4ff97799"
+    },
+    {
+      "path": "fluent/G05/boundary_candidates.json",
+      "bytes": 819,
+      "sha256": "3d59e84f7ba8e203b55d34d6a21b26f87a98697f5ba989b8cd52ae52bdf4ea7c"
+    },
+    {
+      "path": "fluent/G05/G05_Fluent_boundaries.xao",
+      "bytes": 22754,
+      "sha256": "66fc57cc7a9f0a1ed60cd4a6e99598d79e0244e7432908316b07d7a51fd20cf2"
+    },
+    {
+      "path": "fluent/G05/G05_Fluent_NURBS.step",
+      "bytes": 50828,
+      "sha256": "a50b16cd78c5c33e608eac08259d696fa02721c1eda8123d273fd14c0c668b5b"
+    },
+    {
+      "path": "fluent/G06/boundary_candidates.json",
+      "bytes": 885,
+      "sha256": "71fe6f1a47b35d1a7b59c337022e595745fe8572a4e925e679f13087251875a4"
+    },
+    {
+      "path": "fluent/G06/G06_Fluent_boundaries.xao",
+      "bytes": 36856,
+      "sha256": "f61441412a36d8cb086b64d86f3e58b3b1e2e028120994be0b0d99f9cae9d004"
+    },
+    {
+      "path": "fluent/G07/boundary_candidates.json",
+      "bytes": 820,
+      "sha256": "6d06bd66dfb92c245242c6b726c0948db7b17eaa898405264ae35680f0d4a3fa"
+    },
+    {
+      "path": "fluent/G07/G07_Fluent_boundaries.xao",
+      "bytes": 44983,
+      "sha256": "7de774733d524884b234ec100bb829956dbf3a9f592c816ecd5f9fb06ac537d1"
+    },
+    {
+      "path": "fluent/G08/boundary_candidates.json",
+      "bytes": 975,
+      "sha256": "cd2b4759a2c5519d40c2d5838541ce9eaa181591ae83c566e6e9cc4d1e6b9546"
+    },
+    {
+      "path": "fluent/G08/G08_Fluent_boundaries.xao",
+      "bytes": 53662,
+      "sha256": "80d1d1cbc9d52acaac4b04f70110dcd0cb8a4a34a6a8a758b2e91b0664e8ce5d"
+    },
+    {
+      "path": "fluent/G09/boundary_candidates.json",
+      "bytes": 1105,
+      "sha256": "9c7cbc29cb2acb78093b05ffce313e1e3ba165f0cf92905f7c6c47cf8e416924"
+    },
+    {
+      "path": "fluent/G09/G09_Fluent_boundaries.xao",
+      "bytes": 71642,
+      "sha256": "a9298ec45647497146edee8d580aa439f0259d719d735f5edcfafeda130655e5"
+    },
+    {
+      "path": "fluent/G10/boundary_candidates.json",
+      "bytes": 1083,
+      "sha256": "0d4bb4fe393ecec52e761431bd7e99f0ddd5a39e861af219afa191fd35ef44e9"
+    },
+    {
+      "path": "fluent/G10/G10_Fluent_boundaries.xao",
+      "bytes": 106062,
+      "sha256": "ef68e78686fc96a44f38994e3abde0844b7d2c476432773b3ff859e6393bba73"
+    },
+    {
+      "path": "fluent/G11/boundary_candidates.json",
+      "bytes": 1171,
+      "sha256": "07aef41812ddada25261bd4a440d33fd559b771deab5840c1d78ef7512d6cd66"
+    },
+    {
+      "path": "fluent/G11/G11_Fluent_boundaries.xao",
+      "bytes": 169863,
+      "sha256": "fabd0c10260b6117ded53b6d8b81b0d81f6d973f9fc17290b02555077a14875d"
+    },
+    {
+      "path": "fluent/G12/boundary_candidates.json",
+      "bytes": 909,
+      "sha256": "f11eb6f346846145c2de7e80231be61659d7bc658071f8ed41a648ac6a41e55f"
+    },
+    {
+      "path": "fluent/G12/G12_Fluent_boundaries.xao",
+      "bytes": 30241,
+      "sha256": "58c58941b114620dd94229779b040bf837f23ff182b422a3cc351aae62d6a41e"
+    },
+    {
+      "path": "fluent/G12/G12_Preopened_PairedAssembly.brep",
+      "bytes": 84317,
+      "sha256": "a204a7a2eb78a67fbeb1be65dc4bec5dac3c87b5cf34ca1af78ca795d6dc3f34"
+    },
+    {
+      "path": "fluent/G12/G12_Preopened_PairedAssembly.step",
+      "bytes": 240829,
+      "sha256": "e447ad6dcdffa9192ddbad3420f9d79e7e4cf902a361cbaaa57c624d63959ce4"
+    },
+    {
+      "path": "fluent/G12/G12_Preopened_PairedAssembly.xao",
+      "bytes": 107917,
+      "sha256": "dae16f76c40fcebefca33881f17be00769a8c3aa70dc0c44deb088389313fc91"
+    },
+    {
+      "path": "fluent/G12/paired_assembly_validation.json",
+      "bytes": 841,
+      "sha256": "7ea89dd6c3b6af793fcbe159c69ea61cf5ba6c682d8894ff545e17333c3cf709"
+    },
+    {
+      "path": "index.html",
+      "bytes": 4896,
+      "sha256": "89c5108599fe7c4a9be5906ff37fa5da3a703e0c9d7a3f6098bdc857b739c610"
+    },
+    {
+      "path": "logs/batch_v2.log",
+      "bytes": 6751,
+      "sha256": "13deb5996b16b4b1cba4928d2f8154ac62da002c6ad31a14afaa6b72bad6021f"
+    },
+    {
+      "path": "logs/batch_v3.log",
+      "bytes": 6241,
+      "sha256": "605335972d32beac1ea29b719a5c6e623eef20cd02d2a623c7a7bb9e0b040a29"
+    },
+    {
+      "path": "logs/batch_v4.log",
+      "bytes": 7524,
+      "sha256": "c9c934b1adf349e57257b54462dd37d020790426ad4191fcc965dee5702667ea"
+    },
+    {
+      "path": "logs/batch_v6.log",
+      "bytes": 13270,
+      "sha256": "fa9060f8c490c33772994b6115b73c7362a51b697c3e5619a625ff3263d5f35f"
+    },
+    {
+      "path": "logs/cli_smoke_G02.log",
+      "bytes": 1133,
+      "sha256": "d43cad0327a36acbff08730eda06abc94e3154a6b9d60b8f48e2d5a3da4ee196"
+    },
+    {
+      "path": "logs/cli_smoke_G02_audit.log",
+      "bytes": 316,
+      "sha256": "a9e0335ae6592c0e030b014bc933921083537020a44e2dad64e5eb1f62be2514"
+    },
+    {
+      "path": "logs/completion_report.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "logs/completion_report_initial_failure.log",
+      "bytes": 1489,
+      "sha256": "7986797f773cb6ec814fa7f3ab073607a70f1fbcbccab9a2d06f116f9a36719b"
+    },
+    {
+      "path": "logs/existing_core_regression.log",
+      "bytes": 101,
+      "sha256": "c940be40a832521b7c2109a7f529ad8bdc479195bd721c5bbbe0d63dc49f0615"
+    },
+    {
+      "path": "logs/finalize.log",
+      "bytes": 312,
+      "sha256": "ef53fddcdad51d40851a61d2a6e45930209cd33ed0b38900a4ba09223d8e85d6"
+    },
+    {
+      "path": "logs/finalize_corrected.log",
+      "bytes": 312,
+      "sha256": "ef53fddcdad51d40851a61d2a6e45930209cd33ed0b38900a4ba09223d8e85d6"
+    },
+    {
+      "path": "logs/G01_preview.log",
+      "bytes": 318,
+      "sha256": "aebc6c2de22cc0c2fca03ee24049fd9cf4ce97baa1d0da01ffb1b9c650e9cf17"
+    },
+    {
+      "path": "logs/G01_solid_mesh.log",
+      "bytes": 331,
+      "sha256": "a3ca9c455b2ad46424719f05949770ee84a21492e490ef558c15679c576b8f0a"
+    },
+    {
+      "path": "logs/G02_preview.log",
+      "bytes": 316,
+      "sha256": "a9e0335ae6592c0e030b014bc933921083537020a44e2dad64e5eb1f62be2514"
+    },
+    {
+      "path": "logs/G03_preview.log",
+      "bytes": 317,
+      "sha256": "241251db790b41e3c44e23c4c43e724a2873a8b15165c2b88828323a041dfde7"
+    },
+    {
+      "path": "logs/G04.log",
+      "bytes": 1100,
+      "sha256": "05301d8d7670e8aa09aae29ad5a663174da82bc01cb0e3eda7d8db38112792c5"
+    },
+    {
+      "path": "logs/G04_preview.log",
+      "bytes": 317,
+      "sha256": "9a6baa034308fc4178bf07025f7ca84b116e9ffe5fb4dffaa5671b0b6b08c3e7"
+    },
+    {
+      "path": "logs/G05_NURBS_STEP.log",
+      "bytes": 1606,
+      "sha256": "12d7bc98a22a904392e21e186b762c512f4b43b9e7b68312bea514272ffcfd00"
+    },
+    {
+      "path": "logs/G05_preview.log",
+      "bytes": 317,
+      "sha256": "d657d534f0a67e688c729a731210c9e4f47bdc04cf57c7003c0cadc5e3bcadf4"
+    },
+    {
+      "path": "logs/G06_preview.log",
+      "bytes": 317,
+      "sha256": "8bc513fac74a70cb2ce9a6956f5f5506d5705890630027c796e6b488bbff394c"
+    },
+    {
+      "path": "logs/G07_preview.log",
+      "bytes": 318,
+      "sha256": "b380ae462f7bef8ac999e9d6fb130383616facc1a4c39108b27bf8e0ae3bcde7"
+    },
+    {
+      "path": "logs/G07_v5.log",
+      "bytes": 888,
+      "sha256": "a10edd354cabbfe826893975035cbd2360d239da300d310d87cab7b104ff35dc"
+    },
+    {
+      "path": "logs/G08_preview.log",
+      "bytes": 318,
+      "sha256": "9903046e2d3d032872e61cc3a6e6573e4db6e5302afb2c52d9b9fbb4f48fd2bc"
+    },
+    {
+      "path": "logs/G09.log",
+      "bytes": 1100,
+      "sha256": "a141ec75951c7cb3cc4a46e93a71987d004b1d4e79b2714d00e09b497a1e30e5"
+    },
+    {
+      "path": "logs/G09_preview.log",
+      "bytes": 316,
+      "sha256": "ac017c52a81ddb743587bf535c61a9c0d8413d64b35b974c5cc6cde9a9a469df"
+    },
+    {
+      "path": "logs/G10_preview.log",
+      "bytes": 316,
+      "sha256": "23f1c0af828929b1d5633f2049587f5c41eeb6409731dc00a795f35633eddf86"
+    },
+    {
+      "path": "logs/G11_preview.log",
+      "bytes": 315,
+      "sha256": "84ab6d8ae8b1bb6ce66e46a8f1929e6beae7373c0481af2285ff4876f987b530"
+    },
+    {
+      "path": "logs/G12.log",
+      "bytes": 1100,
+      "sha256": "8060ad8482a61ec80512f2ba7788ed7a8e4d6594ae1358670def550ab9197737"
+    },
+    {
+      "path": "logs/G12_paired.log",
+      "bytes": 1329,
+      "sha256": "5f8737dc82eb423f493c8eee33747570f68c8a62ca308b239745c8a915da13d6"
+    },
+    {
+      "path": "logs/G12_preview.log",
+      "bytes": 317,
+      "sha256": "1dbd6cfc6ef1361820b564f89bd9557d5aa64d7e68641c2e3d80ae85f4708df1"
+    },
+    {
+      "path": "logs/mechanical_import.log",
+      "bytes": 2206,
+      "sha256": "f74f70aab29a18f62f3cfed664b35ee1b8e2ad9bfb807fa0f7b30b579803ca24"
+    },
+    {
+      "path": "logs/mechanical_inp.log",
+      "bytes": 2558,
+      "sha256": "986f9dbe64413663616e1e172a5db967b45ca408de169a4b9544dc5df014e7c8"
+    },
+    {
+      "path": "logs/mechanical_inp_final.log",
+      "bytes": 7089,
+      "sha256": "241a9cac5d4ea359fc2714f49714cb72609c037abea079dd295b0d40bae47660"
+    },
+    {
+      "path": "logs/mechanical_inp_parsed.log",
+      "bytes": 1907,
+      "sha256": "3884c3283da76bdaf8b061832170860607ac1e92e12e4544aaec4d6ec2eb2b44"
+    },
+    {
+      "path": "logs/mesh_render.log",
+      "bytes": 281,
+      "sha256": "0a43c460fbb7eb2839aca6c7ecdaa7f1d841c43c8f548a3ef7a5a04d0f339a14"
+    },
+    {
+      "path": "logs/region_clearance.log",
+      "bytes": 254,
+      "sha256": "ea9f13b79cfb59d75ff72e7a1e4cfd2591de878231cdce220240d9c552911e2a"
+    },
+    {
+      "path": "logs/solid_mesh_batch.log",
+      "bytes": 17413,
+      "sha256": "f7e65e5897f197d15300a7d5464b6a45bf2321a3226e4d88473926b72716861c"
+    },
+    {
+      "path": "logs/tests.log",
+      "bytes": 1910,
+      "sha256": "ba4b2b1cc6e5a9ed7ed9b4f8b7667c7ff3c6098caee24b6b8348d164875b40e4"
+    },
+    {
+      "path": "mechanical/G01/G01_ElasticMesh_coarse.inp",
+      "bytes": 6985060,
+      "sha256": "7e0c27adb32365025356eadeeab24dfbb249f61092435fe681e32be5598601c3"
+    },
+    {
+      "path": "mechanical/G01/loading_frames_reviewed.json",
+      "bytes": 1528,
+      "sha256": "e708b96f9a05ca92afa3cb15a6b64aaafab2321947a37bce03d6f165c6da298b"
+    },
+    {
+      "path": "mechanical/G02/G02_ElasticMesh_coarse.inp",
+      "bytes": 6816122,
+      "sha256": "cde51f8b865bd503bed7677e667b7a2cb99d035ec43cb9fda8d5da0d53f3a41e"
+    },
+    {
+      "path": "mechanical/G02/loading_frames_reviewed.json",
+      "bytes": 1774,
+      "sha256": "376d87f558d1178c61ed3ba5560c1a52cb3604493dfc3b2d7edca9e2f0a3c273"
+    },
+    {
+      "path": "mechanical/G03/G03_ElasticMesh_coarse.inp",
+      "bytes": 6526873,
+      "sha256": "401b72ceb547cdf24726ae53f7e5399100c8c0d60b73d5f35acd2c43eaa288e1"
+    },
+    {
+      "path": "mechanical/G03/loading_frames_reviewed.json",
+      "bytes": 1773,
+      "sha256": "e0732969e1dd5ff8efd57a40a8ab7452dd6ce9ed297df29f4fd450f941f1aade"
+    },
+    {
+      "path": "mechanical/G04/G04_ElasticMesh_coarse.inp",
+      "bytes": 8015287,
+      "sha256": "dc45b5f4cc1cd5e4c484761469baf75f263ad2e3467475a76b5251c813358ad4"
+    },
+    {
+      "path": "mechanical/G04/loading_frames_reviewed.json",
+      "bytes": 4304,
+      "sha256": "592d82b7a22ed6eefaedd60be32f41650de8cafc056275efa0b47b357272cb89"
+    },
+    {
+      "path": "mechanical/G05/G05_ElasticMesh_coarse.inp",
+      "bytes": 6942061,
+      "sha256": "5b0ab0bfb644868be3d4cc6327586b8fd33a60746847341bc7043a933e4dad08"
+    },
+    {
+      "path": "mechanical/G05/G05_Mechanical_NURBS.step",
+      "bytes": 330847,
+      "sha256": "79a47c74f122ce35c133f5803aaa11e266ac02c8859aaa813dfe46ff1b47ca52"
+    },
+    {
+      "path": "mechanical/G05/loading_frames_reviewed.json",
+      "bytes": 1528,
+      "sha256": "e708b96f9a05ca92afa3cb15a6b64aaafab2321947a37bce03d6f165c6da298b"
+    },
+    {
+      "path": "mechanical/G06/G06_ElasticMesh_coarse.inp",
+      "bytes": 7224111,
+      "sha256": "0aeaf1bfe45e802c831e8472d7418b4ae470020000fd53f40e1f3a7ce4362390"
+    },
+    {
+      "path": "mechanical/G06/loading_frames_reviewed.json",
+      "bytes": 1775,
+      "sha256": "69405ac34a066f688427b1fcf13324b1607228d24969ab1144175b81ed96c8ce"
+    },
+    {
+      "path": "mechanical/G07/G07_ElasticMesh_coarse.inp",
+      "bytes": 6770653,
+      "sha256": "df64dc222729e6b2fc829b9b4c5b54d5bd11b85b686735d1b4c68237a5ca1ca4"
+    },
+    {
+      "path": "mechanical/G07/loading_frames_reviewed.json",
+      "bytes": 1774,
+      "sha256": "6c879b113e8ac052e65385eb0c7fff33d1ad4d4dfb43ff43a06bd31da18fac4a"
+    },
+    {
+      "path": "mechanical/G08/G08_ElasticMesh_coarse.inp",
+      "bytes": 6439402,
+      "sha256": "91d964bda5839416f410bf3533194b271ab1757f1089768928de8bf591964dbb"
+    },
+    {
+      "path": "mechanical/G08/loading_frames_reviewed.json",
+      "bytes": 1779,
+      "sha256": "e88fc9533444d82f4674d65b09a9d3e967741909ef97b406781839a30778b3d9"
+    },
+    {
+      "path": "mechanical/G09/G09_ElasticMesh_coarse.inp",
+      "bytes": 21371856,
+      "sha256": "722df074c711339a064ad0975de06b66ef8dd45d01d81a57596eee7828095127"
+    },
+    {
+      "path": "mechanical/G09/loading_frames_reviewed.json",
+      "bytes": 3499,
+      "sha256": "d0dec7e778893edbde43f247beb5167a8deb4f6e923de869960859757e536e14"
+    },
+    {
+      "path": "mechanical/G10/G10_ElasticMesh_coarse.inp",
+      "bytes": 22765188,
+      "sha256": "37a480571e7bf7f90c928496d2bd7e638c94493d89cf58a09726df2814b36038"
+    },
+    {
+      "path": "mechanical/G10/loading_frames_reviewed.json",
+      "bytes": 4296,
+      "sha256": "89174297aae951707d3e92e88fe85fba7cccc05ba9f48d0f541c22b653191e5c"
+    },
+    {
+      "path": "mechanical/G11/G11_ElasticMesh_coarse.inp",
+      "bytes": 22195933,
+      "sha256": "c25cdf52bd718c43945ae0a68656afad4536429ccba7bbb1e60da13373f21494"
+    },
+    {
+      "path": "mechanical/G11/loading_frames_reviewed.json",
+      "bytes": 3506,
+      "sha256": "9a6084299f28707dcf87afbb19d983725916fe3d4dde3ea1fe91df00f6d4c4cb"
+    },
+    {
+      "path": "mechanical/G12/G12_ElasticMesh_coarse.inp",
+      "bytes": 8249985,
+      "sha256": "a2a058a7f621aa39d618ba2a4257c5493699b284668827c7a199291ba6ff1797"
+    },
+    {
+      "path": "mechanical/G12/loading_frames_reviewed.json",
+      "bytes": 1530,
+      "sha256": "b0a9293d1a4b7b074e9f5e3f554c225f89adb47e5462b16ae716f76db8b74e4d"
+    },
+    {
+      "path": "meshes/cli_smoke_02/G02/G02_Fluent_coarse.msh",
+      "bytes": 108465,
+      "sha256": "6b6f8ccfd2d5c62508bed1c99b3dbd60a23c5b47a646f40da95104c973e84d40"
+    },
+    {
+      "path": "meshes/cli_smoke_02/G02/G02_Fluent_fine.msh",
+      "bytes": 357031,
+      "sha256": "87c555b7b6221653d7c00a3e6dbdc77b90ce1b52c7e2c5af5b8ba481d744c3f0"
+    },
+    {
+      "path": "meshes/cli_smoke_02/G02/G02_Fluent_medium.msh",
+      "bytes": 134037,
+      "sha256": "c928f1541a8dd7717f63da3034ab5e85347652001c39c771bbf5661f0aaa0b31"
+    },
+    {
+      "path": "meshes/G01/G01_Fluent_coarse.msh",
+      "bytes": 101672,
+      "sha256": "a2619f18315967c82169622ae2927c15db758c02582d36931b40d268be935ad2"
+    },
+    {
+      "path": "meshes/G01/G01_Fluent_fine.msh",
+      "bytes": 325520,
+      "sha256": "f62de4cda11f3a69dc6814071d07dcc3d497ac915d28143a0394db23e0429af2"
+    },
+    {
+      "path": "meshes/G01/G01_Fluent_medium.msh",
+      "bytes": 128048,
+      "sha256": "18235ebde100261ceb8f9eb21d11f90fe7ce1392fe5f4545e5e11c12305de72e"
+    },
+    {
+      "path": "meshes/G01/G01_Mechanical_fragmented_coarse.brep",
+      "bytes": 1310954,
+      "sha256": "dc301577f8a5af3f6f2e94c8f9cb93b1ed0d3bd276e0ff115f1be25a2048013d"
+    },
+    {
+      "path": "meshes/G01/G01_Mechanical_fragmented_fine.brep",
+      "bytes": 1310954,
+      "sha256": "dc301577f8a5af3f6f2e94c8f9cb93b1ed0d3bd276e0ff115f1be25a2048013d"
+    },
+    {
+      "path": "meshes/G01/G01_Mechanical_fragmented_medium.brep",
+      "bytes": 1310954,
+      "sha256": "dc301577f8a5af3f6f2e94c8f9cb93b1ed0d3bd276e0ff115f1be25a2048013d"
+    },
+    {
+      "path": "meshes/G01/G01_Mechanical_solid_coarse.msh",
+      "bytes": 5973722,
+      "sha256": "7374f37602afc3554fa42f242c4706831afbbd1779064c8b620db0c5d9a9a7d3"
+    },
+    {
+      "path": "meshes/G01/G01_Mechanical_solid_coarse_initial.msh",
+      "bytes": 318577,
+      "sha256": "9580a6533f1b9c931378556774ac8df94c915f65a0b74cad49504cb5ed2c27c1"
+    },
+    {
+      "path": "meshes/G01/G01_Mechanical_solid_fine.msh",
+      "bytes": 36658491,
+      "sha256": "0115a7d7eb649d5c8e3b85616a6cb911bb47144d845040b30fd66d3fb77126b6"
+    },
+    {
+      "path": "meshes/G01/G01_Mechanical_solid_medium.msh",
+      "bytes": 16836892,
+      "sha256": "7b3b7e7cd03fce30d6a840720c0766d59986c1277eed731fd9fbcf7ed4eef4c0"
+    },
+    {
+      "path": "meshes/G02/G02_Fluent_coarse.msh",
+      "bytes": 108465,
+      "sha256": "6b6f8ccfd2d5c62508bed1c99b3dbd60a23c5b47a646f40da95104c973e84d40"
+    },
+    {
+      "path": "meshes/G02/G02_Fluent_fine.msh",
+      "bytes": 357031,
+      "sha256": "87c555b7b6221653d7c00a3e6dbdc77b90ce1b52c7e2c5af5b8ba481d744c3f0"
+    },
+    {
+      "path": "meshes/G02/G02_Fluent_medium.msh",
+      "bytes": 134037,
+      "sha256": "c928f1541a8dd7717f63da3034ab5e85347652001c39c771bbf5661f0aaa0b31"
+    },
+    {
+      "path": "meshes/G02/G02_Mechanical_fragmented_coarse.brep",
+      "bytes": 1322852,
+      "sha256": "53cb86d9ef9e97e04c1ac7ba170387e7ea3edfb0ecf81698f90036cd7bc71f44"
+    },
+    {
+      "path": "meshes/G02/G02_Mechanical_fragmented_fine.brep",
+      "bytes": 1322852,
+      "sha256": "53cb86d9ef9e97e04c1ac7ba170387e7ea3edfb0ecf81698f90036cd7bc71f44"
+    },
+    {
+      "path": "meshes/G02/G02_Mechanical_fragmented_medium.brep",
+      "bytes": 1322852,
+      "sha256": "53cb86d9ef9e97e04c1ac7ba170387e7ea3edfb0ecf81698f90036cd7bc71f44"
+    },
+    {
+      "path": "meshes/G02/G02_Mechanical_solid_coarse.msh",
+      "bytes": 5835674,
+      "sha256": "595f09eadcc85e8f028bfd2cd3a5ad7f6634405588232056ce3ad5728f4657fd"
+    },
+    {
+      "path": "meshes/G02/G02_Mechanical_solid_fine.msh",
+      "bytes": 37601087,
+      "sha256": "d56d39e14c0523f948fa72ee655f67c369eaf249661f519c6271f1193d9dcea0"
+    },
+    {
+      "path": "meshes/G02/G02_Mechanical_solid_medium.msh",
+      "bytes": 16471933,
+      "sha256": "e8d29a4bd1db1b8d8dcb94a281682bb9e23916a2492de33ebafd253a033fbfcd"
+    },
+    {
+      "path": "meshes/G03/G03_Fluent_coarse.msh",
+      "bytes": 71944,
+      "sha256": "d51054fbc07a6583f34482c7f9519980cb3d6d133f4888e45b14013201c823ed"
+    },
+    {
+      "path": "meshes/G03/G03_Fluent_fine.msh",
+      "bytes": 296885,
+      "sha256": "532edf0384914837b466ba8ccfbfbdb42efd4ee638c2a3b6005f6811bb6ed4fb"
+    },
+    {
+      "path": "meshes/G03/G03_Fluent_medium.msh",
+      "bytes": 141778,
+      "sha256": "3d7f2c88690c5a41d4c4283038a1e3bcab62f37cce9a64e6cd9487ee8c15f433"
+    },
+    {
+      "path": "meshes/G03/G03_Mechanical_fragmented_coarse.brep",
+      "bytes": 1355184,
+      "sha256": "62428318e1444935ef86d079fbae19496c9d39fa0a8d74b367399035970b6e69"
+    },
+    {
+      "path": "meshes/G03/G03_Mechanical_fragmented_fine.brep",
+      "bytes": 1355184,
+      "sha256": "62428318e1444935ef86d079fbae19496c9d39fa0a8d74b367399035970b6e69"
+    },
+    {
+      "path": "meshes/G03/G03_Mechanical_fragmented_medium.brep",
+      "bytes": 1355184,
+      "sha256": "62428318e1444935ef86d079fbae19496c9d39fa0a8d74b367399035970b6e69"
+    },
+    {
+      "path": "meshes/G03/G03_Mechanical_solid_coarse.msh",
+      "bytes": 5565299,
+      "sha256": "e657eafbae85ecd95a347d456bd4d2b6e6aeb158f195714e10bcb88327018158"
+    },
+    {
+      "path": "meshes/G03/G03_Mechanical_solid_fine.msh",
+      "bytes": 37068066,
+      "sha256": "578bd3f55ea382c78df1c88d787c561e51885675eb13017764e3f00540ea5591"
+    },
+    {
+      "path": "meshes/G03/G03_Mechanical_solid_medium.msh",
+      "bytes": 15888892,
+      "sha256": "5861001cc6360e86670bd175d693e8ff1f023f860d87254b8e7c371ed85dc995"
+    },
+    {
+      "path": "meshes/G04/G04_Fluent_coarse.msh",
+      "bytes": 84404,
+      "sha256": "2b984e929d152a4129256e842e0224f46eee818e454f3c06722546964e614775"
+    },
+    {
+      "path": "meshes/G04/G04_Fluent_fine.msh",
+      "bytes": 280645,
+      "sha256": "668c657e80b85a2bd267e1b26a7f91f015eb1d557aca705dc80003c87572871c"
+    },
+    {
+      "path": "meshes/G04/G04_Fluent_medium.msh",
+      "bytes": 133415,
+      "sha256": "f993cf1300127bb155bf63bb1879fe765951c8c289d5a164e42adc0ef3dc37a6"
+    },
+    {
+      "path": "meshes/G04/G04_Mechanical_fragmented_coarse.brep",
+      "bytes": 1385562,
+      "sha256": "9491f4a8abf343f569dbf87a91d6f4d20909abf976d5ecbec7ce434c3eb35f6a"
+    },
+    {
+      "path": "meshes/G04/G04_Mechanical_fragmented_fine.brep",
+      "bytes": 1385562,
+      "sha256": "9491f4a8abf343f569dbf87a91d6f4d20909abf976d5ecbec7ce434c3eb35f6a"
+    },
+    {
+      "path": "meshes/G04/G04_Mechanical_fragmented_medium.brep",
+      "bytes": 1385562,
+      "sha256": "9491f4a8abf343f569dbf87a91d6f4d20909abf976d5ecbec7ce434c3eb35f6a"
+    },
+    {
+      "path": "meshes/G04/G04_Mechanical_solid_coarse.msh",
+      "bytes": 6842288,
+      "sha256": "d55c975c98c1947c07b5206dc155358579c95a3332fdcd62faa3e1aad28a9616"
+    },
+    {
+      "path": "meshes/G04/G04_Mechanical_solid_fine.msh",
+      "bytes": 42095361,
+      "sha256": "91c784601db7d6a4ee9dd92521f06d3f3fe12a8a0a56f67a9b5b5369658ea7ad"
+    },
+    {
+      "path": "meshes/G04/G04_Mechanical_solid_medium.msh",
+      "bytes": 18856284,
+      "sha256": "8e3446234ff50c0f007746d64821773b203963f3bc4174b66971447c1377646c"
+    },
+    {
+      "path": "meshes/G05/G05_Fluent_coarse.msh",
+      "bytes": 96955,
+      "sha256": "1720d04a7983f45f24e2eab71a4225fae1c2f1de84413b9291de73b1187bc28c"
+    },
+    {
+      "path": "meshes/G05/G05_Fluent_fine.msh",
+      "bytes": 405865,
+      "sha256": "f6209ad9fb0c9a4c0780e46ab6faaadd00b7ea83e47aa40e63a1b1b537fa434d"
+    },
+    {
+      "path": "meshes/G05/G05_Fluent_medium.msh",
+      "bytes": 155947,
+      "sha256": "d595e86b2e3b0ed3c61d84f1e79478126656457ea906ffcc7c53277dd56428ed"
+    },
+    {
+      "path": "meshes/G05/G05_Mechanical_fragmented_coarse.brep",
+      "bytes": 3291149,
+      "sha256": "af7564518c4d26900e6bf74f93725804def059bd6c520cea69fa9a99247df133"
+    },
+    {
+      "path": "meshes/G05/G05_Mechanical_fragmented_fine.brep",
+      "bytes": 3291149,
+      "sha256": "af7564518c4d26900e6bf74f93725804def059bd6c520cea69fa9a99247df133"
+    },
+    {
+      "path": "meshes/G05/G05_Mechanical_fragmented_medium.brep",
+      "bytes": 3291149,
+      "sha256": "af7564518c4d26900e6bf74f93725804def059bd6c520cea69fa9a99247df133"
+    },
+    {
+      "path": "meshes/G05/G05_Mechanical_solid_coarse.msh",
+      "bytes": 5943068,
+      "sha256": "899f90dd41254440334453b2826db74f40e45718f67b69e134507fe42cbfbc86"
+    },
+    {
+      "path": "meshes/G05/G05_Mechanical_solid_fine.msh",
+      "bytes": 39523445,
+      "sha256": "da1d48d14c4b8f31bc2a2243ee42c262026388b36034bbc676a2eb73257f1807"
+    },
+    {
+      "path": "meshes/G05/G05_Mechanical_solid_medium.msh",
+      "bytes": 17475733,
+      "sha256": "6f1653595378291c454edcd1f3a04aa3b9afdfb4d70d8842c6b76067f9836902"
+    },
+    {
+      "path": "meshes/G06/G06_Fluent_coarse.msh",
+      "bytes": 115287,
+      "sha256": "84fc18d7dddcc157dd8a75a32eed9ca0c617b603564751e8f0091327e6671042"
+    },
+    {
+      "path": "meshes/G06/G06_Fluent_fine.msh",
+      "bytes": 415420,
+      "sha256": "9935b657df15151a8ade1449c461338fca4176cd87c1932b3fdc3e1a96141467"
+    },
+    {
+      "path": "meshes/G06/G06_Fluent_medium.msh",
+      "bytes": 176568,
+      "sha256": "e4d6d892bc151e2d59dd93ab2cfa36162d6e286c26b7bb37a9eb7158aadb82e9"
+    },
+    {
+      "path": "meshes/G06/G06_Mechanical_fragmented_coarse.brep",
+      "bytes": 3390107,
+      "sha256": "f2ce6ad214ceee2a3564da2204b7500116e3efee81c3722153b7fe4559a1a3ec"
+    },
+    {
+      "path": "meshes/G06/G06_Mechanical_fragmented_fine.brep",
+      "bytes": 3390107,
+      "sha256": "f2ce6ad214ceee2a3564da2204b7500116e3efee81c3722153b7fe4559a1a3ec"
+    },
+    {
+      "path": "meshes/G06/G06_Mechanical_fragmented_medium.brep",
+      "bytes": 3390107,
+      "sha256": "f2ce6ad214ceee2a3564da2204b7500116e3efee81c3722153b7fe4559a1a3ec"
+    },
+    {
+      "path": "meshes/G06/G06_Mechanical_solid_coarse.msh",
+      "bytes": 6201292,
+      "sha256": "e94d3c8f4f0221e44ecc62c20f894a83e2bcc1b9bc8616f82cbb102ae94b3c2f"
+    },
+    {
+      "path": "meshes/G06/G06_Mechanical_solid_fine.msh",
+      "bytes": 39775476,
+      "sha256": "bbdf6fc695cd78992edaf859a2fc0e68f3cf79338e60e4c80b445bdac5c9ead1"
+    },
+    {
+      "path": "meshes/G06/G06_Mechanical_solid_medium.msh",
+      "bytes": 17428231,
+      "sha256": "6909ce886be88ddf3dfed8d025d8af2e191bbf61127ea82212b000886be72224"
+    },
+    {
+      "path": "meshes/G07/G07_Fluent_coarse.msh",
+      "bytes": 70285,
+      "sha256": "720903cb19f686a0362903316a93e4533519ab1378c8bd721fd527b588cf966d"
+    },
+    {
+      "path": "meshes/G07/G07_Fluent_fine.msh",
+      "bytes": 256508,
+      "sha256": "8511a6c3aebd8702252f7563c0b7084ee3243e7d0240b413c0bfac64484911c6"
+    },
+    {
+      "path": "meshes/G07/G07_Fluent_medium.msh",
+      "bytes": 106918,
+      "sha256": "fbba3f3046e60001226e403f90be95ecc9c4fe87d47f60d41e4f21413f1c0225"
+    },
+    {
+      "path": "meshes/G07/G07_Mechanical_fragmented_coarse.brep",
+      "bytes": 1991974,
+      "sha256": "a8a688e6bb0ea4f892226c726b0bcde6c3996d86e90afa5177aba639a8c9decb"
+    },
+    {
+      "path": "meshes/G07/G07_Mechanical_fragmented_fine.brep",
+      "bytes": 1991974,
+      "sha256": "a8a688e6bb0ea4f892226c726b0bcde6c3996d86e90afa5177aba639a8c9decb"
+    },
+    {
+      "path": "meshes/G07/G07_Mechanical_fragmented_medium.brep",
+      "bytes": 1991974,
+      "sha256": "a8a688e6bb0ea4f892226c726b0bcde6c3996d86e90afa5177aba639a8c9decb"
+    },
+    {
+      "path": "meshes/G07/G07_Mechanical_solid_coarse.msh",
+      "bytes": 5784715,
+      "sha256": "af1b33cc451df32a957fce12b5c6c4e71cccf5cf887c3d8733d5153146ab5d22"
+    },
+    {
+      "path": "meshes/G07/G07_Mechanical_solid_fine.msh",
+      "bytes": 39895944,
+      "sha256": "b4ca6214c1143229a998c74b03f68ce0a18e980f83eceee8662a2e37d26e18f3"
+    },
+    {
+      "path": "meshes/G07/G07_Mechanical_solid_medium.msh",
+      "bytes": 16803405,
+      "sha256": "c634e8f6ce619c2004039d11e34a449fdcfa9577b5fe3b8641305f42d270d6c5"
+    },
+    {
+      "path": "meshes/G08/G08_Fluent_coarse.msh",
+      "bytes": 55832,
+      "sha256": "20665590b69c674d9d97be3b48ba86c998541d1cd3fe671aa3d68e704fa1d75d"
+    },
+    {
+      "path": "meshes/G08/G08_Fluent_fine.msh",
+      "bytes": 153372,
+      "sha256": "756cd67d74330c4e9f7b48cb565966e5ace2ecc402bfaab6a1c4c220fae32889"
+    },
+    {
+      "path": "meshes/G08/G08_Fluent_medium.msh",
+      "bytes": 80067,
+      "sha256": "a079e03dbae3e0592a57b2082379a692d6217d4bc298ef179cfe1454fb6615c2"
+    },
+    {
+      "path": "meshes/G08/G08_Mechanical_fragmented_coarse.brep",
+      "bytes": 713911,
+      "sha256": "29fd987d4b18d044731fbc5015c76ad52d9b076a089d86d0a9a3348f72ef8513"
+    },
+    {
+      "path": "meshes/G08/G08_Mechanical_fragmented_fine.brep",
+      "bytes": 713911,
+      "sha256": "29fd987d4b18d044731fbc5015c76ad52d9b076a089d86d0a9a3348f72ef8513"
+    },
+    {
+      "path": "meshes/G08/G08_Mechanical_fragmented_medium.brep",
+      "bytes": 713911,
+      "sha256": "29fd987d4b18d044731fbc5015c76ad52d9b076a089d86d0a9a3348f72ef8513"
+    },
+    {
+      "path": "meshes/G08/G08_Mechanical_solid_coarse.msh",
+      "bytes": 5560746,
+      "sha256": "ee91b4d8a28ec72c4259f2ae393af85e36aed3fd81e629329dea6e3a14fb0955"
+    },
+    {
+      "path": "meshes/G08/G08_Mechanical_solid_fine.msh",
+      "bytes": 34968418,
+      "sha256": "89ab715830d015c0b08823fef084bf434ea0d45ea14512d8a63c5feb7417e2f2"
+    },
+    {
+      "path": "meshes/G08/G08_Mechanical_solid_medium.msh",
+      "bytes": 15696211,
+      "sha256": "ab009c5defe36c7975e13dbd5b2acd7baed618cffbae7ee919d5fc859b3d7f03"
+    },
+    {
+      "path": "meshes/G09/G09_Fluent_coarse.msh",
+      "bytes": 264464,
+      "sha256": "ae94d168b00de21138763e05f2dcf407533fbb5abe0a35dd8b8e07bda0ffc15f"
+    },
+    {
+      "path": "meshes/G09/G09_Fluent_fine.msh",
+      "bytes": 1087176,
+      "sha256": "e03b1520186054ce880240ad1c2f6031911e5bea99c25e2cbb50ed1a6eb3c2b2"
+    },
+    {
+      "path": "meshes/G09/G09_Fluent_medium.msh",
+      "bytes": 449233,
+      "sha256": "620f1a56b24d5428e8438d9e95a812754f49d13e888debc493fdc32f35d0a1f1"
+    },
+    {
+      "path": "meshes/G09/G09_Mechanical_fragmented_coarse.brep",
+      "bytes": 3867122,
+      "sha256": "12fc30a1901ea257ad996e2ca61d7d1c9ce4dcaa65d90abdb28bbea3e6d777c6"
+    },
+    {
+      "path": "meshes/G09/G09_Mechanical_fragmented_fine.brep",
+      "bytes": 3867122,
+      "sha256": "12fc30a1901ea257ad996e2ca61d7d1c9ce4dcaa65d90abdb28bbea3e6d777c6"
+    },
+    {
+      "path": "meshes/G09/G09_Mechanical_fragmented_medium.brep",
+      "bytes": 3867122,
+      "sha256": "12fc30a1901ea257ad996e2ca61d7d1c9ce4dcaa65d90abdb28bbea3e6d777c6"
+    },
+    {
+      "path": "meshes/G09/G09_Mechanical_solid_coarse.msh",
+      "bytes": 18088090,
+      "sha256": "c53dfbb73eb9fde6714037ae0e5f38be2f63812b4ec282a13573052696e3e6e1"
+    },
+    {
+      "path": "meshes/G09/G09_Mechanical_solid_fine.msh",
+      "bytes": 121425371,
+      "sha256": "31577a7236c2659e7de6850e77971776abf77dd91e557128fa8ba5ffe781ff1d"
+    },
+    {
+      "path": "meshes/G09/G09_Mechanical_solid_medium.msh",
+      "bytes": 53129764,
+      "sha256": "7f4b04aab228965f62e7b2b79be12ca01ad46448833dc7cd33f2712011e47c73"
+    },
+    {
+      "path": "meshes/G10/G10_Fluent_coarse.msh",
+      "bytes": 207587,
+      "sha256": "71ec06f0396bdc44be6bccde97cf8c11777b97ade698fd4e251e675b67eafbf8"
+    },
+    {
+      "path": "meshes/G10/G10_Fluent_fine.msh",
+      "bytes": 877345,
+      "sha256": "d7340b1998dfb48045764bcb7afc16c3d84319a1d654110f269e949f3ba3f901"
+    },
+    {
+      "path": "meshes/G10/G10_Fluent_medium.msh",
+      "bytes": 393916,
+      "sha256": "7908ee5a6a7d6fb44fcf4ad2c92372e71c18ab38cb7516a3ccc4461a017fe970"
+    },
+    {
+      "path": "meshes/G10/G10_Mechanical_fragmented_coarse.brep",
+      "bytes": 9919987,
+      "sha256": "aa29d4dc1da5ef03feaec071b3aaa4890fad9609799535a5d72618c4b3d161e0"
+    },
+    {
+      "path": "meshes/G10/G10_Mechanical_fragmented_fine.brep",
+      "bytes": 9919987,
+      "sha256": "aa29d4dc1da5ef03feaec071b3aaa4890fad9609799535a5d72618c4b3d161e0"
+    },
+    {
+      "path": "meshes/G10/G10_Mechanical_fragmented_medium.brep",
+      "bytes": 9919987,
+      "sha256": "aa29d4dc1da5ef03feaec071b3aaa4890fad9609799535a5d72618c4b3d161e0"
+    },
+    {
+      "path": "meshes/G10/G10_Mechanical_solid_coarse.msh",
+      "bytes": 19292147,
+      "sha256": "0b1bb8e45ed2913f5397a3ab521b248dbcf3a35206fae703248cf06a1d312cd7"
+    },
+    {
+      "path": "meshes/G10/G10_Mechanical_solid_fine.msh",
+      "bytes": 136736841,
+      "sha256": "f8b295b5a3e6a7fb1fef1c96677a6e99851376d3304b8de25f2644f5eeadad51"
+    },
+    {
+      "path": "meshes/G10/G10_Mechanical_solid_medium.msh",
+      "bytes": 59287030,
+      "sha256": "0bc17f7502deebb8bac83e9b20adc0d6f09803eaf9148fe8d6f2b0c074c7e0cd"
+    },
+    {
+      "path": "meshes/G11/G11_Fluent_coarse.msh",
+      "bytes": 275975,
+      "sha256": "ba04c1b42798d0abdef20cf6aedd3301d85baf01dd08cb31f5ee8de837389c65"
+    },
+    {
+      "path": "meshes/G11/G11_Fluent_fine.msh",
+      "bytes": 987503,
+      "sha256": "afd3d77b3acf5b544d249d805c015702b1d0631d477d4fe7afa90dbb11e6b537"
+    },
+    {
+      "path": "meshes/G11/G11_Fluent_medium.msh",
+      "bytes": 437517,
+      "sha256": "91c12574c6994f4ad6828eb14e2d33eca992052f8bf3b14c4963aabb3b9cda06"
+    },
+    {
+      "path": "meshes/G11/G11_Mechanical_fragmented_coarse.brep",
+      "bytes": 7165800,
+      "sha256": "6afbb8fb31b8c1b18a7a88a37ad751774389556afd122ffbff1e9394b7cfefa5"
+    },
+    {
+      "path": "meshes/G11/G11_Mechanical_fragmented_fine.brep",
+      "bytes": 7165800,
+      "sha256": "6afbb8fb31b8c1b18a7a88a37ad751774389556afd122ffbff1e9394b7cfefa5"
+    },
+    {
+      "path": "meshes/G11/G11_Mechanical_fragmented_medium.brep",
+      "bytes": 7165800,
+      "sha256": "6afbb8fb31b8c1b18a7a88a37ad751774389556afd122ffbff1e9394b7cfefa5"
+    },
+    {
+      "path": "meshes/G11/G11_Mechanical_solid_coarse.msh",
+      "bytes": 18820011,
+      "sha256": "9093f470c07e81e71733271ff7b68981cc5d3aa94c91973985920ec719fa48e1"
+    },
+    {
+      "path": "meshes/G11/G11_Mechanical_solid_fine.msh",
+      "bytes": 127788122,
+      "sha256": "73f3570b4e92ca12cc14e5a1e1b85cebe906c34ed74b53c6d89cde53681ab28f"
+    },
+    {
+      "path": "meshes/G11/G11_Mechanical_solid_medium.msh",
+      "bytes": 56713979,
+      "sha256": "1a8a77150db869857a92df2a0bb2f1e031041087f92a43c39eb3e218ddef31d3"
+    },
+    {
+      "path": "meshes/G12/G12_Fluent_coarse.msh",
+      "bytes": 87367,
+      "sha256": "cc04a28b008d1718bb2d208afde5b19b80717c3e5d3386ce20f4fbdd1a00d599"
+    },
+    {
+      "path": "meshes/G12/G12_Fluent_fine.msh",
+      "bytes": 401964,
+      "sha256": "13ffd3e3a7be3b3dd433bd78d2c550ddf7eaafdc5439df96d2dcf036e9dbb148"
+    },
+    {
+      "path": "meshes/G12/G12_Fluent_medium.msh",
+      "bytes": 177639,
+      "sha256": "041c4611c64cfb659b63b1ec28084902a5b53356e4c3363c1b7ba7a34cf539e8"
+    },
+    {
+      "path": "meshes/G12/G12_Mechanical_fragmented_coarse.brep",
+      "bytes": 1347706,
+      "sha256": "1d91c75143fcd7572ba58f85041d8f1399711dbc9bc6e7daa062b5d5c0ceda70"
+    },
+    {
+      "path": "meshes/G12/G12_Mechanical_fragmented_fine.brep",
+      "bytes": 1347706,
+      "sha256": "1d91c75143fcd7572ba58f85041d8f1399711dbc9bc6e7daa062b5d5c0ceda70"
+    },
+    {
+      "path": "meshes/G12/G12_Mechanical_fragmented_medium.brep",
+      "bytes": 1347706,
+      "sha256": "1d91c75143fcd7572ba58f85041d8f1399711dbc9bc6e7daa062b5d5c0ceda70"
+    },
+    {
+      "path": "meshes/G12/G12_Mechanical_solid_coarse.msh",
+      "bytes": 7049880,
+      "sha256": "e0d4088461ea761243c1fa159af761dfc90e1b561d768215b39f38717d1e56d3"
+    },
+    {
+      "path": "meshes/G12/G12_Mechanical_solid_fine.msh",
+      "bytes": 45572502,
+      "sha256": "e8f658895b2747b3baece1ee0b94fccf17092f1fda21b9b641b6791247b52262"
+    },
+    {
+      "path": "meshes/G12/G12_Mechanical_solid_medium.msh",
+      "bytes": 22255860,
+      "sha256": "4c368ffc0bd4d97b8df0fa373bf74f9f9b0c1edbbfbe9e4096af4b8a24f4e0f6"
+    },
+    {
+      "path": "previews/cli_smoke_02/G02/CAPSULE_CORE_BOUNDARY.vtp",
+      "bytes": 65493,
+      "sha256": "7b2624b8b7db10898d118821114f5980e5c3cc85f8c7e0385ddea41b8ffe2fa4"
+    },
+    {
+      "path": "previews/cli_smoke_02/G02/CAPSULE_SHELL_BOUNDARY.vtp",
+      "bytes": 69565,
+      "sha256": "6a90fc2ba8ea020a632297d101d0423fcc3e80b3c61d2c7783bc0ececb25c270"
+    },
+    {
+      "path": "previews/cli_smoke_02/G02/crack_only.png",
+      "bytes": 14911,
+      "sha256": "28a6676ec8613d9c7b2244f6044912b449f3718993953da73759abd759c45685"
+    },
+    {
+      "path": "previews/cli_smoke_02/G02/front.png",
+      "bytes": 59654,
+      "sha256": "4684563912a83543d240edbd0dabf3a7141e23878a5520b5475d10af2c150039"
+    },
+    {
+      "path": "previews/cli_smoke_02/G02/interactive.html",
+      "bytes": 238849,
+      "sha256": "7f801dbf31ad15340aa2966da3ca09161268e2476e72e6dba4a6f4a3b3eb4d38"
+    },
+    {
+      "path": "previews/cli_smoke_02/G02/isometric.png",
+      "bytes": 62984,
+      "sha256": "1fcb07b6e8cf440d283925afb92ab2095e647a9feee41ca3da0d093ba87efd93"
+    },
+    {
+      "path": "previews/cli_smoke_02/G02/MATRIX_CRACK.vtp",
+      "bytes": 62730,
+      "sha256": "d9088a9bddd2d16ce4ef9c5c0a27e091fc6a2c2ad68344ce64fb73a057d34dbf"
+    },
+    {
+      "path": "previews/cli_smoke_02/G02/MATRIX_EPOXY_BOUNDARY.vtp",
+      "bytes": 100543,
+      "sha256": "44c85ef3bc0bead04ea4731c8b1d2ef4f7040768e720f1fbdc0d58da9cfe3081"
+    },
+    {
+      "path": "previews/cli_smoke_02/G02/section.png",
+      "bytes": 60393,
+      "sha256": "eff12df0609b022e6821d915ed0a31b2bd2f531e0b4eb2bbac7d55ade5488998"
+    },
+    {
+      "path": "previews/cli_smoke_02/G02/side.png",
+      "bytes": 55086,
+      "sha256": "37a8e6fb4d109bd4d6d6877d418646b50f3e9a0d9c166bf3515c8e48797400b5"
+    },
+    {
+      "path": "previews/cli_smoke_02/G02/top.png",
+      "bytes": 55470,
+      "sha256": "f371bcd8eec8e5dbb57121e84aa45bd29f63f350802eff84706f1f3003ef8bc7"
+    },
+    {
+      "path": "previews/cli_smoke_02/G02/transparent.png",
+      "bytes": 62984,
+      "sha256": "1fcb07b6e8cf440d283925afb92ab2095e647a9feee41ca3da0d093ba87efd93"
+    },
+    {
+      "path": "previews/G01/CAPSULE_CORE_BOUNDARY.vtp",
+      "bytes": 64005,
+      "sha256": "dac3bfd58eaac6e6fcda88746a191cd7d0e5fa0db5b0ec14234e89bdd506bb62"
+    },
+    {
+      "path": "previews/G01/CAPSULE_SHELL_BOUNDARY.vtp",
+      "bytes": 68077,
+      "sha256": "6bf6abe1a4382e307ad6e6cec340bcdecbf5b90d8f7df8d297f09f2f3734ec9f"
+    },
+    {
+      "path": "previews/G01/crack_only.png",
+      "bytes": 14496,
+      "sha256": "8168f85e2b46411f7946ee0185d61a84ab269c6ad6256780b96299670d5cc3b0"
+    },
+    {
+      "path": "previews/G01/cutaway.png",
+      "bytes": 50392,
+      "sha256": "4f4c8a76295651b3e322d1267eca4101cd25881918c21f5511639a8f47ca8d1a"
+    },
+    {
+      "path": "previews/G01/front.png",
+      "bytes": 59686,
+      "sha256": "15ff6499149d72a220888a300d31c908a242f67c2694e436fc1454444b3bd780"
+    },
+    {
+      "path": "previews/G01/interactive.html",
+      "bytes": 227152,
+      "sha256": "962022046bea66bacf314690a2550224d0d46645db41b10485993251b8ff1a5b"
+    },
+    {
+      "path": "previews/G01/isometric.png",
+      "bytes": 62957,
+      "sha256": "d5b65d09b8b9c858652b07d3b1a1cb5c88cc0f7ec49bf32434c032b1166c7fbc"
+    },
+    {
+      "path": "previews/G01/MATRIX_CRACK.vtp",
+      "bytes": 61246,
+      "sha256": "3a20ab51cf0d2e3df98c48261c0bb4778f00b879e925629b30084139f7859bb2"
+    },
+    {
+      "path": "previews/G01/MATRIX_EPOXY_BOUNDARY.vtp",
+      "bytes": 98203,
+      "sha256": "5886b2f0e3f525f7ef32532b2f3664c76cca8a8d90aa69638389cffdeb00294e"
+    },
+    {
+      "path": "previews/G01/path_network.png",
+      "bytes": 13170,
+      "sha256": "94b999302840d64b6220bbddae735683b9a95d638622d635682126b7b3794192"
+    },
+    {
+      "path": "previews/G01/section.png",
+      "bytes": 59881,
+      "sha256": "2759e65cb58c44861d41a69d1a5fa721ed8b0b80022767e3fcdbc7e7bb535463"
+    },
+    {
+      "path": "previews/G01/side.png",
+      "bytes": 54206,
+      "sha256": "bef1d863c029b75857e2736ba66bb7942e936f0c7e952489fe310f8f71f8e233"
+    },
+    {
+      "path": "previews/G01/solid_mesh_section.png",
+      "bytes": 552039,
+      "sha256": "9ada9c9819333717a576bff1b2cf077daacf8edfe753b9f25eac675308c3fe05"
+    },
+    {
+      "path": "previews/G01/top.png",
+      "bytes": 54164,
+      "sha256": "2583db674f254093049bd217693eeb5fce4e0a823e7a5c2a8e4bbc05661fe6c8"
+    },
+    {
+      "path": "previews/G01/transparent.png",
+      "bytes": 62957,
+      "sha256": "d5b65d09b8b9c858652b07d3b1a1cb5c88cc0f7ec49bf32434c032b1166c7fbc"
+    },
+    {
+      "path": "previews/G02/CAPSULE_CORE_BOUNDARY.vtp",
+      "bytes": 65493,
+      "sha256": "7b2624b8b7db10898d118821114f5980e5c3cc85f8c7e0385ddea41b8ffe2fa4"
+    },
+    {
+      "path": "previews/G02/CAPSULE_SHELL_BOUNDARY.vtp",
+      "bytes": 69565,
+      "sha256": "6a90fc2ba8ea020a632297d101d0423fcc3e80b3c61d2c7783bc0ececb25c270"
+    },
+    {
+      "path": "previews/G02/crack_only.png",
+      "bytes": 14911,
+      "sha256": "28a6676ec8613d9c7b2244f6044912b449f3718993953da73759abd759c45685"
+    },
+    {
+      "path": "previews/G02/cutaway.png",
+      "bytes": 51909,
+      "sha256": "c50e263e892be7941440f765459f1ad11f95ea384deedfd11fd5b24dc161050c"
+    },
+    {
+      "path": "previews/G02/front.png",
+      "bytes": 59654,
+      "sha256": "4684563912a83543d240edbd0dabf3a7141e23878a5520b5475d10af2c150039"
+    },
+    {
+      "path": "previews/G02/interactive.html",
+      "bytes": 238849,
+      "sha256": "7f801dbf31ad15340aa2966da3ca09161268e2476e72e6dba4a6f4a3b3eb4d38"
+    },
+    {
+      "path": "previews/G02/isometric.png",
+      "bytes": 62984,
+      "sha256": "1fcb07b6e8cf440d283925afb92ab2095e647a9feee41ca3da0d093ba87efd93"
+    },
+    {
+      "path": "previews/G02/MATRIX_CRACK.vtp",
+      "bytes": 62730,
+      "sha256": "d9088a9bddd2d16ce4ef9c5c0a27e091fc6a2c2ad68344ce64fb73a057d34dbf"
+    },
+    {
+      "path": "previews/G02/MATRIX_EPOXY_BOUNDARY.vtp",
+      "bytes": 100543,
+      "sha256": "44c85ef3bc0bead04ea4731c8b1d2ef4f7040768e720f1fbdc0d58da9cfe3081"
+    },
+    {
+      "path": "previews/G02/path_network.png",
+      "bytes": 13964,
+      "sha256": "d9ea1a3efeb1390429e428f88dad9b5d2dcdd3d17faa0a4ddc2abff44cf17974"
+    },
+    {
+      "path": "previews/G02/section.png",
+      "bytes": 60393,
+      "sha256": "eff12df0609b022e6821d915ed0a31b2bd2f531e0b4eb2bbac7d55ade5488998"
+    },
+    {
+      "path": "previews/G02/side.png",
+      "bytes": 55086,
+      "sha256": "37a8e6fb4d109bd4d6d6877d418646b50f3e9a0d9c166bf3515c8e48797400b5"
+    },
+    {
+      "path": "previews/G02/top.png",
+      "bytes": 55470,
+      "sha256": "f371bcd8eec8e5dbb57121e84aa45bd29f63f350802eff84706f1f3003ef8bc7"
+    },
+    {
+      "path": "previews/G02/transparent.png",
+      "bytes": 62984,
+      "sha256": "1fcb07b6e8cf440d283925afb92ab2095e647a9feee41ca3da0d093ba87efd93"
+    },
+    {
+      "path": "previews/G03/CAPSULE_CORE_BOUNDARY.vtp",
+      "bytes": 66593,
+      "sha256": "ff2c2f5c13cdb04ab307be875dd519145d6dfbfd31aec66aef503800ab7acd30"
+    },
+    {
+      "path": "previews/G03/CAPSULE_SHELL_BOUNDARY.vtp",
+      "bytes": 70706,
+      "sha256": "503f2236952e6405c1a05dedaf667d992ecb635581262f01b7a87ac32ed8d192"
+    },
+    {
+      "path": "previews/G03/crack_only.png",
+      "bytes": 14965,
+      "sha256": "265efddf738ce37574b7adf1826ac64ec6d4fec0740374a8c27dbb5c060b0b61"
+    },
+    {
+      "path": "previews/G03/cutaway.png",
+      "bytes": 58012,
+      "sha256": "02a6420423a4183420ddc6f3ab61082d1f2c6cc48a9d21fc34005bb5513e1e9c"
+    },
+    {
+      "path": "previews/G03/front.png",
+      "bytes": 61038,
+      "sha256": "b5cd7340c48ede2eaa6f1a4da1397af0e15476d8de69700c11831505d714ad6f"
+    },
+    {
+      "path": "previews/G03/interactive.html",
+      "bytes": 205858,
+      "sha256": "28bc62a4ff12fbdbadd67150a1d554d493fd52e334643ba84dfc99089afc11b0"
+    },
+    {
+      "path": "previews/G03/isometric.png",
+      "bytes": 67290,
+      "sha256": "1864b78fcaecf3eb74094d6f5680ff18784a27d2cf24e999b64c1701ae583f8c"
+    },
+    {
+      "path": "previews/G03/MATRIX_CRACK.vtp",
+      "bytes": 63217,
+      "sha256": "872e79b32b27890759a5cdc73cd6e280721fe3ca9ec058ed88ba7a0987b64c21"
+    },
+    {
+      "path": "previews/G03/MATRIX_EPOXY_BOUNDARY.vtp",
+      "bytes": 94224,
+      "sha256": "b63be664d4075c899844babc8bba8a3784e8caace7ff2d3a5f437d753f77d61f"
+    },
+    {
+      "path": "previews/G03/path_network.png",
+      "bytes": 14405,
+      "sha256": "ac8d8315a54309e8fae057e96bbe9ae3cc1fa831e3365a1d192cee6d1f57ce55"
+    },
+    {
+      "path": "previews/G03/section.png",
+      "bytes": 62348,
+      "sha256": "a335c404c1303da81200f64644d1c0ca3c635157ce498850b9341b0b150eefc4"
+    },
+    {
+      "path": "previews/G03/side.png",
+      "bytes": 54964,
+      "sha256": "f55cfc7018bf50ccc356475dafb31f8545ae8da191bfa61d0b8da2b8fe4a4fec"
+    },
+    {
+      "path": "previews/G03/top.png",
+      "bytes": 55538,
+      "sha256": "b7ccc96ba56bcb9123037ee6425c78a15e3061f8c3fee9922a6b4540566648d9"
+    },
+    {
+      "path": "previews/G03/transparent.png",
+      "bytes": 67290,
+      "sha256": "1864b78fcaecf3eb74094d6f5680ff18784a27d2cf24e999b64c1701ae583f8c"
+    },
+    {
+      "path": "previews/G04/CAPSULE_CORE_BOUNDARY.vtp",
+      "bytes": 66938,
+      "sha256": "499ede368f6177be7fc7cd37853dfb81d63c268dce21100afdc1e26a6fcc2945"
+    },
+    {
+      "path": "previews/G04/CAPSULE_SHELL_BOUNDARY.vtp",
+      "bytes": 71102,
+      "sha256": "202e1c8391a3e083bdae1452b5a8bc4a69abcb216ec0ec476cb9bf18b5f7c7a9"
+    },
+    {
+      "path": "previews/G04/crack_only.png",
+      "bytes": 15616,
+      "sha256": "7a1337355efd533c4c004a330e91153e2ac1a8987473abc204125ae2711cbb3d"
+    },
+    {
+      "path": "previews/G04/cutaway.png",
+      "bytes": 52692,
+      "sha256": "6c67d1a2295592bce445faa5f73af08f1bcbc81c549fe582b0f26201e888bac3"
+    },
+    {
+      "path": "previews/G04/front.png",
+      "bytes": 61482,
+      "sha256": "2080aad699cb7c3957ed2aa3554c4f6c5b10c772fba244f7d5160ca26196dbee"
+    },
+    {
+      "path": "previews/G04/interactive.html",
+      "bytes": 262075,
+      "sha256": "810776f5298d1d03ee7a8a8728327e8169aee670b7276e085427dd6e66dc92c0"
+    },
+    {
+      "path": "previews/G04/isometric.png",
+      "bytes": 63018,
+      "sha256": "13871fff483059946ae68b66217f5490cf5670484747413cf039a0501533be58"
+    },
+    {
+      "path": "previews/G04/MATRIX_CRACK.vtp",
+      "bytes": 67920,
+      "sha256": "6096c5ca4ec3590de3bee90f7c880ccf461cf534864c918d04b1e8c3515332bc"
+    },
+    {
+      "path": "previews/G04/MATRIX_EPOXY_BOUNDARY.vtp",
+      "bytes": 101136,
+      "sha256": "27d0e20b33ef03b230916377b71c286ba4ed0f9cdc785d41f39f23fad79c9cb1"
+    },
+    {
+      "path": "previews/G04/path_network.png",
+      "bytes": 14246,
+      "sha256": "1f92b06b9900cccba48bf5c88e5e47d1145fb05588780c832e0ea83b708b87f1"
+    },
+    {
+      "path": "previews/G04/section.png",
+      "bytes": 60724,
+      "sha256": "d7cf3cd6cee055649a5a18575caedc15fb77f07460f95cd0595623124682e30f"
+    },
+    {
+      "path": "previews/G04/side.png",
+      "bytes": 56422,
+      "sha256": "cdda8a2fa0f97242b77b3c8db400daa9ee20bf579db69790c2e969ab6394880f"
+    },
+    {
+      "path": "previews/G04/top.png",
+      "bytes": 55839,
+      "sha256": "9ac85251b11c0ccd5437001c7705508a686da3c724007a3db60f7e9f72d17686"
+    },
+    {
+      "path": "previews/G04/transparent.png",
+      "bytes": 63018,
+      "sha256": "13871fff483059946ae68b66217f5490cf5670484747413cf039a0501533be58"
+    },
+    {
+      "path": "previews/G05/CAPSULE_CORE_BOUNDARY.vtp",
+      "bytes": 61685,
+      "sha256": "1cf22ebd60f954ca72a69fa91834dee9ab8e1c2f093c7703a5ae45141f939f66"
+    },
+    {
+      "path": "previews/G05/CAPSULE_SHELL_BOUNDARY.vtp",
+      "bytes": 65809,
+      "sha256": "1b50ffe4701d1759c1c89c2e1b0aa1f4275eee1765bea7aa696dd9cb3ee18320"
+    },
+    {
+      "path": "previews/G05/crack_only.png",
+      "bytes": 14911,
+      "sha256": "5a570872605ebbed7f22658b0cdffa47873a52ffe3ff996dd242923d5ef9fe01"
+    },
+    {
+      "path": "previews/G05/cutaway.png",
+      "bytes": 51530,
+      "sha256": "9ee6cd17735e758c68b9968baeb23a2515d0d1d3b5115b2ed96e0646cb3b0585"
+    },
+    {
+      "path": "previews/G05/front.png",
+      "bytes": 60873,
+      "sha256": "f7d0e01734fbed10b67a135792f5f63971d96b836dfb2b8ee31fd46a0579a92c"
+    },
+    {
+      "path": "previews/G05/interactive.html",
+      "bytes": 227614,
+      "sha256": "ab5ba286e918f9fe2f924aac43d44ee9a4fbabe69d5f35f9af6144afe174ec0b"
+    },
+    {
+      "path": "previews/G05/isometric.png",
+      "bytes": 63218,
+      "sha256": "4008da005201c3cf7f47a310b6f15363a6ecfc656cac5eb766ce08c5e104748f"
+    },
+    {
+      "path": "previews/G05/MATRIX_CRACK.vtp",
+      "bytes": 58962,
+      "sha256": "9c378b0803255a3cbc4f0c2709c91daee03c14d2561b352ff80f253071ca13b9"
+    },
+    {
+      "path": "previews/G05/MATRIX_EPOXY_BOUNDARY.vtp",
+      "bytes": 94911,
+      "sha256": "80666c492abc2b2fc8180c3bce9bb9adf6c611dacf9f3a780624e35dd8030aa4"
+    },
+    {
+      "path": "previews/G05/path_network.png",
+      "bytes": 13479,
+      "sha256": "0554ad9ffef6d7bc038c15a18ce09d4411f21c6b4d91af59f22e509b25aef180"
+    },
+    {
+      "path": "previews/G05/section.png",
+      "bytes": 55504,
+      "sha256": "9514d8ed744e55f52997084b290b466cfcd559da9e90745671940548f1019c93"
+    },
+    {
+      "path": "previews/G05/side.png",
+      "bytes": 59496,
+      "sha256": "11fb19f5f7125f2f110bdc78ebb9d9fd408916a1e703a4dd4947a801f1ae1718"
+    },
+    {
+      "path": "previews/G05/top.png",
+      "bytes": 49434,
+      "sha256": "5ae64fb27d499b4da30f5847268695add61ad74af9b15b2ea29192725094ca18"
+    },
+    {
+      "path": "previews/G05/transparent.png",
+      "bytes": 63218,
+      "sha256": "4008da005201c3cf7f47a310b6f15363a6ecfc656cac5eb766ce08c5e104748f"
+    },
+    {
+      "path": "previews/G06/CAPSULE_CORE_BOUNDARY.vtp",
+      "bytes": 65705,
+      "sha256": "116469b30301e681059731e49c43b6834020f1f353d50302fbca0856919a6725"
+    },
+    {
+      "path": "previews/G06/CAPSULE_SHELL_BOUNDARY.vtp",
+      "bytes": 69845,
+      "sha256": "5d400d4de0e7af271a89b63ca5031efef84e9a1dd143271ec0570b538241f63f"
+    },
+    {
+      "path": "previews/G06/crack_only.png",
+      "bytes": 15080,
+      "sha256": "9fc1cce32d859304023504c595348884f6febc99b8ba4a0c539d9f671082c804"
+    },
+    {
+      "path": "previews/G06/cutaway.png",
+      "bytes": 52430,
+      "sha256": "928eaadfcb99413ee9b3ac304bd5e2252726ec5960ce10d0eec50ac25a1c9fbe"
+    },
+    {
+      "path": "previews/G06/front.png",
+      "bytes": 60757,
+      "sha256": "c86c9fa86ad521266cf766508d8b1b2b90dbb7ba2c1c158d6bc63fff8f9cb0c7"
+    },
+    {
+      "path": "previews/G06/interactive.html",
+      "bytes": 239404,
+      "sha256": "e5dbedab1de27145c50a95448b99f67c41156c16e1b1c0114c1331f7ba5ebe17"
+    },
+    {
+      "path": "previews/G06/isometric.png",
+      "bytes": 62676,
+      "sha256": "b8d2d396409b86334212272f3820fd64ca3b7f888b60337f5417e902be193407"
+    },
+    {
+      "path": "previews/G06/MATRIX_CRACK.vtp",
+      "bytes": 62970,
+      "sha256": "9762ed1df891a9d31985a61d2efa2956a3625d329ec6a1c70f765e54a519ba5a"
+    },
+    {
+      "path": "previews/G06/MATRIX_EPOXY_BOUNDARY.vtp",
+      "bytes": 100019,
+      "sha256": "849b094d55f7c877a971eeef076930442cc8e4a326ca7ae4ccc80c12d96f96fa"
+    },
+    {
+      "path": "previews/G06/path_network.png",
+      "bytes": 14006,
+      "sha256": "12d78b85629baed806091b7a704a746fc70b764341fa4e8f90f4050755ab685b"
+    },
+    {
+      "path": "previews/G06/section.png",
+      "bytes": 55299,
+      "sha256": "575aa543e9ef7731ee28844518ff11d9fcfce191d34a5b155e5ff4982430c3ed"
+    },
+    {
+      "path": "previews/G06/side.png",
+      "bytes": 59895,
+      "sha256": "5f318333540f0d0deb571fbd07b5a800e1e8b1b488ed7fabb2913490a9ee4989"
+    },
+    {
+      "path": "previews/G06/top.png",
+      "bytes": 50367,
+      "sha256": "56ba67b9cbb436b5587db6f00f5efcbe538d9b498b8a21e5e911eff4262c0f8b"
+    },
+    {
+      "path": "previews/G06/transparent.png",
+      "bytes": 62676,
+      "sha256": "b8d2d396409b86334212272f3820fd64ca3b7f888b60337f5417e902be193407"
+    },
+    {
+      "path": "previews/G07/CAPSULE_CORE_BOUNDARY.vtp",
+      "bytes": 61238,
+      "sha256": "ba724bd15316277fb222baaad170b664fde99f7a85cc953ce5879d8f81096a95"
+    },
+    {
+      "path": "previews/G07/CAPSULE_SHELL_BOUNDARY.vtp",
+      "bytes": 65151,
+      "sha256": "d5d88606219ca3f05b6e20aa954aa6e0048056e56419f2e0aa48b36af2a82456"
+    },
+    {
+      "path": "previews/G07/crack_only.png",
+      "bytes": 15114,
+      "sha256": "20f959c9d29503d695534c9d77405e8fadb4f9ab0ca1d79f61230a51811f221b"
+    },
+    {
+      "path": "previews/G07/cutaway.png",
+      "bytes": 55974,
+      "sha256": "1562b0775b5d415488397d2c69e40d9d6895408a9fa46fa0dd1ef9f27302c743"
+    },
+    {
+      "path": "previews/G07/front.png",
+      "bytes": 44847,
+      "sha256": "1f3726abc42ef59cd3340bab824fcef8dad63d0e6f221a4e3610409b248f78aa"
+    },
+    {
+      "path": "previews/G07/interactive.html",
+      "bytes": 207385,
+      "sha256": "51c89929c30aa60fb9ac4d1f22caad8b6ffeeeee3e1d21fb4cce6bd239cf5ea7"
+    },
+    {
+      "path": "previews/G07/isometric.png",
+      "bytes": 56944,
+      "sha256": "8c7ec31bee49f45e92fd8f5e004316692152f1a7a593c20328e83cb47f30aad2"
+    },
+    {
+      "path": "previews/G07/MATRIX_CRACK.vtp",
+      "bytes": 57926,
+      "sha256": "b470f7eb448510e375da95852aa105ba78e2416b007ab4c8bae30d513c6106ec"
+    },
+    {
+      "path": "previews/G07/MATRIX_EPOXY_BOUNDARY.vtp",
+      "bytes": 89041,
+      "sha256": "8200efa49248cc977c0aeb9c002ca5a7e342c9ce933f335db674ce51697a54a7"
+    },
+    {
+      "path": "previews/G07/path_network.png",
+      "bytes": 14410,
+      "sha256": "490a30c0163a2da4e57166f316fa374923175b0d6730cfa390a6ea0a72148b1a"
+    },
+    {
+      "path": "previews/G07/section.png",
+      "bytes": 52906,
+      "sha256": "a1de920503079730de19f0f853b7eb173ad712bed22a0e6a7b8a3668d10f84c4"
+    },
+    {
+      "path": "previews/G07/side.png",
+      "bytes": 43007,
+      "sha256": "6d3b8dd15c1975214ff3bf92cbab101a4513656e08d803dcb169d1139e56eafc"
+    },
+    {
+      "path": "previews/G07/top.png",
+      "bytes": 50138,
+      "sha256": "c8f4f62fa6db0797af3d1768f97109c086f9c264753a2c3e86de7fcb81b37abb"
+    },
+    {
+      "path": "previews/G07/transparent.png",
+      "bytes": 56944,
+      "sha256": "8c7ec31bee49f45e92fd8f5e004316692152f1a7a593c20328e83cb47f30aad2"
+    },
+    {
+      "path": "previews/G08/CAPSULE_CORE_BOUNDARY.vtp",
+      "bytes": 56185,
+      "sha256": "723e807ddebbaa7b9fc0d7aeb1e65274ae551933281178cea06f85321cbb2103"
+    },
+    {
+      "path": "previews/G08/CAPSULE_SHELL_BOUNDARY.vtp",
+      "bytes": 59917,
+      "sha256": "41a89d93b69b656e593c91374d7200862c3f167b308c2a386c42b8afc98485fb"
+    },
+    {
+      "path": "previews/G08/crack_only.png",
+      "bytes": 15078,
+      "sha256": "8ae212ab5b998be6808d1b888b3477c3b18454613d366f7e6f1062bb38aca0f8"
+    },
+    {
+      "path": "previews/G08/cutaway.png",
+      "bytes": 46335,
+      "sha256": "9dc8d6c2d2eb1e82dc7a3f603de26e21ae9020d5182ff1d0818af609e0098ffc"
+    },
+    {
+      "path": "previews/G08/front.png",
+      "bytes": 36931,
+      "sha256": "ac67b6398a7b2435f5415888d2b8f6edea08e8ebcee8df1fede116d4b0902da0"
+    },
+    {
+      "path": "previews/G08/interactive.html",
+      "bytes": 243248,
+      "sha256": "110aef445f133a8f36214f96dcbde57c96bf0dd46942ac00278dced512d9b854"
+    },
+    {
+      "path": "previews/G08/isometric.png",
+      "bytes": 47575,
+      "sha256": "f05c32c4004e00acb86021a89beefd4ad586049e156d7a4b1d9ebc589185895c"
+    },
+    {
+      "path": "previews/G08/MATRIX_CRACK.vtp",
+      "bytes": 53546,
+      "sha256": "0222a9777de226891acb4e490b5c37de1e7ad26e58b0140dbb6788ee11045162"
+    },
+    {
+      "path": "previews/G08/MATRIX_EPOXY_BOUNDARY.vtp",
+      "bytes": 84535,
+      "sha256": "d5c3e7e5df5fee938a56f5e8b4274b1d02b0a2deda82bbc85778b6e697c33255"
+    },
+    {
+      "path": "previews/G08/path_network.png",
+      "bytes": 14103,
+      "sha256": "476614f13ddde21c4eb9974d3937325bc75d0f056331a4eba851088e25e417ad"
+    },
+    {
+      "path": "previews/G08/section.png",
+      "bytes": 48951,
+      "sha256": "d7e14d8cceeb702d57192322619be9702aa300d06c4599188b0b2869f204556c"
+    },
+    {
+      "path": "previews/G08/side.png",
+      "bytes": 34190,
+      "sha256": "f9f28ba739f4b0c03b6181586e70daa149b9133ff0198cee9323570ec183daf2"
+    },
+    {
+      "path": "previews/G08/top.png",
+      "bytes": 23429,
+      "sha256": "d20cbf71760eb87ad9a3ce8207ad92650cde6cb092a46cb9db2cc4ffe4512e60"
+    },
+    {
+      "path": "previews/G08/transparent.png",
+      "bytes": 47575,
+      "sha256": "f05c32c4004e00acb86021a89beefd4ad586049e156d7a4b1d9ebc589185895c"
+    },
+    {
+      "path": "previews/G09/CAPSULE_CORE_BOUNDARY.vtp",
+      "bytes": 170739,
+      "sha256": "f1806d8637d1a9c07e1e59b18c10bdb3fac86fb1ad2a3ec93357f39752995894"
+    },
+    {
+      "path": "previews/G09/CAPSULE_SHELL_BOUNDARY.vtp",
+      "bytes": 183131,
+      "sha256": "e829f552c8ea25c452f48ca8d4b37fc7d1d41ef4a3057b180fd9c70bc600f3db"
+    },
+    {
+      "path": "previews/G09/crack_only.png",
+      "bytes": 14025,
+      "sha256": "1bda6289e16dab9fd0f4425cb7c1e817766afd244b20c02869227d2f3e3575df"
+    },
+    {
+      "path": "previews/G09/cutaway.png",
+      "bytes": 69923,
+      "sha256": "8bb4b9e7a0fc466f6d04349b3d759adf2d6a5db2e91d0b65449be8c36e241058"
+    },
+    {
+      "path": "previews/G09/front.png",
+      "bytes": 75174,
+      "sha256": "08cb7a45b4b6babb0a1a52801e8c99ad7533ae67d1b8cf082b489761a678537a"
+    },
+    {
+      "path": "previews/G09/interactive.html",
+      "bytes": 592232,
+      "sha256": "4870df69f514cf7a06759162fdb890a45899a91fccf36616a164a979b50b66d5"
+    },
+    {
+      "path": "previews/G09/isometric.png",
+      "bytes": 88957,
+      "sha256": "3f2f584b1c557ffcbaede3c031406dee7422b236235b625ff3a46e746f2bf726"
+    },
+    {
+      "path": "previews/G09/MATRIX_CRACK.vtp",
+      "bytes": 166672,
+      "sha256": "66607b0bfdf0942da3fff6628ead16babdad61cf69097e100f84ad945ce046c4"
+    },
+    {
+      "path": "previews/G09/MATRIX_EPOXY_BOUNDARY.vtp",
+      "bytes": 245825,
+      "sha256": "fb1e0ce15fade926cbe59c3f11d13b9b20c359edf16e8e7a71322f02a49496e7"
+    },
+    {
+      "path": "previews/G09/path_network.png",
+      "bytes": 14773,
+      "sha256": "0f2b79147ae485390aa7bbd95ec9ae0c66d2307816fd5658d8b0a0635abd0df7"
+    },
+    {
+      "path": "previews/G09/section.png",
+      "bytes": 87786,
+      "sha256": "a9bbd755d5f2484c74eb861f015d07350e51d677c9006927b258293559c615a2"
+    },
+    {
+      "path": "previews/G09/side.png",
+      "bytes": 61451,
+      "sha256": "b018a0f4203034e013e06a25bda14e2b81ee3864e4bb9fbece5b50a5a823617c"
+    },
+    {
+      "path": "previews/G09/top.png",
+      "bytes": 87508,
+      "sha256": "52a98f503323c8011743093ef6982cd524161746e530d381d1ea301a5bad1ae7"
+    },
+    {
+      "path": "previews/G09/transparent.png",
+      "bytes": 88961,
+      "sha256": "9ed5d585722ac52159f90a83db1e77c9b4c4ce0a7faf55af317e47f5a4f64db0"
+    },
+    {
+      "path": "previews/G10/CAPSULE_CORE_BOUNDARY.vtp",
+      "bytes": 170670,
+      "sha256": "79ca3f38b1992e528ae8d70b4381937d8c4df04f81ad656a69c40faffab7a11d"
+    },
+    {
+      "path": "previews/G10/CAPSULE_SHELL_BOUNDARY.vtp",
+      "bytes": 182958,
+      "sha256": "76510e83075695150f76a6dbf27d7d7980f5140d2cfc465955a96c6402d8ffa3"
+    },
+    {
+      "path": "previews/G10/crack_only.png",
+      "bytes": 14618,
+      "sha256": "9d81ff0e8c1d1a4e28ba63a2a9fc2785e87b958100be5224e802dc920dfc0867"
+    },
+    {
+      "path": "previews/G10/cutaway.png",
+      "bytes": 71017,
+      "sha256": "da114c05ab5ab8b7f79e776de83f9418036acbb7d37d22225d2353b2925590eb"
+    },
+    {
+      "path": "previews/G10/front.png",
+      "bytes": 83870,
+      "sha256": "9bbc3a84a393eb28cb52c2a122f6f4d0dae117b1f210d5455e4686d37f772858"
+    },
+    {
+      "path": "previews/G10/interactive.html",
+      "bytes": 608528,
+      "sha256": "1322262a426dc982f857dce6d9f4698b06187f8aa1227666d4220eb8a144df7a"
+    },
+    {
+      "path": "previews/G10/isometric.png",
+      "bytes": 85630,
+      "sha256": "79e5b42c83f3971e774105c59dbee81d40176f3b0ab417e0206d6c5ccd3b68dd"
+    },
+    {
+      "path": "previews/G10/MATRIX_CRACK.vtp",
+      "bytes": 166783,
+      "sha256": "691515e0819014681a3c70c055ed5c7f944579e6f75ad693ea940f6ca1497f53"
+    },
+    {
+      "path": "previews/G10/MATRIX_EPOXY_BOUNDARY.vtp",
+      "bytes": 246708,
+      "sha256": "33914624eb7804abedffb5de87000716bd1664e076e6e1a712be74706882d685"
+    },
+    {
+      "path": "previews/G10/path_network.png",
+      "bytes": 13479,
+      "sha256": "68e623a94c7595030217582b8d05fedd177c17c68ff7395c9c9acc89af81cde6"
+    },
+    {
+      "path": "previews/G10/section.png",
+      "bytes": 83192,
+      "sha256": "7bc008ee735c9463246a3aa82c332be123e3cebf0d46ee9a0e19c98563bb05e8"
+    },
+    {
+      "path": "previews/G10/side.png",
+      "bytes": 72816,
+      "sha256": "700712dec8bdf2fbc1a2f9fa97b10d38aab1c08889af8e271e2e91afbfa9545f"
+    },
+    {
+      "path": "previews/G10/top.png",
+      "bytes": 79643,
+      "sha256": "0cae3a3a614b588670c8ff47dc8babde34efb801880b507d48fe13f5ecd01fe7"
+    },
+    {
+      "path": "previews/G10/transparent.png",
+      "bytes": 85630,
+      "sha256": "79e5b42c83f3971e774105c59dbee81d40176f3b0ab417e0206d6c5ccd3b68dd"
+    },
+    {
+      "path": "previews/G11/CAPSULE_CORE_BOUNDARY.vtp",
+      "bytes": 183626,
+      "sha256": "46e3bd1f581527bca0e0b064277c0e5f19b3722bb18a06ad4d42a63e8f00577a"
+    },
+    {
+      "path": "previews/G11/CAPSULE_SHELL_BOUNDARY.vtp",
+      "bytes": 195610,
+      "sha256": "a642581e5a0ee442e52220718c45007228a687feea4ce88bf4173ec7127f320a"
+    },
+    {
+      "path": "previews/G11/crack_only.png",
+      "bytes": 14197,
+      "sha256": "bec8a62d1939d5e85e1e9ee950e70f57ee2615772269f02405b2fe2e2358307f"
+    },
+    {
+      "path": "previews/G11/cutaway.png",
+      "bytes": 68072,
+      "sha256": "3f6241a7fc3199fd1482b0c14666dfffd81ab74c9fd9c19fd3210065dd2c345e"
+    },
+    {
+      "path": "previews/G11/front.png",
+      "bytes": 78144,
+      "sha256": "1b007c81bf940eff96c8a66a8bb34a636a54bff2fca84f04ba68796a0b96174a"
+    },
+    {
+      "path": "previews/G11/interactive.html",
+      "bytes": 606913,
+      "sha256": "b1f3e3ae400ec88fb8ce52e9c4fbce9ad2293c86e42e1279647a8aac13928775"
+    },
+    {
+      "path": "previews/G11/isometric.png",
+      "bytes": 86258,
+      "sha256": "bff46072e556aceb6f8302b6ff619ae6112f91361b6ecab1ffef84e830ad06e0"
+    },
+    {
+      "path": "previews/G11/MATRIX_CRACK.vtp",
+      "bytes": 179719,
+      "sha256": "928554be91379f1d066b40945f9341ac519f3bf4dfbf4205ea95162c2a017d29"
+    },
+    {
+      "path": "previews/G11/MATRIX_EPOXY_BOUNDARY.vtp",
+      "bytes": 259320,
+      "sha256": "528ce86720cb2653fdba41b9aff9a7132854bcf062e5e30b3935403effd4d71e"
+    },
+    {
+      "path": "previews/G11/path_network.png",
+      "bytes": 15198,
+      "sha256": "b39ca24f069f1b100510a09436a30ec27e1f35ac54d3a462446e91625577e317"
+    },
+    {
+      "path": "previews/G11/section.png",
+      "bytes": 85161,
+      "sha256": "1869ed89a5d2a0c2b46c170d0cc5b145d6c9c88c2c1606075e1e3b5e4f080836"
+    },
+    {
+      "path": "previews/G11/side.png",
+      "bytes": 65810,
+      "sha256": "4a2aed9b862a5d8fcbeb972f011c68faec6526bd1826afaf5500458293771e2a"
+    },
+    {
+      "path": "previews/G11/top.png",
+      "bytes": 87156,
+      "sha256": "19fa2e633b17ba95bab09c6dadb92c401b061127890993162f536b9c358cc14d"
+    },
+    {
+      "path": "previews/G11/transparent.png",
+      "bytes": 86258,
+      "sha256": "bff46072e556aceb6f8302b6ff619ae6112f91361b6ecab1ffef84e830ad06e0"
+    },
+    {
+      "path": "previews/G12/CAPSULE_CORE_BOUNDARY.vtp",
+      "bytes": 68773,
+      "sha256": "d00d6e2e9b2899254db6fe6b0bab0ebcb4c1cd4a254f9bd00e9b5da4316493ca"
+    },
+    {
+      "path": "previews/G12/CAPSULE_SHELL_BOUNDARY.vtp",
+      "bytes": 73966,
+      "sha256": "e553fb4767b946ab4b9870ffb5a2b45735b2139004ca3f8398494239799ef780"
+    },
+    {
+      "path": "previews/G12/crack_only.png",
+      "bytes": 14712,
+      "sha256": "46d81d89b16628c97b55945ebb093c58c998908448ba43b7e803d2cbac9c35a0"
+    },
+    {
+      "path": "previews/G12/cutaway.png",
+      "bytes": 52689,
+      "sha256": "8b4cc2b3934dd7579e808454c593c3ba94e2238e142c53fc9e694b0e843bc285"
+    },
+    {
+      "path": "previews/G12/fluid_cavity.vtp",
+      "bytes": 85247,
+      "sha256": "777bb14f205d29c339c8499f3cfd527b7f7b3c3ef15dbecf335beb2f703ab33b"
+    },
+    {
+      "path": "previews/G12/fluid_isometric.png",
+      "bytes": 85578,
+      "sha256": "7185a8d72b3dab180ef37efc39f2d5749700f0fdaadd2941d2a18edc883b31e2"
+    },
+    {
+      "path": "previews/G12/fluid_top.png",
+      "bytes": 79653,
+      "sha256": "41d97dc043783a73deb11f6a63c37073a7abcd9fab194606093a47f329326249"
+    },
+    {
+      "path": "previews/G12/front.png",
+      "bytes": 60058,
+      "sha256": "8f22596045dbbf7d424de855759625984649e41d92c5223e20ac1f20e1e9ef7d"
+    },
+    {
+      "path": "previews/G12/interactive.html",
+      "bytes": 235155,
+      "sha256": "9ce2a670cafe70d6f352b2de0bc176be230256d61e66f179397e52acfbd5eea0"
+    },
+    {
+      "path": "previews/G12/isometric.png",
+      "bytes": 65510,
+      "sha256": "d48cee51627cd9b126786cca7ce1fe1e8ff05847d547af83e8f7210a4f3851df"
+    },
+    {
+      "path": "previews/G12/MATRIX_CRACK.vtp",
+      "bytes": 65978,
+      "sha256": "ebffb889b357150eb7a25e349d3281c598d1935a683b07fc3414a6fa50d82e8c"
+    },
+    {
+      "path": "previews/G12/MATRIX_EPOXY_BOUNDARY.vtp",
+      "bytes": 103804,
+      "sha256": "14ed5fd2d0fcd895100fd6b8d953d5922c271a30f2d614c7f78d7cd05b7e77f7"
+    },
+    {
+      "path": "previews/G12/path_network.png",
+      "bytes": 13544,
+      "sha256": "703c19fee346e5e635835f92edcbffead2857e069976456e559b8685c4a88f68"
+    },
+    {
+      "path": "previews/G12/section.png",
+      "bytes": 60283,
+      "sha256": "cc38a78d8a422d7f693b4a2e8a4012f69e113277d0973f6b08506fbe65ac7e02"
+    },
+    {
+      "path": "previews/G12/side.png",
+      "bytes": 55997,
+      "sha256": "af90e529313117a0ea9c7b32a4db40520ef4b991b64ba265699c64054ba0b5a9"
+    },
+    {
+      "path": "previews/G12/top.png",
+      "bytes": 56922,
+      "sha256": "a7b759c1ca739c13874a347dfea0df2dd65bb547aebab52259e81190602ce232"
+    },
+    {
+      "path": "previews/G12/transparent.png",
+      "bytes": 65510,
+      "sha256": "d48cee51627cd9b126786cca7ce1fe1e8ff05847d547af83e8f7210a4f3851df"
+    },
+    {
+      "path": "README.md",
+      "bytes": 8274,
+      "sha256": "55c06127acdf91dd3f7268cd47fb9c5bc357a70a7d87ed23eab3c935aa9c6799"
+    },
+    {
+      "path": "reports/GEOMETRY_LIBRARY_REPORT.md",
+      "bytes": 11211,
+      "sha256": "57eca54c1c48c9119709cebe9da140a84bc6ec881f9a71875463052d2e398269"
+    },
+    {
+      "path": "scripts/audit_preview.py",
+      "bytes": 6375,
+      "sha256": "a6b2bf11f411d50b9eda93c13d043e558096079843af1bd7eb1b6a8a0fa2182a"
+    },
+    {
+      "path": "scripts/audit_preview_v6_executed.py",
+      "bytes": 5794,
+      "sha256": "1ac08abf6d0a15705a477601a1a9b1a359efe0177e3b981ecf11798204a7d34f"
+    },
+    {
+      "path": "scripts/audit_region_clearance.py",
+      "bytes": 2555,
+      "sha256": "fcec71e3d037e98f15357d612d56ea40f15103b2518752252db82c409930eac9"
+    },
+    {
+      "path": "scripts/build_g12_paired_cavity.py",
+      "bytes": 3621,
+      "sha256": "397cd209e8f7e8b1e65a7b62e2c28ae110a5384b3441bff5adbe188fd619af70"
+    },
+    {
+      "path": "scripts/build_previews_batch.py",
+      "bytes": 327,
+      "sha256": "2e51babcd20c920c636f3fc4c45449c823a41c58c8c034acb612432ff6d63772"
+    },
+    {
+      "path": "scripts/export_mechanical_inp.py",
+      "bytes": 3618,
+      "sha256": "d74153e9a1fbfd982548c07b4f924d9626a4d4f3cf8a25dc3d950e85a0c19e46"
+    },
+    {
+      "path": "scripts/finalize_library.py",
+      "bytes": 11694,
+      "sha256": "cb57165ba1bd10d11a6f76db15c55878eae271f427c2c9a0a70d42df9dbc83e4"
+    },
+    {
+      "path": "scripts/generate_microcapsule_geometries.py",
+      "bytes": 19748,
+      "sha256": "bd654f33d3d13e08a71f07a289cb46654d0228aaffc98a0ead7ba5631d1fa1de"
+    },
+    {
+      "path": "scripts/generate_microcapsule_geometries_v6_executed.py",
+      "bytes": 16074,
+      "sha256": "77516f91e3f280b271bcedabe78b53f46f3e4c47e226269adce915b053bcff13"
+    },
+    {
+      "path": "scripts/mesh_structural_solids.py",
+      "bytes": 4763,
+      "sha256": "106fac6d6b0f515234cd2c9b85238d9399efd48cfee61e458710b590726b3026"
+    },
+    {
+      "path": "scripts/probe_mechanical_import.py",
+      "bytes": 1885,
+      "sha256": "18819f60e15fdfc93683de619cc8d084091625333801d62e8849ea6f84d980ab"
+    },
+    {
+      "path": "scripts/render_mesh_evidence.py",
+      "bytes": 2447,
+      "sha256": "0cf4b816fc2a99d441ef22fa7a3b84a19ea63d7a137438832a0b894d048c765d"
+    },
+    {
+      "path": "scripts/repair_step_exports.py",
+      "bytes": 1864,
+      "sha256": "1cbad33293d0af601105390a62ea489a6c2d643affab01e16be5a4e8c1d5eadb"
+    },
+    {
+      "path": "scripts/test_geometry_library.py",
+      "bytes": 8619,
+      "sha256": "11e3545671f0eeb3c048b94ed9c4cb5d415d89d228fe74b1ad58555a940e6a2d"
+    },
+    {
+      "path": "scripts/write_completion_report.py",
+      "bytes": 16656,
+      "sha256": "9f1d80f8e14c936a5d28c65b52c5609f50aac02b4200d9c61a0187b3d9e93762"
+    },
+    {
+      "path": "validation/CASE_STATUS.csv",
+      "bytes": 3522,
+      "sha256": "fbaf8dd2e48cb902f3d856994a1148bdc632dad7b5de4f415bc12fbf0f245a30"
+    },
+    {
+      "path": "validation/clean_G05.step",
+      "bytes": 267477,
+      "sha256": "40a5120e6d9b128df2f268adb593ff3eb8aa0c3864ae8a4c297768b496175d1d"
+    },
+    {
+      "path": "validation/cli_smoke_02/G02_independent.json",
+      "bytes": 1229,
+      "sha256": "56f25a3ebf6945fdf013c03f1e0e1178eaa9d203eccca5567ce82ea13b5e8c91"
+    },
+    {
+      "path": "validation/DELIVERY_STATUS.json",
+      "bytes": 1359,
+      "sha256": "c8742472c1448b236cfa6c8217af184379b828d0301ee9eefe515c8a2a1a26d4"
+    },
+    {
+      "path": "validation/dependency_origin.json",
+      "bytes": 439,
+      "sha256": "759720cfbaf001f7923158cbadb4e2b6372459860ffedf05bc6ad7a0d7d6145d"
+    },
+    {
+      "path": "validation/G01_failure_1794224934.json",
+      "bytes": 66,
+      "sha256": "77cb784b35cd7083ae10c59b6012eb4b8ae6fe9ec4b49dd1cf4752fc60f8305a"
+    },
+    {
+      "path": "validation/G01_failure_1794224946.json",
+      "bytes": 209,
+      "sha256": "2b9bf9ae0826d71ac5e81df5203b91907205c809273684e056e85a72e2b299dc"
+    },
+    {
+      "path": "validation/G01_independent.json",
+      "bytes": 1231,
+      "sha256": "5a9fab18822ae4dd46c724185f8684198ea7079cf22da344f825236ed219b959"
+    },
+    {
+      "path": "validation/G01_mesh_resolution_evidence.json",
+      "bytes": 336,
+      "sha256": "334da4b747789fbaa7eb92d13c68732bde920a628d6cd2e1b8dc62edb7d04cdb"
+    },
+    {
+      "path": "validation/G01_solid_mesh.json",
+      "bytes": 1899,
+      "sha256": "c1ca981e71a5851d07c3e093e24fddc038d8a0aa456d8c132332bb7d481feda1"
+    },
+    {
+      "path": "validation/G01_solid_mesh_initial.json",
+      "bytes": 381,
+      "sha256": "e6449fdf17cd82f0598c717d802461389124e71ac3209ce03cddd5d261b65614"
+    },
+    {
+      "path": "validation/G01_topology.json",
+      "bytes": 1274,
+      "sha256": "3170c135d7d051870f01527f31a48b0b521a9627920f851830dcb1d09f6b5ea3"
+    },
+    {
+      "path": "validation/G02_independent.json",
+      "bytes": 1229,
+      "sha256": "56f25a3ebf6945fdf013c03f1e0e1178eaa9d203eccca5567ce82ea13b5e8c91"
+    },
+    {
+      "path": "validation/G02_solid_mesh.json",
+      "bytes": 1900,
+      "sha256": "722d66160dbfbfd5591144b0e8efa9ce666f84aa6c99b5fc730acdf94f3c2339"
+    },
+    {
+      "path": "validation/G02_topology.json",
+      "bytes": 1274,
+      "sha256": "796ab5b2e3d98bddbf0573277609379260374c4a0c3cce077f38002d2a896e5b"
+    },
+    {
+      "path": "validation/G03_independent.json",
+      "bytes": 1229,
+      "sha256": "c9a8b94a6a636cd1f7f1ee0593c0e8357694ab5be3300e875513be765a2d38db"
+    },
+    {
+      "path": "validation/G03_solid_mesh.json",
+      "bytes": 1900,
+      "sha256": "1bced0e36e3f644acd09f6cf5244407572b98b7cd89cb154d4e560dded159aab"
+    },
+    {
+      "path": "validation/G03_topology.json",
+      "bytes": 1274,
+      "sha256": "6a2526099afa7a1bd081f48dedd7f65fa1951a4b9378985805646ce093164a97"
+    },
+    {
+      "path": "validation/G04_independent.json",
+      "bytes": 1229,
+      "sha256": "0b7272677245bc725e162cc234df66e0ae69304d6b9eed7794f6397482c85520"
+    },
+    {
+      "path": "validation/G04_solid_mesh.json",
+      "bytes": 1899,
+      "sha256": "ca576787a29b85802739e54d6f61a981bb69eaf3dfab7fede5915e01c7ca11fb"
+    },
+    {
+      "path": "validation/G04_topology.json",
+      "bytes": 1309,
+      "sha256": "0221fcc94f7329978d2b2c0cae640369684287e24360b9d85ce05f87ab7bf2dd"
+    },
+    {
+      "path": "validation/G05_failure_1794225195.json",
+      "bytes": 76,
+      "sha256": "b0f5a681fdc4e2a1abe99ea159d8780f43d1058c47f64bbb7a864cded87e99de"
+    },
+    {
+      "path": "validation/G05_failure_1794225284.json",
+      "bytes": 76,
+      "sha256": "b0f5a681fdc4e2a1abe99ea159d8780f43d1058c47f64bbb7a864cded87e99de"
+    },
+    {
+      "path": "validation/G05_independent.json",
+      "bytes": 1232,
+      "sha256": "7fcbd3552fe31a9ad73cde7aa5be7f5568e3c191d745df679e37d911396f17e1"
+    },
+    {
+      "path": "validation/G05_NURBS_STEP.json",
+      "bytes": 612,
+      "sha256": "20c2d140e147fe3f71c6749c5b03004b09f919c92274bf38a75a767663891904"
+    },
+    {
+      "path": "validation/G05_solid_mesh.json",
+      "bytes": 1900,
+      "sha256": "a8be7430f7789abe5a7e8d18fffbd890abfaa9c9ffdeadbff12ac15d52ce4853"
+    },
+    {
+      "path": "validation/G05_topology.json",
+      "bytes": 1274,
+      "sha256": "3243973ae7f2ee468cf6c52ca5a8eaaf01c1a9aa1d560703cc2d5ff9319d8e8c"
+    },
+    {
+      "path": "validation/G06_independent.json",
+      "bytes": 1230,
+      "sha256": "0d80881c187a088f5109fb932f9f6102a6cddac52384b27b470d4a393b75af22"
+    },
+    {
+      "path": "validation/G06_solid_mesh.json",
+      "bytes": 1901,
+      "sha256": "1ea524e7f93c1eaa425dc744ee5484619cf3d958454c6f169d7b0f7a2077c584"
+    },
+    {
+      "path": "validation/G06_topology.json",
+      "bytes": 1274,
+      "sha256": "1a21bd2cecb938c46e7b421ab6631c7c471e38703b26f1b2c069dc064bb69486"
+    },
+    {
+      "path": "validation/G07_failure_1794225442.json",
+      "bytes": 66,
+      "sha256": "5314c1239c62ecfead52802e7aba24f4501326f07dd13ac505f76dad6bd7a5ab"
+    },
+    {
+      "path": "validation/G07_failure_1794225509.json",
+      "bytes": 66,
+      "sha256": "5314c1239c62ecfead52802e7aba24f4501326f07dd13ac505f76dad6bd7a5ab"
+    },
+    {
+      "path": "validation/G07_independent.json",
+      "bytes": 1232,
+      "sha256": "303c79d8233f3966045a587995504596528644b6504ce13cb88f752241c563a5"
+    },
+    {
+      "path": "validation/G07_solid_mesh.json",
+      "bytes": 1900,
+      "sha256": "5c636f98538ad678340de643a3daf3fd792d76afc77214ad11650acd4a6427e4"
+    },
+    {
+      "path": "validation/G07_topology.json",
+      "bytes": 1311,
+      "sha256": "ec0a70e7d404af6fa79a6b50e7cff9e3954dad2673d7be4c4bd85605a862ca10"
+    },
+    {
+      "path": "validation/G08_independent.json",
+      "bytes": 1232,
+      "sha256": "dd9d1571f7f33677babb6863f3a6330f976bb1c94c1f54b8a926172fd91064fb"
+    },
+    {
+      "path": "validation/G08_solid_mesh.json",
+      "bytes": 1901,
+      "sha256": "fdce476d6aeda742b209a5371d060f114d60a796a7e114d8f51452efd04191f6"
+    },
+    {
+      "path": "validation/G08_topology.json",
+      "bytes": 1274,
+      "sha256": "f868abe6983a1aa70490a22945ff71a830f12cfc96ecf773ad572746adc76f9d"
+    },
+    {
+      "path": "validation/G09_independent.json",
+      "bytes": 1230,
+      "sha256": "5d002201059a9802bdb59581f3bdf40d7d5304f1f9706072d183b3ab753e13f2"
+    },
+    {
+      "path": "validation/G09_solid_mesh.json",
+      "bytes": 2048,
+      "sha256": "ce28c9c0a2c708a65ee35e5e877553b9649cca17cbfc394df79787e54b737bae"
+    },
+    {
+      "path": "validation/G09_topology.json",
+      "bytes": 2085,
+      "sha256": "fc50de7676481d2b441d73e90408a62d4a0504eb388d8e85bd4d1ea81a04b26c"
+    },
+    {
+      "path": "validation/G10_independent.json",
+      "bytes": 1230,
+      "sha256": "080e143cc01ba75db9a17446e3ba88a44680b0356fc32f39fd826149efcc63c0"
+    },
+    {
+      "path": "validation/G10_solid_mesh.json",
+      "bytes": 2048,
+      "sha256": "735f10942d3cd72fc002ab44373979d279eacf638ec2f3ed7bdfb83f5ec61cf1"
+    },
+    {
+      "path": "validation/G10_topology.json",
+      "bytes": 2085,
+      "sha256": "5594200e2f36904efdfd9107408bef6295114469760dd485c6bb7cb39f5b9c7e"
+    },
+    {
+      "path": "validation/G11_independent.json",
+      "bytes": 1233,
+      "sha256": "97a239ea491137d7dd2146a8017740ac3e1259b4027305a6404a1f0dc4228888"
+    },
+    {
+      "path": "validation/G11_solid_mesh.json",
+      "bytes": 2048,
+      "sha256": "8f03b8fa22ba8dbb91ef0498ff31d5f60f4bf2ba29b77cecd75a18f9dc38dac2"
+    },
+    {
+      "path": "validation/G11_topology.json",
+      "bytes": 2085,
+      "sha256": "bbbdf400d71a9c2c5b786c0419e76dfb3c1f1ebb65265877a9e545390b39c0d0"
+    },
+    {
+      "path": "validation/G12_independent.json",
+      "bytes": 1231,
+      "sha256": "ef0c4c88faa28d476914fa10b505f86f7f4387bda4a1a7f123e39612f181ed5a"
+    },
+    {
+      "path": "validation/G12_solid_mesh.json",
+      "bytes": 1901,
+      "sha256": "3e0c95e24ec4cf936c0c8a26eb1b409d8fcb47b87ac2b98ad094fee2a1371a12"
+    },
+    {
+      "path": "validation/G12_topology.json",
+      "bytes": 1274,
+      "sha256": "14e866c066673fd9c7cce67d0fb4e62dbe0684512137bee945cc387d1b31d6db"
+    },
+    {
+      "path": "validation/mechanical_import.json",
+      "bytes": 2222,
+      "sha256": "6e50f4998b2b01872d7c3db0ac0621a6bb0be89b237230da536b77eb2ff33448"
+    },
+    {
+      "path": "validation/mechanical_import_analysis.json",
+      "bytes": 965,
+      "sha256": "d8b83cd42c0e71317fd043e640fdd5bf6b259917a9a063a998a761c9910039f8"
+    },
+    {
+      "path": "validation/mechanical_inp_gmsh_read_failures.json",
+      "bytes": 2835,
+      "sha256": "663693da732e1b0339bd4f2321528e5d40fde91a5f335b890dd6a2c9612b722b"
+    },
+    {
+      "path": "validation/mechanical_inp_roundtrip.json",
+      "bytes": 8122,
+      "sha256": "662a95427e301acc2c9f3e36ae1fc61c4ce88ce4ab3e736d10e076d7fa628207"
+    },
+    {
+      "path": "validation/region_clearance.json",
+      "bytes": 8223,
+      "sha256": "dbad825c432b4008149a6ab21662f974ee1d109b27915e059b01f30abffd7b1d"
+    },
+    {
+      "path": "validation/resource_snapshot.json",
+      "bytes": 545,
+      "sha256": "3815118df9042b516154ad882146c502ebf395d2cefce9197dbaded2304b215e"
+    },
+    {
+      "path": "validation/single_G05.step",
+      "bytes": 128089,
+      "sha256": "03782f6d52d741d841236255d87049a4a3d4f3eff65c3a895560def8ef09b7d9"
+    },
+    {
+      "path": "validation/software_versions.json",
+      "bytes": 708,
+      "sha256": "d20b968a205f6d2cb6a86831a231e20e062e016a3d49e3d1028b3968b2513342"
+    },
+    {
+      "path": "validation/topology_initial_method/G01_topology.json",
+      "bytes": 850,
+      "sha256": "8541f39951426f0f05cad65ec368040cfc40a9859f23c072578b6ae04595003a"
+    },
+    {
+      "path": "validation/topology_initial_method/G02_topology.json",
+      "bytes": 850,
+      "sha256": "06ef4c54f0fa686525f04029a74867eeb2274991f0d099f8876ec061ad7888f0"
+    },
+    {
+      "path": "validation/topology_initial_method/G03_topology.json",
+      "bytes": 849,
+      "sha256": "883725d4732da2c6c45dec0801127066aa8fa433d292c886c5e5edcd225ebab5"
+    },
+    {
+      "path": "validation/topology_initial_method/G04_topology.json",
+      "bytes": 884,
+      "sha256": "d560fb173c0b52ba6dc5241fbb4342e9e4e2928c35748a557add0031e762eebb"
+    },
+    {
+      "path": "validation/topology_initial_method/G05_topology.json",
+      "bytes": 850,
+      "sha256": "71865e309e873e8ab935abb618c5ef81de06ceb8eb609d3691d9bf0ca1464ad5"
+    },
+    {
+      "path": "validation/topology_initial_method/G06_topology.json",
+      "bytes": 850,
+      "sha256": "94b3f25077552e78aec036434d6614fc2466d723dab8cd94cf785b65cd5bbd2b"
+    },
+    {
+      "path": "validation/topology_initial_method/G07_topology.json",
+      "bytes": 886,
+      "sha256": "e1335c67da47f4c3b541b4f1416b59f9b8045f5346ba487615c0c87cc6ff209d"
+    },
+    {
+      "path": "validation/topology_initial_method/G08_topology.json",
+      "bytes": 846,
+      "sha256": "3779bbb965a88142b15de7aa397a1b76bff59715c15853d9ab1ec2d012a54c27"
+    },
+    {
+      "path": "validation/topology_initial_method/G09_topology.json",
+      "bytes": 1237,
+      "sha256": "52cfb07bae4b8e45d55b1cc1b213720cad8c669b6ea44066601a12f0c8c217d3"
+    },
+    {
+      "path": "validation/topology_initial_method/G10_topology.json",
+      "bytes": 1237,
+      "sha256": "dec05b5ea0f9c4636fce97aa88bfff8c395d0d1d7a176dba29b0f1f9dde410ea"
+    },
+    {
+      "path": "validation/topology_initial_method/G11_topology.json",
+      "bytes": 1237,
+      "sha256": "cd9e43c1e518a214c6be3f63a2b05ee412f330d3bdf2c8a34c24480a34fa3c14"
+    },
+    {
+      "path": "validation/topology_initial_method/G12_topology.json",
+      "bytes": 850,
+      "sha256": "cba320a7a2032e6eadadc1f530e925139a93ee8f5f778cff9c40ce0b048b80f0"
+    }
+  ]
+}

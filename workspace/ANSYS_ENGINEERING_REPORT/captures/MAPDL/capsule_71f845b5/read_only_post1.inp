@@ -1,0 +1,33 @@
+/BATCH
+/FILNAME,atlas
+RESUME,combined,db
+/PREP7
+ALLSEL,ALL
+/OUTPUT,element_material_listing,txt
+ETLIST
+MPLIST,ALL
+RLIST,ALL
+CPLIST,ALL
+CELIST,ALL
+DLIST,ALL
+FLIST,ALL
+/OUTPUT
+/SHOW,PNG
+/GFILE,1920
+/TITLE,Saved database mesh
+/PNUM,MAT,1
+EPLOT
+/POST1
+FILE,capsule,rst
+SET,LAST
+/OUTPUT,saved_result_set_listing,txt
+SET,LIST
+PRNSOL,U,COMP
+/OUTPUT
+/TITLE,Total displacement from saved result set
+PLNSOL,U,SUM
+/TITLE,Maximum principal stress from saved result set
+PLNSOL,S,1
+/SHOW,CLOSE
+FINISH
+/EXIT,NOSAV

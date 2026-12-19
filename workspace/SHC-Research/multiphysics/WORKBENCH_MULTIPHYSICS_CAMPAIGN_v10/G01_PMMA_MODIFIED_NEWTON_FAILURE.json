@@ -1,0 +1,53 @@
+{
+  "outcome": "REJECTED_MODIFIED_NEWTON_CONSTITUTIVE_STAGNATION",
+  "first_failed_solver_time_s": 0.325,
+  "first_failed_load_step": 2,
+  "first_failed_substep": 1,
+  "last_admitted_solver_time_s": 0.1,
+  "iteration_limit": 22,
+  "new_tangent_factorizations": 1,
+  "last_volume_residual_m3": {
+    "last_value": 1.444e-16,
+    "limit": 1.433e-18,
+    "ratio": 100.76762037683181
+  },
+  "last_pressure_increment_Pa": {
+    "last_value": 0.05039,
+    "limit": 0.1013,
+    "ratio": 0.49743336623889434
+  },
+  "last_force_residual_N": {
+    "last_value": 1.486e-13,
+    "limit": 5e-07,
+    "ratio": 2.972e-07
+  },
+  "interpretation": "Only the unloaded reference set completed. An outdated modified Newton tangent was retained after zero volume change. Force and HDSP iteration checks passed while the independent volume convergence test rejected the loaded state. The debug result remains in the native RST as evidence.",
+  "readback_scope": "The unconverged result is preserved for diagnosis. No loaded mechanical modality or shell demand is taken from it.",
+  "evidence": [
+    {
+      "path": "MECHANICAL_NATIVE_SOLVE.log",
+      "bytes": 671,
+      "sha256": "f6241384dbf15e7237602655f584247ee60171e4e01e95dda4eb3ea40fb1b252"
+    },
+    {
+      "path": "G01_Mode_I_V10_files/dp0/SYS-1/MECH/solve.out",
+      "bytes": 7102703,
+      "sha256": "3c324a07b59de2148f21d6fbc2d4048e0cdfdd53122084cf960039915a602270"
+    },
+    {
+      "path": "G01_Mode_I_V10_files/dp0/SYS-1/MECH/file.rst",
+      "bytes": 157941760,
+      "sha256": "bc319ac7e1e6cb01e2c52d39acc927d9bcebac976d752f045579aea86cad6da1"
+    },
+    {
+      "path": "G01_Mode_I_V10_files/dp0/SYS-1/MECH/file0.err",
+      "bytes": 1257,
+      "sha256": "95b36f3d13ffa57dcfe35a3c3a5f2ab6e7d327d6d1955876ec630442e9641c75"
+    },
+    {
+      "path": "G01_Mode_I_V10_files/dp0/SYS-1/MECH/ds.dat",
+      "bytes": 23342980,
+      "sha256": "7b9f16059b6196f09e9c2081d06dfddb23e37751171dd356ee6984138703b09f"
+    }
+  ]
+}

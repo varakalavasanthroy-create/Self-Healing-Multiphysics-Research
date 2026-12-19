@@ -1,0 +1,37 @@
+{
+  "Gate_6A_original": "REJECTED",
+  "Gate_6A_revised_general": "GENERAL_METHODOLOGY_NOT_APPROVED",
+  "G01_Mode_I_stationary_10_nm": "ADMITTED_IN_PREVIOUSLY_APPROVED_NUMERICAL_SCOPE",
+  "local_pointwise_fracture": "UNQUALIFIED",
+  "physical_initiation_and_growth": "BLOCKED",
+  "stage_7_blockers": [
+    "Target resin, cure and precracked fracture law are missing.",
+    "The target sealed-liquid initial absolute pressure and phase-transition data are missing.",
+    "The local fracture criterion and its coupling to the cavity remain unverified."
+  ],
+  "shell_rupture": "BLOCKED",
+  "hydraulic_connectivity": "INTACT_LIGAMENT_DISCONNECTED",
+  "production_Fluent": "BLOCKED",
+  "A03_continuation": "REJECTED_OR_PENDING_CORRECTION",
+  "A03_last_qualified_time_s": 1.5e-08,
+  "V08_static_vent_smoothing": "REJECTED",
+  "cfds_experimentally_validated": 0,
+  "experimental_validation": "NONE",
+  "registered_candidates": 240,
+  "historical_conditional_structural_cases": 4,
+  "general_contact_qualified_cases": 0,
+  "physical_fracture_qualified_cases": 0,
+  "rupture_qualified_cases": 0,
+  "hydraulically_connected_cases": 0,
+  "production_Fluent_admitted_cases": 0,
+  "production_Fluent_completed_cases": 0,
+  "registry_sha256": "ce6951fa6debd727936a77cdff116b1b76745c411532f6796a4a3d47aaf7dea3",
+  "stages_7_14_production_authorization": "BLOCKED_BY_SCIENTIFIC_DEPENDENCIES",
+  "latest_evidence": {
+    "native_graphical_Mechanical": "MECHANICAL_V08_NATIVE_READBACK.json",
+    "archived_L2_reconstructed_fracture": "G01_L2_LOCAL_FRACTURE.json",
+    "MATLAB_MCP": "MATLAB_V08_LOADING_RESULTS.json",
+    "native_Fluent_static_vent": "FLUENT_WALL_CURVATURE/L1_SMOOTH4_01/EXECUTION.json",
+    "A03_old_failures": "../WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/SCIENTIFIC_ADMISSION_STATUS.json"
+  }
+}

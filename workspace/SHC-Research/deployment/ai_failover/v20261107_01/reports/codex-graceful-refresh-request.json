@@ -1,0 +1,33 @@
+{
+  "ok": true,
+  "restart": {
+    "ok": true,
+    "pid": 23668,
+    "signal": "SIGUSR2",
+    "reason": "config.patch",
+    "mode": "emit",
+    "cooldownMsApplied": 0,
+    "delayMs": 2000,
+    "coalesced": false,
+    "emitHooksQueued": false
+  },
+  "sentinel": {
+    "persisted": true,
+    "payload": {
+      "kind": "config-patch",
+      "status": "ok",
+      "ts": 1794056582273,
+      "message": "Approved idle OpenClaw-only graceful refresh; restore temporary reload/label settings afterward",
+      "doctorHint": "Recommended follow-up: run openclaw doctor --non-interactive in a terminal or approvals-capable OpenClaw surface.",
+      "stats": {
+        "mode": "config.patch",
+        "root": "C:\\Users\\Z3-F9\\.openclaw\\openclaw.json",
+        "requiresRestart": true
+      }
+    }
+  },
+  "changedPaths": [
+    "agents.entries.shc-research.identity.name",
+    "gateway.reload"
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "sealed_hashes_verified": 1050,
+  "replay": "STAGE5_REPLAY.log",
+  "homogeneous_J_scope": {
+    "outcome": "PASS",
+    "scope": "Stationary homogeneous straight-front isotropic small-strain domain-J extraction for the tested mesh/BC classes only",
+    "route": "Independently validated alternative domains; NOT native membership identity",
+    "criteria": [
+      {
+        "criterion": "source_integrity",
+        "outcome": "PASS",
+        "evidence": "STAGE4_REAUDIT.json",
+        "details": "711 prior sealed files, archive CRC,26 attempts and255+255 hashes checked"
+      },
+      {
+        "criterion": "regression_and_integration",
+        "outcome": "PASS",
+        "evidence": "TEST_RESULTS.log",
+        "details": "18 meaningful methods: interpolation,quadrature,units,rigid modes,frame,front,q,adverse inputs; initial2 failures preserved and corrected"
+      },
+      {
+        "criterion": "fine_reference",
+        "outcome": "PASS",
+        "evidence": "J_SUMMARY.json",
+        "details": {
+          "max_relative_error": 0.002059567352910685
+        }
+      },
+      {
+        "criterion": "native_consistency",
+        "outcome": "PASS",
+        "evidence": "J_CONTOUR_AND_FRONT_DISTRIBUTIONS.csv",
+        "details": {
+          "max_relative_difference": 0.002072522138770516,
+          "native_domains_identical": false
+        }
+      },
+      {
+        "criterion": "domain_independence",
+        "outcome": "PASS",
+        "evidence": "J_SUMMARY.json",
+        "details": {
+          "max_spread": 0.00011342048375025576
+        }
+      },
+      {
+        "criterion": "mesh_trend",
+        "outcome": "PASS",
+        "evidence": "J_SUMMARY.json",
+        "details": {
+          "max_fine_middle": 0.0023591971360629183,
+          "not_claimed": "Asymptotic convergence order or singular point stress accuracy"
+        }
+      },
+      {
+        "criterion": "quadrature_stability",
+        "outcome": "PASS",
+        "evidence": "J_SUMMARY.json",
+        "details": {
+          "max_change": 1.0982267983905558e-08
+        }
+      },
+      {
+        "criterion": "reconstructed_field_equivalence",
+        "outcome": "PASS",
+        "evidence": "independent_runs/*/order4/field_consistency.json",
+        "details": "Bounded approximation to enhanced-strain solution, not exact recovery of inaccessible internal modes"
+      },
+      {
+        "criterion": "domain_geometry_material_axes",
+        "outcome": "PASS",
+        "evidence": "INDEPENDENT_DOMAIN_J_RESULTS.csv",
+        "details": "Adjacency-connected q support,material1,positive Jacobians,straight front,orthogonal local axes,zero q on noncrack external boundary checked in executable code"
+      },
+      {
+        "criterion": "independent_energy_release",
+        "outcome": "PASS",
+        "evidence": "ENERGY_RELEASE_CHECK.json",
+        "details": {
+          "coverage": "New3D plane-strain ModeI only; distinct from Stage4 prescribed-end problem",
+          "fine_G_J_difference": 0.004546036508769835,
+          "half_step_change": 1.4772418827080358e-06,
+          "ENG_ETABLE_match": 0.0
+        }
+      },
+      {
+        "criterion": "documented_native_diagnostic",
+        "outcome": "PASS",
+        "evidence": "official_VM256_2D_SET_A02/official_values.txt",
+        "details": {
+          "K_psi_sqrt_in": 1.00217062,
+          "J_psi_in": 3.024571557e-08,
+          "J_reference_psi_in": 3.03e-08,
+          "original_no_SET_attempt": "REJECTED_POST1_DATA_NOT_LOADED",
+          "activated_element_members": "NOT_EXPORTED"
+        }
+      }
+    ],
+    "uncertainty": "Reference/mesh/domain/quadrature/field-reconstruction discrepancies quantified; no statistical confidence or material uncertainty inferred",
+    "warnings": "High-aspect tip prisms not generally approved. Bounded integral J only; native pointwise tip stress, arbitrary fronts and heterogeneous CINT are outside this PASS"
+  },
+  "campaign": {
+    "canonical_ids": 240,
+    "original_case_fields_unchanged": true,
+    "conditional_capsule_structural_ids": 4,
+    "physically_fracture_qualified": 0,
+    "rupture_qualified": 0,
+    "hydraulic_connected": 0,
+    "CFD_admitted": 0,
+    "completed_production_Fluent": 0,
+    "experimentally_validated": 0,
+    "status_counts": {
+      "BLOCKED_MISSING_RUPTURE": 2,
+      "BLOCKED_INVALID_CONTACT": 2,
+      "BLOCKED_BASELINE_FRACTURE_QUALIFICATION": 236
+    },
+    "new_native_homogeneous_attempts": 13,
+    "old_native_attempts": 26,
+    "new_independent_J_evaluations": 621,
+    "old_optimizer_exclusions": "EXCLUDED; not executed or promoted"
+  },
+  "other_passes": "Historical evidence retained; not claimed newly executed tests"
+}

@@ -1,0 +1,47 @@
+{
+  "prefect_id": "6b027e8d-3051-4781-9afe-3bdbb27151f5",
+  "date_utc": "2026-11-10T11:44:33.199953+00:00",
+  "status": "COMPLETED_GEOMETRY_ONLY",
+  "case_results": {
+    "CFD02": {
+      "status": "GEOMETRY_CHECKED_NOT_SOLVED",
+      "origin": "GENERATED",
+      "cells": 6255,
+      "minSICN": 0.7181872163777772,
+      "min_edge_m": 1.1666087147878163e-06,
+      "connected_components": 1,
+      "STEP_roundtrip_passed": true,
+      "seed": null,
+      "configuration": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\07_fluent_meshes\\CFD02_L0\\geometry.json",
+      "mesh_sha256": "bbf1629a8187e12fef6151dd22c6e11d32f0a2a05b12a6ec71773a4caa211174"
+    },
+    "CFD03": {
+      "status": "GEOMETRY_CHECKED_NOT_SOLVED",
+      "origin": "GENERATED",
+      "cells": 6286,
+      "minSICN": 0.05523809700344732,
+      "min_edge_m": 2.572450959605014e-08,
+      "connected_components": 1,
+      "STEP_roundtrip_passed": true,
+      "seed": null,
+      "configuration": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\07_fluent_meshes\\CFD03_L0\\geometry.json",
+      "mesh_sha256": "fdc09946eb06c2db2effdf3d2f49a32724b8448c118d82a1f191cbb1ea14afcb"
+    },
+    "CFD04": {
+      "status": "GEOMETRY_CHECKED_NOT_SOLVED",
+      "origin": "GENERATED",
+      "cells": 6184,
+      "minSICN": 0.665693970399123,
+      "min_edge_m": 5.703437274950204e-07,
+      "connected_components": 1,
+      "STEP_roundtrip_passed": true,
+      "seed": 250427,
+      "configuration": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\07_fluent_meshes\\CFD04_L0\\geometry.json",
+      "mesh_sha256": "1d1f42722e110517b3f808834531994a5186a786d9b1d39bfe0775987df13051"
+    }
+  },
+  "solver_runs_submitted": 0,
+  "rupture_computed": false,
+  "source_sha256": "5043a0782b19b8e5fdfa10462800774efb45918c3a8ceeafbd197966b9b0b8a8",
+  "baseline_files_unchanged": 355
+}

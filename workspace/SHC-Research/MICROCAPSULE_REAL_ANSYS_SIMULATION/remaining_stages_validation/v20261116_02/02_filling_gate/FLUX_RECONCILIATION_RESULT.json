@@ -1,0 +1,12 @@
+{
+  "status": "EXTRACTED_NATIVE_FACE_DATA",
+  "states": 31,
+  "final_native_inflow_m3_s": -1.557284687043983e-11,
+  "final_inventory_derivative_last_saved_interval_m3_s": -1.5399343156465493e-11,
+  "trapezoid_net_inflow_m3": 2.053649987739378e-15,
+  "inventory_increase_m3": 2.064382206280598e-15,
+  "sparse_sample_closure_difference_m3": -1.0732218541219948e-17,
+  "sparse_sample_closure_difference_relative_to_inventory_change": -0.005198755593110934,
+  "cadence_s": 1e-06,
+  "interpretation": "Instantaneous native face flux, sampled every40steps; trapezoid over these sparse samples is NOT the exact per-step phase-advection balance. Signs/cut metadata must be reviewed. No new steps solved."
+}

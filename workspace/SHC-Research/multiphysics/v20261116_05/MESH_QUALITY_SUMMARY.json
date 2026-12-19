@@ -1,0 +1,1202 @@
+[
+  {
+    "case": "III_L0_A02",
+    "native_aspect_warning_elements": 288,
+    "max_reported_aspect_ratio": 245.2,
+    "min_scaled_jacobian": 0.9936348299494437,
+    "max_jac_condition": 1776.7966069778824,
+    "max_warned_centroid_radius_m": 0.00010069361873327766,
+    "contributions": [
+      {
+        "domain_file": "independent_runs\\III_L0_A02\\order4\\front202_domain1.npz",
+        "warned_signed_contribution_N_m": 9.27464416557371,
+        "warned_abs_contribution_N_m": 9.274726150909176,
+        "total_J_N_m": 71.67333237513517
+      },
+      {
+        "domain_file": "independent_runs\\III_L0_A02\\order4\\front202_domain2.npz",
+        "warned_signed_contribution_N_m": 3.3283633651007483,
+        "warned_abs_contribution_N_m": 3.328445350436216,
+        "total_J_N_m": 71.62629088990272
+      },
+      {
+        "domain_file": "independent_runs\\III_L0_A02\\order4\\front202_domain3.npz",
+        "warned_signed_contribution_N_m": 2.1391072050061535,
+        "warned_abs_contribution_N_m": 2.1391891903416207,
+        "total_J_N_m": 71.59630623078274
+      },
+      {
+        "domain_file": "independent_runs\\III_L0_A02\\order4\\front403_domain1.npz",
+        "warned_signed_contribution_N_m": 8.734834682055379,
+        "warned_abs_contribution_N_m": 8.972614295786588,
+        "total_J_N_m": 71.14804064470928
+      },
+      {
+        "domain_file": "independent_runs\\III_L0_A02\\order4\\front403_domain2.npz",
+        "warned_signed_contribution_N_m": 2.8001117104539603,
+        "warned_abs_contribution_N_m": 3.0378913241851686,
+        "total_J_N_m": 71.14384557785604
+      },
+      {
+        "domain_file": "independent_runs\\III_L0_A02\\order4\\front403_domain3.npz",
+        "warned_signed_contribution_N_m": 1.6131671161336731,
+        "warned_abs_contribution_N_m": 1.8509467298648816,
+        "total_J_N_m": 71.12138277138942
+      },
+      {
+        "domain_file": "independent_runs\\III_L0_A02\\order4\\front604_domain1.npz",
+        "warned_signed_contribution_N_m": 9.274644165573747,
+        "warned_abs_contribution_N_m": 9.274726150909213,
+        "total_J_N_m": 71.67333237513519
+      },
+      {
+        "domain_file": "independent_runs\\III_L0_A02\\order4\\front604_domain2.npz",
+        "warned_signed_contribution_N_m": 3.328363365100784,
+        "warned_abs_contribution_N_m": 3.328445350436251,
+        "total_J_N_m": 71.62629088990286
+      },
+      {
+        "domain_file": "independent_runs\\III_L0_A02\\order4\\front604_domain3.npz",
+        "warned_signed_contribution_N_m": 2.139107205006188,
+        "warned_abs_contribution_N_m": 2.1391891903416553,
+        "total_J_N_m": 71.59630623078289
+      }
+    ]
+  },
+  {
+    "case": "III_L1_A02",
+    "native_aspect_warning_elements": 1920,
+    "max_reported_aspect_ratio": 978.6,
+    "min_scaled_jacobian": 0.9984109540971029,
+    "max_jac_condition": 7058.02950316324,
+    "max_warned_centroid_radius_m": 7.990667158746632e-05,
+    "contributions": [
+      {
+        "domain_file": "independent_runs\\III_L1_A02\\order4\\front1571_domain1.npz",
+        "warned_signed_contribution_N_m": -0.04525824522874111,
+        "warned_abs_contribution_N_m": 0.06596519059123043,
+        "total_J_N_m": 70.70820746135473
+      },
+      {
+        "domain_file": "independent_runs\\III_L1_A02\\order4\\front1571_domain2.npz",
+        "warned_signed_contribution_N_m": -0.04525824522874111,
+        "warned_abs_contribution_N_m": 0.06596519059123043,
+        "total_J_N_m": 70.70015301641709
+      },
+      {
+        "domain_file": "independent_runs\\III_L1_A02\\order4\\front1571_domain3.npz",
+        "warned_signed_contribution_N_m": -0.04525824522874111,
+        "warned_abs_contribution_N_m": 0.06596519059123043,
+        "total_J_N_m": 70.69277879212144
+      },
+      {
+        "domain_file": "independent_runs\\III_L1_A02\\order4\\front2356_domain1.npz",
+        "warned_signed_contribution_N_m": 0.012248216560729244,
+        "warned_abs_contribution_N_m": 0.03345245010735274,
+        "total_J_N_m": 70.71336567339198
+      },
+      {
+        "domain_file": "independent_runs\\III_L1_A02\\order4\\front2356_domain2.npz",
+        "warned_signed_contribution_N_m": 0.012248216560729244,
+        "warned_abs_contribution_N_m": 0.03345245010735274,
+        "total_J_N_m": 70.70867761054069
+      },
+      {
+        "domain_file": "independent_runs\\III_L1_A02\\order4\\front2356_domain3.npz",
+        "warned_signed_contribution_N_m": 0.012248216560729244,
+        "warned_abs_contribution_N_m": 0.03345245010735274,
+        "total_J_N_m": 70.70255216177145
+      },
+      {
+        "domain_file": "independent_runs\\III_L1_A02\\order4\\front3141_domain1.npz",
+        "warned_signed_contribution_N_m": 0.0012062155060270944,
+        "warned_abs_contribution_N_m": 0.03012001263423649,
+        "total_J_N_m": 70.69400445653156
+      },
+      {
+        "domain_file": "independent_runs\\III_L1_A02\\order4\\front3141_domain2.npz",
+        "warned_signed_contribution_N_m": 0.0012062155060270944,
+        "warned_abs_contribution_N_m": 0.03012001263423649,
+        "total_J_N_m": 70.68776989135486
+      },
+      {
+        "domain_file": "independent_runs\\III_L1_A02\\order4\\front3141_domain3.npz",
+        "warned_signed_contribution_N_m": 0.0012062155060270944,
+        "warned_abs_contribution_N_m": 0.03012001263423649,
+        "total_J_N_m": 70.68173615562603
+      },
+      {
+        "domain_file": "independent_runs\\III_L1_A02\\order4\\front3926_domain1.npz",
+        "warned_signed_contribution_N_m": 0.012248216560797472,
+        "warned_abs_contribution_N_m": 0.03345245010738796,
+        "total_J_N_m": 70.71336567339206
+      },
+      {
+        "domain_file": "independent_runs\\III_L1_A02\\order4\\front3926_domain2.npz",
+        "warned_signed_contribution_N_m": 0.012248216560797472,
+        "warned_abs_contribution_N_m": 0.03345245010738796,
+        "total_J_N_m": 70.7086776105406
+      },
+      {
+        "domain_file": "independent_runs\\III_L1_A02\\order4\\front3926_domain3.npz",
+        "warned_signed_contribution_N_m": 0.012248216560797472,
+        "warned_abs_contribution_N_m": 0.03345245010738796,
+        "total_J_N_m": 70.7025521617712
+      },
+      {
+        "domain_file": "independent_runs\\III_L1_A02\\order4\\front4711_domain1.npz",
+        "warned_signed_contribution_N_m": -0.045258245228948,
+        "warned_abs_contribution_N_m": 0.06596519059129533,
+        "total_J_N_m": 70.70820746135433
+      },
+      {
+        "domain_file": "independent_runs\\III_L1_A02\\order4\\front4711_domain2.npz",
+        "warned_signed_contribution_N_m": -0.045258245228948,
+        "warned_abs_contribution_N_m": 0.06596519059129533,
+        "total_J_N_m": 70.70015301641689
+      },
+      {
+        "domain_file": "independent_runs\\III_L1_A02\\order4\\front4711_domain3.npz",
+        "warned_signed_contribution_N_m": -0.045258245228948,
+        "warned_abs_contribution_N_m": 0.06596519059129533,
+        "total_J_N_m": 70.6927787921212
+      }
+    ]
+  },
+  {
+    "case": "III_L2_A02",
+    "native_aspect_warning_elements": 6912,
+    "max_reported_aspect_ratio": 2201.0,
+    "min_scaled_jacobian": 0.9992939428003081,
+    "max_jac_condition": 15860.239136410288,
+    "max_warned_centroid_radius_m": 9.799691756835936e-05,
+    "contributions": [
+      {
+        "domain_file": "independent_runs\\III_L2_A02\\order4\\front10519_domain1.npz",
+        "warned_signed_contribution_N_m": 0.000747518208746654,
+        "warned_abs_contribution_N_m": 0.007094732895525731,
+        "total_J_N_m": 70.58127658141035
+      },
+      {
+        "domain_file": "independent_runs\\III_L2_A02\\order4\\front10519_domain2.npz",
+        "warned_signed_contribution_N_m": 0.000747518208746654,
+        "warned_abs_contribution_N_m": 0.007094732895525731,
+        "total_J_N_m": 70.57836735322184
+      },
+      {
+        "domain_file": "independent_runs\\III_L2_A02\\order4\\front10519_domain3.npz",
+        "warned_signed_contribution_N_m": 0.000747518208746654,
+        "warned_abs_contribution_N_m": 0.007094732895525731,
+        "total_J_N_m": 70.57549583508589
+      },
+      {
+        "domain_file": "independent_runs\\III_L2_A02\\order4\\front12272_domain1.npz",
+        "warned_signed_contribution_N_m": 0.0026940762006875995,
+        "warned_abs_contribution_N_m": 0.009469515378673403,
+        "total_J_N_m": 70.58443001479529
+      },
+      {
+        "domain_file": "independent_runs\\III_L2_A02\\order4\\front12272_domain2.npz",
+        "warned_signed_contribution_N_m": 0.0026940762006875995,
+        "warned_abs_contribution_N_m": 0.009469515378673403,
+        "total_J_N_m": 70.58153758046035
+      },
+      {
+        "domain_file": "independent_runs\\III_L2_A02\\order4\\front12272_domain3.npz",
+        "warned_signed_contribution_N_m": 0.0026940762006875995,
+        "warned_abs_contribution_N_m": 0.009469515378673403,
+        "total_J_N_m": 70.57866461748867
+      },
+      {
+        "domain_file": "independent_runs\\III_L2_A02\\order4\\front14025_domain1.npz",
+        "warned_signed_contribution_N_m": 0.001509293402374599,
+        "warned_abs_contribution_N_m": 0.01874934624472667,
+        "total_J_N_m": 70.5862999939644
+      },
+      {
+        "domain_file": "independent_runs\\III_L2_A02\\order4\\front14025_domain2.npz",
+        "warned_signed_contribution_N_m": 0.001509293402374599,
+        "warned_abs_contribution_N_m": 0.01874934624472667,
+        "total_J_N_m": 70.58378449097312
+      },
+      {
+        "domain_file": "independent_runs\\III_L2_A02\\order4\\front14025_domain3.npz",
+        "warned_signed_contribution_N_m": 0.001509293402374599,
+        "warned_abs_contribution_N_m": 0.01874934624472667,
+        "total_J_N_m": 70.58092844343497
+      },
+      {
+        "domain_file": "independent_runs\\III_L2_A02\\order4\\front15778_domain1.npz",
+        "warned_signed_contribution_N_m": 0.010027041286368693,
+        "warned_abs_contribution_N_m": 0.029761065062186266,
+        "total_J_N_m": 70.6097425499959
+      },
+      {
+        "domain_file": "independent_runs\\III_L2_A02\\order4\\front15778_domain2.npz",
+        "warned_signed_contribution_N_m": 0.010027041286368693,
+        "warned_abs_contribution_N_m": 0.029761065062186266,
+        "total_J_N_m": 70.60706087093234
+      },
+      {
+        "domain_file": "independent_runs\\III_L2_A02\\order4\\front15778_domain3.npz",
+        "warned_signed_contribution_N_m": 0.010027041286368693,
+        "warned_abs_contribution_N_m": 0.029761065062186266,
+        "total_J_N_m": 70.60403289553761
+      },
+      {
+        "domain_file": "independent_runs\\III_L2_A02\\order4\\front5260_domain1.npz",
+        "warned_signed_contribution_N_m": 0.0100270412858519,
+        "warned_abs_contribution_N_m": 0.029761065062638703,
+        "total_J_N_m": 70.60974254999533
+      },
+      {
+        "domain_file": "independent_runs\\III_L2_A02\\order4\\front5260_domain2.npz",
+        "warned_signed_contribution_N_m": 0.0100270412858519,
+        "warned_abs_contribution_N_m": 0.029761065062638703,
+        "total_J_N_m": 70.60706087093179
+      },
+      {
+        "domain_file": "independent_runs\\III_L2_A02\\order4\\front5260_domain3.npz",
+        "warned_signed_contribution_N_m": 0.0100270412858519,
+        "warned_abs_contribution_N_m": 0.029761065062638703,
+        "total_J_N_m": 70.60403289553706
+      },
+      {
+        "domain_file": "independent_runs\\III_L2_A02\\order4\\front7013_domain1.npz",
+        "warned_signed_contribution_N_m": 0.0015092934030864185,
+        "warned_abs_contribution_N_m": 0.0187493462449688,
+        "total_J_N_m": 70.58629999396571
+      },
+      {
+        "domain_file": "independent_runs\\III_L2_A02\\order4\\front7013_domain2.npz",
+        "warned_signed_contribution_N_m": 0.0015092934030864185,
+        "warned_abs_contribution_N_m": 0.0187493462449688,
+        "total_J_N_m": 70.58378449097427
+      },
+      {
+        "domain_file": "independent_runs\\III_L2_A02\\order4\\front7013_domain3.npz",
+        "warned_signed_contribution_N_m": 0.0015092934030864185,
+        "warned_abs_contribution_N_m": 0.0187493462449688,
+        "total_J_N_m": 70.58092844343619
+      },
+      {
+        "domain_file": "independent_runs\\III_L2_A02\\order4\\front8766_domain1.npz",
+        "warned_signed_contribution_N_m": 0.0026940762005403978,
+        "warned_abs_contribution_N_m": 0.009469515378457936,
+        "total_J_N_m": 70.58443001479512
+      },
+      {
+        "domain_file": "independent_runs\\III_L2_A02\\order4\\front8766_domain2.npz",
+        "warned_signed_contribution_N_m": 0.0026940762005403978,
+        "warned_abs_contribution_N_m": 0.009469515378457936,
+        "total_J_N_m": 70.58153758045958
+      },
+      {
+        "domain_file": "independent_runs\\III_L2_A02\\order4\\front8766_domain3.npz",
+        "warned_signed_contribution_N_m": 0.0026940762005403978,
+        "warned_abs_contribution_N_m": 0.009469515378457936,
+        "total_J_N_m": 70.57866461748779
+      }
+    ]
+  },
+  {
+    "case": "II_L0_A02",
+    "native_aspect_warning_elements": 288,
+    "max_reported_aspect_ratio": 245.2,
+    "min_scaled_jacobian": 0.9936348299494437,
+    "max_jac_condition": 1776.7966069778824,
+    "max_warned_centroid_radius_m": 0.00010069361873327766,
+    "contributions": [
+      {
+        "domain_file": "independent_runs\\II_L0_A02\\order4\\front202_domain1.npz",
+        "warned_signed_contribution_N_m": 5.876486484825909,
+        "warned_abs_contribution_N_m": 5.892153706400796,
+        "total_J_N_m": 46.49907457071109
+      },
+      {
+        "domain_file": "independent_runs\\II_L0_A02\\order4\\front202_domain2.npz",
+        "warned_signed_contribution_N_m": 2.0089660180130076,
+        "warned_abs_contribution_N_m": 2.0261069482462277,
+        "total_J_N_m": 46.5239320172303
+      },
+      {
+        "domain_file": "independent_runs\\II_L0_A02\\order4\\front202_domain3.npz",
+        "warned_signed_contribution_N_m": 1.2354619246504248,
+        "warned_abs_contribution_N_m": 1.252903694171874,
+        "total_J_N_m": 46.53726471403429
+      },
+      {
+        "domain_file": "independent_runs\\II_L0_A02\\order4\\front403_domain1.npz",
+        "warned_signed_contribution_N_m": 5.793648767518221,
+        "warned_abs_contribution_N_m": 5.816897256148397,
+        "total_J_N_m": 46.372721473816895
+      },
+      {
+        "domain_file": "independent_runs\\II_L0_A02\\order4\\front403_domain2.npz",
+        "warned_signed_contribution_N_m": 1.9307437546048256,
+        "warned_abs_contribution_N_m": 1.953992243235001,
+        "total_J_N_m": 46.394131508607515
+      },
+      {
+        "domain_file": "independent_runs\\II_L0_A02\\order4\\front403_domain3.npz",
+        "warned_signed_contribution_N_m": 1.1581627520221436,
+        "warned_abs_contribution_N_m": 1.1814112406523192,
+        "total_J_N_m": 46.405027601073996
+      },
+      {
+        "domain_file": "independent_runs\\II_L0_A02\\order4\\front604_domain1.npz",
+        "warned_signed_contribution_N_m": 5.87648648482592,
+        "warned_abs_contribution_N_m": 5.892153706400805,
+        "total_J_N_m": 46.49907457071113
+      },
+      {
+        "domain_file": "independent_runs\\II_L0_A02\\order4\\front604_domain2.npz",
+        "warned_signed_contribution_N_m": 2.0089660180130187,
+        "warned_abs_contribution_N_m": 2.026106948246236,
+        "total_J_N_m": 46.52393201723036
+      },
+      {
+        "domain_file": "independent_runs\\II_L0_A02\\order4\\front604_domain3.npz",
+        "warned_signed_contribution_N_m": 1.2354619246504366,
+        "warned_abs_contribution_N_m": 1.252903694171883,
+        "total_J_N_m": 46.53726471403435
+      }
+    ]
+  },
+  {
+    "case": "II_L1_A02",
+    "native_aspect_warning_elements": 1920,
+    "max_reported_aspect_ratio": 978.6,
+    "min_scaled_jacobian": 0.9984109540971029,
+    "max_jac_condition": 7058.02950316324,
+    "max_warned_centroid_radius_m": 7.990667158746632e-05,
+    "contributions": [
+      {
+        "domain_file": "independent_runs\\II_L1_A02\\order4\\front1571_domain1.npz",
+        "warned_signed_contribution_N_m": -0.0011485830922975094,
+        "warned_abs_contribution_N_m": 0.014456444458768933,
+        "total_J_N_m": 45.96383700996164
+      },
+      {
+        "domain_file": "independent_runs\\II_L1_A02\\order4\\front1571_domain2.npz",
+        "warned_signed_contribution_N_m": -0.0011485830922975094,
+        "warned_abs_contribution_N_m": 0.014456444458768933,
+        "total_J_N_m": 45.969503727821994
+      },
+      {
+        "domain_file": "independent_runs\\II_L1_A02\\order4\\front1571_domain3.npz",
+        "warned_signed_contribution_N_m": -0.0011485830922975094,
+        "warned_abs_contribution_N_m": 0.014456444458768933,
+        "total_J_N_m": 45.972507134296606
+      },
+      {
+        "domain_file": "independent_runs\\II_L1_A02\\order4\\front2356_domain1.npz",
+        "warned_signed_contribution_N_m": 0.00029992626876004607,
+        "warned_abs_contribution_N_m": 0.009796404018397872,
+        "total_J_N_m": 45.959545184006984
+      },
+      {
+        "domain_file": "independent_runs\\II_L1_A02\\order4\\front2356_domain2.npz",
+        "warned_signed_contribution_N_m": 0.00029992626876004607,
+        "warned_abs_contribution_N_m": 0.009796404018397872,
+        "total_J_N_m": 45.96565375217146
+      },
+      {
+        "domain_file": "independent_runs\\II_L1_A02\\order4\\front2356_domain3.npz",
+        "warned_signed_contribution_N_m": 0.00029992626876004607,
+        "warned_abs_contribution_N_m": 0.009796404018397872,
+        "total_J_N_m": 45.968923398568805
+      },
+      {
+        "domain_file": "independent_runs\\II_L1_A02\\order4\\front3141_domain1.npz",
+        "warned_signed_contribution_N_m": 0.0003798963720115755,
+        "warned_abs_contribution_N_m": 0.008321678123474965,
+        "total_J_N_m": 45.9579065370262
+      },
+      {
+        "domain_file": "independent_runs\\II_L1_A02\\order4\\front3141_domain2.npz",
+        "warned_signed_contribution_N_m": 0.0003798963720115755,
+        "warned_abs_contribution_N_m": 0.008321678123474965,
+        "total_J_N_m": 45.963784672105334
+      },
+      {
+        "domain_file": "independent_runs\\II_L1_A02\\order4\\front3141_domain3.npz",
+        "warned_signed_contribution_N_m": 0.0003798963720115755,
+        "warned_abs_contribution_N_m": 0.008321678123474965,
+        "total_J_N_m": 45.966980832940024
+      },
+      {
+        "domain_file": "independent_runs\\II_L1_A02\\order4\\front3926_domain1.npz",
+        "warned_signed_contribution_N_m": 0.00029992626885138967,
+        "warned_abs_contribution_N_m": 0.009796404018394706,
+        "total_J_N_m": 45.959545184006984
+      },
+      {
+        "domain_file": "independent_runs\\II_L1_A02\\order4\\front3926_domain2.npz",
+        "warned_signed_contribution_N_m": 0.00029992626885138967,
+        "warned_abs_contribution_N_m": 0.009796404018394706,
+        "total_J_N_m": 45.965653752171946
+      },
+      {
+        "domain_file": "independent_runs\\II_L1_A02\\order4\\front3926_domain3.npz",
+        "warned_signed_contribution_N_m": 0.00029992626885138967,
+        "warned_abs_contribution_N_m": 0.009796404018394706,
+        "total_J_N_m": 45.968923398569345
+      },
+      {
+        "domain_file": "independent_runs\\II_L1_A02\\order4\\front4711_domain1.npz",
+        "warned_signed_contribution_N_m": -0.001148583092402775,
+        "warned_abs_contribution_N_m": 0.01445644445877189,
+        "total_J_N_m": 45.96383700996126
+      },
+      {
+        "domain_file": "independent_runs\\II_L1_A02\\order4\\front4711_domain2.npz",
+        "warned_signed_contribution_N_m": -0.001148583092402775,
+        "warned_abs_contribution_N_m": 0.01445644445877189,
+        "total_J_N_m": 45.96950372782153
+      },
+      {
+        "domain_file": "independent_runs\\II_L1_A02\\order4\\front4711_domain3.npz",
+        "warned_signed_contribution_N_m": -0.001148583092402775,
+        "warned_abs_contribution_N_m": 0.01445644445877189,
+        "total_J_N_m": 45.97250713429615
+      }
+    ]
+  },
+  {
+    "case": "II_L2_A02",
+    "native_aspect_warning_elements": 6912,
+    "max_reported_aspect_ratio": 2201.0,
+    "min_scaled_jacobian": 0.9992939428003081,
+    "max_jac_condition": 15860.239136410288,
+    "max_warned_centroid_radius_m": 9.799691756835936e-05,
+    "contributions": [
+      {
+        "domain_file": "independent_runs\\II_L2_A02\\order4\\front10519_domain1.npz",
+        "warned_signed_contribution_N_m": 0.0002472993821766707,
+        "warned_abs_contribution_N_m": 0.0019693540782566646,
+        "total_J_N_m": 45.877058445001346
+      },
+      {
+        "domain_file": "independent_runs\\II_L2_A02\\order4\\front10519_domain2.npz",
+        "warned_signed_contribution_N_m": 0.0002472993821766707,
+        "warned_abs_contribution_N_m": 0.0019693540782566646,
+        "total_J_N_m": 45.879654537793385
+      },
+      {
+        "domain_file": "independent_runs\\II_L2_A02\\order4\\front10519_domain3.npz",
+        "warned_signed_contribution_N_m": 0.0002472993821766707,
+        "warned_abs_contribution_N_m": 0.0019693540782566646,
+        "total_J_N_m": 45.8810975686299
+      },
+      {
+        "domain_file": "independent_runs\\II_L2_A02\\order4\\front12272_domain1.npz",
+        "warned_signed_contribution_N_m": -2.82905638947297e-05,
+        "warned_abs_contribution_N_m": 0.0023853563875926177,
+        "total_J_N_m": 45.87720346690222
+      },
+      {
+        "domain_file": "independent_runs\\II_L2_A02\\order4\\front12272_domain2.npz",
+        "warned_signed_contribution_N_m": -2.82905638947297e-05,
+        "warned_abs_contribution_N_m": 0.0023853563875926177,
+        "total_J_N_m": 45.87979453058628
+      },
+      {
+        "domain_file": "independent_runs\\II_L2_A02\\order4\\front12272_domain3.npz",
+        "warned_signed_contribution_N_m": -2.82905638947297e-05,
+        "warned_abs_contribution_N_m": 0.0023853563875926177,
+        "total_J_N_m": 45.881228330724
+      },
+      {
+        "domain_file": "independent_runs\\II_L2_A02\\order4\\front14025_domain1.npz",
+        "warned_signed_contribution_N_m": 0.00028687907176922417,
+        "warned_abs_contribution_N_m": 0.003885330769510225,
+        "total_J_N_m": 45.878756274108504
+      },
+      {
+        "domain_file": "independent_runs\\II_L2_A02\\order4\\front14025_domain2.npz",
+        "warned_signed_contribution_N_m": 0.00028687907176922417,
+        "warned_abs_contribution_N_m": 0.003885330769510225,
+        "total_J_N_m": 45.88133906481478
+      },
+      {
+        "domain_file": "independent_runs\\II_L2_A02\\order4\\front14025_domain3.npz",
+        "warned_signed_contribution_N_m": 0.00028687907176922417,
+        "warned_abs_contribution_N_m": 0.003885330769510225,
+        "total_J_N_m": 45.882784864379936
+      },
+      {
+        "domain_file": "independent_runs\\II_L2_A02\\order4\\front15778_domain1.npz",
+        "warned_signed_contribution_N_m": 0.0020123282590345038,
+        "warned_abs_contribution_N_m": 0.007425937083882349,
+        "total_J_N_m": 45.88284934754682
+      },
+      {
+        "domain_file": "independent_runs\\II_L2_A02\\order4\\front15778_domain2.npz",
+        "warned_signed_contribution_N_m": 0.0020123282590345038,
+        "warned_abs_contribution_N_m": 0.007425937083882349,
+        "total_J_N_m": 45.88551407556788
+      },
+      {
+        "domain_file": "independent_runs\\II_L2_A02\\order4\\front15778_domain3.npz",
+        "warned_signed_contribution_N_m": 0.0020123282590345038,
+        "warned_abs_contribution_N_m": 0.007425937083882349,
+        "total_J_N_m": 45.88696984880061
+      },
+      {
+        "domain_file": "independent_runs\\II_L2_A02\\order4\\front5260_domain1.npz",
+        "warned_signed_contribution_N_m": 0.0020123282588054093,
+        "warned_abs_contribution_N_m": 0.007425937083865819,
+        "total_J_N_m": 45.882849347546724
+      },
+      {
+        "domain_file": "independent_runs\\II_L2_A02\\order4\\front5260_domain2.npz",
+        "warned_signed_contribution_N_m": 0.0020123282588054093,
+        "warned_abs_contribution_N_m": 0.007425937083865819,
+        "total_J_N_m": 45.8855140755677
+      },
+      {
+        "domain_file": "independent_runs\\II_L2_A02\\order4\\front5260_domain3.npz",
+        "warned_signed_contribution_N_m": 0.0020123282588054093,
+        "warned_abs_contribution_N_m": 0.007425937083865819,
+        "total_J_N_m": 45.88696984880022
+      },
+      {
+        "domain_file": "independent_runs\\II_L2_A02\\order4\\front7013_domain1.npz",
+        "warned_signed_contribution_N_m": 0.00028687907206230803,
+        "warned_abs_contribution_N_m": 0.0038853307695483554,
+        "total_J_N_m": 45.87875627410952
+      },
+      {
+        "domain_file": "independent_runs\\II_L2_A02\\order4\\front7013_domain2.npz",
+        "warned_signed_contribution_N_m": 0.00028687907206230803,
+        "warned_abs_contribution_N_m": 0.0038853307695483554,
+        "total_J_N_m": 45.881339064815464
+      },
+      {
+        "domain_file": "independent_runs\\II_L2_A02\\order4\\front7013_domain3.npz",
+        "warned_signed_contribution_N_m": 0.00028687907206230803,
+        "warned_abs_contribution_N_m": 0.0038853307695483554,
+        "total_J_N_m": 45.8827848643805
+      },
+      {
+        "domain_file": "independent_runs\\II_L2_A02\\order4\\front8766_domain1.npz",
+        "warned_signed_contribution_N_m": -2.829056414392278e-05,
+        "warned_abs_contribution_N_m": 0.0023853563876265406,
+        "total_J_N_m": 45.87720346690202
+      },
+      {
+        "domain_file": "independent_runs\\II_L2_A02\\order4\\front8766_domain2.npz",
+        "warned_signed_contribution_N_m": -2.829056414392278e-05,
+        "warned_abs_contribution_N_m": 0.0023853563876265406,
+        "total_J_N_m": 45.87979453058584
+      },
+      {
+        "domain_file": "independent_runs\\II_L2_A02\\order4\\front8766_domain3.npz",
+        "warned_signed_contribution_N_m": -2.829056414392278e-05,
+        "warned_abs_contribution_N_m": 0.0023853563876265406,
+        "total_J_N_m": 45.881228330723545
+      }
+    ]
+  },
+  {
+    "case": "I_II_III_L0_A02",
+    "native_aspect_warning_elements": 288,
+    "max_reported_aspect_ratio": 245.2,
+    "min_scaled_jacobian": 0.9936348299494437,
+    "max_jac_condition": 1776.7966069778824,
+    "max_warned_centroid_radius_m": 0.00010069361873327766,
+    "contributions": [
+      {
+        "domain_file": "independent_runs\\I_II_III_L0_A02\\order4\\front202_domain1.npz",
+        "warned_signed_contribution_N_m": 21.731326136585423,
+        "warned_abs_contribution_N_m": 62.22687627020384,
+        "total_J_N_m": 165.3167634390113
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L0_A02\\order4\\front202_domain2.npz",
+        "warned_signed_contribution_N_m": 8.064890525928444,
+        "warned_abs_contribution_N_m": 59.34201268995136,
+        "total_J_N_m": 165.33929588185487
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L0_A02\\order4\\front202_domain3.npz",
+        "warned_signed_contribution_N_m": 5.33160340379704,
+        "warned_abs_contribution_N_m": 59.50166352445905,
+        "total_J_N_m": 165.34033425772836
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L0_A02\\order4\\front403_domain1.npz",
+        "warned_signed_contribution_N_m": 20.299350063133442,
+        "warned_abs_contribution_N_m": 61.07815726399926,
+        "total_J_N_m": 164.07132609751315
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L0_A02\\order4\\front403_domain2.npz",
+        "warned_signed_contribution_N_m": 6.627990006616926,
+        "warned_abs_contribution_N_m": 58.314889341216855,
+        "total_J_N_m": 164.12914841568664
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L0_A02\\order4\\front403_domain3.npz",
+        "warned_signed_contribution_N_m": 3.8937179953136187,
+        "warned_abs_contribution_N_m": 58.48095932322299,
+        "total_J_N_m": 164.13337045882375
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L0_A02\\order4\\front604_domain1.npz",
+        "warned_signed_contribution_N_m": 20.24835458709517,
+        "warned_abs_contribution_N_m": 61.88974731101074,
+        "total_J_N_m": 164.2450105334947
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L0_A02\\order4\\front604_domain2.npz",
+        "warned_signed_contribution_N_m": 6.543976261722399,
+        "warned_abs_contribution_N_m": 59.113994927885265,
+        "total_J_N_m": 164.27189999289624
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L0_A02\\order4\\front604_domain3.npz",
+        "warned_signed_contribution_N_m": 3.8031005966478304,
+        "warned_abs_contribution_N_m": 59.264536839215815,
+        "total_J_N_m": 164.27459569110349
+      }
+    ]
+  },
+  {
+    "case": "I_II_III_L1_A02",
+    "native_aspect_warning_elements": 1920,
+    "max_reported_aspect_ratio": 978.6,
+    "min_scaled_jacobian": 0.9984109540971029,
+    "max_jac_condition": 7058.02950316324,
+    "max_warned_centroid_radius_m": 7.990667158746632e-05,
+    "contributions": [
+      {
+        "domain_file": "independent_runs\\I_II_III_L1_A02\\order4\\front1571_domain1.npz",
+        "warned_signed_contribution_N_m": -0.10710021503031086,
+        "warned_abs_contribution_N_m": 80.2326092669059,
+        "total_J_N_m": 162.60063160445029
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L1_A02\\order4\\front1571_domain2.npz",
+        "warned_signed_contribution_N_m": -0.10710021503031086,
+        "warned_abs_contribution_N_m": 80.2326092669059,
+        "total_J_N_m": 162.60591220943454
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L1_A02\\order4\\front1571_domain3.npz",
+        "warned_signed_contribution_N_m": -0.10710021503031086,
+        "warned_abs_contribution_N_m": 80.2326092669059,
+        "total_J_N_m": 162.60498830323755
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L1_A02\\order4\\front2356_domain1.npz",
+        "warned_signed_contribution_N_m": 0.031763615519629695,
+        "warned_abs_contribution_N_m": 80.28734070474012,
+        "total_J_N_m": 162.69589393521122
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L1_A02\\order4\\front2356_domain2.npz",
+        "warned_signed_contribution_N_m": 0.031763615519629695,
+        "warned_abs_contribution_N_m": 80.28734070474012,
+        "total_J_N_m": 162.7057493984443
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L1_A02\\order4\\front2356_domain3.npz",
+        "warned_signed_contribution_N_m": 0.031763615519629695,
+        "warned_abs_contribution_N_m": 80.28734070474012,
+        "total_J_N_m": 162.70630857227985
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L1_A02\\order4\\front3141_domain1.npz",
+        "warned_signed_contribution_N_m": -0.0016999087620668263,
+        "warned_abs_contribution_N_m": 80.2622469793907,
+        "total_J_N_m": 162.65423868650868
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L1_A02\\order4\\front3141_domain2.npz",
+        "warned_signed_contribution_N_m": -0.0016999087620668263,
+        "warned_abs_contribution_N_m": 80.2622469793907,
+        "total_J_N_m": 162.66219206332528
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L1_A02\\order4\\front3141_domain3.npz",
+        "warned_signed_contribution_N_m": -0.0016999087620668263,
+        "warned_abs_contribution_N_m": 80.2622469793907,
+        "total_J_N_m": 162.6629019696571
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L1_A02\\order4\\front3926_domain1.npz",
+        "warned_signed_contribution_N_m": 0.0012296021049564843,
+        "warned_abs_contribution_N_m": 80.27194664269805,
+        "total_J_N_m": 162.6638563562452
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L1_A02\\order4\\front3926_domain2.npz",
+        "warned_signed_contribution_N_m": 0.0012296021049564843,
+        "warned_abs_contribution_N_m": 80.27194664269805,
+        "total_J_N_m": 162.67367572618085
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L1_A02\\order4\\front3926_domain3.npz",
+        "warned_signed_contribution_N_m": 0.0012296021049564843,
+        "warned_abs_contribution_N_m": 80.27194664269805,
+        "total_J_N_m": 162.6745712966688
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L1_A02\\order4\\front4711_domain1.npz",
+        "warned_signed_contribution_N_m": -0.008615346779187405,
+        "warned_abs_contribution_N_m": 80.25569435203155,
+        "total_J_N_m": 162.73326305108876
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L1_A02\\order4\\front4711_domain2.npz",
+        "warned_signed_contribution_N_m": -0.008615346779187405,
+        "warned_abs_contribution_N_m": 80.25569435203155,
+        "total_J_N_m": 162.74035540807225
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L1_A02\\order4\\front4711_domain3.npz",
+        "warned_signed_contribution_N_m": -0.008615346779187405,
+        "warned_abs_contribution_N_m": 80.25569435203155,
+        "total_J_N_m": 162.74003093111418
+      }
+    ]
+  },
+  {
+    "case": "I_II_III_L2_A02",
+    "native_aspect_warning_elements": 6912,
+    "max_reported_aspect_ratio": 2201.0,
+    "min_scaled_jacobian": 0.9992939428003081,
+    "max_jac_condition": 15860.239136410288,
+    "max_warned_centroid_radius_m": 9.799691756835936e-05,
+    "contributions": [
+      {
+        "domain_file": "independent_runs\\I_II_III_L2_A02\\order4\\front10519_domain1.npz",
+        "warned_signed_contribution_N_m": 0.0004383223134780678,
+        "warned_abs_contribution_N_m": 135.80239892386055,
+        "total_J_N_m": 162.35422414923926
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L2_A02\\order4\\front10519_domain2.npz",
+        "warned_signed_contribution_N_m": 0.0004383223134780678,
+        "warned_abs_contribution_N_m": 135.80239892386055,
+        "total_J_N_m": 162.35751528219114
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L2_A02\\order4\\front10519_domain3.npz",
+        "warned_signed_contribution_N_m": 0.0004383223134780678,
+        "warned_abs_contribution_N_m": 135.80239892386055,
+        "total_J_N_m": 162.3576593172714
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L2_A02\\order4\\front12272_domain1.npz",
+        "warned_signed_contribution_N_m": 0.0007846379518596791,
+        "warned_abs_contribution_N_m": 135.80303914987715,
+        "total_J_N_m": 162.35786738723993
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L2_A02\\order4\\front12272_domain2.npz",
+        "warned_signed_contribution_N_m": 0.0007846379518596791,
+        "warned_abs_contribution_N_m": 135.80303914987715,
+        "total_J_N_m": 162.36109892217476
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L2_A02\\order4\\front12272_domain3.npz",
+        "warned_signed_contribution_N_m": 0.0007846379518596791,
+        "warned_abs_contribution_N_m": 135.80303914987715,
+        "total_J_N_m": 162.36122846856603
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L2_A02\\order4\\front14025_domain1.npz",
+        "warned_signed_contribution_N_m": -0.0006128579388757771,
+        "warned_abs_contribution_N_m": 135.80500249093703,
+        "total_J_N_m": 162.3619678712233
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L2_A02\\order4\\front14025_domain2.npz",
+        "warned_signed_contribution_N_m": -0.0006128579388757771,
+        "warned_abs_contribution_N_m": 135.80500249093703,
+        "total_J_N_m": 162.36557011717707
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L2_A02\\order4\\front14025_domain3.npz",
+        "warned_signed_contribution_N_m": -0.0006128579388757771,
+        "warned_abs_contribution_N_m": 135.80500249093703,
+        "total_J_N_m": 162.36576371825038
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L2_A02\\order4\\front15778_domain1.npz",
+        "warned_signed_contribution_N_m": -0.005360654633932427,
+        "warned_abs_contribution_N_m": 135.82341636976747,
+        "total_J_N_m": 162.37874697118434
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L2_A02\\order4\\front15778_domain2.npz",
+        "warned_signed_contribution_N_m": -0.005360654633932427,
+        "warned_abs_contribution_N_m": 135.82341636976747,
+        "total_J_N_m": 162.382516898598
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L2_A02\\order4\\front15778_domain3.npz",
+        "warned_signed_contribution_N_m": -0.005360654633932427,
+        "warned_abs_contribution_N_m": 135.82341636976747,
+        "total_J_N_m": 162.38260362816126
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L2_A02\\order4\\front5260_domain1.npz",
+        "warned_signed_contribution_N_m": 0.033062635810559016,
+        "warned_abs_contribution_N_m": 135.8454124533718,
+        "total_J_N_m": 162.40280549297358
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L2_A02\\order4\\front5260_domain2.npz",
+        "warned_signed_contribution_N_m": 0.033062635810559016,
+        "warned_abs_contribution_N_m": 135.8454124533718,
+        "total_J_N_m": 162.4062076139117
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L2_A02\\order4\\front5260_domain3.npz",
+        "warned_signed_contribution_N_m": 0.033062635810559016,
+        "warned_abs_contribution_N_m": 135.8454124533718,
+        "total_J_N_m": 162.4061618950055
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L2_A02\\order4\\front7013_domain1.npz",
+        "warned_signed_contribution_N_m": 0.002090839814208323,
+        "warned_abs_contribution_N_m": 135.81249401497007,
+        "total_J_N_m": 162.35862643476423
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L2_A02\\order4\\front7013_domain2.npz",
+        "warned_signed_contribution_N_m": 0.002090839814208323,
+        "warned_abs_contribution_N_m": 135.81249401497007,
+        "total_J_N_m": 162.36232164412286
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L2_A02\\order4\\front7013_domain3.npz",
+        "warned_signed_contribution_N_m": 0.002090839814208323,
+        "warned_abs_contribution_N_m": 135.81249401497007,
+        "total_J_N_m": 162.36246259860928
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L2_A02\\order4\\front8766_domain1.npz",
+        "warned_signed_contribution_N_m": 0.004805902844104537,
+        "warned_abs_contribution_N_m": 135.80664742429354,
+        "total_J_N_m": 162.358886458274
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L2_A02\\order4\\front8766_domain2.npz",
+        "warned_signed_contribution_N_m": 0.004805902844104537,
+        "warned_abs_contribution_N_m": 135.80664742429354,
+        "total_J_N_m": 162.362208563391
+      },
+      {
+        "domain_file": "independent_runs\\I_II_III_L2_A02\\order4\\front8766_domain3.npz",
+        "warned_signed_contribution_N_m": 0.004805902844104537,
+        "warned_abs_contribution_N_m": 135.80664742429354,
+        "total_J_N_m": 162.36233337505246
+      }
+    ]
+  },
+  {
+    "case": "I_L0_A02",
+    "native_aspect_warning_elements": 288,
+    "max_reported_aspect_ratio": 245.2,
+    "min_scaled_jacobian": 0.9936348299494437,
+    "max_jac_condition": 1776.7966069778824,
+    "max_warned_centroid_radius_m": 0.00010069361873327766,
+    "contributions": [
+      {
+        "domain_file": "independent_runs\\I_L0_A02\\order4\\front202_domain1.npz",
+        "warned_signed_contribution_N_m": 5.83870971144061,
+        "warned_abs_contribution_N_m": 5.847341805258045,
+        "total_J_N_m": 46.608480040406626
+      },
+      {
+        "domain_file": "independent_runs\\I_L0_A02\\order4\\front202_domain2.npz",
+        "warned_signed_contribution_N_m": 1.9671040107116098,
+        "warned_abs_contribution_N_m": 1.975736104529045,
+        "total_J_N_m": 46.65537503024241
+      },
+      {
+        "domain_file": "independent_runs\\I_L0_A02\\order4\\front202_domain3.npz",
+        "warned_signed_contribution_N_m": 1.1927828705658081,
+        "warned_abs_contribution_N_m": 1.2014153704183763,
+        "total_J_N_m": 46.67389402959878
+      },
+      {
+        "domain_file": "independent_runs\\I_L0_A02\\order4\\front403_domain1.npz",
+        "warned_signed_contribution_N_m": 5.770866613559847,
+        "warned_abs_contribution_N_m": 5.827157631919643,
+        "total_J_N_m": 46.550563978986986
+      },
+      {
+        "domain_file": "independent_runs\\I_L0_A02\\order4\\front403_domain2.npz",
+        "warned_signed_contribution_N_m": 1.8971345415581649,
+        "warned_abs_contribution_N_m": 1.953425559917961,
+        "total_J_N_m": 46.59117132922307
+      },
+      {
+        "domain_file": "independent_runs\\I_L0_A02\\order4\\front403_domain3.npz",
+        "warned_signed_contribution_N_m": 1.1223881271578264,
+        "warned_abs_contribution_N_m": 1.1786791455176229,
+        "total_J_N_m": 46.60696008636036
+      },
+      {
+        "domain_file": "independent_runs\\I_L0_A02\\order4\\front604_domain1.npz",
+        "warned_signed_contribution_N_m": 5.838709711440615,
+        "warned_abs_contribution_N_m": 5.847341805258047,
+        "total_J_N_m": 46.60848004040662
+      },
+      {
+        "domain_file": "independent_runs\\I_L0_A02\\order4\\front604_domain2.npz",
+        "warned_signed_contribution_N_m": 1.967104010711622,
+        "warned_abs_contribution_N_m": 1.9757361045290545,
+        "total_J_N_m": 46.65537503024251
+      },
+      {
+        "domain_file": "independent_runs\\I_L0_A02\\order4\\front604_domain3.npz",
+        "warned_signed_contribution_N_m": 1.1927828705658219,
+        "warned_abs_contribution_N_m": 1.201415370418387,
+        "total_J_N_m": 46.673894029598905
+      }
+    ]
+  },
+  {
+    "case": "I_L1_A02",
+    "native_aspect_warning_elements": 1920,
+    "max_reported_aspect_ratio": 978.6,
+    "min_scaled_jacobian": 0.9984109540971029,
+    "max_jac_condition": 7058.02950316324,
+    "max_warned_centroid_radius_m": 7.990667158746632e-05,
+    "contributions": [
+      {
+        "domain_file": "independent_runs\\I_L1_A02\\order4\\front1571_domain1.npz",
+        "warned_signed_contribution_N_m": -0.01145095258355618,
+        "warned_abs_contribution_N_m": 0.02109790836305874,
+        "total_J_N_m": 45.99490285645364
+      },
+      {
+        "domain_file": "independent_runs\\I_L1_A02\\order4\\front1571_domain2.npz",
+        "warned_signed_contribution_N_m": -0.01145095258355618,
+        "warned_abs_contribution_N_m": 0.02109790836305874,
+        "total_J_N_m": 46.00347706451441
+      },
+      {
+        "domain_file": "independent_runs\\I_L1_A02\\order4\\front1571_domain3.npz",
+        "warned_signed_contribution_N_m": -0.01145095258355618,
+        "warned_abs_contribution_N_m": 0.02109790836305874,
+        "total_J_N_m": 46.00722369075787
+      },
+      {
+        "domain_file": "independent_runs\\I_L1_A02\\order4\\front2356_domain1.npz",
+        "warned_signed_contribution_N_m": 0.003948465982761539,
+        "warned_abs_contribution_N_m": 0.014444786883853717,
+        "total_J_N_m": 46.00696428832937
+      },
+      {
+        "domain_file": "independent_runs\\I_L1_A02\\order4\\front2356_domain2.npz",
+        "warned_signed_contribution_N_m": 0.003948465982761539,
+        "warned_abs_contribution_N_m": 0.014444786883853717,
+        "total_J_N_m": 46.01538119959992
+      },
+      {
+        "domain_file": "independent_runs\\I_L1_A02\\order4\\front2356_domain3.npz",
+        "warned_signed_contribution_N_m": 0.003948465982761539,
+        "warned_abs_contribution_N_m": 0.014444786883853717,
+        "total_J_N_m": 46.01896437413355
+      },
+      {
+        "domain_file": "independent_runs\\I_L1_A02\\order4\\front3141_domain1.npz",
+        "warned_signed_contribution_N_m": -0.00328602064008791,
+        "warned_abs_contribution_N_m": 0.012147198535588464,
+        "total_J_N_m": 46.002327692951376
+      },
+      {
+        "domain_file": "independent_runs\\I_L1_A02\\order4\\front3141_domain2.npz",
+        "warned_signed_contribution_N_m": -0.00328602064008791,
+        "warned_abs_contribution_N_m": 0.012147198535588464,
+        "total_J_N_m": 46.01063749986531
+      },
+      {
+        "domain_file": "independent_runs\\I_L1_A02\\order4\\front3141_domain3.npz",
+        "warned_signed_contribution_N_m": -0.00328602064008791,
+        "warned_abs_contribution_N_m": 0.012147198535588464,
+        "total_J_N_m": 46.01418498109127
+      },
+      {
+        "domain_file": "independent_runs\\I_L1_A02\\order4\\front3926_domain1.npz",
+        "warned_signed_contribution_N_m": 0.003948465982821158,
+        "warned_abs_contribution_N_m": 0.014444786883885462,
+        "total_J_N_m": 46.00696428832939
+      },
+      {
+        "domain_file": "independent_runs\\I_L1_A02\\order4\\front3926_domain2.npz",
+        "warned_signed_contribution_N_m": 0.003948465982821158,
+        "warned_abs_contribution_N_m": 0.014444786883885462,
+        "total_J_N_m": 46.0153811996001
+      },
+      {
+        "domain_file": "independent_runs\\I_L1_A02\\order4\\front3926_domain3.npz",
+        "warned_signed_contribution_N_m": 0.003948465982821158,
+        "warned_abs_contribution_N_m": 0.014444786883885462,
+        "total_J_N_m": 46.018964374133745
+      },
+      {
+        "domain_file": "independent_runs\\I_L1_A02\\order4\\front4711_domain1.npz",
+        "warned_signed_contribution_N_m": -0.011450952583611366,
+        "warned_abs_contribution_N_m": 0.021097908363104094,
+        "total_J_N_m": 45.99490285645358
+      },
+      {
+        "domain_file": "independent_runs\\I_L1_A02\\order4\\front4711_domain2.npz",
+        "warned_signed_contribution_N_m": -0.011450952583611366,
+        "warned_abs_contribution_N_m": 0.021097908363104094,
+        "total_J_N_m": 46.00347706451444
+      },
+      {
+        "domain_file": "independent_runs\\I_L1_A02\\order4\\front4711_domain3.npz",
+        "warned_signed_contribution_N_m": -0.011450952583611366,
+        "warned_abs_contribution_N_m": 0.021097908363104094,
+        "total_J_N_m": 46.00722369075792
+      }
+    ]
+  },
+  {
+    "case": "I_L2_A02",
+    "native_aspect_warning_elements": 6912,
+    "max_reported_aspect_ratio": 2201.0,
+    "min_scaled_jacobian": 0.9992939428003081,
+    "max_jac_condition": 15860.239136410288,
+    "max_warned_centroid_radius_m": 9.799691756835936e-05,
+    "contributions": [
+      {
+        "domain_file": "independent_runs\\I_L2_A02\\order4\\front10519_domain1.npz",
+        "warned_signed_contribution_N_m": -0.0005564952771594708,
+        "warned_abs_contribution_N_m": 0.0033468731595897006,
+        "total_J_N_m": 45.89588912282798
+      },
+      {
+        "domain_file": "independent_runs\\I_L2_A02\\order4\\front10519_domain2.npz",
+        "warned_signed_contribution_N_m": -0.0005564952771594708,
+        "warned_abs_contribution_N_m": 0.0033468731595897006,
+        "total_J_N_m": 45.89949339117628
+      },
+      {
+        "domain_file": "independent_runs\\I_L2_A02\\order4\\front10519_domain3.npz",
+        "warned_signed_contribution_N_m": -0.0005564952771594708,
+        "warned_abs_contribution_N_m": 0.0033468731595897006,
+        "total_J_N_m": 45.9010659135559
+      },
+      {
+        "domain_file": "independent_runs\\I_L2_A02\\order4\\front12272_domain1.npz",
+        "warned_signed_contribution_N_m": 0.00012948476147497262,
+        "warned_abs_contribution_N_m": 0.003882255514080049,
+        "total_J_N_m": 45.89674344105975
+      },
+      {
+        "domain_file": "independent_runs\\I_L2_A02\\order4\\front12272_domain2.npz",
+        "warned_signed_contribution_N_m": 0.00012948476147497262,
+        "warned_abs_contribution_N_m": 0.003882255514080049,
+        "total_J_N_m": 45.9003216317367
+      },
+      {
+        "domain_file": "independent_runs\\I_L2_A02\\order4\\front12272_domain3.npz",
+        "warned_signed_contribution_N_m": 0.00012948476147497262,
+        "warned_abs_contribution_N_m": 0.003882255514080049,
+        "total_J_N_m": 45.901887973596665
+      },
+      {
+        "domain_file": "independent_runs\\I_L2_A02\\order4\\front14025_domain1.npz",
+        "warned_signed_contribution_N_m": -0.0010571815370996479,
+        "warned_abs_contribution_N_m": 0.005518547047560204,
+        "total_J_N_m": 45.895240884920256
+      },
+      {
+        "domain_file": "independent_runs\\I_L2_A02\\order4\\front14025_domain2.npz",
+        "warned_signed_contribution_N_m": -0.0010571815370996479,
+        "warned_abs_contribution_N_m": 0.005518547047560204,
+        "total_J_N_m": 45.898822324861584
+      },
+      {
+        "domain_file": "independent_runs\\I_L2_A02\\order4\\front14025_domain3.npz",
+        "warned_signed_contribution_N_m": -0.0010571815370996479,
+        "warned_abs_contribution_N_m": 0.005518547047560204,
+        "total_J_N_m": 45.9003998506142
+      },
+      {
+        "domain_file": "independent_runs\\I_L2_A02\\order4\\front15778_domain1.npz",
+        "warned_signed_contribution_N_m": 0.0018116210432754195,
+        "warned_abs_contribution_N_m": 0.009377800739247964,
+        "total_J_N_m": 45.89818433453704
+      },
+      {
+        "domain_file": "independent_runs\\I_L2_A02\\order4\\front15778_domain2.npz",
+        "warned_signed_contribution_N_m": 0.0018116210432754195,
+        "warned_abs_contribution_N_m": 0.009377800739247964,
+        "total_J_N_m": 45.90178730975511
+      },
+      {
+        "domain_file": "independent_runs\\I_L2_A02\\order4\\front15778_domain3.npz",
+        "warned_signed_contribution_N_m": 0.0018116210432754195,
+        "warned_abs_contribution_N_m": 0.009377800739247964,
+        "total_J_N_m": 45.90338001724547
+      },
+      {
+        "domain_file": "independent_runs\\I_L2_A02\\order4\\front5260_domain1.npz",
+        "warned_signed_contribution_N_m": 0.0018116210433359304,
+        "warned_abs_contribution_N_m": 0.00937780073917802,
+        "total_J_N_m": 45.89818433453701
+      },
+      {
+        "domain_file": "independent_runs\\I_L2_A02\\order4\\front5260_domain2.npz",
+        "warned_signed_contribution_N_m": 0.0018116210433359304,
+        "warned_abs_contribution_N_m": 0.00937780073917802,
+        "total_J_N_m": 45.90178730975529
+      },
+      {
+        "domain_file": "independent_runs\\I_L2_A02\\order4\\front5260_domain3.npz",
+        "warned_signed_contribution_N_m": 0.0018116210433359304,
+        "warned_abs_contribution_N_m": 0.00937780073917802,
+        "total_J_N_m": 45.90338001724585
+      },
+      {
+        "domain_file": "independent_runs\\I_L2_A02\\order4\\front7013_domain1.npz",
+        "warned_signed_contribution_N_m": -0.0010571815371823263,
+        "warned_abs_contribution_N_m": 0.00551854704743826,
+        "total_J_N_m": 45.895240884919914
+      },
+      {
+        "domain_file": "independent_runs\\I_L2_A02\\order4\\front7013_domain2.npz",
+        "warned_signed_contribution_N_m": -0.0010571815371823263,
+        "warned_abs_contribution_N_m": 0.00551854704743826,
+        "total_J_N_m": 45.89882232486085
+      },
+      {
+        "domain_file": "independent_runs\\I_L2_A02\\order4\\front7013_domain3.npz",
+        "warned_signed_contribution_N_m": -0.0010571815371823263,
+        "warned_abs_contribution_N_m": 0.00551854704743826,
+        "total_J_N_m": 45.90039985061338
+      },
+      {
+        "domain_file": "independent_runs\\I_L2_A02\\order4\\front8766_domain1.npz",
+        "warned_signed_contribution_N_m": 0.00012948476150101656,
+        "warned_abs_contribution_N_m": 0.0038822555140259887,
+        "total_J_N_m": 45.8967434410596
+      },
+      {
+        "domain_file": "independent_runs\\I_L2_A02\\order4\\front8766_domain2.npz",
+        "warned_signed_contribution_N_m": 0.00012948476150101656,
+        "warned_abs_contribution_N_m": 0.0038822555140259887,
+        "total_J_N_m": 45.90032163173707
+      },
+      {
+        "domain_file": "independent_runs\\I_L2_A02\\order4\\front8766_domain3.npz",
+        "warned_signed_contribution_N_m": 0.00012948476150101656,
+        "warned_abs_contribution_N_m": 0.0038822555140259887,
+        "total_J_N_m": 45.90188797359746
+      }
+    ]
+  }
+]

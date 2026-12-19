@@ -1,0 +1,779 @@
+PAGE 1
+MATLAB engineering analysis  ·  1
+MATLAB Engineering Analysis of Self 
+Healing Microcapsule Composites
+Source audit and reproducibility report | Analytical models, stochastic 
+computation, inference, optimization and verification
+Executive summary
+The project implements a hierarchy of MATLAB calculations for a microcapsule composite: material and 
+geometry bookkeeping, analytical elastic response, conditional rupture, capsule population sampling, 
+uncertainty analysis, design ranking, calibration demonstrations, and held-out scoring. Its strongest evidence 
+comes from analytical limits, regression values, statistical fixtures and recorded software checks. Material-
+specific rupture, cure, recovery and predictive accuracy remain unestablished. The reported MATLAB phase 
+counts describe execution of software modules.
+The analytical shell fixture reproduces a principal peak of 16.8008718 MPa against the frozen 16.8009 MPa 
+value. The archived optimizer reduced the starting objective less effectively than its own grid incumbent. A 
+separate recomputation found that 16 of 21 archived trade-off rows exceed the later 20% model envelope. 
+Current source explicitly protects the incumbent and filters feasibility. The archived and desktop design outputs 
+represent different scenarios and versions.
+The main report explains each in-scope computational phase with equations, code identifiers, results and 
+engineering consequences. Companion indexes record source declarations, settings and tests by exact file and 
+line, distinguish byte duplicates from changed versions, and locate saved arrays, plots and tabular assets. This 
+study uses existing MATLAB records and independent checks of exported values. No fresh MATLAB solve is 
+implied.
+Reading map
+Sections
+Subject
+1–3
+Directory audit, data lineage, startup and phase execution
+4–9
+Configuration, analytical fields, linear systems, failure and 
+population models
+10–13
+Sensitivity, optimization, Weibull inference, cure and 
+recovery
+14–17
+Verification, output interpretation, consistency findings and 
+priorities
+Equations use SI unless a displayed table or axis states another unit. Script names refer to the local version 
+unless explicitly called archived. Superscript T denotes transpose, a hat denotes an estimate, and indices 
+identify sample, region or parameter as defined locally.
+
+PAGE 2
+MATLAB engineering analysis  ·  2
+1 Workspace and Claude Code audit
+Location relative to the desktop workspace
+Role and first evidence to inspect
+claude_code project (1).zip
+Original research archive. Read 
+00_governance/PROJECT_MASTER_ROADMAP.md, 
+03_architecture/MATLAB_PHASE_MAPPING.md, 
+MODULE_INTERFACE_MAP.md and DATA_CONTRACTS.md in 
+their archive folders.
+SHC-Research/imports/analytical-9e20085dd0f6
+Imported archive, archived scripts, versioned numerical 
+tables, plots and stage notes. Compare bytes against 
+matching ZIP paths before treating an import as original.
+SHC-Research/models/analytical-v1/
+engineering_enhancement
+Local corrected_model, the +shm package under framework, 
+phase11_calibration and phases12_18 versions.
+SHC-Research/matlab and SHC-Research/scripts
+MATLAB entry points and Python launch and acceptance 
+wrappers. matlab/phase18 adds portable gamma, design, 
+evidence and held-out functions.
+SHC-Research/results/matlab18 and 
+SHC-Research/reports/matlab18
+UUID-scoped outputs, source snapshots, logs, statuses and 
+acceptance hashes.
+matlab files
+Separate integration archives for MATLAB tooling. No result 
+cited here depends on executing those archives.
+Audit method and evidence classes
+The audit traverses local paths without following directory links and enumerates every member of the Claude 
+ZIP. DIRECTORY_TREE.txt records discovered directories. PROJECT_TREE.csv records the MATLAB-oriented file 
+map. MATLAB_SOURCE_INDEX.csv records content hashes and MATLAB_VARIANTS.csv lists basenames with 
+differing hashes. The implementation index records canonical executable declarations and statements with 
+original line numbers. The validation index locates actual tests, default tolerances and solver checks.
+Directory counts include dependencies and snapshots. The report interprets source-traceable, in-scope outputs 
+and checks the observed status of selected runs. The indexes do not decode every binary workspace array, 
+interpret every legacy plot or revalidate duplicated artifacts. The historical roadmap describes intended stages. 
+Test receipts, exports and acceptance hashes establish which recorded computations ran.
+Trace from inputs to a figure
+Evidence metadata and ProjectConfig load into phase-specific functions. A phase returns a struct and may emit 
+a table. The desktop wrapper saves result as phase_results.mat with -v7.3. Later phases export data-only 
+phase_summary.json and CSV alongside the MAT record. Downstream plots should trace back to a unique run 
+ID, a specific variable and a pinned source. The figure provenance file records exact paths and SHA-256 values 
+for the curves in this report.
+
+PAGE 3
+MATLAB engineering analysis  ·  3
+2 Startup and execution control
+Use a fresh MATLAB process and a clean copy of the project. Set projectRoot to SHC-Research and 
+enhancement to its models/analytical-v1/engineering_enhancement tree. Record MATLAB release, ver, license 
+checks, location, path order, config ID and random streams. Use which with -all to identify shadowing. The 
+archived and working folders share basenames, including threeRegionModeKernels.m. Their implementations 
+differ.
+which runAllPhases -all
+which threeRegionModeKernels -all
+which runDesktop18Phases -all
+ver
+Original driver: runAllPhases(options) uses ProjectConfig, projectPaths and runAllTests. Options include Config, 
+SkipTests, GenerateFigures and GenerateAnimations. Keep verification enabled for a qualified run. It checks 
+dependent phases, saves failed states and reassembles the final gate after Phase 10. ProjectConfig.configId 
+sorts non-ID properties, serializes them with jsonencode and hashes them using Java SHA-256. Retain 
+dependencies and code hashes separately because configuration identity alone cannot detect shadowing.
+Local execution driver: runDesktop18Phases(projectRoot,outputDirectory,enhancement) calls 
+runImportedVerification, adds the late-phase modules and uses a nonempty, new output directory. It persists 
+per-phase status, execution.json and a terminal phase18_report.json. The accepted run uses MATLAB R2026a 
+Update 5, version 26.1.0.3346908. The run stores phase_00 and phase_01 through phase_18 plus 
+source_snapshot and verification.
+The external launcher scripts/run_matlab_18_phases.py checks available MATLAB, 8 GiB free RAM and 20 GiB 
+free disk. It assigns a UUID, creates an isolated source snapshot and invokes MATLAB with -wait, 
+-singleCompThread and -batch. Its completion criterion is a successful process and an 18-record report with the 
+expected final status. The external acceptance checker verifies paths, outputs, hashes and scope labels. Claude 
+agent templates and workflows coordinate or describe runs. The MATLAB drivers perform the numerical 
+calculations.
+Result source for the main desktop workflow
+SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605. Check state.json, matlab.log, 
+phase_status.csv, phase18_report.json, verification and phase folders. The earlier failed attempt retained a 
+structure-append issue in report assembly. A dated successful run does not replace the evidence from that 
+failed attempt.
+
+PAGE 4
+MATLAB engineering analysis  ·  4
+3 Phase by phase workflow
+Phase
+Entry or primary functions
+Main in-scope result
+0
+runPhase0, parameterEvidenceTable, 
+assumptionRegister, 
+validateEvidenceTable
+Parameter rows, evidence classes, 
+missing entries and provenance
+1
+runPhase1, getMaterialProperties, 
+elasticToBulkShear
+Elastic property checks and moduli
+2
+runPhase2, capsuleGeometry, 
+geometry3D, intersectionGeometry
+Radii, regions, representative 
+placement and intersection
+3
+runPhase3, williamsCrackField, 
+principalStresses, finiteFieldValidity
+Leading analytical stress and 
+displacement fields, tensor invariants 
+and admissibility
+4
+crackTipShellStress, 
+solveThreeRegionHydrostatic, 
+solveThreeRegionDeviatoric
+Sampled stress extrema, traction 
+coefficients and equilibrium residuals
+5
+runPhase5, encounterProbability, 
+outerSurfaceTraction, 
+ruptureProbability
+Conditional encounter and rupture 
+statistics
+7
+runPhase7, CapsulePopulation, 
+monteCarloConvergence
+Correlated samples, distributions, 
+spacing and convergence records
+8–9
+runPhase8, successChain, shm.runStudy
+Evidence-gated state summaries, 
+selected analytical study outputs and 
+tests
+10
+uncertaintyQuantification, 
+designOptimization or 
+shcConditionalGrid
+Sensitivity rankings and conditional 
+design comparisons
+11
+WEIBULL_PARAMETER_ESTIMATION, 
+exportSyntheticFitFixture
+Censored likelihood kernel and 
+synthetic fit oracle
+13–14
+ROMP_PARAMETER_ESTIMATION, 
+MODE_I_II_III_CALIBRATION
+Synthetic effective rates and mode-
+labelled ratio reduction
+15–16
+propagateParameterUncertainty, 
+shcEvidenceCategory
+Gaussian coordinate propagation 
+method and input status checks
+17–18
+shcConditionalGrid, shcHeldOutMetrics
+Eligible and nondominated design rows, 
+held-out metrics and leakage checks
+The numbering follows the desktop software workflow. Phases outside the requested subject are omitted. 
+Phase 9 uses shm.runStudy(folder) in the accepted desktop run. A claim of independent implementation 
+agreement must say which formulas and code paths were actually independent. Reports generated by legacy 
+helpers may sit inside the isolated source snapshot as well as the separate result folder.
+
+PAGE 5
+MATLAB engineering analysis  ·  5
+4 Configuration geometry and unit conventions
+Default in ProjectConfig.m
+Value
+Meaning
+matrixE, matrixNu
+3.40 GPa, 0.35
+Matrix Young modulus and Poisson 
+ratio
+shellE, shellNu
+3.12 GPa, 0.37
+Shell Young modulus and Poisson ratio
+coreBulkModulus
+1.50 GPa
+Core volumetric stiffness in analytical 
+law
+capsuleDiameter, shellThickness
+40.28 μm, 2.38 μm
+Reference spherical dimensions
+matrixKIc, loadRatioKIoverKIc
+0.55 MPa√m, 0.766
+Reference intensity and applied ratio
+capsuleDistanceOverD, remoteStress
+5.0, 3 MPa
+Local sampling offset in diameters and 
+separate uniform reference stress
+shellSigma0Range, shellWeibullMRange
+40–400 MPa, 1.5–8
+Assumed strength scale and shape 
+intervals
+shellSigma0Nominal, 
+shellWeibullMNominal
+120 MPa, 4
+Sensitivity centres, with deterministic 
+strength stored as NaN
+diameterCv, thicknessCv, correlationDt
+0.25, 0.30, 0.60
+Assigned marginal CVs and Gaussian 
+correlation
+numberDensity, rveSize
+10¹² m⁻³, 400 μm
+Population intensity and reference box 
+side
+mcN, seed, nTheta, nRadial
+100000, 20260918, 721, 41
+Default sample count, seed and 
+analytical field sampling
+Let D be outer diameter, h shell thickness, b outer radius and a inner radius, all in metres. Volume is in m³. 
+Positive h and 0 < a < b are required. A geometry volume fraction φ is dimensionless and independent of any 
+inferred material health.
+b = D / 2,   a = b−h,   V ₀ = 4 πa³ / 3,   Vₛ = 4 π(b ³−a³)/ 3    (1)
+φmono = nπD ³ / 6,   φpopulation = n mean(πDᵢ³ / 6)    (2)
+Here n is number density in m⁻³ and i indexes population members. The second expression averages individual 
+volumes. Replacing mean(D³) with mean(D)³ biases the result for a variable size distribution. Keep t/R and t/D 
+distinct, and convert μm to m before cubing. For this fixture the analytical radii are 20.14 and 17.76 μm. Crack-
+tip distance derives from the configured D, producing 201.4 μm. A separate prescribed position stored in the 
+configuration must retain its own meaning.
+
+PAGE 6
+MATLAB engineering analysis  ·  6
+5 Analytical local loading and tensor operations
+For small strain, displacement u in metres yields dimensionless strain ε and stress σ in Pa. 
+ is the spatial
+∇
+ 
+derivative. I is the identity, tr is the tensor trace and λ is the first Lamé constant. E, Kb and G denote Young, bulk 
+and shear moduli.
+ε = (∇u+∇uᵀ)/ 2,   σ = λ tr(ε)I + 2Gε    (3)
+G = E /[2(1+ν)],   Kb = E /[3(1−2ν)],   λ = Kb−2G / 3    (4)
+∇·σ = 0,   G∇²u + ( λ+G)∇(∇·u) = 0    (5)
+These equations assume equilibrium without body forces and homogeneous, isotropic material in each solid 
+region. williamsCrackField(KI,r,theta,nu,options) evaluates the leading Mode I term at distance r > 0 in metres 
+and polar angle θ in radians. KI has units Pa√m. Set c=cos(θ/2), s=sin(θ/2), C=cos(3θ/2), S=sin(3θ/2).
+p = K Ⅰ/ √(2πr ),   σxx = pc(1−sS),   σyy = pc(1+sS),   σxy = pcsC    (6)
+Plane strain uses σzz = ν(σxx+σyy). Plane stress uses σzz = 0. The out-of-plane shear entries are zero in this 
+Mode I function. Field operations use elementwise multiplication, division and powers on equal-sized arrays 
+after scalar broadcasting. For optional displacement, scale L = KI√(r/(2π))/(2G) in metres. The Kolosov constant 
+κ is 3−4ν in plane strain and (3−ν)/(1+ν) in plane stress.
+ux = Lc(κ −1+2s²),   uy = Ls(κ +1−2c ²)    (7)
+σm = tr(σ )/ 3,   dev(σ ) = σ −σm I ,   σv = √[(3 / 2)dev(σ ):dev(σ )]    (8)
+Colon denotes double contraction. Principal values are tensor eigenvalues. For the symmetric xy block the two 
+values equal (σxx+σyy)/2 ± √[((σxx−σyy)/2)²+σxy²]. Include σzz before sorting. At θ=0 and ν=0.35, the mean is 
+0.90p and the deviatoric diagonal is p×[0.10,0.10,−0.20]. This provides a trace-zero check against a historical 
+sign and magnitude error.
+FiniteFieldValidity investigates the validity of the local approximation. The asymptotic field is singular at r=0. 
+The finite specimen, damage-zone scale and spatial variation over a capsule determine how far it may be used. 
+The analytical calculations take a locally imposed loading state without predicting a new crack path.
+
+PAGE 7
+MATLAB engineering analysis  ·  7
+6 Three region spherical boundary value problem
+For the n=0 contribution in shell and matrix, a radial displacement uᵣ=A r+B/r² gives strains εrr=A−2B/r³ and 
+εθθ=εφφ=A+B/r³. A is dimensionless and B has units m³. Substitution gives the exact stresses for each elastic 
+region with its own Kb and G.
+σrr = 3 Kb A −4G B / r ³ ,   σθθ = σφφ = 3 Kb A +2G B / r ³    (9)
+At the outer surface use continuity of radial displacement and traction. At the inner surface use core isotropic 
+compressibility p_c with u_core = −p_c r/(3Kc), and σrr(a)=−p_c, tension positive. Far-field radial strain is 
+ε∞=σm/(3Km). Let α=a/b, B̃=B/b³ and D̃ be the dimensionless decaying matrix coefficient. 
+solveThreeRegionHydrostatic solves the following four rows for [p_c, Aₛ, B̃ₛ, D̃ₘ].
+−α p _ c /(3 Kc) − αAₛ − B̃ₛ / α ² = 0    (10)
+p _ c + 3 K
+A
+ₛ
+ₛ − 4G
+B̃
+ₛ
+ₛ/ α ³ = 0    (11)
+Aₛ +B̃ₛ −D̃ₘ = ε ∞    (12)
+3 K
+A
+ₛ
+ₛ−4G
+B̃
+ₛ
+ₛ+4G
+D̃
+ₘ
+ₘ
+ = 3 K ε
+ₘ ∞    (13)
+Subscripts c, s and m designate core, shell and matrix, respectively, except σm denotes mean stress. The 
+pressure sign follows the linear model with an implicit reference. A tensile core state under the model closure is 
+conditional on an independently established admissible material state.
+Deviatoric angular and radial basis
+Set P=(3cos²θ−1)/2, P′=−3sinθcosθ, P″=3(sin²θ−cos²θ). One displacement basis is [rᵏP, cₖrᵏP′]. Its trace of strain 
+is rᵏ⁻¹(k+2−6cₖ)P. The portable kernels use four pairs of radial exponent k and dimensionless multiplier cₖ.
+k
+cₖ
+Use
+1
+1/2
+Regular contribution and far-field 
+matrix mode
+3
+(7−4ν)/(12ν)
+Second regular contribution
+−2
+(2ν−1)/(4ν−5)
+Decaying mode
+−4
+−1/3
+Decaying mode
+At the poles evaluate cotθ·P′ directly as −3cos²θ to avoid a singular intermediate. The formula for k=3 has a 
+denominator ν. Document the valid domain before using it for materials at or near ν=0.
+
+PAGE 8
+MATLAB engineering analysis  ·  8
+7 Mode assembly scaling and quadrature
+Let H = λ(k+2−6cₖ)P for a unit-amplitude mode. Portable threeRegionModeKernels builds reusable function 
+handles. The radial normal, radial shear and two tangential normal components are:
+σrr = rᵏ⁻ ¹( H +2GkP),   σrθ = Grᵏ⁻ ¹[1+cₖ (k −1)]P′    (14)
+σθθ = rᵏ⁻ ¹[ H +2G( P+cP
+ₖ
+″ )],   σφφ = rᵏ⁻ ¹[ H +2G( P+c cotθP
+ₖ
+′ )]    (15)
+The physical modal amplitude multiplies each basis. The direct MATLAB formulation assembles normalized 
+radius ρ=r/b and normalized amplitudes Ãₖ=Aₖbᵏ. For the shear-free core case two zero deviatoric tractions at a 
+and four matching displacement/traction components at b form a 6×6 system. The elastic core variant keeps 
+two regular modes, four shell modes and two decaying matrix modes with four continuity rows at each 
+interface. Far amplitude is prescribed from the remote deviatoric stress divided by twice matrix shear modulus. 
+Superpose the n=0 and n=2 tensors before computing a principal maximum.
+For A x = f, solveEquilibrated forms Dr and Dc from row infinity norms and then column infinity norms of Dr⁻¹A. 
+Replace a zero norm with 1. It solves (Dr⁻¹ A Dc⁻¹)y = Dr⁻¹ f using MATLAB backslash and recovers x = Dc⁻¹y. 
+Report cond(A), cond of the scaled system and ‖Ax−f‖₂/max(‖f‖₂,eps). This scaling changes floating-point 
+conditioning while preserving the exact equations.
+shellStressCoefficient samples 49 h/b values on [0.01,0.49], using 181 angles and 21 radii per solve by default. 
+The cached scalar coefficient equals maximum principal shell stress divided by p. PCHIP supplies shape-
+preserving interpolation. Its optional check compares five off-grid ratios to direct evaluation. Cache identity 
+includes material parameters and evaluation resolution. Examine interface limits separately from interpolation 
+error.
+Integration and sampling are distinct
+shellQuadrature(a,b,nr,nmu,nphi) defaults to 6, 16 and 32. In v=r³ and μ=cosθ, volume measure is dv dμ dφ/3 
+with azimuth φ. The Jacobi matrix has symmetric off-diagonal j/√(4j²−1); sorted eigenvalues are Gauss nodes 
+and weights are twice the squared first eigenvector components. Affinely transform v to [a³,b³], take its cube 
+root and use midpoint azimuths. ndgrid builds Cartesian point arrays and product weights. Their sum integrates 
+the constant shell volume. Boundary and pole samples are required separately for extrema.
+wᵢⱼ
+ₖ = wᵢᴳ wᴳⱼ
+ (b ³−a³)/ 6 · 2π / nφ    (16)
+
+PAGE 9
+MATLAB engineering analysis  ·  9
+8 Conditional rupture and material response
+encounterProbability(numberDensity,activationRadius,options) returns expected count per unit area 2nRa, 
+where n is number density and Ra is the centre capture distance. For plane area A, the associated slab volume 
+is 2Ra A when edge effects are excluded. A Poisson model for that region gives mean count 2nRa A and at-least-
+one probability 1−exp(−2nRa A), although the function returns the areal expectation. With Points supplied, it 
+counts |zᵢ−zplane|≤Ra and divides by EdgeLength². This check tests the geometric estimator. It supplies no 
+rupture observations.
+For local tensile principal stress σ₊=max(σ₁,0), scale σ₀ in Pa, shape m > 0, and positive reference volume Vref in 
+m³, use nonnegative hazard H and survival exp(−H).
+H = ∫ (σ ₊ / σ ₀)ᵐ dV / Vref ≈ Σⱼ wⱼ(σ ₊ ⱼ/ σ ₀)ᵐ/ Vref    (17)
+Pᵣ = −expm1(−H ),   σ ₀,eff = σ ₀(Vref / Vloaded )^(1/ m)    (18)
+weibullFailure evaluates the point law. weibullSizeEffect applies the uniform loaded-volume adjustment. 
+volumetricWeibull integrates varying tensile stress with physical weights. Never combine both corrections for 
+the same already weighted volume. At H=1 the probability is 1−exp(−1). principalStressFailure compares σ₁ to 
+strength only when a valid strength is given. The default deterministic threshold is missing.
+Mean field and anisotropic compliance
+The framework moriTanaka.m uses spherical inclusion phase bulk/shear moduli Ki,Gi, fractions fi, and matrix 
+values Km,Gm,fm. All moduli are in Pa. Define β=Gm(9Km+8Gm)/[6(Km+2Gm)], AKi=(Km+4Gm/3)/(Ki+4Gm/3), 
+AGi=(Gm+β)/(Gi+β).
+Keff = Km + Σᵢ fᵢ( Kᵢ−Km) AKᵢ/(fm+ Σᵢ fᵢAKᵢ)    (19)
+Geff = Gm + Σᵢ fᵢ(Gᵢ−Gm) AGᵢ/(fm+ Σᵢ fᵢAGᵢ)    (20)
+Eeff = 9 Keff Geff /(3 Keff +Geff ),   νeff = (3 Keff −2Geff )/[2(3 Keff +Geff )]    (21)
+anisotropicDamage.m maps symmetric tensors to Kelvin vectors with √2 multiplying shear entries. With 
+normalized direction nⱼ, let vⱼ=Kelvin(nⱼ nⱼᵀ) and assigned amplitude αⱼ ≥ 0. Then S=S₀+Σⱼ(αⱼ/E)vⱼvⱼᵀ. MATLAB 
+backslash solves S s=e and extracts stiffness S⁻¹; ψ=eᵀs/2 is energy density. A positive minimum stiffness 
+eigenvalue is a local energy check. The damage force is (vⱼᵀs)²/(2E). The model supplies an assigned constitutive 
+hypothesis.
+
+PAGE 10
+MATLAB engineering analysis  ·  10
+9 Population generation and spatial statistics
+CapsulePopulation.sample(obj,n,generator) rounds n and generates two independent standard normal arrays z 
+and ξ. The Gaussian copula uses z₂=ρz+√(1−ρ²)ξ. For prescribed mean mX and coefficient of variation cX, the 
+lognormal mapping uses sX²=log(1+cX²), μX=log(mX)−sX²/2, and X=exp(μX+sX z). Geometry enforces 
+thickness≤0.49D in this archived sampler by clipping. The output Pearson correlation is measured from corrcoef 
+and need not equal ρ. Clipping changes the marginals and dependence. Preserve the chosen sampling scheme 
+and achieved moments.
+Volume weights and powers are evaluated elementwise. Fixed local coordinate volume and cube side L define 
+the intensity n=N/L³. Pair separation uses a minimum image Δ−L round(Δ/L). rsaHardCore rejects placements 
+within an exclusion distance. pairCorrelation bins unordered pairs and normalizes by 0.5N nΔV; its fixed-N 
+normalizer uses N² where the exact independent unordered pair count uses N(N−1). The bias matters for small 
+samples. ripleyK counts ordered neighbors within r and divides by Nn. Its 3D Poisson reference is 4πr³/3.
+shcGammaSamples uses a separate stream. Shape k≥1 gives d=k−1/3 and c=1/√(9d). Draw x~N(0,1), u~U(0,1) 
+and v=(1+cx)³. Accept dv times the scale if v>0 and log(u)<x²/2+d(1−v+log v). For k<1 draw the k+1 variate and 
+multiply by an independent u^(1/k). Test against positivity, replay from the same stream and mean/variance kθ 
+and kθ² with scale θ.
+Figure 1. Saved population convergence. Horizontal axes are sample count. Left shows mean diameter and nominal interval in 
+μm. Right compares the half width with N⁻¹ ². The interval narrows from 1.5193 to 0.06205 μm. The four-point log–log slope is
+ᐟ
+ 
+−0.464, consistent with the sampling-error trend over this ladder. This supports a smaller uncertainty in the simulated mean, 
+while material distribution uncertainty remains.
+The code computes sample standard deviation s, standard error s/√N, and nominal half width 1.96s/√N. It 
+reports a realized correlation near 0.589 at N=100000 and a final successive mean change of 0.1188%. The 
+mean is 40.2036 μm and the 95th percentile is 58.3826 μm in that archived ladder.
+
+PAGE 11
+MATLAB engineering analysis  ·  11
+10 Uncertainty and sensitivity algorithms
+uncertaintyQuantification(cfg,options) samples the register. For input j, permute strata πᵢⱼ independently and 
+draw uᵢⱼ~U(0,1). The unit hypercube coordinate is z=(π−1+u)/N. Map to physical interval [l,h] by l+(h−l)z for 
+uniform or exp(log l+(log h−log l)z) for log-uniform. Each model evaluation uses one row, with deterministic 
+draws planned before parallel execution where applicable. Default Samples = min(cfg.mcN,4000), 
+MorrisTrajectories = 60, SobolBaseSamples = 1024 and Seed = cfg.seed+10. The desktop phase overrides the 
+first three counts to 128, 4 and 128.
+Morris forms trajectories on the unit parameter region. Default 8 levels give Δ=8/14. The base is bounded by 
+1−Δ and coordinates change in random order. With f the selected scalar response, eⱼ the jth basis vector and δ 
+the actual signed displacement, the elementary effect is [f(z+δeⱼ)−f(z)]/δ. The mean μ can cancel opposite signs. 
+μ*=mean(|effect|) ranks absolute influence, and σ is sample standard deviation. The largest μ* for archived 
+rupture is shellSigma0, 0.04443, followed by shellWeibullM, 0.03307.
+Sobol forms independent sample matrices A and B and substitutes column j from B into A to obtain Aᴮʲ. Set 
+yA=f(A), yB=f(B), yAB=f(Aᴮʲ) and V to population-normalized variance of the concatenated yA,yB. The estimator 
+uses these code expressions for a nonzero variance.
+Sⱼ = mean[ yB ( yAB−yA )]/ V ,   STⱼ = mean[( yA −yAB)² ]/(2V )    (22)
+Other inputs can be held at nominal values after screening. Interpret indices relative to the selected inputs and 
+declared distributions. For archived rupture S totals 0.3559953. Total-order indices include interactions and can 
+sum above one. The archived m total order is 0.8619875, and σ₀ total order is 0.5974154. Rounded decimal 
+values from a different run are not interchangeable with these scores.
+Figure 2. Saved rupture sensitivity. Vertical labels are parameters. Left compares first and total variance indices. Right shows 
+ranked mean absolute elementary effects and their spread. The ordering differs because the methods ask different questions. 
+Both prioritize shell strength statistics.
+
+PAGE 12
+MATLAB engineering analysis  ·  12
+11 Optimization and version reconciliation
+Let D and h be diameter and thickness in m, n number density in m⁻³, φ=nπD³/6, Pᵣ conditional rupture 
+probability and C dimensionless coverage metric returned by designObjective. The scalar objective penalizes φ 
+above 0.05 with explicit weights. Internally it computes shell stress from the interpolated scale coefficient and 
+reference load, then applies the uniform-volume Weibull scaling and conditional coverage bookkeeping.
+J = −(C + 0.6 Pᵣ) + 0.8 max(φ−0.05,0)/ 0.05    (23)
+Current designOptimization bounds D=[15,90] μm, h=[0.8,6] μm and n=[2×10¹¹,4×10¹²] m⁻³ by default. A solver 
+coordinate z [0,1]³ decodes D affinely, h/D affinely over [0.006,0.225], and log n affinely. h remains separately
+∈
+ 
+constrained. Define Δh=hmax−hmin. The inequalities below require c≤0. The third bounds φ by default at 
+φmax=0.20. Geometry validity and a separate reporting flag on h/(D/2) use their own criteria.
+c = [(hmin−h)/ Δh, (h−hmax)/ Δh, (φ−φmax)/ φmax ]ᵀ    (24)
+The 12-point-per-coordinate search yields a feasible incumbent. fmincon uses interior-point and tolerances 
+10⁻⁹ constraint, 10⁻⁸ optimality and 10⁻¹⁰ step. This call leaves unspecified iteration limits at toolbox defaults. 
+Retain only an admissible refinement that meets the incumbent test. gamultiobj minimizes [−C,φ] with 
+population 60, at most 40 generations and constraint tolerance 10⁻⁹. Report raw flags and violations before 
+feasibility filtering at 10⁻⁸. The archive predates these protections. The desktop finite-grid wrapper uses a 
+different candidate set and should not be judged against the continuous design bounds.
+Saved result
+Design and objective
+Interpretation
+Archived best grid
+76.3636 μm, 6 μm, 2×10¹¹ m⁻³. 
+J=−0.0007198022
+Bounds active on h and n
+Archived refinement
+41.5997 μm, 5.3279 μm, 2.1557×10¹¹ 
+m⁻³. J=−0.0005384913
+Worse objective despite exit flag 2
+Desktop grid row 22
+60 μm, 7.2 μm, 10¹¹ m⁻³. 
+J=−0.0006293867
+Best among its eligible rows only
+The desktop grid crosses D={20,40,60} μm, h/D={.06,.12,.18} and n={10¹¹,10¹²,3×10¹²} m⁻³. A feasible point is 
+dominated if another has at least as much C and at most as much φ, with one strict improvement. There are 27 
+rows and six nondominated. Modes, bounds and default toolboxes must be pinned before comparing designs.
+
+PAGE 13
+MATLAB engineering analysis  ·  13
+11.1 Reading the design trade off
+Figure 3. Design screening. Both panels use volume fraction horizontally and conditional coverage vertically. Panel scales differ. 
+Orange crosses in the archive exceed the later ceiling. Open circles in the desktop grid are nondominated. A design can be 
+eligible while scoring poorly under the volume penalty. The gaps between sampled groups reflect the finite diameter and density 
+levels.
+The archived trade-off reaches 89.88285% capsule volume fraction, outside the later 20% envelope. Reading 
+the full curve as an eligible design frontier would give an incorrect comparison with the current code. The 
+desktop grid applies the volume filter and retains six nondominated rows under its chosen thickness ratio rule. 
+At the best scalar row the volume fraction is 1.13097% and the conditional coverage is 5.33988×10⁻⁶ as a 
+fraction. The plotted percent value is 100 times that fraction.
+The scalar ranking penalizes abundance after 5% volume fraction and favors high assumed rupture probability. 
+Consequently it can prefer a row elsewhere than the highest-coverage point. On the two-objective figure, 
+moving toward higher coverage generally increases capsule volume under these sample assumptions. At fixed 
+diameter and density several thickness levels share the same horizontal position, and only the highest-coverage 
+eligible row at that position can be strictly preferred in coverage.
+Sources are the original Stage 9 grid and trade-off CSVs and the desktop phase_17 candidate, Pareto and 
+summary exports. The chart intentionally uses separate horizontal and vertical ranges so the small desktop 
+outputs remain readable.
+
+PAGE 14
+MATLAB engineering analysis  ·  14
+12 Weibull inference on censored observations
+WEIBULL_PARAMETER_ESTIMATION(data,options) takes one row per independent capsule, with event status, 
+lower and upper loads and reference load in N, tensile stresses in Pa and integration weights in m³. It requires 
+the calibration role. A real input additionally needs reviewed reduction, formulation, manifest and competing-
+event evidence. The model assumes stress proportional to load before failure. For observation i at load F, 
+reference field qᵢⱼ, reference load Fᵢ,ref and weights wᵢⱼ, compute hazard as follows.
+Hᵢ( F ) = Σⱼ(wᵢⱼ/ Vref )[qᵢⱼ F /(σ ₀ Fᵢ,ref )]ᵐ    (25)
+Zero load or an empty positive-stress support gives zero hazard. Positive support is summed with log-sum-exp: 
+max(v)+log Σexp(v−max(v)), where v is the log of each weighted hazard term. Survival is exp(−H). The exact-
+event density is H′exp(−H), where H′=mH/F. For a right-censored row, retain survival at the lower load. For 
+interval [FL,FU], use survival at FL minus survival at FU.
+ℓexact = log m + log H ( F ) − log F − H ( F )    (26)
+ℓright = −H ( FL),   ℓinterval = −H ( FL)+log[1−exp(−( H ( FU )−H ( FL)))]    (27)
+The interval term uses expm1 and asymptotic branches at log ΔH=−35 and +35. The numerical search uses 
+σ₀=σinit exp(z₁), m=exp(z₂), m [0.05,200] and |z₁|≤30. fminsearch minimizes the negative total log likelihood,
+∈
+ 
+with three common coordinate shifts [−.4,0,.4], MaxIter=3000, MaxFunEvals=10000, TolX=TolFun=10⁻⁹. The fit 
+requires two non-right-censored observations as a numerical gate. This gate cannot establish an adequate 
+sample size.
+Synthetic fit quantity
+Saved value and interpretation
+Observations
+240 exact events. Separate tests exercise right and interval 
+likelihoods.
+Scale and shape
+119.9955024 MPa and 4.012323834 at fixed Vref=10⁻¹⁵ m³
+Log likelihood
+−1204.059725 at initialization to −1159.611851 at selected fit
+Optimizer status
+Exit flag 1. No batch confidence intervals are reported.
+Source: accepted desktop phase_11/synthetic_fit_oracle.json. The synthetic fit exercises the algorithm on 
+known construction. Stress mapping uncertainty and censored competing modes still need physical evidence 
+and separate validation.
+
+PAGE 15
+MATLAB engineering analysis  ·  15
+13 Cure state inference and recovery reductions
+The candidate ROMP model uses y=[α,β,cp,ca,T]ᵀ: conversion, network progress, precursor and active catalyst 
+states, and absolute temperature in K. α and β are dimensionless. Catalyst states use the concentration 
+convention of the configuration. Arrhenius coefficients kj=Aj exp(−Ej/RT) use E in J/mol, R in J/(mol·K) and rate 
+units consistent with each state update. Activation ka includes the indicator t≥activationDelay. With reaction 
+order nR, the implemented rates are:
+α̇ = kp ca(1−α )ⁿᴿ,   β̇ = kx ca max(α −β ,0)    (28)
+ċp = −ka cp,   ċa = ka cp−kd ca    (29)
+Ṫ = (Qα α̇ + Qβ β̇ )/ Cp − (T −Tamb)/ τT    (30)
+Qα and Qβ are the configured reaction and network heat coefficients. Cp is the correspondingly based heat 
+capacity, Tamb is ambient temperature and τT is the heat-loss time constant in seconds. The disabled thermal 
+option uses Ṫ=0. rompHistory starts from configured alpha0, network0, precursor0, active0 and temperature0. 
+It splits integration at the activation delay and uses ode15s with RelTol=10⁻⁸, AbsTol=10⁻¹⁰, NonNegative=1:5 
+and MaxStep=timeEnd/200. The upward β−networkGel event is recorded and integration continues.
+ROMP_PARAMETER_ESTIMATION restricts to isothermal constant activity and α(0)=β(0)=0. For effective rates 
+a=kp ca and b=kx ca in s⁻¹ and t in s:
+α(t )=1−e⁻ ᵃᵗ,   β(t )=1−[b e⁻ ᵃᵗ−a e⁻ ᵇᵗ]/(b−a)    (31)
+When |a−b|≤10⁻⁶max(a,b), use c=(a+b)/2 and β=1−e⁻ᶜᵗ(1+ct). Minimize weighted squared residuals in log rates, 
+with per-series standard uncertainties sα,sβ. fminsearch uses MaxIter=2000, MaxFunEvals=5000 and 
+TolX=TolFun=10⁻⁹. A centered 10⁻⁵ log-coordinate perturbation builds the whitened sensitivity matrix. The 
+saved smallest-to-largest singular value ratio is 0.53219. The effective rates 0.000999999999943 and 
+0.000500000000165 s⁻¹ recover the synthetic inputs; weighted SSE is 2.2043×10⁻¹⁵.
+MODE_I_II_III_CALIBRATION requires matched observations and reviewed partition labels. It produces 
+Gc,healed/Gc,virgin, with Gc in J/m². The three synthetic ratios are 1.2, 0.5 and 0.2. The framework recovery 
+model raises positive normalized network progress to a mode-specific power, multiplies by bonded fraction and 
+adhesion efficiency, and adds the residual energy. Unbounded ratio output above one is allowed. It remains a 
+conditional material hypothesis.
+
+PAGE 16
+MATLAB engineering analysis  ·  16
+14 Data checks and validation results
+propagateParameterUncertainty draws x=μ+QΛ^(1/2)z for mean μ, standard normal z and covariance 
+eigendecomposition QΛQᵀ. Coordinates and covariance must agree. Check covariance symmetry and positive 
+semidefiniteness at 10⁻¹² relative scales. Roundoff negative eigenvalues within the numerical guard are clipped 
+to zero. The code restores the original RNG after the seeded calculation. Failed responses are retained, and any 
+failure suppresses the reported interval. For all valid draws the 2.5% and 97.5% quantiles use interp1 on the 
+sorted response over linspace(0,1,N).
+shcEvidenceCategory checks formulation ID, unit string, provenance and whether temperature lies within the 
+record range. Missing categories remain unidentifiable. shcHeldOutMetrics(rows,calibrationBatches,unit) 
+rejects reused batch IDs, mixed roles or mismatched units and requires finite data. For error 
+eᵢ=prediction−observation, with N held-out rows:
+RMSE = √mean(eᵢ²),   MAE = mean(|eᵢ|),   MARE = mean(|eᵢ/ yᵢ| 
+ yᵢ≠0)    (32)
+The phase_18 synthetic fixture contains 40 times. Its RMSE, MAE and MARE are 1.41607×10⁻¹¹, 1.29594×10⁻¹¹ 
+and 2.21358×10⁻¹¹ respectively. The code checks RMSE<10⁻⁵. The time values differ from fitting times, but the 
+data share the same generating law. Independent target batches are absent.
+Figure 4. Effective-rate fit and held-out self-consistency. Time is in seconds. On the left, conversion rises first while the network 
+state lags because it depends on conversion. Both approach saturation. On the right, the negative residual has its largest 
+magnitude near the fitted conversion time scale. The curves test fit and prediction code.
+
+PAGE 17
+MATLAB engineering analysis  ·  17
+15 Checks on the analytical kernels
+Check
+Condition used in code
+What it supports
+Goodier cavity limit
+C₀ and C₂ differences <10⁻⁶ in 
+verifyThreeRegionLimits
+Independent limiting formulation
+Homogeneous limit
+Both coefficient residuals <10⁻¹⁰ by 
+default
+Matching material parameters remove 
+interface perturbation
+Core limiting case
+Relative error <10⁻⁵
+Limit consistency
+Interface and Legendre reconstruction
+Residuals separately <10⁻¹²
+Continuity and angular basis recovery
+Frozen four quantities
+Relative tolerance 5×10⁻⁴ per 
+benchmark
+Arithmetic agreement with archived 
+reference
+Shell extremum sampling
+91–1441 angles and 6–81 radii. Last 
+step <10⁻⁶
+Resolution of the sampled maximum 
+only
+The desktop uses portable evaluated n=2 kernels. Its numerical equilibrium tests are distinct from the archived 
+symbolic approach. The report does not infer a convergence order from pole samples that recover the same 
+value. For two nonzero successive estimates, report |vnew−vold|/|vold|. A sequence unchanged at printed 
+precision does not identify the order.
+Frozen value MPa
+Recomputed MPa
+Relative difference
+16.8009
+16.8008718218
+1.67718×10⁻⁶
+5.5829
+5.5828891423
+1.94481×10⁻⁶
+0.496
+0.4960245076
+4.94106×10⁻⁵
+−0.4188
+−0.4188237904
+5.68060×10⁻⁵
+Figure 5. Relative differences on a log horizontal axis. Each bar names a comparison. Traction coefficients have larger relative 
+differences because these values were archived with fewer significant digits. All four differences lie below the dashed threshold.
+The recorded desktop run passed 92 required software checks across the entire driver scope. Two optional 
+normalized-optimizer tests were excluded due to unavailable functions. SAVED_MATLAB_TESTS.csv extracts 
+the in-scope names and receipt values instead of claiming every test is relevant to this report. A failed or 
+skipped test remains visible in the original receipt.
+
+PAGE 18
+MATLAB engineering analysis  ·  18
+15.1 Reading the saved analytical fields
+Figure 6. Original MATLAB analytical field arrays. The x-axis measures polar angle from the corresponding axis of symmetry and 
+the y-axis gives r/b. Colour gives the maximum principal stress at each sampled location in MPa. The two panels have 
+independent scales. Crosses indicate the reported peak angle and radius.
+The local near-tip and remote cases use different superpositions of mean and deviatoric load. Their sampled 
+maxima are 16.8008718 MPa at 0° and 5.5828891 MPa at 90°, respectively. Both occur at the inner surface r/b 
+= 0.8818272. The opposite pole is symmetry-equivalent for the near-tip axisymmetric field. The two angles 
+come from different loads recorded in the same MATLAB MAT file. This resolves an apparent contradiction 
+without changing the angle definition.
+Desktop Phase 4 criterion
+Saved result
+Cavity C₀ and C₂ relative differences
+3.15443×10⁻⁸ and 3.75992×10⁻⁹
+Homogeneous C₀ and C₂ relative differences
+0 and 1.96593×10⁻¹⁶
+Shear-free core limiting difference
+9.23181×10⁻⁸
+Maximum continuity residual
+5.95784×10⁻¹⁶
+Legendre reconstruction residual
+2.10044×10⁻¹⁶
+The desktop Phase 4 local case gives core pressure −7.3173277 MPa in the model sign convention. The remote 
+case gives −0.6864963 MPa. These values follow the assumed volumetric closure. The remote deviatoric system 
+condition number falls from about 4.43×10¹⁰ to 27.24 with equilibration. It has a relative equation residual of 
+about 6.74×10⁻¹⁶. The reported tolerance evidence verifies arithmetic and boundary matching under the 
+named constitutive assumptions.
+
+PAGE 19
+MATLAB engineering analysis  ·  19
+16 Outputs discrepancies and audit guide
+Finding
+Evidence and implication
+Portable versus symbolic copies
+threeRegionModeKernels.m under the local corrected model 
+and the archived import differ. Check which -all, pin source 
+hashes and identify which assertions ran.
+Versioned design behavior
+The 21-row archived trade-off table contains 16 rows above 
+the current 20% ceiling, with a maximum 89.88285%. Later 
+feasibility is a distinct acceptance rule.
+Thickness basis
+designObjective computes h/b for the manufacturing flag, 
+while designOptimization decodes h/D. The variables differ by 
+a factor of two because b=D/2. The desktop grid uses its own 
+eligibility rule.
+Scale and labels
+Reference stresses are stored in Pa and report tables convert 
+to MPa. Angles inside field kernels are radians. Distinguish 
+the polar angle on a sphere from the crack-tip polar angle 
+and from tabulated degrees.
+Calibration status
+The deterministic strength default is NaN and template inputs 
+for target formulation, calibration and held-out evidence are 
+incomplete. Synthetic fit precision cannot supply missing 
+measurements.
+Stored table versus version
+Numerical indexes report original paths and numeric ranges 
+for selected CSVs. Confirm scenario tags before comparing 
+duplicate basenames. An empty or absent table is a data gap, 
+not an inferred value.
+Hardcoded paths
+The launcher resolves its executable and project 
+dependencies. The audit index flags source lines containing 
+qualified drive paths. Review run logs and snapshots as 
+historical paths rather than portable input configuration.
+Optimizer availability
+Archived optimization reports are preserved. The accepted 
+desktop run explicitly excludes two unavailable optimizer 
+tests and executes a finite design grid instead.
+For file-level tracing, use PROJECT_TREE.csv, MATLAB_SOURCE_INDEX.csv, 
+MATLAB_IMPLEMENTATION_INDEX.csv and MATLAB_VALIDATION_INDEX.csv. MATLAB_ASSET_INDEX.csv 
+maps model-related output paths. See the figure guide for interpretation and FIGURE_PROVENANCE.json for 
+the figures generated in this report. CHECKED_RESULTS.json records exact saved values and derived checks. 
+The workspace retains multiple archived variants and alternate figures. A file listing alone cannot establish 
+scientific equivalence.
+
+PAGE 20
+MATLAB engineering analysis  ·  20
+17 Conclusions and next steps
+The MATLAB project supports reproducible analytical fixture calculations, stochastic screening and conditional 
+model comparisons. Its observed numerical results are strongest at the level of mathematical limits, source-
+matched regression, synthetic fit oracles and deterministic replay. The next phase of engineering work is to 
+address model identification and keep separate records for each benchmark and version.
+1. Freeze the accepted source tree, configuration ID, function resolution, MATLAB release and optional 
+dependencies. Reproduce the in-scope verification suites into a new UUID directory. Preserve failures and 
+exclusions.
+2. Verify analytical pole and off-grid results on independent fixtures. Record interpolation errors, scaled 
+equation residuals and study-specific convergence criteria. Review the ν-dependent kernel domain.
+3. Resolve design feasibility definitions. Align h/D and h/b labels, record all constraints and preserve raw 
+optimizer status. Compare each selected candidate to the exact feasible incumbent from the same objective 
+and bounds.
+4. Replace assigned strength distributions, formulation placeholders and assumed population statistics with 
+independently measured input data. Quantify batch variation and retain calibration and assessment splits. 
+Require reported uncertainty and predeclared error criteria before material prediction.
+5. Extend the data register for binary arrays and multidimensional outputs with units, axes, producer, run ID 
+and evidence class. Archive figure series with variable-level provenance and eliminate dependence on filename 
+similarity.
+Primary project evidence
+Claude ZIP folders 00_governance, 03_architecture, 08_uncertainty_sensitivity_reliability, 
+09_optimization_engineering_design and 10_final_verification_validation_handover supply planning, archived 
+exports and frozen comparisons. The local models/analytical-v1 source, matlab entry points, 
+docs/MATLAB_18_PHASES.md and the accepted UUID output form the evidence chain for the desktop 
+implementation. Figure sources and hashes accompany the report.

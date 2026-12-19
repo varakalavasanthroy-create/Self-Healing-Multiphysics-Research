@@ -1,0 +1,56 @@
+{
+  "status": "PASS_EXACT_CAD_COHESIVE_FOOTPRINT",
+  "Gmsh_version": "4.15.2",
+  "source_brep": "multiphysics/v20261115_02/meshes/L0/geometry.brep",
+  "source_brep_sha256": "28b2ff788b1302ec63bae157ea9c81641ba2d8b690e909f53f9617f3f49c3221",
+  "generated_brep_sha256": "312207fc6c3a7ae46e623cf8a73adb9a127acfc091b53ca5e119f91104452423",
+  "native_archive_geometry_count_unchanged": 6,
+  "max_relative_volume_change": 1.1102230246251565e-15,
+  "original_volume_tags": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "mapped_volume_tags": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "original_volume_mm3": [
+    0.002944655211070155,
+    0.0029446552110701553,
+    0.01079667105573158,
+    0.01079667105573162,
+    8.978887945534138e-05,
+    8.978887945534182e-05
+  ],
+  "mapped_volume_mm3": [
+    0.002944655211070155,
+    0.0029446552110701553,
+    0.010796671055731585,
+    0.010796671055731632,
+    8.978887945534138e-05,
+    8.978887945534182e-05
+  ],
+  "frozen_footprint_area_um2": 794.7638092376155,
+  "OCC_cohesive_face_area_um2": 794.7638092376111,
+  "original_boundary_vertex_count": 213,
+  "boundary_vertices_after_collinear_cleaning": 109,
+  "Gmsh_model_cohesive_surface_tags_before_export": [
+    26
+  ],
+  "cohesive_surface_adjacent_volume_tags": [
+    [
+      3,
+      4
+    ]
+  ],
+  "limitation": "Read-only CAD geometry reconstruction. No tetrahedral mesh or native solve has been generated or dispatched by this script. BREP reload may renumber tags; regenerate using the recorded planar trace.",
+  "primary_reference": "https://www.gmsh.info/doc/texinfo/gmsh.html"
+}

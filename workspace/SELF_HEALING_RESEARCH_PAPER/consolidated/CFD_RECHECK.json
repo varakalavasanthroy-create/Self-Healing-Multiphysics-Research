@@ -1,0 +1,25 @@
+{
+  "native_export_time_s": 3.000000000000052e-05,
+  "clipped_crack_m3": 1.9865741286689462e-15,
+  "legacy_centroid_crack_m3": 2.064382206280598e-15,
+  "clipping_reduction_percent": 3.769073254697286,
+  "equivalent_clipped_length_um": 1.6892637148545462,
+  "legacy_equivalent_length_um": 1.7554270461569712,
+  "legacy_front_alpha05_um": 3.0616354152900223,
+  "legacy_region_L0_L1_ratio_10us": 22.950376090432062,
+  "matched_records": {
+    "CFD01_L0_A07": {
+      "time_s": 1.000000000000003e-05,
+      "crack_liquid_m3": 6.136587366687526e-16
+    },
+    "CFD01_L1_A01": {
+      "time_s": 1.000000000000031e-05,
+      "crack_liquid_m3": 2.6738504600130933e-17
+    },
+    "CFD01_L1_A02": {
+      "time_s": 9.000000000000063e-06,
+      "crack_liquid_m3": 1.5259921493861714e-17
+    }
+  },
+  "scope": "Recomputed from saved native cell exports and history, not a fresh Fluent solve"
+}

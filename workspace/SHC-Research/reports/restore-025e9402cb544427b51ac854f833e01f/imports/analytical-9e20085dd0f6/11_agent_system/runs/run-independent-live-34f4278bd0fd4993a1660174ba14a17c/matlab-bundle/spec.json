@@ -1,0 +1,89 @@
+{
+  "benchmarks": [
+    {
+      "args": [
+        1,
+        1
+      ],
+      "atol": 1e-12,
+      "expected": {
+        "p": 0.3989422804014327
+      },
+      "name": "unit distance hand calculation",
+      "reference": "Independent fixture hand calculation 1/sqrt(2*pi); software arithmetic only",
+      "rtol": 1e-12
+    },
+    {
+      "args": [
+        1,
+        4
+      ],
+      "atol": 1e-12,
+      "expected": {
+        "p": 0.19947114020071635
+      },
+      "name": "fourfold distance halves stress",
+      "reference": "Independent fixture hand calculation 1/sqrt(8*pi); software arithmetic only",
+      "rtol": 1e-12
+    },
+    {
+      "args": [
+        1,
+        [
+          1,
+          4
+        ]
+      ],
+      "atol": 1e-12,
+      "expected": {
+        "p": [
+          0.3989422804014327,
+          0.19947114020071635
+        ]
+      },
+      "name": "distance vector",
+      "reference": "Independent scalar closed-form values assembled as a row vector",
+      "rtol": 1e-12
+    }
+  ],
+  "evidence_ids": [
+    "FIXTURE-vetted-modeIStress"
+  ],
+  "fixture_kind": "SOFTWARE_VERIFICATION_FIXTURE",
+  "function_name": "modeIStress",
+  "inputs": [
+    "stressIntensity",
+    "distance"
+  ],
+  "mode": "source",
+  "negative_tests": [
+    {
+      "args": [
+        1,
+        0
+      ],
+      "error_id": "shm:InvalidDistance",
+      "name": "zero distance guard"
+    },
+    {
+      "args": [
+        1,
+        -1
+      ],
+      "error_id": "shm:InvalidDistance",
+      "name": "negative distance guard"
+    },
+    {
+      "args": [
+        0,
+        1
+      ],
+      "error_id": "shm:InvalidStressIntensity",
+      "name": "zero intensity guard"
+    }
+  ],
+  "outputs": [
+    "p"
+  ],
+  "source_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\templates\\modeIStress.m"
+}

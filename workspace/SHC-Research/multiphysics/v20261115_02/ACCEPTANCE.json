@@ -1,0 +1,11 @@
+{
+  "scope": "Prospective refinement assessment after L0 qualification; before L1/L2 structural solves",
+  "reaction_balance_normalized_max": 0.000001,
+  "energy_work_relative_error_max": 0.001,
+  "normal_penetration_tolerance_m": 1e-12,
+  "transfer_relative_volume_error_max": 0.001,
+  "refinement_energy_finest_middle_change_max": 0.01,
+  "refinement_COD_finest_middle_change_max": 0.01,
+  "refinement_shell_stress_finest_middle_change_max": 0.05,
+  "interpretation": "Passing these change screens is not experimental validation, formal asymptotic/GCI proof or SIF convergence. Failed QoIs remain failed. Contact and core connectivity are independent gates."
+}

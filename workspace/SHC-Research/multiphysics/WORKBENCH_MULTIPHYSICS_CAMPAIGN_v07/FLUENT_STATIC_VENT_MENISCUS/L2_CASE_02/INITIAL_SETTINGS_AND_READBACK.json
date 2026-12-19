@@ -1,0 +1,387 @@
+{
+  "native_version": "Ansys Fluent 2026 R1",
+  "controls": {
+    "surface_tension_method": "Continuum Surface Force",
+    "surface_tension_on": true,
+    "wall_adhesion": true,
+    "surface_tension_coefficient_method": "constant",
+    "surface_tension_coefficient": 0.032,
+    "contact_angle": 1.047197551196598,
+    "contact_angle_method": "value",
+    "fluid_materials": {
+      "phase-1": {
+        "name": "air",
+        "density": {
+          "option": "value",
+          "value": 1.225
+        },
+        "viscosity": {
+          "option": "value",
+          "value": 1.7894e-05
+        }
+      },
+      "phase-2": {
+        "name": "parameterized-healing-liquid",
+        "density": {
+          "option": "value",
+          "value": 970.0
+        },
+        "viscosity": {
+          "option": "value",
+          "value": 0.004
+        }
+      }
+    },
+    "multiphase_model": "vof",
+    "dt_s": 1.5e-09,
+    "spatial_discretization": {
+      "gradient_scheme": "least-square-cell-based",
+      "discretization_scheme": {
+        "mom": "second-order-upwind",
+        "mp": "geo-reconstruct",
+        "pressure": "presto!"
+      }
+    },
+    "transient_formulation": "unsteady-1st-order",
+    "p_v_coupling": {
+      "flow_scheme": "PISO",
+      "skewness_correction_itr_count": 1,
+      "neighbor_correction_itr_count": 1,
+      "skewness_neighbor_coupling": true
+    },
+    "implicit_body_force": true,
+    "pressure_amg": {
+      "cycle_type": "v-cycle",
+      "termination_criteria": 0.001,
+      "stabilization": "none"
+    },
+    "under_relaxation": {
+      "body-force": 1.0,
+      "density": 1,
+      "mom": 0.98,
+      "pressure": 0.98
+    },
+    "thresholds": {
+      "continuity": 1e-05,
+      "x-velocity": 1e-05,
+      "y-velocity": 1e-05
+    }
+  },
+  "boundary_match": true,
+  "diagnostic_residual_settings": {
+    "equations": {
+      "continuity": {
+        "monitor": true,
+        "check_convergence": true,
+        "absolute_criteria": 1e-05
+      },
+      "x-velocity": {
+        "monitor": true,
+        "check_convergence": true,
+        "absolute_criteria": 1e-05
+      },
+      "y-velocity": {
+        "monitor": true,
+        "check_convergence": true,
+        "absolute_criteria": 1e-05
+      }
+    },
+    "options": {
+      "criterion_type": "absolute",
+      "n_save": 1000000,
+      "normalize": false,
+      "residual_values": {
+        "scale_residuals": true,
+        "compute_local_scale": false
+      },
+      "print": true,
+      "plot": false
+    },
+    "axes": {
+      "x": {
+        "label": "",
+        "log_scale": false,
+        "number_format": {
+          "format_type": "float",
+          "precision": 0
+        },
+        "auto_range": {
+          "min_auto": true,
+          "max_auto": true
+        },
+        "show_major_gridlines": false,
+        "show_minor_gridlines": false
+      },
+      "y": {
+        "label": "",
+        "log_scale": true,
+        "number_format": {
+          "format_type": "exponential",
+          "precision": 0
+        },
+        "auto_range": {
+          "min_auto": true,
+          "max_auto": true
+        },
+        "show_major_gridlines": false,
+        "show_minor_gridlines": false
+      }
+    },
+    "curves": {
+      "continuity": {
+        "line": {
+          "pattern": "----",
+          "weight": 2,
+          "color": "monte carlo green"
+        },
+        "line_in_file": {
+          "pattern": ""
+        },
+        "marker": {
+          "symbol": ""
+        },
+        "marker_in_file": {
+          "symbol": "(*)",
+          "size": 0.3,
+          "color": "monte carlo green"
+        }
+      },
+      "x-velocity": {
+        "line": {
+          "pattern": "----",
+          "weight": 2,
+          "color": "lavender gray"
+        },
+        "line_in_file": {
+          "pattern": ""
+        },
+        "marker": {
+          "symbol": ""
+        },
+        "marker_in_file": {
+          "symbol": "(*)",
+          "size": 0.3,
+          "color": "lavender gray"
+        }
+      },
+      "y-velocity": {
+        "line": {
+          "pattern": "----",
+          "weight": 2,
+          "color": "scarlet red"
+        },
+        "line_in_file": {
+          "pattern": ""
+        },
+        "marker": {
+          "symbol": ""
+        },
+        "marker_in_file": {
+          "symbol": "(*)",
+          "size": 0.3,
+          "color": "scarlet red"
+        }
+      }
+    }
+  },
+  "native_initial_export": {
+    "phase-2": {
+      "variablenames": [
+        "SV_VOF",
+        "SV_VOF_CURVATURE",
+        "SV_VOF_M1",
+        "SV_VOF_SMOOTHED_GRAD"
+      ],
+      "SV_VOF": 0.0,
+      "SV_VOF_M1": 0.0
+    },
+    "phase-1": {
+      "variablenames": [
+        "SV_VOF",
+        "SV_VOF_CURVATURE",
+        "SV_VOF_M1",
+        "SV_VOF_SMOOTHED_GRAD"
+      ],
+      "SV_VOF": 0.0,
+      "SV_VOF_M1": 0.0
+    },
+    "pressure_max_abs_adaptation_Pa": 0.0
+  },
+  "phase_field_metadata": {
+    "interior": {
+      "mixture": [
+        "SV_FLUX",
+        "SV_VFLUX",
+        "SV_VFLUX_M1"
+      ],
+      "phase-1": [
+        "SV_FLUX",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF"
+      ],
+      "phase-2": [
+        "SV_FLUX",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF"
+      ]
+    },
+    "solid_wall": {
+      "mixture": [
+        "SV_FLUX",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_WALL_DIFFUSIVE_BC_MFLUX"
+      ],
+      "phase-1": [
+        "SV_FLUX",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF",
+        "SV_WALL_DIFFUSIVE_BC_MFLUX"
+      ],
+      "phase-2": [
+        "SV_FLUX",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF",
+        "SV_WALL_DIFFUSIVE_BC_MFLUX"
+      ]
+    },
+    "gas_vent": {
+      "mixture": [
+        "SV_FLUX",
+        "SV_FLUX_LIMIT",
+        "SV_VFLUX",
+        "SV_VFLUX_M1"
+      ],
+      "phase-1": [
+        "SV_FLUX",
+        "SV_FLUX_LIMIT",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF"
+      ],
+      "phase-2": [
+        "SV_FLUX",
+        "SV_FLUX_LIMIT",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF"
+      ]
+    },
+    "crack_exit": {
+      "mixture": [
+        "SV_FLUX",
+        "SV_FLUX_LIMIT",
+        "SV_VFLUX",
+        "SV_VFLUX_M1"
+      ],
+      "phase-1": [
+        "SV_FLUX",
+        "SV_FLUX_LIMIT",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF"
+      ],
+      "phase-2": [
+        "SV_FLUX",
+        "SV_FLUX_LIMIT",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF"
+      ]
+    }
+  },
+  "stored_curvature": {
+    "mixture": [],
+    "phase-1": [
+      "SV_VOF_CURVATURE"
+    ],
+    "phase-2": [
+      "SV_VOF_CURVATURE"
+    ]
+  },
+  "native_outlets": {
+    "gas_vent": {
+      "mixture": 0.0,
+      "liquid": 0.0,
+      "gas": 0.0
+    },
+    "crack_exit": {
+      "mixture": 0.0,
+      "liquid": 0.0,
+      "gas": 0.0
+    }
+  },
+  "initial": {
+    "native_phase_bulk_pressure_medians_Pa": {
+      "gas_left": 0.0,
+      "gas_right": 0.0,
+      "liquid": -1600.0000000000002
+    },
+    "gas_minus_liquid_pressure_jumps_Pa": [
+      1600.0000000000002,
+      1600.0000000000002
+    ],
+    "absolute_relative_jump_errors": [
+      0.0,
+      0.0
+    ],
+    "expected_curvature_m_inv": 50000.00000000001,
+    "mixed_cell_curvature_abs_rms_relative": 1.0,
+    "mixed_voltage_fraction_cell_count": 83,
+    "contact_line_and_interior_bins": {
+      "left_wall_1p5um": {
+        "samples": 8,
+        "median_signed_curvature_m_inv": 0.0,
+        "relative_abs_curvature_rms": 1.0,
+        "min_max_curvature_m_inv": [
+          0.0,
+          0.0
+        ],
+        "peak_velocity_m_per_s": 0.0
+      },
+      "left_away_1p5um": {
+        "samples": 32,
+        "median_signed_curvature_m_inv": 0.0,
+        "relative_abs_curvature_rms": 1.0,
+        "min_max_curvature_m_inv": [
+          0.0,
+          0.0
+        ],
+        "peak_velocity_m_per_s": 0.0
+      },
+      "right_wall_1p5um": {
+        "samples": 9,
+        "median_signed_curvature_m_inv": 0.0,
+        "relative_abs_curvature_rms": 1.0,
+        "min_max_curvature_m_inv": [
+          0.0,
+          0.0
+        ],
+        "peak_velocity_m_per_s": 0.0
+      },
+      "right_away_1p5um": {
+        "samples": 34,
+        "median_signed_curvature_m_inv": 0.0,
+        "relative_abs_curvature_rms": 1.0,
+        "min_max_curvature_m_inv": [
+          0.0,
+          0.0
+        ],
+        "peak_velocity_m_per_s": 0.0
+      }
+    },
+    "peak_native_velocity_m_per_s": 0.0,
+    "peak_vent_velocity_m_per_s": 0.0,
+    "peak_vent_capillary_number": 0.0,
+    "phase_bulk_cell_counts": [
+      207,
+      145,
+      375
+    ],
+    "liquid_area_per_unit_depth_m2": 5.475311410351367e-10
+  }
+}

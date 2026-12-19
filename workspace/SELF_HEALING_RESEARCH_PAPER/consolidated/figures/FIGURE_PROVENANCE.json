@@ -1,0 +1,178 @@
+[
+  {
+    "id": "S07_crack_mode_stresses",
+    "caption": "Mid-thickness adjacent element layer of three actual SOLID185 solutions. E=3.4GPa, nu=0.35; active K=0.4213MPa sqrt(m); exact leading-field displacements on cylinder and ends. Undeformed coordinates; no capsule. Separate signed color scales; element means, not nodal peaks. Numerical benchmarks only.",
+    "classification": "CROSS_VERIFIED",
+    "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\S07_crack_mode_stresses.png",
+    "source_sha256": {
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_I_2\\stress.csv": "836c9f4d38ba029f14a83e623fb835dfccc803a989163c808efaefca31bc5704",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_I_2\\manifest.json": "a1d90096940c92c3027c0cb35ce5d351f658b2e58022b493f80a01d92cc4ae6d",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_I_2\\execution.json": "b66aa60c890c4f6d9385a8beaf64c68c4b3794c608c21ac662d1b59bf6c08825",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_II_2\\stress.csv": "61a858bb960b414ed5a9b5b7e77849c93e57815c4ac9a122c5afd6791df8aec4",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_II_2\\manifest.json": "5f8dfc4be2fddcc6dbb2a9b98f9309c1d8df7d3fb43994e374d0333aa1bc23f5",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_II_2\\execution.json": "6eb0c3a606d1779563d2ca746b0bdb3f19a0e88b297cc8713b7aadc4f467589d",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_III_2\\stress.csv": "c4096e447f94d2b5e2014e8b64dbf6dd7b8928a276d9702f593beedf31beee6a",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_III_2\\manifest.json": "0096859dfa0818e0b98fc988a4b5b32d3ea39de9a9bb2a58b60ad71e6816744d",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_III_2\\execution.json": "bb1e823a6a398c80ced212792b5e2dc774d637b18e1c71931de37880a40e649d"
+    },
+    "output_sha256": {
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\S07_crack_mode_stresses.png": "697930d5d380e242ccdfdf580f9954b8b635c5f477a521372c291dc8629cbf02",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\S07_crack_mode_stresses.svg": "a30645f279ed5cceb41fc92ccf6774cb0256143d91490f68dc59cd601c4f5aed",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\S07_crack_mode_stresses.tiff": "78007544306624f020de73263046759f6b4c4d2fcd13fdb143af52f18c310cac"
+    }
+  },
+  {
+    "id": "S12_K_and_J_comparison",
+    "caption": "Executed MATLAB and independent Python reductions compared with native CINT interaction-integral K and J. Central crack-front node; contours3-6. These are same-boundary mathematical benchmarks, not experimental validation.",
+    "classification": "CROSS_VERIFIED",
+    "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\S12_K_and_J_comparison.png",
+    "source_sha256": {
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\matlab_after\\matlab_fracture_comparison.csv": "65eb79b08beb5131a36a51047280ce3cbafe8a839f5153b59c87eb8841214c42",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\STRUCTURAL_EXECUTION.json": "04303f4712bf37f2c558509021e0b6fdd98b757c992c7c9cec1560d75510ee47"
+    },
+    "output_sha256": {
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\S12_K_and_J_comparison.png": "2d69455f7d71059a906209b38d82013a38e4136807771b1db682106a71e99429",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\S12_K_and_J_comparison.svg": "2dba0715a07d9e8806981b748080bc93be32f8d7b67c821966184c5985a21d41",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\S12_K_and_J_comparison.tiff": "eee53f8e07a2cf0e43d67af9329a1fdcab4066aa1dfb650ae58290fd578061f2"
+    }
+  },
+  {
+    "id": "S02_S03_S06_intact_shell",
+    "caption": "Axisymmetric intact bonded shell, outer radius20.14\u00b5m, inner17.76\u00b5m; E_shell3.12GPa and nu0.37 are conditional fixture inputs. Actual hydrostatic plus deviatoric MAPDL element-mean tensors. Matrix3.4GPa/0.35. Core pressure-volume closure; negative gauge pressure and unknown cavitation limit restrict physical applicability. Deformation scale1; geometry is undeformed.",
+    "classification": "CROSS_VERIFIED",
+    "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\S02_S03_S06_intact_shell.png",
+    "source_sha256": {
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\shell_2\\manifest.json": "b69a0d0ab2950446b669b70633429f3b6b2eabcbcf5378d4d51c3c73dd86e0ac",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\shell_2\\hydro_stress.csv": "45101b7754c8ebdea01634080c04586d5b950648ac647b98e02852a4e6b492d0",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\shell_2\\deviator_stress.csv": "412fb801b0d3fc9acdefc07c13ea2dc727b4bfaa4f177b4e28433710bb1ed912",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\shell_2\\execution.json": "2b925403f917cd2bc4068047b2601e805d0d5bddbb599ed3808f24a1a371a408"
+    },
+    "output_sha256": {
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\S02_S03_S06_intact_shell.png": "f11c6a99b844225f423f75bea5df030691616e952fcf4194a0064d7e5ce1e2e8",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\S02_S03_S06_intact_shell.svg": "5a715e92c9cff3b7f0c625a34fe0dcabce31bafc70f0060ae04275d5b373d7de",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\S02_S03_S06_intact_shell.tiff": "2f8295be2150d0c2bd050a6035b523f5859af8103abcaa59f19e3532b8a1d544"
+    }
+  },
+  {
+    "id": "S03_crack_tip_mesh",
+    "caption": "Actual fine3D Mode I model section. 20736 elements total,24 radial by72 angular by12 axial. Linear prisms at the crack front; no quarter-point singularity. Axially elongated elements restrict applicability to this z-invariant benchmark.",
+    "classification": "EXECUTED",
+    "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\S03_crack_tip_mesh.png",
+    "source_sha256": {
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_I_2\\manifest.json": "a1d90096940c92c3027c0cb35ce5d351f658b2e58022b493f80a01d92cc4ae6d",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_I_2\\execution.json": "b66aa60c890c4f6d9385a8beaf64c68c4b3794c608c21ac662d1b59bf6c08825"
+    },
+    "output_sha256": {
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\S03_crack_tip_mesh.png": "e781820abfc6388fe1c5ef96487144cf2dfa77e509fb946d5ad1aa317b99df20",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\S03_crack_tip_mesh.svg": "47f27b3772e00ed0cc631f5fd6a17cdacf42185e0e4128a68df2d6ce4f106721",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\S03_crack_tip_mesh.tiff": "2a867402e74cd3c62a46efefad4fe61405a4f78234735b1a0fa28e82fe428b75"
+    }
+  },
+  {
+    "id": "P05_native_VOF_neck",
+    "caption": "CFD01_L0_A07: six saved Fluent cell-volume-fraction fields at the prescribed opening; x=90 \u00b5m is the outer shell radius. Flat cell values; no interpolation. This is a fixed-wall, prescribed-rupture demonstration, not computed fracture.",
+    "classification": "ACTUAL_SOLVER_DATA",
+    "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\P05_native_VOF_neck.png",
+    "source_sha256": {
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\10_raw_field_exports\\CFD01_L0_A07\\field_000000.npz": "57eff740213a3c12eeb8744f4d236bba482b7f2471297ec72e33ba4569d2cdf4",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\10_raw_field_exports\\CFD01_L0_A07\\field_000080.npz": "fd949c9f7a819254c93ee3f8177a6f9e38a0a04cb5b1768bc708bc268543fbe9",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\10_raw_field_exports\\CFD01_L0_A07\\field_000240.npz": "92a331a789e6b291659359b0f25f665dc9069c3bb549fdcb7f271426099d9355",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\10_raw_field_exports\\CFD01_L0_A07\\field_000400.npz": "831b78498abdd0c7ab5a0b3028640c817edc2679f0d53faf0f4d2ca47ced5894",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\10_raw_field_exports\\CFD01_L0_A07\\field_000800.npz": "4adb79116bbc42adb7cc7b273242d8fa5ba4baee38f5c11fbee596aa7604eec8",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\10_raw_field_exports\\CFD01_L0_A07\\field_001200.npz": "a11d1f6a084a0dd0a8b81f5e568f2da4533fa45e33d9e2d521d4e663d49881af"
+    },
+    "output_sha256": {
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\P05_native_VOF_neck.png": "fd8616e7d964772683070b426b7388cd0a7a6322684d950aa35b183c3becc3d4",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\P05_native_VOF_neck.svg": "48d178682623f68c21ce56b9166cbf81485cf7763e9dc0fab4dfdcf7a1ba7e15",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\P05_native_VOF_neck.tiff": "bbf61f9aa7c8e882bb469d72ad5c4943032bebcaddc9eb7fc837ba3f74879279"
+    }
+  },
+  {
+    "id": "P06_native_pressure_speed_VOF",
+    "caption": "CFD01_L0_A07, t=30 \u00b5s. Actual Fluent element fields in the prescribed opening. Speed is localized and is not a measurement of net liquid flux. Independent field units and colour scales are shown.",
+    "classification": "ACTUAL_SOLVER_DATA",
+    "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\P06_native_pressure_speed_VOF.png",
+    "source_sha256": {
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\10_raw_field_exports\\CFD01_L0_A07\\field_001200.npz": "a11d1f6a084a0dd0a8b81f5e568f2da4533fa45e33d9e2d521d4e663d49881af",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\07_fluent_meshes\\CFD01_L0\\topology.npz": "fc0af2de63a46cd8fe031d4aa2986695ec0096e7df682747b742f778d022dde4"
+    },
+    "output_sha256": {
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\P06_native_pressure_speed_VOF.png": "be7578e1892325c4108849c5856851f890ca2d90c3f44f4ef3e5687e2cbc640e",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\P06_native_pressure_speed_VOF.svg": "710166354774132bded719759f6e418e11644d6c875577908fb070ec59cdbba2",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\P06_native_pressure_speed_VOF.tiff": "18bdfa50b82b8c64c217a0e1c38eed4e76c111271cea45fb069427c4c869df46"
+    }
+  },
+  {
+    "id": "P07_inventory_and_front",
+    "caption": "Actual saved CFD01_L0_A07 inventory and front metrics, 0\u201330 \u00b5s. Core depletion splits between the crack and other prescribed openings. Volume-equivalent filling and the \u03b1\u22650.5 cell-front metric are different observables. Global conservation does not establish interface accuracy.",
+    "classification": "ACTUAL_SOLVER_DATA",
+    "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\P07_inventory_and_front.png",
+    "source_sha256": {
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\08_fluent_cases\\CFD01_L0_A07\\history.json": "a49f8f585ff09c0aa3c27290c79954ea47df9538257b65f4ece187dc925a8b5d"
+    },
+    "output_sha256": {
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\P07_inventory_and_front.png": "52561624ffb5465dc7955e481f2a36fd3c0258a53c47eca973b2bab4485133f1",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\P07_inventory_and_front.svg": "99337ab0c6842515fec85e847ddf3b2aa3b231114a7615161e4dfb1d25a59c2f",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\P07_inventory_and_front.tiff": "96d363102328b9e695dbc8180046f94671129342a2b6da484292af10d762e0bc"
+    }
+  },
+  {
+    "id": "P08_CFD_numerical_sensitivity",
+    "caption": "Completed native runs compared at common physical times. Left: grid, time step and partition changed together, so this is not an isolated spatial convergence study. Right: same L1 mesh and two CPUs; only 5 ns versus 7.5 ns time steps. Two time-step levels do not establish an asymptotic order or GCI.",
+    "classification": "ACTUAL_SOLVER_DATA",
+    "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\P08_CFD_numerical_sensitivity.png",
+    "source_sha256": {
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\08_fluent_cases\\CFD01_L0_A07\\history.json": "a49f8f585ff09c0aa3c27290c79954ea47df9538257b65f4ece187dc925a8b5d",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\08_fluent_cases\\CFD01_L1_A01\\history.json": "bea705955f8e59f37cb1829389d1b3d6eb53a49175f267d13aa16ba14e951d4a",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\08_fluent_cases\\CFD01_L1_A02\\history.json": "ba2a07d8600e58f393e427f99acc181f86f3265f1ed642c9cf5c3ba4f0775edf"
+    },
+    "output_sha256": {
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\P08_CFD_numerical_sensitivity.png": "24d5910aac27c284f33d0d71d34532540da8b010c8bb2b60084292a6c07d96af",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\P08_CFD_numerical_sensitivity.svg": "3eb76a66bf31bc7ea307b567bccaa9d763fea7fa20db83eb3b7696249afcd506",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\P08_CFD_numerical_sensitivity.tiff": "7452bd71dad8023c1449269b39aedceee4467a9ceb2c246d8d28e71c50a66fde"
+    }
+  },
+  {
+    "id": "P03_structural_mesh_errors",
+    "caption": "Actual MATLAB reductions of native ANSYS CINT outputs for three fixed-crack meshes per pure mode; central crack-front node and contours 3\u20136. Mode II/III K errors are not monotonic; no GCI is claimed. This benchmark contains no capsule.",
+    "classification": "ACTUAL_SOLVER_DATA",
+    "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\P03_structural_mesh_errors.png",
+    "source_sha256": {
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\matlab_after\\checks.json": "3df7b0317fdfae71169043b862ba0d424a808890b529ab08ea1e6204d0d98440"
+    },
+    "output_sha256": {
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\P03_structural_mesh_errors.png": "cc7069c3147ede8cdfc7b08430c116f066a6fb69acf3a7966c9af36f2c3cd7b2",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\P03_structural_mesh_errors.svg": "994d78d27248206d75dc97c6d8fc24ada8dc011edf3a2a5674e549b633561fb9",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\P03_structural_mesh_errors.tiff": "80fd80b14f8031f08b44e7898b1469de3ae992c04456e4395e514140e4857007"
+    }
+  },
+  {
+    "id": "P01_graphical_abstract",
+    "caption": "Graphical abstract (schematic). Independently verified elastic subproblems and diagnostic prescribed-opening flow are evidence-linked; crack-triggered rupture, curing and mechanical recovery are open gates. No schematic field is presented as a solver result.",
+    "classification": "SCHEMATIC",
+    "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\P01_graphical_abstract.png",
+    "source_sha256": {
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\author_paper_20261116.py": "4d14d64d0c9ccad0e985d6f20af3a80c640aeec413ab0108dfb38368dc7d4c32"
+    },
+    "output_sha256": {
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\P01_graphical_abstract.png": "693e3e6abe40bb792ac0398b27f72252a6d7c4bc3e16fbf836ffb116c166429c",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\P01_graphical_abstract.svg": "5b850c531a21700a9c5bc533ce844effb82b93fb55a7b0afb906a8dbc6545f6b",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\P01_graphical_abstract.tiff": "97bfa2da79caa277fbae03b656ab4151620d861f3f75166e018ed6be79308fab"
+    }
+  },
+  {
+    "id": "P04_native_geometry_mesh",
+    "caption": "CFD01_L0_A07 actual triangular fluid mesh and initial phase distribution. Only the circular cavity, prescribed openings and crack are fluid; matrix and shell are fixed boundary context, not fluid-filled solids. Coordinates in micrometres; 16,519 triangular cells. Liquid is initially confined to the capsule core.",
+    "classification": "ACTUAL_SOLVER_DATA",
+    "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\P04_native_geometry_mesh.png",
+    "source_sha256": {
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\07_fluent_meshes\\CFD01_L0\\topology.npz": "fc0af2de63a46cd8fe031d4aa2986695ec0096e7df682747b742f778d022dde4",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\10_raw_field_exports\\CFD01_L0_A07\\field_000000.npz": "57eff740213a3c12eeb8744f4d236bba482b7f2471297ec72e33ba4569d2cdf4"
+    },
+    "output_sha256": {
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\P04_native_geometry_mesh.png": "67c19d53497e900522d139e3c824c97f942639d8d007418bd895132bea813b02",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\P04_native_geometry_mesh.svg": "4b98ba2c897fa853723ee63f3150fc60a5aafc83e42e2f9f8c5c2cf4525e2ad8",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\reports\\paper_draft\\v20261116_01\\RESEARCH_FIGURES\\P04_native_geometry_mesh.tiff": "58c53f0aecc40d6fd646a681e086088304426c63f5e933439a2b9254c24f8e13"
+    }
+  }
+]

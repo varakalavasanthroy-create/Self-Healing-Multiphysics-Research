@@ -1,0 +1,34 @@
+{
+  "execution_id": "oauth_connections_20261107_01",
+  "observed_utc": "2026-11-07T12:18:41.124577+00:00",
+  "versions": {
+    "openclaw": "2026.10.9",
+    "n8n": "2.46.6"
+  },
+  "unit_suite_exit_code": 0,
+  "google_scope_saved": "https://www.googleapis.com/auth/gmail.send",
+  "gmail_client_imported": true,
+  "stored_scope": "https://www.googleapis.com/auth/gmail.send",
+  "oauth_state_present": false,
+  "gmail_node_disabled": true,
+  "gmail_credential_assigned": true,
+  "dpapi_export_roundtrip_passed": true,
+  "local_export_sha256": "24b6b627280171f3fd1903852f2898bcab3a5995fda3265562b6592e1fa5852d",
+  "gmail_delivery_test": "BLOCKED BEFORE WORKFLOW CHANGE: Google consent absent",
+  "codex_primary_verified": false,
+  "openclaw_configuration": {
+    "source_provider_names": [
+      "ollama",
+      "shc-omniroute"
+    ],
+    "runtime_provider_names": [
+      "ollama",
+      "shc-omniroute"
+    ],
+    "research_identity": {
+      "name": "shc-research"
+    },
+    "research_model": "shc-omniroute/shc-local"
+  },
+  "proof_image": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\deployment\\ai_failover\\v20261107_01\\reports\\google-gmail-send-only-proof.jpg"
+}

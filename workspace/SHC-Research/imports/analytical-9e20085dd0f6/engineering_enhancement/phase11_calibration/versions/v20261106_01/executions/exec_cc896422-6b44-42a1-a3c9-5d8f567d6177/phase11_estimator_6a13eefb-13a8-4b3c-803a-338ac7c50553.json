@@ -1,0 +1,57 @@
+{
+  "label": "phase11_estimator",
+  "matlabVersion": "25.1.0.2973910 (R2025a) Update 1",
+  "executedAtUTC": "2026-11-06T04:24:42Z",
+  "total": 6,
+  "passed": 6,
+  "failed": 0,
+  "incomplete": 0,
+  "status": "PASSED",
+  "scientificValidation": "NOT_EXECUTED",
+  "criteria": [
+    {
+      "names": "testPhase11Weibull/testExactRightIntervalClosedForms",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.41135489999999997
+    },
+    {
+      "names": "testPhase11Weibull/testNonuniformVolumeQuadrature",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.086849799999999991
+    },
+    {
+      "names": "testPhase11Weibull/testRareIntervalAvoidsSubtractiveCancellation",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.035011700000000007
+    },
+    {
+      "names": "testPhase11Weibull/testHeldOutAndIncompleteRealInputRejected",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0592996
+    },
+    {
+      "names": "testPhase11Weibull/testAllCensoredFitRejected",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0543036
+    },
+    {
+      "names": "testPhase11Weibull/testSyntheticFitRecoversDeterministicQuantileFixture",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 1.9492124
+    }
+  ],
+  "csvPath": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\engineering_enhancement\\phase11_calibration\\versions\\v20261106_01\\executions\\exec_cc896422-6b44-42a1-a3c9-5d8f567d6177\\phase11_estimator_6a13eefb-13a8-4b3c-803a-338ac7c50553.csv",
+  "jsonPath": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\engineering_enhancement\\phase11_calibration\\versions\\v20261106_01\\executions\\exec_cc896422-6b44-42a1-a3c9-5d8f567d6177\\phase11_estimator_6a13eefb-13a8-4b3c-803a-338ac7c50553.json"
+}

@@ -1,0 +1,83 @@
+{
+  "execution": "v20261118_06C4_02",
+  "date": "2026-11-18T07:26:28.177544+00:00",
+  "original_Stage6_homogeneous_benchmark": "REJECTED",
+  "Gate_6A": "REJECTED",
+  "original_full_patch_pressure": {
+    "L1": 0.12734153200370377,
+    "L2": 0.17485684245014196,
+    "Linf": 0.5519863184106284,
+    "limit": 0.05,
+    "evidence": "baseline/Stage6C3/SPATIAL_PRESSURE_COMPARISON.csv"
+  },
+  "new_constant_pressure_patch": {
+    "outcome": "PASS",
+    "scope": "CONSTANT_AFFINE_FLAT_FULL_CONTACT_ON_MATCHED_LINEAR_HEX_MESHES_ONLY",
+    "evidence": "PATCH_QUALIFICATION.json"
+  },
+  "formulation_compatibility": {
+    "outcome": "PASS",
+    "scope": "FREE_INTERFACE_NORMAL_DOFS_ON_SEPARATE_FLAT_MATCHED_LINEAR_HEX_PATCH",
+    "evidence": "NATIVE_CONTACT_ATTEMPTS/*/ANALYSIS_V2/RESULTS.json"
+  },
+  "pressure_space_stability": {
+    "outcome": "CONDITIONAL",
+    "scope": "Native active multiplier row rank and finite coefficient trace-norm diagnostics verified on3meshes; no mesh-independent theorem or arbitrary pressure/active-set verification",
+    "evidence": "NATIVE_BLOCK_STABILITY_DIAGNOSTICS.csv"
+  },
+  "original_formulation_adoption": {
+    "outcome": "REJECTED",
+    "reason": "Original multiplier diagnostic preserves BCs and produces overconstraint/shared-node warnings and zero boundary contact pressures; reference nodal Linf100%.",
+    "evidence": "NATIVE_CONTACT_ATTEMPTS/ORIGINAL_CYLINDER_PURE_LM/ORIGINAL_DIAGNOSTIC_RESULT.json"
+  },
+  "contact_work_and_complementarity": {
+    "outcome": "PASS",
+    "scope": "SEPARATE_CONSTANT_AFFINE_PATCH_ONLY",
+    "evidence": "CONTACT_FORCE_DECOMPOSITION.csv"
+  },
+  "native_full_system_conditioning": {
+    "outcome": "PASS_WITH_SCOPE",
+    "scope": "Physically scaled SAVED_ACTIVE_REDUCED_NATIVE_TANGENTS; not the unreduced unconstrained matrix, not the solver own preconditioner and not all240cases",
+    "evidence": "CONTACT_PRESSURE_SPACE_RANK.csv",
+    "prior_reader_crash": "UNCHANGED_BUT_BYPASSED_BY_DOCUMENTED_NATIVE_HBMAT"
+  },
+  "G01_capsule_contact": "BLOCKED",
+  "contact_compatible_fracture": "BLOCKED",
+  "capsule_fracture": "BLOCKED",
+  "capsule_rupture": "BLOCKED_MISSING_RUPTURE",
+  "hydraulic_connectivity": "NOT_DEMONSTRATED",
+  "production_Fluent": "BLOCKED",
+  "curing": "BLOCKED_MISSING_FORMULATION_CALIBRATION",
+  "mechanical_recovery": "BLOCKED_MISSING_CALIBRATION",
+  "experimental_validation": "NONE",
+  "methodology_replacement_approved": false,
+  "counts": {
+    "canonical_candidates": 240,
+    "historical_conditional_capsule_structural_case_IDs": 4,
+    "contact_qualified_capsule_cases": 0,
+    "physically_fracture_qualified_capsule_cases": 0,
+    "rupture_qualified": 0,
+    "hydraulically_connected": 0,
+    "CFD_admitted": 0,
+    "completed_production_Fluent": 0,
+    "experimentally_validated": 0
+  },
+  "heavy_dispatch_enabled": false,
+  "previous_admission_sha256": "b6f15816fd7d31dad65f3828c4d75f9539ef5987fc8a226095ec052c5f50bfd1",
+  "new_native_FE_solves": 0,
+  "new_native_AUX2_export_processes": 2,
+  "native_matrices_exported": 5,
+  "original_native_constraint_diagnosis": {
+    "outcome": "SUPPORTED",
+    "native_interface_pairs": 45,
+    "active_native_multiplier_rows": 21,
+    "no_active_multiplier_rows": 24,
+    "excluded_rows_match_shared_or_prescribed": true,
+    "missing_rows_report_zero_pressure": true,
+    "evidence": "ORIGINAL_NATIVE_INTERFACE_CLASSIFICATION.csv"
+  },
+  "native_original_total_equilibrium_lifting": {
+    "outcome": "BLOCKED_NOT_ASSESSED",
+    "reason": "K_fd*u_d eliminated by HBMAT; nonzero original prescribed displacements require lifting export before total force/reaction residual."
+  }
+}

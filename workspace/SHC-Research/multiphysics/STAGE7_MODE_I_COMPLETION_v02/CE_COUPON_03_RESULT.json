@@ -1,0 +1,66 @@
+{
+  "status": "PASS_NATIVE_CE_QUADRATURE_VERIFICATION",
+  "checks": {
+    "native_solved": true,
+    "twelve_saved_substeps": true,
+    "trace_error_1fm": true,
+    "direct16_CE16_traction_under_0p5pct": true,
+    "direct16_CE16_separation_1fm": true,
+    "direct16_CE16_damage_pattern": true,
+    "direct16_CE16_external_work_under_0p5pct": true,
+    "archived_original4_traction_under_0p5pct": true,
+    "archived_original4_damage_equal": true
+  },
+  "max_trace_error_m": 6.86559908419013e-23,
+  "direct16_CE16_traction_error_relative": 0.0,
+  "direct16_CE16_separation_max_error_m": 0.0,
+  "external_work_J": {
+    "direct16": 8.737337422087883e-16,
+    "composite16": 8.737337422088391e-16
+  },
+  "external_work_relative_difference": 5.823459244932831e-14,
+  "archived_native_comparisons": {
+    "original": {
+      "normal_traction_relative_to_39MPa": 0.0,
+      "native_damage_pattern_equal": true
+    },
+    "subdivided": {
+      "normal_traction_relative_to_39MPa": 0.0,
+      "native_damage_pattern_equal": true
+    }
+  },
+  "cases": {
+    "original": {
+      "terminal_native_damaged_elements": 0,
+      "first_native_damage_set": null,
+      "terminal_traction_max_Pa": 23485702.0,
+      "terminal_damage_raw_max": 0.0
+    },
+    "subdivided": {
+      "terminal_native_damaged_elements": 2,
+      "first_native_damage_set": 10.0,
+      "terminal_traction_max_Pa": 38999996.0,
+      "terminal_damage_raw_max": 0.00017934603
+    },
+    "direct16": {
+      "terminal_native_damaged_elements": 5,
+      "first_native_damage_set": 8.0,
+      "terminal_traction_max_Pa": 38999888.0,
+      "terminal_damage_raw_max": 0.00075365135
+    },
+    "composite16": {
+      "terminal_native_damaged_elements": 5,
+      "first_native_damage_set": 8.0,
+      "terminal_traction_max_Pa": 38999888.0,
+      "terminal_damage_raw_max": 0.00075365135
+    }
+  },
+  "physical_stage7_admitted": false,
+  "source_sha256": {
+    "D:/SHC-Research-Backups/STAGE7_MODE_I_COMPLETION_v02/CE_QUADRATURE_COUPON_03/G01_CE_Quadrature_Verification_files/dp0/SYS-1/MECH/file.rst": "7b559ffb8b42ae133da38d4f600b50074a754ba9cb8f41b381c2d19a46627430",
+    "D:/SHC-Research-Backups/STAGE7_MODE_I_COMPLETION_v02/CE_QUADRATURE_COUPON_03/G01_CE_Quadrature_Verification_files/dp0/SYS-1/MECH/solve.out": "d15129ccc0839bd02208cabe711ffefdf77d33ec28400070745cf7d4b541af82",
+    "D:/SHC-Research-Backups/STAGE7_MODE_I_COMPLETION_v02/CE_QUADRATURE_COUPON_03/G01_CE_Quadrature_Verification_files/dp0/SYS-1/MECH/v11_matrix_czm_results.csv": "e55059c839e7bb1a05a7f62a86755d63a98bc226edde1271b03bca870944611b",
+    "D:/SHC-Research-Backups/STAGE7_MODE_I_COMPLETION_v02/CE_QUADRATURE_COUPON_03/MECHANICAL_FINAL_PREVIEW.dat": "5a5957cdf8325e726e65905a09046928058325bf18523aa7c366843e8ad38015",
+    "D:/SHC-Research-Backups/STAGE7_MODE_I_COMPLETION_v02/CE_QUADRATURE_COUPON_03/MECHANICAL_NATIVE_SOLVE.log": "b458e4ca2f06f8fea6f059debaed75c0d1b6a0a03e530d3d92bb02e26d2ad041"
+  }
+}

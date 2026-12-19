@@ -1,0 +1,6 @@
+name,matrix_times_saved_solution_vs_total_applied_load_relative,exported_RHS_vs_total_load_relative,caveat,evidence
+AL_GAUSS,3.503078109782394e-10,0.9999999999999997,"RHS is final Newton residual, not total load; total load assembled independently from deck",OPERATOR_RESULTS/AL_GAUSS/RESULTS.json
+PURE_LM_NODAL,3.4499413235886484e-14,0.9999999999999997,"RHS is final Newton residual, not total load; total load assembled independently from deck",OPERATOR_RESULTS/PURE_LM_NODAL/RESULTS.json
+PURE_LM_N8,1.1092275436252401e-13,1.0000000000000002,"RHS is final Newton residual, not total load; total load assembled independently from deck",OPERATOR_RESULTS/PURE_LM_N8/RESULTS.json
+PURE_LM_N12,7.652387272971928e-14,0.9999999999999999,"RHS is final Newton residual, not total load; total load assembled independently from deck",OPERATOR_RESULTS/PURE_LM_N12/RESULTS.json
+ORIGINAL_CYLINDER_PURE_LM,,,Nonzero Dirichlet lifting not exported; no total-force residual asserted,OPERATOR_RESULTS/ORIGINAL_CYLINDER_PURE_LM/RESULTS.json

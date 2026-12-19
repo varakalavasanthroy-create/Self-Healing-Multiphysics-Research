@@ -1,0 +1,21 @@
+{
+  "status": "VERIFIED_NEGATIVE_CONTROL_NEITHER_WETTING_NOR_PRESSURE_PREDICTION",
+  "observed_topology": "Cavity and external Mode I crack remain disconnected",
+  "application": "Adding disconnected crack volume to the conditional on-axis EOS is an intentionally invalid handoff.",
+  "terminal": {
+    "support_separation_nm": 50.0,
+    "native_cavity_only_absolute_Pa": 44978.6301200997,
+    "recovered_cavity_only_absolute_Pa": 44962.11585707418,
+    "cavity_only_absolute_error_Pa": 16.514263025514083,
+    "invalid_crack_volume_added_absolute_Pa": 25272.89586257592,
+    "invalid_volume_effect_Pa": -19689.219994498264,
+    "capacity_to_native_cavity_increment_ratio": 1.1581307387041502,
+    "historic_pressure_screen_Pa": 30000,
+    "invalid_counterfactual_below_historic_pressure_screen": true
+  },
+  "source_sha256": {
+    "MECHANICAL_V10_PLAN.json": "83125127633063a436a4c17fa785af5d406f8a1b27499af3972370422071ab00",
+    "v09_hydro_readback.csv": "94859e0a1b7e6dbd2c0ae91f3cff9fdff2698ed5741a29e96e4dd0639d4e8538",
+    "G01_V11_EXTERNAL_CRACK_GEOMETRIC_VOLUME.csv": "e9affeeac9dffa43a5a62b693068942e35cccc0931fe4e2b926835f3bf779875"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "exit_code": 1,
+  "stdout": "{\n  \"ok\": false,\n  \"status\": \"error\",\n  \"final\": \"\",\n  \"payloads\": [],\n  \"model\": null,\n  \"provider\": null,\n  \"sessionId\": \"2b8e376e-02b8-4652-930c-ffdaae98968e\",\n  \"error\": {\n    \"message\": \"agent: failed to resolve secrets from the active gateway snapshot (gateway secrets.resolve requires credentials before opening a websocket\\nFix: configure gateway.auth token/password, pair this device, or pass --token/--password.\\nConfig: C:\\\\Users\\\\Z3-F9\\\\AppData\\\\Local\\\\Temp\\\\openclaw-agent-exec-L6STsH\\\\openclaw.json). Local resolution also failed. Check the configured secret sources and gateway access, then retry.\",\n    \"kind\": \"exception\"\n  }\n}\n",
+  "stderr": "agent: failed to resolve secrets from the active gateway snapshot (gateway secrets.resolve requires credentials before opening a websocket\nFix: configure gateway.auth token/password, pair this device, or pass --token/--password.\nConfig: C:\\Users\\Z3-F9\\AppData\\Local\\Temp\\openclaw-agent-exec-L6STsH\\openclaw.json). Local resolution also failed. Check the configured secret sources and gateway access, then retry.\n",
+  "config_scope": "isolated SHC local profile; global settings preserved"
+}

@@ -1,0 +1,15 @@
+{
+  "solver": "ANSYS2026R1 Academic Research; actual native checkout evidenced in solver.out",
+  "element": "CONTA174/TARGE170 on SOLID185",
+  "algorithm": "Augmented Lagrangian KEYOPT2=0",
+  "detection": "Gauss KEYOPT4=0",
+  "FKN_factor": 1,
+  "FTOLN_factor": 0.001,
+  "friction": "Frictionless; no adhesion",
+  "normal": "+Y lower to upper",
+  "large_deformation": false,
+  "CPU": 2,
+  "startup_memory_MB": 1024,
+  "shared_lock": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\logs\\heavy-solver.lock",
+  "native_convergence": "Native SOLVE completed, errors0; not scientific qualification"
+}

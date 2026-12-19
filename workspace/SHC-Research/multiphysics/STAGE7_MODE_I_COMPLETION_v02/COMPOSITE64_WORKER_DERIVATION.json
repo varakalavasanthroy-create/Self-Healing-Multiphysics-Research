@@ -1,0 +1,23 @@
+{
+  "status": "PREPARATION_WORKERS_DERIVED_NO_MODEL_CREATED_NO_SOLVE",
+  "comparison": "16 versus 64 native child integrations of each unchanged parent TRI6 trace",
+  "unchanged": [
+    "solid geometry and trial space",
+    "PMMA and epoxy properties",
+    "cohesive law and initial stiffness",
+    "cavity EOS and 50 nm loading"
+  ],
+  "source_sha256": {
+    "prepare_composite_g01.py": "e57c09310a43fb690e35159a2678502de65712117a576f27db50f7733a81f135",
+    "verify_composite_g01.py": "188ed8fc7e43e188759f6ab9c750c3efc84ae757db3e75e0f4af06f7f57c575f"
+  },
+  "derived_sha256": {
+    "prepare_composite64.py": "7c4b469cefbf083b9827444676298b949fbde88faea12d57291886144e0c8a2e",
+    "verify_composite64.py": "95a414a3dad45b34eff0ea19e7f06b6ed256d03627a412bb1ba3117d039bb9d4"
+  },
+  "second_full_solve_hypothesis": "Whole-face onset margin is not an underintegration artifact.",
+  "frozen_acceptance": "verification/COMPOSITE_INTEGRATION_ACCEPTANCE.md",
+  "screen": "5% local-metric integration difference plus all inherited equilibrium/gap/EOS checks",
+  "half_stiffness_model": "Prepared only; distinct unexecuted specimen sensitivity.",
+  "physical_stage7_admitted": false
+}

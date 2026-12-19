@@ -1,0 +1,57 @@
+{
+  "name": "HERTZ_AL_N08",
+  "n": 8,
+  "reference": {
+    "a_mm": 0.02,
+    "force_N": 0.041329534662868,
+    "peak_MPa": 49.33349802962454,
+    "stored_energy_N_mm": 6.61272554605888e-06
+  },
+  "metrics": {
+    "pressure_weighted_L2_relative": 0.03399291679808195,
+    "reference_radius_relative": 0.001925063610589084,
+    "reference_peak_relative": 0.004946344782160161,
+    "reference_force_relative": 0.026294104152311037,
+    "reference_work_relative": 0.022803295036455173,
+    "work_vs_native_bulk_energy_relative": 0.0011804874360905604,
+    "native_all_saved_penetration_nm": 0.07987803485321,
+    "final_geometric_extrema_penetration_nm": 0.3382548519173024,
+    "tensile_over_peak": 0.0
+  },
+  "checks": {
+    "full_radius": true,
+    "full_force": true,
+    "full_peak": true,
+    "pressure_shape": true,
+    "native_and_geometric_penetration": true,
+    "tensile": true,
+    "work": true,
+    "halfspace_and_small_indentation": true,
+    "positive_mesh_quality": true
+  },
+  "final_native_time": 1.0,
+  "solid_cells": 1504,
+  "raw_native_sets": 16,
+  "pilot_normal_force_N": 0.04241625775186,
+  "base_normal_reaction_N": 0.04241625899334,
+  "integrated_native_pressure_N": 0.04234361102194858,
+  "native_contact_ENF_N": 0.04241625790018588,
+  "native_force_balance_max_over_ref": 3.567241760705586e-05,
+  "pressure_vs_pilot_force_relative": 0.0017127095543508775,
+  "physical_force_balance_screen_pass": true,
+  "radius_active_open_bracket_mm": [
+    0.019432775090331263,
+    0.02049022236524518
+  ],
+  "peak_pressure_MPa": 49.08947753906,
+  "external_work_N_mm": 6.763517477680765e-06,
+  "native_elastic_energy_N_mm": 6.755542644465e-06,
+  "input_sha256": "ab94c6d81e6a2e9047bbfcac5b8427208995e027853dcdbcc99ae9e76ef2283b",
+  "native_rst_sha256": "42228350c950af9befda000fbf0966bd5d31c90e0e021aa860f395479ca06665",
+  "arc_verified": "CARC exact radius and counterclockwise sense verified from original coordinates. Vertical gap from the exact moved target, with per-line tangency extremum.",
+  "mesh": {
+    "corner_jacobian_min": 0.7071067811865474,
+    "max_edge_aspect": 1.9467947481336387
+  },
+  "final_scope": "Independent force transmission and native Gauss pressure on the full radial surface. Numeric model only."
+}

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C4",
+    "-p",
+    "test_*.py",
+    "-v"
+  ],
+  "exit_code": 0,
+  "tests": 34,
+  "passing": 34,
+  "evidence": "TEST_RESULTS.log",
+  "experimental_validation": false,
+  "earlier_failure": "Initial analytic test incorrectly wrote 7.75 instead of 2+3/2+4/2+5/4=6.75; only test arithmetic corrected. No native input, result, threshold or pressure changed."
+}

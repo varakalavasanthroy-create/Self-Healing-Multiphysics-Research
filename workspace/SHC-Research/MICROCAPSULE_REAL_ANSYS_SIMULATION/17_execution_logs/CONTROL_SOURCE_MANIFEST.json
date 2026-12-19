@@ -1,0 +1,18 @@
+{
+  "date_utc": "2026-11-10T06:16:58.389076+00:00",
+  "sha256": {
+    "scripts/audit_previous.py": "cdfcf7e698768a2e7cddb1f15cded15f4f2e789bc3429b8678c0bb0b910fb642",
+    "scripts/capsule_geometry.py": "5bd121c494d3468083bd089dd002fb592f23e120288c53d00dfa08e1f67ac15b",
+    "scripts/continue_campaign.py": "69264eab02abd7545ca923be1a671be97fd1cf0685b0f18cb173bd04dbc93118",
+    "scripts/dispatch.py": "3e5367e8867b5cecc86420ba6e3d4dd9a618dbed00d398115d8c1c4e19ef5686",
+    "scripts/finalize_after.py": "6182de45a7bf94289b2bb8c62e4dca52f0b8683a346cf153e95d2b8b0f2536d5",
+    "scripts/postprocess.py": "31e9ae8fc3a19a4b803accb746996ec65644575ef8adda916f13f248fd5e5fbe",
+    "scripts/readback_states.py": "a6f6e80c3d5dedf74eade17ac6a39d065430c747ac9118bd4f2bb4830ccbef0f",
+    "scripts/render_release.py": "be0c0618233ab53c1fa5654933e055cb0a003c478f0247ba34b9f58654f8a19d",
+    "scripts/run_capsule_native.py": "e06047e6eb057a27854037e3618f9314b6d60f4608c8b978610573cd6828f69d",
+    "scripts/test_capsule_geometry.py": "b0f37dc8ed54cc90d72f0dd2c0ccba6fd62a01e64f44e40543935f79229f9108",
+    "scripts/verify_release.py": "afe31e9e251e5d894382883856e9e2720cd4dbd90693117b5ac6dd7c98d6da55",
+    "13_matlab_validation/validateAndEncode.m": "c69ab0b4786aca85020f455c0f5c1d8a75f6a49149c551277330160424887383"
+  },
+  "first_finalizer_note": "CFD01_A07 finalizer imported postprocess before native-readback enhancement. Reconstructed original loaded source retained; campaign explicitly performs the additional native readback before further cases. Native solver/mesh source snapshots are separately preserved per attempt."
+}

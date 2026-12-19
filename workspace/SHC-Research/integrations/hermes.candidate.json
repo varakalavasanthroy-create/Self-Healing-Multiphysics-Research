@@ -1,0 +1,30 @@
+{
+  "status": "BLOCKED",
+  "reason": "Existing Hermes reports missing dependency environment; no live config modified",
+  "mcp_servers": {
+    "research-evidence": {
+      "command": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\mcp\\restricted_files.py"
+      ]
+    },
+    "matlab": {
+      "command": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\mcp\\matlab-mcp-server-windows-x64.exe",
+      "args": [
+        "--matlab-root=C:\\Program Files\\MATLAB\\R2026a",
+        "--matlab-display-mode=nodesktop",
+        "--matlab-session-mode=new",
+        "--initial-working-folder=C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\matlab"
+      ]
+    },
+    "mechanical": {
+      "command": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\ansys-mechanical-mcp.exe",
+      "args": []
+    },
+    "fluent": {
+      "command": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\ansys-fluent-mcp.exe",
+      "args": []
+    }
+  },
+  "execution_enabled": false
+}

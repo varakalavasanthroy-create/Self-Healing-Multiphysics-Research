@@ -1,0 +1,18 @@
+{
+  "utc": "2026-11-16T02:09:13.781401+00:00",
+  "prefect_id": "b44b3aee-d042-41f0-b60f-4d41b155d245",
+  "scope": "Read saved case and data only. No iterations, initialization, parameter edits or native source writes.",
+  "idle_matlab_cpu_seconds_over2s": {
+    "3888": 0.0,
+    "36816": 0.015625
+  },
+  "inspection_resource_exception": "Zero iterations; original solver guard unchanged. Existing resource lock held,12GiB minimum RAM, no other running Prefect job/native solver, observed idle MATLAB.",
+  "contact_angle_state_with_units": [
+    1.047197551196598,
+    "radian"
+  ],
+  "version": "Ansys Fluent 2026 R1",
+  "status": "FAILED_READBACK",
+  "error": "'Fields' object has no attribute 'field_info'",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\remaining_native_readback_20261116.py\", line 43, in run\n    info=s.fields.field_info\n         ^^^^^^^^^^^^^^^^^^^\nAttributeError: 'Fields' object has no attribute 'field_info'. Did you mean: '_field_info'?\n"
+}

@@ -1,0 +1,69 @@
+{
+  "scope": "V10 saved bound fixed-crack displacement gradients evaluated independently at three TRI6 facet samples on both V11 prospective plane faces. Sampling recovers neither physical cohesive response nor a pointwise upper bound.",
+  "evaluated_facet_count": 211,
+  "frozen_native_reference": {
+    "path": "FULL_NEWTON_RETRY/G01_Mode_I_V10_files/dp0/SYS-1/MECH/file.rst",
+    "bytes": 355598336,
+    "sha256": "a44e4b8f935bdeeac6a9dd79d554e627bf36fcabdaf5e6b2f5bfaf2cb3a3a55e"
+  },
+  "law_sha256": "82104ce12cabfc5738b14f67278cbe40c965238169b63c858f0b69f3e6ae41e6",
+  "facets_sha256": "a18fb962181e93c3806d5061d20c46f1b493c28f4e269f1cf2a32fdf5e986479",
+  "analytical_affine_normal_traction_check": true,
+  "states": [
+    {
+      "native_set": 1,
+      "support_separation_m": 0.0,
+      "normal_tension_peak_one_side_Pa": -2.8260599694884527e-16,
+      "normal_tension_to_conditional_peak_law": -7.246307614072955e-24,
+      "one_sided_normal_jump_RMS_Pa": 9.392845493792291e-17,
+      "signed_average_plane_normal_Pa": -1.1888178014524472e-15,
+      "signed_normal_mean_force_on_plane_N": -9.448293643718296e-25,
+      "peak_average_shear_Pa": 7.179608027633525e-17,
+      "nominal_predamage_opening_peak_from_averaged_fixed_crack_stress_m": 0.0
+    },
+    {
+      "native_set": 2,
+      "support_separation_m": 1.25e-08,
+      "normal_tension_peak_one_side_Pa": 1615264.0317289843,
+      "normal_tension_to_conditional_peak_law": 0.04141702645458934,
+      "one_sided_normal_jump_RMS_Pa": 69263.33110597095,
+      "signed_average_plane_normal_Pa": 889080.0585721827,
+      "signed_normal_mean_force_on_plane_N": 0.0007066086540680268,
+      "peak_average_shear_Pa": 58529.70359723311,
+      "nominal_predamage_opening_peak_from_averaged_fixed_crack_stress_m": 4.080523716499103e-12
+    },
+    {
+      "native_set": 3,
+      "support_separation_m": 2.5e-08,
+      "normal_tension_peak_one_side_Pa": 3239032.5385898505,
+      "normal_tension_to_conditional_peak_law": 0.08305211637409873,
+      "one_sided_normal_jump_RMS_Pa": 138867.16387244777,
+      "signed_average_plane_normal_Pa": 1782488.7484994517,
+      "signed_normal_mean_force_on_plane_N": 0.0014166575476806074,
+      "peak_average_shear_Pa": 117315.61982206779,
+      "nominal_predamage_opening_peak_from_averaged_fixed_crack_stress_m": 8.182518056019606e-12
+    },
+    {
+      "native_set": 4,
+      "support_separation_m": 3.75e-08,
+      "normal_tension_peak_one_side_Pa": 4870514.995943438,
+      "normal_tension_to_conditional_peak_law": 0.1248849998959856,
+      "one_sided_normal_jump_RMS_Pa": 208779.85938774454,
+      "signed_average_plane_normal_Pa": 2679823.7339233276,
+      "signed_normal_mean_force_on_plane_N": 0.002129826918858264,
+      "peak_average_shear_Pa": 176333.9472099134,
+      "nominal_predamage_opening_peak_from_averaged_fixed_crack_stress_m": 1.2303987254841853e-11
+    },
+    {
+      "native_set": 5,
+      "support_separation_m": 5e-08,
+      "normal_tension_peak_one_side_Pa": 6508263.532505464,
+      "normal_tension_to_conditional_peak_law": 0.16687855211552471,
+      "one_sided_normal_jump_RMS_Pa": 278943.45470438333,
+      "signed_average_plane_normal_Pa": 3580348.083256031,
+      "signed_normal_mean_force_on_plane_N": 0.0028455310810451447,
+      "peak_average_shear_Pa": 235541.07113047954,
+      "nominal_predamage_opening_peak_from_averaged_fixed_crack_stress_m": 1.644127598427098e-11
+    }
+  ]
+}

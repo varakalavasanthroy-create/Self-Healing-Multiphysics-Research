@@ -1,0 +1,18 @@
+{
+  "status": "VERIFIED_OFFLINE_SIGNED_DISTANCE_REFERENCE_ONLY",
+  "mesh_cells": 15029,
+  "bulk_liquid_cells_with_correct_sign": 572,
+  "bulk_gas_cells_with_correct_sign": 14391,
+  "mixed_cells": 66,
+  "distance_extrema_m": [
+    -0.00039178396854731834,
+    1.4159202188514088e-05
+  ],
+  "max_arc_zero_residual_m": 2.0380985511143446e-20,
+  "liquid_area_per_unit_depth_m2": 5.475311410351367e-10,
+  "native_restarts_or_steps": 0,
+  "fluent_field_convention_verified": false,
+  "scope": "Positive liquid convention belongs to this geometric reference. Native phase convention and supported field initialization require verification before transport.",
+  "native_source_path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11\\WALL_ALIGNED_FIXTURE\\MENISCUS_INITIAL_GEOMETRY.npz",
+  "native_source_sha256": "0d04ab2eb9c1f79195601b5718eb9913c9c90262b978fc53a09bb0827b46d67d"
+}

@@ -1,0 +1,101 @@
+{
+  "case_id": "CFD02",
+  "capsule_shape": "Circular section of spherical capsule",
+  "D_m": 0.00018,
+  "t_m": 1.8e-06,
+  "Ro_m": 8.999999999999999e-05,
+  "Ri_m": 8.82e-05,
+  "aperture_m": 1e-05,
+  "crack_paths_m": [
+    [
+      8.5e-05,
+      0.0
+    ],
+    [
+      0.00013000000000000002,
+      0.0
+    ],
+    [
+      0.00017,
+      2.5e-05
+    ],
+    [
+      0.00021,
+      -1.5e-05
+    ],
+    [
+      0.00026999999999999995,
+      1e-05
+    ],
+    [
+      0.00029,
+      1e-05
+    ]
+  ],
+  "paths_mm": [
+    [
+      [
+        0.085,
+        0
+      ],
+      [
+        0.13,
+        0
+      ],
+      [
+        0.17,
+        0.025
+      ],
+      [
+        0.21,
+        -0.015
+      ],
+      [
+        0.26999999999999996,
+        0.01
+      ],
+      [
+        0.29,
+        0.01
+      ]
+    ]
+  ],
+  "seed": null,
+  "CAD_units": "mm",
+  "solver_units": "m",
+  "matrix_bounds_m": [
+    -0.00015,
+    0.00029,
+    -0.00014,
+    0.00014
+  ],
+  "rupture_origin": "PRESCRIBED_PRE_RUPTURED",
+  "rupture_computed": false,
+  "coupling": "NONE",
+  "initialization": "Liquid only in circular core; gas in opening, vent and crack",
+  "gas_replacement": "Additional prescribed 20um-wide gas access opening at left, pressure-outlet with gas-only backflow",
+  "input_evidence": "User-authorized geometry defaults; uncalibrated demonstration, not a paper-validated target formulation",
+  "spherical_core_volume_m3": 2.8740503003785955e-12,
+  "equivalent_depth_m": 0.0001176,
+  "mechanical_fracture_status": "BLOCKED_UNCALIBRATED",
+  "mesh_size_policy": "Boundary distance field; wall2um/1.5^level, interior up to3x; point-size extension disabled. Original CFD01_L0 is an earlier uniform-size mesh.",
+  "mesh_level": 0,
+  "cells": 6255,
+  "nodes": 3417,
+  "connected_components": 1,
+  "fluid_area_m2": 2.7976655265956724e-08,
+  "CAD_fluid_area_m2": 2.7979516641347196e-08,
+  "mesh_area_relative_error": 0.00010226679135139083,
+  "min_cell_area_m2": 6.725072419400226e-13,
+  "min_edge_m": 1.1666087147878163e-06,
+  "minSICN": 0.7181872163777772,
+  "meanSICN": 0.9783112397657571,
+  "STEP_roundtrip_passed": true,
+  "nominal_wall_cell_m": 2e-06,
+  "boundary_face_counts": {
+    "interior": 9094,
+    "solid_wall": 562,
+    "gas_vent": 10,
+    "crack_exit": 5
+  }
+}

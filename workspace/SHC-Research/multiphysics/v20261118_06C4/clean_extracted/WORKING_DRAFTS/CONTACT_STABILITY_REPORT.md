@@ -1,0 +1,5 @@
+Execution v20261118_06C4; 2026-11-18T06:20:43.944124+00:00. Software/environment: ENVIRONMENT.json. Inputs/criteria: FROZEN_PLAN.json; source hashes: SOURCE_MANIFEST.json. All new native mesh/field records are scoped benchmarks. Experimental validation: NONE.
+
+Separate decisions: constant-affine patch reproduction PASS; compatible free-normal pressure representation PASS in tested configuration; general pressure-space stability CONDITIONAL. Finite-mesh normalized beta values0.4787643,0.3892536,0.3359563 decrease with n2,3,4. A rank calculation and three finite positive values do not prove an inf-sup bound; the trend warrants nonuniform multiplier-mode studies before generalizing. Native dual basis and multiplier row scaling were not exported. No conditioning improvement is claimed from force units or lack of stiffness warnings.
+
+Original cylinder remains rejected and is not made well posed in multiplier space by changing only KEYOPT. New native warnings independently corroborate prescribed/shared-node conflicts. Do not infer capsule contact, contact-compatible J, damage or topology changes from this patch.

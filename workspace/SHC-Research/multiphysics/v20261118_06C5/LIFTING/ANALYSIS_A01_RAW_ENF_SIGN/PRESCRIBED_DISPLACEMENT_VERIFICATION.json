@@ -1,0 +1,163 @@
+{
+  "sources": {
+    "native_rst_sha256": "753781bb7ae3991c9f90de9a9300df19628084441ab177a97a86c11177d474c3",
+    "native_full_sha256": "77cf3d01916f52c1cedc17030816c4e721f4dd909bedd6a4dab6f1036e24f3eb",
+    "native_reduced_ASCII_sha256": "9626cbe19477b02977a479468abb35e29fcc66499cb4631a89984c30b74ef7f4",
+    "solid_only_HB_sha256": "68b71cc46ba75d0eef6e468cec6983c9fd51278f2f10e72a1300ff05d47f47f9"
+  },
+  "assembled_structural_DOFs": 3015,
+  "native_free_displacement_DOFs": 1584,
+  "prescribed_displacement_DOFs": 1431,
+  "nonzero_prescribed_values": 456,
+  "prescribed_max_abs_m": 1e-06,
+  "max_native_prescribed_error_m": 2.117582368135751e-22,
+  "max_prescribed_deck_vs_RST_m": 2.117582368135751e-22,
+  "max_actual_displacement_vs_affine_m": 1.0710402290595659e-19,
+  "actual_total_external_nodal_force_N": 0.0,
+  "bulk_lifting_norm_N": 23.88427014741634,
+  "max_active_Bc_uc_m": 0.0,
+  "max_active_gap_rhs_m": 2.1431318985078682e-19,
+  "max_active_geometric_gap_residual_m": 2.407412430484045e-35,
+  "native_multiplier_block_nonzeros": 0,
+  "native_Kff_difference_relative": 7.912323133188911e-11,
+  "K0u_vs_solids_ENF_relative": 1.9999999953960834,
+  "free_residual_without_lifting_relative": 4.120335897469439,
+  "free_residual_once_with_lifting_relative": 1.0387069963318131e-14,
+  "free_residual_twice_with_lifting_relative": 4.120335897469445,
+  "actual_support_native_vs_reconstructed_relative": 7.705824474139873e-15,
+  "native_RF_norm_N": 5.35875789568989,
+  "nearest_ref_force_consistency_N": 3.389570901787085e-05,
+  "native_newton_RHS_norm_N": 2.5031726795137413e-15,
+  "structural_assembly_RHS_norm_N": 0.0,
+  "native_independent_force_pressure_max_difference_Pa": 1.7601996660232544e-06,
+  "full_candidate_Bf_rank": 21,
+  "full_candidate_Bf_singular_values": [
+    1.4142135623730951,
+    1.4142135623730951,
+    1.4142135623730951,
+    1.4142135623730951,
+    1.4142135623730951,
+    1.4142135623730951,
+    1.4142135623730951,
+    1.4142135623730951,
+    1.4142135623730951,
+    1.4142135623730951,
+    1.4142135623730951,
+    1.4142135623730951,
+    1.4142135623730951,
+    1.4142135623730951,
+    1.4142135623730951,
+    1.4142135623730951,
+    1.4142135623730951,
+    1.4142135623730951,
+    1.4142135623730951,
+    1.4142135623730951,
+    1.4142135623730951,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "Bf_transpose_nullity": 24,
+  "candidate_pressure_modes_invisible_to_free_force": [
+    1,
+    2,
+    27,
+    52,
+    77,
+    102,
+    127,
+    152,
+    177,
+    202,
+    378,
+    403,
+    579,
+    604,
+    780,
+    805,
+    806,
+    831,
+    856,
+    881,
+    906,
+    931,
+    956,
+    981
+  ],
+  "known_rank_deficiency_reason": "21 disjoint paired-normal rows. All 24 omitted rows have identically zero coefficient on free DOFs.",
+  "native_boundary_pressure_saved_times": {
+    "0.1": {
+      "prescribed_pressure_min_Pa": 0.02201043436400596,
+      "prescribed_pressure_max_Pa": 0.02201043436400596,
+      "native_statuses": [
+        2
+      ]
+    },
+    "0.2": {
+      "prescribed_pressure_min_Pa": 0.02201043436400596,
+      "prescribed_pressure_max_Pa": 0.02201043436400596,
+      "native_statuses": [
+        2
+      ]
+    },
+    "0.35000000000000003": {
+      "prescribed_pressure_min_Pa": 0.02201043436400596,
+      "prescribed_pressure_max_Pa": 0.02201043436400596,
+      "native_statuses": [
+        2
+      ]
+    },
+    "0.5750000000000001": {
+      "prescribed_pressure_min_Pa": 0.02201043436400596,
+      "prescribed_pressure_max_Pa": 0.02201043436400596,
+      "native_statuses": [
+        2
+      ]
+    },
+    "0.9125000000000001": {
+      "prescribed_pressure_min_Pa": 0.02201043436400596,
+      "prescribed_pressure_max_Pa": 0.02201043436400596,
+      "native_statuses": [
+        2
+      ]
+    },
+    "1.0": {
+      "prescribed_pressure_min_Pa": 0.02201043436400596,
+      "prescribed_pressure_max_Pa": 0.02201043436400596,
+      "native_statuses": [
+        2
+      ]
+    }
+  },
+  "warning": "Approximate complete free and support equilibrium validated for this saved state with exact separate structural assembly. Native unreduced general contact tangent and internally allocated constrained reaction components are not available.",
+  "checks": {
+    "prescribed_displacements": true,
+    "free_structural_tangent": true,
+    "independent_bulk_ENF": false,
+    "free_equilibrium_once": true,
+    "native_support_reactions": true,
+    "active_constraint_compatibility": true
+  },
+  "decision": "PARTIAL_UNRESOLVED"
+}

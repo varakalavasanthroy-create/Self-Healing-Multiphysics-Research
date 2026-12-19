@@ -1,0 +1,122 @@
+{
+  "parent_v07_package": {
+    "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/REPRODUCIBLE_EVIDENCE_PACKAGE.zip",
+    "bytes": 42528333,
+    "sha256": "d63ac35410377a9ebc3fd70aee2e3784e96fb676ab905594957971abebdb323a"
+  },
+  "workbench_archive": {
+    "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/G01_Mode_I_V07.wbpz",
+    "bytes": 7002550643,
+    "sha256": "1d650ca18315e7a9256a3abd3e29bd3d3474529a6120788d6be73c41e847058e"
+  },
+  "workbench_project": {
+    "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/G01_Mode_I_V07.wbpj",
+    "bytes": 154991,
+    "sha256": "7a2f1080801a2dbffbd0cc70c4e0a31a937579dd6c30d00bfa5cf540235ece5d"
+  },
+  "verified_embedded_result_files": [
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/G01_Mode_I_V07_files/dp0/APDL-9/ANSYS/v07less.rst",
+      "bytes": 150601728,
+      "sha256": "46eca4c504a4f8fe708aa92a1ac2196d63db6a94ba5f93a9235f9493da5da063"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/G01_Mode_I_V07_files/dp0/APDL-10/ANSYS/v07more.rst",
+      "bytes": 150601728,
+      "sha256": "adcc98690f8e0ceb615434335a74236a8763cf40132cfe5f60e8e5380ee020f3"
+    }
+  ],
+  "verified_a03_checkpoint": [
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02/FLUENT_PRESSURE_AMG_PROBE/accepted_step_10.cas.h5",
+      "bytes": 930468,
+      "sha256": "86de8624b97aeab884e5fd2df0e7e7c291bec6738544026ffe805f753f54f127"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02/FLUENT_PRESSURE_AMG_PROBE/accepted_step_10.dat.h5",
+      "bytes": 1870685,
+      "sha256": "7cd2707a04b1e844959cdceb96dd22846886555668ea84cf50f12c6a231591fd"
+    }
+  ],
+  "native_meniscus_files": [
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/CASE/initial.cas.h5",
+      "bytes": 930595,
+      "sha256": "d7877d139d8af7cb4ca08eab32e70e5d8ccec5a718e4208138f037d37903a685"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/CASE/initial.dat.h5",
+      "bytes": 189780,
+      "sha256": "ef088f65197560fd3a4e033938f53b64440cd2e8c3ec0e4dc1c311741fc2f0a1"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/CASE/initial.npz",
+      "bytes": 351305,
+      "sha256": "4e4c692b0f0bc9529681347d5292b84e4658e37105899aca7d035e12d2645496"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/CASE/endpoint.cas.h5",
+      "bytes": 930635,
+      "sha256": "36b1f42d9b604e7a918b94f8dd49cb1706295804544c79149a79b54c5b30c831"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/CASE/endpoint.dat.h5",
+      "bytes": 926441,
+      "sha256": "e53b0a43dd995a5de823bbc1648adc7672b9e0bb98198ae457892b9182528c6f"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/CASE/endpoint.npz",
+      "bytes": 702452,
+      "sha256": "c231d5b461169d574006ded6ee2cda2b4b3e6b821f8447591305d776faa747bc"
+    }
+  ],
+  "native_transport_step_files": [
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/FIXTURE_TRANSPORT_01/endpoint.cas.h5",
+      "bytes": 930931,
+      "sha256": "82ab08fb51bc512b32c28c9172b8b347c62d610836d8810b990a9a3063f81c94"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/FIXTURE_TRANSPORT_01/endpoint.dat.h5",
+      "bytes": 1790067,
+      "sha256": "9bccfdb79e3e815a7a5c9429c808386c6f84847df26f8a3c87b82457697c189c"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/FIXTURE_TRANSPORT_01/endpoint.npz",
+      "bytes": 885806,
+      "sha256": "63fe06d7aec10aab109c05f8edb5fc09cab1bb45f6042d6d7fe7ca2b3a422b76"
+    }
+  ],
+  "native_finer_fixture_files": [
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/L2_CASE_02/initial.cas.h5",
+      "bytes": 1293815,
+      "sha256": "1a970e3f11b7ffdbf554291ebb7f2122c9893456143a08bdc6120eef183353ea"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/L2_CASE_02/initial.dat.h5",
+      "bytes": 235301,
+      "sha256": "ee11588d4d9bc3bdf9d4c00caa8143a663b0d4b687ab2ef884690c2814917ba2"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/L2_CASE_02/initial.npz",
+      "bytes": 781357,
+      "sha256": "eb0eb608ec9fcbf0e4c066cdd15f3854fd07fca77a124666f43cb9e28a6515d9"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/L2_CASE_02/endpoint.cas.h5",
+      "bytes": 1293411,
+      "sha256": "a5740aef8d044beeeeb2a1e7df38087e867a6c334bfaf228541dc9d02039d9a6"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/L2_CASE_02/endpoint.dat.h5",
+      "bytes": 1814242,
+      "sha256": "5fb5d248d628d45378b9ac7972bf27dac1c8b980523aa04cf2c9f47a8cd22e00"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/L2_CASE_02/endpoint.npz",
+      "bytes": 1551427,
+      "sha256": "a82e356f0a4df227bce4a66de64a4c200c9e8f37b949b6b2a552168aee6b11dd"
+    }
+  ]
+}

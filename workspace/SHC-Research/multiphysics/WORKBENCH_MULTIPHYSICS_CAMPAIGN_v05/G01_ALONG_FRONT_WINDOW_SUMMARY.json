@@ -1,0 +1,32 @@
+{
+  "front_native_endpoints_um": [
+    -156.28191236034132,
+    156.28191236034132
+  ],
+  "scope": "Local front-window averages for the intact G01 capsule in the archived Mode I solution. Weight is normalized by integrated linear front advance, with the physical crack area measured once.",
+  "window_count_per_mesh": 208,
+  "configured_minimum_outer_axial_clearance_um": 10.5,
+  "minimum_actual_outer_axial_clearance_um": 11.281912360341332,
+  "primary_window_center_range_um": [
+    -119.99999999999999,
+    119.99999999999999
+  ],
+  "secondary_window_center_range_um": [
+    -130.0,
+    130.0
+  ],
+  "primary_L1_range_J_m2": [
+    0.00047445221298224836,
+    0.0008481255023100441
+  ],
+  "all_L1_range_J_m2": [
+    0.0004363602839675468,
+    0.0008535268953504374
+  ],
+  "max_refinement_change_fraction": 0.03183323069292954,
+  "max_refinement_change_fraction_primary_R5p25": 0.01870975221400717,
+  "max_L0_radial_spread_fraction": 0.026439556743970787,
+  "max_L1_radial_spread_fraction": 0.019123434527928446,
+  "max_L1_window_width_sensitivity_fraction_at_R5p25": 0.006368624720847871,
+  "quantification": "Differences report finite-element mesh and support sensitivity. No asymptotic error order or uncertainty interval is inferred from two levels. Endpoint physics sits outside this comparison."
+}

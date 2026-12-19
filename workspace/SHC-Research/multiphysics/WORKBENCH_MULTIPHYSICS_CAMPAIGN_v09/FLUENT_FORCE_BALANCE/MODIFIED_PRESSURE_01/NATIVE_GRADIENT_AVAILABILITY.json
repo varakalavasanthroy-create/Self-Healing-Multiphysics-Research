@@ -1,0 +1,173 @@
+{
+  "mixture": {
+    "listed": [
+      "SV_BFP_V",
+      "SV_BF_V",
+      "SV_C_VOF_RG_MAG",
+      "SV_LAPLACE_GROUP",
+      "SV_LAPLACE_GROUP_ID",
+      "SV_LAPLACE_GROUP_ID_TEMP",
+      "SV_P_G",
+      "SV_U_G",
+      "SV_VOF_AP",
+      "SV_VOF_S",
+      "SV_V_G"
+    ],
+    "SV_P_G": {
+      "components": 2,
+      "finite": true,
+      "nonzero": 29962,
+      "min": -15155753859.408186,
+      "max": 17873855842.16355
+    },
+    "SV_BF_V": {
+      "components": 2,
+      "finite": true,
+      "nonzero": 389,
+      "min": -25739362519.565132,
+      "max": 31944608031.295525
+    },
+    "SV_BFP_V": {
+      "components": 2,
+      "finite": true,
+      "nonzero": 0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "SV_BF_MARANGONI": {
+      "components": 2,
+      "finite": true,
+      "nonzero": 0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "SV_U_G": {
+      "components": 2,
+      "finite": true,
+      "nonzero": 29962,
+      "min": -42137.18055688649,
+      "max": 36843.483209164784
+    },
+    "SV_V_G": {
+      "components": 2,
+      "finite": true,
+      "nonzero": 29962,
+      "min": -27051.196199844544,
+      "max": 31867.914345556397
+    },
+    "SV_C_VOF_RG_MAG": {
+      "components": 1,
+      "finite": true,
+      "nonzero": 14981,
+      "min": -0.8164585764552835,
+      "max": 3.402822249440785e+38
+    }
+  },
+  "phase-1": {
+    "listed": [
+      "SV_BFP_V",
+      "SV_BF_V",
+      "SV_CAP_G",
+      "SV_P_G",
+      "SV_U_G",
+      "SV_VOF",
+      "SV_VOF_AP",
+      "SV_VOF_CURVATURE",
+      "SV_VOF_G",
+      "SV_VOF_M1",
+      "SV_VOF_RG",
+      "SV_VOF_S",
+      "SV_VOF_SMOOTHED_GRAD",
+      "SV_V_G"
+    ],
+    "SV_VOF_G": {
+      "components": 2,
+      "finite": true,
+      "nonzero": 0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "SV_VOF_RG": {
+      "components": 2,
+      "finite": true,
+      "nonzero": 0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "SV_VOF_SMOOTHED_GRAD": {
+      "components": 2,
+      "finite": true,
+      "nonzero": 401,
+      "min": -574604.4657473051,
+      "max": 606080.7811424113
+    },
+    "SV_VOF_CURVATURE": {
+      "components": 1,
+      "finite": true,
+      "nonzero": 455,
+      "min": -1825375.119543526,
+      "max": 1940973.0013143572
+    }
+  },
+  "phase-2": {
+    "listed": [
+      "SV_BFP_V",
+      "SV_BF_V",
+      "SV_CAP_G",
+      "SV_C_VOF_RG_MAG",
+      "SV_P_G",
+      "SV_U_G",
+      "SV_VOF",
+      "SV_VOF_AP",
+      "SV_VOF_CURVATURE",
+      "SV_VOF_G",
+      "SV_VOF_M1",
+      "SV_VOF_MASS_SOURCES",
+      "SV_VOF_RG",
+      "SV_VOF_S",
+      "SV_VOF_SMOOTHED_GRAD",
+      "SV_VOF_SOURCES",
+      "SV_V_G"
+    ],
+    "SV_VOF_G": {
+      "components": 2,
+      "finite": true,
+      "nonzero": 0,
+      "min": 0.0,
+      "max": 0.0
+    },
+    "SV_VOF_RG": {
+      "components": 2,
+      "finite": true,
+      "nonzero": 910,
+      "min": -0.9999998529876113,
+      "max": 0.9999997836448079
+    },
+    "SV_VOF_SMOOTHED_GRAD": {
+      "components": 2,
+      "finite": true,
+      "nonzero": 401,
+      "min": -606080.7811424113,
+      "max": 574604.4657473051
+    },
+    "SV_VOF_CURVATURE": {
+      "components": 1,
+      "finite": true,
+      "nonzero": 455,
+      "min": -1940973.0013143572,
+      "max": 1825375.119543526
+    },
+    "SV_C_VOF_RG_MAG": {
+      "components": 1,
+      "finite": true,
+      "nonzero": 14981,
+      "min": -0.8164585764552835,
+      "max": 3.402822249440785e+38
+    }
+  },
+  "wall_backend": [
+    "SV_AREA",
+    "SV_AREA_2D",
+    "SV_WALL_SURF_TENSION"
+  ]
+}

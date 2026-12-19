@@ -1,0 +1,20 @@
+[
+  {
+    "evidence_id": "CFD01_EXECUTION_0",
+    "paper_id": "NOT_A_PAPER_LOCAL_EXECUTION_RECORD",
+    "source_location": "MICROCAPSULE_REAL_ANSYS_SIMULATION/18_fluent_gui_replay/proof_20261110_01/EXECUTION.json; SHA256 b109a06338932fd771bbb0df76e6f7e086dffb8d95c8ccab95e30f06215a336d",
+    "fact": "Native Fluent GUI replayed31 actual DAT states; max VOF readback error0. MATLAB decoded31 MP4 frames; encoding checks passed. This is traceability only."
+  },
+  {
+    "evidence_id": "CFD01_EXECUTION_1",
+    "paper_id": "NOT_A_PAPER_LOCAL_EXECUTION_RECORD",
+    "source_location": "MICROCAPSULE_REAL_ANSYS_SIMULATION/14_numerical_verification/CFD01_L0_A07_acceptance.json; SHA256 ef96d41d108df697c3905538c1b3eaa0d825b576f9b6d0c2f216d5d917ee533a",
+    "fact": "Original release-resolution screen FAILED. Prescribed shell openings, fixed walls, 2D finite capsule. At30us crack filling0.877248%; no computed mechanical rupture, cure or recovery."
+  },
+  {
+    "evidence_id": "CFD01_EXECUTION_2",
+    "paper_id": "NOT_A_PAPER_LOCAL_EXECUTION_RECORD",
+    "source_location": "MICROCAPSULE_REAL_ANSYS_SIMULATION/14_numerical_verification/refinement_diagnostic_01/execution.json; SHA256 73550f6f65c3d1ec95b8f388a4e9edbb5863c54921db53743c5e800d1fcca5a2",
+    "fact": "Combined grid/time/partition diagnostic, not isolated convergence. At10us crack liquid changed from6.136587e-16m3 to2.673850e-17m3. Quantitative transport accuracy NOT ESTABLISHED."
+  }
+]

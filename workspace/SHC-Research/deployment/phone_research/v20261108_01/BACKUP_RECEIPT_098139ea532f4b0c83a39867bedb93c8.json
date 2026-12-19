@@ -1,0 +1,12 @@
+{
+  "execution_id": "phone_research_20261108_01",
+  "observed_at": "2026-11-08T06:40:15.125363+00:00",
+  "backup": "D:\\SHC-Research-Backups\\Research-Workflow-Phone\\research-phone-098139ea532f4b0c83a39867bedb93c8.zip",
+  "sha256": "ff2201638addfecfbe5d66f6938e469611452493809c0d1e60ea8a7fc0b38168",
+  "bytes": 32133497,
+  "files": 314,
+  "crc_and_entry_sha256": "PASSED",
+  "dpapi_roundtrip": "PASSED_ON_ORIGINAL_WINDOWS_PROFILE",
+  "sqlite_restore_integrity": "PASSED_BOTH_DATABASES",
+  "limitations": "Each SQLite snapshot is consistent; no cross-database transaction. Original Windows DPAPI profile required. Existing application secrets/configuration are separately backed up by AI-Routing helper; base model weights/cached dependencies excluded."
+}

@@ -1,0 +1,83 @@
+{
+  "case": "G05",
+  "kind": "Mechanical",
+  "strategy": "x",
+  "length_unit": "mm",
+  "mass_relative_tolerance": 2e-06,
+  "centroid_tolerance_mm": 1e-06,
+  "status": "FAILED_CHECKS",
+  "solver_executed": false,
+  "source_solids": 4,
+  "export_solids": 8,
+  "source_total_mm3": 0.03053625283039888,
+  "export_total_mm3": 0.030536280275286178,
+  "source_partition_volume_change_relative": 8.98764083823167e-07,
+  "reimport_solids": 8,
+  "reimport_total_mm3": 0.048858097080270335,
+  "body_comparisons": [
+    {
+      "before_tag": 3,
+      "after_tag": 2,
+      "before_mm3": 9.124749176933665e-05,
+      "after_mm3": 0.0014355441813699913,
+      "relative_volume_error": 14.732423473062521,
+      "centroid_shift_mm": 0.011292720213978489
+    },
+    {
+      "before_tag": 4,
+      "after_tag": 1,
+      "before_mm3": 9.128400718074847e-05,
+      "after_mm3": 0.0014355441619968475,
+      "relative_volume_error": 14.726129979749613,
+      "centroid_shift_mm": 0.011291245038982364
+    },
+    {
+      "before_tag": 1,
+      "after_tag": 4,
+      "before_mm3": 0.0014355441618147695,
+      "after_mm3": 0.0031449034149353904,
+      "relative_volume_error": 1.1907395805641419,
+      "centroid_shift_mm": 0.02775851619474167
+    },
+    {
+      "before_tag": 2,
+      "after_tag": 3,
+      "before_mm3": 0.0014355441619969557,
+      "after_mm3": 0.0031449129135726938,
+      "relative_volume_error": 1.19074619703644,
+      "centroid_shift_mm": 0.027758486124641886
+    },
+    {
+      "before_tag": 5,
+      "after_tag": 5,
+      "before_mm3": 0.006870658468833426,
+      "after_mm3": 0.009924292982527151,
+      "relative_volume_error": 0.4444456855984873,
+      "centroid_shift_mm": 0.036349385044058005
+    },
+    {
+      "before_tag": 6,
+      "after_tag": 6,
+      "before_mm3": 0.006870663414102551,
+      "after_mm3": 0.009924308717288747,
+      "relative_volume_error": 0.4444469360729215,
+      "centroid_shift_mm": 0.03634949936728637
+    },
+    {
+      "before_tag": 7,
+      "after_tag": 7,
+      "before_mm3": 0.0068706648775184774,
+      "after_mm3": 0.009924299239569199,
+      "relative_volume_error": 0.44444524896601023,
+      "centroid_shift_mm": 0.03634938964284247
+    },
+    {
+      "before_tag": 8,
+      "after_tag": 8,
+      "before_mm3": 0.0068706736920699125,
+      "after_mm3": 0.009924291469010317,
+      "relative_volume_error": 0.4444422648778781,
+      "centroid_shift_mm": 0.036349255421598406
+    }
+  ]
+}

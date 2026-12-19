@@ -1,0 +1,43 @@
+import os
+import traceback
+
+here = r"C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11"
+folder = os.path.join(here, "INTER204_VERIFICATION_02")
+project = os.path.join(folder, "INTER204_Mode_I_Verification.wbpj")
+suffix = os.environ.get("SHC_INTER204_RETRY_SUFFIX", "_02")
+assert suffix in ("_02", "_03")
+previous_suffix = "" if suffix == "_02" else "_02"
+prior = open(os.path.join(folder, "MECHANICAL_NATIVE_SOLVE" + previous_suffix + ".log")).read()
+assert "Shared resource guard stopped execution" in prior
+assert "Mechanical Solution.Solve(True)" not in prior
+log_path = os.path.join(folder, "WORKBENCH_NATIVE_EXECUTION" + suffix + ".log")
+assert os.path.exists(project) and not os.path.exists(log_path)
+with open(log_path, "w") as out:
+    try:
+        if not GetAllSystems():
+            Open(FilePath=project)
+        system = next(s for s in GetAllSystems() if s.DisplayText == "Mode I INTER204 law verification")
+        model = system.GetContainer(ComponentName="Model")
+        use_editor_gui = os.environ.get("SHC_INTER204_EDITOR_GUI", "1") != "0"
+        if use_editor_gui:
+            model.Edit(Interactive=True)
+        out.write("Workbench Mechanical editor GUI enabled: %r. Original interactive configuration and native deck kept.\n" % use_editor_gui)
+        out.flush()
+        command = "attempt_suffix = '" + suffix + "';v11=r'" + folder + "';execfile(r'" + here + "/solve_inter204_mechanical.py')"
+        model.SendCommand(Language="Python", Command=command)
+        attempt_log = os.path.join(folder, "MECHANICAL_NATIVE_SOLVE" + suffix + ".log")
+        assert os.path.exists(attempt_log), "Mechanical did not start native guarded entry"
+        message = open(attempt_log).read()
+        if "Mechanical completion state: Solved" not in message:
+            out.write("Guarded attempt incomplete. See " + os.path.basename(attempt_log) + ".\n")
+        else:
+            Save(Overwrite=True)
+            out.write("Native Mechanical solved and saved.\n")
+            out.flush()
+            archive = os.path.join(folder, "INTER204_Mode_I_Verification.wbpz")
+            assert not os.path.exists(archive)
+            Archive(FilePath=archive, IncludeExternalImportedFiles=True, IncludeSkippedFiles=True, IncludeUserFiles=True)
+            out.write("Editable native project archived.\n")
+    except Exception:
+        out.write(traceback.format_exc())
+        raise

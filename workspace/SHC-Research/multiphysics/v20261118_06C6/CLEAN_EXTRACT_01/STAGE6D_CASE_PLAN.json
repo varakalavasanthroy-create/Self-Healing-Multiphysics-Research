@@ -1,0 +1,76 @@
+{
+  "status": "BLOCKED",
+  "authorizes_native_dispatch": false,
+  "reference_ligament_m": 6.000078062030835e-06,
+  "geometry_source": "multiphysics/v20261116_03/TRANSFER_CHECK.json",
+  "prerequisites": [
+    "Stage 6C6 perimeter convergence or review of the explicit zero-gap contact uncertainty",
+    "Homogeneous 3D verification of contact-compatible local virtual crack extension",
+    "Explicit scientific methodology approval",
+    "Case-specific fit and local mesh/contact preflight"
+  ],
+  "planned_method": "Static total potential difference on controlled local front advance with fixed boundary data and the same unilateral feasible set definition.",
+  "release_connection_proven": false,
+  "cases": [
+    {
+      "case_id": "G01_C01_M1",
+      "prepared": true,
+      "dispatch": false,
+      "planned_use": [
+        "normal opening and contact activation",
+        "positive normal separation where supported by registered current faces"
+      ],
+      "historical_status": "BLOCKED_MISSING_RUPTURE",
+      "historical_primary_artifact": "multiphysics\\v20261115_02\\condensed_results\\L2_A01\\metrics.json",
+      "historical_sha256": "d710407051795b7a822c102a26258a901827138c287c52beb70895d3cc87849a",
+      "historical_reference_matched": true,
+      "planned_core_bulk_modulus_GPa": 1.5,
+      "prior_core_variant_description": "1.5GPa corrected ModeI;2GPa trials retained"
+    },
+    {
+      "case_id": "G01_C01_M2",
+      "prepared": true,
+      "dispatch": false,
+      "planned_use": [
+        "in-plane slip under contact",
+        "normal force, pressure and nonpenetration independently of sliding"
+      ],
+      "historical_status": "BLOCKED_INVALID_CONTACT",
+      "historical_primary_artifact": "multiphysics\\v20261115_02\\runs\\G01_C01_M2\\L0_A01\\metrics.json",
+      "historical_sha256": "65d3e44cef6f14552d90a2ae44a740ba62523111b7fb239ad5ae2c73accc3b59",
+      "historical_reference_matched": true,
+      "planned_core_bulk_modulus_GPa": 1.5,
+      "prior_core_variant_description": "2GPa trial only"
+    },
+    {
+      "case_id": "G01_C01_M3",
+      "prepared": true,
+      "dispatch": false,
+      "planned_use": [
+        "antiplane tearing",
+        "out-of-plane tangential jump and local normal separation"
+      ],
+      "historical_status": "BLOCKED_INVALID_CONTACT",
+      "historical_primary_artifact": "multiphysics\\v20261115_02\\runs\\G01_C01_M3\\L0_A01\\metrics.json",
+      "historical_sha256": "fac94fdab79ff637d90b354d7098a8523987164120507c194a02a6a0887f3cad",
+      "historical_reference_matched": true,
+      "planned_core_bulk_modulus_GPa": 1.5,
+      "prior_core_variant_description": "2GPa trial only"
+    },
+    {
+      "case_id": "G01_C01_M4",
+      "prepared": true,
+      "dispatch": false,
+      "planned_use": [
+        "explicit mixed-mode loading",
+        "all three jump components, reaction balance and registered contact mode"
+      ],
+      "historical_status": "BLOCKED_MISSING_RUPTURE",
+      "historical_primary_artifact": "multiphysics\\v20261115_02\\runs\\G01_C01_M4\\L0_A01\\metrics.json",
+      "historical_sha256": "3fdb03db4cb10a3f046530a14989c2ee85d982a8409d5faf710f169a1b9812f3",
+      "historical_reference_matched": true,
+      "planned_core_bulk_modulus_GPa": 1.5,
+      "prior_core_variant_description": "2GPa trial only"
+    }
+  ]
+}

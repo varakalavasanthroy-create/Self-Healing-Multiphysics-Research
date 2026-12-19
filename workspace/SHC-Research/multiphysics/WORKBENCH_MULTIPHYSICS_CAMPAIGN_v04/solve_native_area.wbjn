@@ -1,0 +1,87 @@
+import hashlib
+import json
+import os
+import re
+import traceback
+import clr
+
+clr.AddReference("System.Management")
+from System.Diagnostics import Process
+from System.IO import DriveInfo, FileAccess, FileMode, FileShare, FileStream
+from System.Management import ManagementObjectSearcher
+
+here = r"C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04"
+root = os.path.dirname(os.path.dirname(here))
+report = os.path.join(here, "G01_NATIVE_AREA_WORKBENCH.log")
+project = os.path.join(here, "G01_V04_Energy_Check.wbpj")
+
+
+def sha(path):
+    with open(path, "rb") as stream:
+        return hashlib.sha256(stream.read()).hexdigest()
+
+
+def preflight(receipt):
+    workers = [p.ProcessName for p in Process.GetProcesses()
+               if re.match(r"^(ansys([0-9]|$)|mapdl|matlab|fluent|cortex|cx2610|fl2610)", p.ProcessName, re.I)]
+    memory = ManagementObjectSearcher("SELECT FreePhysicalMemory FROM Win32_OperatingSystem").Get()
+    ram = int(next(iter(memory))["FreePhysicalMemory"])*1024
+    disk = DriveInfo(os.path.splitdrive(root)[0]).AvailableFreeSpace
+    receipt.write("Guard held, active=%s, free RAM=%d, free disk=%d\n" % (workers,ram,disk))
+    receipt.flush()
+    if workers or ram < 12*2**30 or disk < 20*2**30:
+        raise RuntimeError("Native resource guard stopped execution")
+
+
+if os.path.exists(project) or os.path.exists(report):
+    raise RuntimeError("Refusing to overwrite the virtual-area evidence")
+
+with open(report, "w") as receipt:
+    lock = FileStream(os.path.join(root,"logs","heavy-solver.lock"),FileMode.OpenOrCreate,
+                      FileAccess.ReadWrite,FileShare.ReadWrite)
+    locked = False
+    try:
+        lock.Lock(0,1)
+        locked = True
+        preflight(receipt)
+        plan = json.load(open(os.path.join(here, "G01_NATIVE_AREA_PLAN.json")))
+        Save(FilePath=project)
+        for variant in plan["cases"]:
+            preflight(receipt)
+            source = os.path.join(here,variant["deck"])
+            assert sha(source) == variant["sha256"]
+            system = GetTemplate(TemplateName="Mechanical APDL").CreateSystem()
+            system.DisplayText = "G01 prescribed virtual area " + variant["label"]
+            session = system.GetContainer(ComponentName="Setup")
+            session.AddInputFile(FilePath=source)
+            settings = session.GetMapdlSetup()
+            execution = session.GetSolutionSettings()
+            restraints = session.GetComponentSettingsForRsmDpUpdate()
+            settings.WorkspaceMemory = 2048
+            settings.JobName = "g01_" + variant["label"]
+            settings.ReadStartAns = False
+            execution.Distributed = False
+            execution.Cores = 2
+            restraints.LimitOnNumberOfCores = 2
+            restraints.UseLimitOnNumberOfCores = True
+            Save(Overwrite=True)
+            target = [os.path.join(folder,variant["deck"])
+                      for folder,_,files in os.walk(os.path.splitext(project)[0]+"_files")
+                      if variant["deck"] in files]
+            assert len(target) == 1 and sha(target[0]) == variant["sha256"]
+            receipt.write("Running "+str(target[0])+"\n")
+            receipt.flush()
+            system.GetComponent(Name="Setup").Update(AllDependencies=True)
+            Save(Overwrite=True)
+            native = os.path.dirname(target[0])
+            if not os.path.exists(os.path.join(native,"area_energy.csv")):
+                raise RuntimeError("No new native equilibrium energy export")
+            receipt.write("Terminal energy exported in "+str(native)+"\n")
+            receipt.flush()
+        receipt.write("Both virtual-area states executed. Verify raw convergence separately.\n")
+    except Exception:
+        receipt.write(traceback.format_exc())
+    finally:
+        if locked:
+            lock.Unlock(0,1)
+        lock.Close()

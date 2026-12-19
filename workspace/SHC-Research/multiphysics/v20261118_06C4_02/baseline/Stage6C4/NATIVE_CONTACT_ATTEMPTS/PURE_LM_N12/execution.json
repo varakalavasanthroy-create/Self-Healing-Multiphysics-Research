@@ -1,0 +1,36 @@
+{
+  "utc": "2026-11-18T06:07:58.284942+00:00",
+  "input_sha256": "e1a0d19977d9b6e54e4c669c692d4207bda1544df6c96b1bc015e094f3ee0806",
+  "plan_sha256": "48b5f04190fa41708bf3669f4e88a30abf3426b88134c5d4f46244577481c8bf",
+  "resource": {
+    "available_RAM_bytes": 19340820480,
+    "physical_cores": 20,
+    "heavy_processes": []
+  },
+  "authorization": "User Stage6C4 controlled benchmark only",
+  "followup": true,
+  "command": [
+    "C:\\Program Files\\ANSYS Inc\\v261\\ansys\\bin\\winx64\\ANSYS261.exe",
+    "-b",
+    "-smp",
+    "-np",
+    "2",
+    "-m",
+    "1024",
+    "-j",
+    "patch",
+    "-i",
+    "patch.inp",
+    "-o",
+    "solver.out"
+  ],
+  "cwd": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C4\\NATIVE_CONTACT_ATTEMPTS\\PURE_LM_N12",
+  "pid": 48864,
+  "status": "EXECUTED_NOT_SCIENTIFICALLY_ADMITTED",
+  "exit_code": 0,
+  "errors": 0,
+  "warnings": 2,
+  "elapsed_s": 23.891000000061467,
+  "native_license_evidence": "solver.out checkout/product messages; no license change",
+  "native_complete": false
+}

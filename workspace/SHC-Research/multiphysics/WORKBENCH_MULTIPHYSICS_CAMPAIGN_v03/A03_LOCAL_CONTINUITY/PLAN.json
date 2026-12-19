@@ -1,0 +1,20 @@
+{
+  "max_iterations": 800,
+  "dt_s": 7.5e-10,
+  "start_s": 1.5e-08,
+  "end_s": 1.65e-08,
+  "ram_bytes": 17298280448,
+  "native_threshold": 1e-05,
+  "processors": 2,
+  "purpose": "Only increase the iteration budget at the previously close, decaying half-step residual. Two steps maximum.",
+  "source_sha256": {
+    "FLUENT_PRESSURE_AMG_PROBE/failed_trial.cas.h5": "8287955007e487871121254753329dca4d90ae08845577eec042443c07abbb44",
+    "FLUENT_PRESSURE_AMG_PROBE/failed_trial.dat.h5": "168953dc899a4d554b32bf7235211506b1fc3efd899eebd203f6be5415e29132",
+    "FLUENT_PRESSURE_HALF_STEP_RESTART/failed_trial.cas.h5": "1b7f9a9c07cdcd531fb63ad79435aaa728c83620339b2d61e6007927a07ef9c2",
+    "FLUENT_PRESSURE_HALF_STEP_RESTART/failed_trial.dat.h5": "c0bf5f549e19cf2fcfc8d62dfbc455ccb8999ed3ee7b7667cabbc78e2a43182b",
+    "FLUENT_PRESSURE_AMG_PROBE/accepted_step_10.cas.h5": "86de8624b97aeab884e5fd2df0e7e7c291bec6738544026ffe805f753f54f127",
+    "FLUENT_PRESSURE_AMG_PROBE/accepted_step_10.dat.h5": "7cd2707a04b1e844959cdceb96dd22846886555668ea84cf50f12c6a231591fd"
+  },
+  "fluent_mesh_sha256": "473091c5ce28bd0bd3bc50aec45c8cb2a37184371db1faac76a9824519408d01",
+  "topology_sha256": "aff6a6a24b0a6d065439ac95dcf8bc153309f8848ed0505c9af04800f834b3e3"
+}

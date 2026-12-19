@@ -1,0 +1,13 @@
+import os
+
+v04=r"C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04"
+sys4=next(s for s in GetAllSystems() if "coupled 1.5 GPa load path" in s.DisplayText)
+map4=sys4.GetContainer(ComponentName="Setup")
+with open(os.path.join(v04,"WORKBENCH_APDL_API.log"),"w") as f:
+    for n in ("GetAnalysisSettings","GetMapdlSetup","GetSolutionSettings","GetComponentSettingsForRsmDpUpdate"):
+        try:
+            item=getattr(map4,n)()
+            f.write(n+" TYPE "+str(item)+" DIR "+str(dir(item))+"\n")
+        except Exception as e:
+            f.write(n+" ERROR "+repr(e)+"\n")
+Save(Overwrite=True)

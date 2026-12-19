@@ -1,0 +1,127 @@
+{
+  "label": "independent_mechanics",
+  "matlabVersion": "26.1.0.3346908 (R2026a) Update 5",
+  "executedAtUTC": "2026-11-15T17:49:24Z",
+  "total": 16,
+  "passed": 16,
+  "failed": 0,
+  "incomplete": 0,
+  "status": "PASSED",
+  "scientificValidation": "NOT_EXECUTED",
+  "criteria": [
+    {
+      "names": "testIndependentMechanics/testFivePointConstitutiveRecoveryBothPlanes",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.1241085
+    },
+    {
+      "names": "testIndependentMechanics/testActualFieldCircularJIntegral",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.47370110000000004
+    },
+    {
+      "names": "testIndependentMechanics/testFaceJumpsSeparateApertureAndSigns",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.010596900000000001
+    },
+    {
+      "names": "testIndependentMechanics/testMTSFromTangentialProjectionOfActualTensor",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.1259036
+    },
+    {
+      "names": "testIndependentMechanics/testModeIIILimitsAndUndecidedPropagation",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0065915999999999995
+    },
+    {
+      "names": "testIndependentMechanics/testEnergyFiniteScaleAdversary",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0046856
+    },
+    {
+      "names": "testIndependentMechanics/testHydrostaticScalarEliminationClosedForm",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.037046599999999992
+    },
+    {
+      "names": "testIndependentMechanics/testLiquidVolumeFromPhysicalSurfaceDisplacement",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.050029599999999994
+    },
+    {
+      "names": "testIndependentMechanics/testAxisPolesPhiRotationAndRepeatedRemoteEigenvalues",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0089274
+    },
+    {
+      "names": "testIndependentMechanics/testQuadratureAngularMomentsAndGeometrySimilarity",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.039128800000000005
+    },
+    {
+      "names": "testIndependentMechanics/testHazardReferenceVolumeAndPartitionIndependence",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.010423299999999998
+    },
+    {
+      "names": "testIndependentMechanics/testHazardInfiniteLogTermsSaturateWithoutNaN",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0048111000000000004
+    },
+    {
+      "names": "testIndependentMechanics/testInverseProbabilityAndIndependentFailureThresholds",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0110881
+    },
+    {
+      "names": "testIndependentMechanics/testPrincipalStrainCanTriggerUnderUniaxialCompression",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0083305999999999988
+    },
+    {
+      "names": "testIndependentMechanics/testBoundaryExtremaMustBeSampledSeparately",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0070387
+    },
+    {
+      "names": "testIndependentMechanics/testZeroLoadAndPureShearNullRoundoff",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0265435
+    }
+  ],
+  "csvPath": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261115_01\\IMPROVED_MATLAB_FRAMEWORK\\..\\project\\08_results\\matlab\\portable_regression\\independent_mechanics_8ebb133d-ec79-43d6-b4b7-65f5689592ad.csv",
+  "jsonPath": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261115_01\\IMPROVED_MATLAB_FRAMEWORK\\..\\project\\08_results\\matlab\\portable_regression\\independent_mechanics_8ebb133d-ec79-43d6-b4b7-65f5689592ad.json"
+}

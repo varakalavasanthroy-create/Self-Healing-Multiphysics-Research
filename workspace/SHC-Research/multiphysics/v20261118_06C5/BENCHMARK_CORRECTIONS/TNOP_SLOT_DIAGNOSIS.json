@@ -1,0 +1,8 @@
+{
+  "initial_flat_attempt": "FLAT_CYCLE_TNOP used slot 23. Its log explicitly retains default TNOP. This consumed one native solve.",
+  "native_table": "2026 R1 Tables 174.1 and 175.1, slot 23 SLTO, slot 24 TNOP",
+  "unrun_crack_input_sha256": "5905d503fdff0d15a5d22f5b18624d7f4cdacc890c3d4c689ca390342101d9cc",
+  "new_crack_input_sha256": "8cde5acf8f32945a43e284523653a018fd68acfdcfefe6001770aede5cd37c96",
+  "hypothesis": "Slot 23 is SLTO. Table 174.1 identifies TNOP as slot 24. Use absolute 1 Pa from the frozen criterion plus force convergence referenced to 1 N. Geometry, pressure and loading path unchanged.",
+  "frozen_criteria_unchanged": true
+}

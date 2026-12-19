@@ -1,0 +1,952 @@
+[
+  {
+    "slide_number": 1,
+    "stage_title": "Stage 1 — Research Architecture and MATLAB Source Audit",
+    "engineering_report_section": "1",
+    "engineering_report_pdf_pages": "2",
+    "equation_numbers": [],
+    "unnumbered_models": "Data lineage",
+    "matlab_functions": [
+      "ProjectConfig",
+      "parameterEvidenceTable",
+      "runDesktop18Phases"
+    ],
+    "candidate_atlas_pages": [
+      2,
+      203
+    ],
+    "figures": [
+      {
+        "id": "cutaway",
+        "original_source_figure_filename": "geometry_capsule_cutaway.png",
+        "atlas_page_number": 203,
+        "local_source_path": "SHC-Research/research/validation_images/v20261106_01/images/geometry_capsule_cutaway.png",
+        "original_source_sha256": "516d8dda4473849c733d88f66a664ff2dbe96e132bb8f6668972b2f744b3b3d0",
+        "archive_entry": null,
+        "archive_entry_sha256": null,
+        "atlas_embedded_sha256": "c2eab90889b7c3f2cdb03bc6cc7f6286dd42b2cf719b71df7154b98e1bbd7f4d",
+        "atlas_embedded_path": "figures_extracted/atlas_203_embedded.jpeg",
+        "prepared_image": "figures_extracted/cutaway__geometry_capsule_cutaway.png",
+        "image_sha256": "891cdfb2b381bf581c87b4394792a54e64d15888bac2d69b02d4975323e2c3e5",
+        "size_px": [
+          1177,
+          1025
+        ],
+        "normalized_crop": [
+          0,
+          0.105,
+          0.485,
+          0.875
+        ],
+        "caption": "Cutaway from structural input geometry. Spherical shell and pressure-only core, coordinates in µm.",
+        "evidence_classification": "Conceptual input geometry",
+        "underlying_data": []
+      }
+    ],
+    "evidence_classification": "Source audit and conceptual geometry",
+    "primary_result_value": "Accepted desktop run 09745c7a-d259-4b67-aef0-2622db4f6605",
+    "numerical_source_files": [
+      {
+        "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/state.json",
+        "sha256": "f7d1ba64e77feff69cf6d29a06917607b693b65cf0bd538cb04854560d7fe4bc"
+      },
+      {
+        "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/source_hashes.json",
+        "sha256": "c36b5c52b1e0d0c455a34a93259c0a0e636761005638d27d458b0f6eea783f2d"
+      }
+    ]
+  },
+  {
+    "slide_number": 2,
+    "stage_title": "Stage 2 — MATLAB Execution, Configuration and Reproducibility",
+    "engineering_report_section": "2",
+    "engineering_report_pdf_pages": "3",
+    "equation_numbers": [],
+    "unnumbered_models": "Execution and replay",
+    "matlab_functions": [
+      "ProjectConfig.configId",
+      "runAllPhases",
+      "projectPaths",
+      "runAllTests",
+      "runDesktop18Phases",
+      "runImportedVerification",
+      "which -all"
+    ],
+    "candidate_atlas_pages": [
+      205,
+      32
+    ],
+    "figures": [
+      {
+        "id": "execution",
+        "original_source_figure_filename": null,
+        "atlas_page_number": null,
+        "local_source_path": null,
+        "caption": "Editable execution workflow derived from the MATLAB drivers and accepted desktop run receipt.",
+        "image_sha256": null,
+        "evidence_classification": "Illustrative generated figure, editable native PowerPoint diagram"
+      }
+    ],
+    "evidence_classification": "Desktop software execution and verification",
+    "primary_result_value": "MATLAB R2026a Update 5, 18 software phases, 92 required checks, two optimizer exclusions",
+    "numerical_source_files": [
+      {
+        "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase18_report.json",
+        "sha256": "ba871fc6d48f11d74bced9d8b175958892f892f8597715f9a90f5941b33f8501"
+      },
+      {
+        "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_status.csv",
+        "sha256": "9e82ad9d6bd9d9082e20bf35c1fa380800ebe9e58423eee444ed27a3f887f21b"
+      },
+      {
+        "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/verification/desktop_verification.json",
+        "sha256": "e2a6f42fe595acee9bb25a283f60012330110b434a904b02fb8e6deae35618dd"
+      }
+    ]
+  },
+  {
+    "slide_number": 3,
+    "stage_title": "Stage 3 — Multiphysics MATLAB Computational Framework",
+    "engineering_report_section": "3",
+    "engineering_report_pdf_pages": "4",
+    "equation_numbers": [],
+    "unnumbered_models": "Computational workflow",
+    "matlab_functions": [
+      "capsuleGeometry",
+      "williamsCrackField",
+      "solveThreeRegionHydrostatic",
+      "solveThreeRegionDeviatoric",
+      "encounterProbability",
+      "volumetricWeibull",
+      "CapsulePopulation",
+      "uncertaintyQuantification",
+      "designOptimization",
+      "WEIBULL_PARAMETER_ESTIMATION",
+      "rompHistory",
+      "ROMP_PARAMETER_ESTIMATION",
+      "verifyThreeRegionLimits"
+    ],
+    "candidate_atlas_pages": [
+      35,
+      36,
+      37,
+      38
+    ],
+    "figures": [
+      {
+        "id": "population3d",
+        "original_source_figure_filename": "3D_01_random_capsule_placement_and_crack.png",
+        "atlas_page_number": 35,
+        "local_source_path": "SHC-Research/imports/analytical-9e20085dd0f6/06_computational_workflow/visualizations/3d_figures/3D_01_random_capsule_placement_and_crack.png",
+        "original_source_sha256": "1dc6f2973ffd7db2fd348924aa635f29f6b2aeed43ba38c9176740377516cfc2",
+        "archive_entry": "claude_code project/06_computational_workflow/visualizations/3d_figures/3D_01_random_capsule_placement_and_crack.png",
+        "archive_entry_sha256": "1dc6f2973ffd7db2fd348924aa635f29f6b2aeed43ba38c9176740377516cfc2",
+        "atlas_embedded_sha256": "946ff08d4b21d1f7345a1fa0171405700c8eb5c5644afba10575b9f912068855",
+        "atlas_embedded_path": "figures_extracted/atlas_035_embedded.jpeg",
+        "prepared_image": "figures_extracted/population3d__3D_01_random_capsule_placement_and_crack.png",
+        "image_sha256": "1dc6f2973ffd7db2fd348924aa635f29f6b2aeed43ba38c9176740377516cfc2",
+        "size_px": [
+          1251,
+          1267
+        ],
+        "normalized_crop": null,
+        "caption": "Archived simulated capsule placement and crack plane in one three-dimensional realization.",
+        "evidence_classification": "Archived MATLAB computation",
+        "underlying_data": []
+      },
+      {
+        "id": "workflow",
+        "original_source_figure_filename": null,
+        "atlas_page_number": null,
+        "local_source_path": null,
+        "caption": "Editable dataflow diagram keyed to the report workflow and accepted software phase numbering.",
+        "image_sha256": null,
+        "evidence_classification": "Illustrative generated figure, editable native PowerPoint diagram"
+      }
+    ],
+    "evidence_classification": "Archived simulated population and desktop workflow schematic",
+    "primary_result_value": "One archived RSA realization, 64 of 64 capsules placed, φ = 0.0342",
+    "numerical_source_files": [
+      {
+        "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_status.csv",
+        "sha256": "9e82ad9d6bd9d9082e20bf35c1fa380800ebe9e58423eee444ed27a3f887f21b"
+      },
+      {
+        "path": "SHC-Research/docs/MATLAB_18_PHASES.md",
+        "sha256": "75766a5e99f58515551b5b13eb7cc781e0c5dcb8c56b18cac4186ab067b14859"
+      }
+    ]
+  },
+  {
+    "slide_number": 4,
+    "stage_title": "Stage 4 — Spherical Capsule Geometry and Constitutive Inputs",
+    "engineering_report_section": "4",
+    "engineering_report_pdf_pages": "5",
+    "equation_numbers": [
+      1,
+      2
+    ],
+    "unnumbered_models": "",
+    "matlab_functions": [
+      "ProjectConfig",
+      "capsuleGeometry",
+      "elasticToBulkShear"
+    ],
+    "candidate_atlas_pages": [
+      2,
+      19,
+      203
+    ],
+    "figures": [
+      {
+        "id": "geometry",
+        "original_source_figure_filename": "01_geometry.png",
+        "atlas_page_number": 2,
+        "local_source_path": "SHC-Research/imports/analytical-9e20085dd0f6/06_computational_workflow/visualizations/2d_figures/01_geometry.png",
+        "original_source_sha256": "a503d84a9ce883aa9f6d66b55660af46d9c85df9c73fd1595636fe154cbc2f9d",
+        "archive_entry": "claude_code project/06_computational_workflow/visualizations/2d_figures/01_geometry.png",
+        "archive_entry_sha256": "a503d84a9ce883aa9f6d66b55660af46d9c85df9c73fd1595636fe154cbc2f9d",
+        "atlas_embedded_sha256": "1070e8ec566c8dd1c8f77c2fa51f16a9a7c44d7115573edddbac656887c5ef1a",
+        "atlas_embedded_path": "figures_extracted/atlas_002_embedded.jpeg",
+        "prepared_image": "figures_extracted/geometry__01_geometry.png",
+        "image_sha256": "ef74cb42c675c44733bb3283ce2137c6e4d2ec583daa1cf244902ddd1be2ae01",
+        "size_px": [
+          1057,
+          666
+        ],
+        "normalized_crop": [
+          0,
+          0.19,
+          0.495,
+          0.82
+        ],
+        "caption": "Archived MATLAB crack–capsule section. Coordinates in µm.",
+        "evidence_classification": "Archived MATLAB computation",
+        "underlying_data": []
+      },
+      {
+        "id": "crosssection",
+        "original_source_figure_filename": null,
+        "atlas_page_number": null,
+        "local_source_path": null,
+        "caption": "Editable schematic of a spherical capsule section, with a, b, D and h labelled.",
+        "image_sha256": null,
+        "evidence_classification": "Illustrative generated figure, editable native PowerPoint diagram"
+      }
+    ],
+    "evidence_classification": "Archived analytical geometry and editable schematic",
+    "primary_result_value": "D = 40.28 µm, h = 2.38 µm, b = 20.14 µm, a = 17.76 µm",
+    "numerical_source_files": [
+      {
+        "path": "SHC-Research/models/analytical-v1/engineering_enhancement/corrected_model/config/ProjectConfig.m",
+        "sha256": "55301b1d761d28f17296275f28fbd8c6e0d3923ff5f6fd7fdae744571fdc716e"
+      }
+    ]
+  },
+  {
+    "slide_number": 5,
+    "stage_title": "Stage 5 — Mode I Crack-Tip Stress and Displacement Fields",
+    "engineering_report_section": "5",
+    "engineering_report_pdf_pages": "6",
+    "equation_numbers": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "unnumbered_models": "",
+    "matlab_functions": [
+      "williamsCrackField",
+      "principalStresses",
+      "finiteFieldValidity"
+    ],
+    "candidate_atlas_pages": [
+      3,
+      8,
+      48
+    ],
+    "figures": [
+      {
+        "id": "crackfield",
+        "original_source_figure_filename": "02_crack_field.png",
+        "atlas_page_number": 3,
+        "local_source_path": "SHC-Research/imports/analytical-9e20085dd0f6/06_computational_workflow/visualizations/2d_figures/02_crack_field.png",
+        "original_source_sha256": "1292552f8b088b0d933888846a38b19ee215c952600912f2651841e0916c04f4",
+        "archive_entry": "claude_code project/06_computational_workflow/visualizations/2d_figures/02_crack_field.png",
+        "archive_entry_sha256": "1292552f8b088b0d933888846a38b19ee215c952600912f2651841e0916c04f4",
+        "atlas_embedded_sha256": "86ae17b609834c563d5061e361f70f64dd4f42304084d25f1b608fb9232a2848",
+        "atlas_embedded_path": "figures_extracted/atlas_003_embedded.jpeg",
+        "prepared_image": "figures_extracted/crackfield__02_crack_field.png",
+        "image_sha256": "1292552f8b088b0d933888846a38b19ee215c952600912f2651841e0916c04f4",
+        "size_px": [
+          1878,
+          1003
+        ],
+        "normalized_crop": null,
+        "caption": "Archived leading Mode I stress components divided by p versus crack angle.",
+        "evidence_classification": "Archived MATLAB computation",
+        "underlying_data": []
+      }
+    ],
+    "evidence_classification": "Archived analytical MATLAB curves and configured desktop benchmark",
+    "primary_result_value": "K_I = 0.4213 MPa√m, r = 201.4 µm, p ≈ 11.84 MPa",
+    "numerical_source_files": [
+      {
+        "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_03/phase_results.mat",
+        "sha256": "f05a99d02f189b403ef0ee2b5a05960990e177aed3a9b2b265035cdf496ce905"
+      },
+      {
+        "path": "SHC-Research/models/analytical-v1/engineering_enhancement/corrected_model/config/ProjectConfig.m",
+        "sha256": "55301b1d761d28f17296275f28fbd8c6e0d3923ff5f6fd7fdae744571fdc716e"
+      }
+    ]
+  },
+  {
+    "slide_number": 6,
+    "stage_title": "Stage 6 — Core–Shell–Matrix Elastic Stress Solution",
+    "engineering_report_section": "6",
+    "engineering_report_pdf_pages": "7",
+    "equation_numbers": [
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "unnumbered_models": "",
+    "matlab_functions": [
+      "solveThreeRegionHydrostatic",
+      "solveThreeRegionDeviatoric",
+      "crackTipShellStress"
+    ],
+    "candidate_atlas_pages": [
+      5,
+      6,
+      7
+    ],
+    "figures": [
+      {
+        "id": "radial",
+        "original_source_figure_filename": "06_three_region_stress.png",
+        "atlas_page_number": 7,
+        "local_source_path": "SHC-Research/imports/analytical-9e20085dd0f6/06_computational_workflow/visualizations/2d_figures/06_three_region_stress.png",
+        "original_source_sha256": "4f7711ef5662f7ce44f104979295b5e59bab31408142d3f72f75aba311c038f3",
+        "archive_entry": "claude_code project/06_computational_workflow/visualizations/2d_figures/06_three_region_stress.png",
+        "archive_entry_sha256": "4f7711ef5662f7ce44f104979295b5e59bab31408142d3f72f75aba311c038f3",
+        "atlas_embedded_sha256": "d1bd692938c4c33ea0617b1dcd1b63f01dcfc01ce0f49423df4a0e47d799c5a9",
+        "atlas_embedded_path": "figures_extracted/atlas_007_embedded.png",
+        "prepared_image": "figures_extracted/radial__06_three_region_stress.png",
+        "image_sha256": "4f7711ef5662f7ce44f104979295b5e59bab31408142d3f72f75aba311c038f3",
+        "size_px": [
+          1862,
+          1001
+        ],
+        "normalized_crop": null,
+        "caption": "Archived superposed three-region shell stress components versus normalized radius at 0° and 90°.",
+        "evidence_classification": "Archived MATLAB computation",
+        "underlying_data": []
+      }
+    ],
+    "evidence_classification": "Archived numerical curves and accepted desktop analytical output",
+    "primary_result_value": "Desktop near-tip core pressure −7.3173277 MPa in model sign convention",
+    "numerical_source_files": [
+      {
+        "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_04/phase_results.mat",
+        "sha256": "9ccdd264b4ceaf73a255500c6e8df2338cf5364e2c92ff1b773fdadad19fa265"
+      },
+      {
+        "path": "MATLAB_ONLY_REPORT/SAVED_MAT_ARRAY_INDEX.csv",
+        "sha256": "a11dc621b1d854d8a737061f9ca31294a97fbd2c26be26a8c96d3b97961e77a4"
+      }
+    ]
+  },
+  {
+    "slide_number": 7,
+    "stage_title": "Stage 7 — Displacement Modes, Stress Assembly and Numerical Integration",
+    "engineering_report_section": "7",
+    "engineering_report_pdf_pages": "7–8",
+    "equation_numbers": [
+      14,
+      15,
+      16
+    ],
+    "unnumbered_models": "Legendre modes and scaling",
+    "matlab_functions": [
+      "threeRegionModeKernels",
+      "solveThreeRegionDeviatoric",
+      "solveEquilibrated",
+      "shellStressCoefficient",
+      "shellQuadrature"
+    ],
+    "candidate_atlas_pages": [
+      4,
+      6,
+      7,
+      33
+    ],
+    "figures": [
+      {
+        "id": "angular",
+        "original_source_figure_filename": "05_C2_angular_response.png",
+        "atlas_page_number": 6,
+        "local_source_path": "SHC-Research/imports/analytical-9e20085dd0f6/06_computational_workflow/visualizations/2d_figures/05_C2_angular_response.png",
+        "original_source_sha256": "801a04545a2325f67c199ee57b9699fd195cc61cb397cf44206cf7242ec68358",
+        "archive_entry": "claude_code project/06_computational_workflow/visualizations/2d_figures/05_C2_angular_response.png",
+        "archive_entry_sha256": "801a04545a2325f67c199ee57b9699fd195cc61cb397cf44206cf7242ec68358",
+        "atlas_embedded_sha256": "0808e088ba7227d786973bab27955384ebd6f144955c16a35853df66257832d0",
+        "atlas_embedded_path": "figures_extracted/atlas_006_embedded.jpeg",
+        "prepared_image": "figures_extracted/angular__05_C2_angular_response.png",
+        "image_sha256": "801a04545a2325f67c199ee57b9699fd195cc61cb397cf44206cf7242ec68358",
+        "size_px": [
+          1882,
+          1006
+        ],
+        "normalized_crop": null,
+        "caption": "Archived outer-shell traction components and Legendre reconstruction versus shell polar angle.",
+        "evidence_classification": "Archived MATLAB computation",
+        "underlying_data": []
+      }
+    ],
+    "evidence_classification": "Archived MATLAB traction reconstruction and analytical integration rule",
+    "primary_result_value": "Archived traction C₀ ≈ 8.3718 MPa and C₂ ≈ 0.4960 MPa",
+    "numerical_source_files": [
+      {
+        "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_04/phase_results.mat",
+        "sha256": "9ccdd264b4ceaf73a255500c6e8df2338cf5364e2c92ff1b773fdadad19fa265"
+      },
+      {
+        "path": "SHC-Research/models/analytical-v1/engineering_enhancement/framework/+shm/+mechanics/shellQuadrature.m",
+        "sha256": "b4259ad670b9b70db0b2c34280a3b7cc3a9453f7405b97bc664833d42642c46c"
+      }
+    ]
+  },
+  {
+    "slide_number": 8,
+    "stage_title": "Stage 8 — Probabilistic Rupture and Composite Material Response",
+    "engineering_report_section": "8",
+    "engineering_report_pdf_pages": "9",
+    "equation_numbers": [
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "unnumbered_models": "Poisson slab encounter",
+    "matlab_functions": [
+      "encounterProbability",
+      "weibullFailure",
+      "weibullSizeEffect",
+      "volumetricWeibull",
+      "moriTanaka"
+    ],
+    "candidate_atlas_pages": [
+      9,
+      10,
+      11
+    ],
+    "figures": [
+      {
+        "id": "rupture",
+        "original_source_figure_filename": "08_shell_failure_probability.png",
+        "atlas_page_number": 9,
+        "local_source_path": "SHC-Research/imports/analytical-9e20085dd0f6/06_computational_workflow/visualizations/2d_figures/08_shell_failure_probability.png",
+        "original_source_sha256": "15ae2926fcadf7522cef7b41e67439f6cd6496615b39f2336cb2174c56774d90",
+        "archive_entry": "claude_code project/06_computational_workflow/visualizations/2d_figures/08_shell_failure_probability.png",
+        "archive_entry_sha256": "15ae2926fcadf7522cef7b41e67439f6cd6496615b39f2336cb2174c56774d90",
+        "atlas_embedded_sha256": "6fbaa7fe92a1cb3c3ce4f35a617a11327620b5a0e0ef424b605bf0c686c50a55",
+        "atlas_embedded_path": "figures_extracted/atlas_009_embedded.jpeg",
+        "prepared_image": "figures_extracted/rupture__08_shell_failure_probability.png",
+        "image_sha256": "15ae2926fcadf7522cef7b41e67439f6cd6496615b39f2336cb2174c56774d90",
+        "size_px": [
+          1897,
+          1007
+        ],
+        "normalized_crop": null,
+        "caption": "Archived point-Weibull sweep at σ₀ = 120 MPa. Stress in MPa and conditional probability dimensionless.",
+        "evidence_classification": "Archived MATLAB computation",
+        "underlying_data": []
+      }
+    ],
+    "evidence_classification": "Archived MATLAB point-Weibull sweep and analytical models",
+    "primary_result_value": "P_r = 1−e^(−1) ≈ 0.632 at H = 1",
+    "numerical_source_files": [
+      {
+        "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_05/phase_results.mat",
+        "sha256": "5123a17dee8e01ab3c4843f60845fedbee49694f4884aac43a66ca7ff4530fd9"
+      },
+      {
+        "path": "SHC-Research/models/analytical-v1/engineering_enhancement/corrected_model/config/ProjectConfig.m",
+        "sha256": "55301b1d761d28f17296275f28fbd8c6e0d3923ff5f6fd7fdae744571fdc716e"
+      }
+    ]
+  },
+  {
+    "slide_number": 9,
+    "stage_title": "Stage 9 — Monte Carlo Capsule Population and Spatial Distribution",
+    "engineering_report_section": "9",
+    "engineering_report_pdf_pages": "10",
+    "equation_numbers": [],
+    "unnumbered_models": "Gaussian copula, lognormal and Monte Carlo sampling",
+    "matlab_functions": [
+      "CapsulePopulation.sample",
+      "monteCarloConvergence",
+      "rsaHardCore",
+      "pairCorrelation",
+      "ripleyK"
+    ],
+    "candidate_atlas_pages": [
+      19,
+      20,
+      21,
+      133
+    ],
+    "figures": [
+      {
+        "id": "population",
+        "original_source_figure_filename": "population_convergence.png",
+        "atlas_page_number": 133,
+        "local_source_path": "MATLAB_ONLY_REPORT/figures/population_convergence.png",
+        "original_source_sha256": "0423bd462b91921d76a661651031fddfa7acd4a0afd6259e2709b91797e9377a",
+        "archive_entry": null,
+        "archive_entry_sha256": null,
+        "atlas_embedded_sha256": "46d24ddb62974550ab87477776b217c801048a122bc8e875be8b4453220c2796",
+        "atlas_embedded_path": "figures_extracted/atlas_133_embedded.jpeg",
+        "prepared_image": "figures_extracted/population__population_convergence.png",
+        "image_sha256": "0423bd462b91921d76a661651031fddfa7acd4a0afd6259e2709b91797e9377a",
+        "size_px": [
+          2370,
+          795
+        ],
+        "normalized_crop": null,
+        "caption": "Report plot of archived Monte Carlo mean diameter and nominal half-width versus sample count.",
+        "evidence_classification": "Archived MATLAB computation, report reconstruction from saved CSVs",
+        "underlying_data": [
+          {
+            "path": "SHC-Research/imports/analytical-9e20085dd0f6/08_uncertainty_sensitivity_reliability/p7_monteCarloConvergence.csv",
+            "sha256": "2490c4c8e77f99e512683d1ce21fb57e213f92e8a2c9a2a4b878eb9e7c51b2a3"
+          }
+        ]
+      }
+    ],
+    "evidence_classification": "Archived sampling result, report plot from saved MATLAB CSV",
+    "primary_result_value": "N = 100,000, mean 40.2036 µm, 95% half-width 0.06205 µm, correlation ≈ 0.589, slope −0.464",
+    "numerical_source_files": [
+      {
+        "path": "SHC-Research/imports/analytical-9e20085dd0f6/08_uncertainty_sensitivity_reliability/p7_monteCarloConvergence.csv",
+        "sha256": "2490c4c8e77f99e512683d1ce21fb57e213f92e8a2c9a2a4b878eb9e7c51b2a3"
+      }
+    ]
+  },
+  {
+    "slide_number": 10,
+    "stage_title": "Stage 10 — Latin Hypercube, Morris and Sobol Sensitivity Analysis",
+    "engineering_report_section": "10",
+    "engineering_report_pdf_pages": "11",
+    "equation_numbers": [
+      22
+    ],
+    "unnumbered_models": "LHS and Morris",
+    "matlab_functions": [
+      "uncertaintyQuantification"
+    ],
+    "candidate_atlas_pages": [
+      27,
+      28,
+      29,
+      135
+    ],
+    "figures": [
+      {
+        "id": "sensitivity",
+        "original_source_figure_filename": "rupture_sensitivity.png",
+        "atlas_page_number": 135,
+        "local_source_path": "MATLAB_ONLY_REPORT/figures/rupture_sensitivity.png",
+        "original_source_sha256": "280deee3a7063950c9bbf765499f5920b31bf719101bf5b8f87009003e2b7af1",
+        "archive_entry": null,
+        "archive_entry_sha256": null,
+        "atlas_embedded_sha256": "4b093a45157e3910e3c09f9ab791538a414a46c3928cf59a3093aa5ad92f80d5",
+        "atlas_embedded_path": "figures_extracted/atlas_135_embedded.jpeg",
+        "prepared_image": "figures_extracted/sensitivity__rupture_sensitivity.png",
+        "image_sha256": "280deee3a7063950c9bbf765499f5920b31bf719101bf5b8f87009003e2b7af1",
+        "size_px": [
+          2430,
+          930
+        ],
+        "normalized_crop": null,
+        "caption": "Report plot of archived rupture Sobol indices and Morris μ* with effect-spread bars.",
+        "evidence_classification": "Archived MATLAB computation, report reconstruction from saved CSVs",
+        "underlying_data": [
+          {
+            "path": "SHC-Research/imports/analytical-9e20085dd0f6/08_uncertainty_sensitivity_reliability/p10_sobol.csv",
+            "sha256": "03c7ec192007c8b0ad3d04c8cfbe9543966046820a91331939d2fa551e00a583"
+          },
+          {
+            "path": "SHC-Research/imports/analytical-9e20085dd0f6/08_uncertainty_sensitivity_reliability/p10_morris.csv",
+            "sha256": "fd3b349785adcec9a5e39191e47e2585d5922ced10d1bc7ffdd9b342172c3563"
+          }
+        ]
+      }
+    ],
+    "evidence_classification": "Archived conditional sensitivity, report plot from saved MATLAB CSVs",
+    "primary_result_value": "Sobol ST_m = 0.8619875 and ST_σ0 = 0.5974154. Morris μ*_σ0 = 0.04443 and μ*_m = 0.03307",
+    "numerical_source_files": [
+      {
+        "path": "SHC-Research/imports/analytical-9e20085dd0f6/08_uncertainty_sensitivity_reliability/p10_sobol.csv",
+        "sha256": "03c7ec192007c8b0ad3d04c8cfbe9543966046820a91331939d2fa551e00a583"
+      },
+      {
+        "path": "SHC-Research/imports/analytical-9e20085dd0f6/08_uncertainty_sensitivity_reliability/p10_morris.csv",
+        "sha256": "fd3b349785adcec9a5e39191e47e2585d5922ced10d1bc7ffdd9b342172c3563"
+      }
+    ]
+  },
+  {
+    "slide_number": 11,
+    "stage_title": "Stage 11 — Capsule Design Optimization and Pareto Trade-Offs",
+    "engineering_report_section": "11.1 and 11",
+    "engineering_report_pdf_pages": "12–13",
+    "equation_numbers": [
+      23,
+      24
+    ],
+    "unnumbered_models": "",
+    "matlab_functions": [
+      "designObjective",
+      "designOptimization",
+      "fmincon",
+      "gamultiobj",
+      "shcConditionalGrid"
+    ],
+    "candidate_atlas_pages": [
+      22,
+      30,
+      129
+    ],
+    "figures": [
+      {
+        "id": "design",
+        "original_source_figure_filename": "design_screen.png",
+        "atlas_page_number": 129,
+        "local_source_path": "MATLAB_ONLY_REPORT/figures/design_screen.png",
+        "original_source_sha256": "6d2b63cc5ab1b64bfb47bcac2e2f04d401c849b60d3c743504ba794272905872",
+        "archive_entry": null,
+        "archive_entry_sha256": null,
+        "atlas_embedded_sha256": "d712aaaed5814ce1f4abce38aa9302a59ac9c6decee2b8b726476ac0cd6faa95",
+        "atlas_embedded_path": "figures_extracted/atlas_129_embedded.jpeg",
+        "prepared_image": "figures_extracted/design__design_screen.png",
+        "image_sha256": "6d2b63cc5ab1b64bfb47bcac2e2f04d401c849b60d3c743504ba794272905872",
+        "size_px": [
+          2430,
+          840
+        ],
+        "normalized_crop": null,
+        "caption": "Report plot of archived trade-off rows and desktop finite grid. Both axes are percentages and panel scales differ.",
+        "evidence_classification": "Archived and desktop MATLAB numerical calculation, report reconstruction from saved CSVs",
+        "underlying_data": [
+          {
+            "path": "SHC-Research/imports/analytical-9e20085dd0f6/09_optimization_engineering_design/paretoObjectives.csv",
+            "sha256": "57e22f9879dbaaa2a3170f1e4f67525559ce8489b214fdb943d39c30ccb6df7c"
+          },
+          {
+            "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_17/conditional_candidates.csv",
+            "sha256": "b2f0e84d5b5813b7a19a609a5596c7d58efd907b406449381273fe6650f8a4e1"
+          },
+          {
+            "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_17/conditional_pareto.csv",
+            "sha256": "93808bc82c2c8557efa0213fa52ace1ff898df5514770b793074fdd033381fac"
+          }
+        ]
+      }
+    ],
+    "evidence_classification": "Archived and desktop calculations, report plot from saved MATLAB CSVs",
+    "primary_result_value": "Archived D/h/n = 76.3636 µm/6 µm/2×10¹¹ m⁻³, J = −0.0007198022. Desktop 60 µm/7.2 µm/10¹¹ m⁻³, J = −0.0006293867, 27 rows, six nondominated",
+    "numerical_source_files": [
+      {
+        "path": "SHC-Research/imports/analytical-9e20085dd0f6/09_optimization_engineering_design/gridSearch.csv",
+        "sha256": "78b75c05f94caa070e77e3a4a29b01120ef87782e6792bf31900dfb6eb187212"
+      },
+      {
+        "path": "SHC-Research/imports/analytical-9e20085dd0f6/09_optimization_engineering_design/paretoObjectives.csv",
+        "sha256": "57e22f9879dbaaa2a3170f1e4f67525559ce8489b214fdb943d39c30ccb6df7c"
+      },
+      {
+        "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_17/conditional_candidates.csv",
+        "sha256": "b2f0e84d5b5813b7a19a609a5596c7d58efd907b406449381273fe6650f8a4e1"
+      },
+      {
+        "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_17/conditional_pareto.csv",
+        "sha256": "93808bc82c2c8557efa0213fa52ace1ff898df5514770b793074fdd033381fac"
+      },
+      {
+        "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_17/phase_summary.json",
+        "sha256": "585a2548cceace18665d6b570d707c85f6458e78398fc6dbed84ee6f4ec81fbb"
+      }
+    ]
+  },
+  {
+    "slide_number": 12,
+    "stage_title": "Stage 12 — Weibull Inference and Censored Failure Data",
+    "engineering_report_section": "12",
+    "engineering_report_pdf_pages": "14",
+    "equation_numbers": [
+      25,
+      26,
+      27
+    ],
+    "unnumbered_models": "",
+    "matlab_functions": [
+      "WEIBULL_PARAMETER_ESTIMATION",
+      "exportSyntheticFitFixture",
+      "fminsearch"
+    ],
+    "candidate_atlas_pages": [
+      9
+    ],
+    "figures": [
+      {
+        "id": "censoring",
+        "original_source_figure_filename": null,
+        "atlas_page_number": null,
+        "local_source_path": null,
+        "caption": "Reproduced mathematical illustration of exact, right- and interval-censored observations. No experimental data.",
+        "image_sha256": null,
+        "evidence_classification": "Illustrative generated figure, editable native PowerPoint diagram"
+      }
+    ],
+    "evidence_classification": "Desktop synthetic numerical fit and reproduced mathematical illustration",
+    "primary_result_value": "240 exact synthetic failures, σ₀ = 119.9955024 MPa, m = 4.012323834",
+    "numerical_source_files": [
+      {
+        "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_11/synthetic_fit_oracle.json",
+        "sha256": "fa73b2f1928daa9ac63dd74400bea11f767bd645dad41b3c956054ecab590705"
+      }
+    ]
+  },
+  {
+    "slide_number": 13,
+    "stage_title": "Stage 13 — Healing-Agent Polymerization and Reaction Kinetics",
+    "engineering_report_section": "13",
+    "engineering_report_pdf_pages": "15",
+    "equation_numbers": [
+      28,
+      29,
+      30,
+      31
+    ],
+    "unnumbered_models": "Arrhenius temperature dependence",
+    "matlab_functions": [
+      "shm.cure.rompHistory",
+      "ode15s",
+      "ROMP_PARAMETER_ESTIMATION",
+      "MODE_I_II_III_CALIBRATION"
+    ],
+    "candidate_atlas_pages": [
+      97,
+      139,
+      204
+    ],
+    "figures": [
+      {
+        "id": "cure",
+        "original_source_figure_filename": "synthetic_rates.png",
+        "atlas_page_number": 139,
+        "local_source_path": "MATLAB_ONLY_REPORT/figures/synthetic_rates.png",
+        "original_source_sha256": "4731de87da1169519e2153cfcfab6c5cada709356f55b7524b637106ef81b385",
+        "archive_entry": null,
+        "archive_entry_sha256": null,
+        "atlas_embedded_sha256": "02456f5dc309367d943e1d53137290bd146801e6c080a8b11b7db87228dc484c",
+        "atlas_embedded_path": "figures_extracted/atlas_139_embedded.jpeg",
+        "prepared_image": "figures_extracted/cure__synthetic_rates.png",
+        "image_sha256": "9efedb7b4579de2a5b2022e6795cd36d5f12ba4ea7a7368a4a9fefb33446c304",
+        "size_px": [
+          1203,
+          840
+        ],
+        "normalized_crop": [
+          0,
+          0,
+          0.495,
+          1
+        ],
+        "caption": "Saved synthetic effective-rate fit. Dimensionless conversion and network progress versus seconds.",
+        "evidence_classification": "Desktop synthetic test, report reconstruction from MATLAB exports",
+        "underlying_data": [
+          {
+            "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_13/phase_summary.json",
+            "sha256": "809259b1d6c62b7d548c1b47d992f074d47e1152666b4f5a1ef73ce141decf02"
+          },
+          {
+            "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_18/synthetic_heldout.csv",
+            "sha256": "5036471e0800e6aa4d845043dc1af5ff5cb6bec73b3957063f821e46d2cb6068"
+          },
+          {
+            "path": "SHC-Research/matlab/runDesktop18Phases.m",
+            "sha256": "95751c4a929a4a4527f9f34d36f6e5cfc467053ccb3bab3f62ebaf3f1686655b"
+          }
+        ]
+      }
+    ],
+    "evidence_classification": "Desktop synthetic ROMP effective-rate test, report plot from saved fit",
+    "primary_result_value": "a ≈ 1×10⁻³ s⁻¹, b ≈ 5×10⁻⁴ s⁻¹",
+    "numerical_source_files": [
+      {
+        "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_13/phase_summary.json",
+        "sha256": "809259b1d6c62b7d548c1b47d992f074d47e1152666b4f5a1ef73ce141decf02"
+      },
+      {
+        "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_14/phase_summary.json",
+        "sha256": "ace92bdde51a2ba3d4235b8d87a13444e8fd462a262df5fc2d29212a69943d11"
+      }
+    ]
+  },
+  {
+    "slide_number": 14,
+    "stage_title": "Stage 14 — Uncertainty Propagation and Numerical Prediction Validation",
+    "engineering_report_section": "14",
+    "engineering_report_pdf_pages": "16",
+    "equation_numbers": [
+      32
+    ],
+    "unnumbered_models": "Covariance propagation",
+    "matlab_functions": [
+      "propagateParameterUncertainty",
+      "shcEvidenceCategory",
+      "shcHeldOutMetrics"
+    ],
+    "candidate_atlas_pages": [
+      27,
+      133,
+      139
+    ],
+    "figures": [
+      {
+        "id": "residual",
+        "original_source_figure_filename": "synthetic_rates.png",
+        "atlas_page_number": 139,
+        "local_source_path": "MATLAB_ONLY_REPORT/figures/synthetic_rates.png",
+        "original_source_sha256": "4731de87da1169519e2153cfcfab6c5cada709356f55b7524b637106ef81b385",
+        "archive_entry": null,
+        "archive_entry_sha256": null,
+        "atlas_embedded_sha256": "02456f5dc309367d943e1d53137290bd146801e6c080a8b11b7db87228dc484c",
+        "atlas_embedded_path": "figures_extracted/atlas_139_embedded.jpeg",
+        "prepared_image": "figures_extracted/residual__synthetic_rates.png",
+        "image_sha256": "a7fe3e06959e41874a603081a58aa05d9080610cdfb1f5258f7141050e8700e3",
+        "size_px": [
+          1242,
+          840
+        ],
+        "normalized_crop": [
+          0.489,
+          0,
+          1,
+          1
+        ],
+        "caption": "Saved synthetic held-out prediction minus target versus evaluation time in seconds.",
+        "evidence_classification": "Desktop synthetic test, report reconstruction from MATLAB exports",
+        "underlying_data": [
+          {
+            "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_13/phase_summary.json",
+            "sha256": "809259b1d6c62b7d548c1b47d992f074d47e1152666b4f5a1ef73ce141decf02"
+          },
+          {
+            "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_18/synthetic_heldout.csv",
+            "sha256": "5036471e0800e6aa4d845043dc1af5ff5cb6bec73b3957063f821e46d2cb6068"
+          },
+          {
+            "path": "SHC-Research/matlab/runDesktop18Phases.m",
+            "sha256": "95751c4a929a4a4527f9f34d36f6e5cfc467053ccb3bab3f62ebaf3f1686655b"
+          }
+        ]
+      }
+    ],
+    "evidence_classification": "Desktop held-out synthetic self-consistency test",
+    "primary_result_value": "40 times, RMSE 1.41607×10⁻¹¹, MAE 1.29594×10⁻¹¹, MARE 2.21358×10⁻¹¹",
+    "numerical_source_files": [
+      {
+        "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_18/synthetic_heldout.csv",
+        "sha256": "5036471e0800e6aa4d845043dc1af5ff5cb6bec73b3957063f821e46d2cb6068"
+      },
+      {
+        "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_18/phase_summary.json",
+        "sha256": "b701a8eb6779f7d12086f8cdef265a97c55ebd5fb322fd4edddee6bc464c9a03"
+      }
+    ]
+  },
+  {
+    "slide_number": 15,
+    "stage_title": "Stage 15 — Analytical Verification, Stress Concentration and Research Findings",
+    "engineering_report_section": "15.1 and 15",
+    "engineering_report_pdf_pages": "17–18",
+    "equation_numbers": [],
+    "unnumbered_models": "Analytical limits, regression and extremum refinement",
+    "matlab_functions": [
+      "verifyThreeRegionLimits",
+      "regressionBenchmarks",
+      "shellGridConvergence",
+      "solveEquilibrated",
+      "principalStresses"
+    ],
+    "candidate_atlas_pages": [
+      4,
+      33,
+      131,
+      137,
+      162
+    ],
+    "figures": [
+      {
+        "id": "peakfields",
+        "original_source_figure_filename": "shell_loading_angles.png",
+        "atlas_page_number": 137,
+        "local_source_path": "MATLAB_ONLY_REPORT/figures/shell_loading_angles.png",
+        "original_source_sha256": "fc75557502888f68f177babf33fec8d66f0fa9fb9e4aa32f78355a5618172e71",
+        "archive_entry": null,
+        "archive_entry_sha256": null,
+        "atlas_embedded_sha256": "24de330ceaaf94f35d88fc06dccfae2bd6cb91400d77340d76c87dfee89ccc51",
+        "atlas_embedded_path": "figures_extracted/atlas_137_embedded.jpeg",
+        "prepared_image": "figures_extracted/peakfields__shell_loading_angles.png",
+        "image_sha256": "fc75557502888f68f177babf33fec8d66f0fa9fb9e4aa32f78355a5618172e71",
+        "size_px": [
+          2430,
+          795
+        ],
+        "normalized_crop": null,
+        "caption": "Saved desktop Phase 4 maximum principal stress fields. Crosses show sampled peaks. Independent colour scales in MPa.",
+        "evidence_classification": "Desktop MATLAB numerical calculation, report reconstruction from saved field arrays",
+        "underlying_data": [
+          {
+            "path": "MATLAB_ONLY_REPORT/SAVED_SHELL_FIELDS.csv",
+            "sha256": "746a955744926ba523ac22c2fb3cf2eae3d80ffa83ee9f86146288f21025e54a"
+          },
+          {
+            "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_04/phase_results.mat",
+            "sha256": "9ccdd264b4ceaf73a255500c6e8df2338cf5364e2c92ff1b773fdadad19fa265"
+          },
+          {
+            "path": "MATLAB_ONLY_REPORT/inspect_saved_arrays.m",
+            "sha256": "4cfb52653375c9f97abb13015282e5f5db6296a49e91198db812bfe130c2ce67"
+          }
+        ]
+      }
+    ],
+    "evidence_classification": "Accepted desktop analytical fields and software verification",
+    "primary_result_value": "16.8008718 MPa at 0° and 5.5828891 MPa at 90°, both at r/b ≈ 0.8818272. Residuals 5.95784×10⁻¹⁶ and 2.10044×10⁻¹⁶",
+    "numerical_source_files": [
+      {
+        "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_04/phase_results.mat",
+        "sha256": "9ccdd264b4ceaf73a255500c6e8df2338cf5364e2c92ff1b773fdadad19fa265"
+      },
+      {
+        "path": "MATLAB_ONLY_REPORT/SAVED_SHELL_FIELDS.csv",
+        "sha256": "746a955744926ba523ac22c2fb3cf2eae3d80ffa83ee9f86146288f21025e54a"
+      },
+      {
+        "path": "SHC-Research/imports/analytical-9e20085dd0f6/10_final_verification_validation_handover/frozen_benchmark_crosscheck.csv",
+        "sha256": "86948ae20777bd470fe49458eda1bf05fe3f3d89a822cf935199c1b6243f80fe"
+      }
+    ]
+  }
+]

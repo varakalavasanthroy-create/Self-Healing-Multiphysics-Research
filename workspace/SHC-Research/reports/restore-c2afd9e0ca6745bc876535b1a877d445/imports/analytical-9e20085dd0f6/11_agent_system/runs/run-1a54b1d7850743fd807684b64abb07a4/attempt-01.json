@@ -1,0 +1,23 @@
+{
+  "agent": "matlab-testing",
+  "attempt": 1,
+  "ended_at": "2026-10-29T15:16:56.997506+00:00",
+  "error": {
+    "class": "ApprovalError",
+    "message": "A human matlab_execution approval is required"
+  },
+  "inputs": {
+    "bundle": {
+      "path": "11_agent_system\\runs\\run-abaa2978401343359da66653b205be37\\matlab-bundle",
+      "sha256": "1a91806d8d284f2ff1a29d8aa816ce032031f49639e2da96bc8f446c9f26caf3"
+    },
+    "execute_requested": true
+  },
+  "output": {
+    "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-1a54b1d7850743fd807684b64abb07a4\\01-matlab-testing.json",
+    "sha256": "4f411537b88b71b2dd40ab83ae77cc050902e94416b50e85150dccabc4d222b4"
+  },
+  "run_id": "run-1a54b1d7850743fd807684b64abb07a4",
+  "started_at": "2026-10-29T15:16:56.968510+00:00",
+  "status": "FAILED"
+}

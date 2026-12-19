@@ -1,0 +1,73 @@
+{
+  "interface_initialization_comparison": {
+    "v04_fluent_patch_fractional_cells": 102,
+    "statically_initialized_new_fractional_cells": 102,
+    "v04_discrete_area_relative_surplus": 0.0005786332937489647,
+    "v04_vs_new_area_l1_difference_m2": 2.114909676597963e-12,
+    "v04_vs_new_area_l1_difference_relative_to_circle": 0.0007479962871632168,
+    "v04_actual_liquid_area_m2": 2.8290694353251015e-09,
+    "geometric_liquid_area_m2": 2.8274333882308137e-09
+  },
+  "pressure_init_native_fields_identical": {
+    "alpha": true,
+    "phase2_SV_VOF_CURVATURE": true,
+    "net_mass_flux": true,
+    "liquid_net_flux": true
+  },
+  "uniform_vs_laplace_final_pressure_jump_difference_Pa": 3.1664995049141e-05,
+  "uniform_vs_laplace_max_native_pressure_difference_Pa": 0.0036220741778834054,
+  "results": [
+    {
+      "case": "V04 native fractional patch",
+      "cells": 14981,
+      "pressure_jump_Pa": 1172.202252981381,
+      "reference_pressure_jump_Pa": 1066.6666666666667,
+      "relative_pressure_error": 0.09893961217004454,
+      "pressure_criterion_pass": false,
+      "continuity_residual": 9.6239e-06,
+      "native_convergence": true,
+      "full_diagnostic_pass": false,
+      "peak_speed_m_s": 9.305821636169182e-05,
+      "mean_abs_curvature_m_inv": 33300.63778591743,
+      "median_abs_curvature_m_inv": 33531.349746126834,
+      "curvature_rms_relative_magnitude_error": 0.10842090307533161,
+      "mixed_samples_for_curvature": 95,
+      "liquid_area_m2": 2.8290694353251015e-09
+    },
+    {
+      "case": "V05 exact geometry, uniform pressure",
+      "cells": 14981,
+      "pressure_jump_Pa": 1172.8538526687803,
+      "reference_pressure_jump_Pa": 1066.6666666666667,
+      "relative_pressure_error": 0.09955048687698143,
+      "pressure_criterion_pass": false,
+      "continuity_residual": 7.9201e-06,
+      "native_convergence": true,
+      "full_diagnostic_pass": false,
+      "peak_speed_m_s": 8.945026450612908e-05,
+      "mean_abs_curvature_m_inv": 33316.53688103091,
+      "median_abs_curvature_m_inv": 33657.47596553564,
+      "curvature_rms_relative_magnitude_error": 0.1078765410253988,
+      "mixed_samples_for_curvature": 95,
+      "liquid_area_m2": 2.8274333882308137e-09
+    },
+    {
+      "case": "V05 exact geometry, Young\u2013Laplace pressure",
+      "cells": 14981,
+      "pressure_jump_Pa": 1172.8538843337753,
+      "reference_pressure_jump_Pa": 1066.6666666666667,
+      "relative_pressure_error": 0.09955051656291425,
+      "pressure_criterion_pass": false,
+      "continuity_residual": 7.4937e-06,
+      "native_convergence": true,
+      "full_diagnostic_pass": false,
+      "peak_speed_m_s": 8.894564936142598e-05,
+      "mean_abs_curvature_m_inv": 33316.53688103091,
+      "median_abs_curvature_m_inv": 33657.47596553564,
+      "curvature_rms_relative_magnitude_error": 0.1078765410253988,
+      "mixed_samples_for_curvature": 95,
+      "liquid_area_m2": 2.8274333882308137e-09
+    }
+  ],
+  "scope": "2D static interface diagnostic at 1.5 ns; separate from A03 transport"
+}

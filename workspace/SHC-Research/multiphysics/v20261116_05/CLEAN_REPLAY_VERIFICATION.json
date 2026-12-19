@@ -1,0 +1,27 @@
+{
+  "utc": "2026-11-16T10:31:46.264205+00:00",
+  "archive_sha256": "a4e43da0aa9a9790dc4c1aee7e8eaea8cc2ad65638c6d98d08284d11d164c9ca",
+  "source_archive": "REPLAY_PACKAGE_A01.zip",
+  "Windows_clean_extraction": "PASS",
+  "runs": [
+    {
+      "name": "integrity",
+      "exit_code": 0,
+      "stdout": "{\"files_verified\": 1049, \"outcome\": \"PASS\", \"scope\": \"Integrity only, not physical validation\"}\n",
+      "stderr": ""
+    },
+    {
+      "name": "replay",
+      "exit_code": 0,
+      "stdout": "{\"output\": \"C:\\\\Users\\\\Admin\\\\Desktop\\\\vasanth_25mem4r27\\\\SHC-Research\\\\multiphysics\\\\v20261116_05\\\\clean_package_extracted\\\\fresh_replay\", \"results\": [{\"tip_node\": 10519, \"inner_m\": 0.000125, \"outer_m\": 0.00025, \"J_N_m\": 45.89588912282798}, {\"tip_node\": 10519, \"inner_m\": 0.000125, \"outer_m\": 0.0005, \"J_N_m\": 45.89949339117628}, {\"tip_node\": 10519, \"inner_m\": 0.000125, \"outer_m\": 0.00075, \"J_N_m\": 45.9010659135559}]}\n",
+      "stderr": ""
+    },
+    {
+      "name": "tests",
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "test_affine_element_and_quadrature (test_domain_j.DomainJTests.test_affine_element_and_quadrature) ... ok\ntest_coordinate_rotation (test_domain_j.DomainJTests.test_coordinate_rotation) ... ok\ntest_corrupt_connectivity (test_domain_j.DomainJTests.test_corrupt_connectivity) ... ok\ntest_degenerate_jacobian (test_domain_j.DomainJTests.test_degenerate_jacobian) ... ok\ntest_extension_reversal (test_domain_j.DomainJTests.test_extension_reversal) ... ok\ntest_front_reversal (test_domain_j.DomainJTests.test_front_reversal) ... ok\ntest_infinitesimal_rigid_rotation_zero (test_domain_j.DomainJTests.test_infinitesimal_rigid_rotation_zero) ... ok\ntest_invalid_external_boundary (test_domain_j.DomainJTests.test_invalid_external_boundary) ... ok\ntest_missing_field (test_domain_j.DomainJTests.test_missing_field) ... ok\ntest_nonfinite_integration_output (test_domain_j.DomainJTests.test_nonfinite_integration_output) ... ok\ntest_q_front_normalization (test_domain_j.DomainJTests.test_q_front_normalization) ... ok\ntest_rigid_rotation_superposition (test_domain_j.DomainJTests.test_rigid_rotation_superposition) ... ok\ntest_rigid_translation (test_domain_j.DomainJTests.test_rigid_translation) ... ok\ntest_shape_partition_and_derivatives (test_domain_j.DomainJTests.test_shape_partition_and_derivatives) ... ok\ntest_units_scaling (test_domain_j.DomainJTests.test_units_scaling) ... ok\ntest_unsupported_element (test_domain_j.DomainJTests.test_unsupported_element) ... ok\ntest_wrong_material (test_domain_j.DomainJTests.test_wrong_material) ... ok\ntest_zero_field (test_domain_j.DomainJTests.test_zero_field) ... ok\n\n----------------------------------------------------------------------\nRan 18 tests in 0.299s\n\nOK\n"
+    }
+  ],
+  "scope": "Code/fields and tests executed from extracted package without consulting original RST paths. POSIX host not tested. Final package adds this verification record and same source/data."
+}

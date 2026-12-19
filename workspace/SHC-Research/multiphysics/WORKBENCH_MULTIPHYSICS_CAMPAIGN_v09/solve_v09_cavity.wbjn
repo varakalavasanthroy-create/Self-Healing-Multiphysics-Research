@@ -1,0 +1,21 @@
+
+import os
+import traceback
+here=r"C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09"
+with open(os.path.join(here,"MECHANICAL_WB_NATIVE_EXECUTION.log"),"w") as out:
+    try:
+        if not GetAllSystems():
+            Open(FilePath=os.path.join(here,"G01_Mode_I_V09.wbpj"))
+        structural=next(s for s in GetAllSystems() if s.DisplayText=="G01 V09 conditional partial filling")
+        model=structural.GetContainer(ComponentName="Model")
+        model.Edit(Interactive=True)
+        model.SendCommand(Language="Python",Command="v09=r'"+here+"';execfile(r'"+here+"/solve_v09_cavity.py')")
+        Save(Overwrite=True)
+        out.write("Native Mechanical action returned and Workbench saved. See native solution log.\n")
+        out.flush()
+        archive=os.path.join(here,"G01_Mode_I_V09.wbpz")
+        if not os.path.exists(archive) and "Mechanical completion state: Solved" in open(os.path.join(here,"MECHANICAL_NATIVE_SOLVE.log")).read():
+            Archive(FilePath=archive,IncludeExternalImportedFiles=True,IncludeSkippedFiles=True,IncludeUserFiles=True)
+            out.write("Created the new native Workbench archive.\n")
+    except Exception:
+        out.write(traceback.format_exc())

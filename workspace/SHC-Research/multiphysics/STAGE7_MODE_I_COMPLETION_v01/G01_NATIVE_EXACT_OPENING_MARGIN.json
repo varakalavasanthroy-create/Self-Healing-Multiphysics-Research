@@ -1,0 +1,97 @@
+{
+  "status": "NO_INITIATION_AT_FIVE_NATIVE_SAVED_STATES_FOR_THE_CONDITIONAL_LAW",
+  "material_scope": "Brown neat-epoxy strength proxy, not a fit to target G01 epoxy.",
+  "opening_scope": "Exact polynomial extrema of the normal displacement jump in the planar reference charts. Floating point and solver discretization errors remain. Unsaved states and mesh convergence are outside this extract.",
+  "frozen_normal_strength_Pa": 39000000.0,
+  "frozen_virgin_opening_onset_m": 1.000919117647059e-10,
+  "states": [
+    {
+      "saved_set": 1,
+      "support_separation_m": 0.0,
+      "max_exact_face_opening_m": 5.95135649464447e-33,
+      "argmax_CZM_element_id": 109416,
+      "argmax_reference_xyz_m": [
+        -9.421001842719347e-05,
+        0.0,
+        -2.7395355658646463e-05
+      ],
+      "min_face_opening_over_all_CZM_m": -2.604180069091987e-32,
+      "original_Bernstein_upper_m": 1.8927842872500053e-32,
+      "opening_over_virgin_onset": 5.945891520820186e-23,
+      "native_damage_rows_with_nonzero_energy": 0,
+      "cavity_absolute_pressure_Pa_conditional": 101325.0
+    },
+    {
+      "saved_set": 2,
+      "support_separation_m": 1.25e-08,
+      "max_exact_face_opening_m": 1.7498809285711452e-11,
+      "argmax_CZM_element_id": 109424,
+      "argmax_reference_xyz_m": [
+        -9.6e-05,
+        0.0,
+        -3.844204103763418e-05
+      ],
+      "min_face_opening_over_all_CZM_m": -3.891916305307876e-12,
+      "original_Bernstein_upper_m": 2.174589977367252e-11,
+      "opening_over_virgin_onset": 0.1748274059031594,
+      "native_damage_rows_with_nonzero_energy": 0,
+      "cavity_absolute_pressure_Pa_conditional": 81758.4273873668
+    },
+    {
+      "saved_set": 3,
+      "support_separation_m": 2.5e-08,
+      "max_exact_face_opening_m": 3.509246243504174e-11,
+      "argmax_CZM_element_id": 109424,
+      "argmax_reference_xyz_m": [
+        -9.6e-05,
+        0.0,
+        -3.8442017414496076e-05
+      ],
+      "min_face_opening_over_all_CZM_m": -7.805506845121391e-12,
+      "original_Bernstein_upper_m": 4.3608921938101994e-11,
+      "opening_over_virgin_onset": 0.35060237951630313,
+      "native_damage_rows_with_nonzero_energy": 0,
+      "cavity_absolute_pressure_Pa_conditional": 66140.9569232026
+    },
+    {
+      "saved_set": 4,
+      "support_separation_m": 3.75e-08,
+      "max_exact_face_opening_m": 5.277214060155554e-11,
+      "argmax_CZM_element_id": 109424,
+      "argmax_reference_xyz_m": [
+        -9.599999999999999e-05,
+        0.0,
+        -3.8441995369427255e-05
+      ],
+      "min_face_opening_over_all_CZM_m": -1.1738756321854175e-11,
+      "original_Bernstein_upper_m": 6.557817806109985e-11,
+      "opening_over_virgin_onset": 0.5272368133562206,
+      "native_damage_rows_with_nonzero_energy": 0,
+      "cavity_absolute_pressure_Pa_conditional": 54105.2083400975
+    },
+    {
+      "saved_set": 5,
+      "support_separation_m": 5e-08,
+      "max_exact_face_opening_m": 7.052169291762526e-11,
+      "argmax_CZM_element_id": 109424,
+      "argmax_reference_xyz_m": [
+        -9.600000000000002e-05,
+        0.0,
+        -3.8441975782132856e-05
+      ],
+      "min_face_opening_over_all_CZM_m": -1.5687973863720876e-11,
+      "original_Bernstein_upper_m": 8.763372415466433e-11,
+      "opening_over_virgin_onset": 0.7045693470557969,
+      "native_damage_rows_with_nonzero_energy": 0,
+      "cavity_absolute_pressure_Pa_conditional": 44978.6301200997
+    }
+  ],
+  "physical_stage_7_admitted": false,
+  "sources": {
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_NATIVE_READBACK.json": "1550365ed3daef32490dac81249e01bc6ce24447c9729ea351c2ab022e240976",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_TOPOLOGY.json": "29ebc2dcaeb76360a425a864ca3e7e59f511719a5539f6358629a7213e168c42",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_FACETS.csv": "a18fb962181e93c3806d5061d20c46f1b493c28f4e269f1cf2a32fdf5e986479",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_INTERFACE.inp": "82078d9ae23dc246063fdf62fd5bbcb387651d79d3934156af827ba99479f1e4",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_WORKBENCH/G01_Cohesive_V11_files/dp0/SYS-1/MECH/file.rst": "1ca391359288cd61598557e3bb2e5772d76e240d9a94d7e35bddd4eb14e30bf4"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "status": "NEEDS_REVIEW",
+  "records": [
+    {
+      "record_id": "SOURCE-crackPlaneStressField",
+      "evidence_id": "SOURCE-crackPlaneStressField",
+      "kind": "EQUATION",
+      "source_path": "04_matlab_core/implementation/crackPlaneStressField.m",
+      "source_sha256": "08897cf61f9228feb956f032bfaa540ee2d1e3c8cbcab38bc39be137ccce3a8c",
+      "Doc_ID": "LOCAL-MATLAB-HELPER",
+      "passage_id": "LOCAL_SOURCE-crackPlaneStressField-line6",
+      "line_start": 6,
+      "line_end": 6,
+      "quote": "p = KI / sqrt(2*pi*R)",
+      "expression": "p = KI / sqrt(2*pi*R)",
+      "material": null,
+      "page": null,
+      "unresolved_fields": ["independent_literature_equation_review", "material_applicability", "experimental_validation"],
+      "review_status": "NEEDS_REVIEW",
+      "limitations": "Local implementation is the cited source for this staging example; its comments do not independently establish literature applicability or experimental validity."
+    }
+  ]
+}

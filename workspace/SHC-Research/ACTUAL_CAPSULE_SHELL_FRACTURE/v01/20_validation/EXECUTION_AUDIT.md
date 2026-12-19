@@ -1,0 +1,9 @@
+# Native execution and scope
+
+The current campaign verified archived G01 V11 native displacement, support reactions, cohesive element fields and cavity states with DPF and PyMAPDL readers. Its 284,272,919-byte Workbench archive and three native contours were copied, with matching SHA-256. The previous independent Geometry A ANSYS result was read as saved and matched against new MATLAB MCP output at the same elastic conditions.
+
+Workbench Mechanical 2026 R1 opened the independent PMMA Mode I coupon and wrote the pre-solve input. The Python preflight confirmed a triangular interface, two SOLID187 half-coupons, and the final input SHA-256. The Workbench solve held the existing lock and logged zero competing solvers, 19,048,226,816 bytes free RAM and 42,280,185,856 bytes free on C:. The native solver used two cores and reported 16.6 seconds elapsed. It saved 40 states and produced an editable project archive. The independent checker passed all eight frozen numerical checks. Native warnings about the collapsed interface corner nodes, inactive shape checking and the small reference force remain in the result logs. This narrow constitutive result does not promote the G01 shell gate.
+
+Python and Gmsh created and audited three mesh levels on the retained G01 material geometry. No G01 propagation solve, crack-path competition solve or new Fluent solve was admitted. The 20 nm blind slit and positive-aperture graph cases are manufactured tests, and the source files preserve that distinction.
+
+An inactive prior solver attempt passed full file-by-file SHA-256 comparison after copying to D:. The original directory path now resolves through a junction to the verified archive. It released 26.32 GiB on C:, with the original attempt status and all bytes preserved. The receipts are indexed in the native execution manifest.

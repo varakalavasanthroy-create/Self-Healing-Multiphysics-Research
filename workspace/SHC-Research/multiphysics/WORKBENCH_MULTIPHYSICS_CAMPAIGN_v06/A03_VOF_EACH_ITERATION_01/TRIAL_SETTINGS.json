@@ -1,0 +1,128 @@
+{
+  "multiphase": {
+    "model": "vof",
+    "hybrid_models": {
+      "coupled_level_set": {
+        "level_set": false
+      }
+    },
+    "number_of_phases": {
+      "number_of_eulerian_phases": 2
+    },
+    "vof_sub_models": {
+      "open_channel_flow": false,
+      "open_channel_flow_wave_bc": false
+    },
+    "vof_parameters": {
+      "vof_formulation": "explicit",
+      "vof_cutoff": 1e-06,
+      "vof_courant_number": 0.25,
+      "interface_modeling_options": {
+        "interface_type": "sharp",
+        "anti_diffusion": false
+      }
+    },
+    "advanced_formulation": {
+      "implicit_body_force": true,
+      "explicit_expert_options": {
+        "sub_time_step_method": "hybrid",
+        "solve_vof_every_iter": true,
+        "vof_filtering": {
+          "enable_vof_filtering": false
+        }
+      }
+    },
+    "phases": {
+      "phase-1": {
+        "name": "phase-1",
+        "material": "air"
+      },
+      "phase-2": {
+        "name": "phase-2",
+        "material": "parameterized-healing-liquid"
+      }
+    },
+    "phase_interaction": {
+      "forces": {
+        "surface_tension_model": true,
+        "surface_tension_model_type": "Continuum Surface Force",
+        "wall_adhesion": true,
+        "jump_adhesion": false,
+        "surface_tension": [
+          {
+            "ppt_methods": "constant",
+            "ppt_constant": 0.032
+          }
+        ]
+      },
+      "mass_transfer_list": []
+    }
+  },
+  "controls": {
+    "surface_tension_method": "Continuum Surface Force",
+    "surface_tension_on": true,
+    "wall_adhesion": true,
+    "surface_tension_coefficient_method": "constant",
+    "surface_tension_coefficient": 0.032,
+    "contact_angle": 1.047197551196598,
+    "contact_angle_method": "value",
+    "fluid_materials": {
+      "phase-1": {
+        "name": "air",
+        "density": {
+          "option": "value",
+          "value": 1.225
+        },
+        "viscosity": {
+          "option": "value",
+          "value": 1.7894e-05
+        }
+      },
+      "phase-2": {
+        "name": "parameterized-healing-liquid",
+        "density": {
+          "option": "value",
+          "value": 970.0
+        },
+        "viscosity": {
+          "option": "value",
+          "value": 0.004
+        }
+      }
+    },
+    "multiphase_model": "vof",
+    "dt_s": 1.5e-09,
+    "spatial_discretization": {
+      "gradient_scheme": "least-square-cell-based",
+      "discretization_scheme": {
+        "mom": "second-order-upwind",
+        "mp": "geo-reconstruct",
+        "pressure": "presto!"
+      }
+    },
+    "transient_formulation": "unsteady-1st-order",
+    "p_v_coupling": {
+      "flow_scheme": "PISO",
+      "skewness_correction_itr_count": 1,
+      "neighbor_correction_itr_count": 1,
+      "skewness_neighbor_coupling": true
+    },
+    "implicit_body_force": true,
+    "pressure_amg": {
+      "cycle_type": "v-cycle",
+      "termination_criteria": 0.001,
+      "stabilization": "none"
+    },
+    "under_relaxation": {
+      "body-force": 1.0,
+      "density": 1,
+      "mom": 0.98,
+      "pressure": 0.98
+    },
+    "thresholds": {
+      "continuity": 1e-05,
+      "x-velocity": 1e-05,
+      "y-velocity": 1e-05
+    }
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "executionId": "engineering_05ae65d5-83d9-479b-ac56-a64f2f11a249",
+  "matlabVersion": "26.1.0.3346908 (R2026a) Update 5",
+  "executedAtUTC": "2026-11-06T15:01:52Z",
+  "inputConfiguration": "Preserved analytical-v1 and formal connected_consistent; conditional SI verification fixtures",
+  "physicalValidation": "NOT_COMPLETED",
+  "utilities": {
+    "label": "engineering_utilities",
+    "matlabVersion": "26.1.0.3346908 (R2026a) Update 5",
+    "executedAtUTC": "2026-11-06T15:01:59Z",
+    "total": 7,
+    "passed": 7,
+    "failed": 0,
+    "incomplete": 0,
+    "status": "PASSED",
+    "scientificValidation": "NOT_EXECUTED",
+    "criteria": [
+      {
+        "names": "testEngineeringUtilities/testDimensionlessIdentities",
+        "passed": true,
+        "failed": false,
+        "incomplete": false,
+        "duration": 0.3354512
+      },
+      {
+        "names": "testEngineeringUtilities/testLedgerConserves",
+        "passed": true,
+        "failed": false,
+        "incomplete": false,
+        "duration": 0.060980400000000004
+      },
+      {
+        "names": "testEngineeringUtilities/testRejectsImpossibleDelivery",
+        "passed": true,
+        "failed": false,
+        "incomplete": false,
+        "duration": 0.1176607
+      },
+      {
+        "names": "testEngineeringUtilities/testExplicitUnits",
+        "passed": true,
+        "failed": false,
+        "incomplete": false,
+        "duration": 0.040514200000000007
+      },
+      {
+        "names": "testEngineeringUtilities/testExactFrontAndSupply",
+        "passed": true,
+        "failed": false,
+        "incomplete": false,
+        "duration": 0.0565948
+      },
+      {
+        "names": "testEngineeringUtilities/testNonwettingNoAdvance",
+        "passed": true,
+        "failed": false,
+        "incomplete": false,
+        "duration": 0.0187371
+      },
+      {
+        "names": "testEngineeringUtilities/testNearZeroSupply",
+        "passed": true,
+        "failed": false,
+        "incomplete": false,
+        "duration": 0.0035847999999999995
+      }
+    ],
+    "csvPath": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\engineering\\v20261106_01\\analytical_checks\\exec_184643a740\\engineering_utilities_5ac6a15f-bd00-4b53-90ec-cfd272793fdb.csv",
+    "jsonPath": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\engineering\\v20261106_01\\analytical_checks\\exec_184643a740\\engineering_utilities_5ac6a15f-bd00-4b53-90ec-cfd272793fdb.json"
+  },
+  "independentOracle": {
+    "regime": {
+      "Re": 0.00485,
+      "Ca": 0.00125,
+      "We": 6.0625E-6,
+      "Bo": 1.1882362500000001E-6,
+      "characteristicLength_m": 2E-6,
+      "classification": "CONDITIONAL_SCREENING",
+      "limitations": "No target regime established without observed U and material inputs. No molecular length or slip data supplied; continuum/no-slip must be assessed separately. These numbers do not validate VOF or ignore startup inertia."
+    },
+    "delivery": {
+      "unreleased_m3": 1.9999999999999994E-15,
+      "lostBeforeDelivery_m3": 2.0000000000000009E-15,
+      "lostAfterDelivery_m3": 9.9999999999999968E-16,
+      "retainedUnreacted_m3": 4E-15,
+      "reactedReference_m3": 1E-15,
+      "relativeClosureError": 0,
+      "releaseFraction": 0.8,
+      "deliveryFractionOfReleased": 0.74999999999999989,
+      "mechanicalHealingEfficiency": null
+    },
+    "front": {
+      "front_m": [
+        0,
+        2.3094010767585031E-7,
+        4.9999999999999996E-6
+      ],
+      "delivered_m3": [
+        0,
+        4.618802153517006E-16,
+        1E-14
+      ],
+      "crackCapacity_m3": 2.0000000000000002E-11,
+      "fillingFraction": [
+        0,
+        2.3094010767585031E-5,
+        0.0004999999999999999
+      ],
+      "unavailableSupply_m3": [
+        1E-14,
+        9.5381197846482987E-15,
+        0
+      ],
+      "capillaryPressure_Pa": 32000.000000000004,
+      "classification": "SYNTHETIC_MATHEMATICAL_BENCHMARK"
+    }
+  },
+  "capsuleComparisons": [
+    {
+      "caseName": "cap_20_2_I_a972a018",
+      "generatorVersion": "v1",
+      "domainFactor": 20,
+      "meshLevel": 2,
+      "shellNodes": 1241,
+      "shellElements": 384,
+      "displacementRelativeL2": 0.00016551611467764834,
+      "stressCentroidRelativeRMS": 0.00012232811346907029,
+      "analyticCoreGaugePressure_Pa": -7.3173277472114479E+6,
+      "FECoreGaugePressure_Pa": -7.317031558815E+6,
+      "pressureRelativeError": 4.0477672543934307E-5,
+      "closureNormalizedResidual": 6.3696175541227354E-15,
+      "FEStressTensorRMS_Pa": 2.0311559100345831E+7,
+      "FEShellDisplacementRMS_m": 3.0919166207051884E-8
+    },
+    {
+      "caseName": "cap_40_0_I_c74e3a7f",
+      "generatorVersion": "v1",
+      "domainFactor": 40,
+      "meshLevel": 0,
+      "shellNodes": 233,
+      "shellElements": 64,
+      "displacementRelativeL2": 0.0007929568242353301,
+      "stressCentroidRelativeRMS": 0.00094914052756292868,
+      "analyticCoreGaugePressure_Pa": -7.3173277472114479E+6,
+      "FECoreGaugePressure_Pa": -7.3240459483112E+6,
+      "pressureRelativeError": 0.0009181222068825166,
+      "closureNormalizedResidual": 5.0327842402945225E-15,
+      "FEStressTensorRMS_Pa": 2.0328442853008728E+7,
+      "FEShellDisplacementRMS_m": 3.096986454099485E-8
+    },
+    {
+      "caseName": "cap_40_0_I_fe44ad15",
+      "generatorVersion": "v3",
+      "domainFactor": 40,
+      "meshLevel": 0,
+      "shellNodes": 233,
+      "shellElements": 64,
+      "displacementRelativeL2": 0.00033344912259141937,
+      "stressCentroidRelativeRMS": 0.00050558798457483621,
+      "analyticCoreGaugePressure_Pa": -7.3173277472114479E+6,
+      "FECoreGaugePressure_Pa": -7.3200755859691E+6,
+      "pressureRelativeError": 0.0003755248982388453,
+      "closureNormalizedResidual": 1.5727450750920649E-16,
+      "FEStressTensorRMS_Pa": 2.0318531176462475E+7,
+      "FEShellDisplacementRMS_m": 3.0955839915411576E-8
+    },
+    {
+      "caseName": "cap_40_1_I_2658bb38",
+      "generatorVersion": "v1",
+      "domainFactor": 40,
+      "meshLevel": 1,
+      "shellNodes": 641,
+      "shellElements": 192,
+      "displacementRelativeL2": 0.00014845205417650902,
+      "stressCentroidRelativeRMS": 0.00023381660449907476,
+      "analyticCoreGaugePressure_Pa": -7.3173277472114479E+6,
+      "FECoreGaugePressure_Pa": -7.3185955230133E+6,
+      "pressureRelativeError": 0.00017325666495333363,
+      "closureNormalizedResidual": 3.145490150184045E-16,
+      "FEStressTensorRMS_Pa": 2.031561030783692E+7,
+      "FEShellDisplacementRMS_m": 3.0933814912601653E-8
+    },
+    {
+      "caseName": "cap_40_1_I_c37bac31",
+      "generatorVersion": "v3",
+      "domainFactor": 40,
+      "meshLevel": 1,
+      "shellNodes": 641,
+      "shellElements": 192,
+      "displacementRelativeL2": 6.3347042700624464E-5,
+      "stressCentroidRelativeRMS": 0.00017527473421126381,
+      "analyticCoreGaugePressure_Pa": -7.3173277472114479E+6,
+      "FECoreGaugePressure_Pa": -7.317799728892E+6,
+      "pressureRelativeError": 6.4501918850408491E-5,
+      "closureNormalizedResidual": 2.3591176126380127E-16,
+      "FEStressTensorRMS_Pa": 2.0313628422097012E+7,
+      "FEShellDisplacementRMS_m": 3.0930987186811575E-8
+    },
+    {
+      "caseName": "cap_40_2_I_0a2bd97b",
+      "generatorVersion": "v3",
+      "domainFactor": 40,
+      "meshLevel": 2,
+      "shellNodes": 1241,
+      "shellElements": 384,
+      "displacementRelativeL2": 2.5716833670710064E-5,
+      "stressCentroidRelativeRMS": 9.7943367485176452E-5,
+      "analyticCoreGaugePressure_Pa": -7.3173277472114479E+6,
+      "FECoreGaugePressure_Pa": -7.3174460599623E+6,
+      "pressureRelativeError": 1.6168846734632481E-5,
+      "closureNormalizedResidual": 1.4154705675828584E-15,
+      "FEStressTensorRMS_Pa": 2.0312967750304203E+7,
+      "FEShellDisplacementRMS_m": 3.0922652356149958E-8
+    },
+    {
+      "caseName": "cap_40_2_I_2a7c8d2b",
+      "generatorVersion": "v1",
+      "domainFactor": 40,
+      "meshLevel": 2,
+      "shellNodes": 1241,
+      "shellElements": 384,
+      "displacementRelativeL2": 4.4716932286936625E-5,
+      "stressCentroidRelativeRMS": 0.00010792469613330155,
+      "analyticCoreGaugePressure_Pa": -7.3173277472114479E+6,
+      "FECoreGaugePressure_Pa": -7.3176895145986E+6,
+      "pressureRelativeError": 4.9439822794541855E-5,
+      "closureNormalizedResidual": 1.7300195826012713E-15,
+      "FEStressTensorRMS_Pa": 2.0313568273926098E+7,
+      "FEShellDisplacementRMS_m": 3.09234971128946E-8
+    },
+    {
+      "caseName": "cap_80_2_I_ab15097a",
+      "generatorVersion": "v3",
+      "domainFactor": 80,
+      "meshLevel": 2,
+      "shellNodes": 1241,
+      "shellElements": 384,
+      "displacementRelativeL2": 2.4022882346759406E-5,
+      "stressCentroidRelativeRMS": 9.9066547169659384E-5,
+      "analyticCoreGaugePressure_Pa": -7.3173277472114479E+6,
+      "FECoreGaugePressure_Pa": -7.3175207394947E+6,
+      "pressureRelativeError": 2.6374694412945364E-5,
+      "closureNormalizedResidual": 3.145490150184045E-16,
+      "FEStressTensorRMS_Pa": 2.031320500493231E+7,
+      "FEShellDisplacementRMS_m": 3.0923168733904027E-8
+    },
+    {
+      "caseName": "cap_80_2_I_c793a07d",
+      "generatorVersion": "v1",
+      "domainFactor": 80,
+      "meshLevel": 2,
+      "shellNodes": 1241,
+      "shellElements": 384,
+      "displacementRelativeL2": 0.00011625486136578685,
+      "stressCentroidRelativeRMS": 0.00015965497128078663,
+      "analyticCoreGaugePressure_Pa": -7.3173277472114479E+6,
+      "FECoreGaugePressure_Pa": -7.3183165925785E+6,
+      "pressureRelativeError": 0.00013513749844381358,
+      "closureNormalizedResidual": 2.0445685976196E-15,
+      "FEStressTensorRMS_Pa": 2.0315193982625268E+7,
+      "FEShellDisplacementRMS_m": 3.0925931801455841E-8
+    }
+  ]
+}

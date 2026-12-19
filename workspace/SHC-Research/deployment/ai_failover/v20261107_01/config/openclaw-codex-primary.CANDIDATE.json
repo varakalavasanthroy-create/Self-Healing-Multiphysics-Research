@@ -1,0 +1,72 @@
+{
+  "secrets": {
+    "providers": {
+      "shc": {
+        "source": "store"
+      }
+    }
+  },
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "shc-omniroute": {
+        "baseUrl": "http://127.0.0.1:20128/v1",
+        "apiKey": {
+          "source": "store",
+          "provider": "shc",
+          "id": "SHC_ROUTER_API_KEY"
+        },
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "shc-local",
+            "name": "SHC local Ollama via OmniRoute",
+            "contextWindow": 16384,
+            "maxTokens": 512,
+            "reasoning": false,
+            "input": [
+              "text"
+            ],
+            "cost": {
+              "input": 0,
+              "output": 0,
+              "cacheRead": 0,
+              "cacheWrite": 0
+            }
+          }
+        ]
+      }
+    }
+  },
+  "agents": {
+    "defaults": {
+      "workspace": "C:\\Users\\Public\\SHC-Research-AI\\workspace",
+      "model": {
+        "primary": "openai/ACCOUNT_VERIFIED_MODEL_REQUIRED",
+        "fallbacks": [
+          "shc-omniroute/shc-local"
+        ]
+      },
+      "maxConcurrent": 1
+    }
+  },
+  "tools": {
+    "allow": [
+      "read",
+      "session_status"
+    ],
+    "fs": {
+      "workspaceOnly": true
+    },
+    "deny": [
+      "exec",
+      "write",
+      "edit",
+      "browser",
+      "process",
+      "nodes",
+      "cron",
+      "sessions_spawn"
+    ]
+  }
+}

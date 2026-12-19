@@ -1,0 +1,73 @@
+{
+  "start_s": 1.5e-08,
+  "end_s": 1.65e-08,
+  "vent_band_cells": 455,
+  "phases": {
+    "liquid": {
+      "inventory_start_kg_m": 2.370741654050265e-05,
+      "inventory_end_kg_m": 2.370741654050265e-05,
+      "inventory_change_kg_m": -1.5852136413915693e-21,
+      "endpoint_flux_variation_L1_kg_m": 1.0518884991497052e-14,
+      "quadrature": {
+        "left": {
+          "global_net_kg_m": -1.5852135690135812e-21,
+          "global_L1_kg_m": 6.058272914074788e-13,
+          "vent_band_L1_kg_m": 3.5489231329471876e-13,
+          "global_net_relative_to_initial_inventory": -6.686572390987193e-17,
+          "parent_aggregated_global_L1_kg_m": 8.716279036072912e-15,
+          "parent_aggregated_vent_L1_kg_m": 1.424398713175251e-15
+        },
+        "right": {
+          "global_net_kg_m": -1.5852135854440748e-21,
+          "global_L1_kg_m": 5.959875683284816e-13,
+          "vent_band_L1_kg_m": 3.523444664780467e-13,
+          "global_net_relative_to_initial_inventory": -6.686572460292481e-17,
+          "parent_aggregated_global_L1_kg_m": 9.513226419256023e-16,
+          "parent_aggregated_vent_L1_kg_m": 9.513185813531222e-16
+        },
+        "trapezoid": {
+          "global_net_kg_m": -1.5852135938688627e-21,
+          "global_L1_kg_m": 6.008635714412439e-13,
+          "vent_band_L1_kg_m": 3.5357453146350607e-13,
+          "global_net_relative_to_initial_inventory": -6.68657249582899e-17,
+          "parent_aggregated_global_L1_kg_m": 4.817315049220436e-15,
+          "parent_aggregated_vent_L1_kg_m": 1.17137286134499e-15
+        }
+      }
+    },
+    "gas": {
+      "inventory_start_kg_m": 3.988557915346665e-09,
+      "inventory_end_kg_m": 3.988557915346667e-09,
+      "inventory_change_kg_m": 2.001935460010116e-24,
+      "endpoint_flux_variation_L1_kg_m": 1.3284158880974797e-17,
+      "quadrature": {
+        "left": {
+          "global_net_kg_m": 3.1325363944213517e-25,
+          "global_L1_kg_m": 4.9362470949972e-16,
+          "vent_band_L1_kg_m": 3.991073885769415e-16,
+          "global_net_relative_to_initial_inventory": 7.853806967095493e-17,
+          "parent_aggregated_global_L1_kg_m": 1.1007668307033657e-17,
+          "parent_aggregated_vent_L1_kg_m": 1.7988540526763632e-18
+        },
+        "right": {
+          "global_net_kg_m": 3.132096124910135e-25,
+          "global_L1_kg_m": 4.834941205133609e-16,
+          "vent_band_L1_kg_m": 3.981856124004671e-16,
+          "global_net_relative_to_initial_inventory": 7.852703135784625e-17,
+          "parent_aggregated_global_L1_kg_m": 1.2014089397039768e-18,
+          "parent_aggregated_vent_L1_kg_m": 1.2014074952312871e-18
+        },
+        "trapezoid": {
+          "global_net_kg_m": 3.1323159389984075e-25,
+          "global_L1_kg_m": 4.88445045634795e-16,
+          "vent_band_L1_kg_m": 3.985321311196354e-16,
+          "global_net_relative_to_initial_inventory": 7.853254247471952e-17,
+          "parent_aggregated_global_L1_kg_m": 6.0837189428795134e-18,
+          "parent_aggregated_vent_L1_kg_m": 1.4793110961411524e-18
+        }
+      }
+    }
+  },
+  "gas_flux_origin": "Native mixture field minus native liquid field, both previously native face-registered.",
+  "scope": "Postprocessing of V05 rejected refined-mesh endpoint. Two-snapshot integration, not VOF internal transport."
+}

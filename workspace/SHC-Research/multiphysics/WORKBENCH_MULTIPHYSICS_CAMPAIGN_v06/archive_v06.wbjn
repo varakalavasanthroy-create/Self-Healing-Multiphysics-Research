@@ -1,0 +1,10 @@
+import os
+
+here = r"C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06"
+archive = os.path.join(here, "G01_Mode_I_V06.wbpz")
+if os.path.exists(archive):
+    raise RuntimeError("The V06 archive already exists")
+if "Completed two native V06 terminal equilibria" not in open(os.path.join(here,"WORKBENCH_SCALING_SOLVE.log")).read():
+    raise RuntimeError("The two-case native execution is incomplete")
+Save(Overwrite=True)
+Archive(FilePath=archive,IncludeExternalImportedFiles=True,IncludeSkippedFiles=True,IncludeUserFiles=True)

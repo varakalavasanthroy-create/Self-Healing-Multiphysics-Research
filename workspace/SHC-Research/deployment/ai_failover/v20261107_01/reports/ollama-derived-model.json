@@ -1,0 +1,16 @@
+{
+  "request": {
+    "model": "shc-gemma4:16k",
+    "from": "gemma4:e4b",
+    "parameters": {
+      "num_ctx": 16384,
+      "num_predict": 512,
+      "num_thread": 4
+    },
+    "stream": false
+  },
+  "response": {
+    "status": "success"
+  },
+  "weights_downloaded": false
+}

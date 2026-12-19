@@ -1,0 +1,62 @@
+{
+  "scope": "Fixed archived native body force and the common registered face-to-cell Gauss pressure operator.",
+  "limitation": "Local independent face adjustment in a matched 4 micrometre analytical arc band. Outlet and nonselected pressure are pinned. This is an operator diagnostic, without a new Fluent pressure or time step.",
+  "cases": {
+    "V07_triangular": {
+      "case_sha256": "36b1f42d9b604e7a918b94f8dd49cb1706295804544c79149a79b54c5b30c831",
+      "data_sha256": "e53b0a43dd995a5de823bbc1648adc7672b9e0bb98198ae457892b9182528c6f",
+      "results": [
+        {
+          "wall_face_pressure_free": false,
+          "active_face_count": 538,
+          "active_cell_count": 399,
+          "included_frozen_mixed_wall_cells": 10,
+          "weighted_remainder_fraction": 0.8579280446315097,
+          "max_abs_face_pressure_adjustment_Pa": 4147.436466931077,
+          "normal_equation_relative_residual": 3.105884878600864e-13,
+          "base_RMS_N_m3": 1381666156.9513583,
+          "projected_RMS_N_m3": 1185370144.3668115
+        },
+        {
+          "wall_face_pressure_free": true,
+          "active_face_count": 566,
+          "active_cell_count": 399,
+          "included_frozen_mixed_wall_cells": 10,
+          "weighted_remainder_fraction": 0.8334607900496876,
+          "max_abs_face_pressure_adjustment_Pa": 6350.076327705597,
+          "normal_equation_relative_residual": 3.7216256302307634e-13,
+          "base_RMS_N_m3": 1381666156.9513583,
+          "projected_RMS_N_m3": 1151564566.7575953
+        }
+      ]
+    },
+    "V11_wall_quadrilateral": {
+      "case_sha256": "60dde21011a46519c58d060154721853ba8de96526c42503c3698b477e06cbbc",
+      "data_sha256": "968650466e1c429ba823635c80cf6eb4ce32ebd705bcc199f56c4ad7e2c70f49",
+      "results": [
+        {
+          "wall_face_pressure_free": false,
+          "active_face_count": 597,
+          "active_cell_count": 434,
+          "included_frozen_mixed_wall_cells": 14,
+          "weighted_remainder_fraction": 0.6893219675408544,
+          "max_abs_face_pressure_adjustment_Pa": 6792.767654174897,
+          "normal_equation_relative_residual": 3.031722275431021e-13,
+          "base_RMS_N_m3": 915213962.2140448,
+          "projected_RMS_N_m3": 630877089.1542467
+        },
+        {
+          "wall_face_pressure_free": true,
+          "active_face_count": 625,
+          "active_cell_count": 434,
+          "included_frozen_mixed_wall_cells": 14,
+          "weighted_remainder_fraction": 0.6164250324878785,
+          "max_abs_face_pressure_adjustment_Pa": 6834.214132707318,
+          "normal_equation_relative_residual": 3.1399516909705827e-13,
+          "base_RMS_N_m3": 915213962.2140448,
+          "projected_RMS_N_m3": 564160796.3911526
+        }
+      ]
+    }
+  }
+}

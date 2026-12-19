@@ -1,0 +1,21 @@
+{
+  "module": "scripts/interactive_rewrite.py",
+  "stage_sentence_groups": {
+    "s05_tip": [
+      "Within the asymptotic field, stress rises as the crack-tip distance decreases."
+    ],
+    "s07_fit": [
+      "The Legendre fit overlays radial traction.",
+      "Integrate the reconstructed shell stress with volume weights for rupture."
+    ],
+    "s11_constraint": [
+      "The volume penalty starts above 5%.",
+      "The current volume ceiling is 20%."
+    ],
+    "s14_limits": [
+      "The errors check synthetic self-consistency.",
+      "Independent experimental batches were unavailable."
+    ]
+  },
+  "mlx_available": false
+}

@@ -1,0 +1,7 @@
+import os
+
+native_archive=os.path.join(folder,"Stage6_Mechanical.wbpz")
+if os.path.exists(native_archive):
+    raise RuntimeError("Refusing to replace the Workbench archive")
+Save(Overwrite=True)
+Archive(FilePath=native_archive,IncludeExternalImportedFiles=True,IncludeSkippedFiles=True,IncludeUserFiles=True)

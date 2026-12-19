@@ -1,0 +1,75 @@
+{
+  "execution_id": "remaining_stages_validation_v20261116_03",
+  "status": "PASSED_MATHEMATICAL_CROSS_CHECKS",
+  "checks": [
+    {
+      "check": "Independent2x2 Lam\u00e9 boundary solution versus MATLAB",
+      "passed": true,
+      "actual": {
+        "max_absolute_displacement_difference": 6.661338147750939e-15,
+        "AB": [
+          2.181934689940483,
+          2.181934689940483
+        ]
+      }
+    },
+    {
+      "check": "All geometry sensitivity coefficients independently checked",
+      "passed": true,
+      "actual": {
+        "max_coefficient_difference": 7.105427357601002e-15
+      }
+    },
+    {
+      "check": "Spherical radial FE refinement in20 executed MATLAB cases",
+      "passed": true,
+      "actual": {
+        "cases": 20,
+        "finest_original_ratio_stress_error": 0.00285885013401105
+      }
+    },
+    {
+      "check": "Independent DOP853 versus equal-rate closed form",
+      "passed": true,
+      "actual": {
+        "max_error": 4.597433544972773e-12,
+        "rtol": 2e-12,
+        "atol": 2e-14
+      }
+    },
+    {
+      "check": "Observed fourth-order RK4 in nondimensional benchmark",
+      "passed": true,
+      "actual": {
+        "observed_orders": [
+          4.120656942928526,
+          4.06021948566398,
+          4.030082810965306,
+          4.157072208489297,
+          4.077602476644807,
+          4.039090101433989
+        ],
+        "no_physical_rate_assigned": true
+      }
+    },
+    {
+      "check": "Independent series compliance versus18 MATLAB FE bar cases",
+      "passed": true,
+      "actual": {
+        "max_absolute_error": 4.218847493575595e-15,
+        "etaG_computed": false
+      }
+    }
+  ],
+  "physical_validation": "NOT_ESTABLISHED",
+  "source_sha256": {
+    "execution.json": "c288bd8c30cff63008c47d6bff34cf87b7d963433625877907786259a4a9db3b",
+    "kinetics_equal_rate_math_history.csv": "909bfa86baf54e782c802bf305665b886ad5409f87d11f646cb9848b016b4034",
+    "kinetics_RK4_convergence.csv": "7f776c818aee604a342c1da6d418159211663365d94c5015870b851aa905bbd9",
+    "recovery_axial_bar_conditional.csv": "1618d1d0040cc01299bd0710f1d55c6bed880c3f44456d5b144fb8c86df8786c",
+    "shell_conditional_geometry_sensitivity.csv": "7d84be90eee3edf6fd45bc0358c5b3bf4a5ed00126ab3a72c53c9a4d865d7774",
+    "shell_displacement_profile.csv": "4bb31ee34db2f5c4222eae7f64d41c42e4be919dcc526447577e8aca52012d28",
+    "shell_radial_FE_convergence.csv": "f944493b9a83fbbd400178f450a67328470bbf74bd6d34b145fa55adc390e4d7",
+    "shell_stress_profile.csv": "d8fa433ff47f5ac571fbf7501145f69825c21e642b0a8abfcaab31927ec4edc0"
+  }
+}

@@ -1,0 +1,19 @@
+# Run inside the new project. Transfer actual elastic properties from the CDB.
+import os
+import traceback
+
+with open(os.path.join(folder, "engineering_data_transfer.log"), "w") as log:
+    for source_name, analysis_name in (
+            ("Hertz_N08 source", "Hertz N08 - axisymmetric input"),
+            ("Prism_H3_terminal source", "Cracked prism H3 - terminal load")):
+        source = next(s for s in GetAllSystems() if s.DisplayText == source_name)
+        analysis = next(s for s in GetAllSystems() if s.DisplayText == analysis_name)
+        try:
+            src = source.GetComponent(Name="Setup")
+            dst = analysis.GetComponent(Name="Engineering Data")
+            src.TransferData(TargetComponent=dst)
+            dst.Update(AllDependencies=True)
+            log.write("TRANSFERRED " + analysis_name + "\n")
+        except Exception:
+            log.write(traceback.format_exc())
+    Save(Overwrite=True)

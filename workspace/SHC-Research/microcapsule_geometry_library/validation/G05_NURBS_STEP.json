@@ -1,0 +1,22 @@
+[
+  {
+    "case": "G05",
+    "kind": "Mechanical",
+    "status": "FAILED_VOLUME_CHECK",
+    "before_mm3": 0.03053625283039888,
+    "nurbs_mm3": 0.030532618939241214,
+    "after_mm3": 0.030532618939038116,
+    "step_reimport_pass": false,
+    "path": "mechanical\\G05\\G05_Mechanical_NURBS.step"
+  },
+  {
+    "case": "G05",
+    "kind": "Fluent",
+    "status": "FAILED_VOLUME_CHECK",
+    "before_mm3": 0.0028838144634185338,
+    "nurbs_mm3": 0.0028826189883330556,
+    "after_mm3": 1.2726108021781752e-05,
+    "step_reimport_pass": false,
+    "path": "fluent\\G05\\G05_Fluent_NURBS.step"
+  }
+]

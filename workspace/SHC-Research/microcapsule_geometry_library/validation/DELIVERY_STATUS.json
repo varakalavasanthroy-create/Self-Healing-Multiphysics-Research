@@ -1,0 +1,42 @@
+{
+  "execution_id": "geometry_library_20261109",
+  "status": "STEP_REPAIRS_PASS_TWO_LEGACY_EQUIVALENCE_GATES_OPEN",
+  "canonical_CAD_revision": "cad/v6",
+  "design_cases_created": 12,
+  "native_BREP_reimports_passed": 24,
+  "original_STEP_reimports_passed": 14,
+  "original_STEP_reimports_failed": 10,
+  "failed_STEP_cases": [
+    "G05",
+    "G06",
+    "G07",
+    "G10",
+    "G11"
+  ],
+  "preliminary_solid_volume_meshes_created": 36,
+  "preliminary_fluid_volume_meshes_created": 36,
+  "new_geometry_tests_passed": 14,
+  "existing_core_regression_tests_passed": 10,
+  "Mechanical_G01_import": "EXECUTED_4_SOLIDS_PLUS_17_AUXILIARY_SURFACES_REQUIRES_REVIEW",
+  "Mechanical_other_imports": "UNTESTED",
+  "Abaqus_mesh_exports_independent_connectivity_checks_passed": 12,
+  "Abaqus_Mechanical_imports": "UNTESTED",
+  "G12_paired_open_solid_fluid_geometry": "ZERO_OCC_VOLUME_OVERLAP_AND_STEP_REIMPORT_PASSED",
+  "mesh_accuracy": "NOT_ESTABLISHED",
+  "fracture_or_flow_simulated_for_library": false,
+  "experimental_validation": "NOT_ESTABLISHED",
+  "parameter_classification": "USER_APPROVED_GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_MATERIAL_DATA",
+  "deterministic_regeneration_requires_AI_provider": false,
+  "new_Autostart_or_public_network_services": false,
+  "primary_report": "reports/GEOMETRY_LIBRARY_REPORT.md",
+  "per_case_checks": "validation/CASE_STATUS.csv",
+  "STEP_repair_revision": "step_repair_octants_01",
+  "replacement_STEP_roundtrips_passed": 10,
+  "replacement_STEP_roundtrips_failed": 0,
+  "legacy_equivalence_review_cases": [
+    "G06",
+    "G11"
+  ],
+  "replacement_ANSYS_imports": "UNTESTED",
+  "latest_report": "reports/STEP_REPAIR_REPORT_20261109.md"
+}

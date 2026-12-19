@@ -1,0 +1,66 @@
+{
+  "status": "CONDITIONAL_NATIVE_NUMERICAL_COMPARISON_PHYSICAL_STAGE7_OPEN",
+  "Gate_6A_original": "REJECTED",
+  "stationary_Mode_I_10nm": "RETAINED_EXISTING_SCOPE",
+  "physical_Stage7_admitted": false,
+  "physical_PMMA_rupture_admitted": false,
+  "production_hydraulic_or_Fluent_admitted": false,
+  "same_parent_trace_integration_5pct_screen": true,
+  "native_checks": {
+    "16": {
+      "all_native_states_completed": true,
+      "whole_parent_field_below_onset": true,
+      "native_no_damage_at_saved_states": true,
+      "native_gauss_virgin_at_saved_states": true,
+      "pressure_floor": true,
+      "independent_EOS": true,
+      "native_mass_drift": true,
+      "virgin_work_balance": true,
+      "loaded_adaptive_gap_certificate": true,
+      "native_shear_screen": true
+    },
+    "64": {
+      "all_native_states_completed": true,
+      "whole_parent_field_below_onset": true,
+      "native_no_damage_at_saved_states": true,
+      "native_gauss_virgin_at_saved_states": true,
+      "pressure_floor": true,
+      "independent_EOS": true,
+      "native_mass_drift": true,
+      "virgin_work_balance": true,
+      "loaded_adaptive_gap_certificate": true,
+      "native_shear_screen": true
+    }
+  },
+  "conditional_no_initiation_at_saved_states": true,
+  "scope": "Existing G01 epoxy-PMMA solids, conditional cohesive law and sealed gas-liquid cavity, 0 to50nm at five saved states.",
+  "structural_mesh_convergence": "Not established by changing integration alone.",
+  "native_mechanical_time_interpretation": "Static load parameter; no physical strain-rate qualification.",
+  "half_stiffness_specimen_sensitivity": "PREPARED_NOT_EXECUTED",
+  "orientation_independent_whole_face_certificate": {
+    "path": "C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/STAGE7_MODE_I_COMPLETION_v02/WHOLE_FACE_VECTOR_GAP_CERTIFICATE.json",
+    "bytes": 6455,
+    "sha256": "688a92c068a218066de49b25c74f9ef400022e13970bb900d9313b720ee23c2e"
+  },
+  "unsaved_states": "No stronger all-state damage claim than the native saved history supports.",
+  "physical_missing": [
+    "Target epoxy formulation, cure and matched fracture calibration",
+    "Thin PMMA shell failure and curved epoxy-PMMA interface calibration",
+    "Target cavity filling fraction, initial absolute pressure and gas/cavitation response",
+    "Qualified propagation with resolved process zone and validated path"
+  ],
+  "candidate_count": 240,
+  "registry_sha256": "ce6951fa6debd727936a77cdff116b1b76745c411532f6796a4a3d47aaf7dea3",
+  "evidence": [
+    {
+      "path": "C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/STAGE7_MODE_I_COMPLETION_v02/G01_COMPOSITE16_NATIVE_READBACK.json",
+      "bytes": 2055837,
+      "sha256": "7c98d75666209b765768fd53463fefe5f5c91c3829b978b23e263f36724c7085"
+    },
+    {
+      "path": "C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/STAGE7_MODE_I_COMPLETION_v02/G01_COMPOSITE64_NATIVE_READBACK.json",
+      "bytes": 8694484,
+      "sha256": "e82854623399cb0b280c3968d419f199b34d9a4ffe948f1ac0be18a6ea7358df"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "summary": {
+    "request_id": "eb4009c6-1443-486c-980e-d376bb487c64",
+    "exit_code": 0,
+    "status": "ok",
+    "route": "shc-omniroute/shc-local"
+  },
+  "execution_trace": {
+    "winnerProvider": "shc-omniroute",
+    "winnerModel": "shc-local",
+    "attempts": [
+      {
+        "provider": "shc-omniroute",
+        "model": "shc-local",
+        "result": "success",
+        "stage": "assistant"
+      }
+    ],
+    "fallbackUsed": false,
+    "runner": "embedded"
+  },
+  "input_handoff": "restricted temporary file inside approved workspace",
+  "passed": true
+}

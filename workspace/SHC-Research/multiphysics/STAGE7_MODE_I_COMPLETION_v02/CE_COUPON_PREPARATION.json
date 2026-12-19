@@ -1,0 +1,20 @@
+{
+  "native_workdir": "D:/SHC-Research-Backups/STAGE7_MODE_I_COMPLETION_v02/CE_QUADRATURE_COUPON",
+  "inputs": {
+    "configure_hotspot.wbjn": "74f0cc82fbf32b11667699998c0eb4212a7d9a7175e0f44ba86c531f47f0c47f",
+    "configure_hotspot_mechanical.py": "278ca845ccbfe416bc573913800899c9edd7834b3288a54869825c2b576d28b9",
+    "hotspot_post.inp": "c95c2837638d51402fe3cf92ea0ee583b59774c5dad21a4ddea2d7ef89743cfb",
+    "inter204_mode_I.inp": "9d7b0bf794d0307dd32ec56bdf5fb36f9be09efd034e86c31dd2dca891d1a4dc",
+    "inter204_support.cdb": "6134925017be18864f936161a4d47e557c0e34d5b2a73f2ea48726331a2a652e",
+    "INTER204_VERIFICATION_PLAN.json": "c02416fe0b695d40a93e5085733bdba41e2b093e8eec81111abed48d5bd472fb",
+    "solve_hotspot.wbjn": "90c5866a3947301d723e923074cf7221ce58b23c53370be69ec0eb71bb972904",
+    "solve_hotspot_mechanical.py": "55aff90496e7bb15faac99b3e9a7cf64fbdba1f206a20a8d7784b471c9dec2d8"
+  },
+  "CE_scalar_rank": 18,
+  "CE_three_component_rank": 54,
+  "parent_slots": 12,
+  "rigid_and_affine_coordinate_reproduction": true,
+  "quadratic_trace_reproduction": true,
+  "random_virtual_work_checks": 12,
+  "plan": "D:\\SHC-Research-Backups\\STAGE7_MODE_I_COMPLETION_v02\\CE_QUADRATURE_COUPON\\INTER204_VERIFICATION_PLAN.json"
+}

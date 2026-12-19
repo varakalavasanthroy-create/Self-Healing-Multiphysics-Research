@@ -1,0 +1,24 @@
+[
+  {
+    "figure": "05",
+    "source": "SHC-Research\\imports\\analytical-9e20085dd0f6\\07_multiphysics_validation\\STAGE7_pde_convergence.csv",
+    "case": "Stage7 spherical benchmark",
+    "quantity": "Peak shell principal stress",
+    "units": "MPa",
+    "status": "B historical CSV; not rerun",
+    "software": "MATLAB PDE Toolbox, historical report",
+    "sha256": "f47b883b4793cea9a488e46f63f54774795426f94361cc6d198b33556f76f0cf",
+    "processing_script": "figure_generation_scripts/plot_verified_records.py"
+  },
+  {
+    "figure": "07",
+    "source": "SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\STRUCTURAL_EXECUTION.json",
+    "case": "crack_I/II/III at recorded mesh levels",
+    "quantity": "SIF and J benchmark errors",
+    "units": "percent",
+    "status": "B historical execution record; native result matching pending",
+    "software": "ANSYS MAPDL v261 per project records",
+    "sha256": "04303f4712bf37f2c558509021e0b6fdd98b757c992c7c9cec1560d75510ee47",
+    "processing_script": "figure_generation_scripts/plot_verified_records.py"
+  }
+]

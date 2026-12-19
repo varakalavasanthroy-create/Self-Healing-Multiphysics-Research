@@ -1,0 +1,1112 @@
+{
+  "time": 1.0,
+  "exit_code": 0,
+  "errors": 0,
+  "warnings": 204,
+  "pressure_min_Pa": 0.0,
+  "pressure_max_Pa": 5456789.970397949,
+  "conditional_affine_reference_Pa": 5456790.123456789,
+  "native_nodal_reference_Linf": 1.0,
+  "solver_messages": [
+    "45 internal nodes are used for contact elements with Lagrange",
+    "Contact algorithm: Lagrange multiplier method",
+    "Overconstraint may occur.",
+    "Overconstraint may occur for Lagrange multiplier or MPC based contact",
+    "The reasons for possible overconstraint are:"
+  ],
+  "source_RST_sha256": "753781bb7ae3991c9f90de9a9300df19628084441ab177a97a86c11177d474c3",
+  "source_deck_sha256": "09c4172a703e096c9098901b06cf63a4b192c07e5a7afc8dfdb9119685bb4026",
+  "native_fields": [
+    {
+      "element": 770,
+      "lower": [
+        1,
+        2,
+        203,
+        202
+      ],
+      "upper": [
+        1,
+        26,
+        227,
+        202
+      ],
+      "native_pressure_Pa": [
+        0.0,
+        0.02201043436400596,
+        5456789.970397949,
+        0.0
+      ],
+      "status": [
+        1.0,
+        2.0,
+        2.0,
+        1.0
+      ],
+      "native_penetration_m": [
+        7.504542046022166e-36,
+        -3.058555244877372e-20,
+        0.0,
+        1.6366687789415033e-22
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 772,
+      "lower": [
+        2,
+        27,
+        228,
+        203
+      ],
+      "upper": [
+        26,
+        51,
+        252,
+        227
+      ],
+      "native_pressure_Pa": [
+        0.02201043436400596,
+        0.02201043436400596,
+        5456789.970397949,
+        5456789.970397949
+      ],
+      "status": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "native_penetration_m": [
+        -3.058555244877372e-20,
+        -6.117110489754744e-20,
+        -3.752271023011083e-36,
+        0.0
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 774,
+      "lower": [
+        27,
+        52,
+        253,
+        228
+      ],
+      "upper": [
+        51,
+        76,
+        277,
+        252
+      ],
+      "native_pressure_Pa": [
+        0.02201043436400596,
+        0.02201043436400596,
+        5456789.970397949,
+        5456789.970397949
+      ],
+      "status": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "native_penetration_m": [
+        -6.117110489754744e-20,
+        -9.17566638086697e-20,
+        3.752271023011083e-36,
+        -7.504542046022166e-36
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 776,
+      "lower": [
+        52,
+        77,
+        278,
+        253
+      ],
+      "upper": [
+        76,
+        101,
+        302,
+        277
+      ],
+      "native_pressure_Pa": [
+        0.02201043436400596,
+        0.02201043436400596,
+        5456789.970397949,
+        5456789.970397949
+      ],
+      "status": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "native_penetration_m": [
+        -9.17566638086697e-20,
+        -1.2234220979509489e-19,
+        0.0,
+        0.0
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 778,
+      "lower": [
+        77,
+        102,
+        303,
+        278
+      ],
+      "upper": [
+        101,
+        126,
+        327,
+        302
+      ],
+      "native_pressure_Pa": [
+        0.02201043436400596,
+        0.02201043436400596,
+        5456789.970397949,
+        5456789.970397949
+      ],
+      "status": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "native_penetration_m": [
+        -1.2234220979509489e-19,
+        -1.5292776870621714e-19,
+        0.0,
+        -7.504542046022166e-36
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 780,
+      "lower": [
+        102,
+        127,
+        328,
+        303
+      ],
+      "upper": [
+        126,
+        151,
+        352,
+        327
+      ],
+      "native_pressure_Pa": [
+        0.02201043436400596,
+        0.02201043436400596,
+        5456789.970397949,
+        5456789.970397949
+      ],
+      "status": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "native_penetration_m": [
+        -1.5292776870621714e-19,
+        -1.835133276173394e-19,
+        -1.5009084092044332e-35,
+        0.0
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 782,
+      "lower": [
+        127,
+        152,
+        353,
+        328
+      ],
+      "upper": [
+        151,
+        176,
+        377,
+        352
+      ],
+      "native_pressure_Pa": [
+        0.02201043436400596,
+        0.02201043436400596,
+        5456789.970397949,
+        5456789.970397949
+      ],
+      "status": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "native_penetration_m": [
+        -1.835133276173394e-19,
+        -2.140988736037646e-19,
+        0.0,
+        -1.5009084092044332e-35
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 784,
+      "lower": [
+        152,
+        177,
+        378,
+        353
+      ],
+      "upper": [
+        176,
+        201,
+        402,
+        377
+      ],
+      "native_pressure_Pa": [
+        0.02201043436400596,
+        0.02201043436400596,
+        0.02201043436400596,
+        5456789.970397949
+      ],
+      "status": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "native_penetration_m": [
+        -2.140988736037646e-19,
+        -2.4468441959018977e-19,
+        -2.4468441959018977e-19,
+        -7.504542046022166e-36
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 786,
+      "lower": [
+        202,
+        203,
+        404,
+        403
+      ],
+      "upper": [
+        202,
+        227,
+        428,
+        403
+      ],
+      "native_pressure_Pa": [
+        0.0,
+        5456789.970397949,
+        5456789.970397949,
+        0.0
+      ],
+      "status": [
+        1.0,
+        2.0,
+        2.0,
+        1.0
+      ],
+      "native_penetration_m": [
+        1.6366687789415033e-22,
+        0.0,
+        -1.8321641109415545e-39,
+        2.5406808464573297e-23
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 788,
+      "lower": [
+        203,
+        228,
+        429,
+        404
+      ],
+      "upper": [
+        227,
+        252,
+        453,
+        428
+      ],
+      "native_pressure_Pa": [
+        5456789.970397949,
+        5456789.970397949,
+        5456789.970397949,
+        5456789.970397949
+      ],
+      "status": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "native_penetration_m": [
+        0.0,
+        -3.752271023011083e-36,
+        0.0,
+        0.0
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 790,
+      "lower": [
+        228,
+        253,
+        454,
+        429
+      ],
+      "upper": [
+        252,
+        277,
+        478,
+        453
+      ],
+      "native_pressure_Pa": [
+        5456789.970397949,
+        5456789.970397949,
+        5456789.970397949,
+        5456789.970397949
+      ],
+      "status": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "native_penetration_m": [
+        -3.752271023011083e-36,
+        3.752271023011083e-36,
+        1.8321641109415545e-39,
+        -7.32865364116929e-39
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 792,
+      "lower": [
+        253,
+        278,
+        479,
+        454
+      ],
+      "upper": [
+        277,
+        302,
+        503,
+        478
+      ],
+      "native_pressure_Pa": [
+        5456789.970397949,
+        5456789.970397949,
+        5456789.970397949,
+        5456789.970397949
+      ],
+      "status": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "native_penetration_m": [
+        3.752271023011083e-36,
+        0.0,
+        7.32865364116929e-39,
+        0.0
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 794,
+      "lower": [
+        278,
+        303,
+        504,
+        479
+      ],
+      "upper": [
+        302,
+        327,
+        528,
+        503
+      ],
+      "native_pressure_Pa": [
+        5456789.970397949,
+        5456789.970397949,
+        5456789.970397949,
+        5456789.970397949
+      ],
+      "status": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "native_penetration_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 796,
+      "lower": [
+        303,
+        328,
+        529,
+        504
+      ],
+      "upper": [
+        327,
+        352,
+        553,
+        528
+      ],
+      "native_pressure_Pa": [
+        5456789.970397949,
+        5456789.970397949,
+        5456789.970397949,
+        5456789.970397949
+      ],
+      "status": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "native_penetration_m": [
+        0.0,
+        -1.5009084092044332e-35,
+        0.0,
+        0.0
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 798,
+      "lower": [
+        328,
+        353,
+        554,
+        529
+      ],
+      "upper": [
+        352,
+        377,
+        578,
+        553
+      ],
+      "native_pressure_Pa": [
+        5456789.970397949,
+        5456789.970397949,
+        5456789.970397949,
+        5456789.970397949
+      ],
+      "status": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "native_penetration_m": [
+        -1.5009084092044332e-35,
+        0.0,
+        0.0,
+        3.664326820584645e-39
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 800,
+      "lower": [
+        353,
+        378,
+        579,
+        554
+      ],
+      "upper": [
+        377,
+        402,
+        603,
+        578
+      ],
+      "native_pressure_Pa": [
+        5456789.970397949,
+        0.02201043436400596,
+        0.02201043436400596,
+        5456789.970397949
+      ],
+      "status": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "native_penetration_m": [
+        0.0,
+        -2.4468441959018977e-19,
+        -2.4468441959018977e-19,
+        0.0
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 802,
+      "lower": [
+        403,
+        404,
+        605,
+        604
+      ],
+      "upper": [
+        403,
+        428,
+        629,
+        604
+      ],
+      "native_pressure_Pa": [
+        0.0,
+        5456789.970397949,
+        5456789.970397949,
+        0.0
+      ],
+      "status": [
+        1.0,
+        2.0,
+        2.0,
+        1.0
+      ],
+      "native_penetration_m": [
+        2.5406808464573297e-23,
+        -1.8321641109415545e-39,
+        0.0,
+        -1.2647272992347829e-22
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 804,
+      "lower": [
+        404,
+        429,
+        630,
+        605
+      ],
+      "upper": [
+        428,
+        453,
+        654,
+        629
+      ],
+      "native_pressure_Pa": [
+        5456789.970397949,
+        5456789.970397949,
+        5456789.970397949,
+        5456789.970397949
+      ],
+      "status": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "native_penetration_m": [
+        -1.8321641109415545e-39,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 806,
+      "lower": [
+        429,
+        454,
+        655,
+        630
+      ],
+      "upper": [
+        453,
+        478,
+        679,
+        654
+      ],
+      "native_pressure_Pa": [
+        5456789.970397949,
+        5456789.970397949,
+        5456789.970397949,
+        5456789.970397949
+      ],
+      "status": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "native_penetration_m": [
+        0.0,
+        1.8321641109415545e-39,
+        0.0,
+        0.0
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 808,
+      "lower": [
+        454,
+        479,
+        680,
+        655
+      ],
+      "upper": [
+        478,
+        503,
+        704,
+        679
+      ],
+      "native_pressure_Pa": [
+        5456789.970397949,
+        5456789.970397949,
+        5456789.970397949,
+        5456789.970397949
+      ],
+      "status": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "native_penetration_m": [
+        1.8321641109415545e-39,
+        7.32865364116929e-39,
+        0.0,
+        0.0
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 810,
+      "lower": [
+        479,
+        504,
+        705,
+        680
+      ],
+      "upper": [
+        503,
+        528,
+        729,
+        704
+      ],
+      "native_pressure_Pa": [
+        5456789.970397949,
+        5456789.970397949,
+        5456789.970397949,
+        5456789.970397949
+      ],
+      "status": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "native_penetration_m": [
+        7.32865364116929e-39,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 812,
+      "lower": [
+        504,
+        529,
+        730,
+        705
+      ],
+      "upper": [
+        528,
+        553,
+        754,
+        729
+      ],
+      "native_pressure_Pa": [
+        5456789.970397949,
+        5456789.970397949,
+        5456789.970397949,
+        5456789.970397949
+      ],
+      "status": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "native_penetration_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 814,
+      "lower": [
+        529,
+        554,
+        755,
+        730
+      ],
+      "upper": [
+        553,
+        578,
+        779,
+        754
+      ],
+      "native_pressure_Pa": [
+        5456789.970397949,
+        5456789.970397949,
+        5456789.970397949,
+        5456789.970397949
+      ],
+      "status": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "native_penetration_m": [
+        0.0,
+        0.0,
+        0.0,
+        3.664326820584645e-39
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 816,
+      "lower": [
+        554,
+        579,
+        780,
+        755
+      ],
+      "upper": [
+        578,
+        603,
+        804,
+        779
+      ],
+      "native_pressure_Pa": [
+        5456789.970397949,
+        0.02201043436400596,
+        0.02201043436400596,
+        5456789.970397949
+      ],
+      "status": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "native_penetration_m": [
+        0.0,
+        -2.4468441959018977e-19,
+        -2.4468441959018977e-19,
+        0.0
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 818,
+      "lower": [
+        604,
+        605,
+        806,
+        805
+      ],
+      "upper": [
+        604,
+        629,
+        830,
+        805
+      ],
+      "native_pressure_Pa": [
+        0.0,
+        5456789.970397949,
+        0.02201043436400596,
+        0.0
+      ],
+      "status": [
+        1.0,
+        2.0,
+        2.0,
+        1.0
+      ],
+      "native_penetration_m": [
+        -1.2647272992347829e-22,
+        0.0,
+        -3.058555244877372e-20,
+        7.504542046022166e-36
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 820,
+      "lower": [
+        605,
+        630,
+        831,
+        806
+      ],
+      "upper": [
+        629,
+        654,
+        855,
+        830
+      ],
+      "native_pressure_Pa": [
+        5456789.970397949,
+        5456789.970397949,
+        0.02201043436400596,
+        0.02201043436400596
+      ],
+      "status": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "native_penetration_m": [
+        0.0,
+        0.0,
+        -6.117110489754744e-20,
+        -3.058555244877372e-20
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 822,
+      "lower": [
+        630,
+        655,
+        856,
+        831
+      ],
+      "upper": [
+        654,
+        679,
+        880,
+        855
+      ],
+      "native_pressure_Pa": [
+        5456789.970397949,
+        5456789.970397949,
+        0.02201043436400596,
+        0.02201043436400596
+      ],
+      "status": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "native_penetration_m": [
+        0.0,
+        0.0,
+        -9.17566638086697e-20,
+        -6.117110489754744e-20
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 824,
+      "lower": [
+        655,
+        680,
+        881,
+        856
+      ],
+      "upper": [
+        679,
+        704,
+        905,
+        880
+      ],
+      "native_pressure_Pa": [
+        5456789.970397949,
+        5456789.970397949,
+        0.02201043436400596,
+        0.02201043436400596
+      ],
+      "status": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "native_penetration_m": [
+        0.0,
+        0.0,
+        -1.2234220979509489e-19,
+        -9.17566638086697e-20
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 826,
+      "lower": [
+        680,
+        705,
+        906,
+        881
+      ],
+      "upper": [
+        704,
+        729,
+        930,
+        905
+      ],
+      "native_pressure_Pa": [
+        5456789.970397949,
+        5456789.970397949,
+        0.02201043436400596,
+        0.02201043436400596
+      ],
+      "status": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "native_penetration_m": [
+        0.0,
+        0.0,
+        -1.5292776870621714e-19,
+        -1.2234220979509489e-19
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 828,
+      "lower": [
+        705,
+        730,
+        931,
+        906
+      ],
+      "upper": [
+        729,
+        754,
+        955,
+        930
+      ],
+      "native_pressure_Pa": [
+        5456789.970397949,
+        5456789.970397949,
+        0.02201043436400596,
+        0.02201043436400596
+      ],
+      "status": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "native_penetration_m": [
+        0.0,
+        0.0,
+        -1.835133276173394e-19,
+        -1.5292776870621714e-19
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 830,
+      "lower": [
+        730,
+        755,
+        956,
+        931
+      ],
+      "upper": [
+        754,
+        779,
+        980,
+        955
+      ],
+      "native_pressure_Pa": [
+        5456789.970397949,
+        5456789.970397949,
+        0.02201043436400596,
+        0.02201043436400596
+      ],
+      "status": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "native_penetration_m": [
+        0.0,
+        0.0,
+        -2.140988736037646e-19,
+        -1.835133276173394e-19
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    },
+    {
+      "element": 832,
+      "lower": [
+        755,
+        780,
+        981,
+        956
+      ],
+      "upper": [
+        779,
+        804,
+        1005,
+        980
+      ],
+      "native_pressure_Pa": [
+        5456789.970397949,
+        0.02201043436400596,
+        0.02201043436400596,
+        0.02201043436400596
+      ],
+      "status": [
+        2.0,
+        2.0,
+        2.0,
+        2.0
+      ],
+      "native_penetration_m": [
+        0.0,
+        -2.4468441959018977e-19,
+        -2.4468441959018977e-19,
+        -2.140988736037646e-19
+      ],
+      "provenance": "UNSMOOTHED_NATIVE_NODAL_RECORDS"
+    }
+  ],
+  "original_Gate6A": "REJECTED",
+  "frictionless_patch_not_capsule": true,
+  "adoption": "NOT_ADMITTED; inspect native overconstraint/fallback messages and boundary pressure. A single coarse result cannot establish original convergence."
+}

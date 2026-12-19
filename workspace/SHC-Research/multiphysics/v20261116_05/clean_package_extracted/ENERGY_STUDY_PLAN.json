@@ -1,0 +1,20 @@
+{
+  "utc": "2026-11-16T10:11:31.418827+00:00",
+  "created_before_solves": true,
+  "mesh_levels": [
+    0,
+    1,
+    2
+  ],
+  "shifts_m": [
+    -2e-06,
+    0,
+    2e-06
+  ],
+  "fine_half_shifts_m": [
+    -1e-06,
+    1e-06
+  ],
+  "loading": "fixed outer displacements; no applied traction/force; Pi=U and external applied work=0; reaction work checked as 2U, not subtracted from Pi",
+  "criterion_file_sha256": "535129fede7b49f896c55a21a34e23504e1c699a70fabbb6a61711e2ef1a285e"
+}

@@ -1,0 +1,22 @@
+{
+  "status": "CONDITIONAL_ELASTIC_SCREEN_ONLY",
+  "mesh_status": "coarse",
+  "sources": {
+    "C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/STAGE7_MODE_I_COMPLETION_v01/G01_NATIVE_EXACT_OPENING_MARGIN.json": "ce8a490708fef1d2ca02414b9ac5ec3115b28f35b884b66dcb6eb6714f8b6a1e",
+    "C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_NATIVE_READBACK.json": "1550365ed3daef32490dac81249e01bc6ce24447c9729ea351c2ab022e240976",
+    "C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/FULL_NEWTON_RETRY/MECHANICAL_V10_PLAN.json": "83125127633063a436a4c17fa785af5d406f8a1b27499af3972370422071ab00"
+  },
+  "cavity_reference_volume_m3": 2.865411560519375e-12,
+  "holdout_50nm_actual_pressure_Pa": 44978.6301200997,
+  "holdout_50nm_predicted_pressure_Pa": 44931.486532373776,
+  "holdout_50nm_pressure_error_Pa": -47.14358772592095,
+  "holdout_50nm_opening_relative_error": -1.6133754125680078e-05,
+  "normalized_fit_condition_number": 29.31525286489415,
+  "historical_pressure_floor_Pa": 30000,
+  "extrapolated_support_separation_at_floor_m": 8.281374286896703e-08,
+  "extrapolated_peak_opening_at_floor_m": 1.1733169242544615e-10,
+  "extrapolated_virgin_onset_pressure_Pa": 34354.190839948875,
+  "extrapolated_virgin_onset_support_separation_m": 7.074810141723358e-08,
+  "next_native_load_approved": false,
+  "scope": "A fitted intact linear structural response couples to the same conditional closed-cavity EOS. Cavity state, law, load, and onset outside the saved range are extrapolated. This does not qualify target propagation, actual cavitation, or a higher Workbench load."
+}

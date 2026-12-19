@@ -1,0 +1,12 @@
+{
+  "modified_from_verified_archive": [
+    "open-sse/services/combo.ts",
+    "package-lock.json",
+    "src/sse/handlers/chat.ts"
+  ],
+  "selected_added_build_or_audit_files": [
+    "open-sse/services/shcAudit.ts",
+    "next-env.d.ts"
+  ],
+  "explanation": "Authentication header bypass removed, metadata-only native combo audit, security dependency lock update; Next build may update its TypeScript support files."
+}

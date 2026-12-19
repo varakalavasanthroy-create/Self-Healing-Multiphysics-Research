@@ -1,0 +1,18 @@
+[
+  {"id":"s01_open","stage":1,"before":"A crack approaching a microcapsule changes the stress in its shell."},
+  {"id":"s01_release","stage":1,"before":"Shell rupture can release the healing agent into the crack."},
+  {"id":"s01_scope","stage":1,"before":"The model predicts shell stress, rupture probability and curing behaviour."},
+  {"id":"s05_tip","stage":5,"before":"Within the asymptotic field, stress rises as the crack-tip distance decreases."},
+  {"id":"s06_boundary","stage":6,"before":"Match radial displacement and normal traction at both interfaces."},
+  {"id":"s06_load","stage":6,"before":"The plotted radial and hoop stresses include directional loading."},
+  {"id":"s07_fit","stage":7,"before":"The Legendre fit overlays radial traction. Integrate the reconstructed shell stress with volume weights for rupture."},
+  {"id":"s08_encounter","stage":8,"before":"Encounter is geometric. Rupture depends on stress and strength."},
+  {"id":"s08_cure","stage":8,"before":"Healing requires agent release and curing."},
+  {"id":"s09_mean","stage":9,"before":"More samples improve the estimated mean. Individual capsule sizes still vary."},
+  {"id":"s10_scope","stage":10,"before":"The ranking applies to the archived rupture model and its assigned uncertainty distributions."},
+  {"id":"s11_grid","stage":11,"before":"The desktop grid returned six nondominated designs from 27 candidates."},
+  {"id":"s11_constraint","stage":11,"before":"The volume penalty starts above 5%. The current volume ceiling is 20%."},
+  {"id":"s13_limits","stage":13,"before":"The curves describe chemical state. Mechanical recovery requires separate evidence."},
+  {"id":"s13_result","stage":13,"before":"Conversion precedes network growth in the fitted synthetic model."},
+  {"id":"s14_limits","stage":14,"before":"The errors check synthetic self-consistency. Independent experimental batches were unavailable."}
+]

@@ -1,0 +1,40 @@
+{
+  "scope": "New reductions of existing native fields/face flux; no controlled solver experiment or causal proof",
+  "gas_material_definition": {
+    "name": "air",
+    "chemical_formula": "",
+    "density": {
+      "option": "value",
+      "value": 1.225
+    },
+    "viscosity": {
+      "option": "value",
+      "value": 1.7894e-05
+    }
+  },
+  "gas_density_model": "Constant1.225kg/m3 in saved native setup; no compressible sealed-gas EOS",
+  "gas_connectivity_definition": "Thresholded gas-rich cell graph to original pressure outlets; disconnected components depend on alpha threshold and discretization. Not automatic evidence of physically trapped gas.",
+  "at_30us": {
+    "step": 1200,
+    "time_s": 3.000000000000052e-05,
+    "native_liquid_net_into_crack_m3_s": -1.557284687043983e-11,
+    "positive_contributions_m3_s": 2.3963636139984084e-11,
+    "negative_contributions_m3_s": -3.9536483010423916e-11,
+    "abs_flux_weighted_adjacent_cell_delta_p_Pa": 89.94280839743149,
+    "active_face_flux_fraction_aligned_with_neighbor_pressure_gradient": 0.38989562121682275,
+    "interpretation": "Adjacent CELL pressure difference includes interfacial pressure jump; it is not a native pressure-work/curvature balance",
+    "disconnected_gasrich_volume_m3_alpha_le_0p01": 0.0,
+    "disconnected_gasrich_cells_alpha_le_0p01": 0,
+    "disconnected_gasrich_volume_m3_alpha_le_0p05": 0.0,
+    "disconnected_gasrich_cells_alpha_le_0p05": 0,
+    "disconnected_gasrich_volume_m3_alpha_le_0p1": 0.0,
+    "disconnected_gasrich_cells_alpha_le_0p1": 0
+  },
+  "unique_reverse_flow_cause": "NOT_IDENTIFIED",
+  "native_curvature_field_available_in_prior_public_scalar_metadata": false,
+  "next_discriminants": [
+    "Matched spatial/temporal solves; existing campaign retains authority",
+    "Native curvature/surface-force pressure-balance validation before attributing pressure-gradient alignment to capillarity",
+    "Dynamic contact-line measurements; do not infer from a fixed60degree setting"
+  ]
+}

@@ -1,0 +1,7 @@
+﻿quantity,value,unit,evidence,limitation
+Contact angle units,60,degree,Native state_with_units pi/3 rad,Static value verified; target measurement/dynamic wetting still missing
+Regional centroid vs clipping difference at30us,-3.769073254697285,percent,Independent cell-constant triangle clipping,Not an interval estimate or replacement acceptance definition
+5ns/7.5ns relative volume difference at9us,0.15040951207733175,percent,Same original L1/2CPU completed runs,Two temporal levels only; no convergence order
+Sparse native face-flux integral mismatch,-0.5198755593110934,percent,31samples/1us cadence; native oriented phase2 flux,Trapezoid sampling error mixed with time-level differences; not exact per-step conservation
+Controlled spatial uncertainty,,NOT_IDENTIFIED,WAITING_FOR_APPLICATION_EXIT_OR_RESOURCES,Three actual meshes prepared; actual solver state controls execution status
+Material and model-form uncertainty,,NOT_IDENTIFIED,Calibration requirements/source applicability CSV,No fabricated parameter distributions or confidence intervals

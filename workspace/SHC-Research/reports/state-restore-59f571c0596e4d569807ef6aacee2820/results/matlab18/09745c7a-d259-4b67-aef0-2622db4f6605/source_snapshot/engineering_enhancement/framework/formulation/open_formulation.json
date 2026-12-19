@@ -1,0 +1,10 @@
+{
+  "source": "User confirmation during all-phase continuation",
+  "target": {"matrix": "epoxy", "shell": "PMMA", "proposed_core": "DCPD"},
+  "status": "OPEN_TARGET_FORMULATION",
+  "dcpd": {"grade": null, "endo_mole_fraction": null, "exo_mole_fraction": null, "purity_inhibitor": null},
+  "metathesis_catalyst": {"identity": null, "generation": null, "loading_value": null, "loading_unit": null, "location": null},
+  "calibration": {"ROMP": "NOT_CALIBRATED", "viscosity": "NOT_CALIBRATED", "gelation": "NOT_CALIBRATED", "mode_dependent_recovery": "NOT_CALIBRATED"},
+  "example_parameters": "Synthetic software verification fixtures only; do not promote to target experimental inputs",
+  "permitted_current_work": ["mathematical verification", "MATLAB testing", "fracture mechanics development", "ANSYS workflow preparation"]
+}

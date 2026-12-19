@@ -1,0 +1,59 @@
+{
+  "native_receipts": [
+    {
+      "event": {
+        "schema_version": 1,
+        "component": "OpenClaw.supported.fallback",
+        "event": "model_result",
+        "timestamp": "2026-11-07T07:43:04.963237+00:00",
+        "request_id": "56c8547d-3457-4a91-8b21-2577fd59e7fd",
+        "combo": "SHC_OPENCLAW_CONTROLLED_SIMULATION",
+        "simulation": true,
+        "primary_model": "shc-simulator-70d02964/SIMULATED-PRIMARY",
+        "selected_model": "shc-omniroute/shc-local",
+        "response_verified": true,
+        "fallback_succeeded": true,
+        "primary_verified": false,
+        "failure": {
+          "status": 429,
+          "reason": "billing"
+        },
+        "evidence": "OpenClaw terminalReceipt + executionTrace; completed text result"
+      },
+      "notification_transition": null
+    },
+    {
+      "event": {
+        "schema_version": 1,
+        "component": "OpenClaw.supported.fallback",
+        "event": "model_result",
+        "timestamp": "2026-11-07T07:43:04.976326+00:00",
+        "request_id": "ea9cc6d1-a7cb-48f7-b1cd-e4beb568abdb",
+        "combo": "SHC_OPENCLAW_CONTROLLED_SIMULATION",
+        "simulation": true,
+        "primary_model": "shc-simulator-70d02964/SIMULATED-PRIMARY",
+        "selected_model": "shc-simulator-70d02964/SIMULATED-PRIMARY",
+        "response_verified": true,
+        "fallback_succeeded": false,
+        "primary_verified": true,
+        "failure": null,
+        "evidence": "OpenClaw terminalReceipt + executionTrace; completed text result"
+      },
+      "notification_transition": {
+        "kind": "provider_recovery",
+        "route": "SHC_OPENCLAW_CONTROLLED_SIMULATION",
+        "model": "shc-simulator-70d02964/SIMULATED-PRIMARY",
+        "primary_model": "shc-simulator-70d02964/SIMULATED-PRIMARY",
+        "failure_category": "recovered_after_verified_success",
+        "fallback_succeeded": false,
+        "reset_time": null,
+        "simulation": true,
+        "component": "OpenClaw.supported.fallback",
+        "request_id": "ea9cc6d1-a7cb-48f7-b1cd-e4beb568abdb",
+        "transition_id": 5
+      }
+    }
+  ],
+  "primary_is_simulated": true,
+  "real_codex_quota_untouched": true
+}

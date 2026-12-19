@@ -1,0 +1,57 @@
+{
+  "label": "weibull_inference",
+  "matlabVersion": "26.1.0.3346908 (R2026a) Update 5",
+  "executedAtUTC": "2026-11-16T02:21:04Z",
+  "total": 6,
+  "passed": 6,
+  "failed": 0,
+  "incomplete": 0,
+  "status": "PASSED",
+  "scientificValidation": "NOT_EXECUTED",
+  "criteria": [
+    {
+      "names": "testPhase11Weibull/testExactRightIntervalClosedForms",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0819027
+    },
+    {
+      "names": "testPhase11Weibull/testNonuniformVolumeQuadrature",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0194112
+    },
+    {
+      "names": "testPhase11Weibull/testRareIntervalAvoidsSubtractiveCancellation",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0079733999999999985
+    },
+    {
+      "names": "testPhase11Weibull/testHeldOutAndIncompleteRealInputRejected",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0143553
+    },
+    {
+      "names": "testPhase11Weibull/testAllCensoredFitRejected",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0149742
+    },
+    {
+      "names": "testPhase11Weibull/testSyntheticFitRecoversDeterministicQuantileFixture",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.39001640000000004
+    }
+  ],
+  "csvPath": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_03\\portable\\IMPROVED_MATLAB_FRAMEWORK\\..\\executions\\run_18cb616e-29fa-4ed1-b84a-65b0b9a8599c\\portable_regression\\weibull_inference_f9e9bcf2-98cc-45f1-9750-2c79a65d241d.csv",
+  "jsonPath": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_03\\portable\\IMPROVED_MATLAB_FRAMEWORK\\..\\executions\\run_18cb616e-29fa-4ed1-b84a-65b0b9a8599c\\portable_regression\\weibull_inference_f9e9bcf2-98cc-45f1-9750-2c79a65d241d.json"
+}

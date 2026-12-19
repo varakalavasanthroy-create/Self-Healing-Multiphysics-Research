@@ -1,0 +1,24 @@
+{
+  "prefect_id": "d474552b-fb2e-44c7-8c3a-2a255185bc13",
+  "status": "RUNNING_NATIVE_TIME_DIAGNOSTIC",
+  "date_utc": "2026-11-10T11:36:23.457918+00:00",
+  "reference": "CFD01_L1_A01",
+  "candidate": "CFD01_L1_A02",
+  "scope": "Same fixed mesh, material inputs, initial state and2CPU; dt5ns versus7.5ns through9us. Two levels only; no order/GCI or convergence-pass claim.",
+  "original_acceptance_unchanged": true,
+  "other_crack_cases": "BLOCKED_PENDING_UPSTREAM_NUMERICAL_ACCEPTANCE",
+  "mechanical_rupture": "BLOCKED_MISSING_TARGET_FAILURE_LAW",
+  "curing": "BLOCKED_MISSING_APPROVED_CATALYST_KINETICS",
+  "recovery": "BLOCKED_MISSING_HEALED_MATERIAL_OR_INTERFACE_DATA",
+  "automatic_retries": 0,
+  "capillary_dt_bound_s": 7.774821519184682e-09,
+  "mesh_sha256": {
+    "CFD01_fluent.msh": "473091c5ce28bd0bd3bc50aec45c8cb2a37184371db1faac76a9824519408d01",
+    "CFD01_gmsh.msh": "c20b4aaf94e7c7c65e8a057a593e693002309ed612c2532ff8e642235d3fbc95",
+    "geometry.json": "1560d05a837f5a4351409755dcb645d1aa63189424b6b44160c299834c30576c",
+    "geometry_source_snapshot.py": "5043a0782b19b8e5fdfa10462800774efb45918c3a8ceeafbd197966b9b0b8a8",
+    "topology.npz": "aff6a6a24b0a6d065439ac95dcf8bc153309f8848ed0505c9af04800f834b3e3"
+  },
+  "native_source_sha256": "2321585f6f8c9e92d237533184ce64b9cf88359c7a678dfc12e7016f207b2650",
+  "local_review": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\19_local_llm_continuation\\5ce681cc-7a91-43c7-9ae9-3f1170b4f7c3"
+}

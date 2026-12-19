@@ -1,0 +1,36 @@
+{
+  "utc": "2026-11-16T10:16:01.805569+00:00",
+  "command": [
+    "C:/Program Files/ANSYS Inc/v261/ansys/bin/winx64/ANSYS261.exe",
+    "-b",
+    "-smp",
+    "-np",
+    "2",
+    "-m",
+    "1024",
+    "-j",
+    "crack",
+    "-i",
+    "crack.inp",
+    "-o",
+    "solver.out"
+  ],
+  "cwd": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_05\\official_VM256_2D",
+  "deck_sha256": "d9136c89bc96176f502aa115ad7df07e11b2f1d4b4ed241ebcc67f3f4c682c95",
+  "available_ram_bytes": 20721934336,
+  "status": "SOLVED_NOT_QUALIFIED",
+  "pid": 24156,
+  "exit_code": 0,
+  "errors": 0,
+  "warnings": 5,
+  "hashes": {
+    "crack.err": "5bf02e820edeb17d14a0359767a7467108cc005084c6cb64a9ffdaede63f32d0",
+    "crack.inp": "d9136c89bc96176f502aa115ad7df07e11b2f1d4b4ed241ebcc67f3f4c682c95",
+    "crack.rst": "73d450bae1eb77639ac26194356f5e75ba21d508652bbc96aa74d92139ba1aeb",
+    "domains_after.txt": "a06a004395dcc9974ca746a149647ea26d8f0c6f73b4c71df65e9b1846d08ca1",
+    "domains_before.txt": "a06a004395dcc9974ca746a149647ea26d8f0c6f73b4c71df65e9b1846d08ca1",
+    "official_full_listing.txt": "c4a71f3aaf93cd57ad5db8ba9341b52fee7d86c9a3cf74e6bcc1580613260a57",
+    "official_values.txt": "4387956fbd890bc335b2c4e4ed52f22f5c8ba45d31ef5742fe61b0505cb16d4d",
+    "solver.out": "ff461e8b2f4715376fa2be87f6c362dad1ef071e44032442acbd94ecafe74de8"
+  }
+}

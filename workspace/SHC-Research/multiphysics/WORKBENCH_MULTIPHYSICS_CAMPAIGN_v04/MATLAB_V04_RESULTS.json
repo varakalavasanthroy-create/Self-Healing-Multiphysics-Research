@@ -1,0 +1,68 @@
+{
+  "matlab_version": "26.1.0.3346908 (R2026a) Update 5",
+  "regression_assertions": "PASS",
+  "G01_native_geometry_cavity_checks": [
+    {
+      "level": 0,
+      "initial_volume_m3": 2.8654115605193642E-12,
+      "deformed_volume_m3": 2.8654685664539495E-12,
+      "delta_volume_m3": 5.7005934585278916E-17,
+      "first_variation_volume_m3": 5.7011339001072911E-17,
+      "pressure_from_first_variation_Pa": -29844.581378777279,
+      "pressure_from_deformed_geometry_Pa": -29841.455408664773,
+      "native_pressure_Pa": -29820.728455464188,
+      "pressure_relative_difference": -0.00079987728498026036,
+      "volume_based_inner_radius_change_m": 5.84307857428982E-10,
+      "native_crack_opening_m": 8.3200619506116257E-9,
+      "crack_opening_to_boundary_ratio": 0.83200619506116258,
+      "sealed_liquid_energy_J": 8.5073977316528981E-13,
+      "native_assembly_energy_J": 4.2337485044422618E-11
+    },
+    {
+      "level": 1,
+      "initial_volume_m3": 2.8674139042372145E-12,
+      "deformed_volume_m3": 2.8674709611183893E-12,
+      "delta_volume_m3": 5.7056881174773192E-17,
+      "first_variation_volume_m3": 5.7062288143190693E-17,
+      "pressure_from_first_variation_Pa": -29850.393097523705,
+      "pressure_from_deformed_geometry_Pa": -29847.267652051374,
+      "native_pressure_Pa": -29831.730588841248,
+      "pressure_relative_difference": -0.00062559255913358926,
+      "volume_based_inner_radius_change_m": 5.8455776308884155E-10,
+      "native_crack_opening_m": 8.3333364923344037E-9,
+      "crack_opening_to_boundary_ratio": 0.83333364923344033,
+      "sealed_liquid_energy_J": 8.51665866059204E-13,
+      "native_assembly_energy_J": 4.2295708368288722E-11
+    }
+  ],
+  "uncracked_shell_reference": {
+    "scope": "G01 radii and material constants, independent intact sphere under 1 MPa tensile mean stress",
+    "core_pressure_Pa": -682472.91059995093,
+    "outer_radial_displacement_m": 1.3285802341037476E-8,
+    "inner_hoop_stress_Pa": 1.1518987221237288E+6
+  },
+  "homogeneous_open_reference": {
+    "scope": "Global energy release, straight front, homogeneous plane-strain reference only",
+    "native_G_J_m2": 3.2385300911385446,
+    "analytical_G_J_m2": 3.2432324159118164,
+    "relative_difference": 0.0014498883121053519,
+    "analytical_K_Pa_sqrt_m": 112099.82432795857,
+    "analytical_max_opening_m": 2.0647058823529415E-6
+  },
+  "A03_analytical_scales": {
+    "scope": "Ideal prewetted finite reservoir and parallel slit. Neither actual meniscus pressure nor a G01 hydraulic connection.",
+    "neck_capillary_pressure_Pa": 3200.0000000000005,
+    "vent_capillary_pressure_Pa": 1600.0000000000005,
+    "independent_planar_droplet_jump_Pa": 362.81179138321994,
+    "neck_hydraulic_resistance_Pa_s_m3": 2.0408163265306062E+12,
+    "flow_at_checkpoint_m3_s": 1.5617653828636126E-9,
+    "ideal_front_at_checkpoint_m": 1.9960159204453344E-8,
+    "ideal_filled_at_checkpoint_m3": 2.3473147224437136E-17,
+    "stop_time_s": 0.0031499999999999992,
+    "capillary_inertial_time_neck_s": 5.5056788863863109E-6,
+    "capillary_viscous_time_neck_s": 1.25E-6,
+    "diagnostic_velocity_scope": "V03 original failed 16.5 ns step. Scale indicator only.",
+    "capillary_number_at_native_reported_max": 0.070104404417307434,
+    "Reynolds_number_at_native_reported_max": 1.3600254456957643
+  }
+}

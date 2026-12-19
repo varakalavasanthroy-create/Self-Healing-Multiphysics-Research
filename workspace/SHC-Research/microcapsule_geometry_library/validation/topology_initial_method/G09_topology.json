@@ -1,0 +1,50 @@
+{
+  "case": "G09",
+  "closure": {
+    "1": {
+      "free_topological_edges": 2,
+      "closed_boundary": false
+    },
+    "2": {
+      "free_topological_edges": 2,
+      "closed_boundary": false
+    },
+    "3": {
+      "free_topological_edges": 2,
+      "closed_boundary": false
+    },
+    "4": {
+      "free_topological_edges": 4,
+      "closed_boundary": false
+    },
+    "5": {
+      "free_topological_edges": 4,
+      "closed_boundary": false
+    },
+    "6": {
+      "free_topological_edges": 4,
+      "closed_boundary": false
+    },
+    "7": {
+      "free_topological_edges": 4,
+      "closed_boundary": false
+    },
+    "8": {
+      "free_topological_edges": 2,
+      "closed_boundary": false
+    }
+  },
+  "main_crack_intersection_z0": {
+    "CAPSULE_SHELL": {
+      "intersection_length_mm": 0.012266953224042858,
+      "intersects": true
+    },
+    "CAPSULE_CORE": {
+      "intersection_length_mm": 0.20305294100393295,
+      "intersects": true
+    }
+  },
+  "branch_interface_imprint_status": "REQUIRES_MECHANICAL_PAIRING",
+  "watertight_check_scope": "Closed topological edge loops and positive BREP volume, not a general CAD-kernel validity certificate",
+  "simulation": false
+}

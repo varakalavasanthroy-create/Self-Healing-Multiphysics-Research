@@ -1,0 +1,22 @@
+{
+  "recorded_before_independent_J_evaluation": true,
+  "scope": "Homogeneous stationary isotropic small-strain benchmarks only. These criteria never admit capsule damage/contact/release.",
+  "supported_interpolant": "8-node trilinear HEX8 and documented 6-node prism collapse; enhanced internal modes are not claimed recovered",
+  "domains_m": [[0.000125,0.00025],[0.000125,0.0005],[0.000125,0.00075]],
+  "front_sampling": "middle-half interior front nodes; local piecewise-linear front hat with zero support at physical ends",
+  "gauss_orders": [2,3,4],
+  "unit_patch_invariance_relative_tolerance": 1e-10,
+  "fine_J_reference_error_max": 0.05,
+  "fine_J_native_error_max": 0.05,
+  "fine_domain_spread_max": 0.03,
+  "fine_middle_change_max": 0.02,
+  "quadrature_4_vs_3_change_max": 0.01,
+  "fine_reconstructed_native_energy_error_max": 0.02,
+  "fine_annular_mean_stress_error_max": 0.05,
+  "energy_release_vs_J_error_max": 0.05,
+  "energy_release_half_step_change_max": 0.02,
+  "native_energy_vs_half_reaction_work_error_max": 1e-5,
+  "mesh_trend": "Fine error smaller than coarse; nonmonotonic intermediate results explicitly disclosed; no convergence order from change alone",
+  "quality": "Positive quadrature Jacobians required; native shape warnings and per-domain conditioning retained. No universal aspect-ratio pass cutoff.",
+  "rationale": "5% screens resolve consistency of first-order FE reconstructed fields without claiming material validation; 3% domain spread, 2% mesh/energy-step and 1% quadrature screens separate error sources. Field-equivalence tests are mandatory because KEYOPT(2)=2 includes inaccessible enhanced modes. Thresholds are not changed after evaluation."
+}

@@ -1,0 +1,51 @@
+{
+  "status": "ILLUSTRATIVE_PLANNING_NOT_TARGET_SAMPLE_SIZE",
+  "informationPerIndependentFailure": [
+    [
+      16,
+      -1.6911373403938685
+    ],
+    [
+      -1.6911373403938685,
+      1.8236806608528793
+    ]
+  ],
+  "assumedShape": 4,
+  "table": [
+    {
+      "capsulesPerGroup": 20,
+      "shapeUpper95RelativeWidth": 0.407353387681197,
+      "scaleUpper95RelativeWidth": 0.12228275174201435,
+      "twoGroup20pctScaleEffectApproxPower": 0.59109002155865842
+    },
+    {
+      "capsulesPerGroup": 40,
+      "shapeUpper95RelativeWidth": 0.27331801281103268,
+      "scaleUpper95RelativeWidth": 0.084994827652713822,
+      "twoGroup20pctScaleEffectApproxPower": 0.87234537668987244
+    },
+    {
+      "capsulesPerGroup": 80,
+      "shapeUpper95RelativeWidth": 0.18631926043590685,
+      "scaleUpper95RelativeWidth": 0.059378474267820086,
+      "twoGroup20pctScaleEffectApproxPower": 0.99225207535840232
+    },
+    {
+      "capsulesPerGroup": 160,
+      "shapeUpper95RelativeWidth": 0.12841393682062996,
+      "scaleUpper95RelativeWidth": 0.041630849990875518,
+      "twoGroup20pctScaleEffectApproxPower": 0.99998857536720465
+    },
+    {
+      "capsulesPerGroup": 320,
+      "shapeUpper95RelativeWidth": 0.0891828406819063,
+      "scaleUpper95RelativeWidth": 0.029261130261810715,
+      "twoGroup20pctScaleEffectApproxPower": 0.9999999999948096
+    }
+  ],
+  "selectedCapsuleCount": [],
+  "targetPrecisionAndEffect": "UNSET",
+  "pilotStatus": "NO_TARGET_PILOT",
+  "provenance": "SYNTHETIC_PLANNING_FIXTURE",
+  "limitation": "Complete-data asymptotic illustration. Real counts require pilot-supported censoring, batch/error simulation and predeclared criteria."
+}

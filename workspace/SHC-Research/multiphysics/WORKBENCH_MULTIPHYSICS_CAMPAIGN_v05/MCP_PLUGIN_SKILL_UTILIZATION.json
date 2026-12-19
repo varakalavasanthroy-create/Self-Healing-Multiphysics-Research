@@ -1,0 +1,11 @@
+{
+  "MATLAB_MCP":{"executed":true,"native_version":"R2026a Update 5","evidence":"MATLAB_V05_MCP_02.json"},
+  "Mechanical_MCP":{"operation":"list_mechanical_instances","native_driver":"Workbench GUI scripting and Mechanical APDL","evidence":"WORKBENCH_L1_SOLVE.log"},
+  "Fluent_MCP":{"operation":"session_status","attached_backend":false,"native_driver":"Fluent bundled PyFluent 26.1 and GUI","evidence":"FLUENT_V05_ADMISSION.json"},
+  "scientific_evidence_MCP":"Read-only project evidence call",
+  "local_scientific_agents_MCP":"Read-only scientific agent profile call",
+  "Prefect":"Read-only project workflow evaluator. No server, scheduler, or automatic heavy workers started.",
+  "local_skills":["computer-use for existing ANSYS GUI sessions","spreadsheets for the validation workbook"],
+  "numeric_workers":["MATLAB MCP","ANSYS Mechanical APDL","ANSYS Fluent","Python NumPy and SciPy","PyDPF","MAPDL RST reader"],
+  "resource_control":"Existing shared guard, sequential native solves, normal exit of idle campaign-owned Fluent sessions"
+}

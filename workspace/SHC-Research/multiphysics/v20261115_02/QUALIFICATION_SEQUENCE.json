@@ -1,0 +1,22 @@
+{
+  "status": "CONDITIONAL_BASELINE_DIAGNOSTICS_EXECUTED",
+  "fracture_gate": "REJECTED_NATIVE_DOMAIN_WARNINGS",
+  "production_expansion_authorized": false,
+  "mesh_assessment": {
+    "levels_available": [
+      0,
+      1,
+      2
+    ],
+    "parameter_Pa": 1500000000.0,
+    "status": "THREE_LEVEL_CHANGE_SCREEN_EXECUTED_NOT_PHYSICAL_VALIDATION",
+    "method": "Consistent quadratic solid PCG plus hydrostatic condensation across all3levels; centroid shell stress definition same across levels",
+    "finest_middle_relative_changes": {
+      "energy_J": 0.0007952852266032151,
+      "COD_max_m": 0.0012918851912946394,
+      "shell_centroid_principal_max_Pa": 0.007126963969864564
+    },
+    "change_screens_pass": true
+  },
+  "complete_240_case_campaign": false
+}

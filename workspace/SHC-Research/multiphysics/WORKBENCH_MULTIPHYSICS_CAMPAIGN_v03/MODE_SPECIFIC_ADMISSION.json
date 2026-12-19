@@ -1,0 +1,51 @@
+{
+  "original_gate": "REJECTED",
+  "replacement_route": "PROPOSED_NOT_APPROVED",
+  "methods_approved": false,
+  "stage_6D": "BLOCKED",
+  "modes": [
+    {
+      "mode": "I",
+      "status": "TERMINAL_FIXED_CRACK_EVIDENCE_ONLY",
+      "new_native_mode_solves": 0,
+      "checked": [
+        "Paired full-quadratic terminal gaps at L0 and L1",
+        "L0/L1 terminal energy work",
+        "Open homogeneous 3D global finite-area reference"
+      ],
+      "needed": [
+        "Physical swept common-face gap and contact inactivity",
+        "Capsule-specific fracture method",
+        "Explicit approval before changing gate requirements"
+      ]
+    },
+    {
+      "mode": "II",
+      "status": "BLOCKED_CONTACT",
+      "new_native_mode_solves": 0,
+      "needed": [
+        "Sliding complementarity and force checks",
+        "Contact-aware local mode II fracture"
+      ]
+    },
+    {
+      "mode": "III",
+      "status": "BLOCKED_CONTACT",
+      "new_native_mode_solves": 0,
+      "needed": [
+        "Out-of-plane tearing, normal complementarity and force checks",
+        "Local 3D mode III fracture"
+      ]
+    },
+    {
+      "mode": "mixed",
+      "status": "BLOCKED_CONTACT_AND_FRACTURE",
+      "new_native_mode_solves": 0,
+      "needed": [
+        "Normal, sliding and tearing over the matched load path",
+        "Contact-aware mixed fracture and matrix/interface calibration"
+      ]
+    }
+  ],
+  "proposal": "MODE_SPECIFIC_ADMISSION_PROPOSAL.md"
+}

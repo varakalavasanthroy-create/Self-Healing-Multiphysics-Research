@@ -1,0 +1,317 @@
+{
+  "condition": "Same G01_C01_M1 epoxy\u2013PMMA composite at 50 nm. V09 conditional 100 ppm isothermal core retained, rather than extrapolating loading.",
+  "elastic_Pmma_E_Pa": 3120000000.0,
+  "elastic_Pmma_nu": 0.37,
+  "interpretation": "Independent displacement-based shell field recovery. Shared-node interface force continuity checks the actual bonded numerical model. Neither a bonded interface nor a continuous traction projection calibrates separation strength or predicts a through-wall crack.",
+  "coordinate_frame": "Interface normals point from PMMA into epoxy; positive normal traction is tensile.",
+  "representation": "One-sided quadrature stresses, exact weak force assembly for straight-sided TET10 linear elasticity, conservative face mass projection of balanced interface forces.",
+  "meshes": [
+    {
+      "mesh_level": 0,
+      "field_type": "V09_DIRECT_NATIVE_WORKBENCH_50NM",
+      "pressure_gauge_Pa": -56195.4051188076,
+      "bonded_face_count": 3858,
+      "bonded_node_count": 7718,
+      "total_bonded_area_m2": 1.016248215773877e-07,
+      "cavity_face_count": 3702,
+      "total_cavity_area_m2": 9.759434412213483e-08,
+      "PMMA_volume_m3": 1.7938173693083303e-13,
+      "stored_PMMA_energy_J": 1.3798757419113667e-11,
+      "reconstructed_total_solid_energy_J": 1.0187310009208935e-09,
+      "PMMA_gauss_principal_stress_Pa": {
+        "max": 1807331.183023717,
+        "p95": 1154475.2482788523,
+        "p99": 1514594.591126077,
+        "mean": 599643.3216247403
+      },
+      "PMMA_gauss_principal_strain": {
+        "max": 0.0005081083658642759,
+        "p95": 0.00033900154965343026,
+        "p99": 0.00043465070689829236,
+        "mean": 0.000185275524413335
+      },
+      "mean_weak_interface_nodal_force_mismatch_relative": 7.225145867659223e-08,
+      "weak_cavity_nodal_force_mismatch_relative": 0.0002226046158455643,
+      "outer_raw_stress_traction_side_mismatch_RMS_Pa": 21206.612642940436,
+      "outer_raw_Pmma_traction_RMS_Pa": 76764.51156891226,
+      "outer_raw_epoxy_traction_RMS_Pa": 85356.95842225486,
+      "inner_raw_traction_residual_RMS_Pa": 14858.45082227206,
+      "nominal_liquid_traction_absolute_Pa": 56195.4051188076,
+      "outer_projected_tensile_normal_Pa": {
+        "max": 243938.7276072278,
+        "p95": 83819.07427685287,
+        "p99": 93870.89394872249,
+        "mean": 65778.44302418233
+      },
+      "outer_projected_signed_normal_Pa_min": -73963.95506615352,
+      "outer_projected_shear_Pa": {
+        "max": 321251.1406205643,
+        "p95": 48654.98161435141,
+        "p99": 85973.5639176029,
+        "mean": 28602.970001294874
+      },
+      "raw_integrated_shell_external_force_N": [
+        1.5088705176407548e-06,
+        6.119950764231554e-07,
+        -4.957695348899409e-08
+      ],
+      "projected_integrated_shell_external_force_N": [
+        9.418270710582269e-13,
+        -2.295235036988884e-13,
+        5.610607836982227e-13
+      ],
+      "source_records": [
+        {
+          "path": "v20261115_02/meshes/L0/mesh.npz",
+          "bytes": 6090978,
+          "sha256": "27656879376e914286096c4197a1ba0541ee115967957e8cffccc1ebab100896"
+        },
+        {
+          "path": "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/G01_V09_NATIVE_SOLID_U50.npz",
+          "bytes": 3662956,
+          "sha256": "d50644b1a95e7b1c80b8de7dddd26f169e5200d38c122568fd16c70cebbe9aa2"
+        },
+        {
+          "path": "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/MECHANICAL_V09_PREVIEW.dat",
+          "bytes": 23343057,
+          "sha256": "8d12ef4f998fe9ede05bdeb840d77e78b2c1101bc1472c1d4b58bb83cf20e418"
+        }
+      ],
+      "terminal_native_solid_energy_relative_mismatch": 3.2021940654658465e-10
+    },
+    {
+      "mesh_level": 1,
+      "field_type": "ARCHIVED_NATIVE_SOLID_BASES_WITH_CONDITIONAL_CAVITY_CLOSURE",
+      "pressure_gauge_Pa": -56254.87649539822,
+      "bonded_face_count": 5036,
+      "bonded_node_count": 10074,
+      "total_bonded_area_m2": 1.0166289804545698e-07,
+      "cavity_face_count": 4824,
+      "total_cavity_area_m2": 9.763198949388003e-08,
+      "PMMA_volume_m3": 1.794497378787711e-13,
+      "stored_PMMA_energy_J": 1.3823280347648058e-11,
+      "reconstructed_total_solid_energy_J": 1.0176280791044319e-09,
+      "PMMA_gauss_principal_stress_Pa": {
+        "max": 1843185.3950767242,
+        "p95": 1155352.2787409385,
+        "p99": 1521426.1627397002,
+        "mean": 599905.5207899845
+      },
+      "PMMA_gauss_principal_strain": {
+        "max": 0.0005217082973832806,
+        "p95": 0.0003393629413882309,
+        "p99": 0.0004362773494973689,
+        "mean": 0.00018534567853127984
+      },
+      "mean_weak_interface_nodal_force_mismatch_relative": 9.07110301217267e-09,
+      "weak_cavity_nodal_force_mismatch_relative": 1.1197161641106436e-08,
+      "outer_raw_stress_traction_side_mismatch_RMS_Pa": 15910.593224852699,
+      "outer_raw_Pmma_traction_RMS_Pa": 76722.16740309726,
+      "outer_raw_epoxy_traction_RMS_Pa": 83313.93255972106,
+      "inner_raw_traction_residual_RMS_Pa": 13081.95730375597,
+      "nominal_liquid_traction_absolute_Pa": 56254.87649539822,
+      "outer_projected_tensile_normal_Pa": {
+        "max": 268096.0935349249,
+        "p95": 83118.63157024552,
+        "p99": 92079.84975165277,
+        "mean": 65834.82425794861
+      },
+      "outer_projected_signed_normal_Pa_min": -28223.266270616914,
+      "outer_projected_shear_Pa": {
+        "max": 397527.0104479111,
+        "p95": 48524.01526960703,
+        "p99": 85219.38910816725,
+        "mean": 28650.35731326721
+      },
+      "raw_integrated_shell_external_force_N": [
+        -4.033465562740741e-07,
+        1.4177349102136867e-07,
+        -8.129077804273896e-07
+      ],
+      "projected_integrated_shell_external_force_N": [
+        -8.13125534251022e-13,
+        5.825990705571304e-13,
+        -6.235861813591771e-13
+      ],
+      "source_records": [
+        {
+          "path": "v20261115_02/meshes/L1/mesh.npz",
+          "bytes": 10227592,
+          "sha256": "959a0d08294352b1a8e1cef12d264a5974c39214c13abd26e0705a4fff5534cb"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L1_displacement_A01/input.json",
+          "bytes": 845,
+          "sha256": "b93adf94d061d604c4d6908b3f9e9b40eb346522011356d809d5ff1080423022"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L1_displacement_A01/execution.json",
+          "bytes": 644,
+          "sha256": "40be5c304c2850f9348781da86114c4e7d63303e93c552769371f8510b77e3d8"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L1_displacement_A01/model.inp",
+          "bytes": 38425897,
+          "sha256": "c24730d49272cd1e0ae52f9388a56611e21140541ec798448fe6a4f59cb06737"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L1_displacement_A01/model.rst",
+          "bytes": 143261696,
+          "sha256": "2b53f6699eb931a6463727340260c1d413f8d3f3a4295c091ac2de4d0943d5b8"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L1_displacement_A01/displacement.csv",
+          "bytes": 22658436,
+          "sha256": "71c6b7cbc2f37d88c360ef5c28718fbcd1efd4619f8c67ee01e4b0e37c96768a"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L1_pressure_A01/input.json",
+          "bytes": 848,
+          "sha256": "732263a9a5d269baec807b03527d35ed9dee5d55c800794eeae6df1bb6d779af"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L1_pressure_A01/execution.json",
+          "bytes": 644,
+          "sha256": "bb2f4c62758b441352222f098405b15ec7c35b2a0d32c07b7b046231bb4815fc"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L1_pressure_A01/model.inp",
+          "bytes": 37927738,
+          "sha256": "30d1e2580bd45da43e5c9ebf157098dff03eb08175ae491c8d4dd6582fdf6053"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L1_pressure_A01/model.rst",
+          "bytes": 143327232,
+          "sha256": "e4ccd580b6cb1db4c308d834a243bf58ca8caefc9b13132786f9f168ef60e300"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L1_pressure_A01/displacement.csv",
+          "bytes": 22658436,
+          "sha256": "4063786872f99a00fd302194b13fa488c08b66c8ed099a12197ab246f99f0dd9"
+        },
+        {
+          "path": "v20261115_02/condensed_results/L1_A01/solution.npz",
+          "bytes": 13783282,
+          "sha256": "f5f2111170f47fdb973a190f14c72ac779cd40af5e9648860669901957bddd96"
+        }
+      ]
+    },
+    {
+      "mesh_level": 2,
+      "field_type": "ARCHIVED_NATIVE_SOLID_BASES_WITH_CONDITIONAL_CAVITY_CLOSURE",
+      "pressure_gauge_Pa": -56260.05635771307,
+      "bonded_face_count": 6876,
+      "bonded_node_count": 13754,
+      "total_bonded_area_m2": 1.0169591773250773e-07,
+      "cavity_face_count": 6584,
+      "total_cavity_area_m2": 9.766537908147932e-08,
+      "PMMA_volume_m3": 1.794649378557392e-13,
+      "stored_PMMA_energy_J": 1.3833105126621595e-11,
+      "reconstructed_total_solid_energy_J": 1.0167506999934908e-09,
+      "PMMA_gauss_principal_stress_Pa": {
+        "max": 1840831.8653085763,
+        "p95": 1157351.461064555,
+        "p99": 1528226.598396738,
+        "mean": 599892.3180413415
+      },
+      "PMMA_gauss_principal_strain": {
+        "max": 0.0005200568255772043,
+        "p95": 0.000339221811383286,
+        "p99": 0.0004381713785320363,
+        "mean": 0.00018534342171527889
+      },
+      "mean_weak_interface_nodal_force_mismatch_relative": 9.625738895261141e-09,
+      "weak_cavity_nodal_force_mismatch_relative": 1.2123101103944352e-08,
+      "outer_raw_stress_traction_side_mismatch_RMS_Pa": 12047.110525109696,
+      "outer_raw_Pmma_traction_RMS_Pa": 76464.0141693971,
+      "outer_raw_epoxy_traction_RMS_Pa": 81170.23357064185,
+      "inner_raw_traction_residual_RMS_Pa": 10873.773166311188,
+      "nominal_liquid_traction_absolute_Pa": 56260.05635771307,
+      "outer_projected_tensile_normal_Pa": {
+        "max": 247849.12242655127,
+        "p95": 82307.19297426684,
+        "p99": 90994.2081248431,
+        "mean": 65841.28033407498
+      },
+      "outer_projected_signed_normal_Pa_min": -2835.840792975221,
+      "outer_projected_shear_Pa": {
+        "max": 306997.87529640854,
+        "p95": 47580.87685668972,
+        "p99": 90998.20722939355,
+        "mean": 28624.647361604482
+      },
+      "raw_integrated_shell_external_force_N": [
+        -3.7897332663810857e-07,
+        -7.701162248127281e-07,
+        -1.5224929145919006e-06
+      ],
+      "projected_integrated_shell_external_force_N": [
+        -9.113713245811194e-14,
+        -1.0928318058976485e-12,
+        -3.815911477406067e-14
+      ],
+      "source_records": [
+        {
+          "path": "v20261115_02/meshes/L2/mesh.npz",
+          "bytes": 19839812,
+          "sha256": "f0c7ef8244cb4088853bc4acae7acbdd9b07071a17ba4b55765f465da9d30262"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L2_displacement_A01/input.json",
+          "bytes": 845,
+          "sha256": "2f3723aa1f15543de8ab612fa92d01eb2d8c45d79c61cadc0d65414941e479db"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L2_displacement_A01/execution.json",
+          "bytes": 644,
+          "sha256": "0add798ed186a0b17297e33c8b31f0d321891bfa25b262b497fb16a19463efd3"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L2_displacement_A01/model.inp",
+          "bytes": 73303833,
+          "sha256": "d10cf0af37b495222ec18769be227c074906774306490a55e9f13c96b6d4d0a2"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L2_displacement_A01/model.rst",
+          "bytes": 274006016,
+          "sha256": "4fa31bbbf5d36634f1865d8a5de6c3d9fd850497714a533f435ee167f98b3210"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L2_displacement_A01/displacement.csv",
+          "bytes": 42817381,
+          "sha256": "d25b0c1c27f0db4f6f5e887808b7044b8a9b4654541462c052935a5e60494015"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L2_pressure_A01/input.json",
+          "bytes": 848,
+          "sha256": "251bfa52be51c5761cf1df029e232896b7517bd2843ee9dbdc419c9148a6fe4d"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L2_pressure_A01/execution.json",
+          "bytes": 644,
+          "sha256": "0ad5c9bf27e43d544ca9a8aa371cbe7615cdab3582cc7ed32106e53aef999087"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L2_pressure_A01/model.inp",
+          "bytes": 72511236,
+          "sha256": "d0dc1a3d19fa8acb9cbda882e77dc7b644f80d76db5153f3dc8753e5f050053c"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L2_pressure_A01/model.rst",
+          "bytes": 274071552,
+          "sha256": "0131db765c68c2cca1a64e45952d10b58a19e00849799677c1ce3194ec7f97e1"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L2_pressure_A01/displacement.csv",
+          "bytes": 42817381,
+          "sha256": "7203b30acf141046d5f0e3ba6b90576d58ba0be60c63dad39e40403fbf2d900f"
+        },
+        {
+          "path": "v20261115_02/condensed_results/L2_A01/solution.npz",
+          "bytes": 26386292,
+          "sha256": "c64b3d29616c7a9fb9beb92c1fda18d65cff3f71e1c22d5310a0408598c143d4"
+        }
+      ]
+    }
+  ]
+}

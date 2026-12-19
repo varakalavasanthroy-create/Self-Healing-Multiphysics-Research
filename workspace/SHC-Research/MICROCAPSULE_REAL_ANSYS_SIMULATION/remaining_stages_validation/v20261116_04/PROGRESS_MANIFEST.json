@@ -1,0 +1,38 @@
+{
+  "execution_id": "remaining_stages_validation_v20261116_04",
+  "parent": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\remaining_stages_validation\\v20261116_03",
+  "physical_stages": {
+    "filling": "FAILED",
+    "shell_rupture": "BLOCKED",
+    "curing": "BLOCKED",
+    "mechanical_recovery": "BLOCKED"
+  },
+  "original_filling_criterion_m": 4e-06,
+  "physical_parameter_changes": false,
+  "controlled_spatial_study": {
+    "prefect_id": "0d7bd675-ad81-493c-8d3f-b1b3caedf21a",
+    "status": "FAILED_OR_BLOCKED_REQUIRES_REVIEW",
+    "current_case": "CFD01_L1_A03",
+    "native_progress": {
+      "status": "RUNNING",
+      "steps_completed": 0,
+      "time_s": 0.0,
+      "elapsed_s": 93.42518329620361,
+      "reason": null,
+      "actual_solver_version": "Ansys Fluent 2026 R1"
+    },
+    "state_file": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\remaining_stages_validation\\v20261116_04\\07_numerical_verification\\three_grid_native_study\\CAMPAIGN_STATE.json"
+  },
+  "updated_utc": "2026-11-16T10:13:38.063057+00:00",
+  "numerical_study": {
+    "status": "FAILED",
+    "accepted_per_step_steps": 12,
+    "accepted_time_s": 1.8e-08,
+    "failed_step": 13,
+    "failed_continuity_residual": 2.192e-05,
+    "required_nonlinear_residual": 1e-05,
+    "medium_executed": false,
+    "fine_executed": false,
+    "next_diagnostic": "Separate bounded pressure AMG solve, BLOCKED by shared heavy-solver lock; no native diagnostic launched"
+  }
+}

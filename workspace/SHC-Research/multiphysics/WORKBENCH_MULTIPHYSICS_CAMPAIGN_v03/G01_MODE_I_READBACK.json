@@ -1,0 +1,121 @@
+{
+  "direct_native": [
+    {
+      "faces": 836,
+      "face_minimum_m": 0.0,
+      "negative_face_count": 0,
+      "gap_max_nodal_m": 8.320061950611626e-09,
+      "nominal_crack_area_m2": 1.8841945088825278e-08,
+      "crack_volume_screen_m3": 1.0423053570510749e-16,
+      "unshared_min_nodal_m": 7.398297438988457e-10,
+      "max_nodal_tangent_m": 6.593630433564148e-11,
+      "projection_scope": "Matched material parameter nonpenetration. Full closest-point swept contact inactive screen is still pending.",
+      "max_reference_edge_inverse_per_m": 712341.7914197808,
+      "level": 0,
+      "source": "L0_A03",
+      "core_pressure_increment_Pa": -29820.72845546419,
+      "max_displacement_nm": 5.0,
+      "shell_element_average_principal_max_Pa": 345174.6522415745,
+      "energy_J": 4.233748504442262e-11,
+      "reaction_work_J": 4.233800321222157e-11,
+      "energy_relative_difference": 1.2238834135702703e-05,
+      "matlab_tet4_displacement_difference": 0.024212897440338655,
+      "saved_time_sets": [
+        1.0
+      ],
+      "case_cube_side_m": 0.00031256382472068267,
+      "shell_outer_radius_m": 9.000000000000003e-05,
+      "ligament_m": 5.99999999999997e-06,
+      "native_solve_commands": 1,
+      "declared_geometric_nonlinearity": []
+    },
+    {
+      "faces": 1507,
+      "face_minimum_m": 0.0,
+      "negative_face_count": 0,
+      "gap_max_nodal_m": 8.333336492334404e-09,
+      "nominal_crack_area_m2": 1.8841945088825278e-08,
+      "crack_volume_screen_m3": 1.0467611588426808e-16,
+      "unshared_min_nodal_m": 6.267340573548806e-10,
+      "max_nodal_tangent_m": 3.720062152580304e-11,
+      "projection_scope": "Matched material parameter nonpenetration. Full closest-point swept contact inactive screen is still pending.",
+      "max_reference_edge_inverse_per_m": 1205181.7313450263,
+      "level": 1,
+      "source": "L1_A01",
+      "core_pressure_increment_Pa": -29831.73058884125,
+      "max_displacement_nm": 5.0,
+      "shell_element_average_principal_max_Pa": 350479.7042803164,
+      "energy_J": 4.229570836828872e-11,
+      "reaction_work_J": 4.229607915041967e-11,
+      "energy_relative_difference": 8.766347576294464e-06,
+      "matlab_tet4_displacement_difference": 0.020668439234686795,
+      "saved_time_sets": [
+        1.0
+      ],
+      "case_cube_side_m": 0.00031256382472068267,
+      "shell_outer_radius_m": 9.000000000000003e-05,
+      "ligament_m": 5.99999999999997e-06,
+      "native_solve_commands": 1,
+      "declared_geometric_nonlinearity": []
+    }
+  ],
+  "derived_finest": {
+    "case_id": "G01_C01_M1",
+    "level": 2,
+    "core_bulk_Pa": 1500000000.0,
+    "method": "TWO_ACTUAL_SOLID187_PCG_BASIS_SOLVES_PLUS_SMALL_STRAIN_HYDROSTATIC_CLOSURE",
+    "core_pressure_Pa": -29844.374729824605,
+    "pressure_closure_relative_residual": 3.656949264334371e-16,
+    "energy_J": 4.226313481402815e-11,
+    "half_reaction_work_J": 4.226313481408507e-11,
+    "energy_relative_error": 1.3468115511727774e-12,
+    "reaction_balance_normalized": 2.238326377754228e-12,
+    "COD_max_m": 8.343895368704731e-09,
+    "shell_centroid_principal_max_Pa": 352971.91318948695,
+    "MATLAB_linear_vs_native_quadratic_U_relative_L2": 0.016143520890239894,
+    "status": "EQUILIBRIUM_CHECKED_NOT_FRACTURE_VALIDATED"
+  },
+  "historical_fracture": {
+    "status": "REJECTED",
+    "reasons": [
+      "MULTIPLE_MATERIALS_IN_DOMAIN_UNSUPPORTED",
+      "CONTOURS_MODIFIED_AT_DOMAIN_BOUNDARY"
+    ],
+    "native_error_file_sha256": "c8f8478ecaa610f08f5d9f83bf4fb21fdc8cd75ec2d645b8ab248916747ddc1b",
+    "raw_results_preserved": true,
+    "raw_J_or_SIF_used_for_rupture": false,
+    "production_expansion_authorized": false
+  },
+  "historical_mesh_screen": {
+    "levels_available": [
+      0,
+      1,
+      2
+    ],
+    "parameter_Pa": 1500000000.0,
+    "status": "THREE_LEVEL_CHANGE_SCREEN_EXECUTED_NOT_PHYSICAL_VALIDATION",
+    "method": "Consistent quadratic solid PCG plus hydrostatic condensation across all3levels; centroid shell stress definition same across levels",
+    "finest_middle_relative_changes": {
+      "energy_J": 0.0007952852266032151,
+      "COD_max_m": 0.0012918851912946394,
+      "shell_centroid_principal_max_Pa": 0.007126963969864564
+    },
+    "change_screens_pass": true
+  },
+  "source_sha256": {
+    "meshes/L0/mesh.npz": "27656879376e914286096c4197a1ba0541ee115967957e8cffccc1ebab100896",
+    "runs/G01_C01_M1/L0_A03/model.inp": "53f73cfac19933c1bb65fe3e059f04656d6ce0298f2612dc51fec9b645e88763",
+    "runs/G01_C01_M1/L0_A03/model.rst": "b9a2fe2302bc709de065ea06d866191118ab6b2ebc2cf18000ae31911abe5958",
+    "runs/G01_C01_M1/L0_A03/displacement.csv": "6faf93e881c5140e3c2223a4f2468bcf39ce3ffa91d01426db70b8ee0f1b6ac5",
+    "runs/G01_C01_M1/L0_A03/pressure.csv": "28db3d301a52736bd335f23a64e4ecefe5cb5d8136fdaaa27680ea22f7e5c971",
+    "runs/G01_C01_M1/L0_A03/reactions.csv": "6f7a38d41436a9188e538fddda356224bf5f1f2d90d5103252151271fadac3fa",
+    "runs/G01_C01_M1/L0_A03/stress_energy.csv": "5c66f2dd29da5fdbf3ec927724efee8faba77e0b343f4fae41289c5e61a7ecfa",
+    "meshes/L1/mesh.npz": "959a0d08294352b1a8e1cef12d264a5974c39214c13abd26e0705a4fff5534cb",
+    "runs/G01_C01_M1/L1_A01/model.inp": "09b0faa91d90c5628ef1490d1ce31108ffee6dc48f3537966d64539e44d5548d",
+    "runs/G01_C01_M1/L1_A01/model.rst": "e036297551a4c38325cfe8db128f05ed6efd197feb590be163ce7733d754f803",
+    "runs/G01_C01_M1/L1_A01/displacement.csv": "876d93651207d0720eb3dd678613dacc782999e55bc52f9a9e6c90189bd6c9bf",
+    "runs/G01_C01_M1/L1_A01/pressure.csv": "cd6e7cbe51bf80055f2521ac04b6da1a0855d02cf8fd71ff0d05e3be88e282d4",
+    "runs/G01_C01_M1/L1_A01/reactions.csv": "4d566ef387ed5a095ae9320a7214cea6625b05808f6bbad1833db700fd262321",
+    "runs/G01_C01_M1/L1_A01/stress_energy.csv": "6364c5c15bdfa4704beeb5a2bbf64205586895239ca97733d3e2ad3ec4ee42a2"
+  }
+}

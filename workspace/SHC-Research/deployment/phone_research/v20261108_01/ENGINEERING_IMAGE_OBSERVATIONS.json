@@ -1,0 +1,20 @@
+{
+  "observed_at": "2026-11-08T06:22:01.990516+00:00",
+  "scope": "Actual local image requests; all observations unreviewed, not graph digitization or simulation validation",
+  "results": [
+    {
+      "name": "actual_ansys_stress_contour",
+      "status": "UNREVIEWED_MACHINE_VISION",
+      "model": "shc-gemma4:16k",
+      "source_sha256": "9be7a79277ccc4bc8420b0bbe039097807946f2e767da55ec0d7bc04f252043d",
+      "observation": "**Readable Titles:**\nThe image contains a title at the bottom: \"Total shell S1 Pa \u2013 conditional intact elastic capsule\".\n\n**Axes/Units:**\nThere are no labeled axes with units visible on the plot itself. A small coordinate system indicator is present in the lower-left corner showing 'X' and 'Y'.\n\n**Legend:**\nA color bar legend is present on the right side of the image. It displays numerical values ranging from $0.07$ to $1.69 \\text{E}+08$ corresponding to different colors. The legend is associated with a plot titled \"PowerGraphics\" and lists several parameters, including \"EFACE2\" and \"SMN\", \"SMX\".\n\n**Visible Features:**\nThe main feature is a 2D finite element analysis (FEA) plot showing a curved, shell-like structure. The structure is meshed with triangular elements. The color distribution across the shell indicates a varying quantity, as defined by the legend. The colors transition from red/yellow/green on the left side to blue on the right side. The plot is generated using Ansys software, as indicated by the logo and version number \"2026 R1\".\n\n**Unclear:**\nThe specific physical quantity represented by the color mapping (e.g., stress, strain, displacement) is not explicitly stated, although the legend provides numerical values. The units for the values in the legend are not explicitly defined, although the highest value includes \"E+08\".",
+      "limitation": "A small recognition smoke does not qualify numerical graph digitization or engineering interpretation"
+    },
+    {
+      "name": "analytical_ansys_convergence_graph",
+      "status": "UNAVAILABLE",
+      "error_category": "RuntimeError",
+      "reason": "Vision admission needs12GiB available RAM"
+    }
+  ]
+}

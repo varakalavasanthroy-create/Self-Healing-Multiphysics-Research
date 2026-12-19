@@ -1,0 +1,27 @@
+{
+  "version": "26.1.0.3346908 (R2026a) Update 5",
+  "assertions": "PASS",
+  "G01_uncracked_hydrostatic": {
+    "scope": "Infinite uncracked matrix under 1 MPa tensile mean stress",
+    "radius_m": 8.9999999999999992E-5,
+    "shell_m": 1.7999999999999895E-6,
+    "core_bulk_Pa": 1.5E+9,
+    "pressure_increment_Pa": -682472.91059995093,
+    "outer_radial_displacement_m": 1.3285802341037476E-8,
+    "inner_hoop_Pa": 1.1518987221237288E+6
+  },
+  "homogeneous_center_crack": {
+    "scope": "Plane strain, infinite matrix, two straight fronts, 2 MPa remote tension. Reference for extrusion only.",
+    "half_crack_m": 0.001,
+    "stress_Pa": 2.0E+6,
+    "K_Pa_sqrt_m": 112099.82432795857,
+    "G_J_m2": 3.2432324159118164,
+    "max_opening_m": 2.0647058823529415E-6
+  },
+  "A03_rigid_slit": {
+    "scope": "Ideal prewetted equivalent neck, constant capillary drive, finite liquid supply. Actual A03 starts with gas in the entrance.",
+    "capillary_Pa": 3200.0000000000005,
+    "resistance_Pa_s_m3": 2.0408163265306062E+12,
+    "finite_stop_s": 0.0031499999999999992
+  }
+}

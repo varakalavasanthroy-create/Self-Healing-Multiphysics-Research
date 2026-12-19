@@ -1,0 +1,87 @@
+{
+  "levels": [
+    {
+      "level": 0,
+      "attempt": "L0_A03",
+      "mesh": "multiphysics/v20261115_02/meshes/L0/mesh.mat",
+      "native_displacement": "multiphysics/v20261115_02/runs/G01_C01_M1/L0_A03/displacement.csv",
+      "native_pressure": "multiphysics/v20261115_02/runs/G01_C01_M1/L0_A03/pressure.csv",
+      "native_result": "multiphysics/v20261115_02/runs/G01_C01_M1/L0_A03/model.rst",
+      "material": {
+        "EX1": 3400000000.0,
+        "PRXY1": 0.35,
+        "EX2": 3120000000.0,
+        "PRXY2": 0.37
+      },
+      "core_bulk_Pa": 1500000000.0,
+      "diameter_m": 0.00017999999999999998,
+      "thickness_m": 1.7999999999999895e-06,
+      "ligament_m": 6.00000000000001e-06,
+      "native_pressure_Pa": -29820.72845546419,
+      "native_peak_crack_opening_m": 8.320061950611626e-09,
+      "native_energy_J": 4.233748504442262e-11,
+      "boundary_opening_m": 1e-08
+    },
+    {
+      "level": 1,
+      "attempt": "L1_A01",
+      "mesh": "multiphysics/v20261115_02/meshes/L1/mesh.mat",
+      "native_displacement": "multiphysics/v20261115_02/runs/G01_C01_M1/L1_A01/displacement.csv",
+      "native_pressure": "multiphysics/v20261115_02/runs/G01_C01_M1/L1_A01/pressure.csv",
+      "native_result": "multiphysics/v20261115_02/runs/G01_C01_M1/L1_A01/model.rst",
+      "material": {
+        "EX1": 3400000000.0,
+        "PRXY1": 0.35,
+        "EX2": 3120000000.0,
+        "PRXY2": 0.37
+      },
+      "core_bulk_Pa": 1500000000.0,
+      "diameter_m": 0.00017999999999999998,
+      "thickness_m": 1.7999999999999895e-06,
+      "ligament_m": 6.00000000000001e-06,
+      "native_pressure_Pa": -29831.73058884125,
+      "native_peak_crack_opening_m": 8.333336492334404e-09,
+      "native_energy_J": 4.229570836828872e-11,
+      "boundary_opening_m": 1e-08
+    }
+  ],
+  "a03": {
+    "time_s": 1.5e-08,
+    "aperture_m": 1e-05,
+    "vent_aperture_m": 1.9999999999999998e-05,
+    "radius_m": 8.82e-05,
+    "width_m": 0.0001176,
+    "origin": "A03 independently prescribed open CFD geometry",
+    "source_air_density_kg_m3": 1.225,
+    "liquid_density_kg_m3": 970.0,
+    "liquid_dynamic_viscosity_Pa_s": 0.004,
+    "surface_tension_N_m": 0.032,
+    "contact_angle_rad": 1.0471975511965976,
+    "neck_length_m": 4.999999999999986e-06,
+    "crack_length_m": 0.0002,
+    "initial_volume_m3": 2.8742187475908437e-12,
+    "max_speed_diagnostic_m_s": 0.5608352353384595,
+    "max_speed_scope": "V03 original failed 16.5 ns step. Scale indicator only."
+  },
+  "input_sha256": {
+    "multiphysics/v20261115_02/runs/G01_C01_M1/L0_A03/displacement.csv": "6faf93e881c5140e3c2223a4f2468bcf39ce3ffa91d01426db70b8ee0f1b6ac5",
+    "multiphysics/v20261115_02/runs/G01_C01_M1/L0_A03/pressure.csv": "28db3d301a52736bd335f23a64e4ecefe5cb5d8136fdaaa27680ea22f7e5c971",
+    "multiphysics/v20261115_02/runs/G01_C01_M1/L0_A03/model.rst": "b9a2fe2302bc709de065ea06d866191118ab6b2ebc2cf18000ae31911abe5958",
+    "multiphysics/v20261115_02/meshes/L0/mesh.mat": "2e743f213918314232af501d6f0f4ee272b5946661e41d3b93cbbb9b64292474",
+    "multiphysics/v20261115_02/meshes/L0/mesh.npz": "27656879376e914286096c4197a1ba0541ee115967957e8cffccc1ebab100896",
+    "multiphysics/v20261115_02/runs/G01_C01_M1/L0_A03/model.inp": "53f73cfac19933c1bb65fe3e059f04656d6ce0298f2612dc51fec9b645e88763",
+    "multiphysics/v20261115_02/runs/G01_C01_M1/L1_A01/displacement.csv": "876d93651207d0720eb3dd678613dacc782999e55bc52f9a9e6c90189bd6c9bf",
+    "multiphysics/v20261115_02/runs/G01_C01_M1/L1_A01/pressure.csv": "cd6e7cbe51bf80055f2521ac04b6da1a0855d02cf8fd71ff0d05e3be88e282d4",
+    "multiphysics/v20261115_02/runs/G01_C01_M1/L1_A01/model.rst": "e036297551a4c38325cfe8db128f05ed6efd197feb590be163ce7733d754f803",
+    "multiphysics/v20261115_02/meshes/L1/mesh.mat": "59175c71e6aeb0986cfa5ab172d9eff96839d0582cfee5a4053df2cba7e9aba2",
+    "multiphysics/v20261115_02/meshes/L1/mesh.npz": "959a0d08294352b1a8e1cef12d264a5974c39214c13abd26e0705a4fff5534cb",
+    "multiphysics/v20261115_02/runs/G01_C01_M1/L1_A01/model.inp": "09b0faa91d90c5628ef1490d1ce31108ffee6dc48f3537966d64539e44d5548d",
+    "MICROCAPSULE_REAL_ANSYS_SIMULATION/remaining_stages_validation/v20261116_04/07_numerical_verification/three_grid_native_study/08_fluent_cases/CFD01_L1_A03/execution.json": "1db805dac5f62850aba90071457f2e94dd005fdd4cff0e08bd6c65a454fcdd35",
+    "MICROCAPSULE_REAL_ANSYS_SIMULATION/remaining_stages_validation/v20261116_04/07_numerical_verification/three_grid_native_study/08_fluent_cases/CFD01_L1_A03/setup.json": "f25bc324ba400cc6da94f529bf4ade6aee39a10075dea7ec9daedfddfb4d7648",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v03/MATLAB_MODE_I.json": "5bb26d471ca84fb896af03ad2d8df0d9dcf4803a1885103f0d7089f66d5f5bfa",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v03/A03_LOCAL_BALANCE_SUMMARY.json": "666e79cffd396ff95cd8a233c9346f7ed678e1e646ea6ef362dce5f250eebd51",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v03/CFD_STEP_ADMISSION.json": "4d52ff9bd30dbf3200b88229dde12627d39919b8c01140919fab2e18fc6037e5",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v03/FRACTURE_3D_OPEN_REFERENCE/MATCHED_AREA_AND_ENERGY.csv": "27ae4a8191c7fc3c174276c6a84fe3431ed4795a546377ad7bc609920b69152f",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v03/FRACTURE_3D_OPEN_REFERENCE/PREDECLARED_PLAN.json": "d32307eff2da70daaa87e664cff2663e5507ef1efef616968d7e7a7b90441e14"
+  }
+}

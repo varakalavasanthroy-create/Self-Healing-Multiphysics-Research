@@ -1,0 +1,14 @@
+# Review-only additions; not applied
+.venv-*/
+**/private/
+*.dpapi
+*.cas.h5
+*.dat.h5
+*.cxa
+*.full
+*.emat
+*.esav
+*.rdb
+*.mode
+*.zip
+# Preserve small source manifests in reviewed exports; do not stage workspace wholesale.

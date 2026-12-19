@@ -1,0 +1,8 @@
+id,status,reason,evidence
+ORIGINAL_PRESSURE,REJECTED,Frozen full-patch metrics fail5%;24of45nodes have no native active multiplier row and native edge pressure0,ORIGINAL_NATIVE_INTERFACE_CLASSIFICATION.csv
+ARPACK_DEFAULT_N12,FAILED_ATTEMPT_RETAINED_RESOLVED_BY_TARGETED_ANALYSIS,2001iterations0/2vectors; separate LA/SA ncv64 succeeds at same residual threshold,NUMERICAL_FAILURE_A01.json
+COMPILED_FULL_READER,PRIOR_CRASH_UNCHANGED_BYPASSED,3221225477; native HBMAT route exports5actual matrices without re-solving,NATIVE_MATRIX_EXPORTS/*/EXECUTION.json
+ORIGINAL_DIRICHLET_LIFTING,BLOCKED_NOT_ASSESSED,Nonzero K_fd*u_d not exported; no native total-force residual invented,NATIVE_EQUILIBRIUM_MATRIX_CHECK.csv
+GENERAL_INF_SUP,CONDITIONAL,"Only finite saved-active-set coefficient indicators,not uniform stability or physical validation",NATIVE_BLOCK_STABILITY_DIAGNOSTICS.csv
+DOWNSTREAM,BLOCKED,"No capsule-specific contact,fracture,breach,connectivity,cure or experiment added",CORRECTED_240_CASE_REGISTRY.csv
+BOUNDARY_PRESSURE_PRECISION,CORRECTED_UNSEALED_REPORT_NOT_NATIVE_DATA,"Strict all-zero testFALSE:5exactzero,19nonzero,max0.022010434364Pa. Draft wording corrected; raw values/failed assertions preserved.",BOUNDARY_VALUE_CORRECTION_LOG.json

@@ -1,0 +1,113 @@
+{
+  "v02_main": [
+    {
+      "step": 10,
+      "time_s": 1.5e-08,
+      "last_iteration": 596,
+      "iteration_delta": 34,
+      "residuals": [
+        9.8533e-06,
+        9.1413e-09,
+        6.6683e-09
+      ],
+      "terminal_converged_marker": true,
+      "passed": true,
+      "qualified_chain": true
+    },
+    {
+      "step": 11,
+      "time_s": 1.65e-08,
+      "last_iteration": 996,
+      "iteration_delta": 400,
+      "residuals": [
+        1.6452e-05,
+        1.154e-08,
+        1.0516e-08
+      ],
+      "terminal_converged_marker": false,
+      "passed": false,
+      "qualified_chain": false
+    }
+  ],
+  "v02_half": [
+    {
+      "step": 11,
+      "time_s": 1.575e-08,
+      "last_iteration": 996,
+      "iteration_delta": 400,
+      "residuals": [
+        1.8584e-05,
+        7.2072e-09,
+        6.85e-09
+      ],
+      "terminal_converged_marker": false,
+      "passed": false,
+      "qualified_chain": false
+    },
+    {
+      "step": 12,
+      "time_s": 1.65e-08,
+      "last_iteration": 1396,
+      "iteration_delta": 400,
+      "residuals": [
+        1.0189e-05,
+        6.2358e-09,
+        3.9399e-09
+      ],
+      "terminal_converged_marker": false,
+      "passed": false,
+      "qualified_chain": false
+    }
+  ],
+  "v03_800_iterations": [
+    {
+      "step": 11,
+      "time_s": 1.575e-08,
+      "last_iteration": 1396,
+      "iteration_delta": 800,
+      "residuals": [
+        1.8634e-05,
+        7.2367e-09,
+        6.8955e-09
+      ],
+      "terminal_converged_marker": false,
+      "passed": false,
+      "qualified_chain": false
+    },
+    {
+      "step": 12,
+      "time_s": 1.65e-08,
+      "last_iteration": 2090,
+      "iteration_delta": 694,
+      "residuals": [
+        9.9997e-06,
+        6.1843e-09,
+        3.8876e-09
+      ],
+      "terminal_converged_marker": true,
+      "passed": true,
+      "qualified_chain": false
+    }
+  ],
+  "v03_neighbor_2": [
+    {
+      "step": 11,
+      "time_s": 1.65e-08,
+      "last_iteration": 996,
+      "iteration_delta": 400,
+      "residuals": [
+        1.6678e-05,
+        9.9184e-09,
+        9.1975e-09
+      ],
+      "terminal_converged_marker": false,
+      "passed": false,
+      "qualified_chain": false
+    }
+  ],
+  "last_qualified_time_s": 1.5e-08,
+  "three_grid_verified": false,
+  "timestep_verified": false,
+  "original_physics": "PRESCRIBED_OPENING_2D_VOF",
+  "note": "Raw half-step filenames and receipts contain a stale-marker bug. The per-step terminal records and qualified path above take precedence. Solver thresholds retained."
+}

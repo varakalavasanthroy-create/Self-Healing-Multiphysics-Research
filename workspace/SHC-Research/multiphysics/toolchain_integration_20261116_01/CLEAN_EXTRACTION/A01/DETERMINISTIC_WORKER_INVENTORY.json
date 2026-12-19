@@ -1,0 +1,42 @@
+{
+  "executables": {
+    "python": "C:\\Users\\Admin\\AppData\\Local\\Microsoft\\WindowsApps\\python.EXE",
+    "git": "C:\\Program Files\\Git\\cmd\\git.EXE",
+    "node": "C:\\Program Files\\nodejs\\node.EXE",
+    "n8n": null,
+    "openclaw": "C:\\Users\\Admin\\AppData\\Local\\Microsoft\\WindowsApps\\openclaw.EXE",
+    "hermes": "C:\\Users\\Admin\\AppData\\Local\\hermes\\bin\\hermes.EXE",
+    "ollama": "C:\\Users\\Admin\\AppData\\Local\\Programs\\Ollama\\ollama.EXE",
+    "netbird": "C:\\Program Files\\Netbird\\netbird.EXE",
+    "prefect": null,
+    "matlab": "C:\\Program Files\\MATLAB\\R2026a\\bin\\matlab.EXE"
+  },
+  "native_paths": {
+    "C:\\Program Files\\MATLAB\\R2026a\\bin\\matlab.exe": true,
+    "C:\\Program Files\\MATLAB\\R2025a\\bin\\matlab.exe": false,
+    "C:\\Program Files\\ANSYS Inc\\v261\\ansys\\bin\\winx64\\ANSYS261.exe": true,
+    "C:\\Program Files\\ANSYS Inc\\v261\\fluent\\ntbin\\win64\\fluent.exe": true
+  },
+  "solver_license_status": "NOT_CHECKED_OUT_THIS_TURN",
+  "Python_environments": [
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv",
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv-coordinator",
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv-monitor",
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv-runtime"
+  ],
+  "LangGraph_source": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\shc\\reasoning_graph.py",
+  "Prefect_existing_flows": [
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\workflows\\all_agents.py",
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\workflows\\analytical.py",
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\workflows\\architecture_analysis.py",
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\workflows\\cubic_proof.py",
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\workflows\\elastic.py",
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\workflows\\evidence_research.py",
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\workflows\\fluent_completion.py",
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\workflows\\fluent_completion_v2.py",
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\workflows\\local_scientific_team.py",
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\workflows\\phone_health.py",
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\workflows\\reference_review.py"
+  ],
+  "AI_agents": "Existing OpenClaw/Hermes source/configs and four local role profiles. No inference/delegation executed this turn."
+}

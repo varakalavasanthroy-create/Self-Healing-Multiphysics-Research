@@ -1,0 +1,236 @@
+{
+  "stage10_summary": "A03 remains qualified through 15 ns. V05 evidence scopes the capillary correction.",
+  "A03": {
+    "status": "CONTINUATION_REJECTED",
+    "qualified_time_s": 1.5e-08,
+    "records": [
+      {
+        "evidence": "A03_CONTINUATION_VENT_REFINEMENT_03/EXECUTION.json",
+        "last_diagnostic_endpoint_s": 1.5e-08,
+        "terminal_continuity": 1.7614e-05
+      }
+    ],
+    "qualified_predecessor_s": 1.5e-08,
+    "frozen_continuity": 1e-05,
+    "frozen_liquid_closure": 0.001,
+    "restart_transfer_records": [
+      {
+        "evidence": "A03_CONTINUATION_VENT_REFINEMENT_03/TRANSFER_RECEIPT.json",
+        "outcome": {
+          "metrics": {
+            "new_cell_count": 15497,
+            "old_cell_count": 14981,
+            "refined_original_cells": 172,
+            "maximum_relative_parent_area_difference": 1.3988810110276972e-14,
+            "relative_liquid_inventory_change": 0.0,
+            "maximum_conservative_parent_alpha_error": 1.4032831091160559e-14,
+            "parent_pressure_velocity_max_differences_relative_to_field_extrema": [
+              3.3188836537921815e-15,
+              1.0286575047374983e-15,
+              8.913192736890558e-16
+            ]
+          },
+          "checks": {
+            "domain_and_parents_match": true,
+            "conservative_liquid_transfer": true,
+            "pressure_velocity_preserved": true
+          },
+          "passed": true
+        }
+      }
+    ],
+    "common_parent_defect_evidence": "A03_VENT_COMMON_SUPPORT_DEFECT.json",
+    "reason": "No admitted endpoint after the unchanged 15 ns checkpoint."
+  },
+  "circle": {
+    "status": "NATIVE_ONE_STEP_SCREEN_PASS",
+    "latest_native_case": {
+      "case": "Coarse modified pressure interpolation, A03_CIRCULAR_GEOMETRY_MBFW_01",
+      "cells": 14981,
+      "pressure_jump_Pa": 1172.8590759506408,
+      "reference_pressure_jump_Pa": 1066.6666666666667,
+      "relative_pressure_error": 0.09955538370372574,
+      "pressure_criterion_pass": false,
+      "continuity_residual": 7.3372e-06,
+      "native_convergence": true,
+      "full_diagnostic_pass": false,
+      "peak_speed_m_s": 9.432983951504766e-05,
+      "mean_abs_curvature_m_inv": 33316.53688103091,
+      "median_abs_curvature_m_inv": 33657.47596553564,
+      "curvature_rms_relative_magnitude_error": 0.1078765410253988,
+      "mixed_samples_for_curvature": 95,
+      "liquid_area_m2": 2.8274333882308137e-09
+    },
+    "evidence": "FLUENT_CIRCLE_READBACK_ALL.json",
+    "passing_cases": [
+      {
+        "case": "Locally refined mesh, A03_CIRCULAR_REFINED_01",
+        "cells": 15905,
+        "pressure_jump_Pa": 1117.8009503612689,
+        "reference_pressure_jump_Pa": 1066.6666666666667,
+        "relative_pressure_error": 0.04793839096368946,
+        "pressure_criterion_pass": true,
+        "continuity_residual": 9.1291e-06,
+        "native_convergence": true,
+        "full_diagnostic_pass": true,
+        "peak_speed_m_s": 0.00029640698846313565,
+        "mean_abs_curvature_m_inv": 33330.13638050518,
+        "median_abs_curvature_m_inv": 33403.43867633409,
+        "curvature_rms_relative_magnitude_error": 0.1412153270486935,
+        "mixed_samples_for_curvature": 183,
+        "liquid_area_m2": 2.827433388230814e-09
+      }
+    ],
+    "planar_sigma_over_r_reference": true,
+    "frozen_relative_pressure_limit": 0.05,
+    "scope": "Stationary planar circle at one 1.5 ns endpoint. Passing bulk pressure does not establish local curvature or vent model accuracy."
+  },
+  "comparison_rows": [
+    [
+      "Circular-interface pressure jump",
+      "V04 native fractional patch",
+      1172.202252981381,
+      "Pa",
+      1066.6666666666667,
+      "Fail"
+    ],
+    [
+      "Circular-interface pressure error",
+      "V04 native fractional patch",
+      0.09893961217004454,
+      "relative",
+      0.05,
+      "Fail"
+    ],
+    [
+      "Circular-interface continuity",
+      "V04 native fractional patch",
+      9.6239e-06,
+      "dimensionless",
+      1e-05,
+      "Pass"
+    ],
+    [
+      "Circular-interface pressure jump",
+      "V05 exact geometry, uniform pressure",
+      1172.8538526687803,
+      "Pa",
+      1066.6666666666667,
+      "Fail"
+    ],
+    [
+      "Circular-interface pressure error",
+      "V05 exact geometry, uniform pressure",
+      0.09955048687698143,
+      "relative",
+      0.05,
+      "Fail"
+    ],
+    [
+      "Circular-interface continuity",
+      "V05 exact geometry, uniform pressure",
+      7.9201e-06,
+      "dimensionless",
+      1e-05,
+      "Pass"
+    ],
+    [
+      "Circular-interface pressure jump",
+      "V05 exact geometry, Young\u2013Laplace pressure",
+      1172.8538843337753,
+      "Pa",
+      1066.6666666666667,
+      "Fail"
+    ],
+    [
+      "Circular-interface pressure error",
+      "V05 exact geometry, Young\u2013Laplace pressure",
+      0.09955051656291425,
+      "relative",
+      0.05,
+      "Fail"
+    ],
+    [
+      "Circular-interface continuity",
+      "V05 exact geometry, Young\u2013Laplace pressure",
+      7.4937e-06,
+      "dimensionless",
+      1e-05,
+      "Pass"
+    ],
+    [
+      "Circular-interface pressure jump",
+      "Locally refined mesh, A03_CIRCULAR_REFINED_01",
+      1117.8009503612689,
+      "Pa",
+      1066.6666666666667,
+      "Pass"
+    ],
+    [
+      "Circular-interface pressure error",
+      "Locally refined mesh, A03_CIRCULAR_REFINED_01",
+      0.04793839096368946,
+      "relative",
+      0.05,
+      "Pass"
+    ],
+    [
+      "Circular-interface continuity",
+      "Locally refined mesh, A03_CIRCULAR_REFINED_01",
+      9.1291e-06,
+      "dimensionless",
+      1e-05,
+      "Pass"
+    ],
+    [
+      "Circular-interface pressure jump",
+      "Coarse modified pressure interpolation, A03_CIRCULAR_GEOMETRY_MBFW_01",
+      1172.8590759506408,
+      "Pa",
+      1066.6666666666667,
+      "Fail"
+    ],
+    [
+      "Circular-interface pressure error",
+      "Coarse modified pressure interpolation, A03_CIRCULAR_GEOMETRY_MBFW_01",
+      0.09955538370372574,
+      "relative",
+      0.05,
+      "Fail"
+    ],
+    [
+      "Circular-interface continuity",
+      "Coarse modified pressure interpolation, A03_CIRCULAR_GEOMETRY_MBFW_01",
+      7.3372e-06,
+      "dimensionless",
+      1e-05,
+      "Pass"
+    ],
+    [
+      "A03 terminal continuity",
+      "Prescribed opening, 16.5 ns",
+      1.7614e-05,
+      "dimensionless",
+      1e-05,
+      "Fail"
+    ],
+    [
+      "A03 vent defect on shared parents",
+      "Signed children summed within each original cell",
+      6.334114491500001e-07,
+      "kg/s per m",
+      7.516245859486287e-07,
+      "Diagnostic"
+    ]
+  ],
+  "native_execution_errors": [
+    {
+      "path": "A03_CONTINUATION_VENT_REFINEMENT_01/EXECUTION_ERROR.txt",
+      "error": "RuntimeError('api-set-var: the object is not active\\nError Object: mesh/adapt/set/maximum-cell-count')"
+    },
+    {
+      "path": "A03_CONTINUATION_VENT_REFINEMENT_02/EXECUTION_ERROR.txt",
+      "error": "RuntimeError('invalid command\\nError Object: ative_adapted_geometry.cas')"
+    }
+  ]
+}

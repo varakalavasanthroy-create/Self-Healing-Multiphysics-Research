@@ -1,0 +1,3 @@
+Increment v20261118_06C4_02; 2026-11-18T07:29:50.942840+00:00. Native source/manifests: SOURCE_MANIFEST.json, NATIVE_MATRIX_EXPORTS/*/SOURCE_PINS.json. This increment exports saved matrices; it does not re-solve models. Experimental validation NONE.
+
+Portable offline verification: `python -B verify.py` with existing numpy/scipy. Native solver,network,MCP andPrefect are not started. Optional --live-root points at SHC-Research and verifies prior native/source hashes. Native HB ASCII matrices/maps are included; large original binary FULL/RST/DB files are indexed,not copied. Clean extraction is tested on Windows; POSIX execution is not claimed. Paths normalize separators and reject absolute/traversal paths. Original v20261118_06C4 package remains unchanged.

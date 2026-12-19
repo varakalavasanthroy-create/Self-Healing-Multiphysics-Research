@@ -1,0 +1,29 @@
+{
+  "label": "normalized_design",
+  "matlabVersion": "25.1.0.2973910 (R2025a) Update 1",
+  "executedAtUTC": "2026-10-30T13:36:09Z",
+  "total": 2,
+  "passed": 2,
+  "failed": 0,
+  "incomplete": 0,
+  "status": "PASSED",
+  "scientificValidation": "NOT_EXECUTED",
+  "criteria": [
+    {
+      "names": "testDesignOptimization/testNormalizedMapAndPhysicalFeasibility",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 16.2910851
+    },
+    {
+      "names": "testDesignOptimization/testGridIncumbentAndObjectiveArePreserved",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.22839189999999998
+    }
+  ],
+  "csvPath": "results\\test_attempts\\normalized_design_4a172bae-ff3d-48d0-875a-299590b8d42c.csv",
+  "jsonPath": "results\\test_attempts\\normalized_design_4a172bae-ff3d-48d0-875a-299590b8d42c.json"
+}

@@ -1,0 +1,190 @@
+{
+  "status": "FROZEN_BEFORE_NATIVE_RESULTS",
+  "label": "Manufactured sealed blind slit pressure and work",
+  "gate_scope": "Uniform-pressure fixed-topology closed cavity with prescribed walls and a finite starting slit. No fracture, physical wetting or G01 production admission.",
+  "fixture": {
+    "reservoir_m": [
+      0.0001,
+      0.00014,
+      0.0002
+    ],
+    "slit_length_m": 6e-06,
+    "slit_width_m": 0.0002,
+    "initial_aperture_m": 2e-07,
+    "reference_volume_m3": 2.80024e-12,
+    "face_count": 18,
+    "tip_dV_dStroke_m2": 6e-10,
+    "tip_nodes": [
+      105,
+      115
+    ],
+    "hydrostatic_pressure_node": 121,
+    "oriented_surface_face_nodes": [
+      [
+        109,
+        101,
+        102,
+        103
+      ],
+      [
+        110,
+        109,
+        103,
+        106
+      ],
+      [
+        108,
+        110,
+        106,
+        107
+      ],
+      [
+        106,
+        103,
+        104,
+        105
+      ],
+      [
+        111,
+        119,
+        113,
+        112
+      ],
+      [
+        119,
+        120,
+        116,
+        113
+      ],
+      [
+        120,
+        118,
+        117,
+        116
+      ],
+      [
+        113,
+        116,
+        115,
+        114
+      ],
+      [
+        101,
+        111,
+        112,
+        102
+      ],
+      [
+        102,
+        112,
+        113,
+        103
+      ],
+      [
+        103,
+        113,
+        114,
+        104
+      ],
+      [
+        104,
+        114,
+        115,
+        105
+      ],
+      [
+        105,
+        115,
+        116,
+        106
+      ],
+      [
+        106,
+        116,
+        117,
+        107
+      ],
+      [
+        107,
+        117,
+        118,
+        108
+      ],
+      [
+        108,
+        118,
+        120,
+        110
+      ],
+      [
+        110,
+        120,
+        119,
+        109
+      ],
+      [
+        109,
+        119,
+        111,
+        101
+      ]
+    ]
+  },
+  "eos": {
+    "absolute_reference_pressure_Pa": 101325.0,
+    "isothermal_initial_gas_volume_fraction": 0.0001,
+    "liquid_bulk_modulus_Pa": 1500000000.0,
+    "source_sha256": "5caa3f9a7f0b4f20e9cf912bc17eb0bdbb46521e3a78d0bcdac8c8c9a305b0dd"
+  },
+  "states": {
+    "substeps": 40,
+    "stroke_path_time_nm": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.1,
+        0.0
+      ],
+      [
+        0.4,
+        29.999999999999996
+      ],
+      [
+        0.6,
+        0.0
+      ],
+      [
+        0.8,
+        -20.0
+      ],
+      [
+        1.0,
+        0.0
+      ]
+    ]
+  },
+  "limits": {
+    "zero_flow_abs_max_kg_s": 1e-18,
+    "relative_native_mass_drift": 1e-08,
+    "reference_native_volume_relative_error": 1e-06,
+    "delta_volume_relative_error_vs_exact_max_abs_delta": 0.0001,
+    "pressure_max_absolute_EOS_error_Pa": 10.0,
+    "reaction_relative_max_error_vs_peak_gauge_force": 0.01,
+    "work_branch_relative_error_vs_gauge_potential": 0.015,
+    "closed_cycle_work_relative_to_peak_gauge_potential": 0.01,
+    "max_native_solver_errors": 0
+  },
+  "hashes": {
+    "fixture_import.cdb": "3b0027d358c4deea0eae092bd6989cac12bd05eac1ad3fb612dd0e49a2fc58b9",
+    "SEALED_SLIT_COMMAND.inp": "143b32955f35b5e1c3a1d0dec1e110e58d9a26486d309baa2397521b2d64b892",
+    "SEALED_SLIT_READBACK.inp": "b73ae62cdaf7ad56aebe3108db144fd24bdd6c7854e4e4a94be7c58f93b0a5d9"
+  },
+  "orientation_retry": {
+    "change": "reverse every native HSFLD242 surface's nodal winding",
+    "first_attempt_frozen_sha256": "d53a327ea8a6d7f2f21624a95f483192fc3de72269e31729760716454db6c780",
+    "source_baseline_solve_sha256": "b6f1b9fb781c804e6057d669ebefd4ebf585dbb846bac44a1329dd477c149071",
+    "native_orientation_evidence_sha256": "a367460da9799e4ef0d05affc588d3cca4e94f771ab548dcde8bc2858045170c"
+  }
+}

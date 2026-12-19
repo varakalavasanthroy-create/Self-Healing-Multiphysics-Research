@@ -1,0 +1,90 @@
+{
+  "status": "PLANAR_MATRIX_TRI6_FACETS_IDENTIFIED",
+  "scope": "Internal epoxy faces within 5 \u00b5m ahead of the fixed crack front. No node duplication or native propagation model execution.",
+  "matrix_face_band_ends_in_unbroken_ligament": true,
+  "historical_v10_result_sha256": "acfa417ae06944a5bd7e3d19e8808e136ead695f8aa18a8971487069a9a47483",
+  "levels": {
+    "L0": {
+      "source": "multiphysics/v20261115_02/meshes/L0/mesh.npz",
+      "sha256": "27656879376e914286096c4197a1ba0541ee115967957e8cffccc1ebab100896",
+      "all_ahead_of_tip_epoxy_matching_tri6_pairs": 1552,
+      "selected_epoxy_face_count": 226,
+      "candidate_area_m2": 8.467285229052934e-10,
+      "candidate_node_count": 667,
+      "cavity_nodes_in_candidate": 0,
+      "PMMA_nodes_in_candidate": 0,
+      "old_crack_front_node_count": 211,
+      "covered_old_front_nodes": 211,
+      "covered_old_front_edge_count": 105,
+      "old_front_total_length_m": 0.00031256382472068267,
+      "covered_old_front_length_m": 0.0003125638247206829,
+      "min_max_triangle_edge_m": [
+        2.3531958769058107e-06,
+        4.130327275279891e-06
+      ],
+      "face_connected_component_sizes": [
+        226
+      ],
+      "minimum_vertex_radial_clearance_to_outer_capsule_m": 3.2113583426541137e-06,
+      "x_domain_m": [
+        -9.600000000000002e-05,
+        -9.101979800610932e-05
+      ]
+    },
+    "L1": {
+      "source": "multiphysics/v20261115_02/meshes/L1/mesh.npz",
+      "sha256": "959a0d08294352b1a8e1cef12d264a5974c39214c13abd26e0705a4fff5534cb",
+      "all_ahead_of_tip_epoxy_matching_tri6_pairs": 2456,
+      "selected_epoxy_face_count": 643,
+      "candidate_area_m2": 1.1192187686570705e-09,
+      "candidate_node_count": 1606,
+      "cavity_nodes_in_candidate": 0,
+      "PMMA_nodes_in_candidate": 0,
+      "old_crack_front_node_count": 315,
+      "covered_old_front_nodes": 315,
+      "covered_old_front_edge_count": 157,
+      "old_front_total_length_m": 0.00031256382472068267,
+      "covered_old_front_length_m": 0.00031256382472068315,
+      "min_max_triangle_edge_m": [
+        1.5376724804975144e-06,
+        2.834448642512302e-06
+      ],
+      "face_connected_component_sizes": [
+        643
+      ],
+      "minimum_vertex_radial_clearance_to_outer_capsule_m": 2.200022433795882e-06,
+      "x_domain_m": [
+        -9.600000000000002e-05,
+        -9.102159421671325e-05
+      ]
+    },
+    "L2": {
+      "source": "multiphysics/v20261115_02/meshes/L2/mesh.npz",
+      "sha256": "f0c7ef8244cb4088853bc4acae7acbdd9b07071a17ba4b55765f465da9d30262",
+      "all_ahead_of_tip_epoxy_matching_tri6_pairs": 4398,
+      "selected_epoxy_face_count": 1696,
+      "candidate_area_m2": 1.3054534864187895e-09,
+      "candidate_node_count": 3851,
+      "cavity_nodes_in_candidate": 0,
+      "PMMA_nodes_in_candidate": 0,
+      "old_crack_front_node_count": 483,
+      "covered_old_front_nodes": 483,
+      "covered_old_front_edge_count": 241,
+      "old_front_total_length_m": 0.00031256382472068267,
+      "covered_old_front_length_m": 0.00031256382472068147,
+      "min_max_triangle_edge_m": [
+        8.334929708878184e-07,
+        2.418401252827058e-06
+      ],
+      "face_connected_component_sizes": [
+        1696
+      ],
+      "minimum_vertex_radial_clearance_to_outer_capsule_m": 1.4482860887726301e-06,
+      "x_domain_m": [
+        -9.600000000000002e-05,
+        -9.100378685162275e-05
+      ]
+    }
+  },
+  "open_issue": "The 5 \u00b5m vertical clipping omits facets which straddle its edge. A per-front conformal insertion needs explicit anchored support and full-front coverage checks. Cohesive process-zone resolution, load domain, and target-material calibration are independent gates."
+}

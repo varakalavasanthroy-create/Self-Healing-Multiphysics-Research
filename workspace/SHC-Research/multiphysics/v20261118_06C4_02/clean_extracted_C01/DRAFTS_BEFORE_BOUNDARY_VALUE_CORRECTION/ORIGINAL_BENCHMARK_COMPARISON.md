@@ -1,0 +1,5 @@
+Increment v20261118_06C4_02; 2026-11-18T07:26:28.178214+00:00. Native source/manifests: SOURCE_MANIFEST.json, NATIVE_MATRIX_EXPORTS/*/SOURCE_PINS.json. This increment exports saved matrices; it does not re-solve models. Experimental validation NONE.
+
+No new original-cylinder simulation was performed. The saved original pure-LM tangent was exported read-only. It has1605retained equations=1584physical+21active multipliers; native dense inertia1584positive/21negative/0near-zero.45interface node pairs include24without an active multiplier row,matching shared/prescribed constraints and zero nodal pressure records. This is direct native evidence; no reconstructed domain is presented as native.
+
+Original pressure convergence remains REJECTED at the frozen5%limits. A finite condition number or successful alternative patch does not overturn that decision. Changing original BCs,adding missing pressure components by recovery or replacing the qualification fixture remains an explicit methodology revision requiring approval. The existing proposal is copied faithfully and remains NOT_APPLIED.

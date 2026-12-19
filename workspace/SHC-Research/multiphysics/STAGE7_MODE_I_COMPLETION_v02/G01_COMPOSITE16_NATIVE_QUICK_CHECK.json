@@ -1,0 +1,23 @@
+{
+  "native_cohesive_rows": 70480,
+  "native_sets": [
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0
+  ],
+  "native_terminal_pressure_Pa_absolute": 44950.7857627312,
+  "native_mass_constant": true,
+  "native_damage_nonzero_rows": 0,
+  "terminal_native_traction_max_Pa": 31995180.0,
+  "warnings_by_first_line": {
+    "Element <id> has coincident corner nodes.  This is not recommended if": 24804,
+    "Element shape checking is currently inactive.  Issue SHPP,ON or": 1,
+    "The Distributed Sparse Matrix Solver is running in out-of-core memory": 1,
+    "Pivoting has been activated for the Distributed Sparse Matrix Solver.": 1,
+    "During this session the elapsed time exceeds the CPU time by <id>%.": 1
+  },
+  "native_error_markers": 0,
+  "CECHECK_rigid_motion_pass": true
+}

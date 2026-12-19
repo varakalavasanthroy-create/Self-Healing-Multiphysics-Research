@@ -1,0 +1,41 @@
+{
+  "status": "BLOCKED_OR_INCOMPLETE_NATIVE_STUDY",
+  "cases": [
+    {
+      "case": "CFD01_L1_A03",
+      "cells": 14981,
+      "status": "FAILED",
+      "actual_steps": 0,
+      "actual_time_s": 0.0,
+      "native_evidence": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\remaining_stages_validation\\v20261116_04\\07_numerical_verification\\three_grid_native_study\\08_fluent_cases\\CFD01_L1_A03\\execution.json",
+      "latest_per_step_native_step": 12,
+      "latest_per_step_native_time_s": 1.8e-08,
+      "snapshot_cadence_note": "execution.json step/time updates at saved-field cadence; per-step CSV records intervening native steps",
+      "balance": {
+        "final_crack_inventory_change_m3": 0.0,
+        "final_integrated_right_m3": 0.0,
+        "final_integrated_trapezoid_m3": 0.0,
+        "final_local_relative_difference": null,
+        "max_global_relative_residual": 5.6209609489424335e-16,
+        "interpretation": "Native phase2 face flux versus native cell inventory. Right/trapezoid choices retained; temporal placement/subcycling must be interpreted before claiming exact local advection balance."
+      }
+    },
+    {
+      "case": "CFD01_L2_A03",
+      "cells": 33449,
+      "status": "BLOCKED_NOT_LAUNCHED",
+      "reason": "No native execution record"
+    },
+    {
+      "case": "CFD01_L3_A03",
+      "cells": 75273,
+      "status": "BLOCKED_NOT_LAUNCHED",
+      "reason": "No native execution record"
+    }
+  ],
+  "original30us_filling_gate": "FAILED_UNCHANGED",
+  "original_gate_m": 4e-06,
+  "spatial_uncertainty": "NOT_ESTABLISHED",
+  "temporal_uncertainty": "Existing5/7.5ns pair only;0.150410percent at9us, not a global error bound",
+  "GCI": "NOT_APPLIED_WITHOUT_SUFFICIENT_JUSTIFICATION"
+}

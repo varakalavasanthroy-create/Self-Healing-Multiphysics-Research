@@ -1,0 +1,18 @@
+{
+  "role": "one-shot postprocessing only",
+  "solver_dispatch_available": false,
+  "steps": [
+    {
+      "script": "read_composite64_native.py",
+      "exit_code": 0,
+      "elapsed_s": 79.7116641998291
+    },
+    {
+      "script": "certify_whole_face_vector_gap.py",
+      "exit_code": 1,
+      "elapsed_s": 6.657605171203613
+    }
+  ],
+  "status": "STOPPED_FOR_REVIEW",
+  "reason": "RuntimeError('Postprocessor stopped: certify_whole_face_vector_gap.py')"
+}

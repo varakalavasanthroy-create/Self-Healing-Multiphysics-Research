@@ -1,0 +1,43 @@
+{
+  "case": "G06",
+  "BREP": {
+    "Mechanical": {
+      "volumes": 4,
+      "volume_mm3": 0.030536395883472147,
+      "passed": true
+    },
+    "Fluent": {
+      "volumes": 1,
+      "volume_mm3": 0.002884202565403634,
+      "passed": true
+    }
+  },
+  "mesh_levels": [
+    {
+      "level": "coarse",
+      "structural": "Surface meshes in case directory; solid stress resolution NOT qualified",
+      "elements": 2264,
+      "minSICN": 0.07304002204109644,
+      "positive_quality": true,
+      "status": "MESH_GENERATED_APERTURE_RESOLUTION_UNQUALIFIED"
+    },
+    {
+      "level": "medium",
+      "structural": "Surface meshes in case directory; solid stress resolution NOT qualified",
+      "elements": 3679,
+      "minSICN": 0.04363799530203362,
+      "positive_quality": true,
+      "status": "MESH_GENERATED_APERTURE_RESOLUTION_UNQUALIFIED"
+    },
+    {
+      "level": "fine",
+      "structural": "Surface meshes in case directory; solid stress resolution NOT qualified",
+      "elements": 8778,
+      "minSICN": 0.11644631995326998,
+      "positive_quality": true,
+      "status": "MESH_GENERATED_APERTURE_RESOLUTION_UNQUALIFIED"
+    }
+  ],
+  "units": "mm",
+  "simulation": false
+}

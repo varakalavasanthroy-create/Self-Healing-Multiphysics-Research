@@ -1,0 +1,7 @@
+Increment v20261118_06C4_02; 2026-11-18T07:26:28.178214+00:00. Native source/manifests: SOURCE_MANIFEST.json, NATIVE_MATRIX_EXPORTS/*/SOURCE_PINS.json. This increment exports saved matrices; it does not re-solve models. Experimental validation NONE.
+
+Coarse native pure-LM row rank is25 with no active redundant multiplier mode; refined native operators retain81 and169local paired constraints. Finite native saddle systems are nonsingular at the reported precision. These statements concern retained active equations, not arbitrary whole-interface pressure observables.
+
+Original cylinder has45candidate paired interface nodes. Direct exported coupling/equation-map evidence identifies21active multiplier rows and24pairs with no active row. These24are exactly the shared-node or paired-prescribed-normal locations; all their saved nodal pressure records are zero. Counts:shared5,both-normal-prescribed21,intersection2,union24. No per-node penalty-fallback map is invented. The retained21-row native system may be well conditioned and uniquely solved while the requested constant full-interface traction output remains unrepresented at constrained edges.
+
+Thus the former reduced trace explanation is corroborated by native equation evidence. Boundary constraint reactions cannot silently be relabelled contact traction. Full-patch pressure criteria and old rejection stay unchanged. Native equation omission is not proof of physical crack growth or release.

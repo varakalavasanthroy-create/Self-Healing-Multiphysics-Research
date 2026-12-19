@@ -1,0 +1,18 @@
+{
+  "prefect_run_id": "3b97c442-5d35-4c08-9e5a-b7ac71320441",
+  "native": {
+    "conditions": 4,
+    "new_native_solves": 0
+  },
+  "diagnostic": {
+    "max_projection_relative_L2": 8.956700709533667e-05,
+    "max_transfer_relative_error": 8.881784197001252e-16,
+    "scope": "DIAGNOSTIC_EXPLANATION_NOT_MODEL_ADMISSION"
+  },
+  "gates": {
+    "Gate6A": "REJECTED",
+    "stage7_to14": "BLOCKED",
+    "solver_dispatch": false,
+    "reason": "Frozen native-pressure convergence rejected; source/case gates remain unsatisfied"
+  }
+}

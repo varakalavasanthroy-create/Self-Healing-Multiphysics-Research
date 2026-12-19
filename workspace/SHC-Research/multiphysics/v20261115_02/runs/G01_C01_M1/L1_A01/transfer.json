@@ -1,0 +1,17 @@
+{
+  "case_id": "G01_C01_M1",
+  "units": "m",
+  "source_rst_sha256": "e036297551a4c38325cfe8db128f05ed6efd197feb590be163ce7733d754f803",
+  "paired_faces": 1507,
+  "minimum_gap_m": 0.0,
+  "maximum_gap_m": 8.333336492334404e-09,
+  "negative_gap_fraction": 0.0,
+  "quadratic_aperture_volume_m3": 1.0467611588426834e-16,
+  "piecewise_linear_aperture_volume_m3": 1.0460898570536682e-16,
+  "relative_interpolation_volume_difference": 0.0006413132387882837,
+  "core_connected": false,
+  "reason": "Original G01 crack ends6um outside intact capsule; no damage evolution or rupture-neck event computed",
+  "capsule_release_cfd": "NOT_APPLICABLE_TO_THIS_INTACT_FIXED_CRACK_STATE",
+  "fluid_domain_export": "BLOCKED_FOR_CAPSULE_RELEASE; actual crack surface pair exported separately",
+  "frame": "GLOBAL_CARTESIAN"
+}

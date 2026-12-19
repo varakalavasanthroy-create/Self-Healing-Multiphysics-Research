@@ -1,0 +1,33 @@
+{
+  "call": {
+    "name": "evaluate_matlab_code",
+    "arguments": {
+      "project_path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09",
+      "code": "matlab_v09_vapor_equilibrium();"
+    }
+  },
+  "protocol": "2025-11-25",
+  "response": {
+    "_meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"model\":\"MODEL_C_CONDITIONAL_ISOTHERMAL_FIXED_MASS_EQUILIBRIUM\",\"matlab_version\":\"26.1.0.3346908 (R2026a) Update 5\",\"initial_absolute_Pa\":101325,\"temperature_K\":293.15,\"comparator_vapor_pressure_Pa\":186,\"equilibrium_saturation_pressure_screen_displacement_m\":3.3902344624522764E-8,\"saturated_vapor_density_kg_m3\":0.010088506682356045,\"saturated_liquid_density_kg_m3\":969.93459898488925,\"terminal_50nm_vapor_mass_fraction\":6.7060333685934662E-10,\"terminal_50nm_vapor_volume_fraction\":6.4469347743688224E-5,\"max_relative_volume_residual\":2.8191188242428186E-16,\"scope\":\"Material-vapor-pressure comparator only. The latent heat sink, amount of nuclei and the kinetics of appearance are unresolved. This lever rule is a phase-equilibrium illustration, not specimen cavitation prediction.\"}\n",
+        "annotations": null,
+        "_meta": null
+      }
+    ],
+    "structuredContent": null,
+    "isError": false,
+    "resultType": "complete"
+  },
+  "input_sha256": {
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/matlab_v09_vapor_equilibrium.m": "0a6d1304fedab8e14b889dcedbb5128c37344bba260fcda89aee92ef8df19f2d",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/CAVITY_INPUTS.json": "1b38cc46b4d0d1582d8ed20e110d0ab58c1e6a8b2e1ab45fc96be0c66ce3c0ff",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/prepare_v09_cavity.py": "f81d72c74c69468bb098a9332cb288bc37b86742cf2d965a4a1fd281c2e1c5a1"
+  },
+  "inputs_unchanged": true,
+  "available_ram_bytes": 14077005824,
+  "competing_solver_processes": [],
+  "result_sha256": "127d40bdf631af0620f8283296f09dbe17de8ef0a814d364abf0d2609c6a61e8"
+}

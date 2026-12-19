@@ -1,0 +1,32 @@
+{
+  "frozen_relative_G_quadratic_mismatch": 0.05,
+  "hypothesis": "Test whether larger elastic support separation preserves positive crack gaps and the window energy response without changing the reference geometry pair.",
+  "same_paired_L0_crack_shapes": true,
+  "load_end_displacement_m": 3e-08,
+  "reference_G_10nm_J_m2": 0.0008317693286543831,
+  "one_face_delta_area_m2": 9.143074707253315e-12,
+  "cases": [
+    {
+      "label": "less",
+      "job": "v07less",
+      "deck": "g01_v07_less.inp",
+      "sha256": "ce2893bfe47772837fbcc06a10a4b7b1cec1ac9c714db251ca93840fc344d197",
+      "source_sha256": "687ef7516cb5d3738d2e48645988fdb40734dc5e5e9f36f1ae5d2649213ee98b",
+      "source_area_m2": 1.8837373551471655e-08,
+      "changed_axial_D_entries": 6862,
+      "source_deck_sha256": "f3b58c5d442534f85dc1a8bae4bf1484c8abee94d12341a35ca013f82ba1a50e"
+    },
+    {
+      "label": "more",
+      "job": "v07more",
+      "deck": "g01_v07_more.inp",
+      "sha256": "dcabf907e69d5b48f0985dc96330353328d58fdf7e345a587987973e3b8e9f8b",
+      "source_sha256": "583210c22946ec2d00c95af8535aa9a44c9e8a81d818901b681e710b95b18763",
+      "source_area_m2": 1.8846516626178908e-08,
+      "changed_axial_D_entries": 6862,
+      "source_deck_sha256": "c3e99a803bc7bc70ea67e9c7b37687104955e98b419bc1ef6b82665699df3e0a"
+    }
+  ],
+  "scope": "Conditional coarse fixed-crack tensile loading, no crack growth, rupture or new admission.",
+  "selection_evidence_sha256": "72d955413582c868c617ccad23b9155082f4c0544aad3320f9f7fdbe33031ad2"
+}

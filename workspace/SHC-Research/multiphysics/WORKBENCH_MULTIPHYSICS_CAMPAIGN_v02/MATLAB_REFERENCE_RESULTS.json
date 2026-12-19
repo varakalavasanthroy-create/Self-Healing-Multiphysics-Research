@@ -1,0 +1,66 @@
+{
+  "matlabVersion": "26.1.0.3346908 (R2026a) Update 5",
+  "sphereScope": "Uncracked bonded infinite matrix under specified uniform +1 MPa tensile mean stress. Geometry and elastic inputs match their named variants. Not the G01 cracked load.",
+  "capsule": [
+    {
+      "name": "Analytical_47_50",
+      "inner_m": 4.7E-5,
+      "outer_m": 4.9999999999999996E-5,
+      "K_Pa": 1.5E+9,
+      "corePressureIncrement_Pa": -684209.09857787658,
+      "outerDisplacement_m": 7.0188250920645821E-9,
+      "innerHoopStress_Pa": 1.1548291134727101E+6,
+      "lameRadialResidualRelative": 2.3283064365386962E-16,
+      "outerTractionResidualRelative": 1.3442483478915547E-16
+    },
+    {
+      "name": "G01_geometry_K1p5",
+      "inner_m": 8.82E-5,
+      "outer_m": 8.9999999999999992E-5,
+      "K_Pa": 1.5E+9,
+      "corePressureIncrement_Pa": -682472.91059995093,
+      "outerDisplacement_m": 1.3285802341037476E-8,
+      "innerHoopStress_Pa": 1.1518987221237288E+6,
+      "lameRadialResidualRelative": 9.3132257461547847E-16,
+      "outerTractionResidualRelative": 1.3442483478915547E-16
+    },
+    {
+      "name": "G01_geometry_K2p0",
+      "inner_m": 8.82E-5,
+      "outer_m": 8.9999999999999992E-5,
+      "K_Pa": 2.0E+9,
+      "corePressureIncrement_Pa": -785966.92694846878,
+      "outerDisplacement_m": 1.1538222293255706E-8,
+      "innerHoopStress_Pa": 1.1103342301335523E+6,
+      "lameRadialResidualRelative": 5.8207660913467412E-16,
+      "outerTractionResidualRelative": 1.3442483478915547E-16
+    }
+  ],
+  "hertz": {
+    "axisym_radius_m": 2E-5,
+    "force_N": 0.041329534662868005,
+    "peak_Pa": 4.9333498029624544E+7,
+    "indentation_m": 4E-7,
+    "elastic_work_J": 6.612725546058881E-9
+  },
+  "prism": {
+    "reference_min_positive_nm": 1.54320987654321,
+    "reference_max_nm": 500,
+    "separable_points": 342,
+    "shared_points": 19,
+    "initial_clearance_nm": 0
+  },
+  "matchedSinglePhaseSlit": {
+    "analyticalMassFlow_kg_s_per_m": 2.0208333333333337E-8,
+    "nativeMassFlow_kg_s_per_m": 2.0247822758201144E-8,
+    "relativeFlowDifference": 0.0019541158697471543
+  },
+  "prescribedOpeningA02": {
+    "t_s": 9.0000000000000629E-6,
+    "analyticalCapillaryPressure_Pa": 3200.0000000000005,
+    "assumedSlitNeck_R_Pa_s_m3": 2.0408163265306062E+12,
+    "analyticFront_m": 7.0415945787923384E-6,
+    "actualCFDEquivalentLiquidLength_m": 1.2976123719270163E-8,
+    "scope": "Ideal liquid-filled slit neck, uniform wetting and constant drive. A02 starts with a gas-filled curved entry and has dynamic VOF interfaces. This branch gives conditional model-form comparison only."
+  }
+}

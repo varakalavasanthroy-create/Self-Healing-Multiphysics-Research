@@ -1,0 +1,186 @@
+{
+  "observed_at": "2026-11-08T05:31:38.772577+00:00",
+  "scope": "Real local Prefect jobs/worker recovery; no Telegram sends or engineering simulation; injected network/heartbeat tests explicitly labelled",
+  "results": [
+    {
+      "test": "Real successful Prefect health job",
+      "job_id": "327e1021-473c-4053-bb3f-0d3b9002f12f",
+      "state": "COMPLETED",
+      "start_time": "2026-11-08T05:31:24.822535Z",
+      "end_time": "2026-11-08T05:31:24.906689Z",
+      "passed": true
+    },
+    {
+      "test": "Real controlled Prefect task failure",
+      "job_id": "55a119fa-74f9-46b3-a44c-d4b32bf0b5a4",
+      "state": "FAILED",
+      "passed": true
+    },
+    {
+      "test": "Real stopped owned Prefect runner; server remains available",
+      "stopped_pids": [
+        26992,
+        27220
+      ],
+      "worker_status": "STOPPED_VERIFIED_LOCAL",
+      "job_id": "1562ea67-cf2d-4158-85d2-86f130eb3591",
+      "queued_state": "SCHEDULED",
+      "start_time_while_stopped": null,
+      "passed": true
+    },
+    {
+      "test": "Actual existing watchdog recovery and queued-job completion",
+      "job_id": "1562ea67-cf2d-4158-85d2-86f130eb3591",
+      "state": "COMPLETED",
+      "passed": true
+    },
+    {
+      "test": "SIMULATED client network disconnection",
+      "state": "SUBMISSION_UNKNOWN",
+      "requests": 1,
+      "passed": true
+    },
+    {
+      "test": "SIMULATED missed external heartbeat and verified recovery logic; zero external traffic",
+      "miss": {
+        "state": "MISSED",
+        "age_seconds": 241.0,
+        "alert_eligible": false
+      },
+      "it_gate_blocked": true,
+      "recovery_requires_health": true,
+      "passed": true
+    }
+  ],
+  "phone_event_states": {
+    "receipts": [
+      {
+        "id": "74a23797-c709-494d-9a02-71cf068f34d6",
+        "state": "SUBMISSION_UNKNOWN",
+        "workflow": "health",
+        "job_id": null,
+        "created": "2026-11-08T05:31:38.744757+00:00"
+      },
+      {
+        "id": "8e548474-c4cb-4d86-9baa-450dc50ba9b7",
+        "state": "COMPLETED",
+        "workflow": "health",
+        "job_id": "1562ea67-cf2d-4158-85d2-86f130eb3591",
+        "created": "2026-11-08T05:31:34.742260+00:00"
+      },
+      {
+        "id": "6e5e28ec-1d82-4a3f-bfd9-fe5e7e2d36ab",
+        "state": "FAILED",
+        "workflow": "health",
+        "job_id": "55a119fa-74f9-46b3-a44c-d4b32bf0b5a4",
+        "created": "2026-11-08T05:31:25.440220+00:00"
+      },
+      {
+        "id": "04c4f53c-bcf2-4a7f-b57f-e35df82798f0",
+        "state": "COMPLETED",
+        "workflow": "health",
+        "job_id": "327e1021-473c-4053-bb3f-0d3b9002f12f",
+        "created": "2026-11-08T05:31:17.707583+00:00"
+      }
+    ],
+    "notifications": [
+      {
+        "event_key": "submission-unknown:74a23797-c709-494d-9a02-71cf068f34d6",
+        "state": "PENDING",
+        "message_id": null,
+        "created": "2026-11-08T05:31:38.765842+00:00"
+      },
+      {
+        "event_key": "terminal:1562ea67-cf2d-4158-85d2-86f130eb3591:COMPLETED",
+        "state": "PENDING",
+        "message_id": null,
+        "created": "2026-11-08T05:31:38.725858+00:00"
+      },
+      {
+        "event_key": "stage:1562ea67-cf2d-4158-85d2-86f130eb3591:verified_health_checkpoint-e97:COMPLETED",
+        "state": "PENDING",
+        "message_id": null,
+        "created": "2026-11-08T05:31:38.713606+00:00"
+      },
+      {
+        "event_key": "stage:1562ea67-cf2d-4158-85d2-86f130eb3591:verified_health_checkpoint-e97:started",
+        "state": "PENDING",
+        "message_id": null,
+        "created": "2026-11-08T05:31:38.711656+00:00"
+      },
+      {
+        "event_key": "started:1562ea67-cf2d-4158-85d2-86f130eb3591",
+        "state": "PENDING",
+        "message_id": null,
+        "created": "2026-11-08T05:31:38.706087+00:00"
+      },
+      {
+        "event_key": "queued:1562ea67-cf2d-4158-85d2-86f130eb3591",
+        "state": "PENDING",
+        "message_id": null,
+        "created": "2026-11-08T05:31:34.830426+00:00"
+      },
+      {
+        "event_key": "terminal:55a119fa-74f9-46b3-a44c-d4b32bf0b5a4:FAILED",
+        "state": "PENDING",
+        "message_id": null,
+        "created": "2026-11-08T05:31:34.510878+00:00"
+      },
+      {
+        "event_key": "stage:55a119fa-74f9-46b3-a44c-d4b32bf0b5a4:verified_health_checkpoint-4f9:FAILED",
+        "state": "PENDING",
+        "message_id": null,
+        "created": "2026-11-08T05:31:33.351016+00:00"
+      },
+      {
+        "event_key": "stage:55a119fa-74f9-46b3-a44c-d4b32bf0b5a4:verified_health_checkpoint-4f9:started",
+        "state": "PENDING",
+        "message_id": null,
+        "created": "2026-11-08T05:31:33.343213+00:00"
+      },
+      {
+        "event_key": "started:55a119fa-74f9-46b3-a44c-d4b32bf0b5a4",
+        "state": "PENDING",
+        "message_id": null,
+        "created": "2026-11-08T05:31:33.328249+00:00"
+      },
+      {
+        "event_key": "queued:55a119fa-74f9-46b3-a44c-d4b32bf0b5a4",
+        "state": "PENDING",
+        "message_id": null,
+        "created": "2026-11-08T05:31:25.513753+00:00"
+      },
+      {
+        "event_key": "terminal:327e1021-473c-4053-bb3f-0d3b9002f12f:COMPLETED",
+        "state": "PENDING",
+        "message_id": null,
+        "created": "2026-11-08T05:31:25.430723+00:00"
+      },
+      {
+        "event_key": "stage:327e1021-473c-4053-bb3f-0d3b9002f12f:verified_health_checkpoint-868:COMPLETED",
+        "state": "PENDING",
+        "message_id": null,
+        "created": "2026-11-08T05:31:25.421703+00:00"
+      },
+      {
+        "event_key": "stage:327e1021-473c-4053-bb3f-0d3b9002f12f:verified_health_checkpoint-868:started",
+        "state": "PENDING",
+        "message_id": null,
+        "created": "2026-11-08T05:31:25.410592+00:00"
+      },
+      {
+        "event_key": "started:327e1021-473c-4053-bb3f-0d3b9002f12f",
+        "state": "PENDING",
+        "message_id": null,
+        "created": "2026-11-08T05:31:25.403787+00:00"
+      },
+      {
+        "event_key": "queued:327e1021-473c-4053-bb3f-0d3b9002f12f",
+        "state": "PENDING",
+        "message_id": null,
+        "created": "2026-11-08T05:31:17.763390+00:00"
+      }
+    ]
+  },
+  "passed": true
+}

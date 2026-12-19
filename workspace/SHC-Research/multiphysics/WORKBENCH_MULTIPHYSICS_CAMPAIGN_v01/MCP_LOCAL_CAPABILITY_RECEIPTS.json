@@ -1,0 +1,52 @@
+{
+  "mechanical": {
+    "tool": "check_mechanical_installed",
+    "protocol": "2025-11-25",
+    "receipt": {
+      "_meta": {
+        "fastmcp": {
+          "wrap_result": true
+        }
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Mechanical is installed on this system.",
+          "annotations": null,
+          "_meta": null
+        }
+      ],
+      "structuredContent": {
+        "result": "Mechanical is installed on this system."
+      },
+      "isError": false,
+      "resultType": "complete"
+    }
+  },
+  "fluent": {
+    "tool": "session_status",
+    "protocol": "2025-11-25",
+    "receipt": {
+      "_meta": null,
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"leaf\":\"solve\",\"connected\":false,\"backend\":\"Solve (PyFluent)\",\"backend_kind\":\"pyfluent\",\"endpoint\":null,\"capabilities\":[],\"notes\":[]}",
+          "annotations": null,
+          "_meta": null
+        }
+      ],
+      "structuredContent": {
+        "leaf": "solve",
+        "connected": false,
+        "backend": "Solve (PyFluent)",
+        "backend_kind": "pyfluent",
+        "endpoint": null,
+        "capabilities": [],
+        "notes": []
+      },
+      "isError": false,
+      "resultType": "complete"
+    }
+  }
+}

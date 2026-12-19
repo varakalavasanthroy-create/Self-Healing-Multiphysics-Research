@@ -1,0 +1,29 @@
+{
+  "native_checkpoint_signature": {
+    "step": 10,
+    "time_s": 1.5e-08,
+    "last_iteration": 596,
+    "iteration_delta": 34,
+    "residuals": [
+      9.8533e-06,
+      9.1413e-09,
+      6.6683e-09
+    ],
+    "terminal_converged_marker": true,
+    "passed": true
+  },
+  "source_sha256": {
+    "FLUENT_PRESSURE_AMG_PROBE/accepted_step_10.cas.h5": "86de8624b97aeab884e5fd2df0e7e7c291bec6738544026ffe805f753f54f127",
+    "FLUENT_PRESSURE_AMG_PROBE/accepted_step_10.dat.h5": "7cd2707a04b1e844959cdceb96dd22846886555668ea84cf50f12c6a231591fd"
+  },
+  "only_numerical_change": "Use implicit VOF with the sharp-interface Compressive face scheme. Retain the newly active native phase relaxation factor of 0.5, as measured in the preparation-only attempt.",
+  "hypothesis": "Explicit geometric reconstruction repeated within nonlinear iterations was unstable. Test implicit phase transport with a documented matching face scheme.",
+  "previous_rejected_trial_sha256": "67cdd11e1ae04c1175d4af5430e7ea15c8ac17f265055b1d49343dbdb7bfbf47",
+  "continuity_and_momentum_limit": 1e-05,
+  "dt_s": 1.5e-09,
+  "liquid_inventory_relative_limit": 0.001,
+  "steps": 1,
+  "max_iterations": 400,
+  "guard_available_ram_bytes": 16660942848,
+  "cores": 2
+}

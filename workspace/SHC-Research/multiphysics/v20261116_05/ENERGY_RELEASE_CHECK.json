@@ -1,0 +1,26 @@
+{
+  "controls": "DISPLACEMENT; Pi=U because no applied-force work. Reactions do not enter prescribed-displacement Pi. Half reaction work=U is a separate linear equilibrium identity.",
+  "checks": [
+    {
+      "level": 0,
+      "energy_release_G_N_m": 47.77575357897557,
+      "independent_J_mean_N_m": 47.8898715096897,
+      "G_vs_J_error": 0.0023829241364959897
+    },
+    {
+      "level": 1,
+      "energy_release_G_N_m": 46.58584201450707,
+      "independent_J_mean_N_m": 46.84421609475392,
+      "G_vs_J_error": 0.005515602603408332
+    },
+    {
+      "level": 2,
+      "energy_release_G_N_m": 46.28205517399947,
+      "independent_J_mean_N_m": 46.49341594028141,
+      "G_vs_J_error": 0.004546036508769835,
+      "half_step_G_N_m": 46.28198680420915,
+      "half_step_change": 1.4772418827080358e-06,
+      "fine_middle_G_change": 0.0065210121223741035
+    }
+  ]
+}

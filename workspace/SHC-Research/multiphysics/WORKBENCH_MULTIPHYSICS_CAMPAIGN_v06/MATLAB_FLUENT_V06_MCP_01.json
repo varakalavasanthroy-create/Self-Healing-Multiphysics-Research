@@ -1,0 +1,44 @@
+{
+  "call": {
+    "name": "evaluate_matlab_code",
+    "arguments": {
+      "project_path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06",
+      "code": "matlab_fluent_v06_reference();"
+    }
+  },
+  "protocol": "2025-11-25",
+  "response": {
+    "_meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "    matlab_version: '26.1.0.3346908 (R2026a) Update 5'\n            checks: 'PASS'\n            trials: [1\u00d72 struct]\n             scope: 'MATLAB quadrature of native endpoint face samples and cell inventories for rejected A03 states.'\n\n",
+        "annotations": null,
+        "_meta": null
+      }
+    ],
+    "structuredContent": null,
+    "isError": false,
+    "resultType": "complete"
+  },
+  "input_sha256": {
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/matlab_fluent_v06_reference.m": "d9f11d40a4b6c5f38674ea8c3d8e8beea7a5392f6a99343831a6b16ae4f2ecd2",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/FLUENT_NATIVE_PHASE_INVENTORIES.mat": "96c5ad1a7f9539d96d5ecf82701885e9b100cdaf64cacb1c82ff36d43c582885",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/A03_VOF_EACH_ITERATION_01/gas_vent_NATIVE_FACE_FLUX.csv": "60aa9c080f823b7c08dcbafef33fadcdf19499a939590d82d9693ae655a5febc",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/A03_VOF_EACH_ITERATION_01/crack_exit_NATIVE_FACE_FLUX.csv": "e796ae3a3f13c58eb1d614f258268355666fe3c3631a600d8d549f4d1dc7e5fa",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/A03_VOF_EACH_ITERATION_01/solid_wall_NATIVE_FACE_FLUX.csv": "13070e91ef5dd91b1d2b9efa2793549e2ab82e591434885ef44a29353acb5c11",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/A03_VOF_EACH_ITERATION_01/PHASE_FLUX_EVIDENCE.json": "15d530765b030b5f4d1d37e0f00ba52b16f241e67276f769e085924fc4d2f7c3",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/A03_VOF_EACH_ITERATION_01/BASELINE_FIELDS.npz": "2f2e36fa7fad831dbcc89e4b3729faec0cc1f1dca4cb873c03799e1102673c3a",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/A03_VOF_EACH_ITERATION_01/step_11_failed.npz": "41f6e81f7adcd12b1fe69b3c0208fb584a81897afafa5cfd972724ce7cd2ebdf",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/A03_VOF_IMPLICIT_COMPRESSIVE_02/gas_vent_NATIVE_FACE_FLUX.csv": "dbe3dec1ef5f5508bc67c6dfa1d3e743c919b175c8c893e38444f97af611d91b",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/A03_VOF_IMPLICIT_COMPRESSIVE_02/crack_exit_NATIVE_FACE_FLUX.csv": "f631d4dc18bac6da223b9dc6da5dca211f74b7e25dd86f7995e0eccf59e321ab",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/A03_VOF_IMPLICIT_COMPRESSIVE_02/solid_wall_NATIVE_FACE_FLUX.csv": "1763165753a892e67252fa324b179fa6b26100ffb17f7d0b0f6a34d5a08f2058",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/A03_VOF_IMPLICIT_COMPRESSIVE_02/PHASE_FLUX_EVIDENCE.json": "9fd868096bbe3a0ae426a206b0dd91598dab5305b9aaca8e2717fd02beb0b26e",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/A03_VOF_IMPLICIT_COMPRESSIVE_02/BASELINE_FIELDS.npz": "2f2e36fa7fad831dbcc89e4b3729faec0cc1f1dca4cb873c03799e1102673c3a",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/A03_VOF_IMPLICIT_COMPRESSIVE_02/step_11_failed.npz": "97b608d1df4f10d287a4534d4e7e934b7ba29cd88877851a9a8c4000145b84bf"
+  },
+  "inputs_unchanged": true,
+  "available_ram_bytes": 17014108160,
+  "competing_solver_processes": [],
+  "result_sha256": "79f67c752b2b18e88ac6ccd309952200dae23c4a2c2273897422bb5175531d9f"
+}

@@ -1,0 +1,46 @@
+{
+  "router": "HEALTHY",
+  "prefect": "HEALTHY",
+  "n8n": "HEALTHY",
+  "ollama_loaded_models": [],
+  "last_failure_simulated": true,
+  "outbox": [
+    {
+      "id": 1,
+      "n8n": "accepted",
+      "gmail": "OAUTH_REQUIRED",
+      "simulation": true
+    },
+    {
+      "id": 2,
+      "n8n": "accepted",
+      "gmail": "OAUTH_REQUIRED",
+      "simulation": true
+    },
+    {
+      "id": 3,
+      "n8n": "accepted",
+      "gmail": "OAUTH_REQUIRED",
+      "simulation": true
+    },
+    {
+      "id": 4,
+      "n8n": "accepted",
+      "gmail": "OAUTH_REQUIRED",
+      "simulation": true
+    },
+    {
+      "id": 5,
+      "n8n": "accepted",
+      "gmail": "OAUTH_REQUIRED",
+      "simulation": true
+    },
+    {
+      "id": 6,
+      "n8n": "accepted",
+      "gmail": "OAUTH_REQUIRED",
+      "simulation": true
+    }
+  ],
+  "primary": "CODEX SIGN-IN REQUIRED \u2014 no verified primary connection"
+}

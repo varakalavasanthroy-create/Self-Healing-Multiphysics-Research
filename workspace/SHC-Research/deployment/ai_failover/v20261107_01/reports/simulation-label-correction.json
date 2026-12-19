@@ -1,0 +1,34 @@
+{
+  "reason": "Expanded synthetic provider prefix recognition; corrected labels before Gmail OAuth activation. No quota emails were sent.",
+  "records": [
+    {
+      "id": 4,
+      "before": {
+        "kind": "provider_fallback",
+        "route": "shc-research",
+        "model": "shc-omniroute/shc-local",
+        "primary_model": "shc-simulator-70d02964/SIMULATED-PRIMARY",
+        "failure_category": "provider_billing_or_quota; subscription exhaustion not independently confirmed",
+        "fallback_succeeded": true,
+        "reset_time": null,
+        "simulation": false,
+        "component": "OpenClaw.supported.fallback",
+        "request_id": "a57e5e19960a40d79dfa316d66175c2c3ea679724812bb87b407d2603a9a7c3a",
+        "transition_id": 4
+      },
+      "after": {
+        "kind": "provider_fallback",
+        "route": "SHC_OPENCLAW_CONTROLLED_SIMULATION",
+        "model": "shc-omniroute/shc-local",
+        "primary_model": "shc-simulator-70d02964/SIMULATED-PRIMARY",
+        "failure_category": "provider_billing_or_quota; subscription exhaustion not independently confirmed",
+        "fallback_succeeded": true,
+        "reset_time": null,
+        "simulation": true,
+        "component": "OpenClaw.supported.fallback",
+        "request_id": "a57e5e19960a40d79dfa316d66175c2c3ea679724812bb87b407d2603a9a7c3a",
+        "transition_id": 4
+      }
+    }
+  ]
+}

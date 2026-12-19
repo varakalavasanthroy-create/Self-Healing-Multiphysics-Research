@@ -1,0 +1,10 @@
+scope,status,observed,required,evidence
+Original Gate 6A,REJECTED,"L1 12.7342%, L2 17.4857%, Linfinity 55.1986%","All full-patch pressure errors <=5%",DETERMINISTIC_GATE_READBACK.json
+G01 local fracture,UNQUALIFIED,"L2 opening fit 6.80-25.70% below matched domain energy and 0.972 MPa first-band recovered traction RMS","Converged and independently verified local fracture quantity",G01_L2_LOCAL_FRACTURE.json
+G01 physical fracture,BLOCKED,"Unidentified target epoxy formulation and no matched precracked fracture calibration","Production material cure and validated fracture law",MATERIAL_PROPERTY_TRACEABILITY.csv
+G01 load expansion,BLOCKED,"Negative cavity pressure increment and unknown initial absolute pressure or liquid-phase transition","Measured or justified initial state and phase-transition model",MATLAB_V08_LOADING_RESULTS.json
+V08 native Mechanical warnings,RETAINED,"Inactive shape checking and sparse pivoting and numbering and small force reference","Warning disposition required before extending model scope",G01_Mode_I_V08_files/dp0/SYS-1/MECH/solve.out
+V08 wall curvature correction,REJECTED,"6.993% worst pressure error and worse wall curvature","Pressure <=5% and continuity <=1e-5 with credible local wall curvature and velocity",FLUENT_WALL_CURVATURE/L1_SMOOTH4_01/EXECUTION.json
+A03 transient,REJECTED_BEYOND_15_NS,"The accepted case and data remain at 15 ns","Qualified correction with phase conservation and nonlinear convergence",FLUENT_WALL_CURVATURE/L1_SMOOTH4_01/PLAN.json
+Production rupture and release,BLOCKED,"Intact ligament and missing shell/interface failure calibration","Physical growth and breach plus hydraulic connectivity",SCIENTIFIC_ADMISSION_STATUS.json
+Experimental validation,NONE,"No matched independent data for the target","Independent target experimental data",SCIENTIFIC_ADMISSION_STATUS.json

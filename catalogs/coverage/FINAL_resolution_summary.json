@@ -1,0 +1,77 @@
+{
+  "complete": true,
+  "residual_original_keys": 28,
+  "inventory_bytes_accounted": 585656056,
+  "disposition_counts": {
+    "captured_later_snapshot": 4,
+    "covered_by_verified_sanitized_derivative": 9,
+    "eligible_unchanged_original": 3,
+    "excluded_transient_operational_runtime_cache": 6,
+    "excluded_external_agent_test_fixture": 4,
+    "excluded_external_documentation_cache": 1,
+    "excluded_confidential_agent_profile_backup": 1
+  },
+  "inventory_bytes_by_disposition": {
+    "captured_later_snapshot": 1130,
+    "covered_by_verified_sanitized_derivative": 574643087,
+    "eligible_unchanged_original": 53890,
+    "excluded_transient_operational_runtime_cache": 11824,
+    "excluded_external_agent_test_fixture": 80545,
+    "excluded_external_documentation_cache": 10013970,
+    "excluded_confidential_agent_profile_backup": 851610
+  },
+  "new_packager_rows": 7,
+  "new_publication_bytes": 55020,
+  "unchanged_original_rows": 3,
+  "later_capture_rows": 4,
+  "raw_archive_keys_held_but_covered_by_FINAL_derivatives": 9,
+  "excluded_non_scientific_cache_or_private_runtime_keys": 12,
+  "unresolved_scientific_keys": 0,
+  "source_writes": 0,
+  "uploads": 0,
+  "capture_semantics": "4 health/status JSONs are explicitly labeled later captures; no claim they contain earlier inventory versions or experiment results.",
+  "raw_archive_semantics": "All9 raw ZIP originals remain held; their exact original SHA and verified derivative pointers are retained.",
+  "exclusion_semantics": "Only external agent fixtures/documentation cache, transient app-process logs/lock cache, and private OpenClaw profile/session state are excluded. No scientific solver/project/result file is discarded.",
+  "web_evidence": [
+    "https://techdocs.akamai.com/mpulse/docs/key-concepts-terms"
+  ],
+  "exports": {
+    "FINAL_residual_ready_files.jsonl": {
+      "path": "D:\\SHC-GitHub-Publication\\20261219_01\\safety\\remaining_review28\\FINAL\\FINAL_residual_ready_files.jsonl",
+      "rows": 7,
+      "sha256": "48823e22a4b35f7810686861c409cb400327f720e73078e1fbf1e27efe7ec3fa",
+      "size_bytes": 12048
+    },
+    "FINAL_unchanged_originals_cleared.jsonl": {
+      "path": "D:\\SHC-GitHub-Publication\\20261219_01\\safety\\remaining_review28\\FINAL\\FINAL_unchanged_originals_cleared.jsonl",
+      "rows": 3,
+      "sha256": "90c597699f68d87a5c10e22a38b0825d85910109d2141f826e197ec63a5f2e4d",
+      "size_bytes": 3767
+    },
+    "FINAL_raw_disposition.jsonl": {
+      "path": "D:\\SHC-GitHub-Publication\\20261219_01\\safety\\remaining_review28\\FINAL\\FINAL_raw_disposition.jsonl",
+      "rows": 28,
+      "sha256": "a32da0dfb922f0007e89e9a2cba16c1ef8fb8f152316975dcc51c71b724cbc80",
+      "size_bytes": 44191
+    },
+    "FINAL_excluded_runtime_cache.jsonl": {
+      "path": "D:\\SHC-GitHub-Publication\\20261219_01\\safety\\remaining_review28\\FINAL\\FINAL_excluded_runtime_cache.jsonl",
+      "rows": 12,
+      "sha256": "7fdd3175fddb51afa8d46fb2f05619cd1ac6971f18f1cb2f93335163a2023781",
+      "size_bytes": 14602
+    },
+    "FINAL_covered_by_derivative.jsonl": {
+      "path": "D:\\SHC-GitHub-Publication\\20261219_01\\safety\\remaining_review28\\FINAL\\FINAL_covered_by_derivative.jsonl",
+      "rows": 9,
+      "sha256": "18da8252f3f83cbcfccdb626a15b2713c894032dcb72e5f90497aaea8228618d",
+      "size_bytes": 20000
+    },
+    "FINAL_contextual_clearance_evidence.jsonl": {
+      "path": "D:\\SHC-GitHub-Publication\\20261219_01\\safety\\remaining_review28\\FINAL\\FINAL_contextual_clearance_evidence.jsonl",
+      "rows": 3,
+      "sha256": "d7e5fd6b8a6e35c96c471976a37103388e91d4e61940770f31328e9e0690cf62",
+      "size_bytes": 1344
+    }
+  },
+  "completed_utc": "2026-12-19T21:51:27.083253+00:00"
+}

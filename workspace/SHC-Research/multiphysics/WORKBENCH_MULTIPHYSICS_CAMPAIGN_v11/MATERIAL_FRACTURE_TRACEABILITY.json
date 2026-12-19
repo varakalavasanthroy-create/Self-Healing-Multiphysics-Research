@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "case_id": "G01_C01_M1",
+  "scope": "Original G01 epoxy–PMMA model only. The numerical constitutive and literature assumptions below carry separate evidence classifications.",
+  "target_identity": {
+    "epoxy_family": "Epoxy",
+    "epoxy_resin_grade": null,
+    "epoxy_hardener": null,
+    "epoxy_mixing_ratio": null,
+    "epoxy_cure_history": null,
+    "shell_family": "PMMA",
+    "shell_resin_grade": null,
+    "shell_processing_history": null,
+    "outer_diameter_m": 0.00018,
+    "wall_thickness_m": 0.0000018,
+    "intact_ligament_m_approx": 0.000006,
+    "core_proposal": "DCPD",
+    "core_grade_and_composition": null,
+    "core_initial_absolute_pressure_Pa": null,
+    "core_filling_fraction": null,
+    "catalyst_identity_generation_loading_location": null,
+    "source": "models/analytical-v1/engineering_enhancement/framework/formulation/open_formulation.json"
+  },
+  "retained_model_assignments": {
+    "matrix_young_modulus_Pa": 3400000000,
+    "matrix_poisson_ratio": 0.35,
+    "baseline_PMMA_young_modulus_Pa": 3120000000,
+    "V10_PMMA_sensitivity_young_modulus_Pa": 2386000000,
+    "PMMA_poisson_ratio": 0.37,
+    "core_compressibility_bulk_modulus_Pa": 1500000000,
+    "core_density_kg_m3": 970,
+    "evidence_classification": "NUMERICAL_ASSIGNMENT"
+  },
+  "epoxy_matrix_conditional_mode_I": {
+    "status": "CONDITIONAL_COHESIVE_LAW_TEST_INPUT",
+    "neat_resin_comparator": {
+      "resin": "EPON 828 DGEBA",
+      "hardener": "Ancamine DETA",
+      "resin_to_hardener_mass_parts": [
+        100,
+        12
+      ],
+      "cure": [
+        {
+          "time_h": 24,
+          "temp": "Room temperature, numerical value unreported"
+        },
+        {
+          "time_h": 24,
+          "temp_C": 30
+        }
+      ],
+      "young_modulus_Pa": 3400000000,
+      "reported_modulus_spread_Pa": 100000000,
+      "ultimate_tensile_Pa": 39000000,
+      "reported_ultimate_tensile_spread_Pa": 4000000,
+      "reported_KIc_Pa_sqrt_m": 550000,
+      "reported_KIc_spread_Pa_sqrt_m": 40000,
+      "source": "https://doi.org/10.1023/B:JMSC.0000016173.73733.dc",
+      "locator": "Brown, White and Sottos 2004, sections 2.1–2.2 and tables I–II, neat epoxy entry only"
+    },
+    "plane_strain_Eprime_Pa": 3874643874.643874,
+    "assumed_poisson_ratio": 0.35,
+    "plane_strain_GIc_J_m2": 78.0716911764706,
+    "plane_strain_GIc_corners_J_m2": [
+      65.21078571428572,
+      92.56295454545455
+    ],
+    "GIc_relation": "K_Ic^2(1-nu^2)/E. Corners use reported modulus and toughness spreads at fixed assumed nu. They are scenario values rather than a statistical confidence interval.",
+    "normal_peak_traction_surrogate_Pa": 39000000,
+    "normal_peak_traction_sensitivity_Pa": [
+      35000000,
+      43000000
+    ],
+    "normal_peak_traction_basis": "Use same-study bulk tensile strength as an explicit surrogate in the planned law verification only. The peak local separation traction was not measured.",
+    "target_normal_peak_traction_Pa": null,
+    "target_shear_peak_traction_Pa": null,
+    "target_mixed_mode_law": null,
+    "law_reference": "Rate-independent triangular bilinear opening with zero residual tensile traction after complete separation. For a positive numerical stiffness K_n, delta_0 = T_max/K_n and delta_f = 2*G_I/T_max; require 0 < delta_0 < delta_f and integrate the curve to check G_I.",
+    "full_separation_gap_m": 0.0000040036764705882355,
+    "full_separation_gap_corners_m": [
+      0.000003033059800664452,
+      0.000005289311688311688
+    ],
+    "initial_cohesive_stiffness_target_Pa_m_inv": null,
+    "initial_cohesive_stiffness_selection": "Treat as numerical parameter. Compare predamage compliance against the tied model and actual element behavior before use. Demonstrate mesh and stiffness sensitivity and any stabilization energy.",
+    "characteristic_length_m": 0.00019888231426692967,
+    "characteristic_length_corners_m": [
+      0.0001406706327744727,
+      0.0002841632653061225
+    ],
+    "characteristic_length_meaning": "Eprime G_I / T_max^2 is a nominal material scale. Process-zone support and mesh convergence must be measured in the finite geometry. A process zone contained entirely within the approximately 6 µm ligament cannot be inferred.",
+    "method_source": "https://doi.org/10.1016/j.engfracmech.2006.08.025",
+    "close_material_crosscheck": {
+      "resin": "EPON 828 DGEBA",
+      "hardener": "DETA",
+      "hardener_parts_per_hundred": 12.5,
+      "cure_hours_room_temp": 24,
+      "postcure_time_h": 48,
+      "postcure_temp_C": 40,
+      "reported_modulus_Pa": 3700000000,
+      "reported_modulus_spread_Pa": 200000000,
+      "reported_UTS_Pa": 42300000,
+      "reported_UTS_spread_Pa": 400000,
+      "reported_KIc_Pa_sqrt_m": 587000,
+      "reported_KIc_spread_Pa_sqrt_m": 16000,
+      "nominal_plane_strain_GIc_at_assumed_nu_035_J_m2": 81.71872905405405,
+      "source": "https://www.expresspolymlett.com/articles/EPL-0001662_article.pdf",
+      "locator": "Yuan et al. 2010, §2.1 Table 1, doi 10.3144/expresspolymlett.2010.79",
+      "use": "Corroborating scale only. Separate mix ratio and cure. No composite or healing-agent transfer."
+    }
+  },
+  "PMMA_failure_evidence": {
+    "elastic_basis": {
+      "capsule_stiffness_Pa": 3120000000,
+      "reported_spread_Pa": 320000000,
+      "poisson_ratio_assumed_in_source": 0.37,
+      "source": "https://doi.org/10.1021/acs.langmuir.0c00399",
+      "scope": "n-octadecane PMMA capsule microcompression; stiffness input provenance only"
+    },
+    "bulk_reference": {
+      "tensile_strength_Pa": 53500000,
+      "reported_spread_Pa": 610000,
+      "KIc_Pa_sqrt_m": 1620000,
+      "Young_modulus_Pa": 2450000000,
+      "nu": 0.4,
+      "derived_G_plane_strain_J_m2": 899.7942857142857,
+      "derived_G_plane_stress_J_m2": 1071.1836734693877,
+      "source": "https://www.mdpi.com/2073-4360/15/11/2454",
+      "scope": "Bulk 8 mm PMMA plate fracture study"
+    },
+    "capsule_rupture_reference": {
+      "critical_prime_vertical_strain": 0.023,
+      "reported_spread": 0.003,
+      "source": "https://doi.org/10.1016/j.ijmecsci.2022.108053",
+      "scope": "PMMA n-hexadecane microcompression, different strain measure and load mode"
+    },
+    "target_tensile_rupture_law": null,
+    "target_defect_population": null,
+    "simulation_use": "Retain elastic PMMA during epoxy-only initiation check. Both comparator rupture quantities are unsuitable as calibrated thin-shell damage input."
+  },
+  "epoxy_PMMA_interface_evidence": {
+    "retained_model": "Tied intact interface",
+    "mode_I_coupon_fit_J_m2": 47.3,
+    "fit_R_squared": 0.7776,
+    "phase_angle_reference_length_m": 0.001,
+    "mode_mixity_parameter_lambda": 0.33,
+    "source": "https://doi.org/10.1016/j.engfracmech.2021.108076",
+    "locator": "Aranda et al. 2022, Eq. (5), Fig. 15, PMMA/epoxy Brazilian disks",
+    "apparent_lap_shear_coupon_Pa": 11000000,
+    "apparent_lap_shear_reported_sd_Pa": 1450000,
+    "lap_shear_source": "https://irf.fhnw.ch/bitstream/handle/11654/34523/Investigation_of_the_interphase_mechanisms_and_welding_behaviour_of_fast-curing_epoxy_based_composites_with_co-cured_thermoplastic_boundary_layers.pdf?isAllowed=y&sequence=2",
+    "uncertainty": "Bonded millimetre coupons and apparent lap-shear are geometry/process-specific. Do not equate apparent coupon shear stress with local traction peak, or lambda with a Benzeggagh–Kenane exponent.",
+    "target_local_I_normal_traction_Pa": null,
+    "target_local_II_shear_traction_Pa": null,
+    "target_cohesive_energy_and_mixed_mode": null
+  },
+  "liquid_core_evidence": {
+    "proposed_chemistry": "DCPD",
+    "measured_fill_pressure_and_gas_fraction": null,
+    "conditional_model_initial_pressure_Pa": 101325,
+    "conditional_model_gas_volume_fraction": 0.0001,
+    "conditional_gas_thermodynamics": "Isothermal gas plus compressible liquid",
+    "accepted_existing_probe_max_support_separation_m": 5e-8,
+    "V10_terminal_conditional_pressure_Pa": 44980.2307633228,
+    "candidate_grade_vapor_pressure_at_20C_Pa": 186,
+    "candidate_grade_vapor_pressure_source": "https://www.shell.com/content/dam/shell/assets/en/business-functions/product/chemical/documents/v1/chs-dicyclopentadiene-94-pct-rev-7.pdf",
+    "physical_cavitation_onset_absolute_pressure_Pa": null,
+    "catalyst": null,
+    "scope": "Preserve V10 as a conditional cavity path. No evidence calibrates gas fraction, filling state, or metastable liquid tension for real G01. Equilibrium vapor pressure is a grade-conditioned reference. Check cavity interpolation range, work and positive pressure for any new native case."
+  },
+  "native_reference_and_screen": {
+    "source": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/G01_PMMA_SHELL_SENSITIVITY.json",
+    "support_separation_m": 5e-8,
+    "epoxy_window_radius_m": 0.00000525,
+    "epoxy_window_KI_Pa_sqrt_m": 9444.378142838066,
+    "epoxy_window_KI_to_brown_kIc_ratio": 0.017171596623341938,
+    "epoxy_window_interaction_energy_J_m2": 0.023020510114136774,
+    "nominal_G_ratio": 0.00029486373059476825,
+    "unvalidated_linear_proxy_displacement_m": 0.000002911785147109343,
+    "unvalidated_linear_proxy_displacement_range_m": [
+      0.0000027000189545922996,
+      0.0000031235513396263858
+    ],
+    "meaning": "Screening arithmetic from fixed-crack V10 window-average fields. Applying linear K scaling to an unobserved micrometre-level support separation cannot establish a critical load, admissible cavity response, pointwise initiation or no damage."
+  },
+  "source_pins": [
+    {
+      "path": "models/analytical-v1/engineering_enhancement/framework/formulation/open_formulation.json",
+      "sha256": "dd62869f3cba8e9fbf35bedf8280025b136379f224613e9eebbed13d57d38636",
+      "bytes": 827
+    },
+    {
+      "path": "config/matlab18_target_inputs.template.json",
+      "sha256": "27e8460a1c64291f9066f9c08234bc1b76751e38bb8c115eab47c9d966512142",
+      "bytes": 1716
+    },
+    {
+      "path": "imports/analytical-9e20085dd0f6/research/PAPER_BY_PAPER_EXTRACTION/F22_B_JMSC.0000016173.73733.dc.pdf.md",
+      "sha256": "00a419664404004fd19573e75cc70a980fe2ace89de535e0e91fa6fb7ceebdf4",
+      "bytes": 31926
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/MATERIAL_FRACTURE/MATERIAL_REFERENCE_V09.json",
+      "sha256": "9edc9be10e95b09b8d59e403b7325bb59b069cce400955336a41370ac2387062",
+      "bytes": 5076
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/CAVITY_INPUTS.json",
+      "sha256": "1b38cc46b4d0d1582d8ed20e110d0ab58c1e6a8b2e1ab45fc96be0c66ce3c0ff",
+      "bytes": 2701
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/G01_PMMA_SHELL_SENSITIVITY.json",
+      "sha256": "acfa417ae06944a5bd7e3d19e8808e136ead695f8aa18a8971487069a9a47483",
+      "bytes": 19679
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/MATERIAL_DATA/PMMA_PARAMETER_EVIDENCE.csv",
+      "sha256": "b52711673b3dc3b7c87477a5f00197d0e021effda87190e3ab85fa141d282697",
+      "bytes": 9138
+    }
+  ]
+}
+

@@ -1,0 +1,33 @@
+{
+  "agent": "RAG_EXTRACTION",
+  "assumptions": [],
+  "coverage": {
+    "complete": true,
+    "duplicate_files": 0,
+    "failed_files": 0,
+    "indexed_unique_documents": 39,
+    "selected_files": 39
+  },
+  "diagnostics": [],
+  "equations": [],
+  "limitations": [
+    "Candidates require human review of original article, units and applicability.",
+    "Markdown references cite extracted text lines; original PDF pages are unknown unless a PDF was indexed.",
+    "Offline scalar extraction accepts explicit symbol=value expressions; prose tables and damaged OCR remain unextracted."
+  ],
+  "mode": "RETRIEVAL_AUGMENTED_GENERATION",
+  "parameters": [],
+  "query": "t = 1.94 shell thickness PMMA",
+  "records": [],
+  "rejected_candidates": [
+    {
+      "passage_id": "PASS-f7842ba72c7f1ded4dff2cfe",
+      "reason": "MATERIAL_NOT_IN_QUOTE"
+    }
+  ],
+  "requested_material": "PMMA",
+  "retrieved_passage_ids": [
+    "PASS-f7842ba72c7f1ded4dff2cfe"
+  ],
+  "status": "NO_EXTRACTABLE_EVIDENCE"
+}

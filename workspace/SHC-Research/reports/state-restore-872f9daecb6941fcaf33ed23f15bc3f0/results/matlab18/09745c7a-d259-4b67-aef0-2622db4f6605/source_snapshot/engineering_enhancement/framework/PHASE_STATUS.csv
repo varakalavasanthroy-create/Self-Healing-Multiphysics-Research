@@ -1,0 +1,14 @@
+phase,phase_name,status,evidence_and_limits
+1,Audit,DELIVERED,128 original MATLAB sources and archived evidence reviewed; coverage limits recorded
+2,Foundation corrections,IMPLEMENTED_VERIFIED,"Corrected copy, regression, population/geometry/COD/UQ/constraints/gates"
+3,Mode I II III,IMPLEMENTED_VERIFIED,"Signed fields, face jumps, energy and mathematical limits"
+4,Mixed-mode capsule,IMPLEMENTED_VERIFIED,Uniform remote tensor extension; spatial crack gradients not solved
+5,Crack interaction and anisotropic damage,PARTIAL_RESEARCH,Verified MT/compliance hypotheses; actual path/contact/branching not executed
+6,Release and transport,REDUCED_MODEL_VERIFIED,"Static accessible slit, finite supply/gas/neck; moving rough contact/FSI not solved"
+7,DCPD ROMP,PARAMETRIC_UNCALIBRATED,Candidate mechanism verified; formulation and rate/rheology parameters OPEN
+8,Mechanical recovery,PARAMETRIC_UNCALIBRATED,Mode-specific area/energy and proportional CZM verified; physical data missing
+9,MATLAB implementation,EXECUTED,"Gated phase manager, full tests, conditional cases and retained errors"
+10,ANSYS Mechanical,INPUTS_PREPARED_NOT_SOLVED,Eight examples and study generator; no Mechanical/MAPDL solver execution
+11,ANSYS Fluent,WORKFLOW_PREPARED_NOT_SOLVED,VOF/finite-reservoir/gas/reaction setup guide; no Fluent execution
+12,Verification sensitivity validation,AVAILABLE_CHECKS_EXECUTED,MATLAB/Simulink/PDE/convergence/OAT/MC/design done; external and experimental gates open
+13,Publication strategy,PLAN_DELIVERED,"Primary comparison, testable hypotheses, figures/tables and required experiments"

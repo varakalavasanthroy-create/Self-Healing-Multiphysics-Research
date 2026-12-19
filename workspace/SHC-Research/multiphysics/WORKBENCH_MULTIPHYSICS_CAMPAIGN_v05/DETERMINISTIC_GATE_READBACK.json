@@ -1,0 +1,113 @@
+{
+  "mode": "READ_ONLY_EVIDENCE_DRY_RUN",
+  "integrity": {
+    "verified_files": 104,
+    "scientific_validity_inferred": false
+  },
+  "candidates": {
+    "candidate_count": 240,
+    "historical_conditional_capsule_cases": 4,
+    "CFD_admitted": 0,
+    "registry_mutated": false
+  },
+  "contact": {
+    "outcome": "REJECTED",
+    "metrics": {
+      "L1": 0.12734153200370377,
+      "L2": 0.174856842450142,
+      "Linf": 0.5519863184106285
+    },
+    "threshold": 0.05,
+    "criteria": {
+      "L1": "REJECTED",
+      "L2": "REJECTED",
+      "Linf": "REJECTED"
+    },
+    "region": "FULL",
+    "source": "Native nearest-Gauss pressure exports, independently replayed full161 grid",
+    "provenance": "RECONSTRUCTED_FROM_NATIVE_EXPORT_NOT_NEW_SOLVER"
+  },
+  "homogeneous_J": {
+    "outcome": "PASS",
+    "scope": "Stationary homogeneous straight-front isotropic small-strain domain-J extraction for the tested mesh/BC classes only",
+    "finest_max_reference_error": 0.002059567352910685,
+    "domains": "INDEPENDENT_RECONSTRUCTION_NOT_NATIVE_MEMBERSHIP",
+    "provenance": "HISTORICAL_QUALIFIED_METHOD_EVIDENCE_REUSED_NOT_FE_REINTEGRATED",
+    "capsule_promotion": false
+  },
+  "native": {
+    "provenance": "HISTORICAL_EXECUTION_REUSED",
+    "exit_code": 0,
+    "native_error_records": 0,
+    "native_warning_records": 4616,
+    "converged_substeps": 6,
+    "input_sha256": "8c41d8ecdaab731bef97881691f085fefc52045cef2d4c7159a2ba45ce804de1",
+    "new_solver_processes": 0,
+    "qualification_inferred": false
+  },
+  "mesh": {
+    "provenance": "HISTORICAL_DEFORMED_FIELD_QUALITY_REUSED",
+    "positive_Jacobians": true,
+    "min_scaled_jac": 0.9996567825973018,
+    "aspect_warning": 142.4,
+    "overall": "CONDITIONAL_NO_PRESSURE_CONVERGENCE"
+  },
+  "downstream": {
+    "7": {
+      "outcome": "BLOCKED",
+      "reason": "Required Gate6A=REJECTED",
+      "process_launch": false
+    },
+    "8": {
+      "outcome": "BLOCKED",
+      "reason": "Required Gate6A=REJECTED",
+      "process_launch": false
+    },
+    "9": {
+      "outcome": "BLOCKED",
+      "reason": "Required Gate6A=REJECTED",
+      "process_launch": false
+    },
+    "10": {
+      "outcome": "BLOCKED",
+      "reason": "Required Gate6A=REJECTED",
+      "process_launch": false
+    },
+    "11": {
+      "outcome": "BLOCKED",
+      "reason": "Required Gate6A=REJECTED",
+      "process_launch": false
+    },
+    "12": {
+      "outcome": "BLOCKED",
+      "reason": "Required Gate6A=REJECTED",
+      "process_launch": false
+    },
+    "13": {
+      "outcome": "BLOCKED",
+      "reason": "Required Gate6A=REJECTED",
+      "process_launch": false
+    },
+    "14": {
+      "outcome": "BLOCKED",
+      "reason": "Required Gate6A=REJECTED",
+      "process_launch": false
+    }
+  },
+  "matlab": {
+    "status": "PREPARED_NOT_EXECUTED",
+    "template": "Existing Stage1 runStage1 MATLAB verification",
+    "source": "multiphysics/v20261115_01/IMPROVED_MATLAB_FRAMEWORK/runStage1.m",
+    "requires": [
+      "explicit scoped execution authorization",
+      "available MATLAB release/license",
+      "heavy-solver guard",
+      "fresh output run ID",
+      "pinned full MATLAB dependency manifest"
+    ],
+    "current_task_allows_launch": false
+  },
+  "new_solver_processes": 0,
+  "registry_changes": 0,
+  "experimental_validation": "NONE"
+}

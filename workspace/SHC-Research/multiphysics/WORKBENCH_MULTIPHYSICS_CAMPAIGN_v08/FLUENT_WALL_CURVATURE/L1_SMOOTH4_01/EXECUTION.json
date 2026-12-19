@@ -1,0 +1,210 @@
+{
+  "screen": "REJECTED_AS_CORRECTION",
+  "native_terminal_record": {
+    "step": 1,
+    "time_s": 1.5e-09,
+    "last_iteration": 39,
+    "iteration_delta": 38,
+    "residuals": [
+      9.2397e-06,
+      1.3459e-07,
+      1.6226e-07
+    ],
+    "terminal_converged_marker": true,
+    "passed": true
+  },
+  "checks": {
+    "continuity_and_momentum": true,
+    "both_pressure_jumps": false,
+    "earlier_interface_speed_ceiling": true,
+    "liquid_inventory": true,
+    "unchanged_fixture_alpha": true,
+    "same_mixed_cell_count": true,
+    "mixed_curvature_RMS_decreased": false,
+    "each_wall_band_curvature_RMS_decreased": false,
+    "peak_vent_speed_decreased": false
+  },
+  "baseline": {
+    "native_phase_bulk_pressure_medians_Pa": {
+      "gas_left": -0.04979658122895321,
+      "gas_right": -0.20366988426555954,
+      "liquid": -1552.7617049996697
+    },
+    "gas_minus_liquid_pressure_jumps_Pa": [
+      1552.7119084184408,
+      1552.5580351154042
+    ],
+    "absolute_relative_jump_errors": [
+      0.029555057238474625,
+      0.029651228052872458
+    ],
+    "expected_curvature_m_inv": 50000.00000000001,
+    "mixed_cell_curvature_abs_rms_relative": 2.848774162777557,
+    "mixed_voltage_fraction_cell_count": 57,
+    "contact_line_and_interior_bins": {
+      "left_wall_1p5um": {
+        "samples": 5,
+        "median_signed_curvature_m_inv": 144642.2870136539,
+        "relative_abs_curvature_rms": 6.389946535454243,
+        "min_max_curvature_m_inv": [
+          -606985.3767134781,
+          160956.0521585018
+        ],
+        "peak_velocity_m_per_s": 0.014306886013958745
+      },
+      "left_away_1p5um": {
+        "samples": 24,
+        "median_signed_curvature_m_inv": -38475.08408279528,
+        "relative_abs_curvature_rms": 0.9871208577819911,
+        "min_max_curvature_m_inv": [
+          -151672.43483892592,
+          209936.19825836932
+        ],
+        "peak_velocity_m_per_s": 0.015408583351375939
+      },
+      "right_wall_1p5um": {
+        "samples": 5,
+        "median_signed_curvature_m_inv": 107819.95660782479,
+        "relative_abs_curvature_rms": 6.501341825848959,
+        "min_max_curvature_m_inv": [
+          -642642.2773990664,
+          167869.19344579248
+        ],
+        "peak_velocity_m_per_s": 0.021843816135251704
+      },
+      "right_away_1p5um": {
+        "samples": 23,
+        "median_signed_curvature_m_inv": -36847.91846604283,
+        "relative_abs_curvature_rms": 1.0151936572096336,
+        "min_max_curvature_m_inv": [
+          -121499.92392673025,
+          220570.7596181288
+        ],
+        "peak_velocity_m_per_s": 0.019517306370891902
+      }
+    },
+    "peak_native_velocity_m_per_s": 0.022047858507460747,
+    "peak_vent_velocity_m_per_s": 0.022047858507460747,
+    "peak_vent_capillary_number": 0.0027559823134325934,
+    "phase_bulk_cell_counts": [
+      89,
+      60,
+      168
+    ],
+    "liquid_area_per_unit_depth_m2": 5.475311410351366e-10
+  },
+  "baseline_terminal": {
+    "step": 1,
+    "time_s": 1.5e-09,
+    "last_iteration": 37,
+    "iteration_delta": 36,
+    "residuals": [
+      9.4573e-06,
+      3.6468e-07,
+      3.453e-07
+    ],
+    "terminal_converged_marker": true,
+    "passed": true
+  },
+  "endpoint": {
+    "native_phase_bulk_pressure_medians_Pa": {
+      "gas_left": -0.05333207555620389,
+      "gas_right": -0.8880564250353886,
+      "liquid": -1488.9961988278508
+    },
+    "gas_minus_liquid_pressure_jumps_Pa": [
+      1488.9428667522945,
+      1488.1081424028155
+    ],
+    "absolute_relative_jump_errors": [
+      0.06941070827981599,
+      0.06993241099824044
+    ],
+    "expected_curvature_m_inv": 50000.00000000001,
+    "mixed_cell_curvature_abs_rms_relative": 3.3080829998257086,
+    "mixed_voltage_fraction_cell_count": 57,
+    "contact_line_and_interior_bins": {
+      "left_wall_1p5um": {
+        "samples": 5,
+        "median_signed_curvature_m_inv": 102535.91029237302,
+        "relative_abs_curvature_rms": 7.579521022087822,
+        "min_max_curvature_m_inv": [
+          -697553.0604910862,
+          167031.4308366175
+        ],
+        "peak_velocity_m_per_s": 0.014350632479010401
+      },
+      "left_away_1p5um": {
+        "samples": 24,
+        "median_signed_curvature_m_inv": -35735.64318425463,
+        "relative_abs_curvature_rms": 0.9174647809002044,
+        "min_max_curvature_m_inv": [
+          -151426.37815428007,
+          198819.56025580232
+        ],
+        "peak_velocity_m_per_s": 0.014076577012244833
+      },
+      "right_wall_1p5um": {
+        "samples": 5,
+        "median_signed_curvature_m_inv": 60980.11945590851,
+        "relative_abs_curvature_rms": 7.692676729877282,
+        "min_max_curvature_m_inv": [
+          -765656.3661535423,
+          118909.04974837817
+        ],
+        "peak_velocity_m_per_s": 0.02343574366106048
+      },
+      "right_away_1p5um": {
+        "samples": 23,
+        "median_signed_curvature_m_inv": -30312.996142768654,
+        "relative_abs_curvature_rms": 0.9427222069738168,
+        "min_max_curvature_m_inv": [
+          -116444.8863872902,
+          219622.7708982978
+        ],
+        "peak_velocity_m_per_s": 0.018824439438028508
+      }
+    },
+    "peak_native_velocity_m_per_s": 0.0235975728831306,
+    "peak_vent_velocity_m_per_s": 0.0235975728831306,
+    "peak_vent_capillary_number": 0.002949696610391325,
+    "phase_bulk_cell_counts": [
+      89,
+      60,
+      168
+    ],
+    "liquid_area_per_unit_depth_m2": 5.475311410351366e-10
+  },
+  "native_curvature_metadata": {
+    "mixture": [],
+    "phase-1": [
+      "SV_VOF_CURVATURE"
+    ],
+    "phase-2": [
+      "SV_VOF_CURVATURE"
+    ]
+  },
+  "endpoint_outlets_kg_s_m": {
+    "gas_vent": {
+      "mixture": 0.0,
+      "liquid": 0.0,
+      "gas": 0.0
+    },
+    "crack_exit": {
+      "mixture": 0.0,
+      "liquid": 0.0,
+      "gas": 0.0
+    }
+  },
+  "archived_baseline_relative": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/CASE",
+  "archived_A03_checkpoint_unchanged": true,
+  "A03_time_advanced_s": 0.0,
+  "qualification_scope": "Matched first static fixture step. A transport continuation requires separate evidence.",
+  "native_file_sha256": {
+    "initial.cas.h5": "57a1041f32fdd60df9d7bd73e9cf924d966504090018552bf1921ca894135b9b",
+    "initial.dat.h5": "45db6ef24fdc3e5aaf01a059894c3a65c91c710b48416e5eead908284ade0933",
+    "endpoint.cas.h5": "3794452284186167cf3ee9394d3bfac54394bf78f35edf42d288a0d64065a06e",
+    "endpoint.dat.h5": "a209b36f4d0458d28cda99e5a83a8fb00fcbc3680edfdbf4bd3214ea5096313a",
+    "endpoint.npz": "5a306ac674a6b9a0fb3fed0752df9dea750d5af17fd4714a93706bcd444cbd43"
+  }
+}

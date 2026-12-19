@@ -1,0 +1,30 @@
+name,baselinePassed,freshPassed,baselineDetail,freshDetail,identicalDetail
+units,1,1,"17 parameters audited against the SI dictionary","17 parameters audited against the SI dictionary",1
+guards,1,1,"invalid inputs rejected loudly; closed aperture gives exactly zero flow","invalid inputs rejected loudly; closed aperture gives exactly zero flow",1
+evidence tiers,1,1,"6 ambiguous labels refused; 6 tier-F parameters all carry NaN","6 ambiguous labels refused; 6 tier-F parameters all carry NaN",1
+geometry,1,1,"volume identity residual 0.00e+00; tangent case excluded","volume identity residual 0.00e+00; tangent case excluded",1
+materials,1,1,"elastic identities to 0.0e+00; E(T) extrapolation refused; solid DCPD gated","elastic identities to 0.0e+00; E(T) extrapolation refused; solid DCPD gated",1
+Williams field,1,1,"crack plane recovers sigma_xx = sigma_yy = p; crack faces traction free","crack plane recovers sigma_xx = sigma_yy = p; crack faces traction free",1
+crack-plane deviator,1,1,"sigmaM = 0.900*p, SZZ = -0.200*p; obsolete -0.100*p absent","sigmaM = 0.900*p, SZZ = -0.200*p; obsolete -0.100*p absent",1
+Navier modes,1,1,"all four n = 2 modes satisfy Navier identically (numeric max 0.0e+00)","all four n = 2 modes satisfy Navier identically (numeric max 0.0e+00)",1
+Goodier cavity,1,1,"cavity surface traction free to 0.00e+00","cavity surface traction free to 0.00e+00",1
+three-region limits,1,1,"cavity 3.8e-09, homogeneous 2.0e-16, liquid 9.2e-08, continuity 3.4e-16, Legendre 4.2e-16","cavity 3.8e-09, homogeneous 2.0e-16, liquid 9.2e-08, continuity 3.4e-16, Legendre 4.2e-16",1
+C2 benchmarks,1,1,"C2 tip 0.4960 MPa, remote -0.4188 MPa","C2 tip 0.4960 MPa, remote -0.4188 MPa",1
+shell stress benchmarks,1,1,"16.8009 MPa crack tip, 5.5829 MPa remote","16.8009 MPa crack tip, 5.5829 MPa remote",1
+shell stress reduction,1,1,"interpolation 7.68e-08, reduction against exact solver 4.07e-08","interpolation 7.68e-08, reduction against exact solver 4.07e-08",1
+outer traction,1,1,"reconstructs as C0 + C2*P2 to 4.20e-16","reconstructs as C0 + C2*P2 to 4.20e-16",1
+Weibull rupture,1,1,"band [9.69e-12, 0.2383]; compression carries no failure probability","band [9.69e-12, 0.2383]; compression carries no failure probability",1
+Weibull size effect,1,1,"larger volume weaker (30.0 MPa), effect milder at high m (92.5 MPa)","larger volume weaker (30.0 MPa), effect milder at high m (92.5 MPa)",1
+encounter estimator,1,1,"Monte Carlo within 1.37 percent of the exact geometric expectation","Monte Carlo within 1.37 percent of the exact geometric expectation",1
+transport closed form,1,1,"monotone convergence to 1.32e-14 against the closed form","monotone convergence to 1.32e-14 against the closed form",1
+mass conservation,1,1,"residual 0.00e+00; reservoir cutoff fires; large reservoir becomes time-limited","residual 0.00e+00; reservoir cutoff fires; large reservoir becomes time-limited",1
+transport regression,1,1,"fill 100.1527 um, partial 1.4036 D","fill 100.1527 um, partial 1.4036 D",1
+dimensionless groups,1,1,"Re 4.593e-02, Bo 1.223e-05, Ca 1.469e-02, Da 3.457e-07; not gelation-limited","Re 4.593e-02, Bo 1.223e-05, Ca 1.469e-02, Da 3.457e-07; not gelation-limited",1
+wetting gates,1,1,"non-wetting fluid blocks flow; static angle refused for an advancing front","non-wetting fluid blocks flow; static angle refused for an advancing front",1
+population,1,1,"mean 40.249 um, CV 0.2492, correlation 0.5884, phi 0.0406","mean 40.249 um, CV 0.2492, correlation 0.5884, phi 0.0406",1
+spatial statistics,1,1,"Poisson g(r) = 1.0057; hard core empty inside exclusion; spacing increased","Poisson g(r) = 1.0057; hard core empty inside exclusion; spacing increased",1
+Monte Carlo chain,1,1,"encounter within 3.28 percent of geometry; three stages computed distinctly","encounter within 3.28 percent of geometry; three stages computed distinctly",1
+MATLAB ODE reference,1,1,"agrees with the closed form to 8.03e-09; labelled MATLAB ODE REFERENCE, not Simulink","agrees with the closed form to 8.03e-09; labelled MATLAB ODE REFERENCE, not Simulink",1
+GO gate logic,1,1,"green, red, zero-reference and not-executed cases all classify correctly","green, red, zero-reference and not-executed cases all classify correctly",1
+legacy physics scan,1,1,"CLEAN - 128 files scanned, no retired physics in active code; 16 documented mentions retained as audit trail","CLEAN - 135 files scanned, no retired physics in active code; 16 documented mentions retained as audit trail",0
+Simulink twin,1,1,"RMSE 1.54e-08, max error 4.07e-08, gate GREEN","RMSE 1.54e-08, max error 4.07e-08, gate GREEN",1

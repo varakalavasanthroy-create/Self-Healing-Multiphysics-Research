@@ -1,0 +1,85 @@
+{
+  "utc": "2026-11-16T10:10:31.223027+00:00",
+  "exports": [
+    {
+      "case": "I_L0_A02",
+      "manifest": "independent_runs\\I_L0_A02\\manifest.json",
+      "sha256": "a2fb08e629242f843e1fd180ffb775612fc53b0d76b487a8c0aa24092764ecff"
+    },
+    {
+      "case": "I_L1_A02",
+      "manifest": "independent_runs\\I_L1_A02\\manifest.json",
+      "sha256": "53dd5213b6dd1454bc9dfbec7befc7fbecdb28242d96d85ec3d64dc4a6ae22df"
+    },
+    {
+      "case": "I_L2_A02",
+      "manifest": "independent_runs\\I_L2_A02\\manifest.json",
+      "sha256": "af4ba6fcf654e36d9c28d770dbcde6e218280310ba39eb5c14062681243565bf"
+    },
+    {
+      "case": "II_L0_A02",
+      "manifest": "independent_runs\\II_L0_A02\\manifest.json",
+      "sha256": "e2098869dade58e834c9f1108a059cb81eb716abb9390df6fbb49cd823b1c00b"
+    },
+    {
+      "case": "II_L1_A02",
+      "manifest": "independent_runs\\II_L1_A02\\manifest.json",
+      "sha256": "031963fc50a337d3eea736cf224d7aeb6e89f32d5c1e08ee398b19f8a2a9040c"
+    },
+    {
+      "case": "II_L2_A02",
+      "manifest": "independent_runs\\II_L2_A02\\manifest.json",
+      "sha256": "8dadd3533cbeb82f6122a54ae9d2f0b1050a2656e20eb19082941ace72041d18"
+    },
+    {
+      "case": "III_L0_A02",
+      "manifest": "independent_runs\\III_L0_A02\\manifest.json",
+      "sha256": "7b2e68223a526ee10bdc773bf48b418610313a784ef64566205d3cf979e27645"
+    },
+    {
+      "case": "III_L1_A02",
+      "manifest": "independent_runs\\III_L1_A02\\manifest.json",
+      "sha256": "2ffcc9f4727fc9b1527b862e804accc8cf06d18b5fa9c08fcf106ff185160f21"
+    },
+    {
+      "case": "III_L2_A02",
+      "manifest": "independent_runs\\III_L2_A02\\manifest.json",
+      "sha256": "325fa40423c3567569d9ea5d87bd87a7963afe5153629f16be6641e7971625ab"
+    },
+    {
+      "case": "I_II_III_L0_A02",
+      "manifest": "independent_runs\\I_II_III_L0_A02\\manifest.json",
+      "sha256": "5503b52a0c015c437b0a22b0fb2ba4bb06af59f838fa60153d0a4c7043c7d5b7"
+    },
+    {
+      "case": "I_II_III_L1_A02",
+      "manifest": "independent_runs\\I_II_III_L1_A02\\manifest.json",
+      "sha256": "8a0975bbac3f4c9d63943edc48f488052d1b6a3ca2c640b76fcebbaed675853f"
+    },
+    {
+      "case": "I_II_III_L2_A02",
+      "manifest": "independent_runs\\I_II_III_L2_A02\\manifest.json",
+      "sha256": "1d8304b455481c672341e973f1c2b3086cc2171ef46ab2e9aaa96926f3684801"
+    }
+  ],
+  "energy_exports": [
+    {
+      "case": "L0_shiftp0d0um",
+      "path": "energy_independent\\L0_shiftp0d0um\\fields.npz",
+      "sha256": "b6ea5bb8e634019e8e92f749631d173559bf19c7d26aad83df880a0c93ff3cdf",
+      "source_manifest": "energy_independent\\L0_shiftp0d0um\\manifest.json"
+    },
+    {
+      "case": "L1_shiftp0d0um",
+      "path": "energy_independent\\L1_shiftp0d0um\\fields.npz",
+      "sha256": "d766a64a2a6a718fc0c06fa72b6425a52c836846d1059ec1420ee7e44905d78e",
+      "source_manifest": "energy_independent\\L1_shiftp0d0um\\manifest.json"
+    },
+    {
+      "case": "L2_shiftp0d0um",
+      "path": "energy_independent\\L2_shiftp0d0um\\fields.npz",
+      "sha256": "e4a2d7cba37b8a9c81b41789c12d1057c93a12b2fde09362b05dcfe77ec4a530",
+      "source_manifest": "energy_independent\\L2_shiftp0d0um\\manifest.json"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+import os
+import traceback
+v03=r"C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\multiphysics\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v03"
+with open(os.path.join(v03,"Workbench_G01_archive.log"),"w") as log:
+    try:
+        system=next(s for s in GetAllSystems() if s.DisplayText=="G01 C01 M1 fixed-crack solid mesh review")
+        system.GetContainer(ComponentName="Model").SendCommand(Language="Python",
+            Command="v03=%r; execfile(%r)" % (v03,os.path.join(v03,"mechanical_g01_view.py")))
+        log.write("Native Mechanical mesh review executed.\n")
+    except Exception:
+        log.write(traceback.format_exc())
+    path=os.path.join(v03,"G01_Mode_I_V03.wbpz")
+    if os.path.exists(path):
+        raise Exception("Refusing to overwrite archive")
+    Save(Overwrite=True)
+    Archive(FilePath=path,IncludeExternalImportedFiles=True,IncludeSkippedFiles=True,IncludeUserFiles=True)
+    log.write("Archived V03 review project.\n")

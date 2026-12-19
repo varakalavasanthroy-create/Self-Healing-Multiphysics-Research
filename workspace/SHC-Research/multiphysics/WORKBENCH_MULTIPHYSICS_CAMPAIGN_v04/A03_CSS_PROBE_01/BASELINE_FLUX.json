@@ -1,0 +1,23 @@
+{
+  "outlets": {
+    "gas_vent": {
+      "mixture": -3.949400477069846e-08,
+      "liquid": 0.0,
+      "gas": -3.949400477069846e-08
+    },
+    "crack_exit": {
+      "mixture": 3.949400364488725e-08,
+      "liquid": 0.0,
+      "gas": 3.949400364488725e-08
+    }
+  },
+  "active_svar_curvature": {
+    "mixture": [],
+    "phase-1": [
+      "SV_VOF_CURVATURE"
+    ],
+    "phase-2": [
+      "SV_VOF_CURVATURE"
+    ]
+  }
+}

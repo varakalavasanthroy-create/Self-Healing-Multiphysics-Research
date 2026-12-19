@@ -1,0 +1,102 @@
+{
+  "utc": "2026-11-16T02:16:05.390629+00:00",
+  "prefect_id": "9957b5e0-7fac-40c3-8cac-7539f8d2f063",
+  "scope": "Read saved case and data only. No iterations, initialization, parameter edits or native source writes.",
+  "idle_matlab_cpu_seconds_over2s": {
+    "3888": 0.0,
+    "36816": 0.0
+  },
+  "inspection_resource_exception": "Zero iterations; original solver guard unchanged. Existing resource lock held,12GiB minimum RAM, no other running Prefect job/native solver, observed idle MATLAB.",
+  "contact_angle_state_with_units": [
+    1.047197551196598,
+    "radian"
+  ],
+  "version": "Ansys Fluent 2026 R1",
+  "face_cut_definition": "Boundary of original centroid-defined crack cells x>=90um; oriented into crack. Native phase2 SV_FLUX summed, not mixture flux times alpha.",
+  "face_cut_count": 8,
+  "cut_x_range_m": [
+    8.955773069675429e-05,
+    9.027138668957262e-05
+  ],
+  "native_face_mapping_max_error_m": 0.0,
+  "phase_flux_units": "Native 2D face mass flux: unit-depth kg/s; multiply117.6e-6m reporting depth for represented mass rate; divide970kg/m3 for represented volume rate. Not3D hydraulics.",
+  "boundary_report_definition": {
+    "mesh": {},
+    "surface": {},
+    "volume": {},
+    "force": {},
+    "lift": {},
+    "drag": {},
+    "moment": {},
+    "time": {
+      "delta-time": {
+        "output_parameter": false,
+        "create_report_file": false,
+        "create_report_plot": false
+      },
+      "flow-time": {
+        "output_parameter": false,
+        "create_report_file": false,
+        "create_report_plot": false
+      },
+      "iters-per-timestep": {
+        "output_parameter": false,
+        "create_report_file": false,
+        "create_report_plot": false
+      }
+    },
+    "flux": {
+      "liquid_crack_exit": {
+        "name": "liquid_crack_exit",
+        "report_type": "flux-massflow",
+        "boundaries": [
+          "crack_exit"
+        ],
+        "per_selection": false,
+        "average_over": 1,
+        "retain_instantaneous_values": false,
+        "phase": "phase-2",
+        "output_parameter": false,
+        "create_report_file": true,
+        "create_report_plot": false
+      },
+      "liquid_gas_vent": {
+        "name": "liquid_gas_vent",
+        "report_type": "flux-massflow",
+        "boundaries": [
+          "gas_vent"
+        ],
+        "per_selection": false,
+        "average_over": 1,
+        "retain_instantaneous_values": false,
+        "phase": "phase-2",
+        "output_parameter": false,
+        "create_report_file": true,
+        "create_report_plot": false
+      }
+    },
+    "vbm": {},
+    "user_defined": {},
+    "expression": {},
+    "single_valued_expression": {}
+  },
+  "native_boundary_flux_reports": [
+    {
+      "liquid_gas_vent": [
+        0.0,
+        "kg/s"
+      ]
+    },
+    {
+      "liquid_crack_exit": [
+        0.0,
+        "kg/s"
+      ]
+    }
+  ],
+  "states_read": 31,
+  "phase_flux_additivity_max": 2.168404344971009e-19,
+  "source_data_hashes_unchanged": true,
+  "source_hashes_unchanged": true,
+  "status": "EXECUTED_READBACK_NO_ITERATIONS"
+}

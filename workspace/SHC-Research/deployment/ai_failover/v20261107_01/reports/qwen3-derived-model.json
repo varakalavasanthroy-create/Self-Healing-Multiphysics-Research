@@ -1,0 +1,13 @@
+{
+  "request": {
+    "model": "shc-qwen3:16k",
+    "from": "qwen3:4b",
+    "parameters": {
+      "num_ctx": 16384,
+      "num_predict": 512,
+      "num_thread": 4
+    },
+    "stream": false
+  },
+  "weights_downloaded_for_alias": false
+}

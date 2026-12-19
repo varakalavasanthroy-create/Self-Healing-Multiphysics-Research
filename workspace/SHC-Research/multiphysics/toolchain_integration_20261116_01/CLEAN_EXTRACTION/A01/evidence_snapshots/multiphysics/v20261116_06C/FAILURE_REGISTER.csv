@@ -1,0 +1,3 @@
+gate,outcome,evidence,reason
+spatial_pressure,REJECTED,SPATIAL_PRESSURE_CONVERGENCE.csv,"FULL middle/fine L1,L2,Linf exceed0.05; robust to bothgridcounts andinterpolants"
+exact_native_projection,CONDITIONAL,NATIVE_TARGET_PROJECTION_VALIDATION.md,Independent ray projection verified; hidden native projection coordinates not exported

@@ -1,0 +1,127 @@
+{
+  "label": "independent_mechanics",
+  "matlabVersion": "26.1.0.3346908 (R2026a) Update 5",
+  "executedAtUTC": "2026-11-06T14:57:10Z",
+  "total": 16,
+  "passed": 16,
+  "failed": 0,
+  "incomplete": 0,
+  "status": "PASSED",
+  "scientificValidation": "NOT_EXECUTED",
+  "criteria": [
+    {
+      "names": "testIndependentMechanics/testFivePointConstitutiveRecoveryBothPlanes",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.33387680000000003
+    },
+    {
+      "names": "testIndependentMechanics/testActualFieldCircularJIntegral",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 1.7886753
+    },
+    {
+      "names": "testIndependentMechanics/testFaceJumpsSeparateApertureAndSigns",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0209449
+    },
+    {
+      "names": "testIndependentMechanics/testMTSFromTangentialProjectionOfActualTensor",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.23142949999999998
+    },
+    {
+      "names": "testIndependentMechanics/testModeIIILimitsAndUndecidedPropagation",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.013230800000000001
+    },
+    {
+      "names": "testIndependentMechanics/testEnergyFiniteScaleAdversary",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.010636900000000001
+    },
+    {
+      "names": "testIndependentMechanics/testHydrostaticScalarEliminationClosedForm",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0886454
+    },
+    {
+      "names": "testIndependentMechanics/testLiquidVolumeFromPhysicalSurfaceDisplacement",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.1417972
+    },
+    {
+      "names": "testIndependentMechanics/testAxisPolesPhiRotationAndRepeatedRemoteEigenvalues",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0194595
+    },
+    {
+      "names": "testIndependentMechanics/testQuadratureAngularMomentsAndGeometrySimilarity",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0988607
+    },
+    {
+      "names": "testIndependentMechanics/testHazardReferenceVolumeAndPartitionIndependence",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.020765500000000003
+    },
+    {
+      "names": "testIndependentMechanics/testHazardInfiniteLogTermsSaturateWithoutNaN",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0095455
+    },
+    {
+      "names": "testIndependentMechanics/testInverseProbabilityAndIndependentFailureThresholds",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0239772
+    },
+    {
+      "names": "testIndependentMechanics/testPrincipalStrainCanTriggerUnderUniaxialCompression",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.017299099999999998
+    },
+    {
+      "names": "testIndependentMechanics/testBoundaryExtremaMustBeSampledSeparately",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0160703
+    },
+    {
+      "names": "testIndependentMechanics/testZeroLoadAndPureShearNullRoundoff",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0614423
+    }
+  ],
+  "csvPath": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\engineering\\v20261106_01\\analytical_checks\\exec_efdb074007\\regression\\independent_mechanics_a4426bab-3aa0-4f4b-982a-a11685792818.csv",
+  "jsonPath": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\engineering\\v20261106_01\\analytical_checks\\exec_efdb074007\\regression\\independent_mechanics_a4426bab-3aa0-4f4b-982a-a11685792818.json"
+}

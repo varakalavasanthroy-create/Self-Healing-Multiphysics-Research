@@ -1,0 +1,313 @@
+{
+  "surface_tension_N_m": 0.032,
+  "recorded_wall_contact_angle_degree": 59.99999999999999,
+  "planar_parallel_wall_capillary_scale_Pa": {
+    "10um": 3200.0000000000005,
+    "20um": 1600.0000000000002
+  },
+  "planar_free_88p2um_circle_scale_Pa": 362.81179138321994,
+  "mesh_sha256": "aff6a6a24b0a6d065439ac95dcf8bc153309f8848ed0505c9af04800f834b3e3",
+  "historical_setup_json_sha256": "f25bc324ba400cc6da94f529bf4ade6aee39a10075dea7ec9daedfddfb4d7648",
+  "state_sha256": {
+    "multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v03\\A03_LOCAL_CONTINUITY_03\\accepted.npz": "a7016c61c755de92829f5c1e5dd870ed3af5f9b2d4c22b9c91e83f1e1d7ea579",
+    "multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v03\\A03_LOCAL_CONTINUITY_03\\failed_full.npz": "a0626b668818cc8939c5e80573469b121f7098af06cb2f85f27aa1e20c2eee2a"
+  },
+  "states": {
+    "BASELINE_QUALIFIED_15_NS": {
+      "time_s": 1.5e-08,
+      "pressure_min_Pa": -27403.63316845207,
+      "pressure_max_Pa": 9524.032335890246,
+      "max_speed_m_s": 0.5364812185622433,
+      "alpha_0p001_to_0p999": 11,
+      "alpha_0p05_to_0p95": 0,
+      "necks": {
+        "crack_entrance": {
+          "transitions": 23,
+          "phase_neighbor_jump_median_Pa": -190.24179515088633,
+          "phase_neighbor_jump_min_Pa": -1802.0676743549977,
+          "phase_neighbor_jump_max_Pa": 2438.2551104373492,
+          "phase_affine_trace_jump_median_Pa": -6.9500688683001215,
+          "phase_affine_trace_count": 23,
+          "center_slope_abs_max_Pa_m": 10000041872.534273,
+          "min_equilateral_normalized_triangle_shape": 0.9270540964573379,
+          "cell_center_spacing_min_um": 0.2278486590710248,
+          "cell_center_spacing_max_um": 0.3126614140919085,
+          "adjacent_speed_max_m_s": 0.4017019674873316,
+          "geometric_fit_ensemble": [
+            {
+              "alpha_cut": 0.45,
+              "retained_fraction": 0.75,
+              "sigma_curvature_Pa": -15.643500250485843,
+              "fit_points": 17,
+              "transverse_span_um": 6.92511464427702,
+              "signed_center_curvature_per_m": -488.85938282768257,
+              "fit_rms_um": 0.0019336180646103705
+            },
+            {
+              "alpha_cut": 0.45,
+              "retained_fraction": 1.0,
+              "sigma_curvature_Pa": 171.0574422079519,
+              "fit_points": 23,
+              "transverse_span_um": 9.495030946874877,
+              "signed_center_curvature_per_m": 5345.545068998497,
+              "fit_rms_um": 0.03176323945339925
+            },
+            {
+              "alpha_cut": 0.5,
+              "retained_fraction": 0.75,
+              "sigma_curvature_Pa": -15.439685461460869,
+              "fit_points": 17,
+              "transverse_span_um": 6.925173040402852,
+              "signed_center_curvature_per_m": -482.4901706706521,
+              "fit_rms_um": 0.0019384922569644413
+            },
+            {
+              "alpha_cut": 0.5,
+              "retained_fraction": 1.0,
+              "sigma_curvature_Pa": 168.81002278825207,
+              "fit_points": 23,
+              "transverse_span_um": 9.49117239763296,
+              "signed_center_curvature_per_m": 5275.313212132877,
+              "fit_rms_um": 0.03186422295185423
+            },
+            {
+              "alpha_cut": 0.55,
+              "retained_fraction": 0.75,
+              "sigma_curvature_Pa": -15.23356223876913,
+              "fit_points": 17,
+              "transverse_span_um": 6.9252314365286844,
+              "signed_center_curvature_per_m": -476.0488199615353,
+              "fit_rms_um": 0.001943368371837973
+            },
+            {
+              "alpha_cut": 0.55,
+              "retained_fraction": 1.0,
+              "sigma_curvature_Pa": 166.58249851979107,
+              "fit_points": 23,
+              "transverse_span_um": 9.487313848391041,
+              "signed_center_curvature_per_m": 5205.7030787434705,
+              "fit_rms_um": 0.031996067963481305
+            }
+          ]
+        },
+        "gas_vent_entrance": {
+          "transitions": 15,
+          "phase_neighbor_jump_median_Pa": -405.16620465528865,
+          "phase_neighbor_jump_min_Pa": -1140.5160627177738,
+          "phase_neighbor_jump_max_Pa": 430.3059753612145,
+          "phase_affine_trace_jump_median_Pa": -161.0082057237919,
+          "phase_affine_trace_count": 15,
+          "center_slope_abs_max_Pa_m": 1486352193.31451,
+          "min_equilateral_normalized_triangle_shape": 0.9103462444234524,
+          "cell_center_spacing_min_um": 0.742360246827552,
+          "cell_center_spacing_max_um": 1.177879357593742,
+          "adjacent_speed_max_m_s": 0.07231797114595438,
+          "geometric_fit_ensemble": [
+            {
+              "alpha_cut": 0.45,
+              "retained_fraction": 0.75,
+              "sigma_curvature_Pa": 928.5439369016657,
+              "fit_points": 9,
+              "transverse_span_um": 12.157713453446434,
+              "signed_center_curvature_per_m": 29016.99802817705,
+              "fit_rms_um": 0.17293129190406561
+            },
+            {
+              "alpha_cut": 0.45,
+              "retained_fraction": 1.0,
+              "sigma_curvature_Pa": 233.99973563846763,
+              "fit_points": 15,
+              "transverse_span_um": 19.06250058295615,
+              "signed_center_curvature_per_m": 7312.491738702113,
+              "fit_rms_um": 0.18292658348798707
+            },
+            {
+              "alpha_cut": 0.5,
+              "retained_fraction": 0.75,
+              "sigma_curvature_Pa": 900.6261625496752,
+              "fit_points": 9,
+              "transverse_span_um": 12.176841507140375,
+              "signed_center_curvature_per_m": 28144.56757967735,
+              "fit_rms_um": 0.16992466211774332
+            },
+            {
+              "alpha_cut": 0.5,
+              "retained_fraction": 1.0,
+              "sigma_curvature_Pa": 226.24230684823738,
+              "fit_points": 15,
+              "transverse_span_um": 19.028925525932873,
+              "signed_center_curvature_per_m": 7070.072089007418,
+              "fit_rms_um": 0.17898386659448354
+            },
+            {
+              "alpha_cut": 0.55,
+              "retained_fraction": 0.75,
+              "sigma_curvature_Pa": 872.8244467908752,
+              "fit_points": 9,
+              "transverse_span_um": 12.195969560834321,
+              "signed_center_curvature_per_m": 27275.76396221485,
+              "fit_rms_um": 0.16700403351220755
+            },
+            {
+              "alpha_cut": 0.55,
+              "retained_fraction": 1.0,
+              "sigma_curvature_Pa": 218.44543217358006,
+              "fit_points": 15,
+              "transverse_span_um": 18.995350468909592,
+              "signed_center_curvature_per_m": 6826.4197554243765,
+              "fit_rms_um": 0.17510467494380025
+            }
+          ]
+        }
+      }
+    },
+    "FAILED_ORIGINAL_16P5_NS": {
+      "time_s": 1.65e-08,
+      "pressure_min_Pa": -27425.711578018807,
+      "pressure_max_Pa": 9270.193511258773,
+      "max_speed_m_s": 0.5608352353384595,
+      "alpha_0p001_to_0p999": 16,
+      "alpha_0p05_to_0p95": 0,
+      "necks": {
+        "crack_entrance": {
+          "transitions": 23,
+          "phase_neighbor_jump_median_Pa": -187.85029161561664,
+          "phase_neighbor_jump_min_Pa": -1798.1824980396468,
+          "phase_neighbor_jump_max_Pa": 2569.658488957525,
+          "phase_affine_trace_jump_median_Pa": -22.594258719819944,
+          "phase_affine_trace_count": 23,
+          "center_slope_abs_max_Pa_m": 10461965893.272522,
+          "min_equilateral_normalized_triangle_shape": 0.9270540964573379,
+          "cell_center_spacing_min_um": 0.2278486590710248,
+          "cell_center_spacing_max_um": 0.3126614140919085,
+          "adjacent_speed_max_m_s": 0.46067373811288265,
+          "geometric_fit_ensemble": [
+            {
+              "alpha_cut": 0.45,
+              "retained_fraction": 0.75,
+              "sigma_curvature_Pa": -15.535113551080553,
+              "fit_points": 17,
+              "transverse_span_um": 6.92512681641746,
+              "signed_center_curvature_per_m": -485.47229847126727,
+              "fit_rms_um": 0.0019333556297126348
+            },
+            {
+              "alpha_cut": 0.45,
+              "retained_fraction": 1.0,
+              "sigma_curvature_Pa": 170.48801313689094,
+              "fit_points": 23,
+              "transverse_span_um": 9.495016757252406,
+              "signed_center_curvature_per_m": 5327.750410527842,
+              "fit_rms_um": 0.03167991662411184
+            },
+            {
+              "alpha_cut": 0.5,
+              "retained_fraction": 0.75,
+              "sigma_curvature_Pa": -15.319137038107517,
+              "fit_points": 17,
+              "transverse_span_um": 6.925186565003342,
+              "signed_center_curvature_per_m": -478.72303244085987,
+              "fit_rms_um": 0.0019381960322253629
+            },
+            {
+              "alpha_cut": 0.5,
+              "retained_fraction": 1.0,
+              "sigma_curvature_Pa": 168.29374995657736,
+              "fit_points": 23,
+              "transverse_span_um": 9.491159497976168,
+              "signed_center_curvature_per_m": 5259.179686143042,
+              "fit_rms_um": 0.03178425979148057
+            },
+            {
+              "alpha_cut": 0.55,
+              "retained_fraction": 0.75,
+              "sigma_curvature_Pa": -15.100843820638582,
+              "fit_points": 17,
+              "transverse_span_um": 6.925246313589224,
+              "signed_center_curvature_per_m": -471.9013693949557,
+              "fit_rms_um": 0.0019430366774835864
+            },
+            {
+              "alpha_cut": 0.55,
+              "retained_fraction": 1.0,
+              "sigma_curvature_Pa": 166.1197323166813,
+              "fit_points": 23,
+              "transverse_span_um": 9.487302238699929,
+              "signed_center_curvature_per_m": 5191.241634896291,
+              "fit_rms_um": 0.03191972153135689
+            }
+          ]
+        },
+        "gas_vent_entrance": {
+          "transitions": 15,
+          "phase_neighbor_jump_median_Pa": -402.2555856627139,
+          "phase_neighbor_jump_min_Pa": -1138.5151918417891,
+          "phase_neighbor_jump_max_Pa": 430.82854496548526,
+          "phase_affine_trace_jump_median_Pa": -161.8360178499731,
+          "phase_affine_trace_count": 15,
+          "center_slope_abs_max_Pa_m": 1483744602.845357,
+          "min_equilateral_normalized_triangle_shape": 0.9103462444234524,
+          "cell_center_spacing_min_um": 0.742360246827552,
+          "cell_center_spacing_max_um": 1.177879357593742,
+          "adjacent_speed_max_m_s": 0.07842365826176646,
+          "geometric_fit_ensemble": [
+            {
+              "alpha_cut": 0.45,
+              "retained_fraction": 0.75,
+              "sigma_curvature_Pa": 928.5336443030358,
+              "fit_points": 9,
+              "transverse_span_um": 12.157723958628955,
+              "signed_center_curvature_per_m": 29016.67638446987,
+              "fit_rms_um": 0.17292343677128016
+            },
+            {
+              "alpha_cut": 0.45,
+              "retained_fraction": 1.0,
+              "sigma_curvature_Pa": 233.9720981072603,
+              "fit_points": 15,
+              "transverse_span_um": 19.062543928471335,
+              "signed_center_curvature_per_m": 7311.6280658518845,
+              "fit_rms_um": 0.18292394834102105
+            },
+            {
+              "alpha_cut": 0.5,
+              "retained_fraction": 0.75,
+              "sigma_curvature_Pa": 900.6147714408636,
+              "fit_points": 9,
+              "transverse_span_um": 12.176853179565402,
+              "signed_center_curvature_per_m": 28144.211607526988,
+              "fit_rms_um": 0.16991627498685957
+            },
+            {
+              "alpha_cut": 0.5,
+              "retained_fraction": 1.0,
+              "sigma_curvature_Pa": 226.2162061296809,
+              "fit_points": 15,
+              "transverse_span_um": 19.028964930946678,
+              "signed_center_curvature_per_m": 7069.256441552528,
+              "fit_rms_um": 0.1789807583376385
+            },
+            {
+              "alpha_cut": 0.55,
+              "retained_fraction": 0.75,
+              "sigma_curvature_Pa": 872.8120032136364,
+              "fit_points": 9,
+              "transverse_span_um": 12.195982400501851,
+              "signed_center_curvature_per_m": 27275.37510042614,
+              "fit_rms_um": 0.1669951172754004
+            },
+            {
+              "alpha_cut": 0.55,
+              "retained_fraction": 1.0,
+              "sigma_curvature_Pa": 218.42085833560066,
+              "fit_points": 15,
+              "transverse_span_um": 18.995385933422018,
+              "signed_center_curvature_per_m": 6825.65182298752,
+              "fit_rms_um": 0.17510109570439258
+            }
+          ]
+        }
+      }
+    }
+  }
+}

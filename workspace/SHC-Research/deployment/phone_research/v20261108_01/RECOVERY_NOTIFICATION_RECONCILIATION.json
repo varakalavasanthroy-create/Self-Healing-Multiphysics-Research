@@ -1,0 +1,14 @@
+{
+  "observed_at": "2026-11-08T06:22:15.244000+00:00",
+  "native_delivery_confirmed": true,
+  "message_id": 16,
+  "original_client_outcome": "CLIENT_OUTCOME_UNKNOWN; retained in RECOVERY_NOTIFICATION_TEST.json",
+  "method": "Reconciled supported packaged diagnostics, without retrying the send",
+  "proof": [
+    {
+      "file": "gateway/gateway-89d58601ceb24b53a051dd6e0e2a0f55-9b7daba5e78c43fba68a35c39d2a1241.log",
+      "line": "2026-11-08T11:49:38.963+05:30 [telegram] outbound send ok accountId=default chatId=1438344444 messageId=16 operation=sendMessage deliveryKind=text chunkCount=1"
+    }
+  ],
+  "diagnostic_bundle_sha256": "7834e3cec870232ca5daf0f7245055de126fe14b07b4f23efe76af7aa3f5bbb4"
+}

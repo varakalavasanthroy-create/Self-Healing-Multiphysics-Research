@@ -1,0 +1,71 @@
+{
+  "rst": "G01_Mode_I_V04_files/dp0/APDL/ANSYS/g01v04.rst",
+  "sha256": "26d36b889c5a02519476e0375dd3d71f654784f424c9048d25973501f5cb92bf",
+  "element_types": [
+    [
+      1,
+      187
+    ],
+    [
+      2,
+      242
+    ]
+  ],
+  "states": [
+    {
+      "solver_time": 0.25,
+      "top_axial_reaction_N": 0.002116909225094508,
+      "bottom_axial_reaction_N": -0.0021169092250945074,
+      "net_axial_reaction_N": 6.818615225397118e-19,
+      "external_prescribed_displacement_work_J": 2.6461365313681342e-12,
+      "solid_energy_J": 2.593009329449151e-12,
+      "cavity_small_strain_energy_J": 5.3091027921113924e-14,
+      "relative_work_energy_difference": 1.367068250778909e-05,
+      "core_pressure_increment_Pa": -7455.51571564009,
+      "maximum_displacement_m": 1.25e-09,
+      "gap_displacements_max_DPF_vs_POST1_m": 4.1359030627651384e-25
+    },
+    {
+      "solver_time": 0.5,
+      "top_axial_reaction_N": 0.004233812383898341,
+      "bottom_axial_reaction_N": -0.00423381238389834,
+      "net_axial_reaction_N": -2.244637310223896e-19,
+      "external_prescribed_displacement_work_J": 1.0584538542609195e-11,
+      "solid_energy_J": 1.037203352959878e-11,
+      "cavity_small_strain_energy_J": 2.1235771106858196e-13,
+      "relative_work_energy_difference": 1.3916902586308287e-05,
+      "core_pressure_increment_Pa": -14910.80672169328,
+      "maximum_displacement_m": 2.5e-09,
+      "gap_displacements_max_DPF_vs_POST1_m": 4.1359030627651384e-25
+    },
+    {
+      "solver_time": 0.75,
+      "top_axial_reaction_N": 0.006350709500846978,
+      "bottom_axial_reaction_N": -0.006350709500846978,
+      "net_axial_reaction_N": -2.574980159653073e-19,
+      "external_prescribed_displacement_work_J": 2.381519089854084e-11,
+      "solid_energy_J": 2.333706702008022e-11,
+      "cavity_small_strain_energy_J": 4.777905482657591e-13,
+      "relative_work_energy_difference": 1.3996732666009753e-05,
+      "core_pressure_increment_Pa": -22365.87534771455,
+      "maximum_displacement_m": 3.7500000000000005e-09,
+      "gap_displacements_max_DPF_vs_POST1_m": 4.1359030627651384e-25
+    },
+    {
+      "solver_time": 1.0,
+      "top_axial_reaction_N": 0.00846760057587381,
+      "bottom_axial_reaction_N": -0.008467600575873807,
+      "net_axial_reaction_N": 1.3772755722354924e-18,
+      "external_prescribed_displacement_work_J": 4.233807849444183e-11,
+      "solid_energy_J": 4.148810420774629e-11,
+      "cavity_small_strain_energy_J": 8.493800322747703e-13,
+      "relative_work_energy_difference": 1.4036129718993259e-05,
+      "core_pressure_increment_Pa": -29820.72148232769,
+      "maximum_displacement_m": 5e-09,
+      "gap_displacements_max_DPF_vs_POST1_m": 8.271806125530277e-25
+    }
+  ],
+  "terminal_nodal_von_mises_max_Pa": 636446.8716651406,
+  "stress_plot_scope": "Native nodal averaged stress. This view does not measure a shell-only element peak.",
+  "native_core_storage_treatment": "p squared times reference volume over twice bulk modulus"
+}

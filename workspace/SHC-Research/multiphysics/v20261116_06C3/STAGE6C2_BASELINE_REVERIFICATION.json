@@ -1,0 +1,104 @@
+{
+  "execution": "v20261116_06C3",
+  "date": "2026-11-16 Asia/Calcutta",
+  "UTC": "2026-11-16T17:31:32.688009+00:00",
+  "checks": [
+    {
+      "command": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+        "-B",
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_06C2\\offline_verify.py",
+        "--live-root",
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research"
+      ],
+      "returncode": 0,
+      "output": "{\"package_hashes_checked\": 101, \"original_norm_rows\": 16, \"max_norm_reproduction_error\": 6.661338147750939e-16, \"live_source_hashes_checked\": 180, \"Gate_6A\": \"REJECTED\", \"solver_launched\": false}",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+        "-B",
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\toolchain_integration_20261116_01\\verify_integration.py",
+        "--live-root",
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research"
+      ],
+      "returncode": 0,
+      "output": "{\"integrity\": \"PASS\", \"package_files\": 182, \"source_snapshots\": 104, \"live_originals_checked\": 104, \"workbook\": {\"stage_rows\": 14, \"matched_data_cells\": 196}, \"candidate_count\": 240, \"historical_conditional_capsule_cases\": 4, \"Gate6A\": \"REJECTED\", \"pressure_norms\": {\"L1\": 0.12734153200370377, \"L2\": 0.174856842450142, \"Linf\": 0.5519863184106285}, \"downstream\": \"Stages7..14 BLOCKED\", \"solver_launches\": 0, \"network_requests\": 0, \"experimental_validation\": \"NONE\", \"scope\": \"Integrity and deterministic replay only; no physical qualification\"}",
+      "stderr": ""
+    }
+  ],
+  "original_Gate6A": "REJECTED",
+  "historical_changes": false,
+  "scope": "Integrity/read-only replay; not another solver or experimental validation",
+  "native_conditions_reused": [
+    {
+      "name": "compression_s1_fkn1",
+      "Gauss_samples": 128,
+      "free_gap_nodes": 21
+    },
+    {
+      "name": "compression_s2_fkn1",
+      "Gauss_samples": 512,
+      "free_gap_nodes": 105
+    },
+    {
+      "name": "compression_s3_fkn1",
+      "Gauss_samples": 1152,
+      "free_gap_nodes": 253
+    },
+    {
+      "name": "AXIAL_EDGE_COSINE_A01",
+      "Gauss_samples": 1152,
+      "free_gap_nodes": 253
+    }
+  ],
+  "original_frozen_pressure_errors": {
+    "comparison": "compression_s2_fkn1__compression_s3_fkn1",
+    "method": "bilinear_CELL_CENTER",
+    "samples": 161,
+    "region": "FULL",
+    "L1": 0.12734153200370377,
+    "L2": 0.17485684245014196,
+    "Linf": 0.5519863184106284,
+    "provenance": "FROM_ACTUAL_NATIVE_EXPORTS; projected model explicitly DERIVED",
+    "source": "NATIVE_EXPORT_MANIFEST.json"
+  },
+  "Stage6C2_graded_comparison": [
+    {
+      "comparison": "uniform_fine_vs_axial_edge_cosine",
+      "n": 81,
+      "interpolant": "bilinear",
+      "relative_L1": 0.09215411301730965,
+      "relative_L2": 0.19939513383694543,
+      "relative_Linf": 0.7512619302224721
+    },
+    {
+      "comparison": "uniform_fine_vs_axial_edge_cosine",
+      "n": 81,
+      "interpolant": "mean",
+      "relative_L1": 0.08451787052170492,
+      "relative_L2": 0.16116166582471125,
+      "relative_Linf": 0.3988182641225743
+    },
+    {
+      "comparison": "uniform_fine_vs_axial_edge_cosine",
+      "n": 161,
+      "interpolant": "bilinear",
+      "relative_L1": 0.09060182354512908,
+      "relative_L2": 0.19622557148280267,
+      "relative_Linf": 0.7135762765298456
+    },
+    {
+      "comparison": "uniform_fine_vs_axial_edge_cosine",
+      "n": 161,
+      "interpolant": "mean",
+      "relative_L1": 0.07873347079565202,
+      "relative_L2": 0.1528719492670915,
+      "relative_Linf": 0.3988182641225743
+    }
+  ],
+  "force_accounting_source": "CONTACT_FORCE_ACCOUNTING.csv and ENF_PRECISION_AUDIT.json",
+  "pressure_edge_contributions_source": "EXACT_AREA_EDGE_CONTRIBUTIONS.csv",
+  "new_native_solutions": 0
+}

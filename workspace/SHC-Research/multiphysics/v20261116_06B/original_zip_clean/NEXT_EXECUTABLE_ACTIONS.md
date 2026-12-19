@@ -1,0 +1,3 @@
+Stage6 v20261116_06;2026-11-16; Python3.12; MAPDL2026R1 Build26.1. Inputs/hashes: NATIVE_EXECUTION_MANIFEST.json.
+
+Next safe command: `rtk proxy .venv\Scripts\python.exe multiphysics\v20261116_06\verify.py`. It verifies sealed files only. Next physics step in a fresh version: diagnose compression enforcement by controlling FTOLN against the frozen1.5625nm penetration target, recording native conditioning/pressure and independent jumps. Run one controlled enforcement trial before any mesh/shear or G01 expansion. Do not treat increased FKN alone as a pass; the existing native stiffness accuracy warning requires resolution. No rupture or Fluent admission.

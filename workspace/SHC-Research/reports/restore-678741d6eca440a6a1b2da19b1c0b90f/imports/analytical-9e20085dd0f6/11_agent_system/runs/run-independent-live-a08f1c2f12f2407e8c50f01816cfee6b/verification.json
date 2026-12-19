@@ -1,0 +1,66 @@
+{
+  "attempt_dir": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-independent-live-a08f1c2f12f2407e8c50f01816cfee6b\\attempt",
+  "bundle": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-abaa2978401343359da66653b205be37\\matlab-bundle",
+  "bundle_sha256": "1a91806d8d284f2ff1a29d8aa816ce032031f49639e2da96bc8f446c9f26caf3",
+  "command": [
+    "C:\\Program Files\\MATLAB\\R2025a\\bin\\matlab.exe",
+    "-wait",
+    "-noFigureWindows",
+    "-batch",
+    "agent_runner"
+  ],
+  "executable_sha256": "89e6527cc5fb2ff60a99a665940810b0c118198d6b0e5bc3ca19bf9a47ce3215",
+  "execution_route": "independent explicitly vetted fixture; no fabricated human approval",
+  "fixture_kind": "SOFTWARE_VERIFICATION_FIXTURE",
+  "kind": "baseline",
+  "passed_checks": 3,
+  "protocol_valid": true,
+  "returncode": 1,
+  "runtime": {
+    "all_passed": false,
+    "checkcode": [],
+    "checks": [
+      {
+        "message": "",
+        "name": "independent_theta_zero_stress",
+        "passed": true
+      },
+      {
+        "message": "shm:BenchmarkMismatch: field.kDominant differs from independent expected value",
+        "name": "unchecked_geometry_must_not_claim_valid",
+        "passed": false
+      },
+      {
+        "message": "",
+        "name": "negative_capsule_radius_must_not_claim_valid",
+        "passed": true
+      },
+      {
+        "message": "shm:BenchmarkMismatch: field.kDominant differs from independent expected value",
+        "name": "zero_capsule_radius_must_not_claim_valid",
+        "passed": false
+      },
+      {
+        "message": "shm:BenchmarkMismatch: field.kDominant differs from independent expected value",
+        "name": "negative_crack_length_must_not_claim_valid",
+        "passed": false
+      },
+      {
+        "message": "MATLAB:validators:mustBePositive: Invalid argument at position 2. Value must be positive.",
+        "name": "reject_negative_distance",
+        "passed": true
+      }
+    ],
+    "environment": {
+      "computer": "PCWIN64",
+      "matlab_version": "25.1.0.2973910 (R2025a) Update 1"
+    },
+    "nonce": "175a5ba7f2704b67993984a9c693211d",
+    "schema_version": 1,
+    "test_count": 6
+  },
+  "scientific_validation": "NOT_PERFORMED",
+  "source_sha256": "08897cf61f9228feb956f032bfaa540ee2d1e3c8cbcab38bc39be137ccce3a8c",
+  "status": "FAILED",
+  "test_count": 6
+}

@@ -1,0 +1,73 @@
+Model [Model]
+  ObjectState = NoState
+  Import Summary [DataModelObject]
+    ObjectState = NoState
+  Geometry Imports [GeometryImportGroup]
+    ObjectState = Solved
+    Geometry Import [GeometryImport]
+      ObjectState = Solved
+  Geometry [Geometry]
+    ObjectState = FullyDefined
+    AnalysisType = Volume
+    Imported [TreeGroupingFolder]
+      Suppressed = False
+      ObjectState = FullyDefined
+      Nodal Orientations(Prism_H3_terminal source) [ImportedNodalOrientations]
+        Suppressed = False
+        ObjectState = FullyDefined
+    Solid Body 1(Prism_H3_terminal source) [Part]
+      Suppressed = False
+      ObjectState = Meshed
+      Material = Structural Steel
+      Solid Body 1(Prism_H3_terminal source) [Body]
+        Suppressed = False
+        ObjectState = Meshed
+        Material = Structural Steel
+    Nodal Orientations(Prism_H3_terminal source) [ImportedNodalOrientations]
+      Suppressed = False
+      ObjectState = FullyDefined
+  Materials [Materials]
+    ObjectState = FullyDefined
+    Structural Steel [Material]
+      ObjectState = FullyDefined
+    MAT1 (Setup2, File1) [Material]
+      ObjectState = FullyDefined
+  Coordinate Systems [CoordinateSystems]
+    ObjectState = FullyDefined
+    Global Coordinate System [CoordinateSystem]
+      Suppressed = False
+      ObjectState = FullyDefined
+  Remote Points [RemotePoints]
+    ObjectState = FullyDefined
+  Connections [Connections]
+    ObjectState = FullyDefined
+    Imported [TreeGroupingFolder]
+      Suppressed = False
+      ObjectState = FullyDefined
+      Contacts(Prism_H3_terminal source) [ImportedContacts]
+        Suppressed = False
+        ObjectState = FullyDefined
+    Contacts(Prism_H3_terminal source) [ImportedContacts]
+      Suppressed = False
+      ObjectState = FullyDefined
+  Mesh [Mesh]
+    ObjectState = Solved
+  Named Selections [NamedSelections]
+    ObjectState = NoState
+  Boundary Conditions [DataModelObject]
+    ObjectState = FullyDefined
+  Static Structural [Analysis]
+    ObjectState = NotSolved
+    AnalysisType = Static
+    Analysis Settings [ANSYSAnalysisSettings]
+      ObjectState = FullyDefined
+      NumberOfSteps = 1
+      LargeDeflection = False
+    Solution [Solution]
+      ObjectState = NotSolved
+      Solution Information [SolutionInformation]
+        ObjectState = NotSolved
+X coordinate range (mesh API coordinates) -0.001 0.001
+Y coordinate range (mesh API coordinates) -0.001 0.001
+Z coordinate range (mesh API coordinates) 0 0.001
+Global mesh nodes 17917 elements 15552

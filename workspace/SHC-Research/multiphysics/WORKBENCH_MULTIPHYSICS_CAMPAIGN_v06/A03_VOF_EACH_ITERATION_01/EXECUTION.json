@@ -1,0 +1,73 @@
+{
+  "native": {
+    "step": 11,
+    "time_s": 1.65e-08,
+    "last_iteration": 996,
+    "iteration_delta": 400,
+    "residuals": [
+      1.7619,
+      0.0003365,
+      0.00019584
+    ],
+    "terminal_converged_marker": false,
+    "passed": false
+  },
+  "passed": false,
+  "source_unchanged": true,
+  "last_qualified_time_s": 1.5e-08,
+  "local_mixture_metrics": {
+    "liquid_inventory_error_relative": 2.1078342386204577e-13,
+    "global_net_mixture_mass_defect_kg_s_per_m": 3.309090419930509e-09,
+    "global_l1_mixture_mass_defect_kg_s_per_m": 8.455973733870505e-07,
+    "vent_band_l1_mixture_mass_defect_kg_s_per_m": 8.2947573856611e-07,
+    "vent_band_l1_liquid_mass_defect_kg_s_per_m": 8.305239491494288e-07,
+    "vent_band_net_liquid_mass_defect_kg_s_per_m": 1.8710073919206653e-10,
+    "vent_band_relative_mixture_residual_to_storage_plus_net_flux": 0.0012576598529666745,
+    "mass_defect_fraction_in_2um_band": 0.9829943994217355,
+    "area_per_depth_m2": 2.4440635608770788e-08,
+    "liquid_outlet_net_flux_kg_s_per_m": 0.0,
+    "native_cellwise_finite_volume_residual_reconstructed": true,
+    "pressure_min_max_Pa": [
+      -27453.784634308548,
+      9224.136828553055
+    ],
+    "vent_band_pressure_min_max_Pa": [
+      -2470.52819514239,
+      701.166846674238
+    ],
+    "crack_band_pressure_min_max_Pa": [
+      -27453.784634308548,
+      9224.136828553055
+    ],
+    "phase_2_max_absolute_curvature_in_vent_band_m_inv": 2910111.507446176,
+    "max_velocity_m_s": 0.6673061845368919,
+    "outlets": {
+      "gas_vent": {
+        "mixture": -4.1952298941394456e-08,
+        "liquid": 0.0,
+        "gas": -4.1952298941394456e-08
+      },
+      "crack_exit": {
+        "mixture": 4.193248004617648e-08,
+        "liquid": 0.0,
+        "gas": 4.193248004617648e-08
+      }
+    }
+  },
+  "vent_defect_comparison_kg_s_m": 7.516245838265415e-07,
+  "vent_defect_reduced": false,
+  "native_curvature": {
+    "mixture": [],
+    "phase-1": [
+      "SV_VOF_CURVATURE"
+    ],
+    "phase-2": [
+      "SV_VOF_CURVATURE"
+    ]
+  },
+  "native_output_sha256": {
+    ".cas.h5": "39ed9ade313883d1a68063e18779a1f3d891323c9838a13b38fa8d24ae129aef",
+    ".dat.h5": "3cce9700af5bb2b98489deddfe53ef5f0b7a62d6b4947519111b3787a2ba2a78",
+    ".npz": "41f6e81f7adcd12b1fe69b3c0208fb584a81897afafa5cfd972724ce7cd2ebdf"
+  }
+}

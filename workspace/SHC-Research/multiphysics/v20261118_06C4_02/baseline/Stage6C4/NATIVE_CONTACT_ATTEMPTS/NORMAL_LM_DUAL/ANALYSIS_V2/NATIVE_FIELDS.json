@@ -1,0 +1,5975 @@
+{
+  "result": {
+    "name": "NORMAL_LM_DUAL",
+    "n": 4,
+    "KEYOPT2": 3,
+    "KEYOPT4": 4,
+    "time": 1.0,
+    "exit_code": 0,
+    "errors": 0,
+    "warnings": 2,
+    "elapsed_s": 16.531000000075437,
+    "solver_converged": true,
+    "penalty_fallback_detected": false,
+    "contact_faces": 16,
+    "solid_elements": 128,
+    "pressure_reference_Pa": 1000000.0,
+    "native_pressure_min_Pa": 999794.1851615906,
+    "native_pressure_max_Pa": 999794.1851615906,
+    "mesh_aware_corner_pressure_min_Pa": 999794.1851615906,
+    "mesh_aware_corner_pressure_max_Pa": 999794.1851615906,
+    "pressure_reference_L1": 0.00020581483840947788,
+    "pressure_reference_L2": 0.00020581483840947782,
+    "pressure_reference_Linf": 0.00020581483840942383,
+    "reference_area_m2": 1.0000000000000002e-06,
+    "pressure_integrated_force_N": 0.9997941851615905,
+    "deformed_pressure_integrated_force_N": 1.0000000357355927,
+    "native_contact_force_N": 1.0,
+    "native_target_force_N": 0.9999999974752427,
+    "pressure_vs_native_force_relative": 0.00020581483840953485,
+    "pair_action_reaction_relative": 2.5247572921216488e-09,
+    "support_reaction_vector_N": [
+      -1.276745902954941e-18,
+      1.0,
+      -5.202680030496019e-17
+    ],
+    "applied_force_vector_N": [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    "support_balance_relative": 5.204246372024405e-17,
+    "max_native_penetration_m": 0.0,
+    "max_geometric_penetration_m": 0.0,
+    "max_pressure_gap_work_fraction": 0.0,
+    "min_deformed_scaled_Jacobian": 1.0,
+    "reference_displacement_relative": 1.663380424503901e-15,
+    "native_solid_strain_energy_J": 2.9411764907241733e-07,
+    "native_contact_energy_J": 3.997081731928635e-19,
+    "load_ramp_external_work_J": 2.941176470588236e-07,
+    "analytical_strain_energy_J": 2.941176470588235e-07,
+    "work_balance_relative": 6.84757766050845e-09,
+    "automatic_stabilization_off": true,
+    "max_saved_SDAMP": 0.0,
+    "all_contact_closed": true,
+    "native_result_sha256": "a57b0d7d685b770b77d2b6fe604d4196c1840e126cdbfbb506f8b98c4ce48341",
+    "native_deck_sha256": "2ce3cc20caf48f048dae5ce8f0cc83ffb308f1e6534023e8ddb38243faf7faf4",
+    "source_RST": "NATIVE_CONTACT_ATTEMPTS/NORMAL_LM_DUAL/patch.rst",
+    "mesh_geometry_validated": true,
+    "provenance": "NATIVE_FIELDS_PLUS_LABELLED_Q1_SURFACE_RECONSTRUCTION",
+    "native_pressure_smoothing": false,
+    "full_native_condition_number": "NOT_RECOVERED",
+    "exact_internal_projected_points": "NOT_EXPORTED; matching flat affine patch independently checks gap, no curved-face claim",
+    "native_contact_force_method": "Native POST1 FSUM,,CONT on selected contact-side node set",
+    "native_generated_internal_nodes_excluded_from_displacement_reference": 25,
+    "internal_node_provenance": "Solver-generated Lagrange internal nodes are not physical solid coordinates/displacements; raw nodal result values are not interpreted as metres",
+    "target_force_method": "Opposite native SOLID185 interface ENF sum; derived action/reaction cross-check, not FSUM target-only output",
+    "native_FSUM_evidence": {
+      "name": "NORMAL_LM_DUAL",
+      "side": "LOWER",
+      "FX": "0.0",
+      "FY": "-1.0",
+      "FZ": "0.0",
+      "source": "READONLY_FORCE_PROBE_A01/probe.out",
+      "source_sha256": "faa63777cd2d409ae26b6cc42af005fb6b55d12d242c00f9f14ecd489153b963"
+    },
+    "native_solid_interface_ENF_vectors_N": [
+      [
+        2.2664495798340658e-17,
+        0.9999999974752427,
+        -1.4082451214207583e-17
+      ],
+      [
+        7.899069977977626e-18,
+        -0.9999999974752427,
+        -1.412750846081232e-17
+      ]
+    ],
+    "native_solid_vs_contact_balance_relative": 2.5247572921216488e-09,
+    "admission": {
+      "decision": "PASS",
+      "checks": {
+        "native_converged": true,
+        "no_penalty_fallback": true,
+        "pressure_L1": true,
+        "pressure_L2": true,
+        "pressure_Linf": true,
+        "force_integral_vs_native": true,
+        "reference_force": true,
+        "support_equilibrium": true,
+        "deformation_reference": true,
+        "geometric_penetration": true,
+        "native_penetration": true,
+        "mesh_jacobian": true,
+        "contact_complementarity": true,
+        "contact_status": true,
+        "no_auto_stabilization": true,
+        "pair_balance": true
+      },
+      "scope": "SEPARATE_PATCH_COARSE_NUMERICAL_SCREENS_ONLY_NOT_GATE6A"
+    }
+  },
+  "faces": [
+    {
+      "element": 130,
+      "target": 129,
+      "coordinates_m": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.00025
+        ],
+        [
+          0.00025,
+          0.0,
+          0.00025
+        ],
+        [
+          0.00025,
+          0.0,
+          0.0
+        ]
+      ],
+      "deformed_coordinates_m": [
+        [
+          -7.228153081357305e-23,
+          -2.941176470588235e-07,
+          2.0254936014757022e-22
+        ],
+        [
+          -1.1138926435646687e-22,
+          -2.941176470588236e-07,
+          0.00025002573529411766
+        ],
+        [
+          0.00025002573529411766,
+          -2.9411764705882356e-07,
+          0.00025002573529411766
+        ],
+        [
+          0.00025002573529411766,
+          -2.941176470588235e-07,
+          2.0520916623855783e-22
+        ]
+      ],
+      "native_raw_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "reported_location": "Contact-node record; projection is averaged over overlap for KEYOPT4=3/4",
+      "reconstructed_Q1_corner_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "native_penetration_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "native_status": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "geometric_nodal_gap_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_native_ENF_MN": [
+        0.0,
+        -1.5624999960550667e-08,
+        0.0,
+        0.0,
+        -3.1249999921101335e-08,
+        0.0,
+        0.0,
+        -6.249999984220267e-08,
+        0.0,
+        0.0,
+        -3.1249999921101335e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.5624999960550667e-08,
+        0.0,
+        0.0,
+        3.1249999921101335e-08,
+        0.0,
+        0.0,
+        6.249999984220267e-08,
+        0.0,
+        0.0,
+        3.1249999921101335e-08,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_first4_N": [
+        0.0,
+        -0.140624999644956,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_target_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pressure_reference_force_vector_N": [
+        0.0,
+        -0.062487136572599404,
+        0.0
+      ],
+      "pressure_deformed_force_vector_N": [
+        3.694832154995773e-21,
+        -0.0625000022334746,
+        -1.85825511537178e-20
+      ],
+      "native_CNFX_CNFY_CNFZ": [
+        0.0,
+        0.14062500497402652,
+        0.0
+      ],
+      "native_target_ID_float_records": [
+        129.0,
+        129.0,
+        129.0,
+        129.0
+      ],
+      "target_ID_validation": "Generated/native connectivity matched; misc float IDs not used for association",
+      "area_m2": 6.25e-08,
+      "pressure_Linf_to_reference": 0.00020581483840942383
+    },
+    {
+      "element": 132,
+      "target": 131,
+      "coordinates_m": [
+        [
+          0.00025,
+          0.0,
+          0.0
+        ],
+        [
+          0.00025,
+          0.0,
+          0.00025
+        ],
+        [
+          0.0005,
+          0.0,
+          0.00025
+        ],
+        [
+          0.0005,
+          0.0,
+          0.0
+        ]
+      ],
+      "deformed_coordinates_m": [
+        [
+          0.00025002573529411766,
+          -2.941176470588235e-07,
+          2.0520916623855783e-22
+        ],
+        [
+          0.00025002573529411766,
+          -2.9411764705882356e-07,
+          0.00025002573529411766
+        ],
+        [
+          0.0005000514705882353,
+          -2.941176470588236e-07,
+          0.00025002573529411766
+        ],
+        [
+          0.0005000514705882353,
+          -2.941176470588235e-07,
+          2.0461590662018542e-22
+        ]
+      ],
+      "native_raw_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "reported_location": "Contact-node record; projection is averaged over overlap for KEYOPT4=3/4",
+      "reconstructed_Q1_corner_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "native_penetration_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "native_status": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "geometric_nodal_gap_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_native_ENF_MN": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -6.249999984220267e-08,
+        0.0,
+        0.0,
+        -3.1249999921101335e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        6.249999984220267e-08,
+        0.0,
+        0.0,
+        3.1249999921101335e-08,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_first4_N": [
+        0.0,
+        -0.093749999763304,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_target_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pressure_reference_force_vector_N": [
+        0.0,
+        -0.0624871365725994,
+        0.0
+      ],
+      "pressure_deformed_force_vector_N": [
+        -7.884504844010246e-21,
+        -0.06250000223347457,
+        -1.8582551153717797e-20
+      ],
+      "native_CNFX_CNFY_CNFZ": [
+        0.0,
+        0.09375000331601768,
+        0.0
+      ],
+      "native_target_ID_float_records": [
+        129.0,
+        129.0,
+        131.0,
+        131.0
+      ],
+      "target_ID_validation": "Generated/native connectivity matched; misc float IDs not used for association",
+      "area_m2": 6.25e-08,
+      "pressure_Linf_to_reference": 0.00020581483840942383
+    },
+    {
+      "element": 134,
+      "target": 133,
+      "coordinates_m": [
+        [
+          0.0005,
+          0.0,
+          0.0
+        ],
+        [
+          0.0005,
+          0.0,
+          0.00025
+        ],
+        [
+          0.00075,
+          0.0,
+          0.00025
+        ],
+        [
+          0.00075,
+          0.0,
+          0.0
+        ]
+      ],
+      "deformed_coordinates_m": [
+        [
+          0.0005000514705882353,
+          -2.941176470588235e-07,
+          2.0461590662018542e-22
+        ],
+        [
+          0.0005000514705882353,
+          -2.941176470588236e-07,
+          0.00025002573529411766
+        ],
+        [
+          0.000750077205882353,
+          -2.9411764705882356e-07,
+          0.00025002573529411766
+        ],
+        [
+          0.000750077205882353,
+          -2.9411764705882345e-07,
+          2.3516452868226065e-22
+        ]
+      ],
+      "native_raw_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "reported_location": "Contact-node record; projection is averaged over overlap for KEYOPT4=3/4",
+      "reconstructed_Q1_corner_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "native_penetration_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "native_status": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "geometric_nodal_gap_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_native_ENF_MN": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -6.249999984220267e-08,
+        0.0,
+        0.0,
+        -3.1249999921101335e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        6.249999984220267e-08,
+        0.0,
+        0.0,
+        3.1249999921101335e-08,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_first4_N": [
+        0.0,
+        -0.093749999763304,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_target_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pressure_reference_force_vector_N": [
+        0.0,
+        -0.0624871365725994,
+        0.0
+      ],
+      "pressure_deformed_force_vector_N": [
+        1.0311596154427783e-20,
+        -0.06250000223347457,
+        -2.5199315153149805e-20
+      ],
+      "native_CNFX_CNFY_CNFZ": [
+        0.0,
+        0.09375000331601768,
+        0.0
+      ],
+      "native_target_ID_float_records": [
+        131.0,
+        131.0,
+        133.0,
+        133.0
+      ],
+      "target_ID_validation": "Generated/native connectivity matched; misc float IDs not used for association",
+      "area_m2": 6.25e-08,
+      "pressure_Linf_to_reference": 0.00020581483840942383
+    },
+    {
+      "element": 136,
+      "target": 135,
+      "coordinates_m": [
+        [
+          0.00075,
+          0.0,
+          0.0
+        ],
+        [
+          0.00075,
+          0.0,
+          0.00025
+        ],
+        [
+          0.001,
+          0.0,
+          0.00025
+        ],
+        [
+          0.001,
+          0.0,
+          0.0
+        ]
+      ],
+      "deformed_coordinates_m": [
+        [
+          0.000750077205882353,
+          -2.9411764705882345e-07,
+          2.3516452868226065e-22
+        ],
+        [
+          0.000750077205882353,
+          -2.9411764705882356e-07,
+          0.00025002573529411766
+        ],
+        [
+          0.0010001029411764706,
+          -2.941176470588235e-07,
+          0.00025002573529411766
+        ],
+        [
+          0.0010001029411764706,
+          -2.941176470588234e-07,
+          2.635141687619425e-22
+        ]
+      ],
+      "native_raw_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "reported_location": "Contact-node record; projection is averaged over overlap for KEYOPT4=3/4",
+      "reconstructed_Q1_corner_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "native_penetration_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "native_status": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "geometric_nodal_gap_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_native_ENF_MN": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -3.1249999921101335e-08,
+        0.0,
+        0.0,
+        -1.5624999960550667e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.1249999921101335e-08,
+        0.0,
+        0.0,
+        1.5624999960550667e-08,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_first4_N": [
+        0.0,
+        -0.046874999881652,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_target_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pressure_reference_force_vector_N": [
+        0.0,
+        -0.06248713657259941,
+        0.0
+      ],
+      "pressure_deformed_force_vector_N": [
+        8.657405154569781e-21,
+        -0.06250000223347457,
+        -2.850769715286581e-20
+      ],
+      "native_CNFX_CNFY_CNFZ": [
+        0.0,
+        0.04687500165800884,
+        0.0
+      ],
+      "native_target_ID_float_records": [
+        133.0,
+        133.0,
+        135.0,
+        135.0
+      ],
+      "target_ID_validation": "Generated/native connectivity matched; misc float IDs not used for association",
+      "area_m2": 6.25e-08,
+      "pressure_Linf_to_reference": 0.00020581483840942383
+    },
+    {
+      "element": 138,
+      "target": 137,
+      "coordinates_m": [
+        [
+          0.0,
+          0.0,
+          0.00025
+        ],
+        [
+          0.0,
+          0.0,
+          0.0005
+        ],
+        [
+          0.00025,
+          0.0,
+          0.0005
+        ],
+        [
+          0.00025,
+          0.0,
+          0.00025
+        ]
+      ],
+      "deformed_coordinates_m": [
+        [
+          -1.1138926435646687e-22,
+          -2.941176470588236e-07,
+          0.00025002573529411766
+        ],
+        [
+          -1.2630440977757162e-22,
+          -2.941176470588237e-07,
+          0.0005000514705882353
+        ],
+        [
+          0.00025002573529411766,
+          -2.941176470588237e-07,
+          0.0005000514705882353
+        ],
+        [
+          0.00025002573529411766,
+          -2.9411764705882356e-07,
+          0.00025002573529411766
+        ]
+      ],
+      "native_raw_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "reported_location": "Contact-node record; projection is averaged over overlap for KEYOPT4=3/4",
+      "reconstructed_Q1_corner_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "native_penetration_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "native_status": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "geometric_nodal_gap_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_native_ENF_MN": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -3.1249999921101335e-08,
+        0.0,
+        0.0,
+        -6.249999984220267e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.1249999921101335e-08,
+        0.0,
+        0.0,
+        6.249999984220267e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_first4_N": [
+        0.0,
+        -0.093749999763304,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_target_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pressure_reference_force_vector_N": [
+        0.0,
+        -0.062487136572599404,
+        0.0
+      ],
+      "pressure_deformed_force_vector_N": [
+        5.3490231548537735e-21,
+        -0.06250000223347457,
+        -3.3470270152439826e-20
+      ],
+      "native_CNFX_CNFY_CNFZ": [
+        0.0,
+        0.09375000331601768,
+        0.0
+      ],
+      "native_target_ID_float_records": [
+        129.0,
+        137.0,
+        137.0,
+        129.0
+      ],
+      "target_ID_validation": "Generated/native connectivity matched; misc float IDs not used for association",
+      "area_m2": 6.25e-08,
+      "pressure_Linf_to_reference": 0.00020581483840942383
+    },
+    {
+      "element": 140,
+      "target": 139,
+      "coordinates_m": [
+        [
+          0.00025,
+          0.0,
+          0.00025
+        ],
+        [
+          0.00025,
+          0.0,
+          0.0005
+        ],
+        [
+          0.0005,
+          0.0,
+          0.0005
+        ],
+        [
+          0.0005,
+          0.0,
+          0.00025
+        ]
+      ],
+      "deformed_coordinates_m": [
+        [
+          0.00025002573529411766,
+          -2.9411764705882356e-07,
+          0.00025002573529411766
+        ],
+        [
+          0.00025002573529411766,
+          -2.941176470588237e-07,
+          0.0005000514705882353
+        ],
+        [
+          0.0005000514705882353,
+          -2.941176470588237e-07,
+          0.0005000514705882353
+        ],
+        [
+          0.0005000514705882353,
+          -2.941176470588236e-07,
+          0.00025002573529411766
+        ]
+      ],
+      "native_raw_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "reported_location": "Contact-node record; projection is averaged over overlap for KEYOPT4=3/4",
+      "reconstructed_Q1_corner_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "native_penetration_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "native_status": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "geometric_nodal_gap_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_native_ENF_MN": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -6.249999984220267e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        6.249999984220267e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_first4_N": [
+        0.0,
+        -0.06249999984220267,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_target_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pressure_reference_force_vector_N": [
+        0.0,
+        -0.0624871365725994,
+        0.0
+      ],
+      "pressure_deformed_force_vector_N": [
+        -7.884504844010247e-21,
+        -0.06250000223347457,
+        -3.347027015243982e-20
+      ],
+      "native_CNFX_CNFY_CNFZ": [
+        0.0,
+        0.06249999984220267,
+        0.0
+      ],
+      "native_target_ID_float_records": [
+        129.0,
+        137.0,
+        139.0,
+        131.0
+      ],
+      "target_ID_validation": "Generated/native connectivity matched; misc float IDs not used for association",
+      "area_m2": 6.25e-08,
+      "pressure_Linf_to_reference": 0.00020581483840942383
+    },
+    {
+      "element": 142,
+      "target": 141,
+      "coordinates_m": [
+        [
+          0.0005,
+          0.0,
+          0.00025
+        ],
+        [
+          0.0005,
+          0.0,
+          0.0005
+        ],
+        [
+          0.00075,
+          0.0,
+          0.0005
+        ],
+        [
+          0.00075,
+          0.0,
+          0.00025
+        ]
+      ],
+      "deformed_coordinates_m": [
+        [
+          0.0005000514705882353,
+          -2.941176470588236e-07,
+          0.00025002573529411766
+        ],
+        [
+          0.0005000514705882353,
+          -2.941176470588237e-07,
+          0.0005000514705882353
+        ],
+        [
+          0.000750077205882353,
+          -2.9411764705882366e-07,
+          0.0005000514705882353
+        ],
+        [
+          0.000750077205882353,
+          -2.9411764705882356e-07,
+          0.00025002573529411766
+        ]
+      ],
+      "native_raw_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "reported_location": "Contact-node record; projection is averaged over overlap for KEYOPT4=3/4",
+      "reconstructed_Q1_corner_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "native_penetration_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "native_status": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "geometric_nodal_gap_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_native_ENF_MN": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -6.249999984220267e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        6.249999984220267e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_first4_N": [
+        0.0,
+        -0.06249999984220267,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_target_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pressure_reference_force_vector_N": [
+        0.0,
+        -0.0624871365725994,
+        0.0
+      ],
+      "pressure_deformed_force_vector_N": [
+        1.0311596154427782e-20,
+        -0.06250000223347457,
+        -2.5199315153149808e-20
+      ],
+      "native_CNFX_CNFY_CNFZ": [
+        0.0,
+        0.06249999984220267,
+        0.0
+      ],
+      "native_target_ID_float_records": [
+        131.0,
+        139.0,
+        141.0,
+        133.0
+      ],
+      "target_ID_validation": "Generated/native connectivity matched; misc float IDs not used for association",
+      "area_m2": 6.25e-08,
+      "pressure_Linf_to_reference": 0.00020581483840942383
+    },
+    {
+      "element": 144,
+      "target": 143,
+      "coordinates_m": [
+        [
+          0.00075,
+          0.0,
+          0.00025
+        ],
+        [
+          0.00075,
+          0.0,
+          0.0005
+        ],
+        [
+          0.001,
+          0.0,
+          0.0005
+        ],
+        [
+          0.001,
+          0.0,
+          0.00025
+        ]
+      ],
+      "deformed_coordinates_m": [
+        [
+          0.000750077205882353,
+          -2.9411764705882356e-07,
+          0.00025002573529411766
+        ],
+        [
+          0.000750077205882353,
+          -2.9411764705882366e-07,
+          0.0005000514705882353
+        ],
+        [
+          0.0010001029411764706,
+          -2.941176470588236e-07,
+          0.0005000514705882353
+        ],
+        [
+          0.0010001029411764706,
+          -2.941176470588235e-07,
+          0.00025002573529411766
+        ]
+      ],
+      "native_raw_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "reported_location": "Contact-node record; projection is averaged over overlap for KEYOPT4=3/4",
+      "reconstructed_Q1_corner_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "native_penetration_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "native_status": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "geometric_nodal_gap_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_native_ENF_MN": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -3.1249999921101335e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.1249999921101335e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_first4_N": [
+        0.0,
+        -0.031249999921101335,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_target_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pressure_reference_force_vector_N": [
+        0.0,
+        -0.06248713657259941,
+        0.0
+      ],
+      "pressure_deformed_force_vector_N": [
+        1.1965787154285784e-20,
+        -0.06250000223347457,
+        -2.850769715286581e-20
+      ],
+      "native_CNFX_CNFY_CNFZ": [
+        0.0,
+        0.031249999921101335,
+        0.0
+      ],
+      "native_target_ID_float_records": [
+        133.0,
+        141.0,
+        143.0,
+        135.0
+      ],
+      "target_ID_validation": "Generated/native connectivity matched; misc float IDs not used for association",
+      "area_m2": 6.25e-08,
+      "pressure_Linf_to_reference": 0.00020581483840942383
+    },
+    {
+      "element": 146,
+      "target": 145,
+      "coordinates_m": [
+        [
+          0.0,
+          0.0,
+          0.0005
+        ],
+        [
+          0.0,
+          0.0,
+          0.00075
+        ],
+        [
+          0.00025,
+          0.0,
+          0.00075
+        ],
+        [
+          0.00025,
+          0.0,
+          0.0005
+        ]
+      ],
+      "deformed_coordinates_m": [
+        [
+          -1.2630440977757162e-22,
+          -2.941176470588237e-07,
+          0.0005000514705882353
+        ],
+        [
+          -1.5559097291296904e-22,
+          -2.941176470588238e-07,
+          0.000750077205882353
+        ],
+        [
+          0.00025002573529411766,
+          -2.941176470588238e-07,
+          0.000750077205882353
+        ],
+        [
+          0.00025002573529411766,
+          -2.941176470588237e-07,
+          0.0005000514705882353
+        ]
+      ],
+      "native_raw_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "reported_location": "Contact-node record; projection is averaged over overlap for KEYOPT4=3/4",
+      "reconstructed_Q1_corner_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "native_penetration_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "native_status": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "geometric_nodal_gap_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_native_ENF_MN": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -3.1249999921101335e-08,
+        0.0,
+        0.0,
+        -6.249999984220267e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.1249999921101335e-08,
+        0.0,
+        0.0,
+        6.249999984220267e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_first4_N": [
+        0.0,
+        -0.093749999763304,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_target_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pressure_reference_force_vector_N": [
+        0.0,
+        -0.0624871365725994,
+        0.0
+      ],
+      "pressure_deformed_force_vector_N": [
+        -2.9219318444362397e-21,
+        -0.06250000223347457,
+        -2.6853506153007815e-20
+      ],
+      "native_CNFX_CNFY_CNFZ": [
+        0.0,
+        0.09375000331601768,
+        0.0
+      ],
+      "native_target_ID_float_records": [
+        137.0,
+        145.0,
+        145.0,
+        137.0
+      ],
+      "target_ID_validation": "Generated/native connectivity matched; misc float IDs not used for association",
+      "area_m2": 6.25e-08,
+      "pressure_Linf_to_reference": 0.00020581483840942383
+    },
+    {
+      "element": 148,
+      "target": 147,
+      "coordinates_m": [
+        [
+          0.00025,
+          0.0,
+          0.0005
+        ],
+        [
+          0.00025,
+          0.0,
+          0.00075
+        ],
+        [
+          0.0005,
+          0.0,
+          0.00075
+        ],
+        [
+          0.0005,
+          0.0,
+          0.0005
+        ]
+      ],
+      "deformed_coordinates_m": [
+        [
+          0.00025002573529411766,
+          -2.941176470588237e-07,
+          0.0005000514705882353
+        ],
+        [
+          0.00025002573529411766,
+          -2.941176470588238e-07,
+          0.000750077205882353
+        ],
+        [
+          0.0005000514705882353,
+          -2.941176470588238e-07,
+          0.000750077205882353
+        ],
+        [
+          0.0005000514705882353,
+          -2.941176470588237e-07,
+          0.0005000514705882353
+        ]
+      ],
+      "native_raw_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "reported_location": "Contact-node record; projection is averaged over overlap for KEYOPT4=3/4",
+      "reconstructed_Q1_corner_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "native_penetration_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "native_status": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "geometric_nodal_gap_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_native_ENF_MN": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -6.249999984220267e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        6.249999984220267e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_first4_N": [
+        0.0,
+        -0.06249999984220267,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_target_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pressure_reference_force_vector_N": [
+        0.0,
+        -0.0624871365725994,
+        0.0
+      ],
+      "pressure_deformed_force_vector_N": [
+        -2.9219318444362397e-21,
+        -0.06250000223347457,
+        -2.6853506153007812e-20
+      ],
+      "native_CNFX_CNFY_CNFZ": [
+        0.0,
+        0.06249999984220267,
+        0.0
+      ],
+      "native_target_ID_float_records": [
+        137.0,
+        145.0,
+        147.0,
+        139.0
+      ],
+      "target_ID_validation": "Generated/native connectivity matched; misc float IDs not used for association",
+      "area_m2": 6.25e-08,
+      "pressure_Linf_to_reference": 0.00020581483840942383
+    },
+    {
+      "element": 150,
+      "target": 149,
+      "coordinates_m": [
+        [
+          0.0005,
+          0.0,
+          0.0005
+        ],
+        [
+          0.0005,
+          0.0,
+          0.00075
+        ],
+        [
+          0.00075,
+          0.0,
+          0.00075
+        ],
+        [
+          0.00075,
+          0.0,
+          0.0005
+        ]
+      ],
+      "deformed_coordinates_m": [
+        [
+          0.0005000514705882353,
+          -2.941176470588237e-07,
+          0.0005000514705882353
+        ],
+        [
+          0.0005000514705882353,
+          -2.941176470588238e-07,
+          0.000750077205882353
+        ],
+        [
+          0.000750077205882353,
+          -2.9411764705882377e-07,
+          0.000750077205882353
+        ],
+        [
+          0.000750077205882353,
+          -2.9411764705882366e-07,
+          0.0005000514705882353
+        ]
+      ],
+      "native_raw_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "reported_location": "Contact-node record; projection is averaged over overlap for KEYOPT4=3/4",
+      "reconstructed_Q1_corner_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "native_penetration_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "native_status": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "geometric_nodal_gap_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_native_ENF_MN": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -6.249999984220267e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        6.249999984220267e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_first4_N": [
+        0.0,
+        -0.06249999984220267,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_target_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pressure_reference_force_vector_N": [
+        0.0,
+        -0.06248713657259939,
+        0.0
+      ],
+      "pressure_deformed_force_vector_N": [
+        1.0311596154427782e-20,
+        -0.06250000223347457,
+        -2.850769715286582e-20
+      ],
+      "native_CNFX_CNFY_CNFZ": [
+        0.0,
+        0.06249999984220267,
+        0.0
+      ],
+      "native_target_ID_float_records": [
+        139.0,
+        147.0,
+        149.0,
+        141.0
+      ],
+      "target_ID_validation": "Generated/native connectivity matched; misc float IDs not used for association",
+      "area_m2": 6.25e-08,
+      "pressure_Linf_to_reference": 0.00020581483840942383
+    },
+    {
+      "element": 152,
+      "target": 151,
+      "coordinates_m": [
+        [
+          0.00075,
+          0.0,
+          0.0005
+        ],
+        [
+          0.00075,
+          0.0,
+          0.00075
+        ],
+        [
+          0.001,
+          0.0,
+          0.00075
+        ],
+        [
+          0.001,
+          0.0,
+          0.0005
+        ]
+      ],
+      "deformed_coordinates_m": [
+        [
+          0.000750077205882353,
+          -2.9411764705882366e-07,
+          0.0005000514705882353
+        ],
+        [
+          0.000750077205882353,
+          -2.9411764705882377e-07,
+          0.000750077205882353
+        ],
+        [
+          0.0010001029411764706,
+          -2.941176470588237e-07,
+          0.000750077205882353
+        ],
+        [
+          0.0010001029411764706,
+          -2.941176470588236e-07,
+          0.0005000514705882353
+        ]
+      ],
+      "native_raw_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "reported_location": "Contact-node record; projection is averaged over overlap for KEYOPT4=3/4",
+      "reconstructed_Q1_corner_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "native_penetration_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "native_status": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "geometric_nodal_gap_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_native_ENF_MN": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -3.1249999921101335e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.1249999921101335e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_first4_N": [
+        0.0,
+        -0.031249999921101335,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_target_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pressure_reference_force_vector_N": [
+        0.0,
+        -0.062487136572599404,
+        0.0
+      ],
+      "pressure_deformed_force_vector_N": [
+        1.1965787154285784e-20,
+        -0.06250000223347457,
+        -2.5199315153149802e-20
+      ],
+      "native_CNFX_CNFY_CNFZ": [
+        0.0,
+        0.031249999921101335,
+        0.0
+      ],
+      "native_target_ID_float_records": [
+        141.0,
+        149.0,
+        151.0,
+        143.0
+      ],
+      "target_ID_validation": "Generated/native connectivity matched; misc float IDs not used for association",
+      "area_m2": 6.25e-08,
+      "pressure_Linf_to_reference": 0.00020581483840942383
+    },
+    {
+      "element": 154,
+      "target": 153,
+      "coordinates_m": [
+        [
+          0.0,
+          0.0,
+          0.00075
+        ],
+        [
+          0.0,
+          0.0,
+          0.001
+        ],
+        [
+          0.00025,
+          0.0,
+          0.001
+        ],
+        [
+          0.00025,
+          0.0,
+          0.00075
+        ]
+      ],
+      "deformed_coordinates_m": [
+        [
+          -1.5559097291296904e-22,
+          -2.941176470588238e-07,
+          0.000750077205882353
+        ],
+        [
+          -1.9825570051796333e-22,
+          -2.94117647058824e-07,
+          0.0010001029411764706
+        ],
+        [
+          0.00025002573529411766,
+          -2.94117647058824e-07,
+          0.0010001029411764706
+        ],
+        [
+          0.00025002573529411766,
+          -2.941176470588238e-07,
+          0.000750077205882353
+        ]
+      ],
+      "native_raw_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "reported_location": "Contact-node record; projection is averaged over overlap for KEYOPT4=3/4",
+      "reconstructed_Q1_corner_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "native_penetration_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "native_status": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "geometric_nodal_gap_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_native_ENF_MN": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.5624999960550667e-08,
+        0.0,
+        0.0,
+        -3.1249999921101335e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.5624999960550667e-08,
+        0.0,
+        0.0,
+        3.1249999921101335e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_first4_N": [
+        0.0,
+        -0.046874999881652,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_target_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pressure_reference_force_vector_N": [
+        0.0,
+        -0.0624871365725994,
+        0.0
+      ],
+      "pressure_deformed_force_vector_N": [
+        -1.2677408445782402e-21,
+        -0.06250000223347457,
+        -4.008703415187184e-20
+      ],
+      "native_CNFX_CNFY_CNFZ": [
+        0.0,
+        0.04687500165800884,
+        0.0
+      ],
+      "native_target_ID_float_records": [
+        145.0,
+        153.0,
+        153.0,
+        145.0
+      ],
+      "target_ID_validation": "Generated/native connectivity matched; misc float IDs not used for association",
+      "area_m2": 6.25e-08,
+      "pressure_Linf_to_reference": 0.00020581483840942383
+    },
+    {
+      "element": 156,
+      "target": 155,
+      "coordinates_m": [
+        [
+          0.00025,
+          0.0,
+          0.00075
+        ],
+        [
+          0.00025,
+          0.0,
+          0.001
+        ],
+        [
+          0.0005,
+          0.0,
+          0.001
+        ],
+        [
+          0.0005,
+          0.0,
+          0.00075
+        ]
+      ],
+      "deformed_coordinates_m": [
+        [
+          0.00025002573529411766,
+          -2.941176470588238e-07,
+          0.000750077205882353
+        ],
+        [
+          0.00025002573529411766,
+          -2.94117647058824e-07,
+          0.0010001029411764706
+        ],
+        [
+          0.0005000514705882353,
+          -2.94117647058824e-07,
+          0.0010001029411764706
+        ],
+        [
+          0.0005000514705882353,
+          -2.941176470588238e-07,
+          0.000750077205882353
+        ]
+      ],
+      "native_raw_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "reported_location": "Contact-node record; projection is averaged over overlap for KEYOPT4=3/4",
+      "reconstructed_Q1_corner_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "native_penetration_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "native_status": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "geometric_nodal_gap_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_native_ENF_MN": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -3.1249999921101335e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.1249999921101335e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_first4_N": [
+        0.0,
+        -0.031249999921101335,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_target_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pressure_reference_force_vector_N": [
+        0.0,
+        -0.06248713657259939,
+        0.0
+      ],
+      "pressure_deformed_force_vector_N": [
+        -1.2677408445782402e-21,
+        -0.06250000223347457,
+        -4.0087034151871833e-20
+      ],
+      "native_CNFX_CNFY_CNFZ": [
+        0.0,
+        0.031249999921101335,
+        0.0
+      ],
+      "native_target_ID_float_records": [
+        145.0,
+        153.0,
+        155.0,
+        147.0
+      ],
+      "target_ID_validation": "Generated/native connectivity matched; misc float IDs not used for association",
+      "area_m2": 6.25e-08,
+      "pressure_Linf_to_reference": 0.00020581483840942383
+    },
+    {
+      "element": 158,
+      "target": 157,
+      "coordinates_m": [
+        [
+          0.0005,
+          0.0,
+          0.00075
+        ],
+        [
+          0.0005,
+          0.0,
+          0.001
+        ],
+        [
+          0.00075,
+          0.0,
+          0.001
+        ],
+        [
+          0.00075,
+          0.0,
+          0.00075
+        ]
+      ],
+      "deformed_coordinates_m": [
+        [
+          0.0005000514705882353,
+          -2.941176470588238e-07,
+          0.000750077205882353
+        ],
+        [
+          0.0005000514705882353,
+          -2.94117647058824e-07,
+          0.0010001029411764706
+        ],
+        [
+          0.000750077205882353,
+          -2.9411764705882393e-07,
+          0.0010001029411764706
+        ],
+        [
+          0.000750077205882353,
+          -2.9411764705882377e-07,
+          0.000750077205882353
+        ]
+      ],
+      "native_raw_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "reported_location": "Contact-node record; projection is averaged over overlap for KEYOPT4=3/4",
+      "reconstructed_Q1_corner_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "native_penetration_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "native_status": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "geometric_nodal_gap_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_native_ENF_MN": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -3.1249999921101335e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.1249999921101335e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_first4_N": [
+        0.0,
+        -0.031249999921101335,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_target_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pressure_reference_force_vector_N": [
+        0.0,
+        -0.0624871365725994,
+        0.0
+      ],
+      "pressure_deformed_force_vector_N": [
+        1.0311596154427776e-20,
+        -0.06250000223347456,
+        -4.174122515172983e-20
+      ],
+      "native_CNFX_CNFY_CNFZ": [
+        0.0,
+        0.031249999921101335,
+        0.0
+      ],
+      "native_target_ID_float_records": [
+        147.0,
+        155.0,
+        157.0,
+        149.0
+      ],
+      "target_ID_validation": "Generated/native connectivity matched; misc float IDs not used for association",
+      "area_m2": 6.25e-08,
+      "pressure_Linf_to_reference": 0.00020581483840942383
+    },
+    {
+      "element": 160,
+      "target": 159,
+      "coordinates_m": [
+        [
+          0.00075,
+          0.0,
+          0.00075
+        ],
+        [
+          0.00075,
+          0.0,
+          0.001
+        ],
+        [
+          0.001,
+          0.0,
+          0.001
+        ],
+        [
+          0.001,
+          0.0,
+          0.00075
+        ]
+      ],
+      "deformed_coordinates_m": [
+        [
+          0.000750077205882353,
+          -2.9411764705882377e-07,
+          0.000750077205882353
+        ],
+        [
+          0.000750077205882353,
+          -2.9411764705882393e-07,
+          0.0010001029411764706
+        ],
+        [
+          0.0010001029411764706,
+          -2.941176470588239e-07,
+          0.0010001029411764706
+        ],
+        [
+          0.0010001029411764706,
+          -2.941176470588237e-07,
+          0.000750077205882353
+        ]
+      ],
+      "native_raw_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "reported_location": "Contact-node record; projection is averaged over overlap for KEYOPT4=3/4",
+      "reconstructed_Q1_corner_pressure_Pa": [
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906,
+        999794.1851615906
+      ],
+      "native_penetration_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "native_status": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "geometric_nodal_gap_m": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "raw_native_ENF_MN": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.5624999960550667e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.5624999960550667e-08,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_first4_N": [
+        0.0,
+        -0.015624999960550667,
+        0.0
+      ],
+      "UNQUALIFIED_fixed_slot_ENF_target_N": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pressure_reference_force_vector_N": [
+        0.0,
+        -0.062487136572599404,
+        0.0
+      ],
+      "pressure_deformed_force_vector_N": [
+        8.657405154569774e-21,
+        -0.06250000223347456,
+        -3.8432843152013827e-20
+      ],
+      "native_CNFX_CNFY_CNFZ": [
+        0.0,
+        0.015624999960550667,
+        0.0
+      ],
+      "native_target_ID_float_records": [
+        149.0,
+        157.0,
+        159.0,
+        151.0
+      ],
+      "target_ID_validation": "Generated/native connectivity matched; misc float IDs not used for association",
+      "area_m2": 6.25e-08,
+      "pressure_Linf_to_reference": 0.00020581483840942383
+    }
+  ],
+  "nodes": [
+    {
+      "id": 1,
+      "X_m": [
+        0.0,
+        -0.001,
+        0.0
+      ],
+      "U_m": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": 2,
+      "X_m": [
+        0.00025,
+        -0.001,
+        0.0
+      ],
+      "U_m": [
+        2.573529411764705e-08,
+        0.0,
+        -6.725069810784143e-23
+      ]
+    },
+    {
+      "id": 3,
+      "X_m": [
+        0.0005,
+        -0.001,
+        0.0
+      ],
+      "U_m": [
+        5.147058823529413e-08,
+        0.0,
+        -2.5683373182882394e-23
+      ]
+    },
+    {
+      "id": 4,
+      "X_m": [
+        0.00075,
+        -0.001,
+        0.0
+      ],
+      "U_m": [
+        7.720588235294122e-08,
+        0.0,
+        6.591749264435641e-25
+      ]
+    },
+    {
+      "id": 5,
+      "X_m": [
+        0.001,
+        -0.001,
+        0.0
+      ],
+      "U_m": [
+        1.0294117647058826e-07,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "id": 6,
+      "X_m": [
+        0.0,
+        -0.00075,
+        0.0
+      ],
+      "U_m": [
+        -1.9807105293075995e-23,
+        -7.352941176470586e-08,
+        -8.001933808024848e-23
+      ]
+    },
+    {
+      "id": 7,
+      "X_m": [
+        0.00025,
+        -0.00075,
+        0.0
+      ],
+      "U_m": [
+        2.5735294117647053e-08,
+        -7.352941176470584e-08,
+        -4.4807688937906785e-23
+      ]
+    },
+    {
+      "id": 8,
+      "X_m": [
+        0.0005,
+        -0.00075,
+        0.0
+      ],
+      "U_m": [
+        5.1470588235294125e-08,
+        -7.352941176470585e-08,
+        -1.0744123822544801e-23
+      ]
+    },
+    {
+      "id": 9,
+      "X_m": [
+        0.00075,
+        -0.00075,
+        0.0
+      ],
+      "U_m": [
+        7.72058823529412e-08,
+        -7.352941176470584e-08,
+        1.528582959964122e-23
+      ]
+    },
+    {
+      "id": 10,
+      "X_m": [
+        0.001,
+        -0.00075,
+        0.0
+      ],
+      "U_m": [
+        1.0294117647058825e-07,
+        -7.35294117647058e-08,
+        2.368687026959124e-23
+      ]
+    },
+    {
+      "id": 11,
+      "X_m": [
+        0.0,
+        -0.0005,
+        0.0
+      ],
+      "U_m": [
+        -3.5656489690121195e-23,
+        -1.4705882352941175e-07,
+        1.0104646656507138e-23
+      ]
+    },
+    {
+      "id": 12,
+      "X_m": [
+        0.00025,
+        -0.0005,
+        0.0
+      ],
+      "U_m": [
+        2.573529411764703e-08,
+        -1.4705882352941173e-07,
+        2.9001734131532257e-23
+      ]
+    },
+    {
+      "id": 13,
+      "X_m": [
+        0.0005,
+        -0.0005,
+        0.0
+      ],
+      "U_m": [
+        5.14705882352941e-08,
+        -1.4705882352941175e-07,
+        5.027904641109352e-23
+      ]
+    },
+    {
+      "id": 14,
+      "X_m": [
+        0.00075,
+        -0.0005,
+        0.0
+      ],
+      "U_m": [
+        7.720588235294118e-08,
+        -1.4705882352941173e-07,
+        7.98047516161625e-23
+      ]
+    },
+    {
+      "id": 15,
+      "X_m": [
+        0.001,
+        -0.0005,
+        0.0
+      ],
+      "U_m": [
+        1.0294117647058824e-07,
+        -1.4705882352941167e-07,
+        9.717810081972039e-23
+      ]
+    },
+    {
+      "id": 16,
+      "X_m": [
+        0.0,
+        -0.00025,
+        0.0
+      ],
+      "U_m": [
+        -7.882837077618699e-23,
+        -2.2058823529411763e-07,
+        1.045141462503931e-22
+      ]
+    },
+    {
+      "id": 17,
+      "X_m": [
+        0.00025,
+        -0.00025,
+        0.0
+      ],
+      "U_m": [
+        2.5735294117646996e-08,
+        -2.205882352941176e-07,
+        1.0656527569720588e-22
+      ]
+    },
+    {
+      "id": 18,
+      "X_m": [
+        0.0005,
+        -0.00025,
+        0.0
+      ],
+      "U_m": [
+        5.147058823529408e-08,
+        -2.205882352941176e-07,
+        1.1909232000944152e-22
+      ]
+    },
+    {
+      "id": 19,
+      "X_m": [
+        0.00075,
+        -0.00025,
+        0.0
+      ],
+      "U_m": [
+        7.720588235294115e-08,
+        -2.205882352941176e-07,
+        1.4143167060557095e-22
+      ]
+    },
+    {
+      "id": 20,
+      "X_m": [
+        0.001,
+        -0.00025,
+        0.0
+      ],
+      "U_m": [
+        1.0294117647058821e-07,
+        -2.2058823529411755e-07,
+        1.506027695868829e-22
+      ]
+    },
+    {
+      "id": 21,
+      "X_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "U_m": [
+        -7.228153081357305e-23,
+        -2.941176470588235e-07,
+        2.0254936014757022e-22
+      ]
+    },
+    {
+      "id": 22,
+      "X_m": [
+        0.00025,
+        0.0,
+        0.0
+      ],
+      "U_m": [
+        2.573529411764697e-08,
+        -2.941176470588235e-07,
+        2.0520916623855783e-22
+      ]
+    },
+    {
+      "id": 23,
+      "X_m": [
+        0.0005,
+        0.0,
+        0.0
+      ],
+      "U_m": [
+        5.147058823529404e-08,
+        -2.941176470588235e-07,
+        2.0461590662018542e-22
+      ]
+    },
+    {
+      "id": 24,
+      "X_m": [
+        0.00075,
+        0.0,
+        0.0
+      ],
+      "U_m": [
+        7.720588235294112e-08,
+        -2.9411764705882345e-07,
+        2.3516452868226065e-22
+      ]
+    },
+    {
+      "id": 25,
+      "X_m": [
+        0.001,
+        0.0,
+        0.0
+      ],
+      "U_m": [
+        1.0294117647058817e-07,
+        -2.941176470588234e-07,
+        2.635141687619425e-22
+      ]
+    },
+    {
+      "id": 26,
+      "X_m": [
+        0.0,
+        -0.001,
+        0.00025
+      ],
+      "U_m": [
+        -4.0698945599699026e-23,
+        0.0,
+        2.573529411764699e-08
+      ]
+    },
+    {
+      "id": 27,
+      "X_m": [
+        0.00025,
+        -0.001,
+        0.00025
+      ],
+      "U_m": [
+        2.5735294117647033e-08,
+        0.0,
+        2.5735294117647013e-08
+      ]
+    },
+    {
+      "id": 28,
+      "X_m": [
+        0.0005,
+        -0.001,
+        0.00025
+      ],
+      "U_m": [
+        5.147058823529411e-08,
+        0.0,
+        2.5735294117647036e-08
+      ]
+    },
+    {
+      "id": 29,
+      "X_m": [
+        0.00075,
+        -0.001,
+        0.00025
+      ],
+      "U_m": [
+        7.72058823529412e-08,
+        0.0,
+        2.5735294117647056e-08
+      ]
+    },
+    {
+      "id": 30,
+      "X_m": [
+        0.001,
+        -0.001,
+        0.00025
+      ],
+      "U_m": [
+        1.0294117647058825e-07,
+        0.0,
+        2.5735294117647076e-08
+      ]
+    },
+    {
+      "id": 31,
+      "X_m": [
+        0.0,
+        -0.00075,
+        0.00025
+      ],
+      "U_m": [
+        -4.605289858781646e-23,
+        -7.352941176470588e-08,
+        2.5735294117646996e-08
+      ]
+    },
+    {
+      "id": 32,
+      "X_m": [
+        0.00025,
+        -0.00075,
+        0.00025
+      ],
+      "U_m": [
+        2.5735294117647026e-08,
+        -7.352941176470588e-08,
+        2.573529411764702e-08
+      ]
+    },
+    {
+      "id": 33,
+      "X_m": [
+        0.0005,
+        -0.00075,
+        0.00025
+      ],
+      "U_m": [
+        5.14705882352941e-08,
+        -7.352941176470588e-08,
+        2.5735294117647043e-08
+      ]
+    },
+    {
+      "id": 34,
+      "X_m": [
+        0.00075,
+        -0.00075,
+        0.00025
+      ],
+      "U_m": [
+        7.720588235294118e-08,
+        -7.352941176470586e-08,
+        2.5735294117647063e-08
+      ]
+    },
+    {
+      "id": 35,
+      "X_m": [
+        0.001,
+        -0.00075,
+        0.00025
+      ],
+      "U_m": [
+        1.0294117647058824e-07,
+        -7.352941176470584e-08,
+        2.573529411764708e-08
+      ]
+    },
+    {
+      "id": 36,
+      "X_m": [
+        0.0,
+        -0.0005,
+        0.00025
+      ],
+      "U_m": [
+        -6.304956430289976e-23,
+        -1.4705882352941183e-07,
+        2.573529411764707e-08
+      ]
+    },
+    {
+      "id": 37,
+      "X_m": [
+        0.00025,
+        -0.0005,
+        0.00025
+      ],
+      "U_m": [
+        2.5735294117647003e-08,
+        -1.470588235294118e-07,
+        2.5735294117647092e-08
+      ]
+    },
+    {
+      "id": 38,
+      "X_m": [
+        0.0005,
+        -0.0005,
+        0.00025
+      ],
+      "U_m": [
+        5.147058823529408e-08,
+        -1.4705882352941183e-07,
+        2.573529411764711e-08
+      ]
+    },
+    {
+      "id": 39,
+      "X_m": [
+        0.00075,
+        -0.0005,
+        0.00025
+      ],
+      "U_m": [
+        7.720588235294116e-08,
+        -1.470588235294118e-07,
+        2.5735294117647125e-08
+      ]
+    },
+    {
+      "id": 40,
+      "X_m": [
+        0.001,
+        -0.0005,
+        0.00025
+      ],
+      "U_m": [
+        1.0294117647058821e-07,
+        -1.4705882352941173e-07,
+        2.5735294117647142e-08
+      ]
+    },
+    {
+      "id": 41,
+      "X_m": [
+        0.0,
+        -0.00025,
+        0.00025
+      ],
+      "U_m": [
+        -7.994798036769209e-23,
+        -2.205882352941177e-07,
+        2.573529411764718e-08
+      ]
+    },
+    {
+      "id": 42,
+      "X_m": [
+        0.00025,
+        -0.00025,
+        0.00025
+      ],
+      "U_m": [
+        2.5735294117646983e-08,
+        -2.205882352941177e-07,
+        2.573529411764718e-08
+      ]
+    },
+    {
+      "id": 43,
+      "X_m": [
+        0.0005,
+        -0.00025,
+        0.00025
+      ],
+      "U_m": [
+        5.1470588235294046e-08,
+        -2.2058823529411768e-07,
+        2.5735294117647195e-08
+      ]
+    },
+    {
+      "id": 44,
+      "X_m": [
+        0.00075,
+        -0.00025,
+        0.00025
+      ],
+      "U_m": [
+        7.720588235294114e-08,
+        -2.2058823529411768e-07,
+        2.5735294117647198e-08
+      ]
+    },
+    {
+      "id": 45,
+      "X_m": [
+        0.001,
+        -0.00025,
+        0.00025
+      ],
+      "U_m": [
+        1.0294117647058817e-07,
+        -2.2058823529411763e-07,
+        2.5735294117647215e-08
+      ]
+    },
+    {
+      "id": 46,
+      "X_m": [
+        0.0,
+        0.0,
+        0.00025
+      ],
+      "U_m": [
+        -1.1138926435646687e-22,
+        -2.941176470588236e-07,
+        2.5735294117647274e-08
+      ]
+    },
+    {
+      "id": 47,
+      "X_m": [
+        0.00025,
+        0.0,
+        0.00025
+      ],
+      "U_m": [
+        2.573529411764697e-08,
+        -2.9411764705882356e-07,
+        2.573529411764729e-08
+      ]
+    },
+    {
+      "id": 48,
+      "X_m": [
+        0.0005,
+        0.0,
+        0.00025
+      ],
+      "U_m": [
+        5.147058823529403e-08,
+        -2.941176470588236e-07,
+        2.57352941176473e-08
+      ]
+    },
+    {
+      "id": 49,
+      "X_m": [
+        0.00075,
+        0.0,
+        0.00025
+      ],
+      "U_m": [
+        7.720588235294109e-08,
+        -2.9411764705882356e-07,
+        2.5735294117647317e-08
+      ]
+    },
+    {
+      "id": 50,
+      "X_m": [
+        0.001,
+        0.0,
+        0.00025
+      ],
+      "U_m": [
+        1.0294117647058814e-07,
+        -2.941176470588235e-07,
+        2.5735294117647324e-08
+      ]
+    },
+    {
+      "id": 51,
+      "X_m": [
+        0.0,
+        -0.001,
+        0.0005
+      ],
+      "U_m": [
+        -8.634111382479184e-23,
+        0.0,
+        5.147058823529405e-08
+      ]
+    },
+    {
+      "id": 52,
+      "X_m": [
+        0.00025,
+        -0.001,
+        0.0005
+      ],
+      "U_m": [
+        2.5735294117647e-08,
+        0.0,
+        5.147058823529408e-08
+      ]
+    },
+    {
+      "id": 53,
+      "X_m": [
+        0.0005,
+        -0.001,
+        0.0005
+      ],
+      "U_m": [
+        5.1470588235294085e-08,
+        0.0,
+        5.147058823529412e-08
+      ]
+    },
+    {
+      "id": 54,
+      "X_m": [
+        0.00075,
+        -0.001,
+        0.0005
+      ],
+      "U_m": [
+        7.720588235294119e-08,
+        0.0,
+        5.1470588235294105e-08
+      ]
+    },
+    {
+      "id": 55,
+      "X_m": [
+        0.001,
+        -0.001,
+        0.0005
+      ],
+      "U_m": [
+        1.0294117647058825e-07,
+        0.0,
+        5.1470588235294125e-08
+      ]
+    },
+    {
+      "id": 56,
+      "X_m": [
+        0.0,
+        -0.00075,
+        0.0005
+      ],
+      "U_m": [
+        -8.573567338476939e-23,
+        -7.35294117647059e-08,
+        5.147058823529406e-08
+      ]
+    },
+    {
+      "id": 57,
+      "X_m": [
+        0.00025,
+        -0.00075,
+        0.0005
+      ],
+      "U_m": [
+        2.5735294117646993e-08,
+        -7.35294117647059e-08,
+        5.147058823529409e-08
+      ]
+    },
+    {
+      "id": 58,
+      "X_m": [
+        0.0005,
+        -0.00075,
+        0.0005
+      ],
+      "U_m": [
+        5.1470588235294085e-08,
+        -7.352941176470589e-08,
+        5.147058823529411e-08
+      ]
+    },
+    {
+      "id": 59,
+      "X_m": [
+        0.00075,
+        -0.00075,
+        0.0005
+      ],
+      "U_m": [
+        7.720588235294118e-08,
+        -7.35294117647059e-08,
+        5.1470588235294125e-08
+      ]
+    },
+    {
+      "id": 60,
+      "X_m": [
+        0.001,
+        -0.00075,
+        0.0005
+      ],
+      "U_m": [
+        1.0294117647058822e-07,
+        -7.352941176470586e-08,
+        5.1470588235294125e-08
+      ]
+    },
+    {
+      "id": 61,
+      "X_m": [
+        0.0,
+        -0.0005,
+        0.0005
+      ],
+      "U_m": [
+        -8.882819524918586e-23,
+        -1.4705882352941188e-07,
+        5.1470588235294145e-08
+      ]
+    },
+    {
+      "id": 62,
+      "X_m": [
+        0.00025,
+        -0.0005,
+        0.0005
+      ],
+      "U_m": [
+        2.573529411764698e-08,
+        -1.4705882352941186e-07,
+        5.147058823529417e-08
+      ]
+    },
+    {
+      "id": 63,
+      "X_m": [
+        0.0005,
+        -0.0005,
+        0.0005
+      ],
+      "U_m": [
+        5.1470588235294065e-08,
+        -1.4705882352941188e-07,
+        5.1470588235294185e-08
+      ]
+    },
+    {
+      "id": 64,
+      "X_m": [
+        0.00075,
+        -0.0005,
+        0.0005
+      ],
+      "U_m": [
+        7.720588235294115e-08,
+        -1.4705882352941183e-07,
+        5.14705882352942e-08
+      ]
+    },
+    {
+      "id": 65,
+      "X_m": [
+        0.001,
+        -0.0005,
+        0.0005
+      ],
+      "U_m": [
+        1.0294117647058821e-07,
+        -1.470588235294118e-07,
+        5.147058823529419e-08
+      ]
+    },
+    {
+      "id": 66,
+      "X_m": [
+        0.0,
+        -0.00025,
+        0.0005
+      ],
+      "U_m": [
+        -9.550119488436619e-23,
+        -2.2058823529411779e-07,
+        5.1470588235294244e-08
+      ]
+    },
+    {
+      "id": 67,
+      "X_m": [
+        0.00025,
+        -0.00025,
+        0.0005
+      ],
+      "U_m": [
+        2.5735294117646967e-08,
+        -2.2058823529411776e-07,
+        5.147058823529426e-08
+      ]
+    },
+    {
+      "id": 68,
+      "X_m": [
+        0.0005,
+        -0.00025,
+        0.0005
+      ],
+      "U_m": [
+        5.147058823529403e-08,
+        -2.2058823529411779e-07,
+        5.147058823529428e-08
+      ]
+    },
+    {
+      "id": 69,
+      "X_m": [
+        0.00075,
+        -0.00025,
+        0.0005
+      ],
+      "U_m": [
+        7.720588235294112e-08,
+        -2.2058823529411776e-07,
+        5.147058823529428e-08
+      ]
+    },
+    {
+      "id": 70,
+      "X_m": [
+        0.001,
+        -0.00025,
+        0.0005
+      ],
+      "U_m": [
+        1.029411764705882e-07,
+        -2.2058823529411768e-07,
+        5.1470588235294264e-08
+      ]
+    },
+    {
+      "id": 71,
+      "X_m": [
+        0.0,
+        0.0,
+        0.0005
+      ],
+      "U_m": [
+        -1.2630440977757162e-22,
+        -2.941176470588237e-07,
+        5.147058823529436e-08
+      ]
+    },
+    {
+      "id": 72,
+      "X_m": [
+        0.00025,
+        0.0,
+        0.0005
+      ],
+      "U_m": [
+        2.5735294117646953e-08,
+        -2.941176470588237e-07,
+        5.147058823529439e-08
+      ]
+    },
+    {
+      "id": 73,
+      "X_m": [
+        0.0005,
+        0.0,
+        0.0005
+      ],
+      "U_m": [
+        5.147058823529402e-08,
+        -2.941176470588237e-07,
+        5.1470588235294396e-08
+      ]
+    },
+    {
+      "id": 74,
+      "X_m": [
+        0.00075,
+        0.0,
+        0.0005
+      ],
+      "U_m": [
+        7.720588235294109e-08,
+        -2.9411764705882366e-07,
+        5.1470588235294396e-08
+      ]
+    },
+    {
+      "id": 75,
+      "X_m": [
+        0.001,
+        0.0,
+        0.0005
+      ],
+      "U_m": [
+        1.0294117647058814e-07,
+        -2.941176470588236e-07,
+        5.147058823529438e-08
+      ]
+    },
+    {
+      "id": 76,
+      "X_m": [
+        0.0,
+        -0.001,
+        0.00075
+      ],
+      "U_m": [
+        -1.1814047886327818e-22,
+        0.0,
+        7.720588235294114e-08
+      ]
+    },
+    {
+      "id": 77,
+      "X_m": [
+        0.00025,
+        -0.001,
+        0.00075
+      ],
+      "U_m": [
+        2.573529411764697e-08,
+        0.0,
+        7.720588235294118e-08
+      ]
+    },
+    {
+      "id": 78,
+      "X_m": [
+        0.0005,
+        -0.001,
+        0.00075
+      ],
+      "U_m": [
+        5.1470588235294065e-08,
+        0.0,
+        7.720588235294119e-08
+      ]
+    },
+    {
+      "id": 79,
+      "X_m": [
+        0.00075,
+        -0.001,
+        0.00075
+      ],
+      "U_m": [
+        7.720588235294118e-08,
+        0.0,
+        7.720588235294119e-08
+      ]
+    },
+    {
+      "id": 80,
+      "X_m": [
+        0.001,
+        -0.001,
+        0.00075
+      ],
+      "U_m": [
+        1.0294117647058825e-07,
+        0.0,
+        7.72058823529412e-08
+      ]
+    },
+    {
+      "id": 81,
+      "X_m": [
+        0.0,
+        -0.00075,
+        0.00075
+      ],
+      "U_m": [
+        -1.309838671492659e-22,
+        -7.352941176470594e-08,
+        7.720588235294115e-08
+      ]
+    },
+    {
+      "id": 82,
+      "X_m": [
+        0.00025,
+        -0.00075,
+        0.00075
+      ],
+      "U_m": [
+        2.5735294117646963e-08,
+        -7.352941176470594e-08,
+        7.720588235294118e-08
+      ]
+    },
+    {
+      "id": 83,
+      "X_m": [
+        0.0005,
+        -0.00075,
+        0.00075
+      ],
+      "U_m": [
+        5.1470588235294065e-08,
+        -7.352941176470594e-08,
+        7.72058823529412e-08
+      ]
+    },
+    {
+      "id": 84,
+      "X_m": [
+        0.00075,
+        -0.00075,
+        0.00075
+      ],
+      "U_m": [
+        7.720588235294116e-08,
+        -7.352941176470593e-08,
+        7.72058823529412e-08
+      ]
+    },
+    {
+      "id": 85,
+      "X_m": [
+        0.001,
+        -0.00075,
+        0.00075
+      ],
+      "U_m": [
+        1.0294117647058825e-07,
+        -7.352941176470589e-08,
+        7.720588235294122e-08
+      ]
+    },
+    {
+      "id": 86,
+      "X_m": [
+        0.0,
+        -0.0005,
+        0.00075
+      ],
+      "U_m": [
+        -1.3139994988084416e-22,
+        -1.4705882352941194e-07,
+        7.720588235294122e-08
+      ]
+    },
+    {
+      "id": 87,
+      "X_m": [
+        0.00025,
+        -0.0005,
+        0.00075
+      ],
+      "U_m": [
+        2.5735294117646957e-08,
+        -1.4705882352941194e-07,
+        7.720588235294126e-08
+      ]
+    },
+    {
+      "id": 88,
+      "X_m": [
+        0.0005,
+        -0.0005,
+        0.00075
+      ],
+      "U_m": [
+        5.1470588235294046e-08,
+        -1.4705882352941196e-07,
+        7.720588235294128e-08
+      ]
+    },
+    {
+      "id": 89,
+      "X_m": [
+        0.00075,
+        -0.0005,
+        0.00075
+      ],
+      "U_m": [
+        7.720588235294114e-08,
+        -1.470588235294119e-07,
+        7.720588235294128e-08
+      ]
+    },
+    {
+      "id": 90,
+      "X_m": [
+        0.001,
+        -0.0005,
+        0.00075
+      ],
+      "U_m": [
+        1.0294117647058822e-07,
+        -1.4705882352941188e-07,
+        7.720588235294128e-08
+      ]
+    },
+    {
+      "id": 91,
+      "X_m": [
+        0.0,
+        -0.00025,
+        0.00075
+      ],
+      "U_m": [
+        -1.3385605120075376e-22,
+        -2.2058823529411787e-07,
+        7.720588235294131e-08
+      ]
+    },
+    {
+      "id": 92,
+      "X_m": [
+        0.00025,
+        -0.00025,
+        0.00075
+      ],
+      "U_m": [
+        2.573529411764694e-08,
+        -2.205882352941179e-07,
+        7.720588235294135e-08
+      ]
+    },
+    {
+      "id": 93,
+      "X_m": [
+        0.0005,
+        -0.00025,
+        0.00075
+      ],
+      "U_m": [
+        5.1470588235294026e-08,
+        -2.2058823529411787e-07,
+        7.720588235294136e-08
+      ]
+    },
+    {
+      "id": 94,
+      "X_m": [
+        0.00075,
+        -0.00025,
+        0.00075
+      ],
+      "U_m": [
+        7.720588235294111e-08,
+        -2.2058823529411784e-07,
+        7.720588235294139e-08
+      ]
+    },
+    {
+      "id": 95,
+      "X_m": [
+        0.001,
+        -0.00025,
+        0.00075
+      ],
+      "U_m": [
+        1.029411764705882e-07,
+        -2.2058823529411779e-07,
+        7.720588235294138e-08
+      ]
+    },
+    {
+      "id": 96,
+      "X_m": [
+        0.0,
+        0.0,
+        0.00075
+      ],
+      "U_m": [
+        -1.5559097291296904e-22,
+        -2.941176470588238e-07,
+        7.720588235294144e-08
+      ]
+    },
+    {
+      "id": 97,
+      "X_m": [
+        0.00025,
+        0.0,
+        0.00075
+      ],
+      "U_m": [
+        2.573529411764693e-08,
+        -2.941176470588238e-07,
+        7.720588235294148e-08
+      ]
+    },
+    {
+      "id": 98,
+      "X_m": [
+        0.0005,
+        0.0,
+        0.00075
+      ],
+      "U_m": [
+        5.1470588235294006e-08,
+        -2.941176470588238e-07,
+        7.72058823529415e-08
+      ]
+    },
+    {
+      "id": 99,
+      "X_m": [
+        0.00075,
+        0.0,
+        0.00075
+      ],
+      "U_m": [
+        7.720588235294107e-08,
+        -2.9411764705882377e-07,
+        7.720588235294151e-08
+      ]
+    },
+    {
+      "id": 100,
+      "X_m": [
+        0.001,
+        0.0,
+        0.00075
+      ],
+      "U_m": [
+        1.0294117647058814e-07,
+        -2.941176470588237e-07,
+        7.720588235294152e-08
+      ]
+    },
+    {
+      "id": 101,
+      "X_m": [
+        0.0,
+        -0.001,
+        0.001
+      ],
+      "U_m": [
+        -1.8378149236066968e-22,
+        0.0,
+        1.0294117647058821e-07
+      ]
+    },
+    {
+      "id": 102,
+      "X_m": [
+        0.00025,
+        -0.001,
+        0.001
+      ],
+      "U_m": [
+        2.573529411764694e-08,
+        0.0,
+        1.0294117647058825e-07
+      ]
+    },
+    {
+      "id": 103,
+      "X_m": [
+        0.0005,
+        -0.001,
+        0.001
+      ],
+      "U_m": [
+        5.1470588235294046e-08,
+        0.0,
+        1.0294117647058829e-07
+      ]
+    },
+    {
+      "id": 104,
+      "X_m": [
+        0.00075,
+        -0.001,
+        0.001
+      ],
+      "U_m": [
+        7.720588235294119e-08,
+        0.0,
+        1.0294117647058826e-07
+      ]
+    },
+    {
+      "id": 105,
+      "X_m": [
+        0.001,
+        -0.001,
+        0.001
+      ],
+      "U_m": [
+        1.0294117647058826e-07,
+        0.0,
+        1.0294117647058825e-07
+      ]
+    },
+    {
+      "id": 106,
+      "X_m": [
+        0.0,
+        -0.00075,
+        0.001
+      ],
+      "U_m": [
+        -1.6871811989205198e-22,
+        -7.352941176470597e-08,
+        1.0294117647058822e-07
+      ]
+    },
+    {
+      "id": 107,
+      "X_m": [
+        0.00025,
+        -0.00075,
+        0.001
+      ],
+      "U_m": [
+        2.5735294117646937e-08,
+        -7.3529411764706e-08,
+        1.0294117647058828e-07
+      ]
+    },
+    {
+      "id": 108,
+      "X_m": [
+        0.0005,
+        -0.00075,
+        0.001
+      ],
+      "U_m": [
+        5.147058823529405e-08,
+        -7.352941176470601e-08,
+        1.0294117647058829e-07
+      ]
+    },
+    {
+      "id": 109,
+      "X_m": [
+        0.00075,
+        -0.00075,
+        0.001
+      ],
+      "U_m": [
+        7.720588235294116e-08,
+        -7.3529411764706e-08,
+        1.0294117647058828e-07
+      ]
+    },
+    {
+      "id": 110,
+      "X_m": [
+        0.001,
+        -0.00075,
+        0.001
+      ],
+      "U_m": [
+        1.0294117647058826e-07,
+        -7.352941176470594e-08,
+        1.0294117647058826e-07
+      ]
+    },
+    {
+      "id": 111,
+      "X_m": [
+        0.0,
+        -0.0005,
+        0.001
+      ],
+      "U_m": [
+        -1.7902929484970222e-22,
+        -1.4705882352941204e-07,
+        1.0294117647058832e-07
+      ]
+    },
+    {
+      "id": 112,
+      "X_m": [
+        0.00025,
+        -0.0005,
+        0.001
+      ],
+      "U_m": [
+        2.573529411764694e-08,
+        -1.4705882352941202e-07,
+        1.0294117647058836e-07
+      ]
+    },
+    {
+      "id": 113,
+      "X_m": [
+        0.0005,
+        -0.0005,
+        0.001
+      ],
+      "U_m": [
+        5.1470588235294026e-08,
+        -1.4705882352941202e-07,
+        1.0294117647058836e-07
+      ]
+    },
+    {
+      "id": 114,
+      "X_m": [
+        0.00075,
+        -0.0005,
+        0.001
+      ],
+      "U_m": [
+        7.720588235294112e-08,
+        -1.4705882352941202e-07,
+        1.0294117647058837e-07
+      ]
+    },
+    {
+      "id": 115,
+      "X_m": [
+        0.001,
+        -0.0005,
+        0.001
+      ],
+      "U_m": [
+        1.0294117647058822e-07,
+        -1.470588235294119e-07,
+        1.0294117647058834e-07
+      ]
+    },
+    {
+      "id": 116,
+      "X_m": [
+        0.0,
+        -0.00025,
+        0.001
+      ],
+      "U_m": [
+        -2.0424691756485134e-22,
+        -2.20588235294118e-07,
+        1.029411764705884e-07
+      ]
+    },
+    {
+      "id": 117,
+      "X_m": [
+        0.00025,
+        -0.00025,
+        0.001
+      ],
+      "U_m": [
+        2.573529411764693e-08,
+        -2.20588235294118e-07,
+        1.0294117647058842e-07
+      ]
+    },
+    {
+      "id": 118,
+      "X_m": [
+        0.0005,
+        -0.00025,
+        0.001
+      ],
+      "U_m": [
+        5.1470588235294006e-08,
+        -2.20588235294118e-07,
+        1.0294117647058845e-07
+      ]
+    },
+    {
+      "id": 119,
+      "X_m": [
+        0.00075,
+        -0.00025,
+        0.001
+      ],
+      "U_m": [
+        7.720588235294111e-08,
+        -2.20588235294118e-07,
+        1.0294117647058844e-07
+      ]
+    },
+    {
+      "id": 120,
+      "X_m": [
+        0.001,
+        -0.00025,
+        0.001
+      ],
+      "U_m": [
+        1.0294117647058817e-07,
+        -2.2058823529411787e-07,
+        1.0294117647058846e-07
+      ]
+    },
+    {
+      "id": 121,
+      "X_m": [
+        0.0,
+        0.0,
+        0.001
+      ],
+      "U_m": [
+        -1.9825570051796333e-22,
+        -2.94117647058824e-07,
+        1.029411764705885e-07
+      ]
+    },
+    {
+      "id": 122,
+      "X_m": [
+        0.00025,
+        0.0,
+        0.001
+      ],
+      "U_m": [
+        2.5735294117646914e-08,
+        -2.94117647058824e-07,
+        1.0294117647058855e-07
+      ]
+    },
+    {
+      "id": 123,
+      "X_m": [
+        0.0005,
+        0.0,
+        0.001
+      ],
+      "U_m": [
+        5.147058823529399e-08,
+        -2.94117647058824e-07,
+        1.0294117647058854e-07
+      ]
+    },
+    {
+      "id": 124,
+      "X_m": [
+        0.00075,
+        0.0,
+        0.001
+      ],
+      "U_m": [
+        7.720588235294106e-08,
+        -2.9411764705882393e-07,
+        1.0294117647058858e-07
+      ]
+    },
+    {
+      "id": 125,
+      "X_m": [
+        0.001,
+        0.0,
+        0.001
+      ],
+      "U_m": [
+        1.0294117647058812e-07,
+        -2.941176470588239e-07,
+        1.0294117647058858e-07
+      ]
+    },
+    {
+      "id": 126,
+      "X_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "U_m": [
+        8.477663768779345e-23,
+        -2.941176470588235e-07,
+        -2.9440570372774657e-22
+      ]
+    },
+    {
+      "id": 127,
+      "X_m": [
+        0.00025,
+        0.0,
+        0.0
+      ],
+      "U_m": [
+        2.573529411764716e-08,
+        -2.941176470588235e-07,
+        -2.874098058844735e-22
+      ]
+    },
+    {
+      "id": 128,
+      "X_m": [
+        0.0005,
+        0.0,
+        0.0
+      ],
+      "U_m": [
+        5.14705882352942e-08,
+        -2.941176470588235e-07,
+        -3.363832151171234e-22
+      ]
+    },
+    {
+      "id": 129,
+      "X_m": [
+        0.00075,
+        0.0,
+        0.0
+      ],
+      "U_m": [
+        7.72058823529413e-08,
+        -2.9411764705882345e-07,
+        -3.6415307113565314e-22
+      ]
+    },
+    {
+      "id": 130,
+      "X_m": [
+        0.001,
+        0.0,
+        0.0
+      ],
+      "U_m": [
+        1.0294117647058836e-07,
+        -2.941176470588234e-07,
+        -3.884499333746788e-22
+      ]
+    },
+    {
+      "id": 131,
+      "X_m": [
+        0.0,
+        0.00025,
+        0.0
+      ],
+      "U_m": [
+        6.463568099266162e-23,
+        -3.676470588235294e-07,
+        -1.2957485201227112e-22
+      ]
+    },
+    {
+      "id": 132,
+      "X_m": [
+        0.00025,
+        0.00025,
+        0.0
+      ],
+      "U_m": [
+        2.573529411764712e-08,
+        -3.6764705882352933e-07,
+        -1.7514450330753182e-22
+      ]
+    },
+    {
+      "id": 133,
+      "X_m": [
+        0.0005,
+        0.00025,
+        0.0
+      ],
+      "U_m": [
+        5.147058823529422e-08,
+        -3.676470588235294e-07,
+        -1.6504261027935378e-22
+      ]
+    },
+    {
+      "id": 134,
+      "X_m": [
+        0.00075,
+        0.00025,
+        0.0
+      ],
+      "U_m": [
+        7.720588235294126e-08,
+        -3.6764705882352933e-07,
+        -2.0720069508169584e-22
+      ]
+    },
+    {
+      "id": 135,
+      "X_m": [
+        0.001,
+        0.00025,
+        0.0
+      ],
+      "U_m": [
+        1.0294117647058833e-07,
+        -3.676470588235293e-07,
+        -2.7307781099264823e-22
+      ]
+    },
+    {
+      "id": 136,
+      "X_m": [
+        0.0,
+        0.0005,
+        0.0
+      ],
+      "U_m": [
+        2.1902421153074344e-23,
+        -4.4117647058823526e-07,
+        -6.714406224584328e-23
+      ]
+    },
+    {
+      "id": 137,
+      "X_m": [
+        0.00025,
+        0.0005,
+        0.0
+      ],
+      "U_m": [
+        2.5735294117647086e-08,
+        -4.4117647058823526e-07,
+        -3.138101245992274e-23
+      ]
+    },
+    {
+      "id": 138,
+      "X_m": [
+        0.0005,
+        0.0005,
+        0.0
+      ],
+      "U_m": [
+        5.1470588235294165e-08,
+        -4.4117647058823526e-07,
+        -6.471208361639705e-23
+      ]
+    },
+    {
+      "id": 139,
+      "X_m": [
+        0.00075,
+        0.0005,
+        0.0
+      ],
+      "U_m": [
+        7.720588235294122e-08,
+        -4.4117647058823526e-07,
+        -6.636507587575141e-23
+      ]
+    },
+    {
+      "id": 140,
+      "X_m": [
+        0.001,
+        0.0005,
+        0.0
+      ],
+      "U_m": [
+        1.0294117647058829e-07,
+        -4.411764705882351e-07,
+        -1.7148378210635918e-22
+      ]
+    },
+    {
+      "id": 141,
+      "X_m": [
+        0.0,
+        0.00075,
+        0.0
+      ],
+      "U_m": [
+        -2.656522689472478e-24,
+        -5.147058823529412e-07,
+        2.240083665026487e-22
+      ]
+    },
+    {
+      "id": 142,
+      "X_m": [
+        0.00025,
+        0.00075,
+        0.0
+      ],
+      "U_m": [
+        2.5735294117647066e-08,
+        -5.147058823529412e-07,
+        1.4430850515163512e-22
+      ]
+    },
+    {
+      "id": 143,
+      "X_m": [
+        0.0005,
+        0.00075,
+        0.0
+      ],
+      "U_m": [
+        5.147058823529411e-08,
+        -5.147058823529411e-07,
+        1.3528627179393816e-22
+      ]
+    },
+    {
+      "id": 144,
+      "X_m": [
+        0.00075,
+        0.00075,
+        0.0
+      ],
+      "U_m": [
+        7.720588235294118e-08,
+        -5.147058823529411e-07,
+        6.653314747110823e-23
+      ]
+    },
+    {
+      "id": 145,
+      "X_m": [
+        0.001,
+        0.00075,
+        0.0
+      ],
+      "U_m": [
+        1.0294117647058822e-07,
+        -5.147058823529411e-07,
+        5.515506115237343e-23
+      ]
+    },
+    {
+      "id": 146,
+      "X_m": [
+        0.0,
+        0.001,
+        0.0
+      ],
+      "U_m": [
+        0.0,
+        -5.882352941176472e-07,
+        0.0
+      ]
+    },
+    {
+      "id": 147,
+      "X_m": [
+        0.00025,
+        0.001,
+        0.0
+      ],
+      "U_m": [
+        2.5735294117647036e-08,
+        -5.882352941176471e-07,
+        2.7167266720487505e-22
+      ]
+    },
+    {
+      "id": 148,
+      "X_m": [
+        0.0005,
+        0.001,
+        0.0
+      ],
+      "U_m": [
+        5.147058823529412e-08,
+        -5.88235294117647e-07,
+        2.32545212547297e-22
+      ]
+    },
+    {
+      "id": 149,
+      "X_m": [
+        0.00075,
+        0.001,
+        0.0
+      ],
+      "U_m": [
+        7.720588235294114e-08,
+        -5.88235294117647e-07,
+        2.76308277296387e-22
+      ]
+    },
+    {
+      "id": 150,
+      "X_m": [
+        0.001,
+        0.001,
+        0.0
+      ],
+      "U_m": [
+        1.0294117647058817e-07,
+        -5.882352941176471e-07,
+        0.0
+      ]
+    },
+    {
+      "id": 151,
+      "X_m": [
+        0.0,
+        0.0,
+        0.00025
+      ],
+      "U_m": [
+        1.0105405063032207e-22,
+        -2.941176470588236e-07,
+        2.573529411764678e-08
+      ]
+    },
+    {
+      "id": 152,
+      "X_m": [
+        0.00025,
+        0.0,
+        0.00025
+      ],
+      "U_m": [
+        2.5735294117647165e-08,
+        -2.9411764705882356e-07,
+        2.5735294117646735e-08
+      ]
+    },
+    {
+      "id": 153,
+      "X_m": [
+        0.0005,
+        0.0,
+        0.00025
+      ],
+      "U_m": [
+        5.1470588235294244e-08,
+        -2.941176470588236e-07,
+        2.5735294117646745e-08
+      ]
+    },
+    {
+      "id": 154,
+      "X_m": [
+        0.00075,
+        0.0,
+        0.00025
+      ],
+      "U_m": [
+        7.720588235294135e-08,
+        -2.9411764705882356e-07,
+        2.5735294117646712e-08
+      ]
+    },
+    {
+      "id": 155,
+      "X_m": [
+        0.001,
+        0.0,
+        0.00025
+      ],
+      "U_m": [
+        1.0294117647058841e-07,
+        -2.941176470588235e-07,
+        2.5735294117646675e-08
+      ]
+    },
+    {
+      "id": 156,
+      "X_m": [
+        0.0,
+        0.00025,
+        0.00025
+      ],
+      "U_m": [
+        6.96055443766623e-23,
+        -3.6764705882352954e-07,
+        2.573529411764691e-08
+      ]
+    },
+    {
+      "id": 157,
+      "X_m": [
+        0.00025,
+        0.00025,
+        0.00025
+      ],
+      "U_m": [
+        2.5735294117647142e-08,
+        -3.676470588235295e-07,
+        2.5735294117646907e-08
+      ]
+    },
+    {
+      "id": 158,
+      "X_m": [
+        0.0005,
+        0.00025,
+        0.00025
+      ],
+      "U_m": [
+        5.1470588235294224e-08,
+        -3.676470588235295e-07,
+        2.5735294117646877e-08
+      ]
+    },
+    {
+      "id": 159,
+      "X_m": [
+        0.00075,
+        0.00025,
+        0.00025
+      ],
+      "U_m": [
+        7.72058823529413e-08,
+        -3.6764705882352943e-07,
+        2.5735294117646838e-08
+      ]
+    },
+    {
+      "id": 160,
+      "X_m": [
+        0.001,
+        0.00025,
+        0.00025
+      ],
+      "U_m": [
+        1.0294117647058837e-07,
+        -3.676470588235294e-07,
+        2.5735294117646804e-08
+      ]
+    },
+    {
+      "id": 161,
+      "X_m": [
+        0.0,
+        0.0005,
+        0.00025
+      ],
+      "U_m": [
+        1.917962251628649e-23,
+        -4.4117647058823547e-07,
+        2.5735294117647053e-08
+      ]
+    },
+    {
+      "id": 162,
+      "X_m": [
+        0.00025,
+        0.0005,
+        0.00025
+      ],
+      "U_m": [
+        2.573529411764711e-08,
+        -4.411764705882354e-07,
+        2.5735294117647033e-08
+      ]
+    },
+    {
+      "id": 163,
+      "X_m": [
+        0.0005,
+        0.0005,
+        0.00025
+      ],
+      "U_m": [
+        5.1470588235294185e-08,
+        -4.4117647058823536e-07,
+        2.5735294117647013e-08
+      ]
+    },
+    {
+      "id": 164,
+      "X_m": [
+        0.00075,
+        0.0005,
+        0.00025
+      ],
+      "U_m": [
+        7.720588235294126e-08,
+        -4.4117647058823536e-07,
+        2.5735294117646983e-08
+      ]
+    },
+    {
+      "id": 165,
+      "X_m": [
+        0.001,
+        0.0005,
+        0.00025
+      ],
+      "U_m": [
+        1.0294117647058836e-07,
+        -4.411764705882353e-07,
+        2.573529411764695e-08
+      ]
+    },
+    {
+      "id": 166,
+      "X_m": [
+        0.0,
+        0.00075,
+        0.00025
+      ],
+      "U_m": [
+        -6.045588568159271e-24,
+        -5.147058823529413e-07,
+        2.573529411764722e-08
+      ]
+    },
+    {
+      "id": 167,
+      "X_m": [
+        0.00025,
+        0.00075,
+        0.00025
+      ],
+      "U_m": [
+        2.5735294117647076e-08,
+        -5.147058823529413e-07,
+        2.573529411764723e-08
+      ]
+    },
+    {
+      "id": 168,
+      "X_m": [
+        0.0005,
+        0.00075,
+        0.00025
+      ],
+      "U_m": [
+        5.1470588235294145e-08,
+        -5.147058823529413e-07,
+        2.5735294117647215e-08
+      ]
+    },
+    {
+      "id": 169,
+      "X_m": [
+        0.00075,
+        0.00075,
+        0.00025
+      ],
+      "U_m": [
+        7.72058823529412e-08,
+        -5.147058823529412e-07,
+        2.573529411764716e-08
+      ]
+    },
+    {
+      "id": 170,
+      "X_m": [
+        0.001,
+        0.00075,
+        0.00025
+      ],
+      "U_m": [
+        1.0294117647058829e-07,
+        -5.147058823529412e-07,
+        2.573529411764708e-08
+      ]
+    },
+    {
+      "id": 171,
+      "X_m": [
+        0.0,
+        0.001,
+        0.00025
+      ],
+      "U_m": [
+        -4.558150934673126e-23,
+        -5.882352941176472e-07,
+        2.5735294117647334e-08
+      ]
+    },
+    {
+      "id": 172,
+      "X_m": [
+        0.00025,
+        0.001,
+        0.00025
+      ],
+      "U_m": [
+        2.573529411764702e-08,
+        -5.882352941176472e-07,
+        2.5735294117647334e-08
+      ]
+    },
+    {
+      "id": 173,
+      "X_m": [
+        0.0005,
+        0.001,
+        0.00025
+      ],
+      "U_m": [
+        5.1470588235294125e-08,
+        -5.882352941176472e-07,
+        2.5735294117647357e-08
+      ]
+    },
+    {
+      "id": 174,
+      "X_m": [
+        0.00075,
+        0.001,
+        0.00025
+      ],
+      "U_m": [
+        7.720588235294118e-08,
+        -5.882352941176472e-07,
+        2.5735294117647317e-08
+      ]
+    },
+    {
+      "id": 175,
+      "X_m": [
+        0.001,
+        0.001,
+        0.00025
+      ],
+      "U_m": [
+        1.0294117647058825e-07,
+        -5.882352941176471e-07,
+        2.573529411764729e-08
+      ]
+    },
+    {
+      "id": 176,
+      "X_m": [
+        0.0,
+        0.0,
+        0.0005
+      ],
+      "U_m": [
+        1.0422123902351331e-22,
+        -2.941176470588237e-07,
+        5.147058823529383e-08
+      ]
+    },
+    {
+      "id": 177,
+      "X_m": [
+        0.00025,
+        0.0,
+        0.0005
+      ],
+      "U_m": [
+        2.573529411764718e-08,
+        -2.941176470588237e-07,
+        5.1470588235293814e-08
+      ]
+    },
+    {
+      "id": 178,
+      "X_m": [
+        0.0005,
+        0.0,
+        0.0005
+      ],
+      "U_m": [
+        5.147058823529426e-08,
+        -2.941176470588237e-07,
+        5.14705882352938e-08
+      ]
+    },
+    {
+      "id": 179,
+      "X_m": [
+        0.00075,
+        0.0,
+        0.0005
+      ],
+      "U_m": [
+        7.720588235294138e-08,
+        -2.9411764705882366e-07,
+        5.147058823529376e-08
+      ]
+    },
+    {
+      "id": 180,
+      "X_m": [
+        0.001,
+        0.0,
+        0.0005
+      ],
+      "U_m": [
+        1.0294117647058846e-07,
+        -2.941176470588236e-07,
+        5.147058823529374e-08
+      ]
+    },
+    {
+      "id": 181,
+      "X_m": [
+        0.0,
+        0.00025,
+        0.0005
+      ],
+      "U_m": [
+        8.76988999080602e-23,
+        -3.676470588235296e-07,
+        5.147058823529398e-08
+      ]
+    },
+    {
+      "id": 182,
+      "X_m": [
+        0.00025,
+        0.00025,
+        0.0005
+      ],
+      "U_m": [
+        2.5735294117647152e-08,
+        -3.676470588235296e-07,
+        5.147058823529397e-08
+      ]
+    },
+    {
+      "id": 183,
+      "X_m": [
+        0.0005,
+        0.00025,
+        0.0005
+      ],
+      "U_m": [
+        5.1470588235294244e-08,
+        -3.676470588235296e-07,
+        5.147058823529393e-08
+      ]
+    },
+    {
+      "id": 184,
+      "X_m": [
+        0.00075,
+        0.00025,
+        0.0005
+      ],
+      "U_m": [
+        7.720588235294134e-08,
+        -3.6764705882352954e-07,
+        5.1470588235293893e-08
+      ]
+    },
+    {
+      "id": 185,
+      "X_m": [
+        0.001,
+        0.00025,
+        0.0005
+      ],
+      "U_m": [
+        1.0294117647058842e-07,
+        -3.6764705882352954e-07,
+        5.1470588235293854e-08
+      ]
+    },
+    {
+      "id": 186,
+      "X_m": [
+        0.0,
+        0.0005,
+        0.0005
+      ],
+      "U_m": [
+        5.20132607504633e-23,
+        -4.4117647058823557e-07,
+        5.147058823529416e-08
+      ]
+    },
+    {
+      "id": 187,
+      "X_m": [
+        0.00025,
+        0.0005,
+        0.0005
+      ],
+      "U_m": [
+        2.5735294117647115e-08,
+        -4.411764705882355e-07,
+        5.147058823529412e-08
+      ]
+    },
+    {
+      "id": 188,
+      "X_m": [
+        0.0005,
+        0.0005,
+        0.0005
+      ],
+      "U_m": [
+        5.1470588235294204e-08,
+        -4.411764705882355e-07,
+        5.147058823529409e-08
+      ]
+    },
+    {
+      "id": 189,
+      "X_m": [
+        0.00075,
+        0.0005,
+        0.0005
+      ],
+      "U_m": [
+        7.720588235294128e-08,
+        -4.4117647058823547e-07,
+        5.147058823529407e-08
+      ]
+    },
+    {
+      "id": 190,
+      "X_m": [
+        0.001,
+        0.0005,
+        0.0005
+      ],
+      "U_m": [
+        1.0294117647058838e-07,
+        -4.411764705882354e-07,
+        5.147058823529404e-08
+      ]
+    },
+    {
+      "id": 191,
+      "X_m": [
+        0.0,
+        0.00075,
+        0.0005
+      ],
+      "U_m": [
+        2.792715519931864e-23,
+        -5.147058823529416e-07,
+        5.147058823529427e-08
+      ]
+    },
+    {
+      "id": 192,
+      "X_m": [
+        0.00025,
+        0.00075,
+        0.0005
+      ],
+      "U_m": [
+        2.5735294117647086e-08,
+        -5.147058823529414e-07,
+        5.147058823529427e-08
+      ]
+    },
+    {
+      "id": 193,
+      "X_m": [
+        0.0005,
+        0.00075,
+        0.0005
+      ],
+      "U_m": [
+        5.1470588235294165e-08,
+        -5.147058823529414e-07,
+        5.147058823529426e-08
+      ]
+    },
+    {
+      "id": 194,
+      "X_m": [
+        0.00075,
+        0.00075,
+        0.0005
+      ],
+      "U_m": [
+        7.720588235294124e-08,
+        -5.147058823529413e-07,
+        5.147058823529423e-08
+      ]
+    },
+    {
+      "id": 195,
+      "X_m": [
+        0.001,
+        0.00075,
+        0.0005
+      ],
+      "U_m": [
+        1.0294117647058832e-07,
+        -5.147058823529413e-07,
+        5.147058823529421e-08
+      ]
+    },
+    {
+      "id": 196,
+      "X_m": [
+        0.0,
+        0.001,
+        0.0005
+      ],
+      "U_m": [
+        1.873428458054275e-23,
+        -5.882352941176474e-07,
+        5.1470588235294496e-08
+      ]
+    },
+    {
+      "id": 197,
+      "X_m": [
+        0.00025,
+        0.001,
+        0.0005
+      ],
+      "U_m": [
+        2.5735294117647053e-08,
+        -5.882352941176474e-07,
+        5.147058823529447e-08
+      ]
+    },
+    {
+      "id": 198,
+      "X_m": [
+        0.0005,
+        0.001,
+        0.0005
+      ],
+      "U_m": [
+        5.147058823529413e-08,
+        -5.882352941176473e-07,
+        5.147058823529445e-08
+      ]
+    },
+    {
+      "id": 199,
+      "X_m": [
+        0.00075,
+        0.001,
+        0.0005
+      ],
+      "U_m": [
+        7.720588235294119e-08,
+        -5.882352941176473e-07,
+        5.147058823529443e-08
+      ]
+    },
+    {
+      "id": 200,
+      "X_m": [
+        0.001,
+        0.001,
+        0.0005
+      ],
+      "U_m": [
+        1.0294117647058824e-07,
+        -5.882352941176472e-07,
+        5.14705882352944e-08
+      ]
+    },
+    {
+      "id": 201,
+      "X_m": [
+        0.0,
+        0.0,
+        0.00075
+      ],
+      "U_m": [
+        1.0567143018139739e-22,
+        -2.941176470588238e-07,
+        7.720588235294089e-08
+      ]
+    },
+    {
+      "id": 202,
+      "X_m": [
+        0.00025,
+        0.0,
+        0.00075
+      ],
+      "U_m": [
+        2.5735294117647185e-08,
+        -2.941176470588238e-07,
+        7.720588235294089e-08
+      ]
+    },
+    {
+      "id": 203,
+      "X_m": [
+        0.0005,
+        0.0,
+        0.00075
+      ],
+      "U_m": [
+        5.147058823529429e-08,
+        -2.941176470588238e-07,
+        7.720588235294087e-08
+      ]
+    },
+    {
+      "id": 204,
+      "X_m": [
+        0.00075,
+        0.0,
+        0.00075
+      ],
+      "U_m": [
+        7.720588235294138e-08,
+        -2.9411764705882377e-07,
+        7.720588235294086e-08
+      ]
+    },
+    {
+      "id": 205,
+      "X_m": [
+        0.001,
+        0.0,
+        0.00075
+      ],
+      "U_m": [
+        1.0294117647058849e-07,
+        -2.941176470588237e-07,
+        7.720588235294085e-08
+      ]
+    },
+    {
+      "id": 206,
+      "X_m": [
+        0.0,
+        0.00025,
+        0.00075
+      ],
+      "U_m": [
+        8.331283448092049e-23,
+        -3.6764705882352975e-07,
+        7.720588235294103e-08
+      ]
+    },
+    {
+      "id": 207,
+      "X_m": [
+        0.00025,
+        0.00025,
+        0.00075
+      ],
+      "U_m": [
+        2.5735294117647175e-08,
+        -3.6764705882352975e-07,
+        7.720588235294103e-08
+      ]
+    },
+    {
+      "id": 208,
+      "X_m": [
+        0.0005,
+        0.00025,
+        0.00075
+      ],
+      "U_m": [
+        5.147058823529426e-08,
+        -3.6764705882352975e-07,
+        7.720588235294102e-08
+      ]
+    },
+    {
+      "id": 209,
+      "X_m": [
+        0.00075,
+        0.00025,
+        0.00075
+      ],
+      "U_m": [
+        7.720588235294135e-08,
+        -3.6764705882352975e-07,
+        7.720588235294097e-08
+      ]
+    },
+    {
+      "id": 210,
+      "X_m": [
+        0.001,
+        0.00025,
+        0.00075
+      ],
+      "U_m": [
+        1.0294117647058844e-07,
+        -3.6764705882352964e-07,
+        7.720588235294097e-08
+      ]
+    },
+    {
+      "id": 211,
+      "X_m": [
+        0.0,
+        0.0005,
+        0.00075
+      ],
+      "U_m": [
+        6.674748402809404e-23,
+        -4.4117647058823573e-07,
+        7.72058823529412e-08
+      ]
+    },
+    {
+      "id": 212,
+      "X_m": [
+        0.00025,
+        0.0005,
+        0.00075
+      ],
+      "U_m": [
+        2.573529411764715e-08,
+        -4.411764705882357e-07,
+        7.720588235294119e-08
+      ]
+    },
+    {
+      "id": 213,
+      "X_m": [
+        0.0005,
+        0.0005,
+        0.00075
+      ],
+      "U_m": [
+        5.147058823529422e-08,
+        -4.411764705882357e-07,
+        7.720588235294118e-08
+      ]
+    },
+    {
+      "id": 214,
+      "X_m": [
+        0.00075,
+        0.0005,
+        0.00075
+      ],
+      "U_m": [
+        7.720588235294132e-08,
+        -4.411764705882356e-07,
+        7.720588235294118e-08
+      ]
+    },
+    {
+      "id": 215,
+      "X_m": [
+        0.001,
+        0.0005,
+        0.00075
+      ],
+      "U_m": [
+        1.0294117647058838e-07,
+        -4.411764705882356e-07,
+        7.720588235294112e-08
+      ]
+    },
+    {
+      "id": 216,
+      "X_m": [
+        0.0,
+        0.00075,
+        0.00075
+      ],
+      "U_m": [
+        1.657205115019613e-23,
+        -5.147058823529417e-07,
+        7.720588235294138e-08
+      ]
+    },
+    {
+      "id": 217,
+      "X_m": [
+        0.00025,
+        0.00075,
+        0.00075
+      ],
+      "U_m": [
+        2.5735294117647096e-08,
+        -5.147058823529417e-07,
+        7.720588235294138e-08
+      ]
+    },
+    {
+      "id": 218,
+      "X_m": [
+        0.0005,
+        0.00075,
+        0.00075
+      ],
+      "U_m": [
+        5.1470588235294185e-08,
+        -5.147058823529417e-07,
+        7.720588235294135e-08
+      ]
+    },
+    {
+      "id": 219,
+      "X_m": [
+        0.00075,
+        0.00075,
+        0.00075
+      ],
+      "U_m": [
+        7.720588235294127e-08,
+        -5.147058823529416e-07,
+        7.720588235294134e-08
+      ]
+    },
+    {
+      "id": 220,
+      "X_m": [
+        0.001,
+        0.00075,
+        0.00075
+      ],
+      "U_m": [
+        1.0294117647058833e-07,
+        -5.147058823529416e-07,
+        7.720588235294131e-08
+      ]
+    },
+    {
+      "id": 221,
+      "X_m": [
+        0.0,
+        0.001,
+        0.00075
+      ],
+      "U_m": [
+        2.536056277669623e-24,
+        -5.882352941176474e-07,
+        7.720588235294159e-08
+      ]
+    },
+    {
+      "id": 222,
+      "X_m": [
+        0.00025,
+        0.001,
+        0.00075
+      ],
+      "U_m": [
+        2.5735294117647092e-08,
+        -5.882352941176475e-07,
+        7.720588235294159e-08
+      ]
+    },
+    {
+      "id": 223,
+      "X_m": [
+        0.0005,
+        0.001,
+        0.00075
+      ],
+      "U_m": [
+        5.147058823529416e-08,
+        -5.882352941176475e-07,
+        7.720588235294153e-08
+      ]
+    },
+    {
+      "id": 224,
+      "X_m": [
+        0.00075,
+        0.001,
+        0.00075
+      ],
+      "U_m": [
+        7.720588235294119e-08,
+        -5.882352941176475e-07,
+        7.720588235294151e-08
+      ]
+    },
+    {
+      "id": 225,
+      "X_m": [
+        0.001,
+        0.001,
+        0.00075
+      ],
+      "U_m": [
+        1.0294117647058829e-07,
+        -5.882352941176475e-07,
+        7.720588235294151e-08
+      ]
+    },
+    {
+      "id": 226,
+      "X_m": [
+        0.0,
+        0.0,
+        0.001
+      ],
+      "U_m": [
+        9.253910387605398e-23,
+        -2.94117647058824e-07,
+        1.0294117647058797e-07
+      ]
+    },
+    {
+      "id": 227,
+      "X_m": [
+        0.00025,
+        0.0,
+        0.001
+      ],
+      "U_m": [
+        2.573529411764722e-08,
+        -2.94117647058824e-07,
+        1.0294117647058797e-07
+      ]
+    },
+    {
+      "id": 228,
+      "X_m": [
+        0.0005,
+        0.0,
+        0.001
+      ],
+      "U_m": [
+        5.147058823529432e-08,
+        -2.94117647058824e-07,
+        1.029411764705879e-07
+      ]
+    },
+    {
+      "id": 229,
+      "X_m": [
+        0.00075,
+        0.0,
+        0.001
+      ],
+      "U_m": [
+        7.720588235294139e-08,
+        -2.9411764705882393e-07,
+        1.0294117647058789e-07
+      ]
+    },
+    {
+      "id": 230,
+      "X_m": [
+        0.001,
+        0.0,
+        0.001
+      ],
+      "U_m": [
+        1.0294117647058846e-07,
+        -2.941176470588239e-07,
+        1.0294117647058792e-07
+      ]
+    },
+    {
+      "id": 231,
+      "X_m": [
+        0.0,
+        0.00025,
+        0.001
+      ],
+      "U_m": [
+        9.217847628752667e-23,
+        -3.6764705882353e-07,
+        1.029411764705881e-07
+      ]
+    },
+    {
+      "id": 232,
+      "X_m": [
+        0.00025,
+        0.00025,
+        0.001
+      ],
+      "U_m": [
+        2.573529411764719e-08,
+        -3.676470588235299e-07,
+        1.0294117647058809e-07
+      ]
+    },
+    {
+      "id": 233,
+      "X_m": [
+        0.0005,
+        0.00025,
+        0.001
+      ],
+      "U_m": [
+        5.147058823529429e-08,
+        -3.6764705882352996e-07,
+        1.0294117647058806e-07
+      ]
+    },
+    {
+      "id": 234,
+      "X_m": [
+        0.00075,
+        0.00025,
+        0.001
+      ],
+      "U_m": [
+        7.720588235294138e-08,
+        -3.676470588235299e-07,
+        1.0294117647058803e-07
+      ]
+    },
+    {
+      "id": 235,
+      "X_m": [
+        0.001,
+        0.00025,
+        0.001
+      ],
+      "U_m": [
+        1.029411764705884e-07,
+        -3.6764705882352986e-07,
+        1.0294117647058803e-07
+      ]
+    },
+    {
+      "id": 236,
+      "X_m": [
+        0.0,
+        0.0005,
+        0.001
+      ],
+      "U_m": [
+        5.0645657233826034e-23,
+        -4.411764705882359e-07,
+        1.0294117647058829e-07
+      ]
+    },
+    {
+      "id": 237,
+      "X_m": [
+        0.00025,
+        0.0005,
+        0.001
+      ],
+      "U_m": [
+        2.573529411764716e-08,
+        -4.411764705882359e-07,
+        1.0294117647058829e-07
+      ]
+    },
+    {
+      "id": 238,
+      "X_m": [
+        0.0005,
+        0.0005,
+        0.001
+      ],
+      "U_m": [
+        5.1470588235294264e-08,
+        -4.411764705882359e-07,
+        1.0294117647058825e-07
+      ]
+    },
+    {
+      "id": 239,
+      "X_m": [
+        0.00075,
+        0.0005,
+        0.001
+      ],
+      "U_m": [
+        7.720588235294134e-08,
+        -4.411764705882359e-07,
+        1.029411764705882e-07
+      ]
+    },
+    {
+      "id": 240,
+      "X_m": [
+        0.001,
+        0.0005,
+        0.001
+      ],
+      "U_m": [
+        1.0294117647058842e-07,
+        -4.411764705882358e-07,
+        1.0294117647058818e-07
+      ]
+    },
+    {
+      "id": 241,
+      "X_m": [
+        0.0,
+        0.00075,
+        0.001
+      ],
+      "U_m": [
+        3.640341008893373e-23,
+        -5.147058823529419e-07,
+        1.0294117647058848e-07
+      ]
+    },
+    {
+      "id": 242,
+      "X_m": [
+        0.00025,
+        0.00075,
+        0.001
+      ],
+      "U_m": [
+        2.573529411764713e-08,
+        -5.147058823529419e-07,
+        1.0294117647058848e-07
+      ]
+    },
+    {
+      "id": 243,
+      "X_m": [
+        0.0005,
+        0.00075,
+        0.001
+      ],
+      "U_m": [
+        5.147058823529422e-08,
+        -5.147058823529419e-07,
+        1.0294117647058842e-07
+      ]
+    },
+    {
+      "id": 244,
+      "X_m": [
+        0.00075,
+        0.00075,
+        0.001
+      ],
+      "U_m": [
+        7.72058823529413e-08,
+        -5.147058823529419e-07,
+        1.0294117647058842e-07
+      ]
+    },
+    {
+      "id": 245,
+      "X_m": [
+        0.001,
+        0.00075,
+        0.001
+      ],
+      "U_m": [
+        1.0294117647058836e-07,
+        -5.147058823529417e-07,
+        1.0294117647058841e-07
+      ]
+    },
+    {
+      "id": 246,
+      "X_m": [
+        0.0,
+        0.001,
+        0.001
+      ],
+      "U_m": [
+        1.0961047352794772e-23,
+        -5.882352941176479e-07,
+        1.0294117647058873e-07
+      ]
+    },
+    {
+      "id": 247,
+      "X_m": [
+        0.00025,
+        0.001,
+        0.001
+      ],
+      "U_m": [
+        2.5735294117647152e-08,
+        -5.882352941176479e-07,
+        1.0294117647058863e-07
+      ]
+    },
+    {
+      "id": 248,
+      "X_m": [
+        0.0005,
+        0.001,
+        0.001
+      ],
+      "U_m": [
+        5.1470588235294165e-08,
+        -5.882352941176479e-07,
+        1.0294117647058858e-07
+      ]
+    },
+    {
+      "id": 249,
+      "X_m": [
+        0.00075,
+        0.001,
+        0.001
+      ],
+      "U_m": [
+        7.720588235294123e-08,
+        -5.882352941176477e-07,
+        1.0294117647058854e-07
+      ]
+    },
+    {
+      "id": 250,
+      "X_m": [
+        0.001,
+        0.001,
+        0.001
+      ],
+      "U_m": [
+        1.0294117647058822e-07,
+        -5.882352941176477e-07,
+        1.0294117647058858e-07
+      ]
+    }
+  ],
+  "solver_warning_text": "/COM,ANSYS RELEASE 2026 R1           BUILD 26.1      UP20260202       11:28:58\n\n *** WARNING ***                         ELAPSED TIME =       5.866   TIME= 11:29:00\n Pivoting has been activated for the Sparse Matrix Solver.  The memory   \n required may greatly exceed the predicted amount.  In that event, use   \n the DSPOPTION command to change the memory mode and/or memory size      \n used by the Sparse Matrix Solver.                                       \n\n *** WARNING ***                         ELAPSED TIME =       5.901   TIME= 11:29:00\n A reference force value times the tolerance is used by the              \n Newton-Raphson method for checking convergence.  The calculated         \n reference FORCE CONVERGENCE VALUE = 6.187184335E-08 is less than a      \n threshold.  This threshold is internally calculated.  You can           \n overwrite it by specifying MINREF on the CNVTOL command.  Check         \n results carefully.                                                      \n"
+}

@@ -1,0 +1,96 @@
+{
+  "status": "VERIFIED_CONDITIONAL_DESIGN_SCREEN_COMPLETED",
+  "framework": {
+    "total": 53,
+    "passed": 53,
+    "failed": 0,
+    "incomplete": 0
+  },
+  "independent": {
+    "total": 16,
+    "passed": 16,
+    "failed": 0,
+    "incomplete": 0
+  },
+  "connected": {
+    "scenarioGroups": 4,
+    "passed": true
+  },
+  "optimization": {
+    "method": "Exhaustive declared finite grid; no continuous-global claim",
+    "designCount": 27,
+    "geometryCount": 12,
+    "bestGridDesign": {
+      "D_m": 4.9999999999999996e-05,
+      "t_m": 4e-06,
+      "n_m3": 1000000000000.0,
+      "phi": 0.06544984694978734,
+      "peakTensile_Pa": 16836874.902724527,
+      "Pf_nominal": 0.0004292072010372956,
+      "Pf_sigma400": 3.4773185822950436e-06,
+      "Pf_sigma40": 0.03417560429773244,
+      "supply_nominal_m": 6.992988010577637e-10,
+      "supply_sigma400_m": 5.665526369590214e-12,
+      "supply_sigma40_m": 5.5681635939636e-08,
+      "capacity_nominal": 4.136230144160606e-05,
+      "capacity_sigma400": 3.351059792607903e-07,
+      "pareto": true
+    },
+    "nominalBestGridDesign": {
+      "D_m": 4.9999999999999996e-05,
+      "t_m": 4e-06,
+      "n_m3": 1000000000000.0,
+      "phi": 0.06544984694978734,
+      "peakTensile_Pa": 16836874.902724527,
+      "Pf_nominal": 0.0004292072010372956,
+      "Pf_sigma400": 3.4773185822950436e-06,
+      "Pf_sigma40": 0.03417560429773244,
+      "supply_nominal_m": 6.992988010577637e-10,
+      "supply_sigma400_m": 5.665526369590214e-12,
+      "supply_sigma40_m": 5.5681635939636e-08,
+      "capacity_nominal": 4.136230144160606e-05,
+      "capacity_sigma400": 3.351059792607903e-07,
+      "pareto": true
+    },
+    "paretoCount": 5,
+    "maxHazardRefinementError": 3.7688831922881775e-05,
+    "fixedPosition_m": 0.00020140000000000002,
+    "fixedReferenceVolume_m3": 1.0754141501457557e-14,
+    "fixedMeanGap_m": 1.6906670487013658e-05,
+    "fixedWeibullM": 4,
+    "sigma0Endpoints_Pa": [
+      40000000.0,
+      400000000.0
+    ],
+    "maxVolumeFraction": 0.1,
+    "accessFactorRange": [
+      0,
+      1
+    ],
+    "unconditionalWorstAccessSupply": 0,
+    "scope": "Volume-supply opportunity conditional on assumed access; not healed toughness or matrix integrity"
+  },
+  "amendment": {
+    "folder": "connected_consistent",
+    "halfCrack_m": 0.1,
+    "maxTransportOverHalfCrack": 0.05,
+    "scenarioGroupsPassed": true,
+    "reason": "Use a near-tip-consistent geometry for remote load conversion. Same KI, local field, fluid and design study; original 1 mm fixture retained.",
+    "reusedVerification": "53 framework and 16 mechanics tests executed before this optional load-mapping change; changed connected scenario assertions rerun"
+  },
+  "independent_assertions": 1350,
+  "evidence_type": "ARCHIVED_EXECUTION_RECORDS_NOT_NEW_R2025a_EXECUTION",
+  "run_context": {
+    "version": "v20261106_desktop_02",
+    "execution_id": "phase11_2fa4ec99-73e1-40cb-a4de-e9fc44bfa2e2",
+    "created_utc": "2026-11-06T13:50:40.489328+00:00",
+    "historical_baseline": "run_c9e315ec-c470-4c95-b927-1bf1101fa23e",
+    "historical_matlab": "25.1.0.2973910 (R2025a) Update 1",
+    "desktop_matlab": "26.1.0.3346908 (R2026a) Update 5",
+    "python": "standard library; no new dependency",
+    "input_configuration": "Frozen formal connected_consistent; OPEN PMMA/DCPD/epoxy target; synthetic inference/planning fixtures only",
+    "target_calibration": "OPEN",
+    "experimental_validation": "NOT_COMPLETED",
+    "ANSYS": "DEFERRED"
+  }
+}

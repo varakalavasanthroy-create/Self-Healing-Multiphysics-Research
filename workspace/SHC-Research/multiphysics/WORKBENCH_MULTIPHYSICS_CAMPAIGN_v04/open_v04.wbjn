@@ -1,0 +1,36 @@
+import os
+import traceback
+
+v04=r"C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04"
+project=os.path.join(v04,"G01_Mode_I_V04.wbpj")
+if os.path.exists(project):
+    raise RuntimeError("Project already exists")
+Save(FilePath=project)
+with open(os.path.join(v04,"WORKBENCH_SETUP.log"),"w") as log:
+    try:
+        template=GetTemplate(TemplateName="Mechanical APDL")
+        sys=template.CreateSystem()
+        sys.DisplayText="G01 C01 Mode I coupled 1.5 GPa load path"
+        for cell in ("Analysis","Setup"):
+            try:
+                component=sys.GetComponent(Name=cell)
+                container=sys.GetContainer(ComponentName=cell)
+                if hasattr(container,"AddInputFile") and hasattr(container,"GetMapdlSetup"):
+                    break
+            except Exception:
+                pass
+        else:
+            raise RuntimeError("Cannot find Mechanical APDL analysis intake")
+        log.write("Component="+cell+"\n")
+        staged=os.path.join(v04,"coupled_g01_mode_i.inp")
+        container.AddInputFile(FilePath=staged)
+        settings=container.GetMapdlSetup()
+        settings.Distributed=False
+        settings.Processors=2
+        settings.WorkspaceMemory=2048
+        settings.JobName="g01v04"
+        settings.ReadStartAns=False
+        log.write("Registered full SOLID187 and HSFLD242 deck. Processor limit "+str(settings.Processors)+"\n")
+        Save(Overwrite=True)
+    except Exception:
+        log.write(traceback.format_exc())

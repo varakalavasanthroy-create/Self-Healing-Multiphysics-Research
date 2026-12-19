@@ -1,0 +1,1541 @@
+{
+  "original_deck": {
+    "path": "MATLAB_15_STAGE_PRESENTATION/presentation/MATLAB_Self_Healing_15_Stage_Presentation.pptx",
+    "sha256": "ac1bd953f701640f18fb83ba8d858285891bce764b976bb243d792018b283be8"
+  },
+  "original_pdf": {
+    "path": "MATLAB_15_STAGE_PRESENTATION/presentation/MATLAB_Self_Healing_15_Stage_Presentation.pdf",
+    "sha256": "f58d60034e89e6707050a2d8862c64d945bbaaa3ad2470807334abd148db4d10"
+  },
+  "source_report": {
+    "path": "C:\\Users\\Admin\\.codex\\codex-remote-attachments\\01a20a2b-7342-7c41-bb4a-77f364575790\\39288FE0-808A-41A8-8E87-B268438C71D8\\1-MATLAB_ENGINEERING_REPORT.pdf",
+    "sha256": "50874e5b57d22476eed7c1fe7965cb19555b9ec7c70a355fc22ef636f1c6b5de",
+    "pages": 20,
+    "identical_workspace_copy": "MATLAB_ONLY_REPORT/MATLAB_ENGINEERING_REPORT.pdf"
+  },
+  "atlas": {
+    "path": "C:\\Users\\Admin\\.codex\\codex-remote-attachments\\01a20a2b-7342-7c41-bb4a-77f364575790\\39288FE0-808A-41A8-8E87-B268438C71D8\\2-ti_compressed.pdf",
+    "sha256": "5ba7f6eb35fef7bceafa290b8a6411bc154a44531f5c58e073eccda2b0ea5648",
+    "pages": 213,
+    "index_path": "MATLAB_IMAGE_ATLAS/MATLAB_IMAGE_LOCATIONS.csv",
+    "index_sha256": "563d18abb4f2d00a7b723ddcdadfe8a81d8aa6fa121057e4ac65113b94916e0f",
+    "workspace_uncompressed_copy": "MATLAB_IMAGE_ATLAS/ti.pdf",
+    "workspace_uncompressed_sha256": "81948fe2900198caa3a8457de121fea09279f1f4be70eda9a02a9375bb9e96bb"
+  },
+  "accepted_run": {
+    "id": "09745c7a-d259-4b67-aef0-2622db4f6605",
+    "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605",
+    "release": "MATLAB R2026a Update 5 (26.1.0.3346908)",
+    "source_hashes_sha256": "c36b5c52b1e0d0c455a34a93259c0a0e636761005638d27d458b0f6eea783f2d"
+  },
+  "previous_mapping": {
+    "path": "MATLAB_15_STAGE_PRESENTATION/source_mapping/Equation_Figure_Mapping.json",
+    "sha256": "63592a5d330e88effd30045f118269ce63d4a1bf23f5d90e29090a54be88046c"
+  },
+  "previous_manifest": {
+    "path": "MATLAB_15_STAGE_PRESENTATION/source_mapping/Presentation_Source_Manifest.json",
+    "sha256": "4d33546ec36a955e8071264b2fd8fd934c2f6d2d98ea6408a1164264b1db9946"
+  },
+  "crosswalk": {
+    "status": "Unavailable in workspace, attachments and original archive search",
+    "requested_filename": "MATLAB_15_Stage_Equation_Figure_Crosswalk.pdf",
+    "fallback": "User-supplied stage candidates independently verified against supplied PDFs, atlas index and local evidence."
+  },
+  "external_solver_note": "Simulink comparison not executed. No ANSYS or Fluent validation claim.",
+  "figure_notes": "Slides use 300-dpi PNG exports of regenerated plots. SVG source versions are kept beside them. The cutaway, archived placement and the two elasticity plots preserve their original colours, labels and data.",
+  "original_equation_object_review": [
+    {
+      "object": "EQ_4_1",
+      "stage": 4,
+      "original_latex": "b=D/2\\quad a=b-h\\quad V_{\\mathrm{core}}=4\\pi a^3/3",
+      "classification": "Essential governing equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_4_2",
+      "stage": 4,
+      "original_latex": "V_{\\mathrm{shell}}=4\\pi(b^3-a^3)/3",
+      "classification": "Essential governing equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_4_3",
+      "stage": 4,
+      "original_latex": "\\phi_{\\mathrm{mono}}=n\\pi D^3/6\\quad \\phi_{\\mathrm{pop}}=n\\cdot\\operatorname{mean}(\\pi D_i^3/6)",
+      "classification": "Necessary supporting equation",
+      "split_or_reformatted_expression": "Monodisperse expression retained. Population fraction stays in the report."
+    },
+    {
+      "object": "EQ_5_4",
+      "stage": 5,
+      "original_latex": "\\boldsymbol\\varepsilon=(\\nabla\\mathbf u+(\\nabla\\mathbf u)^T)/2\\quad \\boldsymbol\\sigma=\\lambda\\operatorname{tr}(\\boldsymbol\\varepsilon)\\mathbf I+2G\\boldsymbol\\varepsilon",
+      "classification": "Intermediate derivation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_5_5",
+      "stage": 5,
+      "original_latex": "G=\\frac{E}{2(1+\\nu)}\\quad K=\\frac{E}{3(1-2\\nu)}\\quad\\lambda=K-2G/3",
+      "classification": "Necessary supporting equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_5_6",
+      "stage": 5,
+      "original_latex": "\\nabla\\cdot\\boldsymbol\\sigma=0\\quad G\\nabla^2\\mathbf u+(\\lambda+G)\\nabla(\\nabla\\cdot\\mathbf u)=0",
+      "classification": "Intermediate derivation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_5_7",
+      "stage": 5,
+      "original_latex": "p=\\frac{K_I}{\\sqrt{2\\pi r}}\\quad\\sigma_{xx}=pc(1-sS)\\quad\\sigma_{yy}=pc(1+sS)",
+      "classification": "Essential governing equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_5_8",
+      "stage": 5,
+      "original_latex": "\\sigma_{xy}=pcsC\\quad u_x=Lc(\\kappa-1+2s^2)\\quad u_y=Ls(\\kappa+1-2c^2)",
+      "classification": "Necessary supporting equation",
+      "split_or_reformatted_expression": "Shear stress retained. Displacements stay in the report."
+    },
+    {
+      "object": "EQ_5_9",
+      "stage": 5,
+      "original_latex": "\\sigma_m=\\operatorname{tr}(\\boldsymbol\\sigma)/3\\quad\\mathbf d=\\boldsymbol\\sigma-\\sigma_m\\mathbf I\\quad\\sigma_v=\\sqrt{(3/2)\\mathbf d:\\mathbf d}",
+      "classification": "Intermediate derivation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_5_10",
+      "stage": 5,
+      "original_latex": "K_I=0.4213\\,\\mathrm{MPa}\\sqrt{\\mathrm m}\\quad r=201.4\\,\\mu\\mathrm m",
+      "classification": "Necessary supporting equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_6_11",
+      "stage": 6,
+      "original_latex": "u_r=Ar+B/r^2\\quad \\sigma_{rr}=3KA-4GB/r^3",
+      "classification": "Essential governing equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_6_12",
+      "stage": 6,
+      "original_latex": "\\sigma_{\\theta\\theta}=\\sigma_{\\phi\\phi}=3KA+2GB/r^3",
+      "classification": "Essential governing equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_6_13",
+      "stage": 6,
+      "original_latex": "-\\alpha p_c/(3K_c)-\\alpha A_s-\\widetilde B_s/\\alpha^2=0",
+      "classification": "Implementation-specific equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_6_14",
+      "stage": 6,
+      "original_latex": "p_c+3K_s A_s-4G_s\\widetilde B_s/\\alpha^3=0",
+      "classification": "Implementation-specific equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_6_15",
+      "stage": 6,
+      "original_latex": "A_s+\\widetilde B_s-\\widetilde D_m=\\varepsilon_\\infty",
+      "classification": "Implementation-specific equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_6_16",
+      "stage": 6,
+      "original_latex": "3K_s A_s-4G_s\\widetilde B_s+4G_m\\widetilde D_m=3K_m\\varepsilon_\\infty",
+      "classification": "Implementation-specific equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_7_17",
+      "stage": 7,
+      "original_latex": "P=P_2(\\cos\\theta)=(3\\cos^2\\theta-1)/2\\quad u_r=r^kP\\quad u_\\theta=c_kr^kP'",
+      "classification": "Essential governing equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_7_18",
+      "stage": 7,
+      "original_latex": "c_1=\\frac{1}{2}\\quad c_3=\\frac{7-4\\nu}{12\\nu}\\quad c_{-2}=\\frac{2\\nu-1}{4\\nu-5}\\quad c_{-4}=-\\frac{1}{3}",
+      "classification": "Essential governing equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_7_19",
+      "stage": 7,
+      "original_latex": "H=\\lambda(k+2-6c_k)P",
+      "classification": "Essential governing equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_7_20",
+      "stage": 7,
+      "original_latex": "\\sigma_{rr}=r^{k-1}(H+2GkP)\\quad \\sigma_{r\\theta}=Gr^{k-1}[1+c_k(k-1)]P'",
+      "classification": "Intermediate derivation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_7_21",
+      "stage": 7,
+      "original_latex": "\\sigma_{\\theta\\theta}=r^{k-1}[H+2G(P+c_kP'')]",
+      "classification": "Intermediate derivation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_7_22",
+      "stage": 7,
+      "original_latex": "\\sigma_{\\phi\\phi}=r^{k-1}[H+2G(P+c_k\\cot\\theta\\,P')]",
+      "classification": "Intermediate derivation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_7_23",
+      "stage": 7,
+      "original_latex": "w_{ijk}=w_i^G w_j^G\\frac{b^3-a^3}{6}\\frac{2\\pi}{n_\\phi}",
+      "classification": "Implementation-specific equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_8_24",
+      "stage": 8,
+      "original_latex": "\\mu=2nR_aA\\quad P_{\\mathrm{enc}}=1-e^{-\\mu}",
+      "classification": "Necessary supporting equation",
+      "split_or_reformatted_expression": "Poisson result retained in combined exponent form."
+    },
+    {
+      "object": "EQ_8_25",
+      "stage": 8,
+      "original_latex": "H=V_{\\mathrm{ref}}^{-1}\\!\\int_{\\mathrm{shell}}(\\sigma_+/\\sigma_0)^m\\,dV\\quad P_r=1-e^{-H}",
+      "classification": "Essential governing equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_8_26",
+      "stage": 8,
+      "original_latex": "\\sigma_+=\\max(\\sigma_1,0)\\quad \\sigma_{0,\\mathrm{eff}}=\\sigma_0(V_{\\mathrm{ref}}/V_{\\mathrm{loaded}})^{1/m}",
+      "classification": "Necessary supporting equation",
+      "split_or_reformatted_expression": "Positive stress definition retained. Equivalent strength stays in the report."
+    },
+    {
+      "object": "EQ_8_27",
+      "stage": 8,
+      "original_latex": "K_{\\mathrm{eff}}=K_m+\\frac{\\sum_i f_i(K_i-K_m)A_{Ki}}{f_m+\\sum_i f_i A_{Ki}}",
+      "classification": "Intermediate derivation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_8_28",
+      "stage": 8,
+      "original_latex": "G_{\\mathrm{eff}}=G_m+\\frac{\\sum_i f_i(G_i-G_m)A_{Gi}}{f_m+\\sum_i f_i A_{Gi}}",
+      "classification": "Intermediate derivation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_8_29",
+      "stage": 8,
+      "original_latex": "E_{\\mathrm{eff}}=\\frac{9K_{\\mathrm{eff}}G_{\\mathrm{eff}}}{3K_{\\mathrm{eff}}+G_{\\mathrm{eff}}}\\quad\\nu_{\\mathrm{eff}}=\\frac{3K_{\\mathrm{eff}}-2G_{\\mathrm{eff}}}{2(3K_{\\mathrm{eff}}+G_{\\mathrm{eff}})}",
+      "classification": "Intermediate derivation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_9_30",
+      "stage": 9,
+      "original_latex": "z_2=\\rho z+\\sqrt{1-\\rho^2}\\,\\xi\\quad X=e^{\\mu_X+s_X z}",
+      "classification": "Essential governing equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_9_31",
+      "stage": 9,
+      "original_latex": "s_X^2=\\ln(1+CV_X^2)\\quad\\mu_X=\\ln(\\mathbb E[X])-s_X^2/2",
+      "classification": "Intermediate derivation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_9_32",
+      "stage": 9,
+      "original_latex": "n=N/L^3\\quad SE=s/\\sqrt N\\quad h_{95}=1.96s/\\sqrt N",
+      "classification": "Necessary supporting equation",
+      "split_or_reformatted_expression": "Standard error retained. Number density and half-width formulas stay in the report."
+    },
+    {
+      "object": "EQ_10_33",
+      "stage": 10,
+      "original_latex": "z_{ij}=(\\pi_{ij}-1+u_{ij})/N",
+      "classification": "Implementation-specific equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_10_34",
+      "stage": 10,
+      "original_latex": "EE_j=\\frac{f(z+\\delta e_j)-f(z)}{\\delta}",
+      "classification": "Essential governing equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_10_35",
+      "stage": 10,
+      "original_latex": "\\mu_j^*=\\operatorname{mean}(|EE_j|)",
+      "classification": "Necessary supporting equation",
+      "split_or_reformatted_expression": "The graph and reported values retain μ*. Definition stays in the report."
+    },
+    {
+      "object": "EQ_10_36",
+      "stage": 10,
+      "original_latex": "S_j=\\frac{\\operatorname{mean}[y_B(y_{AB}-y_A)]}{V}",
+      "classification": "Implementation-specific equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_10_37",
+      "stage": 10,
+      "original_latex": "ST_j=\\frac{\\operatorname{mean}[(y_A-y_{AB})^2]}{2V}",
+      "classification": "Essential governing equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_11_38",
+      "stage": 11,
+      "original_latex": "\\mathbf x=[D,h,n]",
+      "classification": "Essential governing equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_11_39",
+      "stage": 11,
+      "original_latex": "J=-(C+0.6P_r)+0.8\\frac{\\max(\\phi-0.05,0)}{0.05}",
+      "classification": "Essential governing equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_11_40",
+      "stage": 11,
+      "original_latex": "\\mathbf c=[(h_{\\min}-h)/\\Delta h,(h-h_{\\max})/\\Delta h,(\\phi-\\phi_{\\max})/\\phi_{\\max}]^T\\leq0",
+      "classification": "Implementation-specific equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_12_41",
+      "stage": 12,
+      "original_latex": "H_i(F)=\\sum_j \\frac{w_{ij}}{V_{\\mathrm{ref}}}\\left(\\frac{q_{ij}F}{\\sigma_0F_{i,\\mathrm{ref}}}\\right)^m",
+      "classification": "Intermediate derivation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_12_42",
+      "stage": 12,
+      "original_latex": "\\ell_{\\mathrm{exact}}=\\ln(m)+\\ln H(F)-\\ln F-H(F)",
+      "classification": "Essential governing equation",
+      "split_or_reformatted_expression": "Retained in equivalent H-prime form."
+    },
+    {
+      "object": "EQ_12_43",
+      "stage": 12,
+      "original_latex": "\\ell_{\\mathrm{right}}=-H(F_L)\\quad S(F)=e^{-H(F)}",
+      "classification": "Essential governing equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_12_44",
+      "stage": 12,
+      "original_latex": "\\ell_{\\mathrm{interval}}=\\ln[S(F_L)-S(F_U)]",
+      "classification": "Essential governing equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_12_45",
+      "stage": 12,
+      "original_latex": "\\ell_{\\mathrm{interval}}=-H(F_L)+\\ln(1-e^{-\\Delta H})\\quad\\Delta H=H(F_U)-H(F_L)",
+      "classification": "Repeated expression",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_12_46",
+      "stage": 12,
+      "original_latex": "F_L",
+      "classification": "Necessary supporting equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_12_47",
+      "stage": 12,
+      "original_latex": "F_L",
+      "classification": "Necessary supporting equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_12_48",
+      "stage": 12,
+      "original_latex": "F_U",
+      "classification": "Necessary supporting equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_13_49",
+      "stage": 13,
+      "original_latex": "\\mathbf y=[\\alpha,\\beta,c_p,c_a,T]^T\\quad k(T)=A\\exp[-E_a/(RT)]",
+      "classification": "Intermediate derivation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_13_50",
+      "stage": 13,
+      "original_latex": "\\dot\\alpha=k_pc_a(1-\\alpha)^{n_R}\\quad \\dot\\beta=k_xc_a\\max(\\alpha-\\beta,0)",
+      "classification": "Essential governing equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_13_51",
+      "stage": 13,
+      "original_latex": "\\dot c_p=-k_ac_p\\quad \\dot c_a=k_ac_p-k_dc_a",
+      "classification": "Intermediate derivation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_13_52",
+      "stage": 13,
+      "original_latex": "\\dot T=(Q_\\alpha\\dot\\alpha+Q_\\beta\\dot\\beta)/C_p-(T-T_{\\mathrm{amb}})/\\tau_T",
+      "classification": "Intermediate derivation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_13_53",
+      "stage": 13,
+      "original_latex": "\\alpha(t)=1-e^{-at}\\quad \\beta(t)=1-\\frac{be^{-at}-ae^{-bt}}{b-a}",
+      "classification": "Essential governing equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_14_54",
+      "stage": 14,
+      "original_latex": "\\boldsymbol\\Sigma=Q\\Lambda Q^T\\quad \\mathbf x=\\boldsymbol\\mu+Q\\Lambda^{1/2}\\mathbf z",
+      "classification": "Implementation-specific equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_14_55",
+      "stage": 14,
+      "original_latex": "\\mathrm{RMSE}=\\sqrt{\\operatorname{mean}(e_i^2)}\\quad \\mathrm{MAE}=\\operatorname{mean}(|e_i|)",
+      "classification": "Verification equation",
+      "split_or_reformatted_expression": ""
+    },
+    {
+      "object": "EQ_14_56",
+      "stage": 14,
+      "original_latex": "\\mathrm{MARE}=\\operatorname*{mean}_{y_i\\ne0}\\left|e_i/y_i\\right|\\quad e_i=\\hat y_i-y_i",
+      "classification": "Verification equation",
+      "split_or_reformatted_expression": "Point residual and MARE value retained. MARE definition stays in the report."
+    }
+  ],
+  "stages": [
+    {
+      "slide": 1,
+      "display": {
+        "kind": "Original source figure or documented original crop",
+        "path": "figures_original/01_display_geometry_capsule_cutaway.png",
+        "sha256": "5d29e29d123d1adca4aa802d190b2af9708576be8bd4e780cc5fdcafe9ed4e25",
+        "pixels": [
+          1177,
+          985
+        ],
+        "numerical_sources": [],
+        "crop": [
+          0,
+          0.105,
+          0.485,
+          0.845
+        ]
+      },
+      "originals": [
+        {
+          "atlas_page": 203,
+          "filename": "geometry_capsule_cutaway.png",
+          "workspace_original": {
+            "path": "SHC-Research/research/validation_images/v20261106_01/images/geometry_capsule_cutaway.png",
+            "sha256": "516d8dda4473849c733d88f66a664ff2dbe96e132bb8f6668972b2f744b3b3d0"
+          },
+          "preserved_original": "figures_original/01_geometry_capsule_cutaway.png"
+        }
+      ],
+      "prior_numerical_sources": [
+        {
+          "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/state.json",
+          "sha256": "f7d1ba64e77feff69cf6d29a06917607b693b65cf0bd538cb04854560d7fe4bc"
+        },
+        {
+          "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/source_hashes.json",
+          "sha256": "c36b5c52b1e0d0c455a34a93259c0a0e636761005638d27d458b0f6eea783f2d"
+        }
+      ]
+    },
+    {
+      "slide": 2,
+      "display": {
+        "kind": "Editable explanatory drawing based on prior source mapping"
+      },
+      "originals": [],
+      "prior_numerical_sources": [
+        {
+          "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase18_report.json",
+          "sha256": "ba871fc6d48f11d74bced9d8b175958892f892f8597715f9a90f5941b33f8501"
+        },
+        {
+          "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_status.csv",
+          "sha256": "9e82ad9d6bd9d9082e20bf35c1fa380800ebe9e58423eee444ed27a3f887f21b"
+        },
+        {
+          "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/verification/desktop_verification.json",
+          "sha256": "e2a6f42fe595acee9bb25a283f60012330110b434a904b02fb8e6deae35618dd"
+        }
+      ]
+    },
+    {
+      "slide": 3,
+      "display": {
+        "kind": "Original source figure or documented original crop",
+        "path": "figures_original/03_display_3D_01_random_capsule_placement_and_crack.png",
+        "sha256": "1dc6f2973ffd7db2fd348924aa635f29f6b2aeed43ba38c9176740377516cfc2",
+        "pixels": [
+          1251,
+          1267
+        ],
+        "numerical_sources": [],
+        "crop": null
+      },
+      "originals": [
+        {
+          "atlas_page": 35,
+          "filename": "3D_01_random_capsule_placement_and_crack.png",
+          "workspace_original": {
+            "path": "SHC-Research/imports/analytical-9e20085dd0f6/06_computational_workflow/visualizations/3d_figures/3D_01_random_capsule_placement_and_crack.png",
+            "sha256": "1dc6f2973ffd7db2fd348924aa635f29f6b2aeed43ba38c9176740377516cfc2"
+          },
+          "preserved_original": "figures_original/03_3D_01_random_capsule_placement_and_crack.png"
+        }
+      ],
+      "prior_numerical_sources": [
+        {
+          "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_status.csv",
+          "sha256": "9e82ad9d6bd9d9082e20bf35c1fa380800ebe9e58423eee444ed27a3f887f21b"
+        },
+        {
+          "path": "SHC-Research/docs/MATLAB_18_PHASES.md",
+          "sha256": "75766a5e99f58515551b5b13eb7cc781e0c5dcb8c56b18cac4186ab067b14859"
+        }
+      ]
+    },
+    {
+      "slide": 4,
+      "display": {
+        "kind": "Editable explanatory drawing based on prior source mapping"
+      },
+      "originals": [
+        {
+          "atlas_page": 2,
+          "filename": "01_geometry.png",
+          "workspace_original": {
+            "path": "SHC-Research/imports/analytical-9e20085dd0f6/06_computational_workflow/visualizations/2d_figures/01_geometry.png",
+            "sha256": "a503d84a9ce883aa9f6d66b55660af46d9c85df9c73fd1595636fe154cbc2f9d"
+          },
+          "preserved_original": "figures_original/04_01_geometry.png"
+        }
+      ],
+      "prior_numerical_sources": [
+        {
+          "path": "SHC-Research/models/analytical-v1/engineering_enhancement/corrected_model/config/ProjectConfig.m",
+          "sha256": "55301b1d761d28f17296275f28fbd8c6e0d3923ff5f6fd7fdae744571fdc716e"
+        }
+      ]
+    },
+    {
+      "slide": 5,
+      "display": {
+        "kind": "Monochrome reconstruction from pinned MATLAB source or data",
+        "procedure": "Same five normalized plane-strain Williams expressions as the archived plot, sampled at 721 angles with ν = 0.35.",
+        "numerical_sources": [
+          {
+            "path": "SHC-Research/imports/analytical-9e20085dd0f6/engineering_enhancement/corrected_model/phase9/generateAllFigures.m",
+            "sha256": "9009d7f973a720d894a0c086ae90f6b384010373f46cedf9186ea2d83889c836"
+          },
+          {
+            "path": "SHC-Research/imports/analytical-9e20085dd0f6/engineering_enhancement/corrected_model/phase3/runPhase3.m",
+            "sha256": "9f6713cfd5d98f36f604b26ee5c63753ce6aa47e0212e738cd224d00d0dfac08"
+          },
+          {
+            "path": "SHC-Research/imports/analytical-9e20085dd0f6/engineering_enhancement/corrected_model/phase3/williamsCrackField.m",
+            "sha256": "929ecc112848d576f96317be628186fc37457341051f479d6af7e56c9691a15c"
+          },
+          {
+            "path": "SHC-Research/imports/analytical-9e20085dd0f6/engineering_enhancement/corrected_model/config/ProjectConfig.m",
+            "sha256": "55301b1d761d28f17296275f28fbd8c6e0d3923ff5f6fd7fdae744571fdc716e"
+          }
+        ],
+        "path": "figures_monochrome/williams.png",
+        "sha256": "b02e2be961b0808d1e767c407f7e5dbd2501aa7ea558a4d0cab8e9edb0c4275d",
+        "pixels": [
+          2580,
+          1425
+        ],
+        "vector_source": "figures_monochrome/williams.svg",
+        "vector_sha256": "380a93c36f3ff5e3818ca54b486c4ce763395d6523654b883ff9434f91a5a1b7"
+      },
+      "originals": [
+        {
+          "atlas_page": 3,
+          "filename": "02_crack_field.png",
+          "workspace_original": {
+            "path": "SHC-Research/imports/analytical-9e20085dd0f6/06_computational_workflow/visualizations/2d_figures/02_crack_field.png",
+            "sha256": "1292552f8b088b0d933888846a38b19ee215c952600912f2651841e0916c04f4"
+          },
+          "preserved_original": "figures_original/05_02_crack_field.png"
+        }
+      ],
+      "prior_numerical_sources": [
+        {
+          "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_03/phase_results.mat",
+          "sha256": "f05a99d02f189b403ef0ee2b5a05960990e177aed3a9b2b265035cdf496ce905"
+        },
+        {
+          "path": "SHC-Research/models/analytical-v1/engineering_enhancement/corrected_model/config/ProjectConfig.m",
+          "sha256": "55301b1d761d28f17296275f28fbd8c6e0d3923ff5f6fd7fdae744571fdc716e"
+        }
+      ]
+    },
+    {
+      "slide": 6,
+      "display": {
+        "kind": "Original source figure or documented original crop",
+        "path": "figures_original/06_display_06_three_region_stress.png",
+        "sha256": "4f7711ef5662f7ce44f104979295b5e59bab31408142d3f72f75aba311c038f3",
+        "pixels": [
+          1862,
+          1001
+        ],
+        "numerical_sources": [],
+        "crop": null
+      },
+      "originals": [
+        {
+          "atlas_page": 7,
+          "filename": "06_three_region_stress.png",
+          "workspace_original": {
+            "path": "SHC-Research/imports/analytical-9e20085dd0f6/06_computational_workflow/visualizations/2d_figures/06_three_region_stress.png",
+            "sha256": "4f7711ef5662f7ce44f104979295b5e59bab31408142d3f72f75aba311c038f3"
+          },
+          "preserved_original": "figures_original/06_06_three_region_stress.png"
+        }
+      ],
+      "prior_numerical_sources": [
+        {
+          "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_04/phase_results.mat",
+          "sha256": "9ccdd264b4ceaf73a255500c6e8df2338cf5364e2c92ff1b773fdadad19fa265"
+        },
+        {
+          "path": "MATLAB_ONLY_REPORT/SAVED_MAT_ARRAY_INDEX.csv",
+          "sha256": "a11dc621b1d854d8a737061f9ca31294a97fbd2c26be26a8c96d3b97961e77a4"
+        }
+      ]
+    },
+    {
+      "slide": 7,
+      "display": {
+        "kind": "Original source figure or documented original crop",
+        "path": "figures_original/07_display_05_C2_angular_response.png",
+        "sha256": "801a04545a2325f67c199ee57b9699fd195cc61cb397cf44206cf7242ec68358",
+        "pixels": [
+          1882,
+          1006
+        ],
+        "numerical_sources": [],
+        "crop": null
+      },
+      "originals": [
+        {
+          "atlas_page": 6,
+          "filename": "05_C2_angular_response.png",
+          "workspace_original": {
+            "path": "SHC-Research/imports/analytical-9e20085dd0f6/06_computational_workflow/visualizations/2d_figures/05_C2_angular_response.png",
+            "sha256": "801a04545a2325f67c199ee57b9699fd195cc61cb397cf44206cf7242ec68358"
+          },
+          "preserved_original": "figures_original/07_05_C2_angular_response.png"
+        }
+      ],
+      "prior_numerical_sources": [
+        {
+          "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_04/phase_results.mat",
+          "sha256": "9ccdd264b4ceaf73a255500c6e8df2338cf5364e2c92ff1b773fdadad19fa265"
+        },
+        {
+          "path": "SHC-Research/models/analytical-v1/engineering_enhancement/framework/+shm/+mechanics/shellQuadrature.m",
+          "sha256": "b4259ad670b9b70db0b2c34280a3b7cc3a9453f7405b97bc664833d42642c46c"
+        }
+      ]
+    },
+    {
+      "slide": 8,
+      "display": {
+        "kind": "Monochrome reconstruction from pinned MATLAB source or data",
+        "procedure": "Exact point law at archived scale, shape and 400 stress samples. The applied marker retains the archive’s 16.80 MPa displayed precision.",
+        "numerical_sources": [
+          {
+            "path": "SHC-Research/imports/analytical-9e20085dd0f6/engineering_enhancement/corrected_model/phase9/generateAllFigures.m",
+            "sha256": "9009d7f973a720d894a0c086ae90f6b384010373f46cedf9186ea2d83889c836"
+          },
+          {
+            "path": "SHC-Research/imports/analytical-9e20085dd0f6/engineering_enhancement/corrected_model/phase5/weibullFailure.m",
+            "sha256": "8fa9b26cff3091c03faea993b995aac3c68ac16f960637514d8d2959e9584401"
+          },
+          {
+            "path": "SHC-Research/imports/analytical-9e20085dd0f6/engineering_enhancement/corrected_model/config/ProjectConfig.m",
+            "sha256": "55301b1d761d28f17296275f28fbd8c6e0d3923ff5f6fd7fdae744571fdc716e"
+          },
+          {
+            "path": "SHC-Research/imports/analytical-9e20085dd0f6/10_final_verification_validation_handover/frozen_benchmark_crosscheck.csv",
+            "sha256": "86948ae20777bd470fe49458eda1bf05fe3f3d89a822cf935199c1b6243f80fe"
+          }
+        ],
+        "path": "figures_monochrome/weibull.png",
+        "sha256": "122e6121e94ad28bdec6f520aa752a2801cca6e93222db39d166be577436200f",
+        "pixels": [
+          2580,
+          1425
+        ],
+        "vector_source": "figures_monochrome/weibull.svg",
+        "vector_sha256": "98102c7a7f4a47c5ff9938038c825f5e456f129ffc43fc7afefe6456b864160e"
+      },
+      "originals": [
+        {
+          "atlas_page": 9,
+          "filename": "08_shell_failure_probability.png",
+          "workspace_original": {
+            "path": "SHC-Research/imports/analytical-9e20085dd0f6/06_computational_workflow/visualizations/2d_figures/08_shell_failure_probability.png",
+            "sha256": "15ae2926fcadf7522cef7b41e67439f6cd6496615b39f2336cb2174c56774d90"
+          },
+          "preserved_original": "figures_original/08_08_shell_failure_probability.png"
+        }
+      ],
+      "prior_numerical_sources": [
+        {
+          "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_05/phase_results.mat",
+          "sha256": "5123a17dee8e01ab3c4843f60845fedbee49694f4884aac43a66ca7ff4530fd9"
+        },
+        {
+          "path": "SHC-Research/models/analytical-v1/engineering_enhancement/corrected_model/config/ProjectConfig.m",
+          "sha256": "55301b1d761d28f17296275f28fbd8c6e0d3923ff5f6fd7fdae744571fdc716e"
+        }
+      ]
+    },
+    {
+      "slide": 9,
+      "display": {
+        "kind": "Monochrome reconstruction from pinned MATLAB source or data",
+        "procedure": "All four archived sample counts, means and half-widths. Dashed reference anchored to the first interval.",
+        "numerical_sources": [
+          {
+            "path": "SHC-Research/imports/analytical-9e20085dd0f6/08_uncertainty_sensitivity_reliability/p7_monteCarloConvergence.csv",
+            "sha256": "2490c4c8e77f99e512683d1ce21fb57e213f92e8a2c9a2a4b878eb9e7c51b2a3"
+          }
+        ],
+        "path": "figures_monochrome/monte_carlo.png",
+        "sha256": "6a38d745076e54a575c355af338ff15194f4360d40db2bf4b7989978ce579b9f",
+        "pixels": [
+          3600,
+          1125
+        ],
+        "vector_source": "figures_monochrome/monte_carlo.svg",
+        "vector_sha256": "b985cc7f18b794227a2b411703b1e6159702df0a9297f06ee983b3e011d3d4c5"
+      },
+      "originals": [
+        {
+          "atlas_page": 133,
+          "filename": "population_convergence.png",
+          "workspace_original": {
+            "path": "MATLAB_ONLY_REPORT/figures/population_convergence.png",
+            "sha256": "0423bd462b91921d76a661651031fddfa7acd4a0afd6259e2709b91797e9377a"
+          },
+          "preserved_original": "figures_original/09_population_convergence.png"
+        }
+      ],
+      "prior_numerical_sources": [
+        {
+          "path": "SHC-Research/imports/analytical-9e20085dd0f6/08_uncertainty_sensitivity_reliability/p7_monteCarloConvergence.csv",
+          "sha256": "2490c4c8e77f99e512683d1ce21fb57e213f92e8a2c9a2a4b878eb9e7c51b2a3"
+        }
+      ]
+    },
+    {
+      "slide": 10,
+      "display": {
+        "kind": "Monochrome reconstruction from pinned MATLAB source or data",
+        "procedure": "All five original Sobol first/total values and five Morris μ* and σ pairs for the archived rupture response.",
+        "numerical_sources": [
+          {
+            "path": "SHC-Research/imports/analytical-9e20085dd0f6/08_uncertainty_sensitivity_reliability/p10_sobol.csv",
+            "sha256": "03c7ec192007c8b0ad3d04c8cfbe9543966046820a91331939d2fa551e00a583"
+          },
+          {
+            "path": "SHC-Research/imports/analytical-9e20085dd0f6/08_uncertainty_sensitivity_reliability/p10_morris.csv",
+            "sha256": "fd3b349785adcec9a5e39191e47e2585d5922ced10d1bc7ffdd9b342172c3563"
+          }
+        ],
+        "path": "figures_monochrome/sensitivity.png",
+        "sha256": "468cab3e36b25560c0118d3f00220d0475cb7cb617d09a9815e747ab5f5d34e7",
+        "pixels": [
+          3600,
+          1125
+        ],
+        "vector_source": "figures_monochrome/sensitivity.svg",
+        "vector_sha256": "65bbadde69275865a30cd47e7c903f79bd15091dce704ecab1e86b457f4e6978"
+      },
+      "originals": [
+        {
+          "atlas_page": 135,
+          "filename": "rupture_sensitivity.png",
+          "workspace_original": {
+            "path": "MATLAB_ONLY_REPORT/figures/rupture_sensitivity.png",
+            "sha256": "280deee3a7063950c9bbf765499f5920b31bf719101bf5b8f87009003e2b7af1"
+          },
+          "preserved_original": "figures_original/10_rupture_sensitivity.png"
+        }
+      ],
+      "prior_numerical_sources": [
+        {
+          "path": "SHC-Research/imports/analytical-9e20085dd0f6/08_uncertainty_sensitivity_reliability/p10_sobol.csv",
+          "sha256": "03c7ec192007c8b0ad3d04c8cfbe9543966046820a91331939d2fa551e00a583"
+        },
+        {
+          "path": "SHC-Research/imports/analytical-9e20085dd0f6/08_uncertainty_sensitivity_reliability/p10_morris.csv",
+          "sha256": "fd3b349785adcec9a5e39191e47e2585d5922ced10d1bc7ffdd9b342172c3563"
+        }
+      ]
+    },
+    {
+      "slide": 11,
+      "display": {
+        "kind": "Monochrome reconstruction from pinned MATLAB source or data",
+        "procedure": "All archived trade-off points and all 27 desktop candidate rows, with the saved six-row nondominated subset and separate axis scales.",
+        "numerical_sources": [
+          {
+            "path": "SHC-Research/imports/analytical-9e20085dd0f6/09_optimization_engineering_design/paretoObjectives.csv",
+            "sha256": "57e22f9879dbaaa2a3170f1e4f67525559ce8489b214fdb943d39c30ccb6df7c"
+          },
+          {
+            "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_17/conditional_candidates.csv",
+            "sha256": "b2f0e84d5b5813b7a19a609a5596c7d58efd907b406449381273fe6650f8a4e1"
+          },
+          {
+            "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_17/conditional_pareto.csv",
+            "sha256": "93808bc82c2c8557efa0213fa52ace1ff898df5514770b793074fdd033381fac"
+          }
+        ],
+        "path": "figures_monochrome/design.png",
+        "sha256": "90755ec6d5acdeaaa08d979cc85749648c9c7848434b0b2f869389b577df51f0",
+        "pixels": [
+          3600,
+          1095
+        ],
+        "vector_source": "figures_monochrome/design.svg",
+        "vector_sha256": "71b9a781d987b0eb3e857077ba2612b90ba89e84be225a8063c2064c7c0691a2"
+      },
+      "originals": [
+        {
+          "atlas_page": 129,
+          "filename": "design_screen.png",
+          "workspace_original": {
+            "path": "MATLAB_ONLY_REPORT/figures/design_screen.png",
+            "sha256": "6d2b63cc5ab1b64bfb47bcac2e2f04d401c849b60d3c743504ba794272905872"
+          },
+          "preserved_original": "figures_original/11_design_screen.png"
+        }
+      ],
+      "prior_numerical_sources": [
+        {
+          "path": "SHC-Research/imports/analytical-9e20085dd0f6/09_optimization_engineering_design/gridSearch.csv",
+          "sha256": "78b75c05f94caa070e77e3a4a29b01120ef87782e6792bf31900dfb6eb187212"
+        },
+        {
+          "path": "SHC-Research/imports/analytical-9e20085dd0f6/09_optimization_engineering_design/paretoObjectives.csv",
+          "sha256": "57e22f9879dbaaa2a3170f1e4f67525559ce8489b214fdb943d39c30ccb6df7c"
+        },
+        {
+          "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_17/conditional_candidates.csv",
+          "sha256": "b2f0e84d5b5813b7a19a609a5596c7d58efd907b406449381273fe6650f8a4e1"
+        },
+        {
+          "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_17/conditional_pareto.csv",
+          "sha256": "93808bc82c2c8557efa0213fa52ace1ff898df5514770b793074fdd033381fac"
+        },
+        {
+          "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_17/phase_summary.json",
+          "sha256": "585a2548cceace18665d6b570d707c85f6458e78398fc6dbed84ee6f4ec81fbb"
+        }
+      ]
+    },
+    {
+      "slide": 12,
+      "display": {
+        "kind": "Editable explanatory drawing based on prior source mapping"
+      },
+      "originals": [],
+      "prior_numerical_sources": [
+        {
+          "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_11/synthetic_fit_oracle.json",
+          "sha256": "fa73b2f1928daa9ac63dd74400bea11f767bd645dad41b3c956054ecab590705"
+        }
+      ]
+    },
+    {
+      "slide": 13,
+      "display": {
+        "kind": "Monochrome reconstruction from pinned MATLAB source or data",
+        "procedure": "Plots the 41 stored synthetic Phase 13 conversion and network states against the driver time grid.",
+        "numerical_sources": [
+          {
+            "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_13/phase_summary.json",
+            "sha256": "809259b1d6c62b7d548c1b47d992f074d47e1152666b4f5a1ef73ce141decf02"
+          },
+          {
+            "path": "SHC-Research/matlab/runDesktop18Phases.m",
+            "sha256": "95751c4a929a4a4527f9f34d36f6e5cfc467053ccb3bab3f62ebaf3f1686655b"
+          }
+        ],
+        "path": "figures_monochrome/cure.png",
+        "sha256": "2be3b702282f5d83e717659bd5eb7fb4ceca6db137de04e60206cef201a3a40d",
+        "pixels": [
+          2580,
+          1425
+        ],
+        "vector_source": "figures_monochrome/cure.svg",
+        "vector_sha256": "650d3fb1cf3580aa2807afaefa0fc2a4cc4c4acb3d88871e435af9ff209364b4"
+      },
+      "originals": [
+        {
+          "atlas_page": 139,
+          "filename": "synthetic_rates.png",
+          "workspace_original": {
+            "path": "MATLAB_ONLY_REPORT/figures/synthetic_rates.png",
+            "sha256": "4731de87da1169519e2153cfcfab6c5cada709356f55b7524b637106ef81b385"
+          },
+          "preserved_original": "figures_original/13_synthetic_rates.png"
+        }
+      ],
+      "prior_numerical_sources": [
+        {
+          "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_13/phase_summary.json",
+          "sha256": "809259b1d6c62b7d548c1b47d992f074d47e1152666b4f5a1ef73ce141decf02"
+        },
+        {
+          "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_14/phase_summary.json",
+          "sha256": "ace92bdde51a2ba3d4235b8d87a13444e8fd462a262df5fc2d29212a69943d11"
+        }
+      ]
+    },
+    {
+      "slide": 14,
+      "display": {
+        "kind": "Monochrome reconstruction from pinned MATLAB source or data",
+        "procedure": "Uses all 40 paired predictions minus targets, scaled by 10¹¹ for the axis label, with the saved driver times.",
+        "numerical_sources": [
+          {
+            "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_18/synthetic_heldout.csv",
+            "sha256": "5036471e0800e6aa4d845043dc1af5ff5cb6bec73b3957063f821e46d2cb6068"
+          },
+          {
+            "path": "SHC-Research/matlab/runDesktop18Phases.m",
+            "sha256": "95751c4a929a4a4527f9f34d36f6e5cfc467053ccb3bab3f62ebaf3f1686655b"
+          },
+          {
+            "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_18/phase_summary.json",
+            "sha256": "b701a8eb6779f7d12086f8cdef265a97c55ebd5fb322fd4edddee6bc464c9a03"
+          }
+        ],
+        "path": "figures_monochrome/residual.png",
+        "sha256": "43ebb5b9f73cfc4fa8c288cdaf5f8760ee82422245f8aca690f28e66ec64bb1a",
+        "pixels": [
+          2580,
+          1425
+        ],
+        "vector_source": "figures_monochrome/residual.svg",
+        "vector_sha256": "3659bdebf2f6388dd2f60a3f6190c3ff7b6d45c26e215a9b22a2947d3d066f8a"
+      },
+      "originals": [
+        {
+          "atlas_page": 139,
+          "filename": "synthetic_rates.png",
+          "workspace_original": {
+            "path": "MATLAB_ONLY_REPORT/figures/synthetic_rates.png",
+            "sha256": "4731de87da1169519e2153cfcfab6c5cada709356f55b7524b637106ef81b385"
+          },
+          "preserved_original": "figures_original/14_synthetic_rates.png"
+        }
+      ],
+      "prior_numerical_sources": [
+        {
+          "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_18/synthetic_heldout.csv",
+          "sha256": "5036471e0800e6aa4d845043dc1af5ff5cb6bec73b3957063f821e46d2cb6068"
+        },
+        {
+          "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_18/phase_summary.json",
+          "sha256": "b701a8eb6779f7d12086f8cdef265a97c55ebd5fb322fd4edddee6bc464c9a03"
+        }
+      ]
+    },
+    {
+      "slide": 15,
+      "display": {
+        "kind": "Monochrome reconstruction from pinned MATLAB source or data",
+        "procedure": "Contours of both unmodified saved principal-stress fields in MPa, independent contour levels, with crosses at the two sampled maxima.",
+        "numerical_sources": [
+          {
+            "path": "MATLAB_ONLY_REPORT/SAVED_SHELL_FIELDS.csv",
+            "sha256": "746a955744926ba523ac22c2fb3cf2eae3d80ffa83ee9f86146288f21025e54a"
+          },
+          {
+            "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_04/phase_results.mat",
+            "sha256": "9ccdd264b4ceaf73a255500c6e8df2338cf5364e2c92ff1b773fdadad19fa265"
+          },
+          {
+            "path": "MATLAB_ONLY_REPORT/inspect_saved_arrays.m",
+            "sha256": "4cfb52653375c9f97abb13015282e5f5db6296a49e91198db812bfe130c2ce67"
+          }
+        ],
+        "path": "figures_monochrome/principal_stress.png",
+        "sha256": "9ab72fd45b9d08b349348a19e57e6702c1026dd1f3be98d285704ae3be3c6e15",
+        "pixels": [
+          3600,
+          1116
+        ],
+        "vector_source": "figures_monochrome/principal_stress.svg",
+        "vector_sha256": "e22a411aabf205dbc6aff279f0d4b812e4e6d734e8df426095249fe4e115fbd7"
+      },
+      "originals": [
+        {
+          "atlas_page": 137,
+          "filename": "shell_loading_angles.png",
+          "workspace_original": {
+            "path": "MATLAB_ONLY_REPORT/figures/shell_loading_angles.png",
+            "sha256": "fc75557502888f68f177babf33fec8d66f0fa9fb9e4aa32f78355a5618172e71"
+          },
+          "preserved_original": "figures_original/15_shell_loading_angles.png"
+        }
+      ],
+      "prior_numerical_sources": [
+        {
+          "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_04/phase_results.mat",
+          "sha256": "9ccdd264b4ceaf73a255500c6e8df2338cf5364e2c92ff1b773fdadad19fa265"
+        },
+        {
+          "path": "MATLAB_ONLY_REPORT/SAVED_SHELL_FIELDS.csv",
+          "sha256": "746a955744926ba523ac22c2fb3cf2eae3d80ffa83ee9f86146288f21025e54a"
+        },
+        {
+          "path": "SHC-Research/imports/analytical-9e20085dd0f6/10_final_verification_validation_handover/frozen_benchmark_crosscheck.csv",
+          "sha256": "86948ae20777bd470fe49458eda1bf05fe3f3d89a822cf935199c1b6243f80fe"
+        }
+      ]
+    }
+  ],
+  "figures": {
+    "williams": {
+      "kind": "Monochrome reconstruction from pinned MATLAB source or data",
+      "procedure": "Same five normalized plane-strain Williams expressions as the archived plot, sampled at 721 angles with ν = 0.35.",
+      "numerical_sources": [
+        {
+          "path": "SHC-Research/imports/analytical-9e20085dd0f6/engineering_enhancement/corrected_model/phase9/generateAllFigures.m",
+          "sha256": "9009d7f973a720d894a0c086ae90f6b384010373f46cedf9186ea2d83889c836"
+        },
+        {
+          "path": "SHC-Research/imports/analytical-9e20085dd0f6/engineering_enhancement/corrected_model/phase3/runPhase3.m",
+          "sha256": "9f6713cfd5d98f36f604b26ee5c63753ce6aa47e0212e738cd224d00d0dfac08"
+        },
+        {
+          "path": "SHC-Research/imports/analytical-9e20085dd0f6/engineering_enhancement/corrected_model/phase3/williamsCrackField.m",
+          "sha256": "929ecc112848d576f96317be628186fc37457341051f479d6af7e56c9691a15c"
+        },
+        {
+          "path": "SHC-Research/imports/analytical-9e20085dd0f6/engineering_enhancement/corrected_model/config/ProjectConfig.m",
+          "sha256": "55301b1d761d28f17296275f28fbd8c6e0d3923ff5f6fd7fdae744571fdc716e"
+        }
+      ],
+      "path": "figures_monochrome/williams.png",
+      "sha256": "b02e2be961b0808d1e767c407f7e5dbd2501aa7ea558a4d0cab8e9edb0c4275d",
+      "pixels": [
+        2580,
+        1425
+      ],
+      "vector_source": "figures_monochrome/williams.svg",
+      "vector_sha256": "380a93c36f3ff5e3818ca54b486c4ce763395d6523654b883ff9434f91a5a1b7"
+    },
+    "weibull": {
+      "kind": "Monochrome reconstruction from pinned MATLAB source or data",
+      "procedure": "Exact point law at archived scale, shape and 400 stress samples. The applied marker retains the archive’s 16.80 MPa displayed precision.",
+      "numerical_sources": [
+        {
+          "path": "SHC-Research/imports/analytical-9e20085dd0f6/engineering_enhancement/corrected_model/phase9/generateAllFigures.m",
+          "sha256": "9009d7f973a720d894a0c086ae90f6b384010373f46cedf9186ea2d83889c836"
+        },
+        {
+          "path": "SHC-Research/imports/analytical-9e20085dd0f6/engineering_enhancement/corrected_model/phase5/weibullFailure.m",
+          "sha256": "8fa9b26cff3091c03faea993b995aac3c68ac16f960637514d8d2959e9584401"
+        },
+        {
+          "path": "SHC-Research/imports/analytical-9e20085dd0f6/engineering_enhancement/corrected_model/config/ProjectConfig.m",
+          "sha256": "55301b1d761d28f17296275f28fbd8c6e0d3923ff5f6fd7fdae744571fdc716e"
+        },
+        {
+          "path": "SHC-Research/imports/analytical-9e20085dd0f6/10_final_verification_validation_handover/frozen_benchmark_crosscheck.csv",
+          "sha256": "86948ae20777bd470fe49458eda1bf05fe3f3d89a822cf935199c1b6243f80fe"
+        }
+      ],
+      "path": "figures_monochrome/weibull.png",
+      "sha256": "122e6121e94ad28bdec6f520aa752a2801cca6e93222db39d166be577436200f",
+      "pixels": [
+        2580,
+        1425
+      ],
+      "vector_source": "figures_monochrome/weibull.svg",
+      "vector_sha256": "98102c7a7f4a47c5ff9938038c825f5e456f129ffc43fc7afefe6456b864160e"
+    },
+    "monte_carlo": {
+      "kind": "Monochrome reconstruction from pinned MATLAB source or data",
+      "procedure": "All four archived sample counts, means and half-widths. Dashed reference anchored to the first interval.",
+      "numerical_sources": [
+        {
+          "path": "SHC-Research/imports/analytical-9e20085dd0f6/08_uncertainty_sensitivity_reliability/p7_monteCarloConvergence.csv",
+          "sha256": "2490c4c8e77f99e512683d1ce21fb57e213f92e8a2c9a2a4b878eb9e7c51b2a3"
+        }
+      ],
+      "path": "figures_monochrome/monte_carlo.png",
+      "sha256": "6a38d745076e54a575c355af338ff15194f4360d40db2bf4b7989978ce579b9f",
+      "pixels": [
+        3600,
+        1125
+      ],
+      "vector_source": "figures_monochrome/monte_carlo.svg",
+      "vector_sha256": "b985cc7f18b794227a2b411703b1e6159702df0a9297f06ee983b3e011d3d4c5"
+    },
+    "sensitivity": {
+      "kind": "Monochrome reconstruction from pinned MATLAB source or data",
+      "procedure": "All five original Sobol first/total values and five Morris μ* and σ pairs for the archived rupture response.",
+      "numerical_sources": [
+        {
+          "path": "SHC-Research/imports/analytical-9e20085dd0f6/08_uncertainty_sensitivity_reliability/p10_sobol.csv",
+          "sha256": "03c7ec192007c8b0ad3d04c8cfbe9543966046820a91331939d2fa551e00a583"
+        },
+        {
+          "path": "SHC-Research/imports/analytical-9e20085dd0f6/08_uncertainty_sensitivity_reliability/p10_morris.csv",
+          "sha256": "fd3b349785adcec9a5e39191e47e2585d5922ced10d1bc7ffdd9b342172c3563"
+        }
+      ],
+      "path": "figures_monochrome/sensitivity.png",
+      "sha256": "468cab3e36b25560c0118d3f00220d0475cb7cb617d09a9815e747ab5f5d34e7",
+      "pixels": [
+        3600,
+        1125
+      ],
+      "vector_source": "figures_monochrome/sensitivity.svg",
+      "vector_sha256": "65bbadde69275865a30cd47e7c903f79bd15091dce704ecab1e86b457f4e6978"
+    },
+    "design": {
+      "kind": "Monochrome reconstruction from pinned MATLAB source or data",
+      "procedure": "All archived trade-off points and all 27 desktop candidate rows, with the saved six-row nondominated subset and separate axis scales.",
+      "numerical_sources": [
+        {
+          "path": "SHC-Research/imports/analytical-9e20085dd0f6/09_optimization_engineering_design/paretoObjectives.csv",
+          "sha256": "57e22f9879dbaaa2a3170f1e4f67525559ce8489b214fdb943d39c30ccb6df7c"
+        },
+        {
+          "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_17/conditional_candidates.csv",
+          "sha256": "b2f0e84d5b5813b7a19a609a5596c7d58efd907b406449381273fe6650f8a4e1"
+        },
+        {
+          "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_17/conditional_pareto.csv",
+          "sha256": "93808bc82c2c8557efa0213fa52ace1ff898df5514770b793074fdd033381fac"
+        }
+      ],
+      "path": "figures_monochrome/design.png",
+      "sha256": "90755ec6d5acdeaaa08d979cc85749648c9c7848434b0b2f869389b577df51f0",
+      "pixels": [
+        3600,
+        1095
+      ],
+      "vector_source": "figures_monochrome/design.svg",
+      "vector_sha256": "71b9a781d987b0eb3e857077ba2612b90ba89e84be225a8063c2064c7c0691a2"
+    },
+    "cure": {
+      "kind": "Monochrome reconstruction from pinned MATLAB source or data",
+      "procedure": "Plots the 41 stored synthetic Phase 13 conversion and network states against the driver time grid.",
+      "numerical_sources": [
+        {
+          "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_13/phase_summary.json",
+          "sha256": "809259b1d6c62b7d548c1b47d992f074d47e1152666b4f5a1ef73ce141decf02"
+        },
+        {
+          "path": "SHC-Research/matlab/runDesktop18Phases.m",
+          "sha256": "95751c4a929a4a4527f9f34d36f6e5cfc467053ccb3bab3f62ebaf3f1686655b"
+        }
+      ],
+      "path": "figures_monochrome/cure.png",
+      "sha256": "2be3b702282f5d83e717659bd5eb7fb4ceca6db137de04e60206cef201a3a40d",
+      "pixels": [
+        2580,
+        1425
+      ],
+      "vector_source": "figures_monochrome/cure.svg",
+      "vector_sha256": "650d3fb1cf3580aa2807afaefa0fc2a4cc4c4acb3d88871e435af9ff209364b4"
+    },
+    "residual": {
+      "kind": "Monochrome reconstruction from pinned MATLAB source or data",
+      "procedure": "Uses all 40 paired predictions minus targets, scaled by 10¹¹ for the axis label, with the saved driver times.",
+      "numerical_sources": [
+        {
+          "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_18/synthetic_heldout.csv",
+          "sha256": "5036471e0800e6aa4d845043dc1af5ff5cb6bec73b3957063f821e46d2cb6068"
+        },
+        {
+          "path": "SHC-Research/matlab/runDesktop18Phases.m",
+          "sha256": "95751c4a929a4a4527f9f34d36f6e5cfc467053ccb3bab3f62ebaf3f1686655b"
+        },
+        {
+          "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_18/phase_summary.json",
+          "sha256": "b701a8eb6779f7d12086f8cdef265a97c55ebd5fb322fd4edddee6bc464c9a03"
+        }
+      ],
+      "path": "figures_monochrome/residual.png",
+      "sha256": "43ebb5b9f73cfc4fa8c288cdaf5f8760ee82422245f8aca690f28e66ec64bb1a",
+      "pixels": [
+        2580,
+        1425
+      ],
+      "vector_source": "figures_monochrome/residual.svg",
+      "vector_sha256": "3659bdebf2f6388dd2f60a3f6190c3ff7b6d45c26e215a9b22a2947d3d066f8a"
+    },
+    "principal_stress": {
+      "kind": "Monochrome reconstruction from pinned MATLAB source or data",
+      "procedure": "Contours of both unmodified saved principal-stress fields in MPa, independent contour levels, with crosses at the two sampled maxima.",
+      "numerical_sources": [
+        {
+          "path": "MATLAB_ONLY_REPORT/SAVED_SHELL_FIELDS.csv",
+          "sha256": "746a955744926ba523ac22c2fb3cf2eae3d80ffa83ee9f86146288f21025e54a"
+        },
+        {
+          "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_04/phase_results.mat",
+          "sha256": "9ccdd264b4ceaf73a255500c6e8df2338cf5364e2c92ff1b773fdadad19fa265"
+        },
+        {
+          "path": "MATLAB_ONLY_REPORT/inspect_saved_arrays.m",
+          "sha256": "4cfb52653375c9f97abb13015282e5f5db6296a49e91198db812bfe130c2ce67"
+        }
+      ],
+      "path": "figures_monochrome/principal_stress.png",
+      "sha256": "9ab72fd45b9d08b349348a19e57e6702c1026dd1f3be98d285704ae3be3c6e15",
+      "pixels": [
+        3600,
+        1116
+      ],
+      "vector_source": "figures_monochrome/principal_stress.svg",
+      "vector_sha256": "e22a411aabf205dbc6aff279f0d4b812e4e6d734e8df426095249fe4e115fbd7"
+    },
+    "cutaway": {
+      "kind": "Original source figure or documented original crop",
+      "path": "figures_original/01_display_geometry_capsule_cutaway.png",
+      "sha256": "5d29e29d123d1adca4aa802d190b2af9708576be8bd4e780cc5fdcafe9ed4e25",
+      "pixels": [
+        1177,
+        985
+      ],
+      "numerical_sources": [],
+      "crop": [
+        0,
+        0.105,
+        0.485,
+        0.845
+      ]
+    },
+    "population3d": {
+      "kind": "Original source figure or documented original crop",
+      "path": "figures_original/03_display_3D_01_random_capsule_placement_and_crack.png",
+      "sha256": "1dc6f2973ffd7db2fd348924aa635f29f6b2aeed43ba38c9176740377516cfc2",
+      "pixels": [
+        1251,
+        1267
+      ],
+      "numerical_sources": [],
+      "crop": null
+    },
+    "radial": {
+      "kind": "Original source figure or documented original crop",
+      "path": "figures_original/06_display_06_three_region_stress.png",
+      "sha256": "4f7711ef5662f7ce44f104979295b5e59bab31408142d3f72f75aba311c038f3",
+      "pixels": [
+        1862,
+        1001
+      ],
+      "numerical_sources": [],
+      "crop": null
+    },
+    "angular": {
+      "kind": "Original source figure or documented original crop",
+      "path": "figures_original/07_display_05_C2_angular_response.png",
+      "sha256": "801a04545a2325f67c199ee57b9699fd195cc61cb397cf44206cf7242ec68358",
+      "pixels": [
+        1882,
+        1006
+      ],
+      "numerical_sources": [],
+      "crop": null
+    }
+  },
+  "mapping": [
+    {
+      "slide": 1,
+      "title": "Self-Healing Microcapsule Composites",
+      "report_section": "1",
+      "report_pages": "2",
+      "equations_displayed": "",
+      "derivations_preserved_externally": "Stage rationale and run identity",
+      "all_original_equation_numbers": "",
+      "matlab_functions": "ProjectConfig / parameterEvidenceTable / runDesktop18Phases",
+      "atlas_page": "203",
+      "original_figure": "geometry_capsule_cutaway.png",
+      "display_figure": "figures_original/01_display_geometry_capsule_cutaway.png",
+      "display_figure_sha256": "5d29e29d123d1adca4aa802d190b2af9708576be8bd4e780cc5fdcafe9ed4e25",
+      "preserved_exact_result": "Accepted desktop run 09745c7a-d259-4b67-aef0-2622db4f6605",
+      "evidence": "Source audit and conceptual geometry"
+    },
+    {
+      "slide": 2,
+      "title": "MATLAB Execution Workflow",
+      "report_section": "2",
+      "report_pages": "3",
+      "equations_displayed": "",
+      "derivations_preserved_externally": "Execution details and path precedence",
+      "all_original_equation_numbers": "",
+      "matlab_functions": "ProjectConfig.configId / runAllPhases / projectPaths / runAllTests / runDesktop18Phases / runImportedVerification / which -all",
+      "atlas_page": "",
+      "original_figure": "",
+      "display_figure": "Native PowerPoint shapes",
+      "display_figure_sha256": "",
+      "preserved_exact_result": "MATLAB R2026a Update 5, 18 software phases, 92 required checks, two optimizer exclusions",
+      "evidence": "Desktop software execution and verification"
+    },
+    {
+      "slide": 3,
+      "title": "Computational Methodology",
+      "report_section": "3",
+      "report_pages": "4",
+      "equations_displayed": "",
+      "derivations_preserved_externally": "MATLAB implementation inventory",
+      "all_original_equation_numbers": "",
+      "matlab_functions": "capsuleGeometry / williamsCrackField / solveThreeRegionHydrostatic / solveThreeRegionDeviatoric / encounterProbability / volumetricWeibull / CapsulePopulation / uncertaintyQuantification / designOptimization / WEIBULL_PARAMETER_ESTIMATION / rompHistory / ROMP_PARAMETER_ESTIMATION / verifyThreeRegionLimits",
+      "atlas_page": "35",
+      "original_figure": "3D_01_random_capsule_placement_and_crack.png",
+      "display_figure": "figures_original/03_display_3D_01_random_capsule_placement_and_crack.png",
+      "display_figure_sha256": "1dc6f2973ffd7db2fd348924aa635f29f6b2aeed43ba38c9176740377516cfc2",
+      "preserved_exact_result": "One archived RSA realization, 64 of 64 capsules placed, φ = 0.0342",
+      "evidence": "Archived simulated population and desktop workflow schematic"
+    },
+    {
+      "slide": 4,
+      "title": "Microcapsule Geometry and Material Properties",
+      "report_section": "4",
+      "report_pages": "5",
+      "equations_displayed": "(1), (2) monodisperse",
+      "derivations_preserved_externally": "(2) population mean fraction",
+      "all_original_equation_numbers": "1,2",
+      "matlab_functions": "ProjectConfig / capsuleGeometry / elasticToBulkShear",
+      "atlas_page": "2",
+      "original_figure": "01_geometry.png",
+      "display_figure": "Native PowerPoint shapes",
+      "display_figure_sha256": "",
+      "preserved_exact_result": "D = 40.28 µm, h = 2.38 µm, b = 20.14 µm, a = 17.76 µm",
+      "evidence": "Archived analytical geometry and editable schematic"
+    },
+    {
+      "slide": 5,
+      "title": "Mode I Crack-Tip Stress Field",
+      "report_section": "5",
+      "report_pages": "6",
+      "equations_displayed": "(6) with plane-strain closure",
+      "derivations_preserved_externally": "(3–5, 7–8); displacement, strain, invariants and plane stress",
+      "all_original_equation_numbers": "3,4,5,6,7,8",
+      "matlab_functions": "williamsCrackField / principalStresses / finiteFieldValidity",
+      "atlas_page": "3",
+      "original_figure": "02_crack_field.png",
+      "display_figure": "figures_monochrome/williams.png",
+      "display_figure_sha256": "b02e2be961b0808d1e767c407f7e5dbd2501aa7ea558a4d0cab8e9edb0c4275d",
+      "preserved_exact_result": "K_I = 0.4213 MPa√m, r = 201.4 µm, p ≈ 11.84 MPa",
+      "evidence": "Archived analytical MATLAB curves and configured desktop benchmark"
+    },
+    {
+      "slide": 6,
+      "title": "Core–Shell–Matrix Stress Distribution",
+      "report_section": "6",
+      "report_pages": "7",
+      "equations_displayed": "(9); interface continuity stated in words",
+      "derivations_preserved_externally": "(10–13) boundary system and signed core pressure",
+      "all_original_equation_numbers": "9,10,11,12,13",
+      "matlab_functions": "solveThreeRegionHydrostatic / solveThreeRegionDeviatoric / crackTipShellStress",
+      "atlas_page": "7",
+      "original_figure": "06_three_region_stress.png",
+      "display_figure": "figures_original/06_display_06_three_region_stress.png",
+      "display_figure_sha256": "4f7711ef5662f7ce44f104979295b5e59bab31408142d3f72f75aba311c038f3",
+      "preserved_exact_result": "Desktop near-tip core pressure −7.3173277 MPa in model sign convention",
+      "evidence": "Archived numerical curves and accepted desktop analytical output"
+    },
+    {
+      "slide": 7,
+      "title": "Spherical Elastic Modes and Stress Reconstruction",
+      "report_section": "7",
+      "report_pages": "7–8",
+      "equations_displayed": "Legendre and displacement basis from §6; H from (14–15)",
+      "derivations_preserved_externally": "(14–15) component kernels; (16) shell quadrature weights; elastic-core system",
+      "all_original_equation_numbers": "14,15,16",
+      "matlab_functions": "threeRegionModeKernels / solveThreeRegionDeviatoric / solveEquilibrated / shellStressCoefficient / shellQuadrature",
+      "atlas_page": "6",
+      "original_figure": "05_C2_angular_response.png",
+      "display_figure": "figures_original/07_display_05_C2_angular_response.png",
+      "display_figure_sha256": "801a04545a2325f67c199ee57b9699fd195cc61cb397cf44206cf7242ec68358",
+      "preserved_exact_result": "Archived traction C₀ ≈ 8.3718 MPa and C₂ ≈ 0.4960 MPa",
+      "evidence": "Archived MATLAB traction reconstruction and analytical integration rule"
+    },
+    {
+      "slide": 8,
+      "title": "Weibull Model for Capsule Rupture",
+      "report_section": "8",
+      "report_pages": "9",
+      "equations_displayed": "(17–18) shell hazard and probability; Poisson encounter",
+      "derivations_preserved_externally": "(18) equivalent strength; (19–21) Mori–Tanaka moduli",
+      "all_original_equation_numbers": "17,18,19,20,21",
+      "matlab_functions": "encounterProbability / weibullFailure / weibullSizeEffect / volumetricWeibull / moriTanaka",
+      "atlas_page": "9",
+      "original_figure": "08_shell_failure_probability.png",
+      "display_figure": "figures_monochrome/weibull.png",
+      "display_figure_sha256": "122e6121e94ad28bdec6f520aa752a2801cca6e93222db39d166be577436200f",
+      "preserved_exact_result": "P_r = 1−e^(−1) ≈ 0.632 at H = 1",
+      "evidence": "Archived MATLAB point-Weibull sweep and analytical models"
+    },
+    {
+      "slide": 9,
+      "title": "Monte Carlo Capsule Population",
+      "report_section": "9",
+      "report_pages": "10",
+      "equations_displayed": "Gaussian copula, lognormal transform, SE",
+      "derivations_preserved_externally": "Lognormal moments, sample-volume statistics and spatial diagnostics",
+      "all_original_equation_numbers": "",
+      "matlab_functions": "CapsulePopulation.sample / monteCarloConvergence / rsaHardCore / pairCorrelation / ripleyK",
+      "atlas_page": "133",
+      "original_figure": "population_convergence.png",
+      "display_figure": "figures_monochrome/monte_carlo.png",
+      "display_figure_sha256": "6a38d745076e54a575c355af338ff15194f4360d40db2bf4b7989978ce579b9f",
+      "preserved_exact_result": "N = 100,000, mean 40.2036 µm, 95% half-width 0.06205 µm, correlation ≈ 0.589, slope −0.464",
+      "evidence": "Archived sampling result, report plot from saved MATLAB CSV"
+    },
+    {
+      "slide": 10,
+      "title": "Weibull Parameters Dominate Rupture Sensitivity",
+      "report_section": "10",
+      "report_pages": "11",
+      "equations_displayed": "(22) total-order index; Morris elementary effect",
+      "derivations_preserved_externally": "(22) first-order index and Latin hypercube construction",
+      "all_original_equation_numbers": "22",
+      "matlab_functions": "uncertaintyQuantification",
+      "atlas_page": "135",
+      "original_figure": "rupture_sensitivity.png",
+      "display_figure": "figures_monochrome/sensitivity.png",
+      "display_figure_sha256": "468cab3e36b25560c0118d3f00220d0475cb7cb617d09a9815e747ab5f5d34e7",
+      "preserved_exact_result": "Sobol ST_m = 0.8619875 and ST_σ0 = 0.5974154. Morris μ*_σ0 = 0.04443 and μ*_m = 0.03307",
+      "evidence": "Archived conditional sensitivity, report plot from saved MATLAB CSVs"
+    },
+    {
+      "slide": 11,
+      "title": "Capsule Design Optimization and Pareto Trade-Off",
+      "report_section": "11.1 and 11",
+      "report_pages": "12–13",
+      "equations_displayed": "(23) and volume fraction (2)",
+      "derivations_preserved_externally": "(24) normalized constraints and exact archive/desktop incumbents",
+      "all_original_equation_numbers": "23,24",
+      "matlab_functions": "designObjective / designOptimization / fmincon / gamultiobj / shcConditionalGrid",
+      "atlas_page": "129",
+      "original_figure": "design_screen.png",
+      "display_figure": "figures_monochrome/design.png",
+      "display_figure_sha256": "90755ec6d5acdeaaa08d979cc85749648c9c7848434b0b2f869389b577df51f0",
+      "preserved_exact_result": "Archived D/h/n = 76.3636 µm/6 µm/2×10¹¹ m⁻³, J = −0.0007198022. Desktop 60 µm/7.2 µm/10¹¹ m⁻³, J = −0.0006293867, 27 rows, six nondominated",
+      "evidence": "Archived and desktop calculations, report plot from saved MATLAB CSVs"
+    },
+    {
+      "slide": 12,
+      "title": "Weibull Strength Parameter Estimation",
+      "report_section": "12",
+      "report_pages": "14",
+      "equations_displayed": "(26–27), equivalent likelihood forms",
+      "derivations_preserved_externally": "(25) load-scaled hazard and stable interval form of (27)",
+      "all_original_equation_numbers": "25,26,27",
+      "matlab_functions": "WEIBULL_PARAMETER_ESTIMATION / exportSyntheticFitFixture / fminsearch",
+      "atlas_page": "",
+      "original_figure": "",
+      "display_figure": "Native PowerPoint shapes",
+      "display_figure_sha256": "",
+      "preserved_exact_result": "240 exact synthetic failures, σ₀ = 119.9955024 MPa, m = 4.012323834",
+      "evidence": "Desktop synthetic numerical fit and reproduced mathematical illustration"
+    },
+    {
+      "slide": 13,
+      "title": "ROMP Conversion and Network Growth",
+      "report_section": "13",
+      "report_pages": "15",
+      "equations_displayed": "(28), (31)",
+      "derivations_preserved_externally": "(29–30) catalyst/thermal states and Arrhenius model",
+      "all_original_equation_numbers": "28,29,30,31",
+      "matlab_functions": "shm.cure.rompHistory / ode15s / ROMP_PARAMETER_ESTIMATION / MODE_I_II_III_CALIBRATION",
+      "atlas_page": "139",
+      "original_figure": "synthetic_rates.png",
+      "display_figure": "figures_monochrome/cure.png",
+      "display_figure_sha256": "2be3b702282f5d83e717659bd5eb7fb4ceca6db137de04e60206cef201a3a40d",
+      "preserved_exact_result": "a ≈ 1×10⁻³ s⁻¹, b ≈ 5×10⁻⁴ s⁻¹",
+      "evidence": "Desktop synthetic ROMP effective-rate test, report plot from saved fit"
+    },
+    {
+      "slide": 14,
+      "title": "Synthetic Prediction Error",
+      "report_section": "14",
+      "report_pages": "16",
+      "equations_displayed": "(32) RMSE and MAE; MARE value",
+      "derivations_preserved_externally": "(32) MARE formula and covariance propagation",
+      "all_original_equation_numbers": "32",
+      "matlab_functions": "propagateParameterUncertainty / shcEvidenceCategory / shcHeldOutMetrics",
+      "atlas_page": "139",
+      "original_figure": "synthetic_rates.png",
+      "display_figure": "figures_monochrome/residual.png",
+      "display_figure_sha256": "43ebb5b9f73cfc4fa8c288cdaf5f8760ee82422245f8aca690f28e66ec64bb1a",
+      "preserved_exact_result": "40 times, RMSE 1.41607×10⁻¹¹, MAE 1.29594×10⁻¹¹, MARE 2.21358×10⁻¹¹",
+      "evidence": "Desktop held-out synthetic self-consistency test"
+    },
+    {
+      "slide": 15,
+      "title": "Shell Stress Results and Analytical Verification",
+      "report_section": "15.1 and 15",
+      "report_pages": "17–18",
+      "equations_displayed": "Saved sampled maxima and interface residual",
+      "derivations_preserved_externally": "Full limiting-case, Legendre and condition-number checks",
+      "all_original_equation_numbers": "",
+      "matlab_functions": "verifyThreeRegionLimits / regressionBenchmarks / shellGridConvergence / solveEquilibrated / principalStresses",
+      "atlas_page": "137",
+      "original_figure": "shell_loading_angles.png",
+      "display_figure": "figures_monochrome/principal_stress.png",
+      "display_figure_sha256": "9ab72fd45b9d08b349348a19e57e6702c1026dd1f3be98d285704ae3be3c6e15",
+      "preserved_exact_result": "16.8008718 MPa at 0° and 5.5828891 MPa at 90°, both at r/b ≈ 0.8818272. Residuals 5.95784×10⁻¹⁶ and 2.10044×10⁻¹⁶",
+      "evidence": "Accepted desktop analytical fields and software verification"
+    }
+  ]
+}

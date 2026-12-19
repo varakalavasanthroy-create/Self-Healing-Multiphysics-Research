@@ -1,0 +1,26 @@
+import os
+import traceback
+
+v04=r"C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04"
+with open(os.path.join(v04,"WORKBENCH_COUPLED_READY.log"),"w") as log:
+    try:
+        system=next(s for s in GetAllSystems() if "coupled 1.5 GPa load path" in s.DisplayText)
+        container=system.GetContainer(ComponentName="Setup")
+        analysis=container.GetMapdlSetup()
+        execution=container.GetSolutionSettings()
+        restraints=container.GetComponentSettingsForRsmDpUpdate()
+        analysis.WorkspaceMemory=2048
+        analysis.JobName="g01v04"
+        analysis.ReadStartAns=False
+        execution.Distributed=False
+        execution.Cores=2
+        restraints.LimitOnNumberOfCores=2
+        restraints.UseLimitOnNumberOfCores=True
+        log.write("Component=Setup\n")
+        log.write("Job=%s Cores=%s Distributed=%s Mode=%s Option=%s\n" % (
+            analysis.JobName,execution.Cores,execution.Distributed,execution.ExecutionMode,execution.UpdateOption))
+        assert execution.Cores==2 and not execution.Distributed and analysis.JobName=="g01v04"
+        Save(Overwrite=True)
+        log.write("Registered full SOLID187 and HSFLD242 input.\n")
+    except Exception:
+        log.write(traceback.format_exc())

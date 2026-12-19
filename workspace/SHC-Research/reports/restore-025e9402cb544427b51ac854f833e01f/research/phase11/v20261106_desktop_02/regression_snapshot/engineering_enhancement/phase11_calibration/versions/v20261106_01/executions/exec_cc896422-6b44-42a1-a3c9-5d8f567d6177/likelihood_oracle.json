@@ -1,0 +1,71 @@
+{
+  "sigma0_Pa": 4.0E+6,
+  "m": 2.9999999999999996,
+  "fixedV0_m3": 2E-15,
+  "initialLogLikelihood": -6.473630812873223,
+  "logLikelihood": -6.473630812873223,
+  "logContributions": [
+    -0.71074778926341364,
+    -5.2734374999999734,
+    -0.48944552360983612
+  ],
+  "capsuleCount": 3,
+  "exactCount": 1,
+  "rightCount": 1,
+  "intervalCount": 1,
+  "optimizerExitFlag": null,
+  "optimizer": {},
+  "provenance": "SYNTHETIC_TEST_ONLY",
+  "scientificValidation": "NOT_ESTABLISHED",
+  "confidenceIntervals": "NOT_COMPUTED: require batch-aware profile/bootstrap and measurement-error analysis",
+  "applicability": "Independent capsules; proportional elastic pre-failure stress maps; monotone load; reviewed censoring/competing-risk assumptions",
+  "status": "SYNTHETIC_SOFTWARE_VERIFICATION",
+  "input": [
+    {
+      "capsule_id": "a",
+      "event": "exact",
+      "loadLower_N": 2,
+      "loadUpper_N": 2,
+      "referenceLoad_N": 1,
+      "referenceStress_Pa": [
+        1.0E+6,
+        2.0E+6
+      ],
+      "volumeWeights_m3": [
+        1E-15,
+        3E-15
+      ]
+    },
+    {
+      "capsule_id": "b",
+      "event": "right",
+      "loadLower_N": 3,
+      "loadUpper_N": null,
+      "referenceLoad_N": 1,
+      "referenceStress_Pa": [
+        1.0E+6,
+        2.0E+6
+      ],
+      "volumeWeights_m3": [
+        1E-15,
+        3E-15
+      ]
+    },
+    {
+      "capsule_id": "c",
+      "event": "interval",
+      "loadLower_N": 1,
+      "loadUpper_N": 2,
+      "referenceLoad_N": 1,
+      "referenceStress_Pa": [
+        1.0E+6,
+        2.0E+6
+      ],
+      "volumeWeights_m3": [
+        1E-15,
+        3E-15
+      ]
+    }
+  ],
+  "note": "SYNTHETIC_TEST_ONLY; no material observations"
+}

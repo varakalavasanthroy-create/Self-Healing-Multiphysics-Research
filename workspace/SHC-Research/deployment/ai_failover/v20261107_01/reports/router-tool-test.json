@@ -1,0 +1,40 @@
+{
+  "response": {
+    "id": "chatcmpl-387",
+    "object": "chat.completion",
+    "created": 1794033771,
+    "model": "gemma4:e4b",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "tool_calls",
+        "message": {
+          "role": "assistant",
+          "content": "",
+          "reasoning_content": "The user wants to call the `get_research_status` tool with a specific `case_id`, which is \"SHC-SMOKE\".\nI need to use the `get_research_status` function and pass \"SHC-SMOKE\" as the `case_id` argument.\nThe instruction \"Do not guess\" confirms I should only use the provided information and the available tool.",
+          "tool_calls": [
+            {
+              "id": "call_lgyct28t",
+              "index": 0,
+              "type": "function",
+              "function": {
+                "name": "get_research_status",
+                "arguments": "{\"case_id\":\"SHC-SMOKE\"}"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2083,
+      "completion_tokens": 111,
+      "total_tokens": 2194,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "system_fingerprint": "fp_ollama"
+  },
+  "wall_seconds": 17.140999999995984
+}

@@ -1,0 +1,47 @@
+{
+  "decision": "PASS_SYNTHETIC_PROJECT_LOCAL_CLI_SMOKE",
+  "npm_package": "@axiomcode/code-graph@0.2.3",
+  "upstream_release_commit": "044d024fd47368c4b996dc220db10190ca5f3936",
+  "npm_package_integrity": "sha512-FXYP9ey5uBtESkfTwZmKxjgzDuaIsKVyXRj0O2QjdOTAeMNhrFCsrw+9CJ68Gs3ff+mX15fqaeyvZCHTnnZfhA==",
+  "index_inputs": [
+    "main.py",
+    "operations.py"
+  ],
+  "resolved_call": {
+    "caller": "main.compute",
+    "caller_file": "main.py",
+    "callee": "operations.double",
+    "callee_file": "operations.py",
+    "tier": "known_edge"
+  },
+  "commands": [
+    {
+      "label": "VERSION",
+      "command": "axiomcode --version",
+      "exit_code": 0
+    },
+    {
+      "label": "INDEX",
+      "command": "axiomcode index --lang python",
+      "exit_code": 0
+    },
+    {
+      "label": "PATH",
+      "command": "axiomcode path compute double --no-refresh",
+      "exit_code": 0
+    }
+  ],
+  "graph_integrity_check": "ok",
+  "global_setting_changes": false,
+  "hooks_or_mcp_registered": false,
+  "research_files_indexed": 0,
+  "token_or_account_quota_change_measured": false,
+  "sha256": {
+    "fixture/main.py": "392f56fa12270ec117bdfb8c6fa7b7726fdda56263d3522543291bcf15ecc2fb",
+    "fixture/operations.py": "493602d675e99ffc8f6e51f9b436b0138dbef4f6504f54a94e3e534939d4fa2a",
+    "fixture/.axiomcode/out/python/graph.sqlite": "28d4ce4242355fd2066472cb0a644aff818637a984cafdef9e82508cdd22ab8d",
+    "COMMAND_RESULTS.json": "240b9d31ad94d1f3fc605edbdb50cc0b1d4124a44ae388bc37223aa4890df94f",
+    "PATH.stdout.log": "2dbdc054cba1ec17004af4cc6b00d95b56726bb283e1a879ebbaaf13821d00aa",
+    "engine/package-lock.json": "166baf4418dede96ea7b43d91fa1acfefba4e55b8aa40c6537b7a8d311d999f5"
+  }
+}

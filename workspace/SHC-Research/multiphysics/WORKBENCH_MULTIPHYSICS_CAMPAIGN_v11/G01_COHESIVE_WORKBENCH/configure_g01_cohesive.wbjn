@@ -1,0 +1,41 @@
+import hashlib
+import json
+import os
+import traceback
+
+work = r"C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_WORKBENCH"
+project = os.path.join(work, "G01_Cohesive_V11.wbpj")
+manifest = json.load(open(os.path.join(work, "G01_COHESIVE_WORKBENCH_PLAN.json")))
+assert not GetAllSystems() and not os.path.exists(project)
+mesh = r"C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/FULL_NEWTON_RETRY/G01_L0_native_solids.cdb"
+with open(mesh,"rb") as f:
+    assert hashlib.sha256(f.read()).hexdigest() == manifest["original_mesh_sha256"]
+
+with open(os.path.join(work,"WORKBENCH_G01_COHESIVE_PREPROCESS.log"),"w") as out:
+    try:
+        Save(FilePath=project)
+        external=GetTemplate(TemplateName="External Model").CreateSystem()
+        external.DisplayText="V10 verified G01 solid mesh and crack"
+        intake=external.GetContainer(ComponentName="Setup")
+        intake.AddDataFile(FilePath=mesh)
+        intake.GetExternalModelData().FilesData[0].GetDataProperty().SetUnitSystem(System="MKS_STANDARD")
+        structural=GetTemplate(TemplateName="Static Structural",Solver="ANSYS").CreateSystem(Position="Right",RelativeTo=external)
+        structural.DisplayText="G01 conditional Mode I matrix cohesive plane"
+        setup=external.GetComponent(Name="Setup")
+        setup.TransferData(TargetComponent=structural.GetComponent(Name="Model"))
+        setup.TransferData(TargetComponent=structural.GetComponent(Name="Engineering Data"))
+        setup.Update(AllDependencies=True)
+        structural.GetComponent(Name="Engineering Data").Update(AllDependencies=True)
+        ed=structural.GetContainer(ComponentName="Engineering Data")
+        mat=ed.CreateMaterial(Name="PMMA - V10 fixed-crack match")
+        elastic=mat.CreateProperty(Name="Elasticity",Behavior="Isotropic",Qualifiers={"Definition":"","Behavior":"Isotropic"})
+        elastic.SetData(Variables=["Young's Modulus","Poisson's Ratio"],Values=[["2386 [MPa]"],["0.37"]])
+        structural.GetComponent(Name="Model").Update(AllDependencies=True)
+        Save(Overwrite=True)
+        model=structural.GetContainer(ComponentName="Model")
+        model.Edit(Interactive=True)
+        model.SendCommand(Language="Python",Command="work=r'"+work+"';execfile(r'"+work+"/configure_g01_cohesive_mechanical.py')")
+        Save(Overwrite=True)
+        out.write("Configured the native G01 model and saved the Mechanical preview. No solve dispatched.\n")
+    except Exception:
+        out.write(traceback.format_exc())

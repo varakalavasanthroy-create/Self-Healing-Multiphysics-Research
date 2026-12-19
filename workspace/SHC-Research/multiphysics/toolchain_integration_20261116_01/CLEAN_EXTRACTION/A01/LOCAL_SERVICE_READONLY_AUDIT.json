@@ -1,0 +1,57 @@
+{
+  "listeners": [
+    {
+      "address": "127.0.0.1",
+      "port": 11434,
+      "pid": 0
+    },
+    {
+      "address": "127.0.0.1",
+      "port": 4200,
+      "pid": 0
+    }
+  ],
+  "process_names_only": [
+    {
+      "pid": 660,
+      "name": "openclaw-session-host.exe"
+    },
+    {
+      "pid": 8564,
+      "name": "netbird.exe"
+    },
+    {
+      "pid": 19320,
+      "name": "openclaw-session-host.exe"
+    },
+    {
+      "pid": 19572,
+      "name": "openclaw-session-host.exe"
+    },
+    {
+      "pid": 26160,
+      "name": "openclaw.exe"
+    },
+    {
+      "pid": 35984,
+      "name": "ollama.exe"
+    },
+    {
+      "pid": 40152,
+      "name": "ollama app.exe"
+    }
+  ],
+  "health": {
+    "Prefect": {
+      "status": 200,
+      "body": "true",
+      "url": "http://127.0.0.1:4200/api/health"
+    }
+  },
+  "authentication_environment_presence_only": {
+    "PREFECT_API_AUTH_STRING": false,
+    "PREFECT_API_KEY": false
+  },
+  "settings_changed": false,
+  "secret_values_collected": false
+}

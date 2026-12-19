@@ -1,0 +1,35 @@
+{
+  "classification": "Independent stationary wetting-slug fixture on the unchanged full A03 native geometry.",
+  "restart_production": false,
+  "mesh_control_change": "Existing L2 mesh only. Preserve fluid physics, contact angle and solver controls.",
+  "registered_mesh_cells": 33449,
+  "prior_l2_setup_attempt": "L2_CASE stopped before advancement because the parser pinned L1 face counts.",
+  "qualified_original_checkpoint": {
+    "step": 10,
+    "time_s": 1.5e-08,
+    "last_iteration": 596,
+    "iteration_delta": 34,
+    "residuals": [
+      9.8533e-06,
+      9.1413e-09,
+      6.6683e-09
+    ],
+    "terminal_converged_marker": true,
+    "passed": true
+  },
+  "qualified_checkpoint_sha256": {
+    "FLUENT_PRESSURE_AMG_PROBE/accepted_step_10.cas.h5": "86de8624b97aeab884e5fd2df0e7e7c291bec6738544026ffe805f753f54f127",
+    "FLUENT_PRESSURE_AMG_PROBE/accepted_step_10.dat.h5": "7cd2707a04b1e844959cdceb96dd22846886555668ea84cf50f12c6a231591fd"
+  },
+  "geometry_reference_sha256": "74d61c3978bbb12a45f2d2209542c8af8a67693a8ec6f3d8f957f5cd1ecc5f54",
+  "vof_initialization_sha256": "307b98138e5650207a65c2c854d59980a804b75db755a3e19e192e9e54cfefda",
+  "time_step_s": 1.5e-09,
+  "max_iterations": 400,
+  "step_count": 1,
+  "available_RAM_bytes": 17512394752,
+  "retained_continuity_and_momentum_limit": 1e-05,
+  "bulk_pressure_jump_relative_limit": 0.05,
+  "liquid_inventory_relative_limit": 0.001,
+  "earlier_interface_diagnostic_speed_ceiling_m_s": 0.08,
+  "scope_limit": "One initial transition from an equilibrium analytic shape. It cannot establish long-time static equilibrium or A03 continuation."
+}

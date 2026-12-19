@@ -1,0 +1,31 @@
+{
+  "analysis": "Static Structural", 
+  "working_dir": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v08\\G01_Mode_I_V08_files\\dp0\\SYS-1\\MECH\\", 
+  "native_core_in_import": false, 
+  "nodes": 155241, 
+  "elements": 105591, 
+  "boundary_objects": [
+    {
+      "name": "Analysis Settings", 
+      "type": "ANSYSAnalysisSettings"
+    }, 
+    {
+      "name": "Solution", 
+      "type": "Solution"
+    }
+  ], 
+  "input_exported": true, 
+  "material_bodies": [
+    {
+      "name": "Solid Body 1(G01 V07 archive solid connectivity)", 
+      "material": "MAT1 (Setup, File1)", 
+      "id": 22
+    }, 
+    {
+      "name": "Solid Body 2(G01 V07 archive solid connectivity)", 
+      "material": "MAT2 (Setup, File1)", 
+      "id": 24
+    }
+  ], 
+  "native_gui": true
+}

@@ -1,0 +1,1 @@
+The initial deck extraction expected explicitly numbered EN commands. The source uses 768 sequential E commands. The input guard correctly stopped before any native launch. The corrected extraction preserves those E commands and their ordering.

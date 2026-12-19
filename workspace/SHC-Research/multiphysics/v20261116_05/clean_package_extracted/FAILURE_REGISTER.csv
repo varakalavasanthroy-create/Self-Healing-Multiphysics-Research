@@ -1,0 +1,6 @@
+gate,outcome,reason,evidence
+official_VM256_2D_POST1,REJECTED,"No SET,LAST; native warnings/no crack tip data and zero parameters. Corrected fresh SET_A02 retained separately.",official_VM256_2D/crack.err
+initial_heavy_guard,BLOCKED_THEN_CLEARED,Two pre-existing Fluent processes were left untouched; later guard recheck passed before any native launch.,INITIAL_RESOURCE_GUARD_FINDING.json
+native_CINT_membership,BLOCKED,Member lists remain empty; independent alternative qualifies only homogeneous integral method.,FRACTURE_ADMISSION.json
+historical_contact,BLOCKED,2GPa unqualified shear trials; missing native contact pressure/status; common1.5GPa preparation only.,CONTACT_PREPARATION/historical_gap_screen.json
+capsule_rupture_release,BLOCKED,Intact6.000078um ligament and no calibrated breach mechanism; no production Fluent.,CONTACT_PREPARATION/workflow.json

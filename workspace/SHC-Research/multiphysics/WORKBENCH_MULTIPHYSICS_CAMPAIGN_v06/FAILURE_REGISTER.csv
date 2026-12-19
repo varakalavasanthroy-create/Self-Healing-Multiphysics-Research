@@ -1,0 +1,13 @@
+scope,outcome,observed,required,scientific_dependency,evidence
+Gate 6A original,REJECTED,"Full-patch L1 12.7342%; L2 17.4857%; Linfinity 55.1986%",5% for each full-patch norm,General active contact qualification,DETERMINISTIC_GATE_READBACK.json
+G01 local fracture,UNQUALIFIED,Only a stationary window derivative is admitted,Resolved local front driving quantity or an independently verified calibrated evolution method,Stage 7,MODE_I_NUMERICAL_ADMISSION.json
+G01 target epoxy fracture calibration,BLOCKED,EPON 828 DETA range is a conditional comparator,Matched resin and cure records and valid Mode I resistance,Physical initiation,EPOXY_FRACTURE_PROPERTY_EVIDENCE.csv
+G01 shell failure and interface,BLOCKED,Target strength and interface damage law missing,Matched shell and interface characterization,Stage 8,EPOXY_FRACTURE_PROPERTY_EVIDENCE.csv
+G01 geometry transfer,BLOCKED,Approximately 6 um intact ligament,Actual breach and hydraulic connectivity,Stages 9 and 10,MODE_I_NUMERICAL_ADMISSION.json
+G01 sparse solver warnings,OPEN,Pivoting and low reference-force warnings in both cases,Retain uncertainty and evaluate before extending loading or changing the model,Numerical scope,G01_V06_SCALING.json
+A03 explicit VOF every iteration,REJECTED,Continuity 1.7619 at 16.5 ns,1e-5 continuity plus momentum and phase verification,Prescribed-opening continuation,A03_VOF_EACH_ITERATION_01/EXECUTION.json
+A03 implicit VOF Compressive,REJECTED,Continuity 0.53635 at 16.5 ns,1e-5 continuity plus momentum and phase verification,Prescribed-opening continuation,A03_VOF_IMPLICIT_COMPRESSIVE_02/EXECUTION.json
+A03 phase flux integral,UNRESOLVED,Native instantaneous phase flux with independent two-sample quadrature,Supported solver-accumulated transport with matching substep phase inventory,Local phase conservation,A03_VOF_IMPLICIT_COMPRESSIVE_02/PHASE_FLUX_EVIDENCE.json
+A03 vent validation,UNRESOLVED,Reverse flow on 15 vent faces in both trials,Vent meniscus pressure and wall-wetting balance and convergence,Three-grid and timestep comparisons,A03_VOF_IMPLICIT_COMPRESSIVE_02/native.trn
+Curing and recovery,BLOCKED,Target material and healing data unestablished,Calibrated cure and healed-material laws,Stages 12 and 13,SCIENTIFIC_ADMISSION_STATUS.json
+Experimental validation,NONE,No matching independent experimental observations,Independent applicable measured data,Stage 14,SCIENTIFIC_ADMISSION_STATUS.json

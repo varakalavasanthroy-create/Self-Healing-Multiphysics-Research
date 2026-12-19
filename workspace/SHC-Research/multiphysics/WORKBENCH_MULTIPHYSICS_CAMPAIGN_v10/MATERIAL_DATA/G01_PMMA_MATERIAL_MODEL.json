@@ -1,0 +1,104 @@
+{
+  "project": "SHC-Research",
+  "campaign": "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10",
+  "case_id": "G01_C01_M1",
+  "target": {
+    "matrix": "epoxy",
+    "matrix_grade_and_cure": null,
+    "shell": "PMMA",
+    "shell_manufacturing_and_grade": null,
+    "capsule_outer_diameter_m": 0.00018,
+    "capsule_thickness_m": 1.8e-06,
+    "project_core_proposal": "DCPD",
+    "core_grade_and_composition": null,
+    "core_catalyst": null,
+    "model_bulk_Pa": 1500000000.0
+  },
+  "retained_assignments": {
+    "matrix_Youngs_modulus_Pa": 3400000000.0,
+    "matrix_nu": 0.35,
+    "shell_Youngs_modulus_Pa": 3120000000.0,
+    "shell_nu": 0.37,
+    "core_rho_kg_m3": 970
+  },
+  "available_checks_for_same_model": {
+    "mode_I_neat_epoxy_comparator_KIc_Pa_sqrt_m": [
+      510000.0,
+      590000.0
+    ],
+    "mode_I_neat_epoxy_comparator_G_plane_strain_J_m2": [
+      65.21078571428572,
+      92.56295454545455
+    ],
+    "PMMA_bulk_comparator_E_Pa": 2450000000.0,
+    "PMMA_bulk_comparator_nu": 0.4,
+    "PMMA_bulk_comparator_UTS_Pa": 53500000.0,
+    "PMMA_bulk_comparator_KIc_Pa_sqrt_m": 1620000.0,
+    "PMMA_bulk_comparator_GIc_plane_strain_J_m2": 899.7942857142857,
+    "PMMA_bulk_comparator_GIc_plane_stress_J_m2": 1071.1836734693877,
+    "PMMA_bulk_comparator_elastic_stress_at_UTS_over_E": 0.021836734693877553,
+    "PMMA_bulk_comparator_KIc_over_UTS_squared_scale_m": 0.0009169010393920866,
+    "PMMA_capsule_prime_vertical_strain_comparator": [
+      0.02,
+      0.026
+    ],
+    "epoxy_PMMA_interface_coupon_G1c_J_m2": 47.3,
+    "epoxy_PMMA_interface_coupon_mode_mixity_lambda": 0.33,
+    "epoxy_PMMA_interface_coupon_phase_angle_len_m": 0.001,
+    "epoxy_PMMA_interface_coupon_nominal_lap_shear_mean_Pa": 11000000.0,
+    "epoxy_PMMA_interface_coupon_nominal_lap_shear_sd_Pa": 1450000.0,
+    "DCPD94_grade_dynamic_viscosity_20C_Pa_s": 0.004,
+    "DCPD94_grade_equilibrium_vapor_pressure_20C_Pa": 186
+  },
+  "target_calibrated_values_missing": [
+    "matrix crack initiation and damage evolution",
+    "PMMA shell failure law under G01 loading and actual core exposure",
+    "matrix–PMMA interface normal/shear traction–separation law",
+    "actual core chemistry grade and PVT or acoustic compressibility",
+    "wetting/transport and reaction setup for actual liquid grade and catalyst",
+    "cure and post-healing mechanical response"
+  ],
+  "gate_scope": "Original epoxy–PMMA G01 only. Literature checks remain quantity- and geometry-specific. No competing formulation or admission.",
+  "source_pins": [
+    {
+      "path": "config/matlab18_target_inputs.template.json",
+      "sha256": "27e8460a1c64291f9066f9c08234bc1b76751e38bb8c115eab47c9d966512142",
+      "bytes": 1716
+    },
+    {
+      "path": "materials/candidates.json",
+      "sha256": "d46983cfa4dfb58ef902c90b911fcf8b00b5148597c8c3e569925de5bff4f858",
+      "bytes": 532
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/MATERIAL_FRACTURE/MATERIAL_REFERENCE_V09.json",
+      "sha256": "9edc9be10e95b09b8d59e403b7325bb59b069cce400955336a41370ac2387062",
+      "bytes": 5076
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/CAVITY_INPUTS.json",
+      "sha256": "1b38cc46b4d0d1582d8ed20e110d0ab58c1e6a8b2e1ab45fc96be0c66ce3c0ff",
+      "bytes": 2701
+    },
+    {
+      "path": "research/literature/v20261108_corpus_01/PARAMETER_EVIDENCE_REGISTER.csv",
+      "sha256": "5fafb08a07f56122fb7e308d8c8da905270930c2147ee710977b0077820884cd",
+      "bytes": 5471
+    },
+    {
+      "path": "imports/analytical-9e20085dd0f6/research/PAPER_BY_PAPER_EXTRACTION/F26_la0c00399.pdf.md",
+      "sha256": "d3c0b84005d89b042c04e7bbb74a9ed57f23bac7e5373b97d3e11d22c0f9351a",
+      "bytes": 50154
+    },
+    {
+      "path": "research/phase11/v20261106_desktop_02/sources/Shell_DCPD94_rev7.pdf",
+      "sha256": "9f5eb51460c4f97d78333130aa0d55d260fc2e6f9e72d0f8d43649e61a9a58f2",
+      "bytes": 348444
+    },
+    {
+      "path": "research/literature/v20261109_master_01/CURRENT_RESULTS_AND_BLOCKERS.md",
+      "sha256": "df167bdb28e72d993d875dfc7bb361ecc2e74e175d357e5aa04e7da56a53ce04",
+      "bytes": 8011
+    }
+  ]
+}

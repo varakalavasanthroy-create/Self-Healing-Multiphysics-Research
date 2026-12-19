@@ -1,0 +1,1118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "provenance": {
+      "type": "string",
+      "enum": [
+        "UNMEASURED_TEMPLATE",
+        "IMPORTED_REAL",
+        "SYNTHETIC_TEST_ONLY"
+      ]
+    },
+    "scientific_validation_status": {
+      "const": "NOT_VALIDATED"
+    },
+    "formulation": {
+      "type": "object",
+      "properties": {
+        "formulation_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "OPEN",
+            "CANDIDATE",
+            "FINALIZED"
+          ]
+        },
+        "matrix_batch_and_cure_record_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "pmma_shell_record_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "dcpd_supplier_grade_lot": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "endo_mole_fraction_within_dcpd": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "exo_mole_fraction_within_dcpd": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "feedstock_dcpd_purity_mass_fraction": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "core_component_mass_fractions": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "required": [
+                "dcpd"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "inhibitor_identity": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "inhibitor_mass_fraction_core": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "catalyst_identity": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "catalyst_generation_or_not_applicable": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "catalyst_lot": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "catalyst_loading_mass_fraction": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "catalyst_loading_basis": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "active_fraction": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "active_concentration_mol_m3": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "active_concentration_phase_basis": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "catalyst_location": {
+          "anyOf": [
+            {
+              "type": "string",
+              "enum": [
+                "matrix",
+                "shell",
+                "core",
+                "separate_phase",
+                "other"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "catalyst_spatial_activity_trace_record_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "storage_and_exposure_record_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "selection_rationale_record_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "finalized_by": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "finalized_at_utc": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "formulation_id",
+        "status",
+        "matrix_batch_and_cure_record_id",
+        "pmma_shell_record_id",
+        "dcpd_supplier_grade_lot",
+        "endo_mole_fraction_within_dcpd",
+        "exo_mole_fraction_within_dcpd",
+        "feedstock_dcpd_purity_mass_fraction",
+        "core_component_mass_fractions",
+        "inhibitor_identity",
+        "inhibitor_mass_fraction_core",
+        "catalyst_identity",
+        "catalyst_generation_or_not_applicable",
+        "catalyst_lot",
+        "catalyst_loading_mass_fraction",
+        "catalyst_loading_basis",
+        "active_fraction",
+        "active_concentration_mol_m3",
+        "active_concentration_phase_basis",
+        "catalyst_location",
+        "catalyst_spatial_activity_trace_record_id",
+        "storage_and_exposure_record_id",
+        "selection_rationale_record_id",
+        "evidence_ids",
+        "finalized_by",
+        "finalized_at_utc"
+      ],
+      "additionalProperties": false
+    },
+    "tables": {
+      "type": "object",
+      "properties": {
+        "specimens": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "specimen_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "batch_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "formulation_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "stage": {
+                "type": "string",
+                "enum": [
+                  "geometry",
+                  "rupture",
+                  "release",
+                  "cure",
+                  "fracture"
+                ]
+              },
+              "role": {
+                "type": "string",
+                "enum": [
+                  "pilot",
+                  "calibration",
+                  "held_out"
+                ]
+              },
+              "block_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "family": {
+                "type": "string",
+                "minLength": 1
+              },
+              "assignment_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "assignment_frozen_utc": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "specimen_id",
+              "batch_id",
+              "formulation_id",
+              "stage",
+              "role",
+              "block_id",
+              "family",
+              "assignment_record_id",
+              "assignment_frozen_utc"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "runs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "run_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "specimen_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "test_start_utc": {
+                "type": "string",
+                "minLength": 1
+              },
+              "protocol_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "environment_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "operator_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "run_id",
+              "specimen_id",
+              "test_start_utc",
+              "protocol_record_id",
+              "environment_record_id",
+              "operator_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "calibrations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "calibration_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "instrument_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "instrument",
+                  "derived_reduction"
+                ]
+              },
+              "quantity": {
+                "type": "string",
+                "minLength": 1
+              },
+              "unit": {
+                "type": "string",
+                "minLength": 1
+              },
+              "valid_from_utc": {
+                "type": "string",
+                "minLength": 1
+              },
+              "valid_to_utc": {
+                "type": "string",
+                "minLength": 1
+              },
+              "range_min": {
+                "type": "number"
+              },
+              "range_max": {
+                "type": "number"
+              },
+              "standard_uncertainty": {
+                "type": "number",
+                "minimum": 0
+              },
+              "parent_calibration_ids": {
+                "type": "string"
+              },
+              "method_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "certificate_path": {
+                "type": "string",
+                "minLength": 1
+              },
+              "certificate_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            },
+            "required": [
+              "calibration_id",
+              "instrument_id",
+              "kind",
+              "quantity",
+              "unit",
+              "valid_from_utc",
+              "valid_to_utc",
+              "range_min",
+              "range_max",
+              "standard_uncertainty",
+              "parent_calibration_ids",
+              "method_record_id",
+              "certificate_path",
+              "certificate_sha256"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "protocol_records": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "kind": {
+                "type": "string",
+                "minLength": 1
+              },
+              "method": {
+                "type": "string",
+                "minLength": 1
+              },
+              "raw_data_path": {
+                "type": "string",
+                "minLength": 1
+              },
+              "raw_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "review_status": {
+                "type": "string",
+                "enum": [
+                  "PENDING",
+                  "REVIEWED"
+                ]
+              },
+              "reviewer": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "record_id",
+              "kind",
+              "method",
+              "raw_data_path",
+              "raw_sha256",
+              "review_status",
+              "reviewer"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "catalyst_location_trace": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "trace_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "formulation_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "batch_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "section_sample_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "phase": {
+                "type": "string",
+                "enum": [
+                  "matrix",
+                  "shell",
+                  "core",
+                  "separate_phase",
+                  "other"
+                ]
+              },
+              "state": {
+                "type": "string",
+                "enum": [
+                  "fresh",
+                  "post_matrix_cure",
+                  "post_storage",
+                  "post_rupture"
+                ]
+              },
+              "location_geometry_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "registration_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "total_catalyst_assay_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "functional_activity_assay_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "detection_limit_and_recovery_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "raw_data_path": {
+                "type": "string",
+                "minLength": 1
+              },
+              "raw_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            },
+            "required": [
+              "trace_id",
+              "formulation_id",
+              "batch_id",
+              "section_sample_id",
+              "phase",
+              "state",
+              "location_geometry_record_id",
+              "registration_record_id",
+              "total_catalyst_assay_record_id",
+              "functional_activity_assay_record_id",
+              "detection_limit_and_recovery_record_id",
+              "raw_data_path",
+              "raw_sha256"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "observations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "observation_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "run_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sample_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "observable": {
+                "type": "string",
+                "enum": [
+                  "outer_radius",
+                  "inner_radius",
+                  "shell_thickness",
+                  "force",
+                  "displacement",
+                  "loading_rate",
+                  "temperature",
+                  "core_absolute_pressure",
+                  "shell_failure_stress",
+                  "interface_failure_stress",
+                  "neck_radius",
+                  "neck_length",
+                  "normal_gap",
+                  "hydraulic_aperture",
+                  "front_position",
+                  "wet_area",
+                  "connected_area",
+                  "initial_mass",
+                  "reservoir_mass",
+                  "neck_mass",
+                  "crack_mass",
+                  "external_loss_mass",
+                  "cumulative_in_mass",
+                  "cumulative_out_mass",
+                  "gas_absolute_pressure",
+                  "density",
+                  "advancing_contact_angle",
+                  "receding_contact_angle",
+                  "surface_tension",
+                  "viscosity",
+                  "heat_flow",
+                  "heat_conversion",
+                  "romp_conversion",
+                  "network_conversion",
+                  "storage_modulus",
+                  "loss_modulus",
+                  "frequency",
+                  "induction_time",
+                  "gel_time",
+                  "reaction_heat",
+                  "active_catalyst_concentration",
+                  "active_fraction",
+                  "crack_length",
+                  "front_coordinate",
+                  "torque",
+                  "rotation",
+                  "normal_contact_force",
+                  "sliding_displacement",
+                  "KI",
+                  "KII",
+                  "KIII",
+                  "GI",
+                  "GII",
+                  "GIII",
+                  "Gtotal",
+                  "GIc",
+                  "GIIc",
+                  "GIIIc",
+                  "Gc_mixed",
+                  "elastic_modulus",
+                  "poisson_ratio",
+                  "bonded_area_fraction"
+                ]
+              },
+              "time_s": {
+                "type": "number",
+                "minimum": 0
+              },
+              "value": {
+                "type": "number"
+              },
+              "unit": {
+                "type": "string",
+                "minLength": 1
+              },
+              "standard_uncertainty": {
+                "type": "number",
+                "minimum": 0
+              },
+              "calibration_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "raw_data_path": {
+                "type": "string",
+                "minLength": 1
+              },
+              "raw_sha256": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            },
+            "required": [
+              "observation_id",
+              "run_id",
+              "sample_id",
+              "observable",
+              "time_s",
+              "value",
+              "unit",
+              "standard_uncertainty",
+              "calibration_id",
+              "raw_data_path",
+              "raw_sha256"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "capsule_tests": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "run_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "loading_method": {
+                "type": "string",
+                "minLength": 1
+              },
+              "geometry_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "stress_conversion_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "contact_friction_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "initiation_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "outcome": {
+                "type": "string",
+                "enum": [
+                  "shell_rupture",
+                  "interface_debond",
+                  "no_event",
+                  "ambiguous",
+                  "other"
+                ]
+              },
+              "censoring": {
+                "type": "string",
+                "enum": [
+                  "none",
+                  "right",
+                  "left",
+                  "interval"
+                ]
+              },
+              "lower_bound_observation_id": {
+                "type": "string"
+              },
+              "upper_bound_observation_id": {
+                "type": "string"
+              },
+              "exclusion_reason": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "run_id",
+              "loading_method",
+              "geometry_record_id",
+              "stress_conversion_record_id",
+              "contact_friction_record_id",
+              "initiation_record_id",
+              "outcome",
+              "censoring",
+              "lower_bound_observation_id",
+              "upper_bound_observation_id",
+              "exclusion_reason"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "release_tests": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "run_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "geometry_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "synchronization_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "wetting_surface_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "vent_state": {
+                "type": "string",
+                "enum": [
+                  "vented",
+                  "sealed",
+                  "controlled"
+                ]
+              },
+              "liquid_access": {
+                "type": "string",
+                "enum": [
+                  "connected",
+                  "blocked",
+                  "uncertain"
+                ]
+              },
+              "pressure_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "control": {
+                "type": "string",
+                "enum": [
+                  "nonreacting",
+                  "reacting",
+                  "smooth_closed",
+                  "known_gap"
+                ]
+              },
+              "mass_ledger_record_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "run_id",
+              "geometry_record_id",
+              "synchronization_record_id",
+              "wetting_surface_record_id",
+              "vent_state",
+              "liquid_access",
+              "pressure_record_id",
+              "control",
+              "mass_ledger_record_id"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "cure_tests": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "run_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "method": {
+                "type": "string",
+                "enum": [
+                  "DSC_dynamic",
+                  "DSC_isothermal",
+                  "spectroscopy",
+                  "rheometry",
+                  "activity_assay"
+                ]
+              },
+              "temperature_schedule_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "active_assay_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "contact_time_zero_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "baseline_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "gel_criterion_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "postgel_window_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "catalyst_contact_method": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "run_id",
+              "method",
+              "temperature_schedule_record_id",
+              "active_assay_record_id",
+              "contact_time_zero_record_id",
+              "baseline_record_id",
+              "gel_criterion_record_id",
+              "postgel_window_record_id",
+              "catalyst_contact_method"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "fracture_tests": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "run_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "pair_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "geometry_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "mode_partition_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "declared_mode": {
+                "type": "string",
+                "enum": [
+                  "I",
+                  "II",
+                  "III",
+                  "I-II",
+                  "I-III",
+                  "II-III",
+                  "I-II-III"
+                ]
+              },
+              "state": {
+                "type": "string",
+                "enum": [
+                  "virgin",
+                  "damaged",
+                  "healed"
+                ]
+              },
+              "control": {
+                "type": "string",
+                "enum": [
+                  "target",
+                  "no_agent",
+                  "no_catalyst",
+                  "external_agent",
+                  "capsule_free",
+                  "reassembled_unhealed"
+                ]
+              },
+              "criterion": {
+                "type": "string",
+                "enum": [
+                  "initiation",
+                  "propagation"
+                ]
+              },
+              "crack_front_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "contact_friction_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "healing_history_record_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "fracture_path_record_id": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "run_id",
+              "pair_id",
+              "geometry_record_id",
+              "mode_partition_record_id",
+              "declared_mode",
+              "state",
+              "control",
+              "criterion",
+              "crack_front_record_id",
+              "contact_friction_record_id",
+              "healing_history_record_id",
+              "fracture_path_record_id"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "specimens",
+        "runs",
+        "calibrations",
+        "protocol_records",
+        "catalyst_location_trace",
+        "observations",
+        "capsule_tests",
+        "release_tests",
+        "cure_tests",
+        "fracture_tests"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "provenance",
+    "scientific_validation_status",
+    "formulation",
+    "tables"
+  ],
+  "additionalProperties": false
+}

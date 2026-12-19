@@ -1,0 +1,92 @@
+{
+  "label": "phase12_18",
+  "matlabVersion": "26.1.0.3346908 (R2026a) Update 5",
+  "executedAtUTC": "2026-11-06T15:06:33Z",
+  "total": 11,
+  "passed": 11,
+  "failed": 0,
+  "incomplete": 0,
+  "status": "PASSED",
+  "scientificValidation": "NOT_EXECUTED",
+  "criteria": [
+    {
+      "names": "testPhase12To18/testMassClosureAndConditionalFlow",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.39520850000000007
+    },
+    {
+      "names": "testPhase12To18/testMassDoubleCountingRejected",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0138335
+    },
+    {
+      "names": "testPhase12To18/testEffectiveKineticsRecovered",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0317991
+    },
+    {
+      "names": "testPhase12To18/testKineticsSubcaseGuard",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0087757
+    },
+    {
+      "names": "testPhase12To18/testSeparateModeRatiosNotClipped",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.083758199999999991
+    },
+    {
+      "names": "testPhase12To18/testModePurityGuard",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.036373900000000008
+    },
+    {
+      "names": "testPhase12To18/testGaussianPropagationMatchesLinearMoments",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.1450294
+    },
+    {
+      "names": "testPhase12To18/testInvalidDrawsNotSilentlyDropped",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.2561999
+    },
+    {
+      "names": "testPhase12To18/testInvalidCovarianceRejected",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0070102
+    },
+    {
+      "names": "testPhase12To18/testWeibullBoundaryNotAccepted",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.1691958
+    },
+    {
+      "names": "testPhase12To18/testWeibullBatchLeakageRejected",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.053189
+    }
+  ],
+  "csvPath": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\engineering\\v20261106_01\\analytical_checks\\exec_37821e6dae\\regression\\phase12_18_bbb28793-6793-47f2-9fd0-f8dbff77310a.csv",
+  "jsonPath": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\engineering\\v20261106_01\\analytical_checks\\exec_37821e6dae\\regression\\phase12_18_bbb28793-6793-47f2-9fd0-f8dbff77310a.json"
+}

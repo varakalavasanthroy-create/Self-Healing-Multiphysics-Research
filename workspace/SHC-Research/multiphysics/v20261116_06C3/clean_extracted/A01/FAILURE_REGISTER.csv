@@ -1,0 +1,12 @@
+id,status,reason,evidence
+FROZEN_PRESSURE,REJECTED,Full161 raw native-Gauss reconstruction L1/L2/Linf12.7342/17.4857/55.1986% >5%,SPATIAL_PRESSURE_COMPARISON.csv
+PRESSURE_TRACE_REPRESENTATION,DIAGNOSED_NOT_QUALIFIED,Constrained Q1 trace predicts all native pressures within0.009%; persistent edge layers and weak-force nullspace,CONSTRAINED_TRACE_OPERATOR_DIAGNOSTICS.csv
+FIXED_GRID_ALIASING,LIMITATION_DEMONSTRATED,Derived1024/2048 axial-cell pair falsely passes161 grid while whole-patch max75%; not a native solve,REDUCED_PROJECTION_REFINEMENT.csv
+STABILIZATION_ENERGY,BLOCKED,Separate native damping energy remains unavailable from prior ENG11 output,baseline/v20261116_06C2/STABILIZATION_AND_CONDITIONING_AUDIT.md
+HIGH_ASPECT_WEDGE,CONDITIONAL,Max aspect142.4/wedge warnings not generally cleared by reference-fit diagnosis,baseline/v20261116_06C2/NATIVE_WARNING_AUDIT.json
+NATIVE_PROJECTED_COORDINATES,CONDITIONAL,Internal projected target-point coordinates not directly exported,STAGE6C3_CONTACT_ADMISSION.json
+FULL_SYSTEM_CONDITION,BLOCKED,Small trace mass condition is not full native system conditioning,PROJECTION_DIAGNOSTICS.json
+DATABASE_MCP,EXCLUDED_WRITE_SIDE_EFFECT_ROUTE,Read-only annotation does not prevent schema/WAL construction; immutable snapshot route tested instead,TOOLCHAIN_SECURITY_CHECK.json
+PREFECT_AUTHENTICATION,NOT_QUALIFIED,Local record readable without Authorization header; no global change permitted,TOOLCHAIN_SECURITY_CHECK.json
+L1_QUADRATURE_A01_A02,RESOLVED_WITH_PRESERVED_FAILURES,"Warning/insufficient order and diagnostic NameError preserved; order increased,tolerance/physics unchanged",analysis_attempts/
+INSPECTION_RAGGED_ENS_NODES,RESOLVED,Ragged-array ValueError during read-only inspection; individual element node arrays used correctly,STAGE6C3_EXECUTION_AUDIT.md

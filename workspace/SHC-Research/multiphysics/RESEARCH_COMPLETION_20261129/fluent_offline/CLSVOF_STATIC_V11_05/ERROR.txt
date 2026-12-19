@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/RESEARCH_COMPLETION_20261129/fluent_offline/run_clsvof_seeded_step.py", line 236, in run
+    solver.tui.solution.initialization.levelset_auto_init()
+  File "C:\Program Files/ANSYS Inc/v261/commonfiles/CPython/3_10/winx64/Release/Ansys/PyFluentCore\ansys\fluent\core\services\datamodel_tui.py", line 378, in __getattribute__
+    ).get_child_names():
+  File "C:\Program Files/ANSYS Inc/v261/commonfiles/CPython/3_10/winx64/Release/Ansys/PyFluentCore\ansys\fluent\core\services\datamodel_tui.py", line 241, in get_child_names
+    return self._service.get_attribute_value(
+  File "C:\Program Files/ANSYS Inc/v261/commonfiles/CPython/3_10/winx64/Release/Ansys/PyFluentCore\ansys\fluent\core\services\datamodel_tui.py", line 167, in get_attribute_value
+    response = self._impl.get_attribute_value(request)
+  File "C:\Program Files/ANSYS Inc/v261/commonfiles/CPython/3_10/winx64/Release/Ansys/PyFluentCore\ansys\fluent\core\services\datamodel_tui.py", line 71, in get_attribute_value
+    return self._stub.GetAttributeValue(request, metadata=self._metadata)
+  File "C:\Program Files\ANSYS Inc\v261\commonfiles\CPython\3_10\winx64\Release\python\lib\site-packages\grpc\_interceptor.py", line 277, in __call__
+    response, ignored_call = self._with_call(
+  File "C:\Program Files\ANSYS Inc\v261\commonfiles\CPython\3_10\winx64\Release\python\lib\site-packages\grpc\_interceptor.py", line 329, in _with_call
+    call = self._interceptor.intercept_unary_unary(
+  File "C:\Program Files/ANSYS Inc/v261/commonfiles/CPython/3_10/winx64/Release/Ansys/PyFluentCore\ansys\fluent\core\services\interceptors.py", line 174, in intercept_unary_unary
+    return self._intercept_call(continuation, client_call_details, request)
+  File "C:\Program Files/ANSYS Inc/v261/commonfiles/CPython/3_10/winx64/Release/Ansys/PyFluentCore\ansys\fluent\core\services\interceptors.py", line 164, in _intercept_call
+    raise new_ex from None
+ValueError: menu not found

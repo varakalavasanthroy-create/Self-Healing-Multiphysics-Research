@@ -1,0 +1,84 @@
+{
+  "scope": "Fig. 4 comparison of crossover gel time in neat DCPD with dissolved second-generation Grubbs catalyst",
+  "source_doi": "10.1021/acsomega.5c09864",
+  "source_repository": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12756721/supplementaryFiles",
+  "source_fig4_sha256": "c1534a92d1871348a255c8bd84328eaa56705a74ba461f06329d701f6bb4b409",
+  "source_bundle_sha256": "c1082d71dd70bb13f5e9091c602fa911a31be3de23d805a73a03452cc102ce5f",
+  "source_xml_sha256": "9f750bf8e890ed0aadbfd568c48e77813bc16538fa62a4ea13f3da6a008ad58a",
+  "evidence_class": "GRAPHICALLY_REDUCED_PUBLISHED_COMPARATOR",
+  "target_epoxy_pmma_cure_gate": "BLOCKED_UNCALIBRATED_FORMULATION_AND_CURE",
+  "digitized_observations": 16,
+  "nominal_temperatures_C_by_group": {
+    "0.04": [
+      65.0,
+      60.0,
+      50.0,
+      35.0
+    ],
+    "0.12": [
+      65.0,
+      60.0,
+      50.0,
+      40.0
+    ],
+    "0.20": [
+      55.0,
+      50.0,
+      45.0,
+      40.0
+    ],
+    "0.30": [
+      50.0,
+      45.0,
+      40.0,
+      35.0
+    ]
+  },
+  "x_axis_ticks_pixels": [
+    85.5,
+    161.5,
+    236.5,
+    312.5,
+    388.5,
+    464.5,
+    539.5,
+    615.5
+  ],
+  "y_axis_ticks_pixels": [
+    386.5,
+    292.5,
+    197.5,
+    103.5,
+    8.5
+  ],
+  "fig4_shared_slope_kJ_mol": 81.42896814903942,
+  "fig4_shared_slope_digitization_only_95pct_range_kJ_mol": [
+    79.20035218392329,
+    83.56194212384837
+  ],
+  "fig4_independent_slopes_kJ_mol": {
+    "0.04": 78.60088762790821,
+    "0.12": 81.57044396638179,
+    "0.20": 90.48003082497715,
+    "0.30": 83.3467020845422
+  },
+  "published_narrative_E_kJ_mol": [
+    79.3,
+    1.0
+  ],
+  "fit_rmse_ln_time_min": {
+    "shared_slope": 0.10612413471137992,
+    "independent_slopes": 0.09986541096488678
+  },
+  "heldout_temperature_rmse_ln_time_min": {
+    "shared_slope": 0.17613149394701452,
+    "independent_slopes": 0.2504743306085817
+  },
+  "figure1_check_0p04wtpct_55C": {
+    "observed_crossover_min": 19.7,
+    "figure4_shared_slope_prediction_min": 29.39972448063721,
+    "relative_error": 0.4923718010475742,
+    "note": "Same-study, different plotted temperature. Does not certify independent batch validation."
+  },
+  "uncertainty_limit": "Graphic-reading sensitivity only. No specimen-level variance, raw fit weights or target uncertainty."
+}

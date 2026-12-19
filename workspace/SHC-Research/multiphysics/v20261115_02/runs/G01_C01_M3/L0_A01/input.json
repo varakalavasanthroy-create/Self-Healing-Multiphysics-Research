@@ -1,0 +1,16 @@
+{
+  "case_id": "G01_C01_M3",
+  "level": 0,
+  "mesh_sha256": "27656879376e914286096c4197a1ba0541ee115967957e8cffccc1ebab100896",
+  "deck_sha256": "afa098f663bac87ff8f8b86d25d7c7b95a931c307e7f54109cee05b42abcd8c2",
+  "global_relative_displacement_m": [
+    0.0,
+    0.0,
+    1e-08
+  ],
+  "properties_status": "ASSUMED_CONDITIONAL; E matrix3.4GPa nu.35 shell3.12GPa nu.37 Kcore2GPa",
+  "pressure_node": 155242,
+  "front_query_node": 396,
+  "contact": "TRACTION_FREE_LINEAR_TRIAL; negative normal gaps block hydraulic and contact qualification",
+  "SIF": "BLOCKED_HSFLD242_CINT_COMBINATION; pressure-equivalent secondary solve required"
+}

@@ -1,0 +1,25 @@
+{
+  "command": [
+    "C:/Program Files/ANSYS Inc/v261/ansys/bin/winx64/ANSYS261.exe",
+    "-b",
+    "-smp",
+    "-np",
+    "2",
+    "-m",
+    "1024",
+    "-j",
+    "crack",
+    "-i",
+    "crack.inp",
+    "-o",
+    "solver.out"
+  ],
+  "cwd": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_06\\HOMOGENEOUS_CONTACT_BENCHMARK\\compression_s1_fkn1",
+  "input_sha256": "0fe811c206fc7d24839449ae76fb96017268739776b35a4f30fad28849bd7bdf",
+  "utc": "2026-11-16T10:49:54.577556+00:00",
+  "pid": 5444,
+  "exit_code": 0,
+  "errors": 0,
+  "warnings": 583,
+  "status": "SOLVED_NOT_QUALIFIED"
+}

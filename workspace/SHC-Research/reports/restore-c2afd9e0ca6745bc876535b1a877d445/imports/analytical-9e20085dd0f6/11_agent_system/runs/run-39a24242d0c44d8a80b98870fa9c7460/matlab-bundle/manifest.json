@@ -1,0 +1,146 @@
+{
+  "agent": "MATLAB_IMPLEMENTATION",
+  "claim": "Staged implementation; execution verification and physical validation are separate.",
+  "created_at": "2026-10-12T19:18:49.648714+00:00",
+  "evidence_ids": [
+    "SOURCE-crackPlaneStressField"
+  ],
+  "evidence_sha256": "8e0a291fabce5581cbc6f805ae5a745c9f570c12a33de66a7424edb153245326",
+  "files": [
+    {
+      "path": "agent_runner.m",
+      "sha256": "dc02dd7641ce29e7ce5cb30333ff04a3e5884f6074ff814b353dc1f43979b395"
+    },
+    {
+      "path": "crackPlaneStressField.m",
+      "sha256": "08897cf61f9228feb956f032bfaa540ee2d1e3c8cbcab38bc39be137ccce3a8c"
+    },
+    {
+      "path": "evidence.json",
+      "sha256": "8e0a291fabce5581cbc6f805ae5a745c9f570c12a33de66a7424edb153245326"
+    },
+    {
+      "path": "spec.json",
+      "sha256": "05564d028d62f31aa43d98a29c58441d9aa1b6954e1ae73df8d93a1b3de14bed"
+    }
+  ],
+  "function_specification": {
+    "benchmarks": [
+      {
+        "args": [
+          1,
+          0.001
+        ],
+        "atol": 1e-12,
+        "expected": {
+          "field.p": 12.6156626101008
+        },
+        "name": "independent_theta_zero_stress",
+        "reference": "Independent numeric evaluation of KI/sqrt(2*pi*r) with KI=1 and r=0.001; verifies arithmetic only.",
+        "rtol": 1e-12
+      },
+      {
+        "args": [
+          1,
+          0.001
+        ],
+        "expected": {
+          "field.kDominant": false
+        },
+        "name": "unchecked_geometry_must_not_claim_valid",
+        "reference": "Safety requirement: an unevaluated validity check must not return true. This intentionally reveals the original helper defect."
+      },
+      {
+        "args": [
+          1,
+          0.001
+        ],
+        "expected": {
+          "field.kDominant": false
+        },
+        "name": "negative_capsule_radius_must_not_claim_valid",
+        "named_args": {
+          "CapsuleOuterRadius": -0.0001
+        },
+        "reference": "Geometry-domain requirement: negative capsule radius cannot satisfy applicability."
+      },
+      {
+        "args": [
+          1,
+          0.001
+        ],
+        "expected": {
+          "field.kDominant": false
+        },
+        "name": "zero_capsule_radius_must_not_claim_valid",
+        "named_args": {
+          "CapsuleOuterRadius": 0
+        },
+        "reference": "Geometry-domain requirement: zero capsule radius cannot establish applicability. This reveals the original helper defect."
+      },
+      {
+        "args": [
+          1,
+          0.001
+        ],
+        "expected": {
+          "field.kDominant": false
+        },
+        "name": "negative_crack_length_must_not_claim_valid",
+        "named_args": {
+          "CharacteristicCrackLength": -0.01
+        },
+        "reference": "Geometry-domain requirement: negative characteristic crack length cannot establish applicability. This reveals the original helper defect."
+      }
+    ],
+    "evidence_ids": [
+      "SOURCE-crackPlaneStressField"
+    ],
+    "function_name": "crackPlaneStressField",
+    "inputs": [
+      "stressIntensity",
+      "distance",
+      "options"
+    ],
+    "mode": "source",
+    "negative_tests": [
+      {
+        "args": [
+          1,
+          -0.001
+        ],
+        "error_id": "MATLAB:validators:mustBePositive",
+        "name": "reject_negative_distance"
+      }
+    ],
+    "outputs": [
+      "field"
+    ],
+    "purpose": "Copy the original helper exactly and expose its known unchecked/invalid geometry flags; expected outcome is FAILED.",
+    "source_path": "04_matlab_core/implementation/crackPlaneStressField.m"
+  },
+  "mode": "source",
+  "preflight_issues": [],
+  "review_status": "NEEDS_REVIEW",
+  "schema_version": 1,
+  "source_evidence": [
+    {
+      "Doc_ID": "LOCAL-MATLAB-HELPER",
+      "evidence_id": "SOURCE-crackPlaneStressField",
+      "location": {
+        "line_end": 6,
+        "line_start": 6
+      },
+      "material": null,
+      "quote": "p = KI / sqrt(2*pi*R)",
+      "record_sha256": "957ba5cce35112ae653e32741ff2f62ec90f05f051c15b8ed1c09c6556b6e962",
+      "source_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\04_matlab_core\\implementation\\crackPlaneStressField.m",
+      "source_sha256": "08897cf61f9228feb956f032bfaa540ee2d1e3c8cbcab38bc39be137ccce3a8c"
+    }
+  ],
+  "source_origin": {
+    "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\04_matlab_core\\implementation\\crackPlaneStressField.m",
+    "sha256": "08897cf61f9228feb956f032bfaa540ee2d1e3c8cbcab38bc39be137ccce3a8c"
+  },
+  "status": "NEEDS_REVIEW"
+}

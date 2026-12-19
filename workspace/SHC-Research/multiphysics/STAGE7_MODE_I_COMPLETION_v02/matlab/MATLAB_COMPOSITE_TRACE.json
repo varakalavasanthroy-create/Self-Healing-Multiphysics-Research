@@ -1,0 +1,114 @@
+{
+  "status": "PASS_MATLAB_COMPOSITE_TRACE_INDEPENDENT_REFERENCE",
+  "matlab_version": "26.1.0.3346908 (R2026a) Update 5",
+  "exact_mass_method": "Analytical TRI6 polynomial integral",
+  "levels": [
+    {
+      "uniform_subdivision_level": 0,
+      "child_triangles": 1,
+      "integration_points": 3,
+      "local_trace_rank": 3,
+      "generalized_Gram_eigenvalues_vs_exact_L2_mass": [
+        -4.6712186695948557E-16,
+        -1.1283458096297408E-16,
+        2.4690087322940009E-16,
+        1.0000000000000002,
+        1.0416666666666659,
+        1.0416666666666661
+      ],
+      "max_relative_Gram_energy_operator_error": 1.0000000000000004,
+      "polynomial_reproduction_max_abs_error": 0,
+      "virtual_work_difference": 0,
+      "scaled_CE_example_singular_values": [
+        1.4142135623730951,
+        1.4142135623730951,
+        1.4142135623730951,
+        1.4142135623730951,
+        1.4142135623730951,
+        1.4142135623730951
+      ],
+      "constant_and_rotation_trace_preserved": true
+    },
+    {
+      "uniform_subdivision_level": 1,
+      "child_triangles": 4,
+      "integration_points": 12,
+      "local_trace_rank": 6,
+      "generalized_Gram_eigenvalues_vs_exact_L2_mass": [
+        0.93749999999999911,
+        0.93749999999999989,
+        0.93750000000000078,
+        0.99999999999999978,
+        1.0026041666666667,
+        1.0026041666666672
+      ],
+      "max_relative_Gram_energy_operator_error": 0.062500000000000888,
+      "polynomial_reproduction_max_abs_error": 3.3306690738754696E-16,
+      "virtual_work_difference": 0,
+      "scaled_CE_example_singular_values": [
+        1.897622330182041,
+        1.436465107853192,
+        1.4364651078531916,
+        1.0119434233169764,
+        1.0073197078983007,
+        1.0073197078983005
+      ],
+      "constant_and_rotation_trace_preserved": true
+    },
+    {
+      "uniform_subdivision_level": 2,
+      "child_triangles": 16,
+      "integration_points": 48,
+      "local_trace_rank": 6,
+      "generalized_Gram_eigenvalues_vs_exact_L2_mass": [
+        0.99609374999999978,
+        0.99609375000000044,
+        0.99609375000000078,
+        1.0000000000000002,
+        1.0001627604166665,
+        1.000162760416667
+      ],
+      "max_relative_Gram_energy_operator_error": 0.003906250000000222,
+      "polynomial_reproduction_max_abs_error": 3.3306690738754696E-16,
+      "virtual_work_difference": 0,
+      "scaled_CE_example_singular_values": [
+        2.1081219935759075,
+        1.0545518158485208,
+        1.05455181584852,
+        1.0010885476273257,
+        1.001088547627325,
+        1.0005669194019651
+      ],
+      "constant_and_rotation_trace_preserved": true
+    },
+    {
+      "uniform_subdivision_level": 3,
+      "child_triangles": 64,
+      "integration_points": 192,
+      "local_trace_rank": 6,
+      "generalized_Gram_eigenvalues_vs_exact_L2_mass": [
+        0.99975585937499689,
+        0.99975585937499811,
+        0.99975585937500011,
+        0.999999999999999,
+        1.00001017252604,
+        1.0000101725260402
+      ],
+      "max_relative_Gram_energy_operator_error": 0.00024414062500310862,
+      "polynomial_reproduction_max_abs_error": 4.4408920985006262E-16,
+      "virtual_work_difference": 2.2204460492503131E-16,
+      "scaled_CE_example_singular_values": [
+        2.16606288026145,
+        1.0211250166439556,
+        1.0211250166439556,
+        1.0000446714597977,
+        1.0000446714597955,
+        1.0000330644551079
+      ],
+      "constant_and_rotation_trace_preserved": true
+    }
+  ],
+  "maximum_MATLAB_Python_eigenvalue_difference": 2.55351295663786E-15,
+  "local_subdivision_first_below_1pct_energy_operator_error": 2,
+  "scope": "Local linear trace integration and virtual work. Assembled nonlinear G01 stability, physical fracture and material calibration remain outside this calculation."
+}

@@ -1,0 +1,15 @@
+import fs from 'node:fs/promises';
+import { Presentation, PresentationFile } from '@oai/artifact-tool';
+const p = Presentation.create({slideSize:{width:1280,height:720}});
+p.theme.defaultFont = 'Times New Roman';
+const s = p.slides.add(); s.background.fill='#FFFFFF';
+const t=s.shapes.add({geometry:'textbox',position:{left:50,top:40,width:1180,height:110},fill:'none',line:{fill:'none',width:0}});
+t.text='Analytical and Simulation Analysis of\nMicrocapsule-Based Self-Healing Polymer Composites';
+t.text.style={typeface:'Times New Roman',fontSize:'36pt',color:'#000000',autoFit:'none',insets:0,bold:true};
+const b=s.shapes.add({geometry:'textbox',position:{left:50,top:180,width:600,height:200},fill:'none',line:{fill:'none',width:0}});
+b.text=[{runs:[{run:'Aim: ',style:{bold:true}},{run:'Predict crack-induced capsule rupture.'}]}];
+b.text.style={typeface:'Times New Roman',fontSize:'24pt',color:'#000000',autoFit:'none',insets:0};
+s.images.add({blob:new Uint8Array(await fs.readFile('C:/Users/Admin/Desktop/vasanth_25mem4r27/build/project/image-1-1.png')),contentType:'image/png',fit:'contain',position:{left:650,top:175,width:560,height:470}});
+await (await PresentationFile.exportPptx(p)).save('C:/Users/Admin/Desktop/vasanth_25mem4r27/build/seminar/probe.pptx');
+await fs.writeFile('C:/Users/Admin/Desktop/vasanth_25mem4r27/build/seminar/probe.png',new Uint8Array(await (await p.export({slide:s,format:'png',scale:1})).arrayBuffer()));
+console.log('probe authored');

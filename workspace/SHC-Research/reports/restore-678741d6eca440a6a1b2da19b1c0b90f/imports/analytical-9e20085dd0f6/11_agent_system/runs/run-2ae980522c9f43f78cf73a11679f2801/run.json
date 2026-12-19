@@ -1,0 +1,47 @@
+{
+  "artifacts": [
+    {
+      "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-2ae980522c9f43f78cf73a11679f2801\\01-index.json",
+      "sha256": "f686561b11748e957a1d58f6f77bce7ff53a7c861c92aa5ef1ce6b0d564805ee"
+    },
+    {
+      "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-2ae980522c9f43f78cf73a11679f2801\\attempt-01.json",
+      "sha256": "7aff43c9d94f3bf2ddeaa1ad5ebf723d58beeb7ab9b1a8a9c339fc721bb23fb9"
+    },
+    {
+      "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-2ae980522c9f43f78cf73a11679f2801\\corpus-index.json",
+      "sha256": "8c6af4bd397705ac04a1fa8b4746f592d7b72c509432461ea8cc17e41f258efe"
+    }
+  ],
+  "attempts": [
+    {
+      "agent": "index",
+      "attempt": 1,
+      "ended_at": "2026-10-12T19:18:04.381084+00:00",
+      "error": null,
+      "inputs": {},
+      "output": {
+        "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-2ae980522c9f43f78cf73a11679f2801\\01-index.json",
+        "sha256": "f686561b11748e957a1d58f6f77bce7ff53a7c861c92aa5ef1ce6b0d564805ee"
+      },
+      "run_id": "run-2ae980522c9f43f78cf73a11679f2801",
+      "started_at": "2026-10-12T19:18:02.737381+00:00",
+      "status": "INDEXED"
+    }
+  ],
+  "coverage": {
+    "complete": true,
+    "duplicate_files": 0,
+    "failed_files": 0,
+    "indexed_unique_documents": 39,
+    "selected_files": 39
+  },
+  "ended_at": "2026-10-12T19:18:04.435091+00:00",
+  "index_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-2ae980522c9f43f78cf73a11679f2801\\corpus-index.json",
+  "provider_mode": "offline",
+  "reason": "Corpus index created; inspect coverage and unreadable sources",
+  "run_id": "run-2ae980522c9f43f78cf73a11679f2801",
+  "scientific_validation": "NOT_EXECUTED",
+  "started_at": "2026-10-12T19:18:02.726534+00:00",
+  "status": "COMPLETED"
+}

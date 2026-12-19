@@ -1,0 +1,28 @@
+{
+  "qualified_predecessor": {
+    "step": 10,
+    "time_s": 1.5e-08,
+    "last_iteration": 596,
+    "iteration_delta": 34,
+    "residuals": [
+      9.8533e-06,
+      9.1413e-09,
+      6.6683e-09
+    ],
+    "terminal_converged_marker": true,
+    "passed": true
+  },
+  "input_sha256": {
+    "FLUENT_PRESSURE_AMG_PROBE/accepted_step_10.cas.h5": "86de8624b97aeab884e5fd2df0e7e7c291bec6738544026ffe805f753f54f127",
+    "FLUENT_PRESSURE_AMG_PROBE/accepted_step_10.dat.h5": "7cd2707a04b1e844959cdceb96dd22846886555668ea84cf50f12c6a231591fd"
+  },
+  "dt_s": 1.5e-09,
+  "max_steps": 2,
+  "max_iterations": 2400,
+  "continuity_limit": 1e-05,
+  "liquid_balance_screen": 0.001,
+  "min_available_ram_bytes_at_launch": 14544543744,
+  "processes": 2,
+  "only_numerical_change": "Raise the nonlinear iteration cap from 400 to 2400",
+  "method_reference": "https://ansyshelp.ansys.com/public/views/secured/corp/v261/en/flu_th/flu_th_vof_surf_tens.html"
+}

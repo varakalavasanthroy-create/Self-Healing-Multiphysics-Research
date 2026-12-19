@@ -1,0 +1,20 @@
+{
+  "status": "PREPARED_FOR_PREVIEW_ONLY_NO_SOLVE_REQUESTED",
+  "working_directory": "D:/SHC-Research-Backups/STAGE7_MODE_I_COMPLETION_v02/G01_COMPOSITE16_HALF_STIFFNESS",
+  "input_sha256": {
+    "COMPOSITE_CHILD_ELEMENT_MAP.csv": "12812e7981b919383dadb7eb5bb86fb07bd3f5a126ad7b717e12f08abec56360",
+    "COMPOSITE_DEPENDENT_NODES.json": "b1eaa791612f95415f8d6cb6025182a4572a7f6034ca471d9c00f0d87ef464da",
+    "configure_g01_cohesive_mechanical.py": "3c6c5f2660083a399cbe210c82dd42c62d04de3073430aaca58021d577529d0e",
+    "configure_g01_refined.wbjn": "ad76f66e1300b9d007646bbf2498f495a6530560820f5a579069a4568c5186b0",
+    "G01_COHESIVE_WORKBENCH_PLAN.json": "096702fc09ab9ce15cfda8215a3d13b5916c0a6cad610a92947c3b788d57480a",
+    "g01_v11_cz_load.inp": "5e8f1d2303f72111b6a77d184b36aa992b97e2f3c54d03d763bac50205fd213a",
+    "g01_v11_cz_post.inp": "5318b9a447542e41e3702462662f7c580c947da305bcbd548f524b73f4c85968",
+    "g01_v11_cz_reference.inp": "e4985790d0a7f6d1f7dac0687621aa9f9a9b77cdc7dbc18f133d651f134fb47d",
+    "solve_g01_cohesive_mechanical.py": "2bb4015e234e6dc4e33c3799633b77c70de238e75110aa6b07c67e32458be59d",
+    "solve_g01_refined.wbjn": "720569248bb3f9aae1e4de3368968951bd70c84d9f37edc605ac0988f7d17152"
+  },
+  "parent_preparation_sha256": "6e7a93f24cd8c1c91d6376afdd08067ef3e13a9130de8b31dbe2928bffe89614",
+  "expected_change": "C5 alpha2.5e-5 to5e-5, exactly half initial cohesive stiffness.",
+  "same_peak39MPa_same_separation_work78p071691_Jm2": true,
+  "physical_stage7_admitted": false
+}

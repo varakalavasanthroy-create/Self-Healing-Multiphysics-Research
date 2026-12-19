@@ -1,0 +1,21 @@
+{
+  "execution_id": "ai_failover_cab7c3ad-8af7-464a-953a-5d6c480c349f",
+  "date_utc": "2026-11-07T07:53:14.619130+00:00",
+  "checks": {
+    "archive_matches_upstream": true,
+    "actual_openclaw_local_tool": true,
+    "actual_hermes_local_response": true,
+    "controlled_openclaw_fallback": true,
+    "controlled_unchanged_config_recovery": true,
+    "ollama_restart_and_default_unload": true,
+    "prefect_independence": true,
+    "prefect_duplicate_prevention": true,
+    "http_authentication_and_model_policy": true,
+    "research_baseline_unchanged": true,
+    "dashboard_render": true,
+    "real_codex_primary": "BLOCKED: local supported sign-in and exclusive primary verification required",
+    "unattended_gmail": "BLOCKED: Gmail OAuth assignment and real n8n delivery receipt required",
+    "unattended_reboot": "NOT TESTED; interactive login startup only"
+  },
+  "overall": "LOCAL INTEGRATION VERIFIED; REAL PRIMARY AND UNATTENDED EMAIL GATES OPEN"
+}

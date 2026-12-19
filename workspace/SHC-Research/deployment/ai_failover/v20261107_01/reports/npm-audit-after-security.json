@@ -1,0 +1,168 @@
+{
+  "auditReportVersion": 2,
+  "vulnerabilities": {
+    "@hono/node-server": {
+      "name": "@hono/node-server",
+      "severity": "moderate",
+      "isDirect": false,
+      "via": [
+        {
+          "source": 1243661,
+          "name": "@hono/node-server",
+          "dependency": "@hono/node-server",
+          "title": "@hono/node-server: `serveStatic` decodes the request path a second time, leading to bypass of middleware on static paths",
+          "url": "https://github.com/advisories/GHSA-rmxm-3fg6-px4f",
+          "severity": "moderate",
+          "cwe": [
+            "CWE-174"
+          ],
+          "cvss": {
+            "score": 5.3,
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N"
+          },
+          "range": ">=1.19.10 <2.1.3"
+        }
+      ],
+      "effects": [],
+      "range": "1.19.10 - 2.1.2",
+      "nodes": [
+        "node_modules/@hono/node-server"
+      ],
+      "fixAvailable": true
+    },
+    "@lobehub/icons": {
+      "name": "@lobehub/icons",
+      "severity": "low",
+      "isDirect": true,
+      "via": [
+        "@lobehub/ui"
+      ],
+      "effects": [
+        "@lobehub/ui"
+      ],
+      "range": ">=1.61.1",
+      "nodes": [
+        "node_modules/@lobehub/icons"
+      ],
+      "fixAvailable": {
+        "name": "@lobehub/icons",
+        "version": "1.59.1",
+        "isSemVerMajor": true
+      }
+    },
+    "@lobehub/ui": {
+      "name": "@lobehub/ui",
+      "severity": "low",
+      "isDirect": false,
+      "via": [
+        "@lobehub/icons",
+        "remark-math"
+      ],
+      "effects": [
+        "@lobehub/icons"
+      ],
+      "range": ">=1.86.0",
+      "nodes": [
+        "node_modules/@lobehub/ui"
+      ],
+      "fixAvailable": {
+        "name": "@lobehub/icons",
+        "version": "1.59.1",
+        "isSemVerMajor": true
+      }
+    },
+    "katex": {
+      "name": "katex",
+      "severity": "low",
+      "isDirect": false,
+      "via": [
+        {
+          "source": 1241206,
+          "name": "katex",
+          "dependency": "katex",
+          "title": "KaTeX: Existing prototype pollution can bypass trust restrictions",
+          "url": "https://github.com/advisories/GHSA-238p-pmpm-9mq7",
+          "severity": "low",
+          "cwe": [
+            "CWE-807"
+          ],
+          "cvss": {
+            "score": 0,
+            "vectorString": null
+          },
+          "range": ">=0.11.0 <0.18.2"
+        }
+      ],
+      "effects": [
+        "micromark-extension-math"
+      ],
+      "range": "0.11.0 - 0.18.1",
+      "nodes": [
+        "node_modules/micromark-extension-math/node_modules/katex"
+      ],
+      "fixAvailable": {
+        "name": "@lobehub/icons",
+        "version": "1.59.1",
+        "isSemVerMajor": true
+      }
+    },
+    "micromark-extension-math": {
+      "name": "micromark-extension-math",
+      "severity": "low",
+      "isDirect": false,
+      "via": [
+        "katex"
+      ],
+      "effects": [
+        "remark-math"
+      ],
+      "range": "*",
+      "nodes": [
+        "node_modules/micromark-extension-math"
+      ],
+      "fixAvailable": {
+        "name": "@lobehub/icons",
+        "version": "1.59.1",
+        "isSemVerMajor": true
+      }
+    },
+    "remark-math": {
+      "name": "remark-math",
+      "severity": "low",
+      "isDirect": false,
+      "via": [
+        "micromark-extension-math"
+      ],
+      "effects": [
+        "@lobehub/ui"
+      ],
+      "range": ">=4.0.0",
+      "nodes": [
+        "node_modules/remark-math"
+      ],
+      "fixAvailable": {
+        "name": "@lobehub/icons",
+        "version": "1.59.1",
+        "isSemVerMajor": true
+      }
+    }
+  },
+  "metadata": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 5,
+      "moderate": 1,
+      "high": 0,
+      "critical": 0,
+      "total": 6
+    },
+    "dependencies": {
+      "prod": 427,
+      "dev": 491,
+      "optional": 156,
+      "peer": 391,
+      "peerOptional": 0,
+      "total": 1392
+    }
+  }
+}

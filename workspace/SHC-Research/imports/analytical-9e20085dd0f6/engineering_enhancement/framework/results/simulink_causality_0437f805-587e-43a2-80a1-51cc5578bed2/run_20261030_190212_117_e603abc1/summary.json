@@ -1,0 +1,423 @@
+{
+  "outputDir": "results\\simulink_causality_0437f805-587e-43a2-80a1-51cc5578bed2\\run_20261030_190212_117_e603abc1",
+  "contract": {
+    "scope": "Synthetic physical-release latch and population-output verification",
+    "createdUTC": "2026-10-30T13:32:12Z",
+    "relativeTolerance": 1E-6,
+    "volumeAbsoluteToleranceM3": 1E-24,
+    "positionAbsoluteToleranceM": 1E-12,
+    "timeAbsoluteToleranceS": 1E-9,
+    "coverageAbsoluteTolerance": 1E-10,
+    "syntheticRuptureStrengthPa": 1.0E+7,
+    "configId": "CFG-48515042bd55ccb8e9524dfb2d151543a736021aa02ae0a60f9141733d0be829",
+    "releaseMode": "physical",
+    "startupRegularization": "Integrator begins at x0; speed capped at its x0*(1+1e-4) value",
+    "supplyMeaning": "Vrelease_out enables a fixed available bulk reservoir after the latch",
+    "excludedClaims": "No calibrated PMMA strength, rupture-neck flow, ROMP, mechanical healing, or transient convergence"
+  },
+  "status": "EXECUTED",
+  "gate": "GREEN",
+  "cases": [
+    {
+      "name": "intact_high_threshold",
+      "outputDir": "results\\simulink_causality_0437f805-587e-43a2-80a1-51cc5578bed2\\run_20261030_190212_117_e603abc1\\intact_high_threshold",
+      "status": "EXECUTED",
+      "gate": "GREEN",
+      "syntheticThresholdPa": 3.360174364363949E+7,
+      "numberDensity": 1.0E+12,
+      "buildStatus": "BUILT",
+      "rawMat": "results\\simulink_causality_0437f805-587e-43a2-80a1-51cc5578bed2\\run_20261030_190212_117_e603abc1\\intact_high_threshold\\raw_simulation.mat",
+      "checks": [
+        {
+          "check": "all_outputs_finite",
+          "observed": 1,
+          "tolerance": 1,
+          "passed": true,
+          "unit": "boolean"
+        },
+        {
+          "check": "irreversible_latch",
+          "observed": 0,
+          "tolerance": 0,
+          "passed": true,
+          "unit": "flag increment"
+        },
+        {
+          "check": "release_before_latch",
+          "observed": 0,
+          "tolerance": 2.3465834402558831E-20,
+          "passed": true,
+          "unit": "m3"
+        },
+        {
+          "check": "delivery_before_latch",
+          "observed": 0,
+          "tolerance": 2.3465834402558831E-20,
+          "passed": true,
+          "unit": "m3"
+        },
+        {
+          "check": "front_advance_before_latch",
+          "observed": 0,
+          "tolerance": 1E-12,
+          "passed": true,
+          "unit": "m"
+        },
+        {
+          "check": "reservoir_volume_conservation",
+          "observed": 4.116591747805328E-26,
+          "tolerance": 2.3465834402558831E-20,
+          "passed": true,
+          "unit": "m3"
+        },
+        {
+          "check": "delivery_within_available_supply",
+          "observed": 0,
+          "tolerance": 2.3465834402558831E-20,
+          "passed": true,
+          "unit": "m3"
+        },
+        {
+          "check": "nonnegative_remaining",
+          "observed": 2.34648344026E-14,
+          "tolerance": -2.3465834402558831E-20,
+          "passed": true,
+          "unit": "m3"
+        },
+        {
+          "check": "filled_volume_vs_aperture_quadrature",
+          "observed": 0,
+          "tolerance": 2.3465834402558831E-20,
+          "passed": true,
+          "unit": "m3"
+        },
+        {
+          "check": "intact_latch_zero",
+          "observed": 0,
+          "tolerance": 0,
+          "passed": true,
+          "unit": "flag"
+        },
+        {
+          "check": "intact_final_delivery_zero",
+          "observed": 0,
+          "tolerance": 2.3465834402558831E-20,
+          "passed": true,
+          "unit": "m3"
+        }
+      ],
+      "finalOutputs": {
+        "time_s": 0.0041739686312,
+        "sigma1_out": 1.680087250554036E+7,
+        "ruptured_out": 0,
+        "Vrelease_out": 0,
+        "Vremaining_out": 2.34648344026E-14,
+        "L_front_out": 0.000201,
+        "Vdelivered_out": 0,
+        "coverage_out": 0,
+        "population_coverage_out": 0
+      },
+      "reason": "Synthetic release-causality/ledger checks only; no transient-convergence claim."
+    },
+    {
+      "name": "rupture_10MPa_synthetic",
+      "outputDir": "results\\simulink_causality_0437f805-587e-43a2-80a1-51cc5578bed2\\run_20261030_190212_117_e603abc1\\rupture_10MPa_synthetic",
+      "status": "EXECUTED",
+      "gate": "GREEN",
+      "syntheticThresholdPa": 1.0E+7,
+      "numberDensity": 1.0E+12,
+      "buildStatus": "BUILT",
+      "rawMat": "results\\simulink_causality_0437f805-587e-43a2-80a1-51cc5578bed2\\run_20261030_190212_117_e603abc1\\rupture_10MPa_synthetic\\raw_simulation.mat",
+      "checks": [
+        {
+          "check": "all_outputs_finite",
+          "observed": 1,
+          "tolerance": 1,
+          "passed": true,
+          "unit": "boolean"
+        },
+        {
+          "check": "irreversible_latch",
+          "observed": 0,
+          "tolerance": 0,
+          "passed": true,
+          "unit": "flag increment"
+        },
+        {
+          "check": "release_before_latch",
+          "observed": 0,
+          "tolerance": 2.3465834402558831E-20,
+          "passed": true,
+          "unit": "m3"
+        },
+        {
+          "check": "delivery_before_latch",
+          "observed": 0,
+          "tolerance": 2.3465834402558831E-20,
+          "passed": true,
+          "unit": "m3"
+        },
+        {
+          "check": "front_advance_before_latch",
+          "observed": 0,
+          "tolerance": 1E-12,
+          "passed": true,
+          "unit": "m"
+        },
+        {
+          "check": "reservoir_volume_conservation",
+          "observed": 4.1167495199863722E-26,
+          "tolerance": 2.3465834402558831E-20,
+          "passed": true,
+          "unit": "m3"
+        },
+        {
+          "check": "delivery_within_available_supply",
+          "observed": 0,
+          "tolerance": 2.3465834402558831E-20,
+          "passed": true,
+          "unit": "m3"
+        },
+        {
+          "check": "nonnegative_remaining",
+          "observed": 1.0794005215094341E-14,
+          "tolerance": -2.3465834402558831E-20,
+          "passed": true,
+          "unit": "m3"
+        },
+        {
+          "check": "filled_volume_vs_aperture_quadrature",
+          "observed": 1.6881623371729653E-28,
+          "tolerance": 2.3465834402558831E-20,
+          "passed": true,
+          "unit": "m3"
+        },
+        {
+          "check": "rupture_occurs",
+          "observed": 1,
+          "tolerance": 1,
+          "passed": true,
+          "unit": "flag"
+        },
+        {
+          "check": "positive_postrupture_delivery",
+          "observed": 1.2670829187505658E-14,
+          "tolerance": 2.3465834402558831E-20,
+          "passed": true,
+          "unit": "m3"
+        },
+        {
+          "check": "release_not_before_event",
+          "observed": 0,
+          "tolerance": -1E-9,
+          "passed": true,
+          "unit": "s"
+        },
+        {
+          "check": "delivery_not_before_event",
+          "observed": 5.5875014142413304E-11,
+          "tolerance": -1E-9,
+          "passed": true,
+          "unit": "s"
+        }
+      ],
+      "finalOutputs": {
+        "time_s": 0.0041739686312,
+        "sigma1_out": 1.680087250554036E+7,
+        "ruptured_out": 1,
+        "Vrelease_out": 1.26708291876E-14,
+        "Vremaining_out": 1.0794005215094341E-14,
+        "L_front_out": 0.000257536785153,
+        "Vdelivered_out": 1.2670829187505658E-14,
+        "coverage_out": 0.003659132285608335,
+        "population_coverage_out": 0.025124144316389679
+      },
+      "reason": "Synthetic release-causality/ledger checks only; no transient-convergence claim."
+    },
+    {
+      "name": "rupture_double_density",
+      "outputDir": "results\\simulink_causality_0437f805-587e-43a2-80a1-51cc5578bed2\\run_20261030_190212_117_e603abc1\\rupture_double_density",
+      "status": "EXECUTED",
+      "gate": "GREEN",
+      "syntheticThresholdPa": 1.0E+7,
+      "numberDensity": 2.0E+12,
+      "buildStatus": "BUILT",
+      "rawMat": "results\\simulink_causality_0437f805-587e-43a2-80a1-51cc5578bed2\\run_20261030_190212_117_e603abc1\\rupture_double_density\\raw_simulation.mat",
+      "checks": [
+        {
+          "check": "all_outputs_finite",
+          "observed": 1,
+          "tolerance": 1,
+          "passed": true,
+          "unit": "boolean"
+        },
+        {
+          "check": "irreversible_latch",
+          "observed": 0,
+          "tolerance": 0,
+          "passed": true,
+          "unit": "flag increment"
+        },
+        {
+          "check": "release_before_latch",
+          "observed": 0,
+          "tolerance": 2.3465834402558831E-20,
+          "passed": true,
+          "unit": "m3"
+        },
+        {
+          "check": "delivery_before_latch",
+          "observed": 0,
+          "tolerance": 2.3465834402558831E-20,
+          "passed": true,
+          "unit": "m3"
+        },
+        {
+          "check": "front_advance_before_latch",
+          "observed": 0,
+          "tolerance": 1E-12,
+          "passed": true,
+          "unit": "m"
+        },
+        {
+          "check": "reservoir_volume_conservation",
+          "observed": 4.1167495199863722E-26,
+          "tolerance": 2.3465834402558831E-20,
+          "passed": true,
+          "unit": "m3"
+        },
+        {
+          "check": "delivery_within_available_supply",
+          "observed": 0,
+          "tolerance": 2.3465834402558831E-20,
+          "passed": true,
+          "unit": "m3"
+        },
+        {
+          "check": "nonnegative_remaining",
+          "observed": 1.0794005215094341E-14,
+          "tolerance": -2.3465834402558831E-20,
+          "passed": true,
+          "unit": "m3"
+        },
+        {
+          "check": "filled_volume_vs_aperture_quadrature",
+          "observed": 1.6881623371729653E-28,
+          "tolerance": 2.3465834402558831E-20,
+          "passed": true,
+          "unit": "m3"
+        },
+        {
+          "check": "rupture_occurs",
+          "observed": 1,
+          "tolerance": 1,
+          "passed": true,
+          "unit": "flag"
+        },
+        {
+          "check": "positive_postrupture_delivery",
+          "observed": 1.2670829187505658E-14,
+          "tolerance": 2.3465834402558831E-20,
+          "passed": true,
+          "unit": "m3"
+        },
+        {
+          "check": "release_not_before_event",
+          "observed": 0,
+          "tolerance": -1E-9,
+          "passed": true,
+          "unit": "s"
+        },
+        {
+          "check": "delivery_not_before_event",
+          "observed": 5.5875014142413304E-11,
+          "tolerance": -1E-9,
+          "passed": true,
+          "unit": "s"
+        }
+      ],
+      "finalOutputs": {
+        "time_s": 0.0041739686312,
+        "sigma1_out": 1.680087250554036E+7,
+        "ruptured_out": 1,
+        "Vrelease_out": 1.26708291876E-14,
+        "Vremaining_out": 1.0794005215094341E-14,
+        "L_front_out": 0.000257536785153,
+        "Vdelivered_out": 1.2670829187505658E-14,
+        "coverage_out": 0.003659132285608335,
+        "population_coverage_out": 0.050248288632779359
+      },
+      "reason": "Synthetic release-causality/ledger checks only; no transient-convergence claim."
+    }
+  ],
+  "populationPairChecks": [
+    {
+      "check": "population_unsaturated",
+      "observed": 0.050248288632779359,
+      "tolerance": 0.9999999999,
+      "passed": true,
+      "unit": "fraction"
+    },
+    {
+      "check": "double_density_doubles_population",
+      "observed": 0,
+      "tolerance": 5.0348288632779359E-8,
+      "passed": true,
+      "unit": "fraction"
+    },
+    {
+      "check": "single_capsule_final_unchanged_sigma1_out",
+      "observed": 0,
+      "tolerance": 16.800872505540358,
+      "passed": true,
+      "unit": "output units"
+    },
+    {
+      "check": "single_capsule_final_unchanged_ruptured_out",
+      "observed": 0,
+      "tolerance": 1E-6,
+      "passed": true,
+      "unit": "output units"
+    },
+    {
+      "check": "single_capsule_final_unchanged_Vrelease_out",
+      "observed": 0,
+      "tolerance": 2.3465834402558831E-20,
+      "passed": true,
+      "unit": "output units"
+    },
+    {
+      "check": "single_capsule_final_unchanged_Vremaining_out",
+      "observed": 0,
+      "tolerance": 2.3465834402558831E-20,
+      "passed": true,
+      "unit": "output units"
+    },
+    {
+      "check": "single_capsule_final_unchanged_L_front_out",
+      "observed": 0,
+      "tolerance": 2.02E-10,
+      "passed": true,
+      "unit": "output units"
+    },
+    {
+      "check": "single_capsule_final_unchanged_Vdelivered_out",
+      "observed": 0,
+      "tolerance": 2.3465834402558831E-20,
+      "passed": true,
+      "unit": "output units"
+    },
+    {
+      "check": "single_capsule_final_unchanged_coverage_out",
+      "observed": 0,
+      "tolerance": 1.0001E-6,
+      "passed": true,
+      "unit": "output units"
+    }
+  ],
+  "checksPassed": 46,
+  "checksTotal": 46,
+  "scope": "Synthetic physical-release latch and population-output verification",
+  "transientConvergenceStatus": "NOT_EXECUTED",
+  "physicalCalibrationStatus": "NOT_CALIBRATED: synthetic thresholds and fixed available bulk reservoir"
+}

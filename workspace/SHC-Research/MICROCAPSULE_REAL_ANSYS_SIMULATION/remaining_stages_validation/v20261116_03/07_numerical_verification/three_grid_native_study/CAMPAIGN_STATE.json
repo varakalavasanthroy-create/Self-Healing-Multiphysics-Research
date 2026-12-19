@@ -1,0 +1,29 @@
+{
+  "study_id": "controlled_three_grid_20261116_03",
+  "prefect_id": "7b12e267-487b-463e-8b65-46973d2aa8da",
+  "status": "FAILED_OR_BLOCKED_REQUIRES_REVIEW",
+  "started_utc": "2026-11-16T07:05:45.846604+00:00",
+  "case_results": [],
+  "physical_validation": "NOT_ESTABLISHED",
+  "original_4um_gate": "FAILED_UNCHANGED",
+  "force_terminate_allowed": false,
+  "native_adapter_changes": [
+    "New output root only",
+    "Admit reviewed level3 mesh",
+    "Extend bounded steps5000->6000 solely to reach9us at common1.5ns below finest capillary screen",
+    "Read/assert native angle units without changing its intended value",
+    "Add diagnostic phase face-flux sampling each time step; no evolved field edits",
+    "Continuation03: native phase2 cell-VOF inventories and both external phase2 face outflows recorded on EVERY step along with oriented crack-entry flux. Diagnostic-only change."
+  ],
+  "updated_utc": "2026-11-16T07:35:48.019680+00:00",
+  "current_case": "CFD01_L1_A03",
+  "preflight": {
+    "applications": [],
+    "ram_available_GiB": 18.834896087646484,
+    "disk_available_GiB": 18.68561553955078,
+    "cpu_percent": 5.9,
+    "license": "Native checkout must succeed at launch; installed product alone is not entitlement"
+  },
+  "reason": "30min resource wait expired; no application terminated and no solver launched",
+  "error_type": "RuntimeError"
+}

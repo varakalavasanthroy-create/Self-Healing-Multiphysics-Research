@@ -1,0 +1,30 @@
+{
+  "decision": "PREPROCESS_ONLY_PENDING_NATIVE_CONSTITUTIVE_AND_RESOURCE_GUARDS",
+  "original_mesh_sha256": "1abb739755752b0f12d95e535e64b4504723fc6502fe6d48fd5306eb3325ae58",
+  "original_geometry": "G01_C01_M1",
+  "matched_matrix_E_Pa": 3400000000.0,
+  "matched_shell_E_Pa": 2386000000.0,
+  "matched_shell_nu": 0.37,
+  "matched_HSFLD242_elements": 3702,
+  "retained_pressure_volume_table_points": 82,
+  "maximum_support_opening_m": 5e-08,
+  "unchanged_solve_controls": "Full Newton. Zero load and four saved loaded states.",
+  "cohesive_elements": 211,
+  "new_ties": 639,
+  "source_admission_scope": "Conditional matrix-plane numerical study. Physical growth and interface or shell property verification require separate evidence.",
+  "input_sha256": {
+    "g01_v11_cz_load.inp": "a2f8a2a7b8e60e6954adb861626bdcd758999e24d84e7682c871ca5ebe11dea9",
+    "g01_v11_cz_post.inp": "bdbd70e8a5f4b69ce8139a8ddc0ec814b0f7ed021fa5f5ad3a0420191a53cd2c",
+    "g01_v11_cz_reference.inp": "fd926f72473f2995e783a0d9dd14d82fd718a8be5af7d56d3b9c8a504e113513"
+  },
+  "topology_sha256": "29ebc2dcaeb76360a425a864ca3e7e59f511719a5539f6358629a7213e168c42",
+  "frozen_comparison_checks": {
+    "positive_cavity_pressure_floor_Pa": 30000,
+    "projected_gap_arithmetic_tolerance_m": 2e-15,
+    "maximum_relative_work_energy_error": 0.005,
+    "maximum_native_EOS_pressure_discrepancy_Pa": 250.0,
+    "maximum_fluid_mass_change_fraction": 1e-06,
+    "maximum_shear_to_peak_normal_traction_fraction_for_Mode_I_interpretation": 0.1,
+    "pre_damage_stiffness_sensitivity": "Verify response against a second numerically admissible alpha and evaluate strip-length or remesh sensitivity before any positive-growth interpretation."
+  }
+}

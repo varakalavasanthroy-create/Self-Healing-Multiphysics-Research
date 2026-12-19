@@ -1,0 +1,3 @@
+Execution v20261116_06B;2026-11-16 Asia/Calcutta. Python3.12; MAPDL2026R1 Academic Research. Native fields and hashes are indexed; all materials remain conditional benchmark inputs.
+
+Next read-only command from SHC-Research: `rtk proxy .venv\Scripts\python.exe multiphysics\v20261116_06B\verify.py`. Next technical step in a fresh version: establish native contact-point coordinates/target interpolation correspondence and matched-ROI pressure-distribution convergence across the three preserved uniform meshes; include final Jacobian and native contact-work/complementarity checks before full Gate6A. Do not launch G01,rupture or Fluent.

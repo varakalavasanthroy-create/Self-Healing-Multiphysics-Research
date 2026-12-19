@@ -1,0 +1,17 @@
+result,original evidence within SHC-Research,interpretation
+Claude phase architecture,imports/analytical-9e20085dd0f6/03_architecture/MATLAB_PHASE_MAPPING.md,Historical module inventory matched to computational phases
+Spherical sampled peak and angle,imports/analytical-9e20085dd0f6/07_multiphysics_validation/STAGE7_pde_convergence.csv,16.7209115 MPa and 3.29 degrees for the finest PDE sample
+Analytical shell tensor,research/advanced_multiphysics/v20261109_01/matlab_after/shell_comparison/mesh_2_matched_comparison.csv,16.8008718 MPa largest principal stress at the pole in the stated fixture
+Structural native cases,research/advanced_multiphysics/v20261109_01/STRUCTURAL_EXECUTION.json,Fixed-crack and intact models have different geometry and outputs
+Archived MATLAB ODE check,imports/analytical-9e20085dd0f6/07_multiphysics_validation/TRANSPORT_INDEPENDENT_NUMERICAL_CHECK.md,Independent integration of the same reduced ODE
+Stage 1 execution,multiphysics/v20261115_01/project/08_results/matlab/execution.json,Finite-slit fixture and verification suite
+Stage 1 status,multiphysics/v20261115_01/ANALYSIS_AND_RUN_STATUS.md,Registered candidates separate from native production runs
+MATLAB finite slit,multiphysics/v20261115_01/IMPROVED_MATLAB_FRAMEWORK/finiteSlit.m,Closed form and finite supply cap
+Finite slit values,reports/paper_draft/v20261116_01/FLUENT_ROOT_CAUSE_RESULTS/EXECUTED_MATLAB_FINITE_SLIT.csv,Actual saved MATLAB fixture output
+Fluent pressure and inventory,reports/paper_draft/v20261116_01/FLUENT_ROOT_CAUSE_RESULTS/REGIONAL_INVENTORY_AND_PRESSURE.csv,Named phase masks and sample times
+L0 L1 comparisons,reports/paper_draft/v20261116_01/FLUENT_ROOT_CAUSE_RESULTS/MATCHED_TIME_SENSITIVITY.csv,Historical matched-time results
+Native figure sources,reports/paper_draft/v20261116_01/RESEARCH_FIGURES/FIGURE_PROVENANCE.json,Case sources and plot provenance
+Native evidence ledger,reports/paper_draft/v20261116_01/RESULT_EVIDENCE_LEDGER.csv,Original file checksums
+Contact and fracture energy,multiphysics/v20261118_06C6/ENGINEERING_FINDINGS.md,Hertz cracked prism and stationary energy perturbations
+G01 cohesive screen,multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_MODEL_SCOPE.md,Prospective restricted epoxy cohesive strip
+V11 Fluent fixture,multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/FLUENT_WALL_FORCE_DECISION.md,Static meniscus diagnostic rejected for transfer

@@ -1,0 +1,60 @@
+{
+  "status": "PASSED_GEOMETRY_CHECKS_ONLY",
+  "physical_boundary_lengths_verified": true,
+  "positive_cell_areas": true,
+  "rows": [
+    {
+      "level": 1,
+      "cells": 14981,
+      "minSICN": 0.7403627797035706,
+      "area_m2": 2.7696601253946567e-08,
+      "cad_area_m2": 2.7697462484106545e-08,
+      "relative_area_error": -3.10941899631656e-05,
+      "centroid_initial_core_m3": 2.874218747590837e-12,
+      "sphere_inventory_m3": 2.8740503003785955e-12,
+      "centroid_initial_core_relative_error": 5.8609695251066185e-05,
+      "centroid_crack_capacity_m3": 2.3527102269279557e-13,
+      "nominal_crack_capacity_m3": 2.352e-13,
+      "cells_through_1p8um_neck_on_y0p101um": 9,
+      "cells_across_10um_aperture_at_neck_midplane": 46,
+      "minimum_edge_m": 3.3957027268238525e-07,
+      "capillary_dt_screen_s": 7.774821519184682e-09
+    },
+    {
+      "level": 2,
+      "cells": 33449,
+      "minSICN": 0.6686698306454514,
+      "area_m2": 2.7697079140070452e-08,
+      "cad_area_m2": 2.7697462484106545e-08,
+      "relative_area_error": -1.3840402755760373e-05,
+      "centroid_initial_core_m3": 2.8739676957901927e-12,
+      "sphere_inventory_m3": 2.8740503003785955e-12,
+      "centroid_initial_core_relative_error": -2.8741524945474772e-05,
+      "centroid_crack_capacity_m3": 2.35216224373703e-13,
+      "nominal_crack_capacity_m3": 2.352e-13,
+      "cells_through_1p8um_neck_on_y0p101um": 13,
+      "cells_across_10um_aperture_at_neck_midplane": 64,
+      "minimum_edge_m": 2.3610837051000402e-07,
+      "capillary_dt_screen_s": 4.507783077757794e-09
+    },
+    {
+      "level": 3,
+      "cells": 75273,
+      "minSICN": 0.6943140458627298,
+      "area_m2": 2.76972915691134e-08,
+      "cad_area_m2": 2.7697462484106545e-08,
+      "relative_area_error": -6.1707816462197584e-06,
+      "centroid_initial_core_m3": 2.874011213733086e-12,
+      "sphere_inventory_m3": 2.8740503003785955e-12,
+      "centroid_initial_core_relative_error": -1.359984740156861e-05,
+      "centroid_crack_capacity_m3": 2.351963552341631e-13,
+      "nominal_crack_capacity_m3": 2.352e-13,
+      "cells_through_1p8um_neck_on_y0p101um": 19,
+      "cells_across_10um_aperture_at_neck_midplane": 97,
+      "minimum_edge_m": 1.314940578788924e-07,
+      "capillary_dt_screen_s": 1.8735061570100472e-09
+    }
+  ],
+  "CFD_spatial_convergence": "NOT_ESTABLISHED_BY_GEOMETRY_CHECKS",
+  "native_solver_steps": 0
+}

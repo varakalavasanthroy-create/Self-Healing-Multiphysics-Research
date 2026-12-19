@@ -1,0 +1,44 @@
+{
+  "utc": "2026-11-16T02:08:01.525402+00:00",
+  "python": "3.12.14",
+  "versions": {
+    "ansys-fluent-core": "0.43.0",
+    "ansys-mapdl-core": "0.74.1",
+    "ansys-mechanical-core": "0.13.5",
+    "ansys-dpf-core": "0.16.3",
+    "prefect": "3.9.1",
+    "numpy": "2.5.4",
+    "gmsh": "NOT_IN_THIS_ENVIRONMENT"
+  },
+  "available_ram_GiB": 16.85669708251953,
+  "free_disk_GiB": 23.664058685302734,
+  "engineering_processes": [
+    {
+      "pid": 3888,
+      "name": "MATLAB.exe",
+      "parent_pid": 36816,
+      "created_utc": "2026-11-15T18:43:40.912138+00:00",
+      "memory_rss_bytes": 1173946368,
+      "cpu_seconds": 362.625,
+      "matlab_mode": "mode not established",
+      "scientific_job_state": "NOT_INFERRED_FROM_PROCESS",
+      "executable": "C:\\Program Files\\MATLAB\\R2026a\\bin\\win64\\MATLAB.exe"
+    },
+    {
+      "pid": 36816,
+      "name": "MATLAB.exe",
+      "parent_pid": 18300,
+      "created_utc": "2026-11-15T18:43:40.550933+00:00",
+      "memory_rss_bytes": 307601408,
+      "cpu_seconds": 178.46875,
+      "matlab_mode": "mode not established",
+      "scientific_job_state": "NOT_INFERRED_FROM_PROCESS",
+      "executable": "C:\\Program Files\\MATLAB\\R2026a\\bin\\win64\\MATLAB.exe"
+    }
+  ],
+  "prefect_active_queued": [],
+  "existing_solver_byte_lock": "AVAILABLE_AT_PROBE",
+  "baseline_files_unchanged": 355,
+  "pinned_inputs": 182,
+  "new_native_solver_launch": "NOT_ATTEMPTED: existing conservative guard forbids concurrent MATLAB/ANSYS applications"
+}

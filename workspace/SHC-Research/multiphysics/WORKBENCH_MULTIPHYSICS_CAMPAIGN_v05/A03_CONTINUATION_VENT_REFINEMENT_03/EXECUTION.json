@@ -1,0 +1,72 @@
+{
+  "steps": [
+    {
+      "native": {
+        "step": 11,
+        "time_s": 1.65e-08,
+        "last_iteration": 996,
+        "iteration_delta": 400,
+        "residuals": [
+          1.7614e-05,
+          1.2074e-08,
+          1.0968e-08
+        ],
+        "terminal_converged_marker": false,
+        "passed": false
+      },
+      "mass_and_interface_checks": {
+        "liquid_inventory_error_relative": -2.7075584311117003e-16,
+        "global_net_mixture_mass_defect_kg_s_per_m": -1.0564995475942913e-12,
+        "global_l1_mixture_mass_defect_kg_s_per_m": 0.0003976392582019542,
+        "vent_band_l1_mixture_mass_defect_kg_s_per_m": 0.00023515365129625888,
+        "vent_band_l1_liquid_mass_defect_kg_s_per_m": 0.00023489631098536448,
+        "vent_band_net_liquid_mass_defect_kg_s_per_m": -3.4355465563024753e-06,
+        "vent_band_relative_mixture_residual_to_storage_plus_net_flux": 0.2843886841751307,
+        "mass_defect_fraction_in_2um_band": 0.5913743337692363,
+        "area_per_depth_m2": 2.444063560876562e-08,
+        "liquid_outlet_net_flux_kg_s_per_m": 0.0,
+        "native_cellwise_finite_volume_residual_reconstructed": true,
+        "pressure_min_max_Pa": [
+          -27519.36147862769,
+          9193.373146514828
+        ],
+        "vent_band_pressure_min_max_Pa": [
+          -16905.274534138807,
+          3024.1587638789188
+        ],
+        "crack_band_pressure_min_max_Pa": [
+          -27519.36147862769,
+          9193.373146514828
+        ],
+        "phase_2_max_absolute_curvature_in_vent_band_m_inv": 6082747.649485868,
+        "max_velocity_m_s": 0.5607386334417214,
+        "outlets": {
+          "gas_vent": {
+            "mixture": -3.9494004770698455e-08,
+            "liquid": 0.0,
+            "gas": -3.9494004770698455e-08
+          },
+          "crack_exit": {
+            "mixture": 3.949400364488725e-08,
+            "liquid": 0.0,
+            "gas": 3.949400364488725e-08
+          }
+        }
+      },
+      "gate_screens": {
+        "continuity_and_momentum": false,
+        "liquid_closure": true,
+        "vent_defect_reduced": false,
+        "finite_pressure_velocity": true
+      },
+      "native_files": {
+        "step_11_failed.cas.h5": "32e750694bcaa9d37b82fd33618f47ee4867af190c512ba0c772a4386c4fd7ab",
+        "step_11_failed.dat.h5": "e88a0181b92594da423ec969242c99d47b4aac615233a363cb168746bb8e9ce2",
+        "step_11_failed.npz": "09daa406056636976cced723faebf0633877758a15a00602613c869e0931489a"
+      }
+    }
+  ],
+  "accepted_provisional_diagnostic_time_s": 1.5e-08,
+  "source_unchanged": true,
+  "case_specific_mesh_and_timestep_qualification": "PENDING"
+}

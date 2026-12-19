@@ -1,0 +1,18 @@
+{
+ "frozen_before_spatial_results":true,
+ "original_penetration_limit_m":1.5625e-9,
+ "original_pressure_relative_tolerance":0.02,
+ "original_mesh_enforcement_relative_tolerance":0.05,
+ "original_reaction_relative_tolerance":1e-5,
+ "spatial_L1_L2_Linf_limit":0.05,
+ "contact_force_area_relative_limit":0.05,
+ "projection_residual_m":1e-12,
+ "unit_relative_limit":1e-5,
+ "incremental_work_relative_limit":0.01,
+ "friction_relative_limit":1e-8,
+ "comparison_regions":"FULL x[-1mm,0],z[-1mm,1mm]; INTERIOR x[-0.8mm,-0.2mm],z[-0.5mm,0.5mm]. Both reported; full-domain failure cannot be hidden by interior selection.",
+ "sample_counts":[81,161],
+ "interpolants":"Per-contact-element bilinear polynomial fit to four native nearest-Gauss samples; compare piecewise element mean as a separate sampling sensitivity.",
+ "normal_convention":"+Y lower to upper, signed gap positive open. NLGEOM OFF reference normal; independently compute deformed normals too.",
+ "scope":"Postprocessing qualification only. No capsule/rupture/CFD admission. Any mandatory failed limit -> REJECTED, missing evidence -> BLOCKED/CONDITIONAL."
+}

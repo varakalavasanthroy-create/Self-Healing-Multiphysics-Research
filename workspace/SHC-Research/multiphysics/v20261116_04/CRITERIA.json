@@ -1,0 +1,15 @@
+{
+  "fixed_before_runs": true,
+  "reference": "Exact Williams leading-displacement field prescribed at cylinder/end boundaries; isotropic plane-strain I/II plus antiplane III, no free-end claim",
+  "interior_front": "middle half of front; endpoints excluded",
+  "contours": "3,4,5; inner1/2 and outer6 excluded prospectively",
+  "K_normalized_error_max": 0.02,
+  "J_relative_error_max": 0.05,
+  "K_plateau_max": 0.02,
+  "J_plateau_max": 0.03,
+  "finest_middle_K_change_max": 0.01,
+  "finest_middle_J_change_max": 0.02,
+  "J_vs_K_energy_error_max": 0.03,
+  "native_fracture_warnings_allowed": false,
+  "physical_validation": "NONE"
+}

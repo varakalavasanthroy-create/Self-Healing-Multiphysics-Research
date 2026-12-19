@@ -1,0 +1,87 @@
+{
+  "native_rst_sha256": "9ae1e9a306e59a3e831f7723fa51a6804cfb40f10077d4d2e7d1d84bdb30b58b",
+  "native_active_pairs": [
+    {
+      "lower": 56,
+      "upper": 459,
+      "x_mm": -0.5,
+      "z_mm": 0.0,
+      "exactly_zero_reference_gap": true,
+      "reference_gap_m": 0.0,
+      "native_status": "2",
+      "native_normal_force_N": "0.00039955758146525966",
+      "native_pair_gap_m": "9.054946349821954e-13",
+      "native_vertical_projected_gap_m": "",
+      "derived_Bbar_unconstrained_gap_m": -7.677270079475586e-09,
+      "derived_Bbar_normal_force_N": 0.0003995083098988017,
+      "derived_Bbar_constrained_gap_m": -5.37667398159468e-24,
+      "derived_full_integration_unconstrained_gap_m": -4.8026087962139385e-08,
+      "derived_full_integration_normal_force_N": 0.0024031798098996756
+    },
+    {
+      "lower": 248,
+      "upper": 630,
+      "x_mm": -1.0,
+      "z_mm": 0.5,
+      "exactly_zero_reference_gap": true,
+      "reference_gap_m": 0.0,
+      "native_status": "2",
+      "native_normal_force_N": "3.431493283967413e-05",
+      "native_pair_gap_m": "2.568423132049405e-13",
+      "native_vertical_projected_gap_m": "",
+      "derived_Bbar_unconstrained_gap_m": -4.889232300923633e-09,
+      "derived_Bbar_normal_force_N": 3.432637020441797e-05,
+      "derived_Bbar_constrained_gap_m": -2.2333876538931747e-23,
+      "derived_full_integration_unconstrained_gap_m": -4.539026383257926e-08,
+      "derived_full_integration_normal_force_N": 0.0008926175186513784
+    },
+    {
+      "lower": 446,
+      "upper": 807,
+      "x_mm": -0.5,
+      "z_mm": 1.0,
+      "exactly_zero_reference_gap": true,
+      "reference_gap_m": 0.0,
+      "native_status": "2",
+      "native_normal_force_N": "0.00039955758146525966",
+      "native_pair_gap_m": "9.054932553632205e-13",
+      "native_vertical_projected_gap_m": "",
+      "derived_Bbar_unconstrained_gap_m": -7.677270079481287e-09,
+      "derived_Bbar_normal_force_N": 0.00039950830989916506,
+      "derived_Bbar_constrained_gap_m": 1.2821299494571929e-23,
+      "derived_full_integration_unconstrained_gap_m": -4.8026087962135084e-08,
+      "derived_full_integration_normal_force_N": 0.0024031798098994215
+    }
+  ],
+  "Bbar": {
+    "relative_opening_L2": 0.23342482879691837,
+    "relative_opening_L2_if_contact_removed": 0.2310998317512136,
+    "active": [
+      6,
+      19,
+      39
+    ],
+    "resultant_force_N": 0.0008333429900023847,
+    "min_unconstrained_gap_m": -7.677270079481287e-09,
+    "min_constrained_gap_m": -2.2333876538931747e-23,
+    "residual_over_force_scale": 5.4181695274351556e-15,
+    "complementarity_work_Nm": 5.1222156917874505e-27
+  },
+  "full_volumetric": {
+    "relative_opening_L2": 0.2514526691815908,
+    "relative_opening_L2_if_contact_removed": 0.2204420583856357,
+    "active": [
+      6,
+      8,
+      19,
+      39,
+      40
+    ],
+    "resultant_force_N": 0.006838394263947252,
+    "min_unconstrained_gap_m": -4.8026087962139385e-08,
+    "min_constrained_gap_m": -1.9190590211230242e-22,
+    "residual_over_force_scale": 5.923055138212199e-15,
+    "complementarity_work_Nm": 4.611843893568687e-25
+  },
+  "scope": "Independent B-bar and fully integrated Q1, fixed normal node-pair Signorini. Native curved-surface projection and exact active set are checked separately."
+}

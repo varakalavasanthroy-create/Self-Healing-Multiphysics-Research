@@ -1,0 +1,51 @@
+{
+  "case": "G05",
+  "kind": "Mechanical",
+  "strategy": "clean",
+  "length_unit": "mm",
+  "mass_relative_tolerance": 2e-06,
+  "centroid_tolerance_mm": 1e-06,
+  "status": "FAILED_CHECKS",
+  "solver_executed": false,
+  "source_solids": 4,
+  "export_solids": 4,
+  "source_total_mm3": 0.03053625283039888,
+  "export_total_mm3": 0.03053625283039888,
+  "source_partition_volume_change_relative": 0.0,
+  "reimport_solids": 4,
+  "reimport_total_mm3": 0.039697182942044856,
+  "body_comparisons": [
+    {
+      "before_tag": 2,
+      "after_tag": 2,
+      "before_mm3": 0.00018253973529536562,
+      "after_mm3": 0.00018253973529536041,
+      "relative_volume_error": 2.853273173286652e-14,
+      "centroid_shift_mm": 3.717212185634428e-17
+    },
+    {
+      "before_tag": 1,
+      "after_tag": 1,
+      "before_mm3": 0.0028710883239939124,
+      "after_mm3": 0.0028710883239937163,
+      "relative_volume_error": 6.827871601444713e-14,
+      "centroid_shift_mm": 7.49462682787302e-18
+    },
+    {
+      "before_tag": 3,
+      "after_tag": 3,
+      "before_mm3": 0.013741254349581034,
+      "after_mm3": 0.016794965945992293,
+      "relative_volume_error": 0.22222946455425774,
+      "centroid_shift_mm": 0.015188370715562043
+    },
+    {
+      "before_tag": 4,
+      "after_tag": 4,
+      "before_mm3": 0.01374137042152857,
+      "after_mm3": 0.019848588936763487,
+      "relative_volume_error": 0.44444027981858003,
+      "centroid_shift_mm": 0.025702731973067994
+    }
+  ]
+}

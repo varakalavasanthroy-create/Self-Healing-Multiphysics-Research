@@ -1,0 +1,68 @@
+[2026-10-30 18:40:34] PHASE Test suite
+[2026-10-30 18:40:34] PASS  units                            17 parameters audited against the SI dictionary
+[2026-10-30 18:40:34] PASS  guards                           invalid inputs rejected loudly; closed aperture gives exactly zero flow
+[2026-10-30 18:40:34] PASS  evidence tiers                   6 ambiguous labels refused; 6 tier-F parameters all carry NaN
+[2026-10-30 18:40:34] PASS  geometry                         volume identity residual 0.00e+00; tangent case excluded
+[2026-10-30 18:40:35] PASS  materials                        elastic identities to 0.0e+00; E(T) extrapolation refused; unknown grade phase does not establish liquid flow
+[2026-10-30 18:40:35] PASS  Williams field                   crack plane recovers sigma_xx = sigma_yy = p; crack faces traction free
+[2026-10-30 18:40:35] PASS  crack-plane deviator             sigmaM = 0.900*p, SZZ = -0.200*p; obsolete -0.100*p absent
+[2026-10-30 18:40:35] PASS  Navier modes                     all four n = 2 modes satisfy Navier identically (numeric max 0.0e+00)
+[2026-10-30 18:40:35] PASS  Goodier cavity                   cavity surface traction free to 0.00e+00
+[2026-10-30 18:40:35] PASS  three-region limits              cavity 3.8e-09, homogeneous 2.0e-16, liquid 9.2e-08, continuity 3.4e-16, Legendre 4.2e-16
+[2026-10-30 18:40:35] PASS  C2 benchmarks                    C2 tip 0.4960 MPa, remote -0.4188 MPa
+[2026-10-30 18:40:35] PASS  shell stress benchmarks          16.8009 MPa crack tip, 5.5829 MPa remote
+[2026-10-30 18:40:37] PASS  shell stress reduction           interpolation 7.68e-08, reduction against exact solver 4.07e-08
+[2026-10-30 18:40:37] PASS  outer traction                   reconstructs as C0 + C2*P2 to 4.20e-16
+[2026-10-30 18:40:37] PASS  Weibull rupture                  band [9.69e-12, 0.2383]; compression carries no failure probability
+[2026-10-30 18:40:37] PASS  Weibull size effect              larger volume weaker (30.0 MPa), effect milder at high m (92.5 MPa)
+[2026-10-30 18:40:37] PASS  encounter estimator              Monte Carlo within 1.37 percent of the exact geometric expectation
+[2026-10-30 18:40:38] PASS  transport closed form            monotone convergence to 1.32e-14 against the closed form
+[2026-10-30 18:40:38] PASS  mass conservation                residual 1.45e-28; reservoir cutoff fires; large reservoir becomes time-limited
+[2026-10-30 18:40:38] PASS  transport regression             fill 100.1527 um, partial 1.4036 D
+[2026-10-30 18:40:38] PASS  dimensionless groups             Re 4.593e-02, Bo 1.223e-05, Ca 1.469e-02, Da 3.457e-07; not gelation-limited
+[2026-10-30 18:40:38] PASS  wetting gates                    non-wetting fluid blocks flow; static angle refused for an advancing front
+[2026-10-30 18:40:39] PASS  population                       mean 40.296 um, CV 0.2499, correlation 0.5892, phi 0.0411
+[2026-10-30 18:40:45] PASS  spatial statistics               Poisson g(r) = 1.0057; hard core empty inside exclusion; spacing increased
+[2026-10-30 18:40:46] FAIL  testMonteCarloChain              ERROR: Arrays have incompatible sizes for this operation.
+[2026-10-30 18:40:46] PASS  MATLAB ODE reference             agrees with the closed form to 8.03e-09; labelled MATLAB ODE REFERENCE, not Simulink
+[2026-10-30 18:40:46] PASS  GO gate logic                    green, red, zero-reference and not-executed cases all classify correctly
+[2026-10-30 18:41:07] PASS  legacy physics scan              CLEAN - 129 files scanned, no retired physics in active code; 14 documented mentions retained as audit trail
+[2026-10-30 18:41:08] WARN  Simulink twin                    SKIPPED: Simulink comparison not executed; required verification remains incomplete
+[2026-10-30 18:41:08] INFO  TEST SUITE: 27 of 29 passed
+[2026-10-30 18:41:08] FAIL  Test suite did not pass - do not proceed to the phases
+[2026-10-30 18:44:30] PASS  Simulink model built: 75 blocks -> C:\Users\vasan\OneDrive\Desktop\self healinh\claude_code project\engineering_enhancement\corrected_model\simulink\SelfHealingMicrocapsuleTwin.slx
+[2026-10-30 18:49:01] PHASE Test suite
+[2026-10-30 18:49:01] PASS  units                            17 parameters audited against the SI dictionary
+[2026-10-30 18:49:01] PASS  guards                           invalid inputs rejected loudly; closed aperture gives exactly zero flow
+[2026-10-30 18:49:01] PASS  evidence tiers                   6 ambiguous labels refused; 6 tier-F parameters all carry NaN
+[2026-10-30 18:49:01] PASS  geometry                         volume identity residual 0.00e+00; tangent case excluded
+[2026-10-30 18:49:01] PASS  materials                        elastic identities to 0.0e+00; E(T) extrapolation refused; unknown grade phase does not establish liquid flow
+[2026-10-30 18:49:01] PASS  Williams field                   crack plane recovers sigma_xx = sigma_yy = p; crack faces traction free
+[2026-10-30 18:49:01] PASS  crack-plane deviator             sigmaM = 0.900*p, SZZ = -0.200*p; obsolete -0.100*p absent
+[2026-10-30 18:49:01] PASS  Navier modes                     all four n = 2 modes satisfy Navier identically (numeric max 0.0e+00)
+[2026-10-30 18:49:01] PASS  Goodier cavity                   cavity surface traction free to 0.00e+00
+[2026-10-30 18:49:01] PASS  three-region limits              cavity 3.8e-09, homogeneous 2.0e-16, liquid 9.2e-08, continuity 3.4e-16, Legendre 4.2e-16
+[2026-10-30 18:49:01] PASS  C2 benchmarks                    C2 tip 0.4960 MPa, remote -0.4188 MPa
+[2026-10-30 18:49:01] PASS  shell stress benchmarks          16.8009 MPa crack tip, 5.5829 MPa remote
+[2026-10-30 18:49:02] PASS  shell stress reduction           interpolation 7.68e-08, reduction against exact solver 4.07e-08
+[2026-10-30 18:49:03] PASS  outer traction                   reconstructs as C0 + C2*P2 to 4.20e-16
+[2026-10-30 18:49:03] PASS  Weibull rupture                  band [9.69e-12, 0.2383]; compression carries no failure probability
+[2026-10-30 18:49:03] PASS  Weibull size effect              larger volume weaker (30.0 MPa), effect milder at high m (92.5 MPa)
+[2026-10-30 18:49:03] PASS  encounter estimator              Monte Carlo within 1.37 percent of the exact geometric expectation
+[2026-10-30 18:49:03] PASS  transport closed form            monotone convergence to 1.32e-14 against the closed form
+[2026-10-30 18:49:03] PASS  mass conservation                residual 1.45e-28; reservoir cutoff fires; large reservoir becomes time-limited
+[2026-10-30 18:49:03] PASS  transport regression             fill 100.1527 um, partial 1.4036 D
+[2026-10-30 18:49:03] PASS  dimensionless groups             Re 4.593e-02, Bo 1.223e-05, Ca 1.469e-02, Da 3.457e-07; not gelation-limited
+[2026-10-30 18:49:03] PASS  wetting gates                    non-wetting fluid blocks flow; static angle refused for an advancing front
+[2026-10-30 18:49:03] PASS  population                       mean 40.296 um, CV 0.2499, correlation 0.5892, phi 0.0411
+[2026-10-30 18:49:10] PASS  spatial statistics               Poisson g(r) = 1.0057; hard core empty inside exclusion; spacing increased
+[2026-10-30 18:49:10] PASS  Monte Carlo chain                encounter within 7.05 percent of geometry; three stages computed distinctly
+[2026-10-30 18:49:10] PASS  MATLAB ODE reference             agrees with the closed form to 8.03e-09; labelled MATLAB ODE REFERENCE, not Simulink
+[2026-10-30 18:49:10] PASS  GO gate logic                    green, red, zero-reference and not-executed cases all classify correctly
+[2026-10-30 18:49:23] PASS  legacy physics scan              CLEAN - 129 files scanned, no retired physics in active code; 14 documented mentions retained as audit trail
+[2026-10-30 18:49:28] PASS  Simulink model built: 75 blocks -> C:\Users\vasan\OneDrive\Desktop\self healinh\claude_code project\engineering_enhancement\corrected_model\simulink\SelfHealingMicrocapsuleTwin.slx
+[2026-10-30 18:49:30] PASS  Simulink twin                    RMSE 1.54e-08, max error 4.07e-08, gate GREEN
+[2026-10-30 18:49:30] INFO  TEST SUITE: 29 of 29 passed
+[2026-10-30 19:02:17] PASS  Simulink model built: 75 blocks -> results\simulink_causality_0437f805-587e-43a2-80a1-51cc5578bed2\run_20261030_190212_117_e603abc1\intact_high_threshold\SelfHealingMicrocapsuleTwin.slx
+[2026-10-30 19:02:34] PASS  Simulink model built: 75 blocks -> results\simulink_causality_0437f805-587e-43a2-80a1-51cc5578bed2\run_20261030_190212_117_e603abc1\rupture_10MPa_synthetic\SelfHealingMicrocapsuleTwin.slx
+[2026-10-30 19:02:47] PASS  Simulink model built: 75 blocks -> results\simulink_causality_0437f805-587e-43a2-80a1-51cc5578bed2\run_20261030_190212_117_e603abc1\rupture_double_density\SelfHealingMicrocapsuleTwin.slx

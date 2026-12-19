@@ -1,0 +1,58 @@
+{
+  "status": "NUMERICAL_SUBFACE_EXCURSION_MEASURED",
+  "scope": "The area is measured on the planar reference facets using the quadratic normal displacement jump. It measures exposure above a provisional initiation opening. It supplies no native damage, propagation, or physical fracture area.",
+  "frozen_virgin_onset_m": 1.000919117647059e-10,
+  "native_RST_sha256": "b615f67c3561d9ce0a263aca2fe5e5ee64cc25ed51c2f8c70f4ec4a6b3d40fe9",
+  "states": [
+    {
+      "saved_set": 1,
+      "support_separation_m": 0.0,
+      "cohesive_faces_with_an_above_onset_region": 0,
+      "of_those_faces_touching_original_front": 0,
+      "reference_excursion_area_m2": 0.0,
+      "fraction_of_full_cohesive_plane_area": 0.0,
+      "estimated_absolute_integral_error_m2": 0.0,
+      "exact_peak_element_id": 202315
+    },
+    {
+      "saved_set": 2,
+      "support_separation_m": 1.25e-08,
+      "cohesive_faces_with_an_above_onset_region": 0,
+      "of_those_faces_touching_original_front": 0,
+      "reference_excursion_area_m2": 0.0,
+      "fraction_of_full_cohesive_plane_area": 0.0,
+      "estimated_absolute_integral_error_m2": 0.0,
+      "exact_peak_element_id": 202311
+    },
+    {
+      "saved_set": 3,
+      "support_separation_m": 2.5e-08,
+      "cohesive_faces_with_an_above_onset_region": 11,
+      "of_those_faces_touching_original_front": 11,
+      "reference_excursion_area_m2": 2.239000672106796e-15,
+      "fraction_of_full_cohesive_plane_area": 2.817190020585606e-06,
+      "estimated_absolute_integral_error_m2": 2.485790098324165e-29,
+      "exact_peak_element_id": 202311
+    },
+    {
+      "saved_set": 4,
+      "support_separation_m": 3.75e-08,
+      "cohesive_faces_with_an_above_onset_region": 305,
+      "of_those_faces_touching_original_front": 299,
+      "reference_excursion_area_m2": 2.0628786905233482e-12,
+      "fraction_of_full_cohesive_plane_area": 0.0025955870996468735,
+      "estimated_absolute_integral_error_m2": 6.648243763721373e-25,
+      "exact_peak_element_id": 202311
+    },
+    {
+      "saved_set": 5,
+      "support_separation_m": 5e-08,
+      "cohesive_faces_with_an_above_onset_region": 508,
+      "of_those_faces_touching_original_front": 413,
+      "reference_excursion_area_m2": 1.2395596299711433e-11,
+      "fraction_of_full_cohesive_plane_area": 0.015596578701290028,
+      "estimated_absolute_integral_error_m2": 3.654774876021035e-22,
+      "exact_peak_element_id": 202311
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "samples": 120,
+  "center_window_R5p25_H25": [
+    {
+      "mesh_level": 0,
+      "radius_um": 5.25,
+      "z_center_um": 0.0,
+      "axial_half_width_um": 24.999999999999996,
+      "discrete_J_J_m2": 0.0008322572843154435,
+      "crack_face_configurational_term_J_m2": 0.0008135872908758001,
+      "interelement_flux_jump_term_J_m2": 0.0007300466712819334,
+      "element_bulk_divergence_term_J_m2": -0.0007113766778422907,
+      "closure_residual_J_m2": -7.237658131757933e-19
+    },
+    {
+      "mesh_level": 1,
+      "radius_um": 5.25,
+      "z_center_um": 0.0,
+      "axial_half_width_um": 24.999999999999996,
+      "discrete_J_J_m2": 0.0008481255023100462,
+      "crack_face_configurational_term_J_m2": 0.0008412224781665391,
+      "interelement_flux_jump_term_J_m2": 0.0008783531974951467,
+      "element_bulk_divergence_term_J_m2": -0.000871450173351644,
+      "closure_residual_J_m2": -4.487431574854258e-18
+    }
+  ],
+  "native_mesh_quality": {
+    "0": {
+      "epoxy_only_support_tet_count": 2650,
+      "supported_single_incident_crack_faces": 474,
+      "movable_nodes_x_separation_from_shell_nodes_m": 7.670545214249195e-07,
+      "quality": {
+        "full_discrete_support": {
+          "elements": 2650,
+          "absolute_scaled_Jacobian_min_median_max": [
+            0.06841691439975171,
+            0.35731713010247396,
+            0.6878223401879978
+          ],
+          "tet_mean_ratio_min_median_max": [
+            0.2985066995621754,
+            0.7760466887541362,
+            0.9846300269575896
+          ],
+          "longest_edge_m_min_median_max": [
+            2.9767983306731546e-06,
+            5.785695573779232e-06,
+            1.2348975018779186e-05
+          ]
+        },
+        "front_edge_incident": {
+          "elements": 236,
+          "absolute_scaled_Jacobian_min_median_max": [
+            0.3701691651116224,
+            0.5920386343917141,
+            0.6520766424507799
+          ],
+          "tet_mean_ratio_min_median_max": [
+            0.8706953635245109,
+            0.9554966419663372,
+            0.960204807706152
+          ],
+          "longest_edge_m_min_median_max": [
+            2.9767983306731546e-06,
+            3.66789469249267e-06,
+            4.388819984668032e-06
+          ]
+        }
+      }
+    },
+    "1": {
+      "epoxy_only_support_tet_count": 7203,
+      "supported_single_incident_crack_faces": 1020,
+      "movable_nodes_x_separation_from_shell_nodes_m": 7.514690016371213e-07,
+      "quality": {
+        "full_discrete_support": {
+          "elements": 7203,
+          "absolute_scaled_Jacobian_min_median_max": [
+            0.10991279565018497,
+            0.367722922262255,
+            0.6836784239621913
+          ],
+          "tet_mean_ratio_min_median_max": [
+            0.38611480607468546,
+            0.7821676653159233,
+            0.9975769545338359
+          ],
+          "longest_edge_m_min_median_max": [
+            2.0182344999285805e-06,
+            3.814655597819019e-06,
+            1.023577940970285e-05
+          ]
+        },
+        "front_edge_incident": {
+          "elements": 348,
+          "absolute_scaled_Jacobian_min_median_max": [
+            0.5548386107194161,
+            0.6084700039798419,
+            0.6162499360633333
+          ],
+          "tet_mean_ratio_min_median_max": [
+            0.953193498584897,
+            0.9600181155066722,
+            0.9608434332059934
+          ],
+          "longest_edge_m_min_median_max": [
+            2.3692501540379947e-06,
+            2.4375419569344346e-06,
+            2.556559252693409e-06
+          ]
+        }
+      }
+    }
+  },
+  "max_identity_residual_J_m2": 8.052084681562332e-18,
+  "dependent_distribution_SHA256": "a865d59b47643d1a1c1cc0024af86e66145b82d26970d1aa575e935d85947372",
+  "scope": "Stationary FE configurational balance over epoxy-only TET10 elements. The elementwise decomposition reconciles the numerical stress traces, without applying any physical crack-face load."
+}

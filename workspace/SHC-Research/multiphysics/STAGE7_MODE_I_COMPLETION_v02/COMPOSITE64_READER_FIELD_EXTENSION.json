@@ -1,0 +1,16 @@
+{
+  "status": "PASS_CURRENT_WORKER_SYNTAX",
+  "original_derived_reader_sha256": "90c18559b58986cfe0b44fcf45b4c6dbef6ccfaaedcf9f7c02adca4f61eeb387",
+  "current_worker_sha256": {
+    "read_composite64_native.py": "86903deef8016dfc5cff2451d018cb5bc1eb02d90be606a438cb52331c8462bb",
+    "assemble_stage7_evidence.py": "fdd1668fe6a29e7a64632d953a6e1e0aa6e23e0eb3e9e4dd6e53097231e02776",
+    "write_stage7_report.py": "3841f4da189ad49f5ecb9a489a6835dc67596bcb241496e6288eef29a64dd0d9",
+    "finish_delivery.py": "3303f0de6f75505c735a5fd14c33f56daea5c9bb61f3a3650d01f387a81ffe4b",
+    "package_stage7.py": "553c489c261372c793f96303165b7160fae52d26601655fb4e50f1a375d60e3a",
+    "verify_evidence_package.py": "288d8c49c3f1c38d20310007eabc0c43809eca951d8068c391465822eb88255f"
+  },
+  "reader_extension": "Append actual reference and deformed midplane Gauss coordinates to terminal CSV only.",
+  "scientific_acceptance_criteria_changed": false,
+  "native_input_or_results_changed": false,
+  "native_solver_dispatched": false
+}

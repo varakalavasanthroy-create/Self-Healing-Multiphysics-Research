@@ -1,0 +1,10 @@
+{
+  "model_id": "G01_PMMA_MODULUS_SENSITIVITY_50NM",
+  "PMMA_E_Pa": 2386000000.0,
+  "PMMA_nu": 0.37,
+  "new_native_Mechanical_scope": "Stationary intact 50 nm elastically bonded G01 configuration with identical V09 conditional P-V data and reduced shell modulus. Existing physical admissions remain unchanged.",
+  "checks": {
+    "native_zero_reference_pressure": true,
+    "independent_EOS_pressure": true,
+    "native_fluid_mass_conserved": true,
+    "energy_work": 

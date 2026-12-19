@@ -1,0 +1,78 @@
+{
+  "inherited_inventory_counts": {
+    "MCP_implementations": 8,
+    "plugin_definitions": 22,
+    "skill_definitions": 103,
+    "reviewed_usable_procedures": 17
+  },
+  "read_only_MCP_actions": [
+    {
+      "name": "shc_evidence",
+      "entry": "mcp/restricted_files.py",
+      "sha256": "4837c7813c97c5bf9c01afec3dc20887ea1696834fdf66f2cef80ccfe2eab411",
+      "tool": "read_research_evidence",
+      "verified": true,
+      "protocol": "2025-11-25",
+      "tool_count": 1,
+      "result_blocks": 1
+    },
+    {
+      "name": "shc_local_scientific_agents",
+      "entry": "mcp/local_scientific_agents.py",
+      "sha256": "386a70260c5642459f670b225e6ab52e328d4786c3e62d4139f5275bca7f0020",
+      "tool": "scientific_agent_profiles",
+      "verified": true,
+      "protocol": "2025-11-25",
+      "tool_count": 4,
+      "result_blocks": 1
+    }
+  ],
+  "database": {
+    "method": "Sealed byte-copy, mode=ro&immutable=1, PRAGMA query_only",
+    "counts": {
+      "cases": 240,
+      "attempts": 15
+    },
+    "source": "multiphysics/v20261115_02/campaign.sqlite",
+    "source_SHA256": "9fb153c90f4ecdd346e3b5089b644754ac95223642e1b5fae59976719a59454a",
+    "source_and_sidecars_unchanged": true,
+    "snapshot_no_sidecars": true,
+    "database_MCP_invoked": false
+  },
+  "Prefect": {
+    "id": "50f6f17e-37d0-4ad3-bbfa-7ad1d0b7daaa",
+    "status": "COMPLETED",
+    "verified_pins": 89,
+    "candidate_ids": 240,
+    "lifting": "PASS_SCOPED_RECONSTRUCTION",
+    "Gate_6A_original": "REJECTED",
+    "Gate_6A_revised": "PROPOSED_NOT_APPROVED",
+    "stage_6D": "BLOCKED",
+    "solver_callable": false
+  },
+  "plugin_invocations": 0,
+  "MATLAB_invocations": 0,
+  "Fluent_invocations": 0,
+  "native_ANSYS": {
+    "method": "Direct licensed MAPDL via local solver guard",
+    "solver_MCP": false
+  },
+  "scientific_skills_applied": [
+    {
+      "name": "simulation-failure-diagnosis",
+      "path": "skills/simulation-failure-diagnosis/SKILL.md",
+      "sha256": "30646bddf60eee210f518e03ec7e4274ab1f963edf714b0d33ec782ccf925129"
+    },
+    {
+      "name": "microcapsule-mesh-validator",
+      "path": "skills/microcapsule-mesh-validator/SKILL.md",
+      "sha256": "ebbb87ec922d181caa3433eb4c1176398f0196f0eed759deca5fc532385e4631"
+    },
+    {
+      "name": "composite-fracture-analysis",
+      "path": "skills/composite-fracture-analysis/SKILL.md",
+      "sha256": "a999abd8eb478d4fc68bf32c5d48928aa5b416c84d714725d7818cabcdad155d"
+    }
+  ],
+  "spreadsheet_skill_scope": "Scientific CSV review for explicit units, data sources, and checks; Python-authored deterministic exports"
+}

@@ -1,0 +1,67 @@
+{
+  "Gate_6A_original": "REJECTED",
+  "Gate_6A_revised": "PROPOSED_NOT_APPROVED",
+  "original_pressure_differences_fraction": {
+    "frozen_full_patch_L1": 0.12734153200370377,
+    "frozen_full_patch_L2": 0.17485684245014196,
+    "frozen_full_patch_Linf": 0.5519863184106284
+  },
+  "frozen_original_limit_each": 0.05,
+  "frozen_original_penetration_limit_nm": 1.5625,
+  "determination": "OPTION_B",
+  "approval_required": true,
+  "technically_qualified_for_approval": false,
+  "source_registry_sha256": "ce6951fa6debd727936a77cdff116b1b76745c411532f6796a4a3d47aaf7dea3",
+  "criteria": {
+    "Dirichlet_lifting": {
+      "decision": "PASS_SCOPED_RECONSTRUCTION",
+      "evidence": "PRESCRIBED_DISPLACEMENT_VERIFICATION.json"
+    },
+    "B1_uniform": {
+      "decision": "PASS_SCOPED",
+      "evidence": "../v20261118_06C4/PATCH_QUALIFICATION.json"
+    },
+    "B2_Hertz": {
+      "decision": "REJECTED_PHYSICAL_FORCE_BALANCE",
+      "evidence": "HERTZ_DIAGNOSTIC_RESULTS.json"
+    },
+    "B3_sliding": {
+      "decision": "PASS_SCOPED",
+      "evidence": "FLAT_CYCLE_TNOP24_RESULTS.json"
+    },
+    "B4_open_close": {
+      "decision": "PASS_SCOPED",
+      "evidence": "FLAT_CYCLE_TNOP24_RESULTS.json"
+    },
+    "B5_cracked_body": {
+      "decision": "REJECTED_COARSE_REQUIRED_CHECKS",
+      "evidence": "CRACK_PRISM_RESULTS.json"
+    },
+    "mesh_uniform_stability": {
+      "decision": "CONDITIONAL",
+      "evidence": "FINITE_SYSTEM_STABILITY_ANALYSIS.csv"
+    },
+    "contact_compatible_fracture": {
+      "decision": "BLOCKED",
+      "evidence": "STAGE6D_EXECUTION_PLAN.md"
+    }
+  },
+  "stage_6D": "BLOCKED",
+  "stage_6D_native_dispatch": false,
+  "new_native_benchmark_solve_attempts": 6,
+  "native_assembly_only": 1,
+  "native_POST1_read_only": 2,
+  "new_capsule_runs": 0,
+  "campaign": {
+    "candidate_cases": 240,
+    "conditional_capsule_structural_cases": 4,
+    "capsule_contact_qualified": 0,
+    "capsule_fracture_qualified": 0,
+    "capsule_rupture": 0,
+    "capsule_hydraulically_connected": 0,
+    "capsule_CFD_admitted": 0,
+    "production_Fluent_completed": 0,
+    "experimentally_validated_cases": 0
+  },
+  "experimental_validation": "NONE"
+}

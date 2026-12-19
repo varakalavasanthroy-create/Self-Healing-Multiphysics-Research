@@ -1,0 +1,1 @@
+All three scientific PNGs were visually inspected: axes/units/legends readable, no clipping, and numerical-only scope explicit. Native aspect ratio is a reported warning metric; no point-stress qualification inferred.

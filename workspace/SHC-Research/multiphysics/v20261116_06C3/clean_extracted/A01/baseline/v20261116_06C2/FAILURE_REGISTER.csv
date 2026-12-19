@@ -1,0 +1,8 @@
+id,status,reason,evidence
+PRESSURE_UNIFORM,REJECTED,Full-patch L1=0.1273415320 L2=0.1748568425 Linf=0.5519863184; all>0.05,ORIGINAL_NORMS_REPRODUCED.csv
+PRESSURE_GRADED,REJECTED,Fine uniform vs one graded trial L1=0.0906018235 L2=0.1962255715 Linf=0.7135762765; no new convergence series,TARGETED_REFINEMENT_COMPARISON.csv
+STABILIZATION_ENERGY,BLOCKED,Native ENG11 entries lack separately identified DENE; saved SDAMP0 insufficient for unsaved-iteration history,NATIVE_ENERGY_SCHEMA_AUDIT.csv
+ASPECT_WEDGE,CONDITIONAL,New max aspect142.4; wedges; positive Jacobians do not clear pressure sensitivity,NATIVE_WARNING_AUDIT.json
+PROJECTED_COORDS,CONDITIONAL,Actual internal target projected coordinates not directly exported,NATIVE_CONTACT_PRESSURE_DEFINITION_AUDIT.md
+CONDITIONING,BLOCKED,No dimensionless condition estimate; native pivots dimensionful,STABILIZATION_AND_CONDITIONING_AUDIT.md
+CAPSULE_PRODUCTION,BLOCKED,"Contact, heterogeneous fracture, intact ligament, rupture and topology gates not admitted",CORRECTED_240_CASE_REGISTRY.csv

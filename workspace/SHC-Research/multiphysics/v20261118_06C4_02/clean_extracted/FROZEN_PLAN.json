@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-18T07:09:20.995472+00:00",
+  "scope": "NATIVE_TANGENT_MATRIX_EXPORT_AND_OPERATOR_AUDIT_ONLY",
+  "new_SOLVE_commands": 0,
+  "source_increment": "v20261118_06C4",
+  "first_batch": [
+    "AL_GAUSS",
+    "PURE_LM_NODAL"
+  ],
+  "conditional_second_batch": [
+    "PURE_LM_N8",
+    "PURE_LM_N12",
+    "ORIGINAL_CYLINDER_PURE_LM"
+  ],
+  "hypothesis": "AUX2 HBMAT avoids the compiled third-party FULL-reader crash and exposes the actual reduced native equation map and contact coupling. No field is re-solved.",
+  "documentation": "ANSYS v261 Command Reference HBMAT page918 and FILEAUX2 page780; official PyMAPDL hbmat documentation for lower triangular symmetric export and constraint elimination.",
+  "criteria": {
+    "source_hashes_unchanged": true,
+    "unique_equation_map": true,
+    "expected_physical_free_DOFs": true,
+    "HB_structure_strict": true,
+    "native_export_errors": 0,
+    "contact_pattern_relative_tolerance": 1e-08,
+    "pressure_eta_consistency_relative_tolerance": 1e-05,
+    "eigenpair_relative_residual": 1e-08
+  },
+  "dimension_policy": "Native internal multiplier values are unlabelled generalized coordinates until their scale is derived from native coupling and independently integrated interface basis areas; never assume their stored UZ is a physical displacement.",
+  "resource": {
+    "threads": 2,
+    "memory_MB": 1024,
+    "minimum_available_GiB": 8,
+    "deadline_s": 180,
+    "kill_processes": false
+  },
+  "original_Gate6A": "REJECTED",
+  "original_limits_preserved": true,
+  "downstream_dispatch": false
+}

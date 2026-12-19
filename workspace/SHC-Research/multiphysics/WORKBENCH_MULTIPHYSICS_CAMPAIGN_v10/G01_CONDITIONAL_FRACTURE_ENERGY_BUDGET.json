@@ -1,0 +1,49 @@
+{
+  "case": "G01_C01_M1",
+  "last_saved_stationary_support_separation_m": 5.0000000000000004e-08,
+  "native_solid_elastic_energy_J": 1.018731001247111e-09,
+  "reconstructed_core_potential_J": 1.568653530891389e-11,
+  "sum_stored_mechanical_energy_J": 1.0344175365560249e-09,
+  "native_L0_bonded_area_m2": 1.016248215773877e-07,
+  "screen": [
+    {
+      "comparison": "matrix_low_comparator",
+      "conditional_cost_J_m2": 65.21078571428572,
+      "max_projected_crack_area_if_all_energy_released_m2": 1.5862675556283247e-11,
+      "max_front_width_for_6um_rectangular_ligament_path_m": 2.6437792593805412e-06
+    },
+    {
+      "comparison": "PMMA_bulk_plane_strain_comparator",
+      "conditional_cost_J_m2": 899.7942857142857,
+      "max_projected_crack_area_if_all_energy_released_m2": 1.1496155876727656e-12,
+      "max_trace_length_for_straight_through_shell_crack_m": 6.386753264848698e-07
+    },
+    {
+      "comparison": "PMMA_bulk_plane_stress_comparator",
+      "conditional_cost_J_m2": 1071.1836734693877,
+      "max_projected_crack_area_if_all_energy_released_m2": 9.65677093645123e-13,
+      "max_trace_length_for_straight_through_shell_crack_m": 5.364872742472906e-07
+    },
+    {
+      "comparison": "PMMA_epoxy_interface_mode_I_coupon_comparator",
+      "conditional_cost_J_m2": 47.3,
+      "max_projected_crack_area_if_all_energy_released_m2": 2.186929252761152e-11
+    }
+  ],
+  "role": "Independent conservative work budget. Under fixed supports, no dead-load work, and a conservative intact-model reference, an event cannot release more than all stored solid plus cavity mechanical energy. Division by a uniform candidate fracture cost gives an upper bound, not a released or measured area.",
+  "limitations": "No initiation decision, target toughness or connected path follows. Smaller defects may be possible, the cost data describe dissimilar coupon conditions, and pressurization, preload or unmodelled external work could change the budget. No mixed-mode cohesive law is inferred.",
+  "sources": [
+    {
+      "path": "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/MECHANICAL_V09_READBACK.json",
+      "sha256": "d36227b6d8c7de12806f20dd172633b0aa7a07e00b3ebebbbb05ed011f08598c"
+    },
+    {
+      "path": "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/MATERIAL_DATA/G01_PMMA_MATERIAL_MODEL.json",
+      "sha256": "555d56be96001042974cdb1fe8c9c3a1115b50c7e3edc4c630a48f2393b959e5"
+    },
+    {
+      "path": "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/G01_PMMA_INTERFACE_V10.json",
+      "sha256": "7d9413bcecfa7533d1144155ed461c7cfb2269dd4a7dc72bd2680edbf20fb990"
+    }
+  ]
+}

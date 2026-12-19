@@ -1,0 +1,184 @@
+{
+  "agent": "RESEARCH",
+  "cited_passages": [
+    {
+      "Doc_ID": "D25",
+      "line_end": 243,
+      "line_start": 219,
+      "page": null,
+      "passage_id": "PASS-8327773a9cf4d0307498c1bb",
+      "quote": "ain at<br>Rupture|~0.48|mm/m<br>m|FEA /<br>Microm<br>anipulat<br>ion|22|Abstrac<br>t|L2|\n|Thickne<br>ss/Radi<br>us Ratio|0.132|N/A|FEA<br>curve<br>fitting|19|Abstrac<br>t|L2|\n\n\n\n## **Part E: Governing Equations for Multiphysics Modeling** \n\nTo satisfy the specific computational objectives of the research project, the subsequent mathematical frameworks must be directly implemented into the multiphysics finite element environment (e.g., COMSOL Multiphysics, Abaqus). \n\n### **Objective 1: Mechanical Loading and Microcapsule Rupture** \n\nThe localized stress field surrounding an embedded, fluid-filled microcapsule within an elastic polymer matrix must be resolved utilizing the **Eshelby Equivalent Inclusion Method**<sup>24</sup> . This approach treats the microcapsule as an inhomogeneity and applies transformation strains to equate its stress field to that of a uniform, homogeneous matrix, accounting for jump conditions across the interface. \n\nThe Cauchy stress ( ) inside the matrix surrounding the spherical microcapsule under an applied far-field macroscopic stress ( ) is determined by: \n\n\n\nwhere represents the fourth-order stiffness tensor of the matrix, is the far-field applied strain, is the disturbed strain field induced by the inclusion, and is the Eshelby eigenstrain<sup>25</sup> . \n\nBecause the microcapsule possesses an incompressible liquid core, applied compressive loads are partially converted into internal hydrostatic pressure, causing radial distension of the capsule wall and complex elastic-plastic stretching<sup>7</sup> . Shell rupture is predicted when the \n\neffective von Mises stress ( ) in the PMMA shell exceeds the intrinsic, size-dependent failure strength ( ), which must be dynamically scaled for strain rate<sup>20</sup> : \n\n\n",
+      "source_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\research\\PAPER_BY_PAPER_EXTRACTION\\F25_DCPD and TETA Fluid Mechanics and Kinetics Literature Search.pdf.md",
+      "source_sha256": "21fa26652151dc1951ba13b49834c443a956941a867952b85f4ce313a1214e43"
+    },
+    {
+      "Doc_ID": "D33",
+      "line_end": 491,
+      "line_start": 482,
+      "page": null,
+      "passage_id": "PASS-9d955b165b9d661225182a3c",
+      "quote": " agent inside the microcapsule shell. The enormous capacity of storage of tubular capsules and the usefulness of microcapsules which are spherical might be combined with elongated spherocylindrical capsules. \n\n#### 9.2. Releasing efficacy \n\nDelays in healing and increased fracture formation might result from ineffective discharge of the healing material. Microcapsules are anticipated to release the healing material as soon as a trigger is applied, upon the development of a crack. The most frequent method of release is the mechanical rupture of microcapsules due to forces brought on by concrete cracks. The primary drawback of this kind of release trigger is the challenge of maximising the microcapsule characteristics for shell life and mechanical stress resistance. \n\n##### 9.2.1. Rupture performance \n\nThe probability of a fracture entering a microcapsule and the sensitivity of a microcapsule towards crack loads are the two factors that determine mechanical rupture. Based on the morphology of the capsule and volume of the microcapsule present in the bulk, numerical models indicate these probabilities can be computed (Zemskov et al. 2011). Tubular form microcapsules are more likely to cross the plane of the crack. However, elongated microcapsules can transfer greater core material to the crack surface for a given volume and quantity of capsule. However, the design of cylindrical capsules severely limits their applicability because optimal release efficiency necessitates placing the capsules perpendicular to the plane of the crack. \n",
+      "source_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\research\\PAPER_BY_PAPER_EXTRACTION\\F33_Self-healing microcapsule – a way towards futuristic cement_ an-up-to-date-review.pdf.md",
+      "source_sha256": "28d810ddb13930edc39ec9904db9d7cb5930c52fd0f5312d294c6fd395fefe11"
+    },
+    {
+      "Doc_ID": "D25",
+      "line_end": 130,
+      "line_start": 123,
+      "page": null,
+      "passage_id": "PASS-210f0b7f993142c46ad8dea6",
+      "quote": "l ranges from 0.064 GPa to 0.219 GPa<sup>16</sup> . \n\nUnder applied compressive stress within a composite, the failure mechanisms of spherical capsules rely heavily on their geometrical parameters—specifically, the critical ratio of shell \n\nthickness to external radius ( ), with typical optimal ratios identified at 0.132<sup>19</sup> . Empirical data derived from uniform pressure loading simulations indicate that for a PMMA microcapsule featuring a 100 µm diameter and a 5 µm shell thickness, the absolute failure strength is 255 MPa<sup>20</sup> . As the capsule diameter increases to 200 µm and 300 µm (maintaining a constant 5 µm shell thickness), the failure strength incrementally rises to 324 MPa and 378 MPa, respectively<sup>20</sup> . The inclusion of an incompressible liquid core (DCPD or TETA) fundamentally alters the shell's deformational behavior compared to a hollow sphere. The liquid core stabilizes the shell against inward buckling, forcing the PMMA shell to undergo large, multi-axial elastic-plastic stretching. Rupture initiates when the maximum von Mises stress causes extreme mechanical thinning at the capsule's equator, ultimately resulting in tensile failure and rupture along the meridians<sup>8</sup> . The ductile failure strain for these polymeric microcapsules is calculated to be approximately ~0.48 mm/mm<sup>22</sup> . Furthermore, the elastic modulus and hardness of PMMA are highly strain-rate sensitive<sup>23</sup> . Because crack propagation in structural composites occurs dynamically, the strain rate applied to the microcapsules will exceed quasistatic boundaries, requiring strain-rate scaling laws within the FEM solver to accurately predict the instantaneous failure strength<sup>23</sup> . \n\n### **DCPD–PMMA Compatibility** \n",
+      "source_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\research\\PAPER_BY_PAPER_EXTRACTION\\F25_DCPD and TETA Fluid Mechanics and Kinetics Literature Search.pdf.md",
+      "source_sha256": "21fa26652151dc1951ba13b49834c443a956941a867952b85f4ce313a1214e43"
+    },
+    {
+      "Doc_ID": "D31",
+      "line_end": 36,
+      "line_start": 23,
+      "page": null,
+      "passage_id": "PASS-1f4ce0844e0f993ee684071c",
+      "quote": "ct the crack away from the microcapsule. Conversely, a more compliant \n\n\n\nSEM \n\nExp Mech (2006) 46: 725–733 \n\n726 \n\nshell wall material produces a stress field that attracts the crack toward the microcapsule, facilitating capsule rupture. \n\nIn addition to providing storage of the healing monomer, Brown et al. [7] demonstrated that the inclusion of microcapsules can toughen a polymer matrix by 127%, when compared to the fracture toughness of the unfilled matrix. Previous studies of microcapsule toughening included only the effect of average capsule diameter and volume faction. The additional influences of shell wall thickness, capsule processing, and fill content on toughening in a polymer matrix were examined in more recent work [8]. While all three of these parameters significantly impacted the efficiency of microcapsule toughening, it was difficult to elucidate the relationship between physical properties of the microcapsule and the fracture performance of the polymer composite. The goal of the present work is to characterize the mechanical properties of the microcapsule system currently used in self-healing composites. \n",
+      "source_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\research\\PAPER_BY_PAPER_EXTRACTION\\F30_s11340-006-9659-3.pdf.md",
+      "source_sha256": "d887b80eb1d9ced5f335b9211fd081641cb68d9047675bc8f17b0aff43e03f14"
+    },
+    {
+      "Doc_ID": "D31",
+      "line_end": 34,
+      "line_start": 21,
+      "page": null,
+      "passage_id": "PASS-ab39e620015d21b410218468",
+      "quote": "atrix. Other key parameters for efficient healing agent delivery are the elastic stiffness, the failure strength of the capsules, and the fill content, which is the percentage of the capsule core volume occupied by the encapsulated fluid. \n\nBecause the variable set describing the behavior of microcapsules in a matrix is large, micromechanical modeling can be used to investigate the interaction of a crack with a microcapsule. In previous work, Eshelby– Mura equivalent inclusion method was chosen to perform the modeling of the crack-capsule interaction [1]. Model predictions reveal that that the capsule-tomatrix stiffness ratio influences the crack propagation path in close proximity to the capsule. A capsule with a higher elastic modulus than the surrounding matrix creates a stress field that tends to deflect the crack away from the microcapsule. Conversely, a more compliant \n\n\n\nSEM \n\nExp Mech (2006) 46: 725–733 \n\n726 \n\nshell wall material produces a stress field that attracts the crack toward the microcapsule, facilitating capsule rupture. \n",
+      "source_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\research\\PAPER_BY_PAPER_EXTRACTION\\F30_s11340-006-9659-3.pdf.md",
+      "source_sha256": "d887b80eb1d9ced5f335b9211fd081641cb68d9047675bc8f17b0aff43e03f14"
+    },
+    {
+      "Doc_ID": "D25",
+      "line_end": 271,
+      "line_start": 238,
+      "page": null,
+      "passage_id": "PASS-1d46e162d24b08c6b7e17991",
+      "quote": " stretching<sup>7</sup> . Shell rupture is predicted when the \n\neffective von Mises stress ( ) in the PMMA shell exceeds the intrinsic, size-dependent failure strength ( ), which must be dynamically scaled for strain rate<sup>20</sup> : \n\n\n\n### **Objective 2: Fluid Flow and Crack Transport** \n\nUpon failure of the PMMA shell, the available volume of the healing agent ( ) injected into the crack is determined by the internal geometry of the spherical microcapsule: \n\n\n\nThe liquid then forcibly enters the newly formed fracture plane. Because micro-cracks exhibit extremely narrow geometries (width ), capillary forces and fluid surface tension dictate the \n\nfluid transport velocity. The capillary driving pressure ( ) developed at the fluid meniscus is given by the Young-Laplace equation: \n\n\n\nwhere is the fluid surface tension (DCPD or TETA), and is the dynamic contact angle of the fluid on the cracked substrate. \n\nThe flow dynamics through the micro-crack channel are governed by the Lucas-Washburn equation (derived from the Hagen-Poiseuille equation for one-dimensional pressure-driven \n\nviscous flow), which relates the penetration length ( ) of the fluid front over time ( ): \n\n\n\nwhere is the dynamic viscosity of the healing agent (e.g., 14.0 cPs for TETA<sup>12</sup> ). \n\n### **Reaction Kinetics and Viscosity Evolution** \n\nAs the healing agents saturate the crack volume, polymerization initiates. The cure kinetics for the epoxy-TETA system can be modeled using the Avrami-based reaction rate formulation, governed by the Arrhenius equation<sup>11</sup> : \n\n\n",
+      "source_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\research\\PAPER_BY_PAPER_EXTRACTION\\F25_DCPD and TETA Fluid Mechanics and Kinetics Literature Search.pdf.md",
+      "source_sha256": "21fa26652151dc1951ba13b49834c443a956941a867952b85f4ce313a1214e43"
+    },
+    {
+      "Doc_ID": "D07",
+      "line_end": 60,
+      "line_start": 49,
+      "page": null,
+      "passage_id": "PASS-a9ad6e026f6becc2455d984c",
+      "quote": "ck, microcapsule shell thickness, strength of the microcapsule shell, and the debonding strength of the interface between microcapsule and mortar matrix. Also, a criterion was derived to judge the rupture or debonding of the microcapsule. \n\nHowever, the mechanism of self-healing process based on microcapsules has not been fully investigated. The objective of this study is to analyze the curing kinetics of different mass fractions of the diluent BGE and the curing agent MC120D by differential thermal analysis based on Kissinger’s equation and Arrhenius’ equation. The optimal amount of the BGE diluent and the curing agent was determined at the lowest activation energy and reaction rate. The cured products were analyzed by FTIR spectroscopy. The mechanism of appearance and disappearance of the exothermic peaks was determined. \n\n_Appl. Sci._ **2018** , _8_ , 2241 \n\n3 of 16 \n\n## **2. Materials and Methods** \n\n## _2.1. Materials_ \n",
+      "source_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\research\\PAPER_BY_PAPER_EXTRACTION\\F07_applsci-08-02241.pdf.md",
+      "source_sha256": "0e554d4dd2f4ee44dcc4b7a893cfeb8388a8530f26673fa106d0a75be15e1717"
+    },
+    {
+      "Doc_ID": "D33",
+      "line_end": 485,
+      "line_start": 476,
+      "page": null,
+      "passage_id": "PASS-5f202a7bfe672ce00deccc77",
+      "quote": " usually scattered throughout the mixed water. Microcapsules are vulnerable to being damaged or ruptured from collisions and extreme shear loads caused by mechanical mixing; this is because capsule shells are composed of brittle material. \n\nThe physical properties of the microcapsule shell have an impact on mechanical robustness. Specifically, the maximum rupture load of a microcapsule is dependent upon the thickness of the shell and the diameter of the capsule. Low thickness-to-diameter ratio microcapsules can store more healing material for a given volume, but they face the danger of premature rupturing and allowing material to diffuse from the capsule shell. Although it may hinder mechanical release trigger of healing material from capsule shell, a higher ratio of shell material improves the mechanical strength of microcapsule for the survival during the time of mixing (Souradeep and Kua 2016). Capsule strength is also significantly influenced by the shape of the shell, especially when brittle materials are chosen for the shell preparation. To prevent damage, long, narrow tubes and microvascular systems need to be carefully set up and protected. Binding tubular capsules to \n\nJOURNAL OF MICROENCAPSULATION 639 \n\nreinforcement bars, covering the capsules with wire wrappings or cement mortar, and adding a layer of mesh reinforcement above the capsules are common protective techniques. Spherical microcapsules are simpler to add to the matrix as compared to binding tubular capsules, as they only hold a smaller amount of healing agent inside the microcapsule shell. The enormous capacity of storage of tubular capsules and the usefulness of microcapsules which are spherical might be combined with elongated spherocylindrical capsules. \n\n#### 9.2. Releasing efficacy \n",
+      "source_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\research\\PAPER_BY_PAPER_EXTRACTION\\F33_Self-healing microcapsule – a way towards futuristic cement_ an-up-to-date-review.pdf.md",
+      "source_sha256": "28d810ddb13930edc39ec9904db9d7cb5930c52fd0f5312d294c6fd395fefe11"
+    }
+  ],
+  "claims": [],
+  "coverage": {
+    "complete": true,
+    "duplicate_files": 0,
+    "failed_files": 0,
+    "indexed_unique_documents": 39,
+    "selected_files": 39
+  },
+  "diagnostics": [],
+  "limitations": [
+    "Local extracts may have OCR/layout errors; inspect original paper before approval.",
+    "Retrieved passages support source discovery; no parameter or validation approval is conferred."
+  ],
+  "mode": "LOCAL_BM25",
+  "online_metadata": [],
+  "query": "microcapsule shell rupture stress",
+  "ranked_sources": [
+    {
+      "Doc_ID": "D25",
+      "aliases": [
+        "D25",
+        "F25"
+      ],
+      "applicability": "NEEDS_REVIEW: material mentions do not establish applicability to the requested system",
+      "material_mentions": [
+        "epoxy",
+        "polymer",
+        "urea-formaldehyde",
+        "DCPD",
+        "PMMA"
+      ],
+      "score": 13.71525529,
+      "source_kind": "ARTICLE_TEXT_EXTRACTION",
+      "title": "**Multiphysics Parameterization of Microcapsule-Based Self-Healing Composites: Comprehensive Modeling Data for DCPD and TETA Systems Introduction to Multiphysics Modeling of Autonomic Healing**"
+    },
+    {
+      "Doc_ID": "D33",
+      "aliases": [
+        "D33",
+        "F33"
+      ],
+      "applicability": "NEEDS_REVIEW: material mentions do not establish applicability to the requested system",
+      "material_mentions": [
+        "epoxy",
+        "polymer",
+        "concrete",
+        "cement",
+        "polyurethane",
+        "urea-formaldehyde",
+        "PMMA"
+      ],
+      "score": 12.36545269,
+      "source_kind": "ARTICLE_TEXT_EXTRACTION",
+      "title": "REVIEW ARTICLE"
+    },
+    {
+      "Doc_ID": "D31",
+      "aliases": [
+        "D31",
+        "F30"
+      ],
+      "applicability": "NEEDS_REVIEW: material mentions do not establish applicability to the requested system",
+      "material_mentions": [
+        "epoxy",
+        "polymer",
+        "urea-formaldehyde",
+        "DCPD"
+      ],
+      "score": 11.47954397,
+      "source_kind": "ARTICLE_TEXT_EXTRACTION",
+      "title": "**Mechanical Properties of Microcapsules Used in a Self-Healing Polymer**"
+    },
+    {
+      "Doc_ID": "D07",
+      "aliases": [
+        "D07",
+        "F07"
+      ],
+      "applicability": "NEEDS_REVIEW: material mentions do not establish applicability to the requested system",
+      "material_mentions": [
+        "epoxy",
+        "polymer",
+        "concrete",
+        "cement",
+        "urea-formaldehyde",
+        "PMMA"
+      ],
+      "score": 9.49094977,
+      "source_kind": "ARTICLE_TEXT_EXTRACTION",
+      "title": "**Effect of a Healing Agent on the Curing Reaction Kinetics and Its Mechanism in a Self-Healing System**"
+    }
+  ],
+  "rejected_claims": [],
+  "research_gaps": [
+    "Which retrieved results apply to the target matrix, shell, healing agent, and loading regime?",
+    "Are reported numerical parameters measured, fitted, or assumed?",
+    "Where are independent experimental benchmarks for the proposed mechanism?"
+  ],
+  "status": "RESEARCH_READY"
+}

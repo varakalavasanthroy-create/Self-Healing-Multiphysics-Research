@@ -1,0 +1,45 @@
+{
+  "geometry_id": "G01_C01_M1",
+  "model_id": "G01_PMMA_MODULUS_SENSITIVITY_50NM",
+  "absolute_initial_pressure_Pa": 101325,
+  "isothermal_temperature_C": 22,
+  "conditional_initial_gas_volume_fraction": 0.0001,
+  "surface_tension_scope": "Common mean pressure approximation ignoring meniscus curvature, dissolution and gas exchange.",
+  "assumed_reference_stress": "Matched atmospheric fluid and external reference at geometry start. Structural traction treats the increment only.",
+  "native_nominal_total_volume_m3": 2.865411560519375e-12,
+  "table_points": 82,
+  "steps": {
+    "step_1_time_s": 0.1,
+    "step_1_support_separation_m": 0,
+    "step_2_end_time_s": 1.0,
+    "step_2_support_separation_m": 5e-08,
+    "step_2_substeps": 4
+  },
+  "predeclared_acceptance": {
+    "initial_hdsp_absolute_max_Pa": 100,
+    "relative_fluid_inventory_error_max": 1e-06,
+    "gap": "Saved crack faces pass continuous signed projected bounds.",
+    "relative_external_work_energy_max": 0.005,
+    "actual_positive_pressure_screen_min_Pa": 30000,
+    "eos_pressure_from_native_geometry_max_difference_Pa": 250.0
+  },
+  "scope": "Original epoxy-PMMA model and geometry, intact ligament, stationary fracture. The lower measured literature modulus is a sensitivity value.",
+  "verified_source_archive_sha256": "034b89a9d19367bdb0ffe9695a5fd3341d4f262511e446b43a2dbeb4e9e094ec",
+  "required_original_cdb_sha256": "1abb739755752b0f12d95e535e64b4504723fc6502fe6d48fd5306eb3325ae58",
+  "snippet_sha256": {
+    "g01_v10_pv_reference.inp": "1f5b35741b25fce78d94258e2ed5be905b83566fc4ea4862b16cc1de7d777df4",
+    "g01_v10_pv_load.inp": "a2f8a2a7b8e60e6954adb861626bdcd758999e24d84e7682c871ca5ebe11dea9",
+    "g01_v10_hydro_post.inp": "d18f08867b3bca8eeee3e6b012a05d560b0a15f91abc67058e663f7e3ad3b763"
+  },
+  "matlab_results_sha256": "da6ecf228289626c9d5ef9700b0bd996e00b69e8859effb09559377ddd92d49c",
+  "pmma_baseline_Young_Pa": 3120000000.0,
+  "pmma_Young_Pa": 2386000000.0,
+  "pmma_poisson_retained": 0.37,
+  "proposed_core": "DCPD, formulation and grade open",
+  "retained_liquid_bulk_modulus_Pa": 1500000000.0,
+  "modulus_source": "https://pure.rug.nl/ws/files/52733603/1_s2.0_S0142941817311935_main.pdf",
+  "modulus_source_context": "Table 4 run 4, different PMMA capsules with epoxy or mercaptan; elasticity sensitivity only.",
+  "newton": "FULL, restoring documented nonlinear tangent update. Five sets and all material, load and convergence controls are unchanged.",
+  "original_archived_source_sha256": "e1af0e1576e47c7396efb266da6937ec1ca0c3e132feee3e2d206eaa9b814d22",
+  "prior_attempt_failure_sha256": "1c9fb91c47c21e54e7836554b8528abb9ad780a316a953a18d89a7eef29f4578"
+}

@@ -1,0 +1,140 @@
+{
+  "status": "CONDITIONAL_SAMPLING_STUDY_EXECUTED",
+  "maximumSamplesPerSeed": 1.0E+6,
+  "finalRelativeSamplingSE": [
+    0.041461727799985054,
+    0.041106470484763472,
+    0.040087972901658664
+  ],
+  "relativeSETarget": 0.1,
+  "precisionTargetMet": true,
+  "scope": "IID mixture sampling precision only; unmeasured common strength distributions are not calibrated epistemic uncertainty",
+  "gelScope": "Hard flow-deadline sensitivity with common random numbers, not fitted DCPD kinetics",
+  "matlabVersion": "25.1.0.2973910 (R2025a) Update 1",
+  "configuration": {
+    "completeConfiguration": {
+      "matrixE": 3.4E+9,
+      "matrixNu": 0.35,
+      "matrixKIc": 550000,
+      "matrixRho": 1150,
+      "shellE": 3.12E+9,
+      "shellNu": 0.37,
+      "shellSigma0Range": [
+        4.0E+7,
+        4.0E+8
+      ],
+      "shellWeibullMRange": [
+        1.5,
+        8
+      ],
+      "shellSigma0Nominal": 1.2E+8,
+      "shellDeterministicStrength": null,
+      "shellWeibullMNominal": 4,
+      "coreBulkModulus": 1.5E+9,
+      "coreRho": 980,
+      "capsuleDiameter": 4.028E-5,
+      "shellThickness": 2.38E-6,
+      "prescribedCrackApertureScale": 0.00036769552621700467,
+      "crackApertureMode": "derived_plane_strain",
+      "fluidGrade": "unspecified",
+      "fluidPhaseState": "ASSUMED_LIQUID",
+      "crackFrontStart": 0.000201,
+      "crackMouthPosition": 0.005,
+      "loadRatioKIoverKIc": 0.766,
+      "capsuleDistanceOverD": 5,
+      "remoteStress": 3.0E+6,
+      "fluidViscosity": 0.008,
+      "fluidSurfaceTension": 0.032,
+      "fluidContactAngleDeg": 25,
+      "fluidRho": 980,
+      "gelTime": 4931,
+      "temperature": 298.15,
+      "diameterCv": 0.25,
+      "thicknessCv": 0.3,
+      "correlationDt": 0.6,
+      "numberDensity": 1.0E+12,
+      "rveSize": 0.0004,
+      "mcN": 100000,
+      "mcLevels": [
+        100,
+        1000,
+        10000,
+        100000
+      ],
+      "seed": 2.0260918E+7,
+      "animationFrames": 60,
+      "fullResolution": false,
+      "nTheta": 721,
+      "nRadial": 41,
+      "transportSteps": 8000,
+      "crackApertureScale": 0.00034702416670191993,
+      "capsuleOuterRadius": 2.014E-5,
+      "capsuleInnerRadius": 1.776E-5,
+      "coreVolume": 2.3464834402558834E-14,
+      "shellVolume": 1.0754141501457557E-14,
+      "crackDepth": 4.028E-5,
+      "stressIntensity": 421300,
+      "crackTipDistance": 0.00020140000000000002
+    },
+    "configId": "CFG-05611aeda7062d9e2c745372a5d14076524e87838a982f57c1282e2c71de4995",
+    "modelRevision": "corrected-original-baseline-2026-10-30",
+    "PMMA": {
+      "E": 3.12E+9,
+      "nu": 0.37,
+      "sigma0Range": [
+        4.0E+7,
+        4.0E+8
+      ],
+      "WeibullMRange": [
+        1.5,
+        8
+      ]
+    },
+    "epoxy": {
+      "E": 3.4E+9,
+      "nu": 0.35,
+      "KIc": 550000
+    },
+    "core": {
+      "K": 1.5E+9,
+      "rho": 980,
+      "V": 2.3464834402558834E-14
+    },
+    "geometry": {
+      "D": 4.028E-5,
+      "R": 2.014E-5,
+      "Ri": 1.776E-5,
+      "t": 2.38E-6
+    },
+    "crack": {
+      "k": 0.00034702416670191993,
+      "x0": 0.000201,
+      "L": 0.005,
+      "depth": 4.028E-5,
+      "w0": 4.91991668906167E-6,
+      "wL": 2.4538314151053849E-5
+    },
+    "fluid": {
+      "mu": 0.008,
+      "gamma": 0.032,
+      "theta": 25,
+      "rho": 980
+    },
+    "population": {
+      "correlation": 0.6,
+      "Dcv": 0.25,
+      "tcv": 0.3,
+      "n": 1.0E+12
+    },
+    "mc": {
+      "N": 100000,
+      "levels": [
+        100,
+        1000,
+        10000,
+        100000
+      ],
+      "seed": 2.0260918E+7
+    }
+  }
+}

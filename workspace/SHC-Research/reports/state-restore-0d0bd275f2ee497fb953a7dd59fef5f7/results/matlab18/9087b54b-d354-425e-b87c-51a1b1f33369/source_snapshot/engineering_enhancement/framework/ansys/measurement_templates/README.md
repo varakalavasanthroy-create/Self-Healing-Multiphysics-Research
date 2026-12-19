@@ -1,0 +1,5 @@
+# Empty measurement contracts
+
+These CSV files intentionally contain headers only. They are not test data, illustrative observations or solver results. Preserve raw instrument data separately and connect it through `raw_data_path` and formulation/specimen IDs. Use SI units, an explicit measurement uncertainty, actual chemistry/temperature/rate, and the declared calibration versus held-out role. Add rows only from actual measurements.
+
+`formulations.csv` identifies the actual matrix, PMMA, core and catalyst. `capsule_geometry.csv` contains paired measurements for each capsule. `capsule_failure.csv` distinguishes shell rupture, interface debond and other outcomes, including censored tests. `transport.csv` records a full mass ledger and actual normal gap. `romp.csv` keeps spectroscopy/DSC conversion, viscosity and gel observations separate. `fracture_recovery.csv` stores **separate GIc/GIIc/GIIIc**, signed mode partition and virgin/damaged/healed state; do not label mixed-mode specimens as pure III. `aperture.csv` is the mechanics/imaging interface to a later connected CFD domain.

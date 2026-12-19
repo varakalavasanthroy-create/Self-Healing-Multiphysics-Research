@@ -1,0 +1,119 @@
+{
+  "utc": "2026-11-16T10:04:38.341522+00:00",
+  "manifest_files": 711,
+  "archive_crc": "PASS",
+  "native_attempts": 26,
+  "recomputed": [
+    {
+      "family": "I",
+      "level": 0,
+      "K_error": 0.009526951271516723,
+      "J_error": 0.02130020918353881,
+      "G_reference": 45.80903322794118
+    },
+    {
+      "family": "I",
+      "level": 1,
+      "K_error": 0.0024274250164965363,
+      "J_error": 0.0059099742176766945,
+      "G_reference": 45.80903322794118
+    },
+    {
+      "family": "I",
+      "level": 2,
+      "K_error": 0.0012106562271778484,
+      "J_error": 0.0032585488403795715,
+      "G_reference": 45.80903322794118,
+      "fine_middle_K_change": 0.0011639331112016805,
+      "fine_middle_J_change": 0.0025453634490356647
+    },
+    {
+      "family": "II",
+      "level": 0,
+      "K_error": 0.007597461586779055,
+      "J_error": 0.02043801291359193,
+      "G_reference": 45.80903322794118
+    },
+    {
+      "family": "II",
+      "level": 1,
+      "K_error": 0.00307312589518153,
+      "J_error": 0.0071847629677779246,
+      "G_reference": 45.80903322794118
+    },
+    {
+      "family": "II",
+      "level": 2,
+      "K_error": 0.00416237503199625,
+      "J_error": 0.005198186556916395,
+      "G_reference": 45.80903322794118,
+      "fine_middle_K_change": 0.0010942139310462806,
+      "fine_middle_J_change": 0.0019757758434445494
+    },
+    {
+      "family": "III",
+      "level": 0,
+      "K_error": 0.007678007780061653,
+      "J_error": 0.01668463532981046,
+      "G_reference": 70.47543573529413
+    },
+    {
+      "family": "III",
+      "level": 1,
+      "K_error": 0.001394859282435275,
+      "J_error": 0.0031857171312024146,
+      "G_reference": 70.47543573529413
+    },
+    {
+      "family": "III",
+      "level": 2,
+      "K_error": 0.0024453532457631437,
+      "J_error": 0.0014436120146033016,
+      "G_reference": 70.47543573529413,
+      "fine_middle_K_change": 0.0010306306653493863,
+      "fine_middle_J_change": 0.0020029271130286297
+    },
+    {
+      "family": "I_II_III",
+      "level": 0,
+      "K_error": 0.005780655075933018,
+      "J_error": 0.022355998050986425,
+      "G_reference": 162.09350219117647
+    },
+    {
+      "family": "I_II_III",
+      "level": 1,
+      "K_error": 0.001774270062836666,
+      "J_error": 0.004519683584228273,
+      "G_reference": 162.09350219117647
+    },
+    {
+      "family": "I_II_III",
+      "level": 2,
+      "K_error": 0.0024040312824492255,
+      "J_error": 0.0022565852446825296,
+      "G_reference": 162.09350219117647,
+      "fine_middle_K_change": 0.0006719970950698123,
+      "fine_middle_J_change": 0.0021487281665080182
+    }
+  ],
+  "integrity": {
+    "backups_verified": 255,
+    "live_originals_verified": 255
+  },
+  "tests": [
+    {
+      "name": "test_portability",
+      "exit": 0
+    },
+    {
+      "name": "test_qualification",
+      "exit": 0
+    }
+  ],
+  "prior_18_tests": "Ten new Stage4 methods reproduced now; eight historical reproductions have native logs and remain historical Stage4 evidence",
+  "registry_rows": 240,
+  "solved": 4,
+  "qualified": 0,
+  "CFD": 0
+}

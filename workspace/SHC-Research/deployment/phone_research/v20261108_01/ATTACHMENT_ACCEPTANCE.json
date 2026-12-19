@@ -1,0 +1,74 @@
+{
+  "execution_id": "attachments-3392d252ca2b49c5828edada75920b4c",
+  "observed_at": "2026-11-08T05:29:43.463190+00:00",
+  "scope": "Actual private local ingestion, not live Telegram reception or general semantic vision qualification",
+  "results": [
+    {
+      "fixture": "PDF",
+      "source": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\evidence_workflow\\v20261108_01\\sources\\stajcic2025.pdf",
+      "bytes": 8098188,
+      "reference_id": "84c1d00c-1274-495a-a49c-7f014eca8399",
+      "sha256": "02d6abaf0e48eeb46c1f203b9afd8830366c128076c9989b216fe74d76420293",
+      "status": "STORED_AND_CONTENT_VERIFIED",
+      "metadata": {
+        "kind": "PDF",
+        "page_count": 11,
+        "doi_candidates": [
+          "10.3390/coatings15060727"
+        ],
+        "doi_status": "CANDIDATES_NOT_VERIFIED",
+        "status": "EXTRACTED_REQUIRES_SCIENTIFIC_REVIEW",
+        "scope": "Text/layout extraction only; scanned pages require OCR, equations and tables require verification"
+      }
+    },
+    {
+      "fixture": "stress contour screenshot",
+      "source": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\validation_images\\v20261106_01\\images\\ansys_v2_capsule_total_principal_stress.png",
+      "bytes": 71617,
+      "reference_id": "616bace6-ed1f-40a1-8f6e-78b75aba9a42",
+      "sha256": "9be7a79277ccc4bc8420b0bbe039097807946f2e767da55ec0d7bc04f252043d",
+      "status": "STORED_AND_CONTENT_VERIFIED",
+      "metadata": {
+        "kind": "IMAGE",
+        "width": 2143,
+        "height": 1610,
+        "format": "PNG",
+        "mean_rgb": [
+          230.295166015625,
+          242.715087890625,
+          239.735107421875
+        ],
+        "status": "CONTENT_VERIFIED_NO_SEMANTIC_INFERENCE",
+        "scope": "Decoded image and dimensions only; numerical contours/axes/labels require reviewed visual evidence",
+        "doi_candidates": []
+      }
+    },
+    {
+      "fixture": "scientific graph",
+      "source": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\evidence_workflow\\v20261108_01\\figures\\analytical_ansys_convergence.png",
+      "bytes": 88094,
+      "reference_id": "0a70ebce-3e45-47c8-8e54-2dce43e39c0c",
+      "sha256": "ae679263c2ff0157a6a9b1277a49370d0cc220338249aea33a5c0c790e9c303c",
+      "status": "STORED_AND_CONTENT_VERIFIED",
+      "metadata": {
+        "kind": "IMAGE",
+        "width": 1980,
+        "height": 684,
+        "format": "PNG",
+        "mean_rgb": [
+          245.66259765625,
+          245.7900390625,
+          245.763671875
+        ],
+        "status": "CONTENT_VERIFIED_NO_SEMANTIC_INFERENCE",
+        "scope": "Decoded image and dimensions only; numerical contours/axes/labels require reviewed visual evidence",
+        "doi_candidates": []
+      }
+    },
+    {
+      "fixture": "invalid executable disguised as image",
+      "rejected": true
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,21 @@
+{
+  "reference_radius_m": 3e-05,
+  "native_mesh_cells": 14981,
+  "expected_jump_Pa": 1066.6666666666667,
+  "retain_baseline_physics_and_algorithm": true,
+  "pressure_sample_definition": {
+    "liquid": "r < 0.6R and alpha > 0.99",
+    "gas": "1.4R < r < 2R and alpha < 0.01",
+    "rule": "difference of native cell-center medians"
+  },
+  "endpoint_time_s": 1.5e-09,
+  "max_iterations": 400,
+  "pressure_jump_relative_limit": 0.05,
+  "continuity_limit": 1e-05,
+  "parasitic_speed_limit_m_s": 0.08,
+  "liquid_volume_conservation_relative_limit": 0.001,
+  "volume_fraction_initialization": "Triangle/circle geometric area overlap",
+  "initial_pressure": "alpha-weighted continuum pressure jump",
+  "prior_checkpoint_sha256": "86de8624b97aeab884e5fd2df0e7e7c291bec6738544026ffe805f753f54f127",
+  "geometry_source_sha256": "005d51bb5efbe35b2baf68424f39a0be6d4f36c32fd6f560964b0cad7dc125e7"
+}

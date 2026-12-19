@@ -1,0 +1,10 @@
+parameter,MATLAB,CFD,quality
+Matrix modulus,3.40 GPa,Fixed wall,Configured; no target experimental calibration
+Matrix Poisson ratio,0.35,Not applicable,Configured
+Shell modulus / Poisson ratio,3.12 GPa / 0.37,Fixed wall,Configured PMMA surrogate
+Core bulk modulus,1.5 GPa,Incompressible fixture,Configured
+Liquid density,980 kg/m³,970 kg/m³,Distinct conditional inputs
+Viscosity,0.008 Pa s,0.004 Pa s,Distinct assumed working points
+Surface tension,0.032 N/m,0.032 N/m,Assumed
+Contact angle,25°,60°,Uncalibrated; not interchangeable
+Shell rupture / interface fracture,Not calibrated,Opening prescribed,No target failure law

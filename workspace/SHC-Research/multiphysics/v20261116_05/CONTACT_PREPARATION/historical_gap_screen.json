@@ -1,0 +1,38 @@
+[
+  {
+    "case_id": "G01_C01_M2",
+    "provenance": "HISTORICAL_2GPa_CONDITIONAL_LINEAR_TRIAL_NOT_CONTACT_QUALIFIED",
+    "source_rst_sha256": "355fa43daac7fb62b11144a12647e370522baa64d5a1469cb229b88eab84eccf",
+    "source_aperture_sha256": "37cc19fa8018f334efd48d35f7fb651439c41e605a7183e31d6886a29a340ad6",
+    "min_normal_gap_m": -9.684479827966712e-12,
+    "max_normal_gap_m": 1.2648358635567712e-11,
+    "max_sliding_m": 1.4470676036018766e-09,
+    "max_tearing_m": 3.5070113011000624e-10,
+    "contact_pressure": "MISSING",
+    "outcome": "BLOCKED_INVALID_CONTACT_AND_NONCOMPARABLE_CORE_VARIANT"
+  },
+  {
+    "case_id": "G01_C01_M3",
+    "provenance": "HISTORICAL_2GPa_CONDITIONAL_LINEAR_TRIAL_NOT_CONTACT_QUALIFIED",
+    "source_rst_sha256": "defebd6bf4a050918f090c8356e53d2934b1de0c2cb08089a731c6cdfd5b08dc",
+    "source_aperture_sha256": "cccda7a0671169b0d85bfe2718eca5500cc338cdcd408c376ad0323c456ae9ea",
+    "min_normal_gap_m": -8.397823513283427e-12,
+    "max_normal_gap_m": 7.41713194113776e-12,
+    "max_sliding_m": 8.155215578092411e-10,
+    "max_tearing_m": 4.0725743739912275e-09,
+    "contact_pressure": "MISSING",
+    "outcome": "BLOCKED_INVALID_CONTACT_AND_NONCOMPARABLE_CORE_VARIANT"
+  },
+  {
+    "case_id": "G01_C01_M4",
+    "provenance": "HISTORICAL_2GPa_CONDITIONAL_LINEAR_TRIAL_NOT_CONTACT_QUALIFIED",
+    "source_rst_sha256": "b7f86f01a45a8c36984873a939d2d1cc5147e02c7c1563e155fb76cc3ad01e90",
+    "source_aperture_sha256": "5e5693c5ac387edbd73e6bf0d03fb9b893306e48be463c6151e9d58f7f5ab9d5",
+    "min_normal_gap_m": 0.0,
+    "max_normal_gap_m": 8.21663094526413e-09,
+    "max_sliding_m": 1.825098958004338e-09,
+    "max_tearing_m": 4.072814085463877e-09,
+    "contact_pressure": "MISSING",
+    "outcome": "BLOCKED_INVALID_CONTACT_AND_NONCOMPARABLE_CORE_VARIANT"
+  }
+]

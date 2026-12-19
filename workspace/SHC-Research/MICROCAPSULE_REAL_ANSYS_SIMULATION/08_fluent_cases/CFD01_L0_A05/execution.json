@@ -1,0 +1,134 @@
+{
+  "execution_id": "CFD01_L0_A05",
+  "status": "FAILED",
+  "software": "Fluent2026R1",
+  "pyfluent": "0.43.0",
+  "processor_count": 1,
+  "date_utc": "2026-11-10T05:52:32.774799+00:00",
+  "configuration": {
+    "case": "CFD01",
+    "attempt": "A05",
+    "level": 0,
+    "steps": 600,
+    "dt": 5e-08,
+    "cadence": 20,
+    "max_iter": 200
+  },
+  "geometry": {
+    "case_id": "CFD01",
+    "capsule_shape": "Circular section of spherical capsule",
+    "D_m": 0.00018,
+    "t_m": 1.8e-06,
+    "Ro_m": 8.999999999999999e-05,
+    "Ri_m": 8.82e-05,
+    "aperture_m": 1e-05,
+    "crack_paths_m": [
+      [
+        8.5e-05,
+        0.0
+      ],
+      [
+        0.00029,
+        0.0
+      ]
+    ],
+    "paths_mm": [
+      [
+        [
+          0.085,
+          0
+        ],
+        [
+          0.29,
+          0
+        ]
+      ]
+    ],
+    "seed": null,
+    "CAD_units": "mm",
+    "solver_units": "m",
+    "matrix_bounds_m": [
+      -0.00015,
+      0.00029,
+      -0.00014,
+      0.00014
+    ],
+    "rupture_origin": "PRESCRIBED_PRE_RUPTURED",
+    "rupture_computed": false,
+    "coupling": "NONE",
+    "initialization": "Liquid only in circular core; gas in opening, vent and crack",
+    "gas_replacement": "Additional prescribed 20um-wide gas access opening at left, pressure-outlet with gas-only backflow",
+    "input_evidence": "User-authorized geometry defaults; uncalibrated demonstration, not a paper-validated target formulation",
+    "spherical_core_volume_m3": 2.8740503003785955e-12,
+    "equivalent_depth_m": 0.0001176,
+    "mechanical_fracture_status": "BLOCKED_UNCALIBRATED",
+    "mesh_level": 0,
+    "cells": 16519,
+    "nodes": 8533,
+    "connected_components": 1,
+    "fluid_area_m2": 2.769551064240358e-08,
+    "CAD_fluid_area_m2": 2.7697462484106545e-08,
+    "mesh_area_relative_error": 7.047005494043024e-05,
+    "min_cell_area_m2": 9.35435647659372e-13,
+    "min_edge_m": 1.3890293330208027e-06,
+    "minSICN": 0.8678188952542278,
+    "meanSICN": 0.9960771520505871,
+    "STEP_roundtrip_passed": true,
+    "nominal_wall_cell_m": 2e-06,
+    "boundary_face_counts": {
+      "interior": 24506,
+      "solid_wall": 530,
+      "gas_vent": 10,
+      "crack_exit": 5
+    }
+  },
+  "source_sha256": "851b89e59d145f1d6a3e8efc1073d746ca1c7e2a6ca3c1efeac052d9f99862c0",
+  "input_evidence_status": "PARAMETERIZED_DEMONSTRATION_NOT_TARGET_CALIBRATION",
+  "rupture_origin": "PRESCRIBED_PRE_RUPTURED",
+  "rupture_computed": false,
+  "physical_validation": "NOT_ESTABLISHED",
+  "mesh_verification": "NOT_ESTABLISHED",
+  "time_step_verification": "NOT_ESTABLISHED",
+  "curing_simulated": false,
+  "recovery_calculated": false,
+  "capillary_screening_dt_s": 1.6080630294042172e-07,
+  "mass_tolerance_relative": 0.001,
+  "mass_tolerance_basis": "Retained 0.1% inventory budget; separates conservation from spatial/time accuracy; no measurable liquid inflow allowed",
+  "numerics_change_basis": "Documented PISO relaxation0.98 and implicit bodyforce for surface-tension-dominated VOF; independent capsule case, not relabelled slit recovery",
+  "started_epoch": 1794289952.7919536,
+  "actual_solver_version": "Ansys Fluent 2026 R1",
+  "initialization_method": "Native SVAR centroid-based initial VOF at t=0; no evolved field edited",
+  "initial_register_differing_cells": 108,
+  "initial_core_cells": 14524,
+  "crack_cells": 1207,
+  "crack_capacity_m3": 2.3532467903804793e-13,
+  "initial_liquid_m3": 2.8740085751796026e-12,
+  "initial_sphere_inventory_error": -1.451790839823719e-05,
+  "steps_completed": 40,
+  "time_s": 1.999999999999999e-06,
+  "latest": {
+    "step": 40,
+    "physical_time_s": 1.999999999999999e-06,
+    "total_liquid_m3": 2.8740085751726794e-12,
+    "capsule_liquid_m3": 2.873401880666145e-12,
+    "crack_liquid_m3": 0.0,
+    "other_opening_liquid_m3": 6.066945065344374e-16,
+    "crack_filling_fraction": 0.0,
+    "equivalent_crack_liquid_length_m": 0.0,
+    "x_front_alpha05_m": 0.0,
+    "max_speed_m_s": 0.8380235084749689,
+    "mean_speed_m_s": 0.02952313237726814,
+    "min_pressure_Pa": -6087.769234810517,
+    "max_pressure_Pa": 1245.589120848789,
+    "alpha_min": 0.0,
+    "alpha_max": 1.0,
+    "npz": "10_raw_field_exports/CFD01_L0_A05/field_000040.npz",
+    "npz_sha256": "630ad49de31144aac11574c7796b55313ac25ded8dd6871364a7dba688dd7779",
+    "data_file": "09_fluent_transient_data/CFD01_L0_A05/state_000040.dat.h5",
+    "data_sha256": "d0f64c733efcf063553088720b96ffdca1bd288ccc7781b659b627b4774085b8",
+    "native_png": "11_animation_frames/CFD01_L0_A05/native/state_000040.png"
+  },
+  "elapsed_s": 149.57090663909912,
+  "error_type": "RuntimeError",
+  "reason": "Physical step 41 did not meet residual criteria within 200 iterations; no continuation or video"
+}

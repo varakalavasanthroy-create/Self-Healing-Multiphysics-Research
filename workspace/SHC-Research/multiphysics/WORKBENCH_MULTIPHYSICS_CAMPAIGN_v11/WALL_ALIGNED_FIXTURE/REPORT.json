@@ -1,0 +1,189 @@
+{
+  "classification": "V11 local mixed-topology static vent test on the exact V07 L1 footprint",
+  "physical_distinction": "Finite liquid volume only in the straight vent, with gas on both sides at original 0 Pa outlets. Production checkpoint remains unchanged.",
+  "fields": {
+    "planar_dimension": 2,
+    "wall_contact_angle_rad": 1.0471975511965976,
+    "surface_tension_N_m": 0.032,
+    "vent_height_m": 2e-05,
+    "historical_crack_height_m": 1e-05,
+    "arc_radius_m": 1.9999999999999998e-05,
+    "uniform_liquid_gauge_Pa": -1600.0000000000002,
+    "gas_minus_liquid_Pa": 1600.0000000000002,
+    "straight_crack_gas_minus_liquid_Pa": 3200.0000000000005,
+    "fluid_wall_contact_x_m": [
+      -0.000133,
+      -0.000102
+    ],
+    "meniscus_centreline_x_m": [
+      -0.0001303205080756888,
+      -0.00010467949192431123
+    ]
+  },
+  "mesh_cells": 15029,
+  "mixed_initial_cells": 66,
+  "geometric_liquid_area_per_unit_depth_m2": 5.475311410351368e-10,
+  "initialized_liquid_area_per_unit_depth_m2": 5.475311410351367e-10,
+  "mesh_sha256": "968d1129c2c5c98b9133b17426c86ec4cb72800d30723f143fb3672b0b7d50a2",
+  "v06_boundary_receipt_sha256": "0a2fa27ad4b6c94229c354469dee75240b4df4a10dd2ab6af5cdf03a40ca113c",
+  "wall_quadrilateral_cells": 24,
+  "changed_original_triangles": 158,
+  "unchanged_triangles": 14823,
+  "nodes": 7953,
+  "mixed_initial_quadrilaterals": 8,
+  "unchanged_external_wall_and_outlet_edges": true,
+  "boundary_zone_counts": {
+    "solid_wall": 828,
+    "gas_vent": 15,
+    "crack_exit": 8
+  },
+  "fluid_area_relative_change_from_baseline": 0.0,
+  "relative_liquid_area_error": -2.220446049250313e-16,
+  "minimum_corner_deg_new_cells": 26.714086928332645,
+  "minimum_corner_deg_quadrilaterals": 81.01246141234833,
+  "matching_recipe": "Same exact external vertices and zone edges. Four local cavity patches, old wall faces and fitted first wall-cell centroid heights, straight fluid-normal sides, local conformal triangle remesh outside the quadrilaterals.",
+  "patch_quality": [
+    {
+      "arc_x_m": -0.000133,
+      "wall_y_m": -1e-05,
+      "original_triangles_removed": 40,
+      "new_triangles": 46,
+      "wall_quadrilaterals": 6,
+      "old_first_wall_cell_centroid_um_in_wall_order": [
+        0.35866148314896407,
+        0.36167846425849765,
+        0.38307022710108607,
+        0.33093614308235786,
+        0.3132535627135456,
+        0.36278322564033044
+      ],
+      "new_first_wall_cell_centroid_um_in_wall_order": [
+        0.35763952689968187,
+        0.3670017435251088,
+        0.3728193600098417,
+        0.33555399111747997,
+        0.3196207695301706,
+        0.35774771486249823
+      ],
+      "wall_mean_centroid_relative_change": 0.0,
+      "wall_face_centroid_relative_changes": [
+        -0.0028493615771320807,
+        0.014718264405166824,
+        -0.02675975934966147,
+        0.013953894525123956,
+        0.020326047568203616,
+        -0.013880219431163679
+      ],
+      "minimum_quadrilateral_corner_deg": 84.7657753341427,
+      "same_original_wall_edges": 6
+    },
+    {
+      "arc_x_m": -0.000133,
+      "wall_y_m": 1e-05,
+      "original_triangles_removed": 39,
+      "new_triangles": 45,
+      "wall_quadrilaterals": 6,
+      "old_first_wall_cell_centroid_um_in_wall_order": [
+        0.3527634777716324,
+        0.3805866787962232,
+        0.3799971853943447,
+        0.3736315796451787,
+        0.4422703675668037,
+        0.3793505325035694
+      ],
+      "new_first_wall_cell_centroid_um_in_wall_order": [
+        0.3552343146931351,
+        0.37849384651829876,
+        0.37573894825157467,
+        0.38845680417793077,
+        0.421511732024677,
+        0.3891641760121358
+      ],
+      "wall_mean_centroid_relative_change": 2.220446049250313e-16,
+      "wall_face_centroid_relative_changes": [
+        0.007004231098727385,
+        -0.005498963559479999,
+        -0.011205970218834797,
+        0.03967872455222201,
+        -0.04693652811589659,
+        0.02586959202034232
+      ],
+      "minimum_quadrilateral_corner_deg": 83.1955939972717,
+      "same_original_wall_edges": 6
+    },
+    {
+      "arc_x_m": -0.000102,
+      "wall_y_m": -1e-05,
+      "original_triangles_removed": 40,
+      "new_triangles": 46,
+      "wall_quadrilaterals": 6,
+      "old_first_wall_cell_centroid_um_in_wall_order": [
+        0.3812507990345335,
+        0.32268355589879183,
+        0.30879915908485445,
+        0.3799467590021619,
+        0.3587095150136774,
+        0.3597165371720471
+      ],
+      "new_first_wall_cell_centroid_um_in_wall_order": [
+        0.3765057778684001,
+        0.3249127014912439,
+        0.32069446965976356,
+        0.36480341181718934,
+        0.36628981805242383,
+        0.35790014631704553
+      ],
+      "wall_mean_centroid_relative_change": 0.0,
+      "wall_face_centroid_relative_changes": [
+        -0.012445931072537136,
+        0.006908147476691316,
+        0.03852118836774306,
+        -0.039856497854445616,
+        0.021132149333860747,
+        -0.005049506117458031
+      ],
+      "minimum_quadrilateral_corner_deg": 84.68982584387942,
+      "same_original_wall_edges": 6
+    },
+    {
+      "arc_x_m": -0.000102,
+      "wall_y_m": 1e-05,
+      "original_triangles_removed": 39,
+      "new_triangles": 45,
+      "wall_quadrilaterals": 6,
+      "old_first_wall_cell_centroid_um_in_wall_order": [
+        0.3830702271010844,
+        0.3739121909668469,
+        0.4090288367129508,
+        0.2653198437828862,
+        0.3671779945498854,
+        0.34493294913132555
+      ],
+      "new_first_wall_cell_centroid_um_in_wall_order": [
+        0.3785769984345057,
+        0.3917068350980972,
+        0.37378990399049666,
+        0.3046532985519223,
+        0.34107050635497715,
+        0.35364449981498064
+      ],
+      "wall_mean_centroid_relative_change": 2.220446049250313e-16,
+      "wall_face_centroid_relative_changes": [
+        -0.011729516805786554,
+        0.04759043583264127,
+        -0.08615268548213438,
+        0.1482492006938752,
+        -0.07110308510430562,
+        0.025255780016359464
+      ],
+      "minimum_quadrilateral_corner_deg": 81.01246141234833,
+      "same_original_wall_edges": 6
+    }
+  ],
+  "legacy_fluent_format_reference": "https://ansyshelp.ansys.com/public/views/secured/corp/v252/en/flu_ug/tgd_user_format_gridsect.html",
+  "baseline_topology_sha256": "aff6a6a24b0a6d065439ac95dcf8bc153309f8848ed0505c9af04800f834b3e3",
+  "baseline_mesh_sha256": "473091c5ce28bd0bd3bc50aec45c8cb2a37184371db1faac76a9824519408d01",
+  "fluent_mesh_sha256": "1927a7bb708180a363e8ed7ed9b52e336813801dd2b0e31e945f8b27b225ea8d",
+  "vof_sha256": "0d04ab2eb9c1f79195601b5718eb9913c9c90262b978fc53a09bb0827b46d67d",
+  "solver_readback_status": "PENDING_NATIVE_REGISTRATION"
+}

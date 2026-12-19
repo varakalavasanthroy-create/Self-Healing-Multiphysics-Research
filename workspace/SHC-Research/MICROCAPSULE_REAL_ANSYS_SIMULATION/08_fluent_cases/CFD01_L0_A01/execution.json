@@ -1,0 +1,102 @@
+{
+  "execution_id": "CFD01_L0_A01",
+  "status": "FAILED",
+  "software": "Fluent2026R1",
+  "pyfluent": "0.43.0",
+  "processor_count": 1,
+  "date_utc": "2026-11-10T05:36:50.270477+00:00",
+  "configuration": {
+    "case": "CFD01",
+    "attempt": "A01",
+    "level": 0,
+    "steps": 600,
+    "dt": 5e-08,
+    "cadence": 20
+  },
+  "geometry": {
+    "case_id": "CFD01",
+    "capsule_shape": "Circular section of spherical capsule",
+    "D_m": 0.00018,
+    "t_m": 1.8e-06,
+    "Ro_m": 8.999999999999999e-05,
+    "Ri_m": 8.82e-05,
+    "aperture_m": 1e-05,
+    "crack_paths_m": [
+      [
+        8.5e-05,
+        0.0
+      ],
+      [
+        0.00029,
+        0.0
+      ]
+    ],
+    "paths_mm": [
+      [
+        [
+          0.085,
+          0
+        ],
+        [
+          0.29,
+          0
+        ]
+      ]
+    ],
+    "seed": null,
+    "CAD_units": "mm",
+    "solver_units": "m",
+    "matrix_bounds_m": [
+      -0.00015,
+      0.00029,
+      -0.00014,
+      0.00014
+    ],
+    "rupture_origin": "PRESCRIBED_PRE_RUPTURED",
+    "rupture_computed": false,
+    "coupling": "NONE",
+    "initialization": "Liquid only in circular core; gas in opening, vent and crack",
+    "gas_replacement": "Additional prescribed 20um-wide gas access opening at left, pressure-outlet with gas-only backflow",
+    "input_evidence": "User-authorized geometry defaults; uncalibrated demonstration, not a paper-validated target formulation",
+    "spherical_core_volume_m3": 2.8740503003785955e-12,
+    "equivalent_depth_m": 0.0001176,
+    "mechanical_fracture_status": "BLOCKED_UNCALIBRATED",
+    "mesh_level": 0,
+    "cells": 16519,
+    "nodes": 8533,
+    "connected_components": 1,
+    "fluid_area_m2": 2.769551064240358e-08,
+    "CAD_fluid_area_m2": 2.7697462484106545e-08,
+    "mesh_area_relative_error": 7.047005494043024e-05,
+    "min_cell_area_m2": 9.35435647659372e-13,
+    "min_edge_m": 1.3890293330208027e-06,
+    "minSICN": 0.8678188952542278,
+    "meanSICN": 0.9960771520505871,
+    "STEP_roundtrip_passed": true,
+    "nominal_wall_cell_m": 2e-06,
+    "boundary_face_counts": {
+      "interior": 24506,
+      "solid_wall": 530,
+      "gas_vent": 10,
+      "crack_exit": 5
+    }
+  },
+  "source_sha256": "7b44604b6be7af82a452369e2f6eb802fed691486445ccefbc819b960e9cc639",
+  "input_evidence_status": "PARAMETERIZED_DEMONSTRATION_NOT_TARGET_CALIBRATION",
+  "rupture_origin": "PRESCRIBED_PRE_RUPTURED",
+  "rupture_computed": false,
+  "physical_validation": "NOT_ESTABLISHED",
+  "mesh_verification": "NOT_ESTABLISHED",
+  "time_step_verification": "NOT_ESTABLISHED",
+  "curing_simulated": false,
+  "recovery_calculated": false,
+  "capillary_screening_dt_s": 1.6080630294042172e-07,
+  "mass_tolerance_relative": 0.001,
+  "mass_tolerance_basis": "Retained 0.1% inventory budget; separates conservation from spatial/time accuracy; no measurable liquid inflow allowed",
+  "numerics_change_basis": "Documented PISO relaxation0.98 and implicit bodyforce for surface-tension-dominated VOF; independent capsule case, not relabelled slit recovery",
+  "started_epoch": 1794289010.276997,
+  "actual_solver_version": "Ansys Fluent 2026 R1",
+  "error_type": "RuntimeError",
+  "reason": "api-get-var: the object is not active\nError Object: setup/boundary-conditions/pressure-inlet",
+  "elapsed_s": 26.729958534240723
+}

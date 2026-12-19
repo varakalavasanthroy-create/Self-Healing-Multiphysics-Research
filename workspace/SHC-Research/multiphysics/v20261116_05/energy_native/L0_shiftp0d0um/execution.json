@@ -1,0 +1,39 @@
+{
+  "utc": "2026-11-16T10:12:07.965392+00:00",
+  "command": [
+    "C:/Program Files/ANSYS Inc/v261/ansys/bin/winx64/ANSYS261.exe",
+    "-b",
+    "-smp",
+    "-np",
+    "2",
+    "-m",
+    "1024",
+    "-j",
+    "crack",
+    "-i",
+    "crack.inp",
+    "-o",
+    "solver.out"
+  ],
+  "cwd": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_05\\energy_native\\L0_shiftp0d0um",
+  "deck_sha256": "ab4b10e43456e0c24eeea44d4df419a304f36d8214232501133e11ef6f6929c7",
+  "available_ram_bytes": 20904931328,
+  "status": "SOLVED_NOT_QUALIFIED",
+  "pid": 50100,
+  "exit_code": 0,
+  "errors": 0,
+  "warnings": 388,
+  "hashes": {
+    "crack.db": "8aa5ba0017d1a79d4f7d2bbd46ad875793bd30d8a9023f1c55d463327d9170f5",
+    "crack.err": "0b2ba122eaebdb7a215732078321b64339dd2280abe14c2578156318e66758d8",
+    "crack.inp": "ab4b10e43456e0c24eeea44d4df419a304f36d8214232501133e11ef6f6929c7",
+    "crack.rst": "bae7adbc94619a2c58cc9b6c69581a66272db0ea37a26a46505abca4ee9a2b28",
+    "displacement.csv": "321ce2ba6fd5a29e96f36cb7101b10c9ffeacf8dc79fbc1a9c349915b4bfb69b",
+    "domains_after.txt": "dc48669ade18b5ff5731df5828bd85ee091cdb713f6207d455ac2c594890bc22",
+    "domains_before.txt": "dc48669ade18b5ff5731df5828bd85ee091cdb713f6207d455ac2c594890bc22",
+    "fracture.csv": "a4bf246411a8b4a540a213ab9fe82ac69f745e62fc4a2d54872bf7d65606282d",
+    "native_energy.csv": "a36cf8d67e211e7013a96f38c94ed8896aba4d1609ea662666451056e441c03a",
+    "solver.out": "c0bbd148d670be196eff467bcea11de9e1e1182747198c0b946690ff8fc6580d",
+    "stress.csv": "7f78594de7cfec310f582c836cf590753d98f67473adb24348efc9eeabafda9b"
+  }
+}

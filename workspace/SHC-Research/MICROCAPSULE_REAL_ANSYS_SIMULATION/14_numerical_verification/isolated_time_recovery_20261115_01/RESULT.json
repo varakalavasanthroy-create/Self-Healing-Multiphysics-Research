@@ -1,0 +1,71 @@
+{
+  "prefect_id": "804b6026-ce0b-4fc4-ba13-ed7316edcf17",
+  "date_utc": "2026-11-15T18:10:20.075345+00:00",
+  "status": "RECOVERED_COMPLETED_NATIVE_TIME_DIAGNOSTIC",
+  "original_reporting_failure": "NumPy boolean not JSON serializable",
+  "solver_restarted": false,
+  "original_failed_gate_overwritten": false,
+  "native_case": "CFD01_L1_A02",
+  "completed_steps": 1200,
+  "physical_end_time_s": 9.000000000000063e-06,
+  "maximum_relative_mass_residual": 3.570715442815672e-13,
+  "conservation_budget_passed": true,
+  "final_crack_filling_fraction": 6.48610326898919e-05,
+  "final_equivalent_crack_length_m": 1.2976123719270163e-08,
+  "original_4um_length_screen_passed": false,
+  "common_time_comparisons": [
+    {
+      "physical_time_s": 0.0,
+      "reference_crack_m3": 0.0,
+      "candidate_crack_m3": 0.0,
+      "reference_core_m3": 2.874218747590837e-12,
+      "candidate_core_m3": 2.874218747590837e-12
+    },
+    {
+      "physical_time_s": 1.499999999999991e-06,
+      "reference_crack_m3": 0.0,
+      "candidate_crack_m3": 0.0,
+      "reference_core_m3": 2.8737719970724044e-12,
+      "candidate_core_m3": 2.873772934458552e-12
+    },
+    {
+      "physical_time_s": 2.999999999999976e-06,
+      "reference_crack_m3": 0.0,
+      "candidate_crack_m3": 0.0,
+      "reference_core_m3": 2.8734139629510835e-12,
+      "candidate_core_m3": 2.8734147852297825e-12
+    },
+    {
+      "physical_time_s": 4.499999999999962e-06,
+      "reference_crack_m3": 0.0,
+      "candidate_crack_m3": 0.0,
+      "reference_core_m3": 2.873266305180659e-12,
+      "candidate_core_m3": 2.873266432827746e-12
+    },
+    {
+      "physical_time_s": 5.999999999999948e-06,
+      "reference_crack_m3": 0.0,
+      "candidate_crack_m3": 0.0,
+      "reference_core_m3": 2.8730608769697077e-12,
+      "candidate_core_m3": 2.8730611070244607e-12
+    },
+    {
+      "physical_time_s": 7.499999999999933e-06,
+      "reference_crack_m3": 2.4736932898654972e-18,
+      "candidate_crack_m3": 2.484245646391379e-18,
+      "reference_core_m3": 2.872786273001366e-12,
+      "candidate_core_m3": 2.8727870935792967e-12
+    },
+    {
+      "physical_time_s": 9.000000000000151e-06,
+      "reference_crack_m3": 1.5237003591105127e-17,
+      "candidate_crack_m3": 1.5259921493861714e-17,
+      "reference_core_m3": 2.8724880994475614e-12,
+      "candidate_core_m3": 2.8724891573863726e-12
+    }
+  ],
+  "mesh_convergence": "NOT_ESTABLISHED",
+  "time_convergence": "NOT_ESTABLISHED",
+  "physical_validation": "NOT_ESTABLISHED",
+  "baseline_unchanged": 355
+}

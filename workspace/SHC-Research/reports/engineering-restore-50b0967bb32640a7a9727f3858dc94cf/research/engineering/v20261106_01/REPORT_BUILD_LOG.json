@@ -1,0 +1,39 @@
+{
+  "delivered_reports": 18,
+  "execution_id": "engineering_05ae65d5-83d9-479b-ac56-a64f2f11a249",
+  "created_utc": "2026-11-06T14:45:54.400077+00:00",
+  "software": "Python 3.12; current MATLAB and solver versions recorded by actual runs",
+  "input_configuration": "Preserved analytical-v1 and formal connected_consistent; conditional SI verification fixtures",
+  "target_formulation": "PMMA shell / DCPD core / epoxy; actual formulation UNIDENTIFIED",
+  "physical_validation": "NOT_COMPLETED",
+  "structural_authorization": "Latest user master prompt reopens local structural verification; no background scheduling",
+  "matlab_version": "26.1.0.3346908 (R2026a) Update 5",
+  "matlab_regression_passed": 86,
+  "engineering_utility_tests_passed": 7,
+  "excluded_optimizer_tests": [
+    "testDesignOptimization/testNormalizedMapAndPhysicalFeasibility",
+    "testDesignOptimization/testGridIncumbentAndObjectiveArePreserved"
+  ],
+  "independent_python_checks_passed": 23,
+  "solved_capsule_cases": 9,
+  "solved_crack_cases": 15,
+  "numerical_gates": {
+    "latest_matlab_checks": "analytical_checks\\exec_37821e6dae\\engineering_checks.json",
+    "capsule_cases": 9,
+    "crack_cases": 15,
+    "capsule_mesh_metric_gate": true,
+    "capsule_domain_metric_gate": true,
+    "crack_all_metric_gates": true,
+    "crack_mesh_change_gate": true,
+    "crack_extent_change_gate": true,
+    "target_structural_gate": "NOT_MET: no crack-capsule interaction/activation/interface validation",
+    "target_cfd_gate": false,
+    "physical_validation": "NOT_COMPLETED",
+    "crack_quality": "Aspect-ratio warnings retained; axial elongation in z-invariant fixture is not accepted for target 3D crack/capsule use"
+  },
+  "analytical_status": "CONDITIONALLY COMPLETE: target physical closures and data remain OPEN",
+  "overall_status": "REQUIRES EXPERIMENT",
+  "structural_status": "Idealized benchmark metrics passed; target crack-capsule model BLOCKED",
+  "fluent_status": "BLOCKED: target structural/rupture geometry gate not met; no new CFD solve",
+  "optimization_status": "BLOCKED: calibration gate not met"
+}

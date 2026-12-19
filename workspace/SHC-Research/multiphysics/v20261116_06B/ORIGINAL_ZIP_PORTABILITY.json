@@ -1,0 +1,5 @@
+{
+  "clean_extraction_test_exit": 1,
+  "reason": "Original native-integrity test references excluded DB/ESAV/FULL files. Windows-specific msvcrt import additionally prevents POSIX import. Neither issue affects source workspace six methods. New portable verification does not import solver launcher.",
+  "POSIX_host_execution": "UNTESTED"
+}

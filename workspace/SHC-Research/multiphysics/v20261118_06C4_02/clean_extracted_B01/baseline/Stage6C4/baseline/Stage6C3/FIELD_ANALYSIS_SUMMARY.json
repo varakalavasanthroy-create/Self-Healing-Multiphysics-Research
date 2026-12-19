@@ -1,0 +1,20 @@
+{
+  "frozen": {
+    "comparison": "compression_s2_fkn1__compression_s3_fkn1",
+    "method": "bilinear_CELL_CENTER",
+    "samples": 161,
+    "region": "FULL",
+    "L1": 0.12734153200370377,
+    "L2": 0.17485684245014196,
+    "Linf": 0.5519863184106284,
+    "provenance": "FROM_ACTUAL_NATIVE_EXPORTS; projected model explicitly DERIVED",
+    "source": "NATIVE_EXPORT_MANIFEST.json"
+  },
+  "max_conservative_force_relative_error": 8.881784197001252e-16,
+  "contact_state_values": [
+    2
+  ],
+  "raw_native_mesh_conditions": 4,
+  "new_native_solves": 0,
+  "trace_rows": 4008
+}

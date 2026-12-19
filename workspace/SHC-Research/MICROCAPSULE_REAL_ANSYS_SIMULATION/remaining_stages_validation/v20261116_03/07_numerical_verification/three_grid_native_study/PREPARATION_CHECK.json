@@ -1,0 +1,25 @@
+{
+  "status": "PREPARED_NOT_LAUNCHED",
+  "parent_wait_expired": true,
+  "parent_native_case_count": 0,
+  "source_physics_unchanged": true,
+  "common_dt_s": 1.5e-09,
+  "common_end_s": 9e-06,
+  "steps": 6000,
+  "cases": [
+    "CFD01_L1_A03",
+    "CFD01_L2_A03",
+    "CFD01_L3_A03"
+  ],
+  "adapter_sha256": "cf8b19dbe7787bc6a9c198188e45993ca6d803d78b1681773838f96b1facc76b",
+  "runner": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\run_three_grid_study_v03_20261116.py",
+  "per_step_fields": [
+    "native phase2 entrance face flux",
+    "native phase2 cell inventory in original crack set",
+    "native phase2 core/global inventories",
+    "native phase2 crack_exit and gas_vent flux"
+  ],
+  "diagnostic_file": "phase_inventory_and_flux_per_step.csv",
+  "native_case_data_cadence": 100,
+  "original_gate_m": 4e-06
+}

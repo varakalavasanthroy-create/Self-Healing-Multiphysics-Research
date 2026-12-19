@@ -1,0 +1,101 @@
+[
+  {
+    "figure": "figure01_graphical_abstract",
+    "original_data": "Conceptual workflow",
+    "case_id": "See source",
+    "software": "Fluent 2026 R1 / MATLAB historical / Python postprocessing",
+    "quantity": "Workflow",
+    "units": "none",
+    "processing_script": "figure_generation_scripts/build_figures.py",
+    "status": "Conceptual",
+    "caption": "Conceptual schematic; not a simulation result. The study verifies selected numerical components; the entire chain is not demonstrated."
+  },
+  {
+    "figure": "figure02_capsule_geometry",
+    "original_data": "SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\07_fluent_meshes\\CFD01_L0\\geometry.json",
+    "case_id": "See source",
+    "software": "Fluent 2026 R1 / MATLAB historical / Python postprocessing",
+    "quantity": "Specified CFD geometry",
+    "units": "\u03bcm",
+    "processing_script": "figure_generation_scripts/build_figures.py",
+    "status": "Conceptual dimensions from actual input",
+    "caption": "Conceptual sectional schematic; not a simulation result. CFD geometry D = 180 \u03bcm; separate from the MATLAB D = 40.28 \u03bcm benchmark."
+  },
+  {
+    "figure": "figure03_cracks_modes",
+    "original_data": "Conceptual crack/load taxonomy",
+    "case_id": "See source",
+    "software": "Fluent 2026 R1 / MATLAB historical / Python postprocessing",
+    "quantity": "Crack and loading definitions",
+    "units": "none",
+    "processing_script": "figure_generation_scripts/build_figures.py",
+    "status": "Conceptual",
+    "caption": "Conceptual schematic; not a simulation result. Path drawings do not assert equivalence to the legacy CAD; loading labels do not demonstrate local mode purity."
+  },
+  {
+    "figure": "figure05",
+    "original_data": "SHC-Research\\imports\\analytical-9e20085dd0f6\\07_multiphysics_validation\\STAGE7_pde_convergence.csv",
+    "case_id": "Stage7 spherical benchmark",
+    "software": "MATLAB PDE Toolbox, historical report",
+    "quantity": "Peak shell principal stress",
+    "units": "MPa",
+    "processing_script": "figure_generation_scripts/plot_verified_records.py",
+    "status": "B historical CSV; not rerun",
+    "caption": "Historical numerical verification records. No new solver execution or physical validation is implied."
+  },
+  {
+    "figure": "figure07",
+    "original_data": "SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\STRUCTURAL_EXECUTION.json",
+    "case_id": "crack_I/II/III at recorded mesh levels",
+    "software": "ANSYS MAPDL v261 per project records",
+    "quantity": "SIF and J benchmark errors",
+    "units": "percent",
+    "processing_script": "figure_generation_scripts/plot_verified_records.py",
+    "status": "B historical execution record; native result matching pending",
+    "caption": "Historical numerical verification records. No new solver execution or physical validation is implied."
+  },
+  {
+    "figure": "figure08_cfd_mesh",
+    "original_data": "SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\07_fluent_meshes\\CFD01_L0\\topology.npz",
+    "case_id": "CFD01_L0_A07",
+    "software": "Fluent 2026 R1 / MATLAB historical / Python postprocessing",
+    "quantity": "Actual mesh",
+    "units": "\u03bcm",
+    "processing_script": "figure_generation_scripts/build_figures.py",
+    "status": "B native mesh export",
+    "caption": "Actual L0 triangular mesh and opening zoom. Walls are fixed, opening prescribed; no shell rupture is simulated."
+  },
+  {
+    "figure": "figure09_cfd_fields",
+    "original_data": "SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\10_raw_field_exports\\CFD01_L0_A07\\field_001200.npz",
+    "case_id": "CFD01_L0_A07",
+    "software": "Fluent 2026 R1 / MATLAB historical / Python postprocessing",
+    "quantity": "Native cell alpha pressure speed",
+    "units": "1; Pa; m/s",
+    "processing_script": "figure_generation_scripts/build_figures.py",
+    "status": "B/C native exported data, spatial accuracy unresolved",
+    "caption": "CFD01_L0_A07 at 30 \u03bcs, L0 mesh. Native cell values shown without smoothing; zoom covers the prescribed opening. Pressure and velocity include the two-phase domain, not liquid-only values."
+  },
+  {
+    "figure": "figure10_11_cfd_sensitivity_mass",
+    "original_data": "SHC-Research\\multiphysics\\v20261115_02\\historical_cfd\\matched_regions.csv",
+    "case_id": "CFD01_L0_A07",
+    "software": "Fluent 2026 R1 / MATLAB historical / Python postprocessing",
+    "quantity": "Matched-region liquid inventory and conservation",
+    "units": "m\u00b3; dimensionless",
+    "processing_script": "figure_generation_scripts/build_figures.py",
+    "status": "B/C historical fixed-ROI postprocessing",
+    "caption": "Matched physical-time comparison over the common interval. L0/L1 differ in spatial/time discretization; conservation does not establish grid independence. Fixed-ROI values differ from legacy cell-region inventory definitions."
+  },
+  {
+    "figure": "figure12_verification_status",
+    "original_data": "Project evidence records",
+    "case_id": "See source",
+    "software": "Fluent 2026 R1 / MATLAB historical / Python postprocessing",
+    "quantity": "Evidence status",
+    "units": "none",
+    "processing_script": "figure_generation_scripts/build_figures.py",
+    "status": "Evidence summary",
+    "caption": "Verification status matrix. Software tests and historical benchmarks are distinct from experimental validation."
+  }
+]

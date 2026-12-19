@@ -1,0 +1,22 @@
+{
+  "status": "PASS_INDEPENDENT_EXACT_PARENT_CHILD_CONSTRAINT_MAP",
+  "parent_facets": 881,
+  "child_facets": 14096,
+  "checked_face_node_evaluations": 169152,
+  "scalar_constraint_rows": 163545,
+  "scalar_constraint_rank_from_unique_identity_slave_block": 163545,
+  "auxiliary_nodes": 54060,
+  "rim_slave_nodes": 455,
+  "no_slave_references_in_constraint_right_side": true,
+  "no_native_CP_relations": true,
+  "whole_quadratic_parent_trace_reproduced_on_both_sides": true,
+  "sources": {
+    "C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/STAGE7_MODE_I_COMPLETION_v01/refined/G01_COHESIVE_WORKBENCH_PLAN.json": "0fcb61c2e27efb63721a26fb674e4aaffc3acec151ff4155596dfe7ac42e4273",
+    "C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/STAGE7_MODE_I_COMPLETION_v01/refined/G01_COHESIVE_FACETS.csv": "9eea7e3566ce0f5fe6289508b1d830ea3f9808e564d158a1dab3da8ffe5a9867",
+    "D:/SHC-Research-Backups/STAGE7_MODE_I_COMPLETION_v02/G01_COMPOSITE16/G01_COHESIVE_WORKBENCH_PLAN.json": "bdce93286690f1b796057dd496b187c7245eb1621816428405d28cd61e23ba55",
+    "D:/SHC-Research-Backups/STAGE7_MODE_I_COMPLETION_v02/G01_COMPOSITE16/COMPOSITE_DEPENDENT_NODES.json": "b1eaa791612f95415f8d6cb6025182a4572a7f6034ca471d9c00f0d87ef464da",
+    "D:/SHC-Research-Backups/STAGE7_MODE_I_COMPLETION_v02/G01_COMPOSITE16/COMPOSITE_CHILD_ELEMENT_MAP.csv": "3fffdacab0c9ef4c861ec9840fbb621d625fa3eec9512789c69a5e759a087924",
+    "D:/SHC-Research-Backups/STAGE7_MODE_I_COMPLETION_v02/G01_COMPOSITE16/g01_v11_cz_reference.inp": "e96528406825183b9e8874735978692e83a736ccd6d2d0684060fbefdff7d35a"
+  },
+  "scope": "Prepared input algebra and map only. The native preview and actual solved field residuals remain separate."
+}

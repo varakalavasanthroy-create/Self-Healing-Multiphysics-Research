@@ -1,0 +1,7 @@
+{
+  "max_mean_residual_m": 2.151356748116332e-14,
+  "max_point_set_residual_m": 5.559939978238399e-14,
+  "baseline_max_point_penetration_m": 1.5188305724223028e-08,
+  "root_cause": "Stage6 reader used result0 (time0.1), native ETABLE SET,LAST (time1). Correct result selected without numerical rescaling.",
+  "point_reconstruction": "Bilinear corresponding reference Gauss positions; undeformed normal+Y and NLGEOM OFF. Small tangential projection differences not asserted identically zero. Native NMISC9..12 retained; sorted point-set comparison does not claim index-order correspondence."
+}

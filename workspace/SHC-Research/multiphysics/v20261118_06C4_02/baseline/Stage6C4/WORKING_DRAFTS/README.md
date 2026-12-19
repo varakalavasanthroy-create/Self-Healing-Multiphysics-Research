@@ -1,0 +1,1 @@
+These are preserved pre-seal drafts/intermediate31-test records, not final scientific decisions. Final reports,34-test results and corrected native/probe provenance are at the package root. PRESEAL_QA_CORRECTIONS.json records hashes and reason; no prior version or native solver file was modified.

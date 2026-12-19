@@ -1,0 +1,201 @@
+{
+  "multiphase": {
+    "model": "vof",
+    "hybrid_models": {
+      "coupled_level_set": {
+        "level_set": false
+      }
+    },
+    "number_of_phases": {
+      "number_of_eulerian_phases": 2
+    },
+    "vof_sub_models": {
+      "open_channel_flow": false,
+      "open_channel_flow_wave_bc": false
+    },
+    "vof_parameters": {
+      "vof_formulation": "explicit",
+      "vof_cutoff": 1e-06,
+      "vof_courant_number": 0.25,
+      "interface_modeling_options": {
+        "interface_type": "sharp",
+        "anti_diffusion": false
+      }
+    },
+    "advanced_formulation": {
+      "implicit_body_force": true,
+      "explicit_expert_options": {
+        "sub_time_step_method": "hybrid",
+        "solve_vof_every_iter": false,
+        "vof_filtering": {
+          "enable_vof_filtering": false
+        }
+      }
+    },
+    "phases": {
+      "phase-1": {
+        "name": "phase-1",
+        "material": "air"
+      },
+      "phase-2": {
+        "name": "phase-2",
+        "material": "parameterized-healing-liquid"
+      }
+    },
+    "phase_interaction": {
+      "forces": {
+        "surface_tension_model": true,
+        "surface_tension_model_type": "Continuum Surface Force",
+        "wall_adhesion": true,
+        "jump_adhesion": false,
+        "surface_tension": [
+          {
+            "ppt_methods": "constant",
+            "ppt_constant": 0.032
+          }
+        ]
+      },
+      "mass_transfer_list": []
+    }
+  },
+  "energy": {
+    "enabled": false
+  },
+  "viscous": {
+    "model": "laminar",
+    "options": {}
+  },
+  "acoustics": {
+    "model": "off",
+    "export_source_data": {
+      "export_asd": false,
+      "export_cgns": false
+    }
+  },
+  "radiation": {
+    "model": "none"
+  },
+  "species": {
+    "model": {
+      "option": "off",
+      "phase_material": {
+        "phase-1": "air",
+        "phase-2": "parameterized-healing-liquid"
+      },
+      "number_volumetric_species": false
+    },
+    "nox": {}
+  },
+  "discrete_phase": {
+    "general_settings": {
+      "interaction": {
+        "enabled": false
+      },
+      "unsteady_tracking": {
+        "enabled": true
+      },
+      "cell_averaged_postprocessing": "none"
+    },
+    "physical_models": {
+      "particle_forces": {
+        "pressure_gradient_force": {},
+        "pressure_force_enabled": false,
+        "virtual_mass_force": {
+          "enabled": false
+        },
+        "saffman_lift_force_enabled": false
+      },
+      "erosion_accretion_enabled": false,
+      "secondary_breakup_enabled": false
+    },
+    "tracking": {
+      "max_num_steps": 500,
+      "step_size_controls": {
+        "option": "step-length-factor",
+        "step_length_factor": 5
+      },
+      "advanced": {
+        "reference_frame": "relative",
+        "verbosity": 1,
+        "randomize_every_iteration": true,
+        "randomize_every_timestep": true
+      }
+    },
+    "numerics": {
+      "tracking": {
+        "accuracy_control": {
+          "enabled": true,
+          "tolerance": 1e-05,
+          "max_num_refinements": 20,
+          "step_size_fraction": 1.0
+        },
+        "option": "automatic",
+        "low_order_scheme": "implicit",
+        "high_order_scheme": "trapezoidal"
+      },
+      "node_based_averaging": {
+        "enabled": false
+      },
+      "dynamic_interaction_range_enabled": false,
+      "high_res_tracking": {
+        "enabled": true,
+        "always_use_face_centroid_with_periodics": true,
+        "flow_interpolation": {
+          "specific_heat_enabled": false,
+          "density_enabled": true,
+          "gradients_enabled": true,
+          "viscosity_enabled": true,
+          "temperature_enabled": false,
+          "wall_zero_vel_enabled": false
+        },
+        "boundary_layer_tracking_enabled": true,
+        "subtet_validity_checking_enabled": false,
+        "auto_intersect_tol_enabled": true,
+        "barycentric_intersection_enabled": false,
+        "particle_relocation": {
+          "enhanced_method_enabled": false,
+          "support_for_std_track_data_read_enabled": false,
+          "overset_robustness_level": 1,
+          "legacy_method_enabled": false
+        },
+        "stuck_particle_removal_enabled": true,
+        "barycentric_sampling_enabled": false,
+        "quad_face_centroid_enabled": false
+      }
+    },
+    "parallel": {
+      "option": "hybrid",
+      "hybrid": {
+        "dpm_domain": {
+          "enabled": false
+        }
+      },
+      "expert": {
+        "parallel_verbosity_level": 0
+      }
+    },
+    "user_defined_functions": {
+      "scalar_update": "none",
+      "body_force": "none",
+      "output": "none",
+      "source_terms": "none",
+      "dpm_time_step_size": "none",
+      "flow_interpolation": "none",
+      "number_of_scalars": 0,
+      "max_num_udf_species": 50
+    },
+    "injections": {}
+  },
+  "structure": {
+    "model": "off"
+  },
+  "echemistry": {
+    "enabled": false
+  },
+  "sofc": {
+    "enabled": false
+  },
+  "pemfc": {
+    "enabled": false
+  }
+}

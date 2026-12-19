@@ -1,0 +1,180 @@
+{
+  "status": "SAVED_STATE_RECONCILIATION_ONLY",
+  "retained_whole_face_below_onset_check": false,
+  "retained_original_crack_gap_certificate": false,
+  "quadrature_corotational_opening_below_virgin_onset_at_all_saved_states": true,
+  "quadrature_shear_screen": true,
+  "quadrature_work_energy_screen": true,
+  "virgin_opening_threshold_m": 1.000919117647059e-10,
+  "quadrature_coordinates_barycentric": [
+    [
+      0.6666666666666666,
+      0.16666666666666666,
+      0.16666666666666666
+    ],
+    [
+      0.16666666666666666,
+      0.6666666666666666,
+      0.16666666666666666
+    ],
+    [
+      0.16666666666666666,
+      0.16666666666666666,
+      0.6666666666666666
+    ]
+  ],
+  "maximum_frozen_relative_work_energy_error": 0.005,
+  "states": [
+    {
+      "set": 1,
+      "support_separation_m": 0.0,
+      "exact_global_normal_TRI6_maximum_m": 1.1315554492360902e-32,
+      "deformed_midplane_normal_quadrature_maximum_m": 5.3852770168670835e-33,
+      "quadrature_maximum_element": 202254,
+      "quadrature_maximum_reference_xyz_m": [
+        -9.535572462222703e-05,
+        0.0,
+        5.8207038789187953e-05
+      ],
+      "deformed_midplane_quadrature_maximum_in_exact_peak_element_m": 6.423583096023017e-34,
+      "midplane_quadrature_opening_to_virgin_onset": 5.380331858908527e-23,
+      "midplane_quadrature_opening_margin_to_virgin_onset_m": 1.000919117647059e-10,
+      "derived_from_native_nodal_output_quadrature_normal_traction_maximum_Pa": 6.919356030187622e-16,
+      "derived_from_native_nodal_output_quadrature_normal_opening_maximum_m": 1.7758246728578385e-33,
+      "back_interpolated_native_vs_geometric_normal_opening_max_error_m": 5.311958269507948e-33,
+      "back_interpolated_native_vs_virgin_normal_traction_max_error_Pa": 2.0697613925118503e-15,
+      "back_interpolated_native_vs_geometric_shear_magnitude_max_error_m": 2.201484972957619e-34,
+      "back_interpolated_native_vs_virgin_shear_traction_magnitude_max_error_Pa": 8.577906731161312e-17,
+      "maximum_reconstructed_quadrature_shear_traction_Pa": 1.866481374919098e-16,
+      "virgin_law_supported_at_saved_quadrature": true,
+      "native_damage_nonzero_rows": 0,
+      "reconstructed_virgin_cohesive_energy_reference_area_J": 2.3492461713001344e-57,
+      "reconstructed_virgin_cohesive_energy_deformed_midplane_J": 2.3492461707912554e-57,
+      "reconstructed_total_energy_J": 2.3492461707912554e-57,
+      "relative_work_energy_error": null
+    },
+    {
+      "set": 2,
+      "support_separation_m": 1.25e-08,
+      "exact_global_normal_TRI6_maximum_m": 5.250284357294733e-11,
+      "deformed_midplane_normal_quadrature_maximum_m": 1.537665771531442e-11,
+      "quadrature_maximum_element": 202351,
+      "quadrature_maximum_reference_xyz_m": [
+        -9.582995082355175e-05,
+        0.0,
+        -1.4722999934441044e-05
+      ],
+      "deformed_midplane_quadrature_maximum_in_exact_peak_element_m": 1.4957247027837823e-11,
+      "midplane_quadrature_opening_to_virgin_onset": 0.1536253773577786,
+      "midplane_quadrature_opening_margin_to_virgin_onset_m": 8.471525404939148e-11,
+      "derived_from_native_nodal_output_quadrature_normal_traction_maximum_Pa": 4395988.791666666,
+      "derived_from_native_nodal_output_quadrature_normal_opening_maximum_m": 1.1282126925402092e-11,
+      "back_interpolated_native_vs_geometric_normal_opening_max_error_m": 6.453423173263789e-12,
+      "back_interpolated_native_vs_virgin_normal_traction_max_error_Pa": 2514523.80174382,
+      "back_interpolated_native_vs_geometric_shear_magnitude_max_error_m": 2.655362400573695e-13,
+      "back_interpolated_native_vs_virgin_shear_traction_magnitude_max_error_Pa": 103464.02964693085,
+      "maximum_reconstructed_quadrature_shear_traction_Pa": 245981.37343391607,
+      "virgin_law_supported_at_saved_quadrature": true,
+      "native_damage_nonzero_rows": 0,
+      "reconstructed_virgin_cohesive_energy_reference_area_J": 4.060024162729647e-15,
+      "reconstructed_virgin_cohesive_energy_deformed_midplane_J": 4.060226228905618e-15,
+      "reconstructed_total_energy_J": 6.463179110854819e-11,
+      "relative_work_energy_error": 0.0007291445544651882
+    },
+    {
+      "set": 3,
+      "support_separation_m": 2.5e-08,
+      "exact_global_normal_TRI6_maximum_m": 1.0528937581669972e-10,
+      "deformed_midplane_normal_quadrature_maximum_m": 3.0835964465982566e-11,
+      "quadrature_maximum_element": 202351,
+      "quadrature_maximum_reference_xyz_m": [
+        -9.582995082355175e-05,
+        0.0,
+        -1.4722999934441044e-05
+      ],
+      "deformed_midplane_quadrature_maximum_in_exact_peak_element_m": 2.9994859430133044e-11,
+      "midplane_quadrature_opening_to_virgin_onset": 0.30807648612478444,
+      "midplane_quadrature_opening_margin_to_virgin_onset_m": 6.925594729872332e-11,
+      "derived_from_native_nodal_output_quadrature_normal_traction_maximum_Pa": 8815577.833333332,
+      "derived_from_native_nodal_output_quadrature_normal_opening_maximum_m": 2.26248218655282e-11,
+      "back_interpolated_native_vs_geometric_normal_opening_max_error_m": 1.2941740042345953e-11,
+      "back_interpolated_native_vs_virgin_normal_traction_max_error_Pa": 5042644.090991105,
+      "back_interpolated_native_vs_geometric_shear_magnitude_max_error_m": 5.329366058878403e-13,
+      "back_interpolated_native_vs_virgin_shear_traction_magnitude_max_error_Pa": 207654.4118649407,
+      "maximum_reconstructed_quadrature_shear_traction_Pa": 493089.25451217435,
+      "virgin_law_supported_at_saved_quadrature": true,
+      "native_damage_nonzero_rows": 0,
+      "reconstructed_virgin_cohesive_energy_reference_area_J": 1.6321067848910434e-14,
+      "reconstructed_virgin_cohesive_energy_deformed_midplane_J": 1.6322696742178926e-14,
+      "reconstructed_total_energy_J": 2.581425555598954e-10,
+      "relative_work_energy_error": 0.00035014247063464677
+    },
+    {
+      "set": 4,
+      "support_separation_m": 3.75e-08,
+      "exact_global_normal_TRI6_maximum_m": 1.5833326787051933e-10,
+      "deformed_midplane_normal_quadrature_maximum_m": 4.6370249797602694e-11,
+      "quadrature_maximum_element": 202351,
+      "quadrature_maximum_reference_xyz_m": [
+        -9.582995082355175e-05,
+        0.0,
+        -1.4722999934441044e-05
+      ],
+      "deformed_midplane_quadrature_maximum_in_exact_peak_element_m": 4.510537849580852e-11,
+      "midplane_quadrature_opening_to_virgin_onset": 0.46327669219276146,
+      "midplane_quadrature_opening_margin_to_virgin_onset_m": 5.37216619671032e-11,
+      "derived_from_native_nodal_output_quadrature_normal_traction_maximum_Pa": 13256576.666666666,
+      "derived_from_native_nodal_output_quadrature_normal_opening_maximum_m": 3.4022463376674285e-11,
+      "back_interpolated_native_vs_geometric_normal_opening_max_error_m": 1.946171209467609e-11,
+      "back_interpolated_native_vs_virgin_normal_traction_max_error_Pa": 7583098.063771163,
+      "back_interpolated_native_vs_geometric_shear_magnitude_max_error_m": 8.020730310900607e-13,
+      "back_interpolated_native_vs_virgin_shear_traction_magnitude_max_error_Pa": 312521.2159395923,
+      "maximum_reconstructed_quadrature_shear_traction_Pa": 741219.9528244532,
+      "virgin_law_supported_at_saved_quadrature": true,
+      "native_damage_nonzero_rows": 0,
+      "reconstructed_virgin_cohesive_energy_reference_area_J": 3.68937323497708e-14,
+      "reconstructed_virgin_cohesive_energy_deformed_midplane_J": 3.689926918938672e-14,
+      "reconstructed_total_energy_J": 5.799780102808595e-10,
+      "relative_work_energy_error": 0.00021003930592461203
+    },
+    {
+      "set": 5,
+      "support_separation_m": 5e-08,
+      "exact_global_normal_TRI6_maximum_m": 2.1158607835797835e-10,
+      "deformed_midplane_normal_quadrature_maximum_m": 6.196540096766663e-11,
+      "quadrature_maximum_element": 202351,
+      "quadrature_maximum_reference_xyz_m": [
+        -9.582995082355175e-05,
+        0.0,
+        -1.4722999934441044e-05
+      ],
+      "deformed_midplane_quadrature_maximum_in_exact_peak_element_m": 6.02750810808303e-11,
+      "midplane_quadrature_opening_to_virgin_onset": 0.619084997730223,
+      "midplane_quadrature_opening_margin_to_virgin_onset_m": 3.8126510797039266e-11,
+      "derived_from_native_nodal_output_quadrature_normal_traction_maximum_Pa": 17714955.0,
+      "derived_from_native_nodal_output_quadrature_normal_opening_maximum_m": 4.5464711278161055e-11,
+      "back_interpolated_native_vs_geometric_normal_opening_max_error_m": 2.600738247211642e-11,
+      "back_interpolated_native_vs_virgin_normal_traction_max_error_Pa": 10133564.999479573,
+      "back_interpolated_native_vs_geometric_shear_magnitude_max_error_m": 1.0727030104411892e-12,
+      "back_interpolated_native_vs_virgin_shear_traction_magnitude_max_error_Pa": 417970.00937444594,
+      "maximum_reconstructed_quadrature_shear_traction_Pa": 990182.5545480526,
+      "virgin_law_supported_at_saved_quadrature": true,
+      "native_damage_nonzero_rows": 0,
+      "reconstructed_virgin_cohesive_energy_reference_area_J": 6.586130658368339e-14,
+      "reconstructed_virgin_cohesive_energy_deformed_midplane_J": 6.587451447833168e-14,
+      "reconstructed_total_energy_J": 1.029667197158124e-09,
+      "relative_work_energy_error": 0.00013710283318351884
+    }
+  ],
+  "scope": "Reconstruction at the three standard triangle Gauss locations and comparison with native corner output. This supplements the failed TRI6 whole-face and physical-gap bounds and does not resolve local fracture mesh sensitivity, unsaved states, or target-material calibration.",
+  "references": [
+    "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/ans_elem/Hlp_E_INTER204.html",
+    "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/ans_thry/thy_el204.html",
+    "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/ans_thry/thy_mat11.html"
+  ],
+  "sources": {
+    "C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/STAGE7_MODE_I_COMPLETION_v01/refined/REFINED_NATIVE_READBACK.json": "98d29381b082cc206ca304fe332e98bc6c8d30af27058b428386027388627f7c",
+    "D:/SHC-Research-Backups/STAGE7_MODE_I_COMPLETION_v01/REFINED_NATIVE/G01_Mode_I_Matched_Refinement_files/dp0/SYS-1/MECH/file.rst": "b615f67c3561d9ce0a263aca2fe5e5ee64cc25ed51c2f8c70f4ec4a6b3d40fe9",
+    "C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/STAGE7_MODE_I_COMPLETION_v01/refined/G01_COHESIVE_WORKBENCH_PLAN.json": "0fcb61c2e27efb63721a26fb674e4aaffc3acec151ff4155596dfe7ac42e4273"
+  }
+}

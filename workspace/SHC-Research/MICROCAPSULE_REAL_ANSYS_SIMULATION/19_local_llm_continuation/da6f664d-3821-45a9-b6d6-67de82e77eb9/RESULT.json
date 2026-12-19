@@ -1,0 +1,38 @@
+{
+  "prefect_id": "c65842a1-499d-4566-b051-b138a157f7d8",
+  "status": "COMPLETED_LOCAL_REVIEWS_REQUIRES_SCIENTIFIC_REVIEW",
+  "directory": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\19_local_llm_continuation\\da6f664d-3821-45a9-b6d6-67de82e77eb9",
+  "started_utc": "2026-11-10T11:29:02.772299+00:00",
+  "cloud_requests": false,
+  "roles": {
+    "science": "PROPOSAL_SCHEMA_VERIFIED",
+    "matlab": "PROPOSAL_SCHEMA_VERIFIED",
+    "structural": "PROPOSAL_SCHEMA_VERIFIED",
+    "fluent": "PROPOSAL_SCHEMA_VERIFIED"
+  },
+  "solver_jobs_submitted": 0,
+  "automatic_retries": 0,
+  "physical_validation": "NOT_ESTABLISHED",
+  "model": {
+    "name": "qwen3:4b",
+    "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "weight_bytes": 2497293931,
+    "capabilities": [
+      "completion",
+      "tools",
+      "thinking"
+    ],
+    "context_configured": 4096,
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "4.0B",
+      "quantization_level": "Q4_K_M"
+    }
+  },
+  "baseline_files_unchanged": 355
+}

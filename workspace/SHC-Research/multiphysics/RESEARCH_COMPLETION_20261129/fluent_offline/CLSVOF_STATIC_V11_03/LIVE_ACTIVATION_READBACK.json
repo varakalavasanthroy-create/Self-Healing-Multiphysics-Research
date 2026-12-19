@@ -1,0 +1,141 @@
+{
+  "multiphase_before": {
+    "model": "vof",
+    "hybrid_models": {
+      "coupled_level_set": {
+        "level_set": false
+      }
+    },
+    "number_of_phases": {
+      "number_of_eulerian_phases": 2
+    },
+    "vof_sub_models": {
+      "open_channel_flow": false,
+      "open_channel_flow_wave_bc": false
+    },
+    "vof_parameters": {
+      "vof_formulation": "explicit",
+      "vof_cutoff": 1e-06,
+      "vof_courant_number": 0.25,
+      "interface_modeling_options": {
+        "interface_type": "sharp",
+        "anti_diffusion": false
+      }
+    },
+    "advanced_formulation": {
+      "implicit_body_force": true,
+      "explicit_expert_options": {
+        "sub_time_step_method": "hybrid",
+        "solve_vof_every_iter": false,
+        "vof_filtering": {
+          "enable_vof_filtering": false
+        }
+      }
+    },
+    "phases": {
+      "phase-1": {
+        "name": "phase-1",
+        "material": "air"
+      },
+      "phase-2": {
+        "name": "phase-2",
+        "material": "parameterized-healing-liquid"
+      }
+    },
+    "phase_interaction": {
+      "forces": {
+        "surface_tension_model": true,
+        "surface_tension_model_type": "Continuum Surface Force",
+        "wall_adhesion": true,
+        "jump_adhesion": false,
+        "surface_tension": [
+          {
+            "ppt_methods": "constant",
+            "ppt_constant": 0.032
+          }
+        ]
+      },
+      "mass_transfer_list": []
+    }
+  },
+  "multiphase_after": {
+    "model": "vof",
+    "hybrid_models": {
+      "coupled_level_set": {
+        "level_set": true,
+        "weighting": "none"
+      }
+    },
+    "number_of_phases": {
+      "number_of_eulerian_phases": 2
+    },
+    "vof_sub_models": {
+      "open_channel_flow": false,
+      "open_channel_flow_wave_bc": false
+    },
+    "vof_parameters": {
+      "vof_formulation": "explicit",
+      "vof_cutoff": 1e-06,
+      "vof_courant_number": 0.25,
+      "interface_modeling_options": {
+        "interface_type": "sharp",
+        "anti_diffusion": false
+      }
+    },
+    "advanced_formulation": {
+      "implicit_body_force": true,
+      "explicit_expert_options": {
+        "sub_time_step_method": "hybrid",
+        "solve_vof_every_iter": false,
+        "vof_filtering": {
+          "enable_vof_filtering": false
+        }
+      }
+    },
+    "phases": {
+      "phase-1": {
+        "name": "phase-1",
+        "material": "air"
+      },
+      "phase-2": {
+        "name": "phase-2",
+        "material": "parameterized-healing-liquid"
+      }
+    },
+    "phase_interaction": {
+      "forces": {
+        "surface_tension_model": true,
+        "surface_tension_model_type": "Continuum Surface Force",
+        "wall_adhesion": true,
+        "jump_adhesion": false,
+        "surface_tension": [
+          {
+            "ppt_methods": "constant",
+            "ppt_constant": 0.032
+          }
+        ]
+      },
+      "mass_transfer_list": []
+    }
+  },
+  "same_boundary": false,
+  "boundary_changes": [
+    {
+      "path": "pressure_outlet/crack_exit/phase/mixture/multiphase/backflow_level_set_function_flux",
+      "state": "appeared",
+      "observed": {
+        "option": "value",
+        "value": 0.0
+      }
+    },
+    {
+      "path": "pressure_outlet/gas_vent/phase/mixture/multiphase/backflow_level_set_function_flux",
+      "state": "appeared",
+      "observed": {
+        "option": "value",
+        "value": 0.0
+      }
+    }
+  ],
+  "numerical_control_changes": []
+}

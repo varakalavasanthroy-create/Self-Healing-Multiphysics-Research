@@ -1,0 +1,68 @@
+{
+  "test_class": "REAL LOCAL INFERENCE",
+  "tool_call_pass": true,
+  "model": "shc-gemma4:64k",
+  "context_requested": 65536,
+  "wall_seconds": 14.046999999998661,
+  "generation_tokens_per_second": 19.8239290337817,
+  "available_ram_before": 12121800704,
+  "available_ram_loaded": 6330396672,
+  "system_ram_delta_observed": 5791404032,
+  "ollama_loaded_models": {
+    "models": [
+      {
+        "name": "shc-gemma4:64k",
+        "model": "shc-gemma4:64k",
+        "size": 494393097,
+        "digest": "31900699a3429a510d447e2099ef1fedca366952694108a012c34d377eaa2129",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "gemma4",
+          "families": [
+            "gemma4"
+          ],
+          "parameter_size": "7.5B",
+          "quantization_level": "Q4_K_M"
+        },
+        "expires_at": "2026-11-07T12:34:39.9237583+05:30",
+        "size_vram": 494393097,
+        "context_length": 65536,
+        "runner": "llamacpp"
+      }
+    ]
+  },
+  "response": {
+    "model": "shc-gemma4:64k",
+    "created_at": "2026-11-07T07:04:19.9197502Z",
+    "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "call_n37b91z4",
+          "function": {
+            "index": 0,
+            "name": "get_research_status",
+            "arguments": {
+              "case_id": "SHC-SMOKE"
+            }
+          }
+        }
+      ]
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 13999016000,
+    "load_duration": 11970782800,
+    "prompt_eval_count": 82,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 866297000,
+    "eval_count": 23,
+    "eval_duration": 1160214000
+  },
+  "limitations": "Short real tool request at configured 64k capacity; no 64k filled-context quality claim.",
+  "after_unload": {
+    "models": []
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "stopped_only_approved_ollama_processes": [
+    {
+      "pid": 28732,
+      "name": "ollama app.exe"
+    },
+    {
+      "pid": 27696,
+      "name": "ollama.exe"
+    }
+  ],
+  "version": {
+    "version": "0.40.15"
+  },
+  "response": {
+    "model": "shc-gemma4:16k",
+    "created_at": "2026-11-07T07:17:12.9189038Z",
+    "message": {
+      "role": "assistant",
+      "content": "SHC_OLLAMA_RESTART_OK"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 8163380700,
+    "load_duration": 7325894700,
+    "prompt_eval_count": 23,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 387731000,
+    "eval_count": 12,
+    "eval_duration": 447423000
+  },
+  "idle_models": {
+    "models": []
+  },
+  "default_unload_pass": true,
+  "prefect_healthy": true
+}

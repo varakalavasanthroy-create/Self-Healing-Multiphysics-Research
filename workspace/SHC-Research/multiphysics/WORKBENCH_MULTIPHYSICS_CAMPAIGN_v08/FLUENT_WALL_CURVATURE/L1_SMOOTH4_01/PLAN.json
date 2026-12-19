@@ -1,0 +1,69 @@
+{
+  "scope": "One native 1.5 ns static vent step from the unchanged V07 initialized fixture.",
+  "mesh": "l1",
+  "initial_time_s": 0.0,
+  "time_step_s": 1.5e-09,
+  "iteration_limit": 400,
+  "frozen_original_screens": {
+    "scaled_continuity_and_momentum_max": 1e-05,
+    "relative_pressure_jump_max": 0.05,
+    "relative_liquid_inventory_max": 0.001,
+    "prior_speed_ceiling_m_s": 0.08
+  },
+  "additional_diagnostic_screens": [
+    "same interface cell set and count",
+    "lower global and both wall-band curvature RMS errors",
+    "lower peak vent speed"
+  ],
+  "hypothesis": "Extra volume-fraction smoothings alter the wall-adjacent CSF numerical curvature input and may reduce pressure-force imbalance. Over-smoothing may degrade the resolved meniscus.",
+  "native_parameter_change": {
+    "vof/surf-tens/smooth/num": [
+      2,
+      4
+    ]
+  },
+  "changed_initial_file_audit": "Require unchanged native BC, selected controls, residual monitor, initial arrays, and persisted surface-tension settings except the nominated count.",
+  "fixture_source": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/CASE/initial.cas.h5",
+  "fixture_native_pins": {
+    "initial.cas.h5": "d7877d139d8af7cb4ca08eab32e70e5d8ccec5a718e4208138f037d37903a685",
+    "initial.dat.h5": "ef088f65197560fd3a4e033938f53b64440cd2e8c3ec0e4dc1c311741fc2f0a1",
+    "initial.npz": "4e4c692b0f0bc9529681347d5292b84e4658e37105899aca7d035e12d2645496",
+    "endpoint.cas.h5": "36b1f42d9b604e7a918b94f8dd49cb1706295804544c79149a79b54c5b30c831",
+    "endpoint.dat.h5": "e53b0a43dd995a5de823bbc1648adc7672b9e0bb98198ae457892b9182528c6f",
+    "endpoint.npz": "c231d5b461169d574006ded6ee2cda2b4b3e6b821f8447591305d776faa747bc"
+  },
+  "fixture_original_controls": {
+    "curvature-correction?": "#f",
+    "mp/dynamic-contact-angle?": "#f",
+    "vof/surf-tens/adh-force/dynamic/bfac": "1.",
+    "vof/surf-tens/adh-force/rho-wt?": "#t",
+    "vof/surf-tens/adh-force/dynamic?": "#f",
+    "vof/surf-tens/adh-force/new?": "#t",
+    "vof/surf-tens/curv-smooth/w-adh?": "#f",
+    "vof/surf-tens/curv-smooth/factor": "0.75",
+    "vof/surf-tens/curv-smooth/auto-relax?": "#f",
+    "vof/surf-tens/curv-smooth/scale-id": "4",
+    "vof/surf-tens/curv-smooth/num": "2",
+    "vof/surf-tens/curv-smooth?": "#f",
+    "vof/surf-tens/expert?": "#f",
+    "vof/surf-tens/csf/den-corr-option": "0",
+    "vof/surf-tens/css/wall-adh/new?": "#t",
+    "vof/surf-tens/css/avrg-option": "0",
+    "vof/surf-tens/smooth/factor": "1.",
+    "vof/surf-tens/smooth/num": "2",
+    "vof/node-based-gradients?": "#t",
+    "vof/node-based-deriv?": "#t",
+    "vof/pseudo/density-smooth/node-based?": "#t",
+    "vof/node-based-unlimited-grad?": "#t",
+    "vof/node-based/new-framework?": "#f"
+  },
+  "A03_checkpoint_time_s": 1.5e-08,
+  "A03_pins": {
+    "FLUENT_PRESSURE_AMG_PROBE/accepted_step_10.cas.h5": "86de8624b97aeab884e5fd2df0e7e7c291bec6738544026ffe805f753f54f127",
+    "FLUENT_PRESSURE_AMG_PROBE/accepted_step_10.dat.h5": "7cd2707a04b1e844959cdceb96dd22846886555668ea84cf50f12c6a231591fd"
+  },
+  "A03_original_smoothing_count": 2,
+  "available_RAM_bytes": 16587583488,
+  "v261_command_reference": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/flu_tcl/x1-1000010.html",
+  "command_options_reference": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v251/en/flu_ug/flu_ug_sec_mphase_using_steps_vof.html"
+}

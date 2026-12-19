@@ -1,0 +1,37 @@
+{
+  "status": "NATIVE_FIXED_TRACE_REPLAY_COMPLETE",
+  "expected_quadrature_contrast_observed": true,
+  "scope": "One Workbench solve of two disconnected support coupons. The exact source terminal TRI6 trace is ramped from zero. Fixed trace with no feedback to G01 equilibrium, cavity, or crack front.",
+  "physical_stage_7_admitted": false,
+  "checks": {
+    "original": {
+      "max_face_trace_error_m": 1.6543612251060553e-24,
+      "first_native_nonzero_damage_set": null,
+      "native_damage_nonzero_terminal_elements": 0,
+      "native_terminal_damage_output_raw_max": 0.0,
+      "native_terminal_traction_max_Pa": 23485702.0,
+      "element_ids": [
+        11
+      ]
+    },
+    "subdivided": {
+      "max_face_trace_error_m": 1.6543612251060553e-24,
+      "first_native_nonzero_damage_set": 10,
+      "native_damage_nonzero_terminal_elements": 2,
+      "native_terminal_damage_output_raw_max": 0.00017934603,
+      "native_terminal_traction_max_Pa": 38999996.0,
+      "element_ids": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  },
+  "evidence_sha256": {
+    "G01_Hotspot_Trace_Replay_files/dp0/SYS-1/MECH/file.rst": "b17f779277ad95a2d39006625c2e9633ab47aca6e1b9eb9771b5eb8fffcf00bc",
+    "G01_Hotspot_Trace_Replay_files/dp0/SYS-1/MECH/v11_matrix_czm_results.csv": "3d93cfc34237fafd89275665465e1f113c2b2e730067841f43030c70d1d6944f",
+    "G01_Hotspot_Trace_Replay_files/dp0/SYS-1/MECH/solve.out": "09cea4921b5ae005111735a579162a8b5a8620ecddebc03277a9645dd5f93d98",
+    "MECHANICAL_FINAL_PREVIEW.dat": "b8915885182152ec96018202510cf2d338ff8ae68d2573ca73c8a643c0b2d506"
+  }
+}

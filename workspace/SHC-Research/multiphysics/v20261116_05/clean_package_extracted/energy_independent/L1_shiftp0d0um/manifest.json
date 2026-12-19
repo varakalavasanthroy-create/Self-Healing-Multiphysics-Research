@@ -1,0 +1,55 @@
+{
+  "source": [
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_05\\energy_native\\L1_shiftp0d0um\\crack.inp",
+      "relative_to_workspace": "multiphysics/v20261116_05/energy_native/L1_shiftp0d0um/crack.inp",
+      "sha256": "05e1730b0484ff8b349591f43f46880be5cd7f1bdd6f5be5b48bdef457cc5de9",
+      "bytes": 940604
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_05\\energy_native\\L1_shiftp0d0um\\crack.rst",
+      "relative_to_workspace": "multiphysics/v20261116_05/energy_native/L1_shiftp0d0um/crack.rst",
+      "sha256": "67ea3ff93aa7e6bf23c6bd490b630f28d102f0610e9d3427dfdd526097cdfd16",
+      "bytes": 3407872
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_05\\energy_native\\L1_shiftp0d0um\\solver.out",
+      "relative_to_workspace": "multiphysics/v20261116_05/energy_native/L1_shiftp0d0um/solver.out",
+      "sha256": "1195fbeb269bb4716d20b3eab0d80231f67d86922b2a1947b0642d7c1c5162c7",
+      "bytes": 1381674
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_05\\energy_native\\L1_shiftp0d0um\\crack.err",
+      "relative_to_workspace": "multiphysics/v20261116_05/energy_native/L1_shiftp0d0um/crack.err",
+      "sha256": "b68c4479775f7eccaa7e69b5d173daf348b19758847c59079d83627029fd07f8",
+      "bytes": 719
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_05\\energy_native\\L1_shiftp0d0um\\stress.csv",
+      "relative_to_workspace": "multiphysics/v20261116_05/energy_native/L1_shiftp0d0um/stress.csv",
+      "sha256": "7e9146cdcb0fe9804937a70dd20cf2dce25f70bf91a4266888621d990abe5843",
+      "bytes": 380988
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_05\\energy_native\\L1_shiftp0d0um\\fracture.csv",
+      "relative_to_workspace": "multiphysics/v20261116_05/energy_native/L1_shiftp0d0um/fracture.csv",
+      "sha256": "be04f6b546b7afce0864df2143e8d687ee131d8572206930773f31f9972437d9",
+      "bytes": 2011
+    }
+  ],
+  "export_sha256": "d766a64a2a6a718fc0c06fa72b6425a52c836846d1059ec1420ee7e44905d78e",
+  "provenance": "DIRECT_NATIVE_RST_GEOMETRY_DISPLACEMENTS_AND_STORED_ELEMENT_RECORDS",
+  "reconstructed_fields": "Ordinary isoparametric nodal gradient; not inaccessible enhanced strain",
+  "E_Pa": 3400000000.0,
+  "nu": 0.35,
+  "stress_order": "xx,yy,zz,xy,yz,xz; tensors use physical shear; EEL raw stored engineering shear not silently reinterpreted",
+  "ENG_schema": "0=volume_m3,1=SENE_J; independently checked against native postprocessing and half reaction work in this stage",
+  "gauss_point_status": "No raw native Gauss-point stress coordinates retrieved: ENS/EEL are stored element-node outputs, not claimed Gauss data",
+  "native_energy_J": 7.983504701769562e-07,
+  "half_reaction_work_J": 7.98350743786203e-07,
+  "half_work_error": 3.427182133641793e-07,
+  "keyopt_2": 2,
+  "element_family": "SOLID185",
+  "native_field_unit_flag": "User Defined; deck SI",
+  "warnings": 3
+}

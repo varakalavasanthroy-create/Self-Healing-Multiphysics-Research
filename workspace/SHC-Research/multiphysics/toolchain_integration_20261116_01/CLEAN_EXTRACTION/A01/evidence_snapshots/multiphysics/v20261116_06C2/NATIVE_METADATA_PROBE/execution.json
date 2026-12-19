@@ -1,0 +1,28 @@
+{
+  "command": [
+    "C:/Program Files/ANSYS Inc/v261/ansys/bin/winx64/ANSYS261.exe",
+    "-b",
+    "-smp",
+    "-np",
+    "2",
+    "-m",
+    "1024",
+    "-j",
+    "crack",
+    "-i",
+    "crack.inp",
+    "-o",
+    "solver.out"
+  ],
+  "cwd": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_06C2\\NATIVE_METADATA_PROBE",
+  "input_sha256": "e52ffe42459b6e5ea1ad779006d97982143183ba69f46b5e2deaad74323f81f0",
+  "utc": "2026-11-16T13:54:51.413865+00:00",
+  "pid": 41136,
+  "exit_code": 0,
+  "errors": 0,
+  "warnings": 3,
+  "status": "METADATA_ONLY_COMPLETED",
+  "provenance": "METADATA_READONLY_NO_SOLVE",
+  "new_solution": false,
+  "copied_source_rst_unchanged": true
+}

@@ -1,0 +1,18 @@
+{
+  "case_id": "G01_C01_M1",
+  "parameter_id": "Kcore_1500000000Pa",
+  "core_bulk_Pa": 1500000000.0,
+  "level": 0,
+  "mesh_sha256": "27656879376e914286096c4197a1ba0541ee115967957e8cffccc1ebab100896",
+  "deck_sha256": "53f73cfac19933c1bb65fe3e059f04656d6ce0298f2612dc51fec9b645e88763",
+  "global_relative_displacement_m": [
+    0.0,
+    1e-08,
+    0.0
+  ],
+  "properties_status": "ASSUMED_CONDITIONAL; E matrix3.4GPa nu.35 shell3.12GPa nu.37; fluid K explicit variant",
+  "pressure_node": 155242,
+  "front_query_node": 396,
+  "contact": "TRACTION_FREE_LINEAR_TRIAL; negative normal gaps block hydraulic and contact qualification",
+  "SIF": "BLOCKED_HSFLD242_CINT_COMBINATION; pressure-equivalent secondary solve required"
+}

@@ -1,0 +1,29 @@
+{
+  "source_deck_sha256": "53f73cfac19933c1bb65fe3e059f04656d6ce0298f2612dc51fec9b645e88763",
+  "staged_deck_sha256": "ad94c3681a3ecb12abfbd685db77f0c6333fdadbf6cbf3fd58e9f275da555193",
+  "scope": "Guarded readback/diagnostic on the original 1.5 GPa fixed crack. No Stage 6D admission or propagation.",
+  "changes": [
+    "Four ramped saved LOAD1 substeps",
+    "native per-set crack-face displacement and pressure exports",
+    "Workbench controlled jobname and end of process"
+  ],
+  "workbench": "Mechanical APDL component with registered input",
+  "element_types": [
+    "SOLID187",
+    "HSFLD242"
+  ],
+  "bulk_Pa": 1500000000.0,
+  "full_normal_displacement_m": 1e-08,
+  "gap_export_nodes": 3431,
+  "desired_substep_times": [
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "finite_slot": {
+    "processors": 2,
+    "minimum_free_GiB": 12,
+    "minimum_disk_GiB": 20
+  }
+}

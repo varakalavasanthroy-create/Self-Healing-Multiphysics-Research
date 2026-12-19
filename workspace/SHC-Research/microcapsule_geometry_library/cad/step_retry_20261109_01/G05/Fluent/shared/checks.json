@@ -1,0 +1,27 @@
+{
+  "case": "G05",
+  "kind": "Fluent",
+  "strategy": "shared",
+  "length_unit": "mm",
+  "mass_relative_tolerance": 2e-06,
+  "centroid_tolerance_mm": 1e-06,
+  "status": "FAILED_CHECKS",
+  "solver_executed": false,
+  "source_solids": 1,
+  "export_solids": 1,
+  "source_total_mm3": 0.0028838144634185338,
+  "export_total_mm3": 0.0028838144634185338,
+  "source_partition_volume_change_relative": 0.0,
+  "reimport_solids": 2,
+  "reimport_total_mm3": 1.2726099223664881e-05,
+  "body_comparisons": [
+    {
+      "before_tag": 1,
+      "after_tag": 2,
+      "before_mm3": 0.0028838144634185338,
+      "after_mm3": 6.363049613419904e-06,
+      "relative_volume_error": 0.9977935301684155,
+      "centroid_shift_mm": 0.11651208723404788
+    }
+  ]
+}

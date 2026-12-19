@@ -1,0 +1,58 @@
+{
+  "scope": "Workbench V10 original epoxy and PMMA model",
+  "interfaces": [
+    {
+      "name": "MATLAB MCP",
+      "operation": "evaluate_matlab_code",
+      "status": "CALCULATION_EXECUTED",
+      "evidence": ["MATLAB_V10_PMMA_RESULTS.json", "MATLAB_PMMA_SPHERE_SENSITIVITY.csv"]
+    },
+    {
+      "name": "Mechanical MCP",
+      "operation": "list_mechanical_instances",
+      "status": "READ_ONLY_PROBE_RETURNED",
+      "evidence": ["MCP_READ_ONLY_RECEIPTS.json"]
+    },
+    {
+      "name": "Fluent MCP",
+      "operation": "session_status",
+      "status": "RESPONDED_WITHOUT_CONNECTED_BACKEND",
+      "evidence": ["MCP_READ_ONLY_RECEIPTS.json"]
+    },
+    {
+      "name": "shc_evidence",
+      "operation": "read_research_evidence",
+      "status": "READ_ONLY_CALL_RETURNED",
+      "evidence": ["MCP_READ_ONLY_RECEIPTS.json"]
+    },
+    {
+      "name": "shc_local_scientific_agents",
+      "operation": "scientific_agent_profiles",
+      "status": "READ_ONLY_CALL_RETURNED",
+      "evidence": ["MCP_READ_ONLY_RECEIPTS.json"]
+    },
+    {
+      "name": "Workbench and Mechanical native automation",
+      "operation": "Workbench journals, Mechanical Solution.Solve(True), archive and graphical verification",
+      "status": "ONE_FAILED_AND_ONE_SOLVED_ATTEMPT",
+      "evidence": ["G01_PMMA_MODIFIED_NEWTON_FAILURE.json", "FULL_NEWTON_RETRY/MECHANICAL_NATIVE_SOLVE.log", "MECHANICAL_V10_GUI_SOLVED.png"]
+    },
+    {
+      "name": "Existing Python workers and ANSYS libraries",
+      "operation": "Mechanical field recovery and Fluent saved-state connectivity readback",
+      "status": "READ_ONLY_NUMERICAL_ANALYSES_EXECUTED",
+      "evidence": ["G01_PMMA_SHELL_SENSITIVITY.json", "G01_PMMA_INTERFACE_V10.json", "FLUENT_V10_READ_ONLY_GATE.json"]
+    },
+    {
+      "name": "Existing Prefect integration",
+      "operation": "Deterministic saved gate and candidate registry readback",
+      "status": "EVALUATOR_RUN_HEAVY_DISPATCH_DISABLED",
+      "evidence": ["DETERMINISTIC_GATE_READBACK.json"]
+    }
+  ],
+  "skills": [
+    { "name": "computer-use", "use": "Visual verification of the native Workbench and Mechanical sessions" },
+    { "name": "spreadsheets", "use": "Built and inspected the consolidated V10 validation workbook" }
+  ],
+  "raw_transport_record": "Local only. The portable package carries the engineering results and this summary."
+}

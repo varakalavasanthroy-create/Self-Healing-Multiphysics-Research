@@ -1,0 +1,11 @@
+# Native formulation and integration sources
+
+The installed ANSYS2026R1 element definition identifies INTER204 as a quadratic interface element compatible with SOLID187. Its degenerated triangular form uses three integration points and has no KEYOPT for increasing that rule. This supports the controlled subdivision experiment. [ANSYS INTER204 Element Reference](https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/ans_elem/Hlp_E_INTER204.html)
+
+The native CE command eliminates a unique first degree of freedom. CE terms must avoid coupled DOFs and must belong to real elements. The input workers replace rim CP equalities with explicit CE equalities and substitute their primary coordinates before interpolation. The algebra tests and native CECHECK record verification of this construction. [ANSYS CE Command Reference](https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/ans_cmd/Hlp_C_CE.html)
+
+The retained negative C3 selects the ModeI-dominated bilinear interface law. Its normal separation controls damage, with tangential response following that law. This differs from the separately defined mixed-mode model. The current study therefore makes no ModeII,ModeIII or general mixed-mode qualification. [ANSYS Cohesive Material Law](https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/ans_mat/cozonemats.html) and [ANSYS Cohesive Zone Theory](https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/ans_thry/thy_mat11.html)
+
+The independent polynomial Gram calculation and virtual-work transfer are executed project calculations. They are recorded in verification/COMPOSITE_TRACE_ALGEBRA.json and matlab/MATLAB_COMPOSITE_TRACE.json. Their local integration ranks and energy errors do not establish full-system conditioning or nonlinear damage convergence.
+
+The conditional neat-epoxy comparator remains Brown,White andSottos,2004,Journal of Materials Science39,1703-1710,DOI10.1023/B:JMSC.0000016173.73733.dc. Its UF-containing composite is not the G01 PMMA shell material. The project uses only the separately identified neat-epoxy comparator with its applicability restrictions. Target formulation and calibration remain open. [Publisher metadata](https://link.springer.com/article/10.1023/B%3AJMSC.0000016173.73733.dc)

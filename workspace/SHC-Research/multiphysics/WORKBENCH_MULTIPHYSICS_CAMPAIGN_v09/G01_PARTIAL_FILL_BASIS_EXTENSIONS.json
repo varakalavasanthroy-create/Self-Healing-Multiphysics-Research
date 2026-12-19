@@ -1,0 +1,343 @@
+{
+  "scope": "Stationary 50 nm conditional partial-fill case. Mode-I interaction measures weighted crack-front intensity on retained epoxy windows. The alternative bubble calculation adds a sensitivity to curvature for an isolated spherical pocket at fixed gas mass. Surface tensions are illustrative and use the Fluent fixture's 0.032 N/m only as a center value. No G01 surface tension, interface geometry, filling, phase transition or crack propagation is inferred.",
+  "sources": [
+    {
+      "path": "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v08/G01_L2_LOCAL_FRACTURE.json",
+      "bytes": 29273,
+      "sha256": "9b7b1889f985ef2162f18f5c34f89d956d91eb8c795d38dcd63e02754232ee65"
+    },
+    {
+      "path": "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/G01_PARTIAL_FILL_BASIS_RESULTS.json",
+      "bytes": 41407,
+      "sha256": "09b16efa89cdd92adb1fbbda969a7da85aa30c274fcb93898057761a626d2f70"
+    },
+    {
+      "path": "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/MATERIAL_FRACTURE/g01_mode_i_interaction_integral.py",
+      "bytes": 11117,
+      "sha256": "2b8874e3f1784d2d839915d99194263477f3b5b8d088cb1390f281a2dd92025f"
+    },
+    {
+      "path": "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/g01_partial_fill_extensions_v09.py",
+      "bytes": 5492,
+      "sha256": "f37a6458d1bfe5b529e5d1f66a5af5de8dd83cb2335b59138df95b84a029d153"
+    }
+  ],
+  "self_tests": {
+    "exact_mode_I_recovered_intensity_Pa_sqrt_m": 2000.0000000000039,
+    "prescribed_auxiliary_intensity_Pa_sqrt_m": 2000.0,
+    "auxiliary_finite_difference_gradient_verified": true,
+    "auxiliary_crack_face_traction_verified": true
+  },
+  "conditional_partial_fill_interaction": [
+    {
+      "level": 0,
+      "radius_um": 3.5,
+      "center_um": 0.0,
+      "axial_half_width_um": 25.0,
+      "interaction_KI_Pa_sqrt_m": 9350.513380465332,
+      "interaction_KI_energy_J_m2": 0.02256519652049242,
+      "continuous_q_total_J_J_m2": 0.02232487706321081,
+      "interaction_KI_energy_to_total_J_minus_1": 0.01076464862947124,
+      "lower_quadrature_KI_Pa_sqrt_m": 9330.281379015729,
+      "lower_quadrature_J_J_m2": 0.022270457815711343,
+      "KI_quadrature_relative_change": 0.00216842350490154,
+      "J_quadrature_relative_change": 0.002443562137329547,
+      "exact_auxiliary_field_recovery_error": 6.976966049854205e-05,
+      "discrete_q_total_J_J_m2": null,
+      "support_tets": 1054,
+      "minimum_shell_clearance_m": 7.500780620308355e-07
+    },
+    {
+      "level": 0,
+      "radius_um": 5.25,
+      "center_um": 0.0,
+      "axial_half_width_um": 25.0,
+      "interaction_KI_Pa_sqrt_m": 9380.955535337349,
+      "interaction_KI_energy_J_m2": 0.022712365214226277,
+      "continuous_q_total_J_J_m2": 0.022546665122353454,
+      "interaction_KI_energy_to_total_J_minus_1": 0.007349206233987271,
+      "lower_quadrature_KI_Pa_sqrt_m": 9380.065969436364,
+      "lower_quadrature_J_J_m2": 0.022544617840146004,
+      "KI_quadrature_relative_change": 9.483578301927587e-05,
+      "J_quadrature_relative_change": 9.081024224788514e-05,
+      "exact_auxiliary_field_recovery_error": 1.918234226527815e-05,
+      "discrete_q_total_J_J_m2": 0.022176398624822947,
+      "support_tets": 1054,
+      "minimum_shell_clearance_m": 7.500780620308355e-07
+    },
+    {
+      "level": 1,
+      "radius_um": 3.5,
+      "center_um": 0.0,
+      "axial_half_width_um": 25.0,
+      "interaction_KI_Pa_sqrt_m": 9430.342410439616,
+      "interaction_KI_energy_J_m2": 0.022952137242886594,
+      "continuous_q_total_J_J_m2": 0.02290054524594366,
+      "interaction_KI_energy_to_total_J_minus_1": 0.00225287199011448,
+      "lower_quadrature_KI_Pa_sqrt_m": 9430.320549471655,
+      "lower_quadrature_J_J_m2": 0.022900463478181476,
+      "KI_quadrature_relative_change": 2.3181574630992685e-06,
+      "J_quadrature_relative_change": 3.5705723711032533e-06,
+      "exact_auxiliary_field_recovery_error": 2.4136426841625536e-06,
+      "discrete_q_total_J_J_m2": null,
+      "support_tets": 2499,
+      "minimum_shell_clearance_m": 7.500439164594418e-07
+    },
+    {
+      "level": 1,
+      "radius_um": 5.25,
+      "center_um": 0.0,
+      "axial_half_width_um": 25.0,
+      "interaction_KI_Pa_sqrt_m": 9410.520885166043,
+      "interaction_KI_energy_J_m2": 0.022855752991824522,
+      "continuous_q_total_J_J_m2": 0.022785726422450654,
+      "interaction_KI_energy_to_total_J_minus_1": 0.0030732647305407035,
+      "lower_quadrature_KI_Pa_sqrt_m": 9411.8349674012,
+      "lower_quadrature_J_J_m2": 0.022789082291445713,
+      "KI_quadrature_relative_change": 0.0001396201951807674,
+      "J_quadrature_relative_change": 0.00014725775053781032,
+      "exact_auxiliary_field_recovery_error": 5.962970023976055e-06,
+      "discrete_q_total_J_J_m2": 0.022598087641684236,
+      "support_tets": 2499,
+      "minimum_shell_clearance_m": 7.500439164594418e-07
+    },
+    {
+      "level": 2,
+      "radius_um": 3.5,
+      "center_um": 0.0,
+      "axial_half_width_um": 25.0,
+      "interaction_KI_Pa_sqrt_m": 9404.019682668963,
+      "interaction_KI_energy_J_m2": 0.02282418437750064,
+      "continuous_q_total_J_J_m2": 0.022794398345377342,
+      "interaction_KI_energy_to_total_J_minus_1": 0.001306725962755495,
+      "lower_quadrature_KI_Pa_sqrt_m": 9403.950865384879,
+      "lower_quadrature_J_J_m2": 0.022794245068849524,
+      "KI_quadrature_relative_change": 7.317911914661579e-06,
+      "J_quadrature_relative_change": 6.724352017650759e-06,
+      "exact_auxiliary_field_recovery_error": 1.4541323734018619e-07,
+      "discrete_q_total_J_J_m2": null,
+      "support_tets": 7319,
+      "minimum_shell_clearance_m": 7.614000279437338e-07
+    },
+    {
+      "level": 2,
+      "radius_um": 5.25,
+      "center_um": 0.0,
+      "axial_half_width_um": 25.0,
+      "interaction_KI_Pa_sqrt_m": 9397.255752102385,
+      "interaction_KI_energy_J_m2": 0.022791363161998455,
+      "continuous_q_total_J_J_m2": 0.022732733341551684,
+      "interaction_KI_energy_to_total_J_minus_1": 0.002579092428784291,
+      "lower_quadrature_KI_Pa_sqrt_m": 9397.45299513185,
+      "lower_quadrature_J_J_m2": 0.022733193178659884,
+      "KI_quadrature_relative_change": 2.0988988140402398e-05,
+      "J_quadrature_relative_change": 2.022756348329935e-05,
+      "exact_auxiliary_field_recovery_error": 5.856442046869859e-07,
+      "discrete_q_total_J_J_m2": 0.022683660510659984,
+      "support_tets": 7319,
+      "minimum_shell_clearance_m": 7.614000279437338e-07
+    }
+  ],
+  "spherical_bubble_sensitivity_L0": [
+    {
+      "separation_m": 0.0,
+      "sigma_N_m": 0.0,
+      "liquid_absolute_Pa": 101325.0,
+      "air_absolute_Pa": 101325.0,
+      "gas_radius_m": 4.089775476770035e-06,
+      "laplace_pressure_Pa": 0.0,
+      "signed_change_relative_to_common_pressure_Pa": 0.0,
+      "relative_volume_residual": 0.0
+    },
+    {
+      "separation_m": 1.2500000000000001e-08,
+      "sigma_N_m": 0.0,
+      "liquid_absolute_Pa": 81805.27242995492,
+      "air_absolute_Pa": 81805.27242995492,
+      "gas_radius_m": 4.392157502733158e-06,
+      "laplace_pressure_Pa": 0.0,
+      "signed_change_relative_to_common_pressure_Pa": -1.3096723705530167e-10,
+      "relative_volume_residual": 0.0
+    },
+    {
+      "separation_m": 2.5000000000000002e-08,
+      "sigma_N_m": 0.0,
+      "liquid_absolute_Pa": 66222.25173826018,
+      "air_absolute_Pa": 66222.25173826018,
+      "gas_radius_m": 4.712706093801015e-06,
+      "laplace_pressure_Pa": 0.0,
+      "signed_change_relative_to_common_pressure_Pa": -2.168235369026661e-09,
+      "relative_volume_residual": 8.104411239329146e-18
+    },
+    {
+      "separation_m": 3.7500000000000005e-08,
+      "sigma_N_m": 0.0,
+      "liquid_absolute_Pa": 54202.56970366979,
+      "air_absolute_Pa": 54202.56970366979,
+      "gas_radius_m": 5.038079833741955e-06,
+      "laplace_pressure_Pa": 0.0,
+      "signed_change_relative_to_common_pressure_Pa": -5.820766091346741e-11,
+      "relative_volume_residual": 1.3552527156068805e-20
+    },
+    {
+      "separation_m": 5.0000000000000004e-08,
+      "sigma_N_m": 0.0,
+      "liquid_absolute_Pa": 45081.55092378732,
+      "air_absolute_Pa": 45081.55092378732,
+      "gas_radius_m": 5.357210620140421e-06,
+      "laplace_pressure_Pa": 0.0,
+      "signed_change_relative_to_common_pressure_Pa": 0.0,
+      "relative_volume_residual": 0.0
+    },
+    {
+      "separation_m": 0.0,
+      "sigma_N_m": 0.016,
+      "liquid_absolute_Pa": 101325.0,
+      "air_absolute_Pa": 109149.39040523382,
+      "gas_radius_m": 4.089775476770035e-06,
+      "laplace_pressure_Pa": 7824.3904052338185,
+      "signed_change_relative_to_common_pressure_Pa": 0.0,
+      "relative_volume_residual": 0.0
+    },
+    {
+      "separation_m": 1.2500000000000001e-08,
+      "sigma_N_m": 0.016,
+      "liquid_absolute_Pa": 81304.40904613082,
+      "air_absolute_Pa": 88603.35467937132,
+      "gas_radius_m": 4.3841948697723155e-06,
+      "laplace_pressure_Pa": 7298.945633240495,
+      "signed_change_relative_to_common_pressure_Pa": -500.863383824224,
+      "relative_volume_residual": 8.131516293641283e-20
+    },
+    {
+      "separation_m": 2.5000000000000002e-08,
+      "sigma_N_m": 0.016,
+      "liquid_absolute_Pa": 65182.10305908427,
+      "air_absolute_Pa": 71993.04083911858,
+      "gas_radius_m": 4.6983251107953625e-06,
+      "laplace_pressure_Pa": 6810.937780034306,
+      "signed_change_relative_to_common_pressure_Pa": -1040.1486791780771,
+      "relative_volume_residual": 5.1906179007743525e-18
+    },
+    {
+      "separation_m": 3.7500000000000005e-08,
+      "sigma_N_m": 0.016,
+      "liquid_absolute_Pa": 52664.93445906832,
+      "air_absolute_Pa": 59040.11475183073,
+      "gas_radius_m": 5.0194658865301114e-06,
+      "laplace_pressure_Pa": 6375.180292762416,
+      "signed_change_relative_to_common_pressure_Pa": -1537.6352446015298,
+      "relative_volume_residual": 0.0
+    },
+    {
+      "separation_m": 5.0000000000000004e-08,
+      "sigma_N_m": 0.016,
+      "liquid_absolute_Pa": 43136.939391846005,
+      "air_absolute_Pa": 49133.50595123512,
+      "gas_radius_m": 5.336387027989547e-06,
+      "laplace_pressure_Pa": 5996.566559389117,
+      "signed_change_relative_to_common_pressure_Pa": -1944.6115319413148,
+      "relative_volume_residual": 0.0
+    },
+    {
+      "separation_m": 0.0,
+      "sigma_N_m": 0.032,
+      "liquid_absolute_Pa": 101325.0,
+      "air_absolute_Pa": 116973.78081046762,
+      "gas_radius_m": 4.089775476770035e-06,
+      "laplace_pressure_Pa": 15648.780810467622,
+      "signed_change_relative_to_common_pressure_Pa": 0.0,
+      "relative_volume_residual": 0.0
+    },
+    {
+      "separation_m": 1.2500000000000001e-08,
+      "sigma_N_m": 0.032,
+      "liquid_absolute_Pa": 80827.61759666521,
+      "air_absolute_Pa": 95450.88132978024,
+      "gas_radius_m": 4.376587960666342e-06,
+      "laplace_pressure_Pa": 14623.263733115033,
+      "signed_change_relative_to_common_pressure_Pa": -977.6548332898383,
+      "relative_volume_residual": 6.979551485375435e-19
+    },
+    {
+      "separation_m": 2.5000000000000002e-08,
+      "sigma_N_m": 0.032,
+      "liquid_absolute_Pa": 64181.35773498305,
+      "air_absolute_Pa": 77843.71094398003,
+      "gas_radius_m": 4.684405315905208e-06,
+      "laplace_pressure_Pa": 13662.353208996974,
+      "signed_change_relative_to_common_pressure_Pa": -2040.8940032792962,
+      "relative_volume_residual": 2.656295322589486e-18
+    },
+    {
+      "separation_m": 3.7500000000000005e-08,
+      "sigma_N_m": 0.032,
+      "liquid_absolute_Pa": 51170.01257829272,
+      "air_absolute_Pa": 63966.850026814165,
+      "gas_radius_m": 5.001235676975375e-06,
+      "laplace_pressure_Pa": 12796.837448521444,
+      "signed_change_relative_to_common_pressure_Pa": -3032.557125377127,
+      "relative_volume_residual": 0.0
+    },
+    {
+      "separation_m": 5.0000000000000004e-08,
+      "sigma_N_m": 0.032,
+      "liquid_absolute_Pa": 41229.99914379649,
+      "air_absolute_Pa": 53269.561657964616,
+      "gas_radius_m": 5.3158077733044695e-06,
+      "laplace_pressure_Pa": 12039.562514168123,
+      "signed_change_relative_to_common_pressure_Pa": -3851.5517799908266,
+      "relative_volume_residual": 0.0
+    },
+    {
+      "separation_m": 0.0,
+      "sigma_N_m": 0.048,
+      "liquid_absolute_Pa": 101325.0,
+      "air_absolute_Pa": 124798.17121570144,
+      "gas_radius_m": 4.089775476770035e-06,
+      "laplace_pressure_Pa": 23473.17121570144,
+      "signed_change_relative_to_common_pressure_Pa": 0.0,
+      "relative_volume_residual": 0.0
+    },
+    {
+      "separation_m": 1.2500000000000001e-08,
+      "sigma_N_m": 0.048,
+      "liquid_absolute_Pa": 80373.43664741085,
+      "air_absolute_Pa": 102344.83344144587,
+      "gas_radius_m": 4.369317112604464e-06,
+      "laplace_pressure_Pa": 21971.396794035012,
+      "signed_change_relative_to_common_pressure_Pa": -1431.8357825441926,
+      "relative_volume_residual": 2.55465136891897e-18
+    },
+    {
+      "separation_m": 2.5000000000000002e-08,
+      "sigma_N_m": 0.048,
+      "liquid_absolute_Pa": 63218.61822731535,
+      "air_absolute_Pa": 83771.24570887588,
+      "gas_radius_m": 4.67093563030467e-06,
+      "laplace_pressure_Pa": 20552.62748156053,
+      "signed_change_relative_to_common_pressure_Pa": -3003.6335109469946,
+      "relative_volume_residual": 9.622294280808852e-19
+    },
+    {
+      "separation_m": 3.7500000000000005e-08,
+      "sigma_N_m": 0.048,
+      "liquid_absolute_Pa": 49717.3202118494,
+      "air_absolute_Pa": 68981.30670674844,
+      "gas_radius_m": 4.983392197945119e-06,
+      "laplace_pressure_Pa": 19263.986494899036,
+      "signed_change_relative_to_common_pressure_Pa": -4485.249491820447,
+      "relative_volume_residual": 1.3552527156068805e-20
+    },
+    {
+      "separation_m": 5.0000000000000004e-08,
+      "sigma_N_m": 0.048,
+      "liquid_absolute_Pa": 39361.03491107808,
+      "air_absolute_Pa": 57489.69445359893,
+      "gas_radius_m": 5.295482535530637e-06,
+      "laplace_pressure_Pa": 18128.65954252085,
+      "signed_change_relative_to_common_pressure_Pa": -5720.516012709239,
+      "relative_volume_residual": 2.710505431213761e-20
+    }
+  ]
+}

@@ -1,0 +1,821 @@
+{
+  "utc": "2026-11-16T02:12:32.430794+00:00",
+  "prefect_id": "048f7591-474e-47fb-9917-736b2b9d8883",
+  "scope": "Read saved case and data only. No iterations, initialization, parameter edits or native source writes.",
+  "idle_matlab_cpu_seconds_over2s": {
+    "3888": 0.015625,
+    "36816": 0.0625
+  },
+  "inspection_resource_exception": "Zero iterations; original solver guard unchanged. Existing resource lock held,12GiB minimum RAM, no other running Prefect job/native solver, observed idle MATLAB.",
+  "contact_angle_state_with_units": [
+    1.047197551196598,
+    "radian"
+  ],
+  "version": "Ansys Fluent 2026 R1",
+  "surface_info": {
+    "fluid": {
+      "surface_id": [
+        4
+      ],
+      "zone_id": 2,
+      "zone_type": "fluid",
+      "type": "zone-surf"
+    },
+    "interior": {
+      "surface_id": [
+        3
+      ],
+      "zone_id": 3,
+      "zone_type": "interior",
+      "type": "zone-surf"
+    },
+    "solid_wall": {
+      "surface_id": [
+        2
+      ],
+      "zone_id": 4,
+      "zone_type": "wall",
+      "type": "zone-surf"
+    },
+    "gas_vent": {
+      "surface_id": [
+        1
+      ],
+      "zone_id": 6,
+      "zone_type": "pressure-outlet",
+      "type": "zone-surf"
+    },
+    "crack_exit": {
+      "surface_id": [
+        0
+      ],
+      "zone_id": 7,
+      "zone_type": "pressure-outlet",
+      "type": "zone-surf"
+    }
+  },
+  "scalar_fields": {
+    "pressure": {
+      "display_name": "Static Pressure",
+      "section": "Pressure...",
+      "domain": "mixture",
+      "quantity_name": "pressure"
+    },
+    "pressure-coefficient": {
+      "display_name": "Pressure Coefficient",
+      "section": "Pressure...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "dynamic-pressure": {
+      "display_name": "Dynamic Pressure",
+      "section": "Pressure...",
+      "domain": "mixture",
+      "quantity_name": "pressure"
+    },
+    "absolute-pressure": {
+      "display_name": "Absolute Pressure",
+      "section": "Pressure...",
+      "domain": "mixture",
+      "quantity_name": "pressure"
+    },
+    "total-pressure": {
+      "display_name": "Total Pressure",
+      "section": "Pressure...",
+      "domain": "mixture",
+      "quantity_name": "pressure"
+    },
+    "rel-total-pressure": {
+      "display_name": "Relative Total Pressure",
+      "section": "Pressure...",
+      "domain": "mixture",
+      "quantity_name": "pressure"
+    },
+    "density": {
+      "display_name": "Density",
+      "section": "Density...",
+      "domain": "mixture",
+      "quantity_name": "density"
+    },
+    "density-all": {
+      "display_name": "Density All",
+      "section": "Density...",
+      "domain": "mixture",
+      "quantity_name": "density"
+    },
+    "velocity-magnitude": {
+      "display_name": "Velocity Magnitude",
+      "section": "Velocity...",
+      "domain": "mixture",
+      "quantity_name": "velocity"
+    },
+    "x-velocity": {
+      "display_name": "X Velocity",
+      "section": "Velocity...",
+      "domain": "mixture",
+      "quantity_name": "velocity"
+    },
+    "y-velocity": {
+      "display_name": "Y Velocity",
+      "section": "Velocity...",
+      "domain": "mixture",
+      "quantity_name": "velocity"
+    },
+    "stream-function": {
+      "display_name": "Stream Function",
+      "section": "Velocity...",
+      "domain": "mixture",
+      "quantity_name": "mass-flow"
+    },
+    "radial-velocity": {
+      "display_name": "Radial Velocity",
+      "section": "Velocity...",
+      "domain": "mixture",
+      "quantity_name": "velocity"
+    },
+    "tangential-velocity": {
+      "display_name": "Tangential Velocity",
+      "section": "Velocity...",
+      "domain": "mixture",
+      "quantity_name": "velocity"
+    },
+    "rel-velocity-magnitude": {
+      "display_name": "Relative Velocity Magnitude",
+      "section": "Velocity...",
+      "domain": "mixture",
+      "quantity_name": "velocity"
+    },
+    "relative-x-velocity": {
+      "display_name": "Relative X Velocity",
+      "section": "Velocity...",
+      "domain": "mixture",
+      "quantity_name": "velocity"
+    },
+    "relative-y-velocity": {
+      "display_name": "Relative Y Velocity",
+      "section": "Velocity...",
+      "domain": "mixture",
+      "quantity_name": "velocity"
+    },
+    "rel-radial-velocity": {
+      "display_name": "Relative Radial Velocity",
+      "section": "Velocity...",
+      "domain": "mixture",
+      "quantity_name": "velocity"
+    },
+    "rel-tangential-velocity": {
+      "display_name": "Relative Tangential Velocity",
+      "section": "Velocity...",
+      "domain": "mixture",
+      "quantity_name": "velocity"
+    },
+    "mesh-x-velocity": {
+      "display_name": "Mesh X-Velocity",
+      "section": "Velocity...",
+      "domain": "mixture",
+      "quantity_name": "velocity"
+    },
+    "mesh-y-velocity": {
+      "display_name": "Mesh Y-Velocity",
+      "section": "Velocity...",
+      "domain": "mixture",
+      "quantity_name": "velocity"
+    },
+    "velocity-angle": {
+      "display_name": "Velocity Angle",
+      "section": "Velocity...",
+      "domain": "mixture",
+      "quantity_name": "angle"
+    },
+    "relative-velocity-angle": {
+      "display_name": "Relative Velocity Angle",
+      "section": "Velocity...",
+      "domain": "mixture",
+      "quantity_name": "angle"
+    },
+    "vorticity-mag": {
+      "display_name": "Vorticity Magnitude",
+      "section": "Velocity...",
+      "domain": "mixture",
+      "quantity_name": "time-inverse"
+    },
+    "cell-reynolds-number": {
+      "display_name": "Cell Reynolds Number",
+      "section": "Velocity...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "cell-convective-courant-number": {
+      "display_name": "Cell Convective Courant Number",
+      "section": "Velocity...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "q-criterion": {
+      "display_name": "Q Criterion Normalized",
+      "section": "Velocity...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "raw-q-criterion": {
+      "display_name": "Q Criterion Raw",
+      "section": "Velocity...",
+      "domain": "mixture",
+      "quantity_name": "time-inverse-squared"
+    },
+    "lambda2-criterion": {
+      "display_name": "Lambda 2 Criterion",
+      "section": "Velocity...",
+      "domain": "mixture",
+      "quantity_name": "time-inverse-squared"
+    },
+    "viscosity-lam": {
+      "display_name": "Molecular Viscosity",
+      "section": "Properties...",
+      "domain": "mixture",
+      "quantity_name": "viscosity"
+    },
+    "wall-shear": {
+      "display_name": "Wall Shear Stress",
+      "section": "Wall Fluxes...",
+      "domain": "mixture",
+      "quantity_name": "pressure"
+    },
+    "x-wall-shear": {
+      "display_name": "X-Wall Shear Stress",
+      "section": "Wall Fluxes...",
+      "domain": "mixture",
+      "quantity_name": "pressure"
+    },
+    "y-wall-shear": {
+      "display_name": "Y-Wall Shear Stress",
+      "section": "Wall Fluxes...",
+      "domain": "mixture",
+      "quantity_name": "pressure"
+    },
+    "skin-friction-coef": {
+      "display_name": "Skin Friction Coefficient",
+      "section": "Wall Fluxes...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "cell-partition-active": {
+      "display_name": "Active Cell Partition",
+      "section": "Cell Info...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "cell-partition-stored": {
+      "display_name": "Stored Cell Partition",
+      "section": "Cell Info...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "cell-id": {
+      "display_name": "Cell Id",
+      "section": "Cell Info...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "cell-element-type": {
+      "display_name": "Cell Element Type",
+      "section": "Cell Info...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "cell-type": {
+      "display_name": "Cell Zone Type",
+      "section": "Cell Info...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "cell-zone": {
+      "display_name": "Cell Zone Index",
+      "section": "Cell Info...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "partition-neighbors": {
+      "display_name": "Partition Neighbors",
+      "section": "Cell Info...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "cell-weight": {
+      "display_name": "Cell Weight",
+      "section": "Cell Info...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "x-coordinate": {
+      "display_name": "X-Coordinate",
+      "section": "Mesh...",
+      "domain": "mixture",
+      "quantity_name": "length"
+    },
+    "y-coordinate": {
+      "display_name": "Y-Coordinate",
+      "section": "Mesh...",
+      "domain": "mixture",
+      "quantity_name": "length"
+    },
+    "axial-coordinate": {
+      "display_name": "Axial Coordinate",
+      "section": "Mesh...",
+      "domain": "mixture",
+      "quantity_name": "length"
+    },
+    "radial-coordinate": {
+      "display_name": "Radial Coordinate",
+      "section": "Mesh...",
+      "domain": "mixture",
+      "quantity_name": "length"
+    },
+    "face-area-magnitude": {
+      "display_name": "Face Area Magnitude",
+      "section": "Mesh...",
+      "domain": "mixture",
+      "quantity_name": "area"
+    },
+    "x-face-area": {
+      "display_name": "X Face Area",
+      "section": "Mesh...",
+      "domain": "mixture",
+      "quantity_name": "area"
+    },
+    "y-face-area": {
+      "display_name": "Y Face Area",
+      "section": "Mesh...",
+      "domain": "mixture",
+      "quantity_name": "area"
+    },
+    "cell-volume": {
+      "display_name": "Cell Volume",
+      "section": "Mesh...",
+      "domain": "mixture",
+      "quantity_name": "volume"
+    },
+    "orthogonal-quality": {
+      "display_name": "Orthogonal Quality",
+      "section": "Mesh...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "cell-equiangle-skew": {
+      "display_name": "Cell Equiangle Skew",
+      "section": "Mesh...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "cell-equivolume-skew": {
+      "display_name": "Cell Equivolume Skew",
+      "section": "Mesh...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "face-handedness": {
+      "display_name": "Face Handedness",
+      "section": "Mesh...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "mark-poor-elements": {
+      "display_name": "Mark Poor Elements",
+      "section": "Mesh...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "interface-overlap-fraction": {
+      "display_name": "Interface Overlap Fraction",
+      "section": "Mesh...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "cell-wall-distance": {
+      "display_name": "Cell Wall Distance",
+      "section": "Mesh...",
+      "domain": "mixture",
+      "quantity_name": "length"
+    },
+    "aspect-ratio": {
+      "display_name": "Aspect Ratio",
+      "section": "Mesh...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "cell-refine-level": {
+      "display_name": "Cell Refine Level",
+      "section": "Mesh...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "smoothed-cell-refine-level": {
+      "display_name": "Smoothed Cell Refine Level",
+      "section": "Mesh...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "boundary-layer-cells": {
+      "display_name": "Boundary Layer Cells",
+      "section": "Mesh...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "boundary-cell-dist": {
+      "display_name": "Boundary Cell Distance",
+      "section": "Mesh...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "boundary-normal-dist": {
+      "display_name": "Boundary Normal Distance",
+      "section": "Mesh...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "boundary-volume-dist": {
+      "display_name": "Boundary Volume Distance",
+      "section": "Mesh...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "cell-volume-change": {
+      "display_name": "Cell Volume Change",
+      "section": "Mesh...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "mass-imbalance": {
+      "display_name": "Mass Imbalance",
+      "section": "Residuals...",
+      "domain": "mixture",
+      "quantity_name": "mass-flow"
+    },
+    "strain-rate-mag": {
+      "display_name": "Strain Rate",
+      "section": "Derivatives...",
+      "domain": "mixture",
+      "quantity_name": "time-inverse"
+    },
+    "dx-velocity-dx": {
+      "display_name": "dX-Velocity/dx",
+      "section": "Derivatives...",
+      "domain": "mixture",
+      "quantity_name": "time-inverse"
+    },
+    "dy-velocity-dx": {
+      "display_name": "dY-Velocity/dx",
+      "section": "Derivatives...",
+      "domain": "mixture",
+      "quantity_name": "time-inverse"
+    },
+    "dx-velocity-dy": {
+      "display_name": "dX-Velocity/dy",
+      "section": "Derivatives...",
+      "domain": "mixture",
+      "quantity_name": "time-inverse"
+    },
+    "dy-velocity-dy": {
+      "display_name": "dY-Velocity/dy",
+      "section": "Derivatives...",
+      "domain": "mixture",
+      "quantity_name": "time-inverse"
+    },
+    "dp-dx": {
+      "display_name": "dp-dX",
+      "section": "Derivatives...",
+      "domain": "mixture",
+      "quantity_name": "pressure-gradient"
+    },
+    "dp-dy": {
+      "display_name": "dp-dY",
+      "section": "Derivatives...",
+      "domain": "mixture",
+      "quantity_name": "pressure-gradient"
+    },
+    "dp-dt": {
+      "display_name": "dp-dt",
+      "section": "Derivatives...",
+      "domain": "mixture",
+      "quantity_name": "pressure-time-derivative"
+    },
+    "pressure-hessian-indicator": {
+      "display_name": "Pressure Hessian Indicator",
+      "section": "Derivatives...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "initial_capsule_core": {
+      "display_name": "initial_capsule_core",
+      "section": "Cell Registers...",
+      "domain": "mixture",
+      "quantity_name": "*null*"
+    },
+    "phase-1-density": {
+      "display_name": "Density",
+      "section": "Density...",
+      "domain": "phase-1",
+      "quantity_name": "density"
+    },
+    "phase-1-density-all": {
+      "display_name": "Density All",
+      "section": "Density...",
+      "domain": "phase-1",
+      "quantity_name": "density"
+    },
+    "phase-1-vof": {
+      "display_name": "Volume fraction",
+      "section": "Phases...",
+      "domain": "phase-1",
+      "quantity_name": "*null*"
+    },
+    "phase-1-sm-vof-grad-dx": {
+      "display_name": "Smoothed VOF Gradient-dX",
+      "section": "Phases...",
+      "domain": "phase-1",
+      "quantity_name": "length-inverse"
+    },
+    "phase-1-sm-vof-grad-dy": {
+      "display_name": "Smoothed VOF Gradient-dY",
+      "section": "Phases...",
+      "domain": "phase-1",
+      "quantity_name": "length-inverse"
+    },
+    "phase-1-sm-vof-grad-mag": {
+      "display_name": "Smoothed VOF Gradient Magnitude",
+      "section": "Phases...",
+      "domain": "phase-1",
+      "quantity_name": "length-inverse"
+    },
+    "phase-1-viscosity-lam": {
+      "display_name": "Molecular Viscosity",
+      "section": "Properties...",
+      "domain": "phase-1",
+      "quantity_name": "viscosity"
+    },
+    "phase-2-density": {
+      "display_name": "Density",
+      "section": "Density...",
+      "domain": "phase-2",
+      "quantity_name": "density"
+    },
+    "phase-2-density-all": {
+      "display_name": "Density All",
+      "section": "Density...",
+      "domain": "phase-2",
+      "quantity_name": "density"
+    },
+    "phase-2-vof": {
+      "display_name": "Volume fraction",
+      "section": "Phases...",
+      "domain": "phase-2",
+      "quantity_name": "*null*"
+    },
+    "phase-2-sm-vof-grad-dx": {
+      "display_name": "Smoothed VOF Gradient-dX",
+      "section": "Phases...",
+      "domain": "phase-2",
+      "quantity_name": "length-inverse"
+    },
+    "phase-2-sm-vof-grad-dy": {
+      "display_name": "Smoothed VOF Gradient-dY",
+      "section": "Phases...",
+      "domain": "phase-2",
+      "quantity_name": "length-inverse"
+    },
+    "phase-2-sm-vof-grad-mag": {
+      "display_name": "Smoothed VOF Gradient Magnitude",
+      "section": "Phases...",
+      "domain": "phase-2",
+      "quantity_name": "length-inverse"
+    },
+    "phase-2-viscosity-lam": {
+      "display_name": "Molecular Viscosity",
+      "section": "Properties...",
+      "domain": "phase-2",
+      "quantity_name": "viscosity"
+    }
+  },
+  "field_data_signature": "(obj: 'SurfaceFieldDataRequest | ScalarFieldDataRequest | VectorFieldDataRequest | PathlinesFieldDataRequest') -> 'dict[int | str, SurfaceData | PathlinesData | np.ndarray]'",
+  "zones": {
+    "fluid": "name:fluid count: 16519 zone_id:2 zone_type:fluid threadType:Cell\n\t0. 16519[1:16519]",
+    "interior": "name:interior count: 24506 zone_id:3 zone_type:interior threadType:Face\n\t0. 24506[1:24506]",
+    "solid_wall": "name:solid_wall count: 530 zone_id:4 zone_type:wall threadType:Face\n\t0. 530[24507:25036]",
+    "gas_vent": "name:gas_vent count: 10 zone_id:6 zone_type:pressure-outlet threadType:Face\n\t0. 10[25037:25046]",
+    "crack_exit": "name:crack_exit count: 5 zone_id:7 zone_type:pressure-outlet threadType:Face\n\t0. 5[25047:25051]"
+  },
+  "mixture_face_variables": [
+    "SV_AREA",
+    "SV_AREA_2D",
+    "SV_C0",
+    "SV_C1",
+    "SV_CENTROID",
+    "SV_DENSITY",
+    "SV_FACE_ABYES",
+    "SV_FACE_DR0",
+    "SV_FACE_DR1",
+    "SV_FACE_DS",
+    "SV_FACE_ES",
+    "SV_FLUX",
+    "SV_F_A0",
+    "SV_F_A1",
+    "SV_F_GHOSTLINK",
+    "SV_LSQ_WT0",
+    "SV_LSQ_WT1",
+    "SV_P",
+    "SV_VFLUX",
+    "SV_VFLUX_M1"
+  ],
+  "mixture_SV_AREA": {
+    "shape": [
+      49012
+    ],
+    "min": -2.4866032619684787e-06,
+    "max": 2.5753342838113065e-06
+  },
+  "mixture_SV_AREA_2D": {
+    "shape": [
+      49012
+    ],
+    "min": -2.4866032619684787e-06,
+    "max": 2.5753342838113065e-06
+  },
+  "mixture_SV_CENTROID": {
+    "shape": [
+      49012
+    ],
+    "min": -0.00014930381183420575,
+    "max": 0.0002892848142459378
+  },
+  "mixture_SV_FLUX": {
+    "shape": [
+      24506
+    ],
+    "min": -0.0014853847227337671,
+    "max": 0.0014853847225243851
+  },
+  "mixture_SV_VFLUX": {
+    "shape": [
+      24506
+    ],
+    "min": -1.5313244564265641e-06,
+    "max": 1.5313244562107063e-06
+  },
+  "mixture_SV_VFLUX_M1": {
+    "shape": [
+      24506
+    ],
+    "min": -0.7766276549088458,
+    "max": 0.7766276548034925
+  },
+  "phase-1_face_variables": [
+    "SV_AREA",
+    "SV_AREA_2D",
+    "SV_C0",
+    "SV_C1",
+    "SV_CAP",
+    "SV_CAP_G",
+    "SV_CENTROID",
+    "SV_FACE_ABYES",
+    "SV_FACE_DR0",
+    "SV_FACE_DR1",
+    "SV_FACE_DS",
+    "SV_FACE_ES",
+    "SV_FLUX",
+    "SV_F_A0",
+    "SV_F_A1",
+    "SV_F_GHOSTLINK",
+    "SV_LSQ_WT0",
+    "SV_LSQ_WT1",
+    "SV_P",
+    "SV_RELATIVE_PERMEABILITY",
+    "SV_VFLUX",
+    "SV_VFLUX_M1",
+    "SV_VOF"
+  ],
+  "phase-1_SV_AREA": {
+    "shape": [
+      49012
+    ],
+    "min": -2.4866032619684787e-06,
+    "max": 2.5753342838113065e-06
+  },
+  "phase-1_SV_AREA_2D": {
+    "shape": [
+      49012
+    ],
+    "min": -2.4866032619684787e-06,
+    "max": 2.5753342838113065e-06
+  },
+  "phase-1_SV_CENTROID": {
+    "shape": [
+      49012
+    ],
+    "min": -0.00014930381183420575,
+    "max": 0.0002892848142459378
+  },
+  "phase-1_SV_FLUX": {
+    "shape": [
+      24506
+    ],
+    "min": -9.125840345499099e-07,
+    "max": 6.372277703596209e-07
+  },
+  "phase-1_SV_VFLUX": {
+    "shape": [
+      24506
+    ],
+    "min": -1.5313244564265641e-06,
+    "max": 1.5313244562107063e-06
+  },
+  "phase-1_SV_VFLUX_M1": {
+    "shape": [
+      24506
+    ],
+    "min": -0.7766276549088458,
+    "max": 0.7766276548034925
+  },
+  "phase-1_SV_VOF": {
+    "shape": [
+      24506
+    ],
+    "min": 0.0,
+    "max": 1.0
+  },
+  "phase-2_face_variables": [
+    "SV_AREA",
+    "SV_AREA_2D",
+    "SV_C0",
+    "SV_C1",
+    "SV_CAP",
+    "SV_CAP_G",
+    "SV_CENTROID",
+    "SV_FACE_ABYES",
+    "SV_FACE_DR0",
+    "SV_FACE_DR1",
+    "SV_FACE_DS",
+    "SV_FACE_ES",
+    "SV_FLUX",
+    "SV_F_A0",
+    "SV_F_A1",
+    "SV_F_GHOSTLINK",
+    "SV_LSQ_WT0",
+    "SV_LSQ_WT1",
+    "SV_P",
+    "SV_RELATIVE_PERMEABILITY",
+    "SV_VFLUX",
+    "SV_VFLUX_M1",
+    "SV_VOF"
+  ],
+  "phase-2_SV_AREA": {
+    "shape": [
+      49012
+    ],
+    "min": -2.4866032619684787e-06,
+    "max": 2.5753342838113065e-06
+  },
+  "phase-2_SV_AREA_2D": {
+    "shape": [
+      49012
+    ],
+    "min": -2.4866032619684787e-06,
+    "max": 2.5753342838113065e-06
+  },
+  "phase-2_SV_CENTROID": {
+    "shape": [
+      49012
+    ],
+    "min": -0.00014930381183420575,
+    "max": 0.0002892848142459378
+  },
+  "phase-2_SV_FLUX": {
+    "shape": [
+      24506
+    ],
+    "min": -0.0014853847227337671,
+    "max": 0.0014853847225243851
+  },
+  "phase-2_SV_VFLUX": {
+    "shape": [
+      24506
+    ],
+    "min": -1.5313244564265641e-06,
+    "max": 1.5313244562107063e-06
+  },
+  "phase-2_SV_VFLUX_M1": {
+    "shape": [
+      24506
+    ],
+    "min": -0.7766276549088458,
+    "max": 0.7766276548034925
+  },
+  "phase-2_SV_VOF": {
+    "shape": [
+      24506
+    ],
+    "min": 0.0,
+    "max": 1.0
+  },
+  "source_hashes_unchanged": true,
+  "status": "EXECUTED_READBACK_NO_ITERATIONS"
+}

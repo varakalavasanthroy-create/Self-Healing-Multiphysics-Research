@@ -1,0 +1,83 @@
+{
+  "case": "G05",
+  "kind": "Mechanical",
+  "strategy": "z",
+  "length_unit": "mm",
+  "mass_relative_tolerance": 2e-06,
+  "centroid_tolerance_mm": 1e-06,
+  "status": "FAILED_CHECKS",
+  "solver_executed": false,
+  "source_solids": 4,
+  "export_solids": 8,
+  "source_total_mm3": 0.03053625283039888,
+  "export_total_mm3": 0.030536276977808384,
+  "source_partition_volume_change_relative": 7.907784114191685e-07,
+  "reimport_solids": 8,
+  "reimport_total_mm3": 0.03053627977183124,
+  "body_comparisons": [
+    {
+      "before_tag": 3,
+      "after_tag": 3,
+      "before_mm3": 9.125969973820445e-05,
+      "after_mm3": 9.127097257304127e-05,
+      "relative_volume_error": 0.00012352478552046797,
+      "centroid_shift_mm": 4.8219085654319216e-06
+    },
+    {
+      "before_tag": 4,
+      "after_tag": 4,
+      "before_mm3": 9.127686056442457e-05,
+      "after_mm3": 9.127249837841004e-05,
+      "relative_volume_error": 4.779071045557526e-05,
+      "centroid_shift_mm": 2.561821136809069e-06
+    },
+    {
+      "before_tag": 1,
+      "after_tag": 1,
+      "before_mm3": 0.0014355436371988447,
+      "after_mm3": 0.0014355436371987637,
+      "relative_volume_error": 5.651035195342047e-14,
+      "centroid_shift_mm": 7.469742374972365e-16
+    },
+    {
+      "before_tag": 2,
+      "after_tag": 2,
+      "before_mm3": 0.0014355436371988463,
+      "after_mm3": 0.0014355436371987637,
+      "relative_volume_error": 5.750955267558311e-14,
+      "centroid_shift_mm": 6.837063624636052e-16
+    },
+    {
+      "before_tag": 5,
+      "after_tag": 5,
+      "before_mm3": 0.006870659390788372,
+      "after_mm3": 0.006870662790486895,
+      "relative_volume_error": 4.948140097660314e-07,
+      "centroid_shift_mm": 2.5047455980823037e-08
+    },
+    {
+      "before_tag": 8,
+      "after_tag": 8,
+      "before_mm3": 0.0068706616518444934,
+      "after_mm3": 0.006870662771303288,
+      "relative_volume_error": 1.6293318627624842e-07,
+      "centroid_shift_mm": 1.0358217843631874e-08
+    },
+    {
+      "before_tag": 7,
+      "after_tag": 7,
+      "before_mm3": 0.006870661710100744,
+      "after_mm3": 0.006870660566826746,
+      "relative_volume_error": 1.6639940170204426e-07,
+      "centroid_shift_mm": 1.0085532785754133e-08
+    },
+    {
+      "before_tag": 6,
+      "after_tag": 6,
+      "before_mm3": 0.0068706703903744564,
+      "after_mm3": 0.006870662897865334,
+      "relative_volume_error": 1.0905062675092836e-06,
+      "centroid_shift_mm": 5.553085781572843e-08
+    }
+  ]
+}

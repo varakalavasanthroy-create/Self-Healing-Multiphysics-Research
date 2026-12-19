@@ -1,0 +1,91 @@
+
+ LIST ELEMENT TYPES FROM        1 TO        3 BY        1
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Research     
+ 01008887  VERSION=WINDOWS x64   19:24:57  NOV 16, 2026 Elapsed Time=      5.901
+
+                                                                               
+
+
+
+ ELEMENT TYPE        1 IS SOLID185     3-D 8-NODE STRUCTURAL SOLID 
+  KEYOPT( 1- 6)=        0      2      0        0      0      0
+  KEYOPT( 7-12)=        0      0      0        0      0      0
+  KEYOPT(13-18)=        0      0      0        0      0      0
+
+ ELEMENT TYPE        2 IS TARGE170     3-D TARGET SEGMENT          
+  KEYOPT( 1- 6)=        0      0      0        0      0      0
+  KEYOPT( 7-12)=        0      0      0        0      0      0
+  KEYOPT(13-18)=        0      0      0        0      0      0
+
+ ELEMENT TYPE        3 IS CONTA174     3D 8-NODE SURF-SURF CONTACT 
+  KEYOPT( 1- 6)=        0      0      0        0      0      0
+  KEYOPT( 7-12)=        0      0      0        0      0      0
+  KEYOPT(13-18)=        0      0      0        0      0      0
+
+ CURRENT NODAL DOF SET IS  UX    UY    UZ  
+  THREE-DIMENSIONAL MODEL
+
+ *** MAPDL - ENGINEERING ANALYSIS SYSTEM  RELEASE 2026 R1          26.1     ***
+ Ansys Mechanical Enterprise Academic Research     
+ 01008887  VERSION=WINDOWS x64   19:24:57  NOV 16, 2026 Elapsed Time=      5.901
+
+                                                                               
+
+
+
+ LIST REAL SETS        1 TO        1 BY        1
+
+ REAL CONSTANT SET        1  ITEMS   1 TO   6
+    0.0000       0.0000       1.0000     -0.50000E-09   0.0000       0.0000    
+
+ CHECK INITIAL OPEN/CLOSED STATUS OF SELECTED CONTACT ELEMENTS
+      AND LIST DETAILED CONTACT PAIR INFORMATION
+
+ *** WARNING ***                         ELAPSED TIME =       5.996   TIME= 19:24:57
+ Node 1 connects both contact element 20738 and target element 20737.    
+ Please check the model carefully.                                       
+
+ *** NOTE ***                            ELAPSED TIME =       6.001   TIME= 19:24:57
+ Deformable-deformable contact pair identified by real constant set 1    
+ and contact element type 3 has been set up.                             
+ Contact algorithm: Augmented Lagrange method
+ Contact detection at: Gauss integration point
+ *WARNING*: Certain nodes (for example 21037) are used in both contact   
+ and target elements.  Please check your model carefully.                
+ Contact stiffness factor FKN                  1.0000    
+ The resulting initial contact stiffness      0.13600E+14
+ User defined penetration tolerance FTOLN     0.50000E-09
+ Auto stabilization damping may be applied
+ Stabilization damping may be activated in the 1st load step
+ Frictionless contact pair is defined
+ Update contact stiffness at each iteration
+ Average contact surface length               0.12148E-03
+ Average contact pair depth                   0.51197E-04
+ Average target surface length                0.10417E-03
+ Default pinball region factor PINB            1.0000    
+ The resulting pinball region                 0.51197E-04
+ *WARNING*: Initial penetration is included.
+
+ *** NOTE ***                            ELAPSED TIME =       6.001   TIME= 19:24:57
+ Min.  Initial gap 2.156652667E-21 was detected between contact element  
+ 20738 and target element 20737.                                         
+ ****************************************
+  
+
+ *** WARNING ***                         ELAPSED TIME =       6.001   TIME= 19:24:57
+ All selected contact pairs are initially open.  Rigid body motion can   
+ occur.  You may use auto CNOF by setting KEYOPT(5) to close small       
+ gaps.                                                                   
+  
+  
+
+ 1 CONTACT PAIR IS SELECTED
+     CONTACT PAIR HAVING REAL ID =           1 IS INITIALLY OPEN
+
+ *** WARNING ***                         ELAPSED TIME =       6.007   TIME= 19:24:57
+ The only selected contact pair is initially open.  Rigid body motion    
+ may occur in any portion of the model held in place solely by contact   
+ elements.                                                               
+ You have already entered the general preprocessor (PREP7).              

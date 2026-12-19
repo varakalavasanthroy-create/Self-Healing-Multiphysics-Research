@@ -1,0 +1,205 @@
+[
+  {
+    "slide": 2,
+    "name": "Eq_recovery",
+    "runs": [
+      {
+        "text": "η",
+        "italic": true
+      },
+      {
+        "text": "K",
+        "sub": true
+      },
+      {
+        "text": " = "
+      },
+      {
+        "text": "K",
+        "italic": true
+      },
+      {
+        "text": "I,healed",
+        "sub": true
+      },
+      {
+        "text": " / "
+      },
+      {
+        "text": "K",
+        "italic": true
+      },
+      {
+        "text": "I,virgin",
+        "sub": true
+      }
+    ],
+    "pt": 26
+  },
+  {
+    "slide": 3,
+    "name": "Eq_geometry",
+    "runs": [
+      {
+        "text": "a",
+        "italic": true
+      },
+      {
+        "text": " = "
+      },
+      {
+        "text": "D",
+        "italic": true
+      },
+      {
+        "text": "/2 − "
+      },
+      {
+        "text": "h",
+        "italic": true
+      }
+    ],
+    "pt": 25
+  },
+  {
+    "slide": 3,
+    "name": "Eq_stress",
+    "runs": [
+      {
+        "text": "p",
+        "italic": true
+      },
+      {
+        "text": " = "
+      },
+      {
+        "text": "K",
+        "italic": true
+      },
+      {
+        "text": "I",
+        "sub": true
+      },
+      {
+        "text": " / √(2π"
+      },
+      {
+        "text": "r",
+        "italic": true
+      },
+      {
+        "text": ")"
+      }
+    ],
+    "pt": 25
+  },
+  {
+    "slide": 3,
+    "name": "Eq_weibull",
+    "runs": [
+      {
+        "text": "P",
+        "italic": true
+      },
+      {
+        "text": "r",
+        "sub": true
+      },
+      {
+        "text": " = 1 − exp(−"
+      },
+      {
+        "text": "H",
+        "italic": true
+      },
+      {
+        "text": ")"
+      }
+    ],
+    "pt": 25
+  },
+  {
+    "slide": 5,
+    "name": "Eq_core",
+    "runs": [
+      {
+        "text": "Project geometry:  "
+      },
+      {
+        "text": "V",
+        "italic": true
+      },
+      {
+        "text": "core",
+        "sub": true
+      },
+      {
+        "text": " = 4π"
+      },
+      {
+        "text": "a",
+        "italic": true
+      },
+      {
+        "text": "3",
+        "sup": true
+      },
+      {
+        "text": "/3;    φ = "
+      },
+      {
+        "text": "n",
+        "italic": true
+      },
+      {
+        "text": "π"
+      },
+      {
+        "text": "D",
+        "italic": true
+      },
+      {
+        "text": "3",
+        "sup": true
+      },
+      {
+        "text": "/6"
+      }
+    ],
+    "pt": 21
+  },
+  {
+    "slide": 7,
+    "name": "Eq_equilibrium",
+    "runs": [
+      {
+        "text": "div σ = 0"
+      }
+    ],
+    "pt": 25
+  },
+  {
+    "slide": 7,
+    "name": "Eq_elasticity",
+    "runs": [
+      {
+        "text": "σ = λ tr(ε)"
+      },
+      {
+        "text": "I",
+        "italic": true
+      },
+      {
+        "text": " + 2"
+      },
+      {
+        "text": "G",
+        "italic": true
+      },
+      {
+        "text": "ε"
+      }
+    ],
+    "pt": 24
+  }
+]

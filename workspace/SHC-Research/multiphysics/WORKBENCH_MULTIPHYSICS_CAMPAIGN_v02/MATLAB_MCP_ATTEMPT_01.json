@@ -1,0 +1,24 @@
+{
+  "protocol": "2025-11-25",
+  "call": {
+    "name": "evaluate_matlab_code",
+    "arguments": {
+      "project_path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02",
+      "code": "run_references();"
+    }
+  },
+  "response": {
+    "_meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "matlab error: Unrecognized function or variable 'guardRequire'.\n\nError in ProjectConfig/validate (line 183)\n            guardRequire(any(obj.crackApertureMode == [\"prescribed_unvalidated\", \"derived_plane_strain\"]), \"unknown aperture mode\");\n\nError in ProjectConfig (line 115)\n            obj = validate(obj);\n\nError in run_references (line 17)\n    cfg=ProjectConfig();",
+        "annotations": null,
+        "_meta": null
+      }
+    ],
+    "structuredContent": null,
+    "isError": true,
+    "resultType": "complete"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "boundary": {
+    "gas_vent": {
+      "gas": {
+        "left_kg_m": 0.0,
+        "right_kg_m": 0.0,
+        "trapezoid_net_kg_m": 0.0,
+        "trapezoid_L1_faces_kg_m": 0.0,
+        "trapezoid_inward_kg_m": -0.0,
+        "trapezoid_outward_kg_m": 0.0,
+        "native_nonzero_start_faces": 0,
+        "native_nonzero_end_faces": 0
+      },
+      "liquid": {
+        "left_kg_m": 0.0,
+        "right_kg_m": 0.0,
+        "trapezoid_net_kg_m": 0.0,
+        "trapezoid_L1_faces_kg_m": 0.0,
+        "trapezoid_inward_kg_m": -0.0,
+        "trapezoid_outward_kg_m": 0.0,
+        "native_nonzero_start_faces": 0,
+        "native_nonzero_end_faces": 0
+      }
+    },
+    "crack_exit": {
+      "gas": {
+        "left_kg_m": 0.0,
+        "right_kg_m": 0.0,
+        "trapezoid_net_kg_m": 0.0,
+        "trapezoid_L1_faces_kg_m": 0.0,
+        "trapezoid_inward_kg_m": -0.0,
+        "trapezoid_outward_kg_m": 0.0,
+        "native_nonzero_start_faces": 0,
+        "native_nonzero_end_faces": 0
+      },
+      "liquid": {
+        "left_kg_m": 0.0,
+        "right_kg_m": 0.0,
+        "trapezoid_net_kg_m": 0.0,
+        "trapezoid_L1_faces_kg_m": 0.0,
+        "trapezoid_inward_kg_m": -0.0,
+        "trapezoid_outward_kg_m": 0.0,
+        "native_nonzero_start_faces": 0,
+        "native_nonzero_end_faces": 0
+      }
+    },
+    "solid_wall": {
+      "gas": {
+        "left_kg_m": 0.0,
+        "right_kg_m": 0.0,
+        "trapezoid_net_kg_m": 0.0,
+        "trapezoid_L1_faces_kg_m": 0.0,
+        "trapezoid_inward_kg_m": -0.0,
+        "trapezoid_outward_kg_m": 0.0,
+        "native_nonzero_start_faces": 0,
+        "native_nonzero_end_faces": 0
+      },
+      "liquid": {
+        "left_kg_m": 0.0,
+        "right_kg_m": 0.0,
+        "trapezoid_net_kg_m": 0.0,
+        "trapezoid_L1_faces_kg_m": 0.0,
+        "trapezoid_inward_kg_m": -0.0,
+        "trapezoid_outward_kg_m": 0.0,
+        "native_nonzero_start_faces": 0,
+        "native_nonzero_end_faces": 0
+      }
+    }
+  },
+  "cell_balance": {
+    "start_s": 0.0,
+    "end_s": 1.5e-09,
+    "vent_band_cells": 221,
+    "phases": {
+      "liquid": {
+        "inventory_start_kg_m": 5.311052068040826e-07,
+        "inventory_end_kg_m": 5.311052068040826e-07,
+        "inventory_change_kg_m": 0.0,
+        "endpoint_flux_variation_L1_kg_m": 0.0,
+        "quadrature": {
+          "left": {
+            "global_net_kg_m": 0.0,
+            "global_L1_kg_m": 0.0,
+            "vent_band_L1_kg_m": 0.0,
+            "global_net_relative_to_initial_inventory": 0.0
+          },
+          "right": {
+            "global_net_kg_m": 0.0,
+            "global_L1_kg_m": 0.0,
+            "vent_band_L1_kg_m": 0.0,
+            "global_net_relative_to_initial_inventory": 0.0
+          },
+          "trapezoid": {
+            "global_net_kg_m": 0.0,
+            "global_L1_kg_m": 0.0,
+            "vent_band_L1_kg_m": 0.0,
+            "global_net_relative_to_initial_inventory": 0.0
+          }
+        }
+      },
+      "gas": {
+        "inventory_start_kg_m": 3.3257610888316506e-08,
+        "inventory_end_kg_m": 3.3257610888316506e-08,
+        "inventory_change_kg_m": 0.0,
+        "endpoint_flux_variation_L1_kg_m": 0.0,
+        "quadrature": {
+          "left": {
+            "global_net_kg_m": 0.0,
+            "global_L1_kg_m": 0.0,
+            "vent_band_L1_kg_m": 0.0,
+            "global_net_relative_to_initial_inventory": 0.0
+          },
+          "right": {
+            "global_net_kg_m": 0.0,
+            "global_L1_kg_m": 0.0,
+            "vent_band_L1_kg_m": 0.0,
+            "global_net_relative_to_initial_inventory": 0.0
+          },
+          "trapezoid": {
+            "global_net_kg_m": 0.0,
+            "global_L1_kg_m": 0.0,
+            "vent_band_L1_kg_m": 0.0,
+            "global_net_relative_to_initial_inventory": 0.0
+          }
+        }
+      }
+    }
+  },
+  "exact_native_time_integrated_solver_flux_recovered": false
+}

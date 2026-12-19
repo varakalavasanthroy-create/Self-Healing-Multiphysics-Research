@@ -1,0 +1,67 @@
+{
+  "MATLAB_MCP": {
+    "used": true,
+    "calculations": [
+      "liquid–gas compliance sweep",
+      "thermodynamic lever-rule sensitivity"
+    ],
+    "receipts": [
+      "MATLAB_V09_MCP_01.json",
+      "MATLAB_V09_VAPOR_MCP_01.json"
+    ]
+  },
+  "Mechanical_MCP": {
+    "used": true,
+    "scope": "instance discovery; observed Workbench sessions lack attachable gRPC endpoint",
+    "receipts": "MCP_READ_ONLY_RECEIPTS.json"
+  },
+  "Mechanical_solver": {
+    "interface": "Native Workbench journal and Mechanical Solution.Solve(True)",
+    "output": "MECHANICAL_NATIVE_SOLVE.log"
+  },
+  "Fluent_MCP": {
+    "used": true,
+    "scope": "backend discovery; probe had no attached backend",
+    "receipts": "MCP_READ_ONLY_RECEIPTS.json"
+  },
+  "Fluent_solver": {
+    "interface": "Graphical Fluent 2026 R1 with installed loopback PyFluent",
+    "output": "FLUENT_FORCE_BALANCE/MODIFIED_PRESSURE_01/EXECUTION.json"
+  },
+  "local_scientific_agents": {
+    "mcp_profile_probe": true,
+    "workstreams": [
+      "material and fracture",
+      "three-mesh cavity and shell check",
+      "Fluent force balance"
+    ]
+  },
+  "scientific_evidence_MCP": {
+    "resource": "read_research_evidence",
+    "used": true
+  },
+  "prefect_integration": {
+    "used": true,
+    "scope": "read-only deterministic evaluator from existing workflow",
+    "actual_prefect_dispatch": false,
+    "output": "DETERMINISTIC_GATE_READBACK.json"
+  },
+  "skills": [
+    "computer-use",
+    "spreadsheets"
+  ],
+  "software_and_libraries": [
+    "Workbench v261",
+    "Mechanical v261",
+    "Fluent v261",
+    "MATLAB R2026a",
+    "PyDPF",
+    "SciPy",
+    "PyFluent",
+    "NumPy"
+  ],
+  "security": {
+    "solver_lock_preserved": true,
+    "historical_evidence_preserved": true
+  }
+}

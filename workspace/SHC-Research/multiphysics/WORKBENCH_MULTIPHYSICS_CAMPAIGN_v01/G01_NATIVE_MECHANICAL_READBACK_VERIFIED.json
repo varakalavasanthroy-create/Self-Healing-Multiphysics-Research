@@ -1,0 +1,24 @@
+{
+  "source": "multiphysics/v20261115_02/runs/G01_C01_M1/L0_A03/model.rst",
+  "sha256": "b9a2fe2302bc709de065ea06d866191118ab6b2ebc2cf18000ae31911abe5958",
+  "rst_nodes": 155242,
+  "displacement_source": "Native POST1 displacement.csv",
+  "displacement_sha256": "6faf93e881c5140e3c2223a4f2468bcf39ce3ffa91d01426db70b8ee0f1b6ac5",
+  "native_displacement_nodes": 155242,
+  "excluded_inactive_displacement_rows": 0,
+  "native_dof_labels": [
+    "UX",
+    "UY",
+    "UZ",
+    "HDSP"
+  ],
+  "physical_result_set_time": 1.0,
+  "max_native_vector_displacement_nm": 3.1010401602323875e-08,
+  "max_native_component_nm": 27.276324640190047,
+  "node_1_uy_nm": -5.0,
+  "reported_max_boundary_component_nm": 5.0,
+  "archived_max_crack_sep_nm": 8.320061950611626,
+  "archived_paired_faces": 836,
+  "archived_core_connected": false,
+  "scope": "Historical conditional elasticity. No new G01 solve or breach qualification."
+}

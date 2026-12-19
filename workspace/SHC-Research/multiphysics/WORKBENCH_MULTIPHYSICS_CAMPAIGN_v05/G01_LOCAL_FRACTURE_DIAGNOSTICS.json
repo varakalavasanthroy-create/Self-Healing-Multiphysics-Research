@@ -1,0 +1,106 @@
+{
+  "stage": "G01_C01_M1 terminal fixed displacement",
+  "scope": "Matched V02 native SOLID187 fields. Direct elastic stress and finite-element shape derivative. All geometry weights touch only epoxy. Crack-front results are weighted windows.",
+  "mesh": {
+    "0": {
+      "raw_face_count": 870,
+      "shared_front_segment_count": 105,
+      "segment_length_m_min_median_max": [
+        2.9767983306731003e-06,
+        2.976798330673158e-06,
+        2.9767983306732223e-06
+      ],
+      "midside_coordinate_check_max_m": 5.421010862427522e-20,
+      "weak_equilibrium": {
+        "local_free_nodes": 675,
+        "max_weak_residual_N": 4.320775870942716e-17,
+        "l2_weak_residual_N": 3.4862067768958434e-16,
+        "sum_node_residual_norm_N": 7.033516180303821e-15,
+        "sum_incident_force_norm_N": 0.0007264463655318667,
+        "ratio_to_unassembled_patch_force_norm": 9.682085992892596e-12
+      },
+      "source_hashes_SHA256": {
+        "runs/G01_C01_M1/L0_A03/actual_aperture.npz": "073a086edb7d373a54d08985b439879ee57b920a7eb629886252a0f84999a823",
+        "meshes/L0/mesh.npz": "27656879376e914286096c4197a1ba0541ee115967957e8cffccc1ebab100896",
+        "runs/G01_C01_M1/L0_A03/model.rst": "b9a2fe2302bc709de065ea06d866191118ab6b2ebc2cf18000ae31911abe5958",
+        "runs/G01_C01_M1/L0_A03/displacement.csv": "6faf93e881c5140e3c2223a4f2468bcf39ce3ffa91d01426db70b8ee0f1b6ac5"
+      },
+      "native_input_sha256": "53f73cfac19933c1bb65fe3e059f04656d6ce0298f2612dc51fec9b645e88763"
+    },
+    "1": {
+      "raw_face_count": 1848,
+      "shared_front_segment_count": 157,
+      "segment_length_m_min_median_max": [
+        1.9908523867558775e-06,
+        1.9908523867559453e-06,
+        1.99085238675604e-06
+      ],
+      "midside_coordinate_check_max_m": 5.421010862427522e-20,
+      "weak_equilibrium": {
+        "local_free_nodes": 1519,
+        "max_weak_residual_N": 2.8770774657239474e-17,
+        "l2_weak_residual_N": 3.293896516533222e-16,
+        "sum_node_residual_norm_N": 9.825071181095527e-15,
+        "sum_incident_force_norm_N": 0.0006629593058646167,
+        "ratio_to_unassembled_patch_force_norm": 1.4820021521957354e-11
+      },
+      "source_hashes_SHA256": {
+        "runs/G01_C01_M1/L1_A01/actual_aperture.npz": "2c3e782a0b6574e66345173d68bcbdf5a8352320f71a21b83dfaed6534382be5",
+        "meshes/L1/mesh.npz": "959a0d08294352b1a8e1cef12d264a5974c39214c13abd26e0705a4fff5534cb",
+        "runs/G01_C01_M1/L1_A01/model.rst": "e036297551a4c38325cfe8db128f05ed6efd197feb590be163ce7733d754f803",
+        "runs/G01_C01_M1/L1_A01/displacement.csv": "876d93651207d0720eb3dd678613dacc782999e55bc52f9a9e6c90189bd6c9bf"
+      },
+      "native_input_sha256": "09b0faa91d90c5628ef1490d1ce31108ffee6dc48f3537966d64539e44d5548d"
+    }
+  },
+  "profiles": 120,
+  "matched_coarse_fine_max_fraction_of_fine": 0.031833230692929315,
+  "matched_coarse_fine_median_fraction_of_fine": 0.012998933436763394,
+  "absolute_discrete_vs_continuous_q_max_fraction": 0.05039139220635913,
+  "centre": [
+    {
+      "level": 0,
+      "radius_um": 5.25,
+      "front_center_um": 0.0,
+      "front_half_width_um": 24.999999999999996,
+      "continuous_q_domain_J_J_m2": 0.0008461441523495292,
+      "discrete_geometry_derivative_J_m2": 0.0008322572843154429,
+      "discrete_energy_derivative_J_per_m": -1.9023476315385386e-08,
+      "mesh_front_weight_integral_m": 2.2857686768140188e-05,
+      "discrete_minus_domain_fraction": -0.016411941151547205,
+      "analytical_wall_traction_Pa": 0.0,
+      "raw_FE_direct_face_traction_rms_Pa": 609159.6633950421,
+      "adjacent_element_averaged_traction_rms_Pa": 614515.1777247646,
+      "raw_FE_direct_normal_traction_rms_Pa": 538736.5067103552,
+      "raw_FE_direct_shear_traction_rms_Pa": 284321.0717570622,
+      "raw_FE_face_traction_work_J_m2": 0.0008802824200207732,
+      "raw_FE_abs_face_traction_work_J_m2": 0.0010776118165412,
+      "averaged_face_traction_work_J_m2": 0.0012376392807285953,
+      "face_order8_minus_order5_work_fraction_of_J": -4.335772605733595e-07,
+      "derivative_vs_25nm_finite_difference_fraction": -1.1321260090402241e-05
+    },
+    {
+      "level": 1,
+      "radius_um": 5.25,
+      "front_center_um": 0.0,
+      "front_half_width_um": 24.999999999999996,
+      "continuous_q_domain_J_J_m2": 0.000855148072782367,
+      "discrete_geometry_derivative_J_m2": 0.0008481255023100441,
+      "discrete_energy_derivative_J_per_m": -1.938582619961976e-08,
+      "mesh_front_weight_integral_m": 2.2857261274208216e-05,
+      "discrete_minus_domain_fraction": -0.00821211050558035,
+      "analytical_wall_traction_Pa": 0.0,
+      "raw_FE_direct_face_traction_rms_Pa": 617134.455548865,
+      "adjacent_element_averaged_traction_rms_Pa": 601012.7737836461,
+      "raw_FE_direct_normal_traction_rms_Pa": 546302.5249153295,
+      "raw_FE_direct_shear_traction_rms_Pa": 287068.785305421,
+      "raw_FE_face_traction_work_J_m2": 0.0008696323585158144,
+      "raw_FE_abs_face_traction_work_J_m2": 0.0011222101397554553,
+      "averaged_face_traction_work_J_m2": 0.0011955462169779523,
+      "face_order8_minus_order5_work_fraction_of_J": 8.042335677736318e-09,
+      "derivative_vs_25nm_finite_difference_fraction": -1.1741382407670642e-05
+    }
+  ],
+  "source_domain_csv_sha256": "ee3fb422ea4394ca0a2e7dd49271a37c2b691fe95d8fc3fff5fcec80fcb7d602",
+  "source_finite_difference_csv_sha256": "098403598084e489e85760e7d64c6539c7aa33e00f335f8f34115eb30e6bbc06"
+}

@@ -1,0 +1,36 @@
+{
+  "status": "PASS_MATCHED_OFFLINE_MESH",
+  "source_CAD_sha256": "312207fc6c3a7ae46e623cf8a73adb9a127acfc091b53ca5e119f91104452423",
+  "output_npz_sha256": "4eedcb124c21327c67c7f07aa6ed1c59ec6385bcd977ab0c78d1ead6435e8683",
+  "G01_cohesive_face_tag": [
+    14
+  ],
+  "G01_cavity_face_tags": [
+    25,
+    26
+  ],
+  "solid_nodes": 284479,
+  "solid_elements": 196982,
+  "epoxy_pmma_elements": [
+    181880,
+    15102
+  ],
+  "initial_crack_duplicated_pairs": 4330,
+  "initial_crack_front_shared_nodes": 393,
+  "support_nodes": 9566,
+  "intact_shell_cavity_facets": 4824,
+  "sealed_cavity_volume_m3": 2.867405771826819e-12,
+  "relative_volume_difference_from_archived_L1": -2.8361480688410268e-06,
+  "cohesive_facets": 881,
+  "cohesive_area_um2": 794.7638092376096,
+  "cohesive_area_error_relative": -7.327471962526033e-15,
+  "cohesive_min_median_max_edge_um": [
+    0.8713949674887542,
+    1.468428813373087,
+    2.0392603237013684
+  ],
+  "min_SICN": 0.15635618967105314,
+  "fifth_percentile_SICN": 0.49294266365826106,
+  "native_Workbench_solver_status": "NOT_RUN",
+  "solver_scope_requirement": "Remapped cohesive split, native cavity reconstruction and pinned 82-row pressure law based on new reference cavity volume require independent native preview and a guarded solution. No simulation in this generator."
+}

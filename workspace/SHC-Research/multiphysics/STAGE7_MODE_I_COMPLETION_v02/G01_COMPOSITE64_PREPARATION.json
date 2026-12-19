@@ -1,0 +1,24 @@
+{
+  "status": "PREPARED_FOR_NATIVE_PREVIEW_ONLY",
+  "working_directory": "D:/SHC-Research-Backups/STAGE7_MODE_I_COMPLETION_v02/G01_COMPOSITE64",
+  "cohesive_elements": 56384,
+  "native_CE_equations": 675801,
+  "new_dependent_nodes": 224812,
+  "structural_mesh_nodes": 284479,
+  "structural_elements": 196982,
+  "maximum_loading_m": 5e-08,
+  "native_equilibrium_executed": false,
+  "physical_stage7_admitted": false,
+  "input_sha256": {
+    "COMPOSITE_CHILD_ELEMENT_MAP.csv": "ce6b9f38a5efc4574637a135d00113026de1db67236dc4bb88c63bba8eb58209",
+    "COMPOSITE_DEPENDENT_NODES.json": "e787f2ed6e8725a0c3dfbda867a7cec90be31a9598f1ad5542cb8622013fe42f",
+    "configure_g01_cohesive_mechanical.py": "3c6c5f2660083a399cbe210c82dd42c62d04de3073430aaca58021d577529d0e",
+    "configure_g01_refined.wbjn": "7b24073b4dd52ccc0bac73a6f2c92403d7ddf40deb07b2a1b5cd2330860431d4",
+    "G01_COHESIVE_WORKBENCH_PLAN.json": "eb87e62926e9499fd3893eb22a3f233b192e878abb31876fbaba414191dab7ab",
+    "g01_v11_cz_load.inp": "5e8f1d2303f72111b6a77d184b36aa992b97e2f3c54d03d763bac50205fd213a",
+    "g01_v11_cz_post.inp": "4f88566b6d052df8de0271bd5473c4d97c2b517ec4964af2b098fd3b480840c9",
+    "g01_v11_cz_reference.inp": "62465054cdd39ff757baa087b52aee4f6f54054268354491caef076ac71e9444",
+    "solve_g01_cohesive_mechanical.py": "2bb4015e234e6dc4e33c3799633b77c70de238e75110aa6b07c67e32458be59d",
+    "solve_g01_refined.wbjn": "d8d78ec0c4cd9bad4d00513ce4aafaf07aea40165a47c05a0d2ef9dbb949b5ef"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "utc": "2026-11-18T11:02:30.659206+00:00",
+  "command": [
+    "C:\\Program Files\\ANSYS Inc\\v261\\ansys\\bin\\winx64\\ANSYS261.exe",
+    "-b",
+    "-smp",
+    "-np",
+    "2",
+    "-m",
+    "1024",
+    "-j",
+    "case",
+    "-i",
+    "case.inp",
+    "-o",
+    "solver.out"
+  ],
+  "cwd": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C5\\LIFTING\\ORIGINAL_SOLID_ONLY",
+  "kind": "ASSEMBLY_ONLY",
+  "deck_sha256": "053d0fedaadfc78dcaa207babfe3c4908766086a3e1385f39fc6de2fc369f2c1",
+  "criteria_sha256": "adb7b33e07b2a5dcb1755f751d8a108a02ad1ac04ed58f23f13f3777a423bc16",
+  "available_RAM_bytes": 19165249536,
+  "logical_CPUs": 28,
+  "processes": []
+}

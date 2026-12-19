@@ -1,0 +1,41 @@
+{
+  "6B_G01_II": {
+    "outcome": "BLOCKED",
+    "reason": "Homogeneous contact prerequisite failed; not executed"
+  },
+  "6C_G01_III": {
+    "outcome": "BLOCKED",
+    "reason": "Homogeneous contact prerequisite failed; not executed"
+  },
+  "6D_G01_mixed": {
+    "outcome": "BLOCKED",
+    "reason": "Homogeneous contact prerequisite failed; not executed"
+  },
+  "6E_local_fracture": {
+    "outcome": "BLOCKED",
+    "reason": "Homogeneous contact prerequisite failed; not executed"
+  },
+  "6F_rupture": {
+    "outcome": "BLOCKED",
+    "reason": "Homogeneous contact prerequisite failed; not executed"
+  },
+  "6G_connectivity": {
+    "outcome": "BLOCKED",
+    "reason": "Homogeneous contact prerequisite failed; not executed"
+  },
+  "6H_Fluent": {
+    "outcome": "BLOCKED",
+    "reason": "Homogeneous contact prerequisite failed; not executed"
+  },
+  "6A_homogeneous": {
+    "outcome": "REJECTED",
+    "reason": "Compression penetration exceeds frozen mesh-scaled tolerance",
+    "max_native_penetration_m": 1.2464468568396e-08,
+    "allowed_m": 1.5625000000000001e-09,
+    "mesh_sensitivity": "NOT_EXECUTED_AFTER_FAILED_BASELINE",
+    "FKN_sensitivity": "NOT_EXECUTED_AFTER_FAILED_BASELINE",
+    "native_attempts": 2,
+    "successful_native_solutions": 2,
+    "qualified_models": 0
+  }
+}

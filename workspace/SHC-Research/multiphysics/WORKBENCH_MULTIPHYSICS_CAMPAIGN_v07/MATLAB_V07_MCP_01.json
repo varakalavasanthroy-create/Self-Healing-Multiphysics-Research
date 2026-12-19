@@ -1,0 +1,42 @@
+{
+  "call": {
+    "name": "evaluate_matlab_code",
+    "arguments": {
+      "project_path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07",
+      "code": "matlab_v07_reference();"
+    }
+  },
+  "protocol": "2025-11-25",
+  "response": {
+    "_meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "                                            matlab_version: '26.1.0.3346908 (R2026a) Update 5'\n                                                     scope: 'Conditional extrapolation of the existing elastic G01 coarse reference for a fixed-crack native diagnostic. The predicted opening and material stresses come from the unperturbed mesh and provide scale and strength screening. The cavity pressure is incremental and requires initial absolute pressure and cavitation data for physical interpretation.'\n                           relative_support_displacement_m: [2\u00d71 double]\n    selected_for_conditional_fixed_crack_native_diagnostic: 1\n                                                   screens: [1\u00d71 struct]\n                              conditional_stress_screen_Pa: 8750000\n                   nominal_unperturbed_predicted_opening_m: [2\u00d71 double]\n         nominal_unperturbed_predicted_matrix_principal_Pa: [2\u00d71 double]\n          nominal_unperturbed_predicted_shell_principal_Pa: [2\u00d71 double]\n       nominal_unperturbed_predicted_pressure_increment_Pa: [2\u00d71 double]\n                         illustrative_absolute_pressure_Pa: [2\u00d71 double]\n                               illustrative_pressure_scope: 'Atmospheric example for conservative diagnostic planning. Target pressure and cavitation remain unknown.'\n              nominal_unperturbed_predicted_total_energy_J: [2\u00d71 double]\n                            coarse_paired_predicted_G_J_m2: [2\u00d71 double]\n                            literature_conditional_Gc_J_m2: [3\u00d73 double]\n                         formal_load_equality_separation_m: [3\u00d73 double]\n                 cavity_fractional_volume_change_magnitude: [2\u00d71 double]\n                                   planar_meniscus_width_m: [2\u00d71 double]\n                                  planar_meniscus_radius_m: [2\u00d71 double]\n                  planar_gas_minus_liquid_pressure_jump_Pa: [2\u00d71 double]\n                                            meniscus_scope: 'Planar liquid wetting between parallel walls. Compare with finite slug in the actual vent geometry separately.'\n\n",
+        "annotations": null,
+        "_meta": null
+      }
+    ],
+    "structuredContent": null,
+    "isError": false,
+    "resultType": "complete"
+  },
+  "input_sha256": {
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/MATLAB_V07_INPUTS.json": "50ac42a55793279d7a4f37746d221490eb91dd3ea40963314012950627bf4c2f",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/matlab_v07_reference.m": "f7471081c94addc3a846facd200924fcfa0371db95f7e06f39adff956dfa2646",
+    "multiphysics/v20261115_02/runs/G01_C01_M1/L0_A03/input.json": "697485c5ebda61a164a1232bfdd63573af372bedd4515650d7dbc7fe5df25d44",
+    "multiphysics/v20261115_02/runs/G01_C01_M1/L0_A03/metrics.json": "f50c721db580279977ad30b1a58875b5580d046e2e4e3c66528a857995ea8b22",
+    "multiphysics/v20261115_02/runs/G01_C01_M1/L0_A03/stress_energy.csv": "5c66f2dd29da5fdbf3ec927724efee8faba77e0b343f4fae41289c5e61a7ecfa",
+    "multiphysics/v20261115_02/meshes/L0/mesh.npz": "27656879376e914286096c4197a1ba0541ee115967957e8cffccc1ebab100896",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/MODE_I_NUMERICAL_ADMISSION.json": "e0431c6a031684e3fa0f6fd85bfdec6af2040cb3adb78bffe09937a5930d9f47",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/G01_V06_SCALING.json": "26fe25ef60dc1afc93cc2457f23a918c4bfe03a2aecc958297009f4c9afbaf84",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/UPDATED_240_CASE_REGISTRY.csv": "ce6951fa6debd727936a77cdff116b1b76745c411532f6796a4a3d47aaf7dea3",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/EPOXY_FRACTURE_PROPERTY_EVIDENCE.csv": "6a8af2bcaf7a6486e897a05c19be8ca3764d8ff1299956a71bf8d57e67d90a5e",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/A03_VOF_EACH_ITERATION_01/BASELINE_SETTINGS.json": "0a2fa27ad4b6c94229c354469dee75240b4df4a10dd2ab6af5cdf03a40ca113c",
+    "imports/analytical-9e20085dd0f6/research/PAPER_BY_PAPER_EXTRACTION/F22_B_JMSC.0000016173.73733.dc.pdf.md": "00a419664404004fd19573e75cc70a980fe2ace89de535e0e91fa6fb7ceebdf4"
+  },
+  "inputs_unchanged": true,
+  "available_ram_bytes": 17105690624,
+  "competing_solver_processes": [],
+  "result_sha256": "72d955413582c868c617ccad23b9155082f4c0544aad3320f9f7fdbe33031ad2"
+}

@@ -1,0 +1,25 @@
+{
+  "utc": "2026-11-18T11:15:05.694609+00:00",
+  "command": [
+    "C:\\Program Files\\ANSYS Inc\\v261\\ansys\\bin\\winx64\\ANSYS261.exe",
+    "-b",
+    "-smp",
+    "-np",
+    "2",
+    "-m",
+    "1024",
+    "-j",
+    "case",
+    "-i",
+    "case.inp",
+    "-o",
+    "solver.out"
+  ],
+  "cwd": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C5\\BENCHMARKS\\FLAT_CYCLE_TNOP",
+  "kind": "DIAGNOSTIC_FE",
+  "deck_sha256": "b4d24b876fa8823c07e075fdd7a5cd45124ec429631960a5761c9d7d1c3cab63",
+  "criteria_sha256": "7f6897bd009d322fa8e5ab10f16f26994c2ed88d93bb83887633b1f51a75d832",
+  "available_RAM_bytes": 19147452416,
+  "logical_CPUs": 28,
+  "processes": []
+}

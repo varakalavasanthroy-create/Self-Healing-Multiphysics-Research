@@ -1,0 +1,9 @@
+{
+  "test_class": "CONTROLLED INVALID-MODEL NEGATIVE ATTEMPT",
+  "result": "INCONCLUSIVE_CLIENT_TIMEOUT",
+  "client_wait_seconds": 75,
+  "provider_outcome_verified": false,
+  "fixture_model_restored": true,
+  "automatic_resubmission": false,
+  "note": "The controller timed out before receiving a terminal CLI result. This is not counted as verified provider failure. A bounded client transport handler and independent descendant-pipe test were subsequently added."
+}

@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-16af9c19c4a1469693b0692bff8ded99\\01-index.json",
+      "sha256": "c325b540a9d421920ffa50e7632ffa1de00aa75a107d4232cf1f9f69a343159a"
+    },
+    {
+      "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-16af9c19c4a1469693b0692bff8ded99\\attempt-01.json",
+      "sha256": "2f27b843b98fa6f6083e4c400bab3962d9af46bf105a384fda03ab3e75a74ad6"
+    },
+    {
+      "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-16af9c19c4a1469693b0692bff8ded99\\corpus-index.json",
+      "sha256": "8c6af4bd397705ac04a1fa8b4746f592d7b72c509432461ea8cc17e41f258efe"
+    },
+    {
+      "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-16af9c19c4a1469693b0692bff8ded99\\02-research.json",
+      "sha256": "26ebc9183a2f2b837a5bdd1c5145e30611e8e2a32138981894847a3bf02e9db8"
+    },
+    {
+      "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-16af9c19c4a1469693b0692bff8ded99\\attempt-02.json",
+      "sha256": "f1817317d42a7bd045f7e6a6cbf162e99feb198c4360036696d41f6cc7a1924d"
+    }
+  ],
+  "attempts": [
+    {
+      "agent": "index",
+      "attempt": 1,
+      "ended_at": "2026-10-12T19:18:57.731273+00:00",
+      "error": null,
+      "inputs": {},
+      "output": {
+        "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-16af9c19c4a1469693b0692bff8ded99\\01-index.json",
+        "sha256": "c325b540a9d421920ffa50e7632ffa1de00aa75a107d4232cf1f9f69a343159a"
+      },
+      "run_id": "run-16af9c19c4a1469693b0692bff8ded99",
+      "started_at": "2026-10-12T19:18:56.223588+00:00",
+      "status": "INDEXED"
+    },
+    {
+      "agent": "research",
+      "attempt": 2,
+      "ended_at": "2026-10-12T19:18:59.612158+00:00",
+      "error": null,
+      "inputs": {
+        "index": {
+          "coverage": {
+            "complete": true,
+            "duplicate_files": 0,
+            "failed_files": 0,
+            "indexed_unique_documents": 39,
+            "selected_files": 39
+          },
+          "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-16af9c19c4a1469693b0692bff8ded99\\corpus-index.json",
+          "sha256": "8c6af4bd397705ac04a1fa8b4746f592d7b72c509432461ea8cc17e41f258efe",
+          "status": "INDEXED"
+        },
+        "query": "qxzzunmatchabletokenxy"
+      },
+      "output": {
+        "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-16af9c19c4a1469693b0692bff8ded99\\02-research.json",
+        "sha256": "26ebc9183a2f2b837a5bdd1c5145e30611e8e2a32138981894847a3bf02e9db8"
+      },
+      "run_id": "run-16af9c19c4a1469693b0692bff8ded99",
+      "started_at": "2026-10-12T19:18:57.781269+00:00",
+      "status": "NO_EVIDENCE"
+    }
+  ],
+  "ended_at": "2026-10-12T19:18:59.641535+00:00",
+  "provider_mode": "offline",
+  "reason": "Research shortlist requires source-level review",
+  "research_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-16af9c19c4a1469693b0692bff8ded99\\02-research.json",
+  "run_id": "run-16af9c19c4a1469693b0692bff8ded99",
+  "scientific_validation": "NOT_EXECUTED",
+  "started_at": "2026-10-12T19:18:56.214586+00:00",
+  "status": "NO_EVIDENCE"
+}

@@ -1,0 +1,94 @@
+[
+  {
+    "figure": "population_convergence",
+    "caption": "Sample count and diameter uncertainty in the archived conditional population. The dashed line anchors an N to the minus one-half reference at the first point.",
+    "sources": [
+      {
+        "path": "SHC-Research/imports/analytical-9e20085dd0f6/08_uncertainty_sensitivity_reliability/p7_monteCarloConvergence.csv",
+        "sha256": "2490c4c8e77f99e512683d1ce21fb57e213f92e8a2c9a2a4b878eb9e7c51b2a3"
+      }
+    ]
+  },
+  {
+    "figure": "rupture_sensitivity",
+    "caption": "Archived rupture response sensitivity. Morris bars show elementary-effect spread \u03c3, not confidence intervals.",
+    "sources": [
+      {
+        "path": "SHC-Research/imports/analytical-9e20085dd0f6/08_uncertainty_sensitivity_reliability/p10_sobol.csv",
+        "sha256": "03c7ec192007c8b0ad3d04c8cfbe9543966046820a91331939d2fa551e00a583"
+      },
+      {
+        "path": "SHC-Research/imports/analytical-9e20085dd0f6/08_uncertainty_sensitivity_reliability/p10_morris.csv",
+        "sha256": "fd3b349785adcec9a5e39191e47e2585d5922ced10d1bc7ffdd9b342172c3563"
+      }
+    ]
+  },
+  {
+    "figure": "design_screen",
+    "caption": "Historical trade-off export and separate desktop 27-point design grid. Axes use percent and have panel-specific ranges. Coverage is a conditional model output.",
+    "sources": [
+      {
+        "path": "SHC-Research/imports/analytical-9e20085dd0f6/09_optimization_engineering_design/paretoObjectives.csv",
+        "sha256": "57e22f9879dbaaa2a3170f1e4f67525559ce8489b214fdb943d39c30ccb6df7c"
+      },
+      {
+        "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_17/conditional_candidates.csv",
+        "sha256": "b2f0e84d5b5813b7a19a609a5596c7d58efd907b406449381273fe6650f8a4e1"
+      },
+      {
+        "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_17/conditional_pareto.csv",
+        "sha256": "93808bc82c2c8557efa0213fa52ace1ff898df5514770b793074fdd033381fac"
+      }
+    ]
+  },
+  {
+    "figure": "synthetic_rates",
+    "caption": "Saved fitted synthetic states and paired held-out differences. Times come from runDesktop18Phases.m; the held-out CSV stores the value pairs.",
+    "sources": [
+      {
+        "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_13/phase_summary.json",
+        "sha256": "809259b1d6c62b7d548c1b47d992f074d47e1152666b4f5a1ef73ce141decf02"
+      },
+      {
+        "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_18/synthetic_heldout.csv",
+        "sha256": "5036471e0800e6aa4d845043dc1af5ff5cb6bec73b3957063f821e46d2cb6068"
+      },
+      {
+        "path": "SHC-Research/matlab/runDesktop18Phases.m",
+        "sha256": "95751c4a929a4a4527f9f34d36f6e5cfc467053ccb3bab3f62ebaf3f1686655b"
+      }
+    ]
+  },
+  {
+    "figure": "frozen_values",
+    "caption": "Four analytical regression differences compared with the configured threshold. The comparison uses rounded archived values.",
+    "sources": [
+      {
+        "path": "SHC-Research/imports/analytical-9e20085dd0f6/10_final_verification_validation_handover/frozen_benchmark_crosscheck.csv",
+        "sha256": "86948ae20777bd470fe49458eda1bf05fe3f3d89a822cf935199c1b6243f80fe"
+      },
+      {
+        "path": "SHC-Research/models/analytical-v1/engineering_enhancement/corrected_model/validation/regressionBenchmarks.m",
+        "sha256": "79f6bdc7b776bc232199d02c5e97f42a04ed635455e27da43998fb997b88783f"
+      }
+    ]
+  },
+  {
+    "figure": "shell_loading_angles",
+    "caption": "Two saved analytical principal-stress fields under distinct load fixtures. White crosses mark the reported sampled maxima; each color scale is independent.",
+    "sources": [
+      {
+        "path": "MATLAB_ONLY_REPORT/SAVED_SHELL_FIELDS.csv",
+        "sha256": "746a955744926ba523ac22c2fb3cf2eae3d80ffa83ee9f86146288f21025e54a"
+      },
+      {
+        "path": "SHC-Research/results/matlab18/09745c7a-d259-4b67-aef0-2622db4f6605/phase_04/phase_results.mat",
+        "sha256": "9ccdd264b4ceaf73a255500c6e8df2338cf5364e2c92ff1b773fdadad19fa265"
+      },
+      {
+        "path": "MATLAB_ONLY_REPORT/inspect_saved_arrays.m",
+        "sha256": "4cfb52653375c9f97abb13015282e5f5db6296a49e91198db812bfe130c2ce67"
+      }
+    ]
+  }
+]

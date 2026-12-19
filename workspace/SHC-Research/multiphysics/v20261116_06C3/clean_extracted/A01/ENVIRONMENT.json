@@ -1,0 +1,14 @@
+{
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.5.4",
+    "matplotlib": "3.11.2",
+    "ansys-mapdl-reader": "0.56.0",
+    "mcp": "2.3.0",
+    "prefect": "3.9.1",
+    "psutil": "7.2.2"
+  },
+  "native_result_source": "ANSYS MAPDL2026R1 only historical saved results",
+  "new_MAPDL_MATLAB_Fluent_runs": 0,
+  "configuration": "Actual E3.4GPa,nu0.35,uy=-0.001y; FKN1,FTOLN0.5nm,AugmentedLagrange,Gauss,NLGEOM OFF unchanged"
+}

@@ -1,0 +1,139 @@
+{
+  "execution_id": "CFD01_L1_A04",
+  "status": "FAILED",
+  "configuration": {
+    "case": "CFD01",
+    "attempt": "A04",
+    "level": 1,
+    "steps": 3200,
+    "dt": 5e-09,
+    "cadence": 20,
+    "max_iter": 400,
+    "processors": 2
+  },
+  "geometry": {
+    "case_id": "CFD01",
+    "capsule_shape": "Circular section of spherical capsule",
+    "D_m": 0.00018,
+    "t_m": 1.8e-06,
+    "Ro_m": 8.999999999999999e-05,
+    "Ri_m": 8.82e-05,
+    "aperture_m": 1e-05,
+    "crack_paths_m": [
+      [
+        8.5e-05,
+        0.0
+      ],
+      [
+        0.00029,
+        0.0
+      ]
+    ],
+    "paths_mm": [
+      [
+        [
+          0.085,
+          0
+        ],
+        [
+          0.29,
+          0
+        ]
+      ]
+    ],
+    "seed": null,
+    "CAD_units": "mm",
+    "solver_units": "m",
+    "matrix_bounds_m": [
+      -0.00015,
+      0.00029,
+      -0.00014,
+      0.00014
+    ],
+    "rupture_origin": "PRESCRIBED_PRE_RUPTURED",
+    "rupture_computed": false,
+    "coupling": "NONE",
+    "initialization": "Liquid only in circular core; gas in opening, vent and crack",
+    "gas_replacement": "Additional prescribed 20um-wide gas access opening at left, pressure-outlet with gas-only backflow",
+    "input_evidence": "User-authorized geometry defaults; uncalibrated demonstration, not a paper-validated target formulation",
+    "spherical_core_volume_m3": 2.8740503003785955e-12,
+    "equivalent_depth_m": 0.0001176,
+    "mechanical_fracture_status": "BLOCKED_UNCALIBRATED",
+    "mesh_size_policy": "Boundary distance field; wall2um/1.5^level, interior up to3x; point-size extension disabled. Original CFD01_L0 is an earlier uniform-size mesh.",
+    "neck_nominal_cell_m": 5e-07,
+    "refinement_purpose": "Resolve prescribed opening and inspect limited-release/pinning; not a verified mesh convergence study",
+    "mesh_level": 1,
+    "cells": 14981,
+    "nodes": 7917,
+    "connected_components": 1,
+    "fluid_area_m2": 2.7696601253946567e-08,
+    "CAD_fluid_area_m2": 2.7697462484106545e-08,
+    "mesh_area_relative_error": 3.10941899631656e-05,
+    "min_cell_area_m2": 6.187574804910978e-14,
+    "min_edge_m": 3.3957027268238525e-07,
+    "minSICN": 0.7403627797035706,
+    "meanSICN": 0.9820549651307272,
+    "STEP_roundtrip_passed": true,
+    "nominal_wall_cell_m": 1.3333333333333334e-06,
+    "boundary_face_counts": {
+      "interior": 22046,
+      "solid_wall": 828,
+      "gas_vent": 15,
+      "crack_exit": 8
+    }
+  },
+  "software": "Fluent2026R1",
+  "actual_solver_version": "Ansys Fluent 2026 R1",
+  "processor_count": 2,
+  "partition_changed": true,
+  "license_scope": "Actual native2CPU checkout required; no additional product entitlement presumed",
+  "input_evidence_status": "PARAMETERIZED_DEMONSTRATION_NOT_TARGET_CALIBRATION",
+  "date_utc": "2026-11-10T06:52:45.763453+00:00",
+  "parent_execution_id": "CFD01_L1_A01",
+  "parent_sha256": {
+    "final.cas.h5": "f2b53411b3e85771611cd5e8ed7c67bb7c7bac79d5b9bea6a51f361b8ead9867",
+    "final.dat.h5": "6dbd055bdf2c7a75cfa27f69cceb40edac26300944db8843024cf75a73ddb3fe",
+    "history.json": "bea705955f8e59f37cb1829389d1b3d6eb53a49175f267d13aa16ba14e951d4a",
+    "execution.json": "5a527fbda8f463561696948f4a6ebfe8b59e070a7425c80452173129ce1f8197"
+  },
+  "initial_time_s": 1.000000000000031e-05,
+  "initial_step": 2000,
+  "initial_liquid_m3": 2.8742187475908437e-12,
+  "physics_changed": false,
+  "numerical_schemes_and_dt_changed": false,
+  "rupture_origin": "PRESCRIBED_PRE_RUPTURED",
+  "rupture_computed": false,
+  "physical_validation": "NOT_ESTABLISHED",
+  "mesh_verification": "NOT_ESTABLISHED",
+  "time_step_verification": "NOT_ESTABLISHED",
+  "started_epoch": 1794766717.9881942,
+  "parent_runtime_s": 3259.1001682281494,
+  "source_sha256": "2c20cf5e7fe6c29a2d6be59332c23f505c941a3b58a3db6dff3f9d10de0fba9f",
+  "steps_completed": 2320,
+  "time_s": 1.160000000000057e-05,
+  "latest": {
+    "step": 2320,
+    "physical_time_s": 1.160000000000057e-05,
+    "total_liquid_m3": 2.8742187476560286e-12,
+    "capsule_liquid_m3": 2.871969571304728e-12,
+    "crack_liquid_m3": 7.34063647558173e-17,
+    "other_opening_liquid_m3": 2.1757699865367163e-15,
+    "crack_filling_fraction": 0.0003120076748748929,
+    "equivalent_crack_liquid_length_m": 6.242037819372219e-08,
+    "x_front_alpha05_m": 3.040429961453158e-07,
+    "max_speed_m_s": 0.3384196306696414,
+    "mean_speed_m_s": 0.030825325153850103,
+    "min_pressure_Pa": -5041.491596776859,
+    "max_pressure_Pa": 2655.9937256995454,
+    "alpha_min": 0.0,
+    "alpha_max": 1.0,
+    "npz": "10_raw_field_exports/CFD01_L1_A04/field_002320.npz",
+    "npz_sha256": "701f72f6fbd9550c75710373cfc32d8f8742fe63a21913d1a420a79d212749ed",
+    "data_file": "09_fluent_transient_data/CFD01_L1_A04/state_002320.dat.h5",
+    "data_sha256": "45ec3670cf8c15bc283a801f65128f3bb25ff732f6c53e33d0f379a435e214bb",
+    "native_png": "11_animation_frames/CFD01_L1_A04/native/state_002320.png"
+  },
+  "elapsed_s": 660.2145240306854,
+  "reason": "Continuation step2340 did not converge; no further step or video",
+  "error_type": "RuntimeError"
+}

@@ -1,0 +1,30 @@
+{
+  "decision": "PASS",
+  "scope": "SEPARATE_CONSTANT_PRESSURE_PATCH_COARSE_ONLY",
+  "screens": [
+    {
+      "name": "AL_GAUSS",
+      "decision": "PASS",
+      "result_sha256": "b939d1a234cd464e4844af479e1ae3114e87bd48c34f7a156ffb21a3d13d81f9"
+    },
+    {
+      "name": "AL_PROJECTED",
+      "decision": "PASS",
+      "result_sha256": "dc995826442a9f3b5cef91f2f08bc6bf4b31954bd0339ffcd2dbd1e15e2a302a"
+    },
+    {
+      "name": "NORMAL_LM_DUAL",
+      "decision": "PASS",
+      "result_sha256": "4d391d71785dac61dc051e0064fd0999a367947ad44d861ebd3cc56287344a07"
+    },
+    {
+      "name": "PURE_LM_NODAL",
+      "decision": "PASS",
+      "result_sha256": "b59107ce15a8c9d0256dd24c074c75feb4c725423d8f23ecb102a3d0b0513296"
+    }
+  ],
+  "selected": "PURE_LM_NODAL",
+  "selection_reason": "Linear SOLID185 trace with unconstrained normal DOFs; unsmoothed full-patch field and reference-area force reproduce reference; independent native FSUM, penetration, reaction, displacement and energy all checked. All four variants have passing coarse screens, not selected by peak pressure alone.",
+  "original_Gate6A": "REJECTED",
+  "full_inf_sup_stability": "NOT_PROVEN"
+}

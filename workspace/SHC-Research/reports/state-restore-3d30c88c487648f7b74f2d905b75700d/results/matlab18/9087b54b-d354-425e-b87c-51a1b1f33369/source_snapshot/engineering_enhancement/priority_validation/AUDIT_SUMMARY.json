@@ -1,0 +1,61 @@
+{
+  "scope": "Independent code audit and calibration/experimental readiness; not physical validation",
+  "independentBefore": {
+    "record": "execution/independent_before_fixes_5c4d95c3-4241-47af-8fd9-4df9f66f8f79.json",
+    "passed": 14,
+    "failed": 2
+  },
+  "independentAfter": {
+    "record": "execution/independent_after_fixes_69bfc8b6-9f52-4a44-a83b-64e0f4e5b466.json",
+    "passed": 16,
+    "failed": 0,
+    "incomplete": 0
+  },
+  "frameworkRegression": {
+    "record": "execution/framework_after_independent_audit_a41a58bc-05d8-4519-9863-4e5fbda2fac1.json",
+    "passed": 53,
+    "failed": 0,
+    "incomplete": 0
+  },
+  "sourceChanges": [
+    {
+      "path": "engineering_enhancement/framework/+shm/runConditionalSensitivity.m",
+      "beforeSHA256": "3c4d6bac5ebbf941670bee320c49e6805feef6055008dc7f3ba4b7387d594088",
+      "afterSHA256": "058df1b87b8031d6e6fe21ebebf08ff971932e7b2c3a22445638b1f0bda9e4c6"
+    },
+    {
+      "path": "engineering_enhancement/framework/+shm/+damage/volumetricWeibull.m",
+      "beforeSHA256": "b51a968c2f80c4ad8c313cc9f7e6d6664b6ab1a91cf9c8feb0cf90b30b963a9b",
+      "afterSHA256": "6aeefa547f53dc017fc409562b085b61f9b1d4e7daba849aff9bee8d44133999"
+    },
+    {
+      "path": "engineering_enhancement/framework/+shm/+mechanics/mixedModeFractureCriterion.m",
+      "beforeSHA256": "5167d10ca9ace1551bca794d0cc146f9904a67b90d34f89b5427838f7e8ff71c",
+      "afterSHA256": "e5ab68f41bee302c7be4473ad94d0626b43ea353b576dbd4b4ece241382ba392"
+    }
+  ],
+  "permanentRegressionFile": "../framework/tests/testAuditRegressions.m",
+  "sensitivityRevision": "execution/sensitivity_revision_d640732d-88fd-4e25-8e1b-504a4b2c3313",
+  "sensitivityComparison": {
+    "previousSampledPeakPa": 28337100.06925313,
+    "revisedSampledPeakPa": 30527571.367820337,
+    "relativePeakIncrease": 0.07730047510909399,
+    "previousWeibullProbability": 0.0009196215658434843,
+    "revisedWeibullProbability": 0.0009196215658434843,
+    "scope": "Conditional synthetic sensitivity baseline; no target strength or experimental validation"
+  },
+  "ANSYS_Mechanical": "DEFERRED_BY_USER",
+  "ANSYS_Fluent": "DEFERRED_BY_USER",
+  "targetFormulation": "OPEN_NOT_CONFIRMED",
+  "targetCalibration": "NOT_PERFORMED",
+  "experiments": "PROTOCOLS_READY_NO_REAL_MEASUREMENTS",
+  "scientificValidation": "NOT_VALIDATED",
+  "labSoftwareChecksRecord": "calibration_experiments/execution/execution_record.json",
+  "labSyntheticTestsPassed": 23,
+  "sourcePreservation": {
+    "originalMatlabFilesChecked": 128,
+    "changedOriginalMatlabFiles": [],
+    "archiveFilesChecked": 286,
+    "changedArchiveFiles": []
+  }
+}

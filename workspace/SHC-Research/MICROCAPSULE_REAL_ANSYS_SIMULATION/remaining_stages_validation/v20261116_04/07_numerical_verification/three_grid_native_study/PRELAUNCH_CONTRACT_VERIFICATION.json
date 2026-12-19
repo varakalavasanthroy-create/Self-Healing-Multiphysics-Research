@@ -1,0 +1,10 @@
+{
+  "status": "PASSED_PRELAUNCH_SOURCE_AND_INPUT_CHECKS",
+  "target_physical_validation": "NOT_ESTABLISHED",
+  "native_steps": 0,
+  "physical_and_solver_setting_assignments_identical_to_parent": 27,
+  "frozen_meshes": 3,
+  "common_dt_below_all_capillary_screens": true,
+  "per_step_native_inventory_and_phase_flux_code_present": true,
+  "scope": "Static code/input check only. Native API execution for added per-step inventory remains untested until actual launch."
+}

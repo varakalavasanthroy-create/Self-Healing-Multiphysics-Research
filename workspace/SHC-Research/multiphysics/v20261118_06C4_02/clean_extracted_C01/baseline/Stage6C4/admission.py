@@ -1,0 +1,17 @@
+"""Evidence-separated gates. No benchmark can admit a capsule case by inheritance."""
+from common import *
+def evaluate():
+ hist=load(HERE/'baseline/Stage6C3/STAGE6C3_CONTACT_ADMISSION.json');patch=load(HERE/'PATCH_QUALIFICATION.json')
+ if hist['Gate_6A']!='REJECTED':raise ValueError('Unexpected historical gate; audit required')
+ original=load(HERE/'NATIVE_CONTACT_ATTEMPTS/ORIGINAL_CYLINDER_PURE_LM/ORIGINAL_DIAGNOSTIC_RESULT.json')
+ return dict(execution=HERE.name,date=now(),original_Stage6_homogeneous_benchmark='REJECTED',Gate_6A='REJECTED',original_full_patch_pressure=dict(L1=.12734153200370377,L2=.17485684245014196,Linf=.5519863184106284,limit=.05,evidence='baseline/Stage6C3/SPATIAL_PRESSURE_COMPARISON.csv'),new_constant_pressure_patch=dict(outcome=patch['decision'],scope=patch['scope'],evidence='PATCH_QUALIFICATION.json'),formulation_compatibility=dict(outcome='PASS',scope='FREE_INTERFACE_NORMAL_DOFS_ON_SEPARATE_FLAT_MATCHED_LINEAR_HEX_PATCH',evidence='NATIVE_CONTACT_ATTEMPTS/*/ANALYSIS_V2/RESULTS.json'),pressure_space_stability=dict(outcome='CONDITIONAL',reason='Reconstructed Q1 weak operator full finite rank; normalized beta decreases 0.4788->0.33596. No native multiplier operator or mesh-independent inf-sup bound established.',evidence='CONTACT_PRESSURE_SPACE_RANK.csv'),original_formulation_adoption=dict(outcome='REJECTED',reason='Original multiplier diagnostic preserves BCs and produces overconstraint/shared-node warnings and zero boundary contact pressures; reference nodal Linf100%.',evidence='NATIVE_CONTACT_ATTEMPTS/ORIGINAL_CYLINDER_PURE_LM/ORIGINAL_DIAGNOSTIC_RESULT.json'),contact_work_and_complementarity=dict(outcome='PASS',scope='SEPARATE_CONSTANT_AFFINE_PATCH_ONLY',evidence='CONTACT_FORCE_DECOMPOSITION.csv'),native_full_system_conditioning=dict(outcome='BLOCKED',reason='ANSYS FULL reader process access violation 3221225477; no native condition number inferred from reduced model.',evidence='NATIVE_FULL_READER_PROBE.json'),G01_capsule_contact='BLOCKED',contact_compatible_fracture='BLOCKED',capsule_fracture='BLOCKED',capsule_rupture='BLOCKED_MISSING_RUPTURE',hydraulic_connectivity='NOT_DEMONSTRATED',production_Fluent='BLOCKED',curing='BLOCKED_MISSING_FORMULATION_CALIBRATION',mechanical_recovery='BLOCKED_MISSING_CALIBRATION',experimental_validation='NONE',methodology_replacement_approved=False,counts=dict(canonical_candidates=240,historical_conditional_capsule_structural_case_IDs=4,contact_qualified_capsule_cases=0,physically_fracture_qualified_capsule_cases=0,rupture_qualified=0,hydraulically_connected=0,CFD_admitted=0,completed_production_Fluent=0,experimentally_validated=0),heavy_dispatch_enabled=False)
+def downstream_allowed(stage,gates):
+ if stage>=7 and gates.get('Gate_6A')!='PASS':return False
+ if stage>=8 and gates.get('capsule_fracture')!='PASS':return False
+ if stage>=9 and gates.get('capsule_rupture')!='PASS':return False
+ if stage>=10 and gates.get('hydraulic_connectivity')!='PASS':return False
+ if stage>=12 and gates.get('curing')!='PASS':return False
+ if stage>=13 and gates.get('mechanical_recovery')!='PASS':return False
+ if stage>=14 and gates.get('experimental_validation')!='PASS':return False
+ return False # No production worker is installed/authorized by this increment.
+if __name__=='__main__':save(HERE/'STAGE6C4_CONTACT_ADMISSION.json',evaluate());print('Original Gate6A REJECTED; separate patch numerically verified in limited scope; downstream closed.')

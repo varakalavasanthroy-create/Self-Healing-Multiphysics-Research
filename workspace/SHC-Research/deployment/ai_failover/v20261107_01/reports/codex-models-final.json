@@ -1,0 +1,79 @@
+{
+  "exit_code": 0,
+  "result": {
+    "configPath": "C:\\Users\\Z3-F9\\.openclaw\\openclaw.json",
+    "agentId": "shc-research",
+    "agentDir": "C:\\Users\\Z3-F9\\.openclaw\\agents\\shc-research\\agent",
+    "defaultModel": "shc-omniroute/shc-local",
+    "resolvedDefault": "shc-omniroute/shc-local",
+    "fallbacks": [],
+    "imageModel": null,
+    "imageFallbacks": [],
+    "utilityModel": {
+      "ref": null,
+      "source": "none"
+    },
+    "modelConfig": {
+      "defaultSource": "agent",
+      "fallbacksSource": "agent"
+    },
+    "aliases": {},
+    "allowed": [],
+    "auth": {
+      "storePath": "C:\\Users\\Z3-F9\\.openclaw\\agents\\main\\agent\\openclaw-agent.sqlite",
+      "shellEnvFallback": {
+        "enabled": false,
+        "appliedKeys": []
+      },
+      "providersWithOAuth": [],
+      "missingProvidersInUse": [],
+      "modelRouteIssues": [],
+      "runtimeAuthRoutes": [],
+      "providers": [
+        {
+          "provider": "ollama",
+          "effective": {
+            "kind": "models.json",
+            "detail": "marker(ollama-local)"
+          },
+          "profiles": {
+            "count": 0,
+            "oauth": 0,
+            "token": 0,
+            "apiKey": 0,
+            "labels": []
+          },
+          "modelsJson": {
+            "value": "marker(ollama-local)",
+            "source": "models.json: ~\\.openclaw\\agents\\shc-research\\agent\\models.json"
+          }
+        },
+        {
+          "provider": "shc-omniroute",
+          "effective": {
+            "kind": "models.json",
+            "detail": "marker(secretref-managed)"
+          },
+          "profiles": {
+            "count": 0,
+            "oauth": 0,
+            "token": 0,
+            "apiKey": 0,
+            "labels": []
+          },
+          "modelsJson": {
+            "value": "marker(secretref-managed)",
+            "source": "models.json: ~\\.openclaw\\agents\\shc-research\\agent\\models.json"
+          }
+        }
+      ],
+      "unusableProfiles": [],
+      "oauth": {
+        "warnAfterMs": 86400000,
+        "profiles": [],
+        "providers": []
+      }
+    }
+  },
+  "error": null
+}

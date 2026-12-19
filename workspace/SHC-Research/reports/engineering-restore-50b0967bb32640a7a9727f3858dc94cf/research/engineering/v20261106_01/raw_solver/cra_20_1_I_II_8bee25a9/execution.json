@@ -1,0 +1,93 @@
+{
+  "status": "SOLVED_NOT_YET_NUMERICALLY_VERIFIED",
+  "kind": "crack",
+  "domain_factor": 20,
+  "mesh_level": 1,
+  "family": "I_II",
+  "depth_ratio": 2,
+  "started_utc": "2026-11-06T15:01:40.240973+00:00",
+  "configuration": {
+    "parameter_status": "Existing uncalibrated verification working points; not measured target-system properties",
+    "outer_radius_m": 2.014e-05,
+    "inner_radius_m": 1.776e-05,
+    "matrix_E_Pa": 3400000000,
+    "matrix_nu": 0.35,
+    "shell_E_Pa": 3120000000,
+    "shell_nu": 0.37,
+    "core_bulk_Pa": 1500000000,
+    "KI_reference_Pa_sqrt_m": 421300,
+    "standoff_m": 0.0002014,
+    "core_initial_absolute_pressure_Pa": null,
+    "core_cavitation_pressure_Pa": null,
+    "domain_factors": [
+      20,
+      40,
+      80
+    ],
+    "shell_layers": [
+      4,
+      8,
+      12
+    ],
+    "matrix_layers": [
+      12,
+      18,
+      24
+    ],
+    "angular_cells": [
+      16,
+      24,
+      32
+    ],
+    "crack_radius_m": 0.001,
+    "crack_refinement_factors": [
+      1,
+      2,
+      3
+    ],
+    "crack_domain_factors": [
+      1,
+      2
+    ],
+    "crack_depth_radius_ratios": [
+      2,
+      4
+    ]
+  },
+  "generator_version": "v2",
+  "execution_id": "engineering_05ae65d5-83d9-479b-ac56-a64f2f11a249",
+  "created_utc": "2026-11-06T14:45:54.400077+00:00",
+  "software": "Python 3.12; current MATLAB and solver versions recorded by actual runs",
+  "input_configuration": "Preserved analytical-v1 and formal connected_consistent; conditional SI verification fixtures",
+  "target_formulation": "PMMA shell / DCPD core / epoxy; actual formulation UNIDENTIFIED",
+  "physical_validation": "NOT_COMPLETED",
+  "structural_authorization": "Latest user master prompt reopens local structural verification; no background scheduling",
+  "input_sha256": "d4dee03428544050d178f94a74a6998b620dd5f886e2844cdbc3c14fc53490d9",
+  "command": [
+    "C:\\Program Files\\ANSYS Inc\\v261\\ansys\\bin\\winx64\\ANSYS261.exe",
+    "-b",
+    "-smp",
+    "-np",
+    "2",
+    "-m",
+    "1024",
+    "-j",
+    "bench",
+    "-i",
+    "crack.inp",
+    "-o",
+    "solver.out"
+  ],
+  "launcher_pid": 23868,
+  "exit_code": 0,
+  "elapsed_seconds": 20.78099999999904,
+  "solver_error_markers": 0,
+  "solver_warning_markers": 2122,
+  "required_exports_present": true,
+  "finished_utc": "2026-11-06T15:02:01.218660+00:00",
+  "output_checksums": {
+    "displacement.csv": "d8b63b6b0cb658559aa38ddbc7b21646b5a956da529b61dfd50bd33e8790e857",
+    "fracture.csv": "8573f66db9e4aee1ffdad6c237321def1b4ee4fa1d4840358a2207d92fdc5d71",
+    "stress.csv": "d42b8c13b4c743f6463a0ebe14f2871b11dbc42e496f24e2cea8c044c63ee7ac"
+  }
+}

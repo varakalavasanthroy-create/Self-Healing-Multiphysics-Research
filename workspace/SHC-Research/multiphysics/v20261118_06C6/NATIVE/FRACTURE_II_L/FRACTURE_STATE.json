@@ -1,0 +1,86 @@
+{
+  "name": "FRACTURE_II_L",
+  "mode": "II",
+  "advance": "L",
+  "a_mm": 0.95,
+  "thickness_mm": 1.0,
+  "states": {
+    "CLOSED_PRESSURE_CONTROL": {
+      "half_crack_mm": 0.95,
+      "final_time": 1.0,
+      "elastic_energy_N_mm": 0.8258823521609884,
+      "outer_force_dot_displacement_N_mm": 1.651764705882353,
+      "support_work_N_mm": 0.0,
+      "stationary_potential_N_mm": -0.8258823537213646,
+      "force_residual_relative": 4.1221918849630437e-16,
+      "moment_residual_N_mm": 1.4027592093357996e-13,
+      "elastic_work_mismatch_relative": 9.446722448293187e-10,
+      "projected_complementarity_N_mm": 0.0,
+      "max_native_or_geometric_penetration_nm": 0.0,
+      "max_absolute_geometric_gap_nm": 0.0,
+      "number_of_closed_nodes": 37,
+      "number_of_distinct_contact_candidates": 37,
+      "contact_resultant_N": 3.7000000551342964,
+      "reference_jump_L2_interior_fraction": null,
+      "mid_crack_jump_mm": {
+        "state": "CLOSED_PRESSURE_CONTROL",
+        "x_mm": -0.0,
+        "lower": 813,
+        "upper": 4789,
+        "status": 2,
+        "native_force_N": 0.10000000149011612,
+        "native_pene_mm": 0.0,
+        "registered_vertical_gap_mm": 0.0,
+        "matched_normal_opening_mm": 0.0,
+        "matched_tangential_slip_mm": -8.673617379884035e-19,
+        "reference_jump_mm": 0.0
+      },
+      "checks": {
+        "force_balance": true,
+        "elastic_work": true,
+        "contact_state": true,
+        "nonpenetration": true,
+        "resolved_closed_gap": true
+      }
+    },
+    "CLOSED_SHEAR": {
+      "half_crack_mm": 0.95,
+      "final_time": 2.0,
+      "elastic_energy_N_mm": 3.369910529553124,
+      "outer_force_dot_displacement_N_mm": 6.739821059064291,
+      "support_work_N_mm": 0.0,
+      "stationary_potential_N_mm": -3.3699105295111673,
+      "force_residual_relative": 3.5413384502002015e-16,
+      "moment_residual_N_mm": 0.005704470337561052,
+      "elastic_work_mismatch_relative": 6.225189066672221e-12,
+      "projected_complementarity_N_mm": 6.544943498133517e-17,
+      "max_native_or_geometric_penetration_nm": 1.9081958235744878e-11,
+      "max_absolute_geometric_gap_nm": 1.214306433183765e-10,
+      "number_of_closed_nodes": 37,
+      "number_of_distinct_contact_candidates": 37,
+      "contact_resultant_N": 3.7012163773179054,
+      "reference_jump_L2_interior_fraction": 0.01648712038017112,
+      "mid_crack_jump_mm": {
+        "state": "CLOSED_SHEAR",
+        "x_mm": -0.0,
+        "lower": 813,
+        "upper": 4789,
+        "status": 2,
+        "native_force_N": 0.10002662241458893,
+        "native_pene_mm": 1.674410263356993e-17,
+        "registered_vertical_gap_mm": -1.734723475976807e-17,
+        "matched_normal_opening_mm": 4.60310851975107e-07,
+        "matched_tangential_slip_mm": 0.0019380380630560634,
+        "reference_jump_mm": 0.001961470588235294
+      },
+      "checks": {
+        "force_balance": true,
+        "elastic_work": true,
+        "contact_state": true,
+        "nonpenetration": true,
+        "resolved_closed_gap": true
+      }
+    }
+  },
+  "source_rst_sha256": "2474af9c22508553b38e51a49fe3810f84beffbfa91f369e32585ed142f81380"
+}

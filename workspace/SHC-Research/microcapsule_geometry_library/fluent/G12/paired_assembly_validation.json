@@ -1,0 +1,19 @@
+{
+  "classification": "PRESCRIBED_PREOPENED_GEOMETRY_NOT_PREDICTED_RUPTURE",
+  "units": "mm",
+  "regions_mm3": {
+    "MATRIX_EPOXY": 0.027461283716924068,
+    "CAPSULE_SHELL": 0.00017899848030548038,
+    "FLUID_CAVITY": 0.002895998396119478
+  },
+  "solid_fluid_overlap_mm3": {
+    "matrix": 0,
+    "shell": 0
+  },
+  "volume_partition_relative_error": 1.4940937376195507e-11,
+  "STEP_total_volume_reimport_pass": true,
+  "initial_liquid_mm3": 0.0028740503003785957,
+  "initial_gas_mm3": 2.194809574088217e-05,
+  "structural_handoff_verified": false,
+  "notes": "CFD-compatible solid complement of the SAME prescribed G12 fluid cavity, including both endpoint channels and enlarged left gas vent. Different from the frozen Mechanical G12 scaffold. Solid and fluid inventories are separate; no overlap by OCC intersections."
+}

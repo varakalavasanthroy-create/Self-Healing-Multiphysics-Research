@@ -1,0 +1,26 @@
+{
+  "agent": "RAG_EXTRACTION",
+  "assumptions": [],
+  "coverage": {
+    "complete": true,
+    "duplicate_files": 0,
+    "failed_files": 0,
+    "indexed_unique_documents": 39,
+    "selected_files": 39
+  },
+  "diagnostics": [],
+  "equations": [],
+  "limitations": [
+    "Candidates require human review of original article, units and applicability.",
+    "Markdown references cite extracted text lines; original PDF pages are unknown unless a PDF was indexed.",
+    "Offline scalar extraction accepts explicit symbol=value expressions; prose tables and damaged OCR remain unextracted."
+  ],
+  "mode": "DETERMINISTIC_LOCAL_RAG",
+  "parameters": [],
+  "query": "qxzzunmatchabletokenxy",
+  "records": [],
+  "rejected_candidates": [],
+  "requested_material": null,
+  "retrieved_passage_ids": [],
+  "status": "NO_EVIDENCE"
+}

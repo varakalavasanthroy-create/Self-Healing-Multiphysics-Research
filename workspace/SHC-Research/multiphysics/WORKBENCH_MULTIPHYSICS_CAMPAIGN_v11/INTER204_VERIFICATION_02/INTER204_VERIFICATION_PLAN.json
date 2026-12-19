@@ -1,0 +1,67 @@
+{
+  "scope": "Native pure Mode I zero-thickness element verification using two kinematically translated quadratic tetrahedra. No target material calibration and no G01 growth inference.",
+  "label": "Mode I INTER204 law verification",
+  "matrix_E_Pa": 3400000000.0,
+  "matrix_nu": 0.35,
+  "conditional_KIc_Pa_sqrt_m": 550000.0,
+  "conditional_normal_traction_Pa": 39000000.0,
+  "normal_energy_J_per_m2": 78.0716911764706,
+  "initial_to_final_opening_ratio": 2.5e-05,
+  "peak_opening_m": 1.000919117647059e-10,
+  "final_opening_m": 4.0036764705882355e-06,
+  "interface_area_m2": 8.000000000000001e-10,
+  "tangential_placeholders": "Same stiffness scale, no calibrated tangential law. Zero tangential jumps imposed.",
+  "native_load_knots_time_s_and_opening_m": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.2,
+      5.004595588235295e-11
+    ],
+    [
+      0.3,
+      1.000919117647059e-10
+    ],
+    [
+      0.4,
+      1.0009191176470589e-06
+    ],
+    [
+      0.55,
+      2.0018382352941177e-06
+    ],
+    [
+      0.65,
+      1.0009191176470589e-06
+    ],
+    [
+      0.75,
+      2.0018382352941177e-06
+    ],
+    [
+      0.9,
+      4.0036764705882355e-06
+    ],
+    [
+      1.0,
+      4.404044117647059e-06
+    ]
+  ],
+  "native_substeps": 40,
+  "frozen_verification": {
+    "max_normal_reaction_error_over_peak": 0.005,
+    "max_force_balance_error_over_peak": 5e-05,
+    "max_relative_total_energy_error": 0.005,
+    "max_tangential_reaction_over_peak": 5e-05,
+    "max_opening_error_m": 1e-11,
+    "expected_complete_substeps": 40
+  },
+  "hashes": {
+    "inter204_support.cdb": "93a3027797b77b8aa0f9f20f91ea77e1834e9b57edc91fd1bca896dbf82ec7e6",
+    "inter204_mode_I.inp": "cba0959a2cca187832ee0b14940e48092a06cc31887e7eb0b9fb0d2f6ba7e478"
+  },
+  "first_attempt_cdb_sha256": "070fd38b5bb4242a496756173ac2cacf3757e81a7191583d99c908eb35456f5f",
+  "first_attempt_blocked_file_rejection": "../INTER204_VERIFICATION/WORKBENCH_CONFIGURATION.log"
+}

@@ -1,0 +1,158 @@
+{
+  "root": "C:/Users/Admin/Desktop/vasanth_25mem4r27/build/research",
+  "papers": [
+    {
+      "n": 1,
+      "authors": "S. R. White et al.",
+      "title": "Autonomic healing of polymer composites",
+      "journal": "Nature",
+      "vol": "409",
+      "pages": "794–797",
+      "year": 2001,
+      "doi": "10.1038/35057232",
+      "source": "http://autonomic.beckman.illinois.edu/files/publications_papers/2001_White_Autonomic_Healing.pdf",
+      "figures": [
+        {
+          "file": "white_fig1.png",
+          "caption": "Source: White et al. [1], Fig. 1. Crack-triggered agent release and polymerisation."
+        },
+        {
+          "file": "white_fig4a.png",
+          "caption": "Source: White et al. [1], Fig. 4a. TDCB load–displacement response."
+        },
+        {
+          "file": "white_fig4b.png",
+          "caption": "Source: White et al. [1], Fig. 4b. Poly(DCPD) film at the healed interface."
+        }
+      ],
+      "summary": "Aim: Demonstrate autonomous crack repair. Method: DCPD capsules and Grubbs’ catalyst in epoxy; fracture tests. Findings: Up to 75% toughness recovery under reported conditions. Relevance: Establishes the physical healing mechanism.",
+      "verified": "p.796 representative specimen ~75%; four independently prepared samples average 60%; 48h healing at room temperature. Do not imply all cracks activate all capsules. p.797 eta=healed/virgin KIC.",
+      "licence": "©2001 Macmillan Magazines Ltd, publisher copyright. No open licence indicated. Use figure attribution for the requested academic seminar; separate reproduction permission not obtained.",
+      "erratum": "10.1038/415817a corrects duplicated IR spectra in Fig.3b only. Figures1 and4 not affected."
+    },
+    {
+      "n": 2,
+      "authors": "J. D. Rule, N. R. Sottos and S. R. White",
+      "title": "Effect of microcapsule size on the performance of self-healing polymers",
+      "journal": "Polymer",
+      "vol": "48",
+      "issue": "12",
+      "pages": "3520–3529",
+      "year": 2007,
+      "doi": "10.1016/j.polymer.2007.04.008",
+      "source": "http://autonomic.beckman.illinois.edu/files/2007_Polymer_Jones.pdf",
+      "figures": [
+        {
+          "file": "rule_fig3a.png",
+          "caption": "Source: Rule et al. [2], Fig. 3a. Energy to failure versus capsule loading."
+        },
+        {
+          "file": "rule_fig3b.png",
+          "caption": "Source: Rule et al. [2], Fig. 3b. Peak load versus capsule loading."
+        },
+        {
+          "file": "rule_fig4a.png",
+          "caption": "Source: Rule et al. [2], Fig. 4a. Response versus calculated healing-agent delivery."
+        }
+      ],
+      "summary": "Aim: Link capsule size to healing. Method: Vary DCPD capsule diameter and weight fraction in epoxy. Findings: Agent delivery scales with diameter at fixed weight fraction; sufficient liquid is essential. Relevance: Select geometry and concentration together.",
+      "verified": "Abstract and section3 support linear delivered liquid volume per crack area versus capsule diameter at FIXED WEIGHT FRACTION. Fig3a/b studies 386,151,63 μm average capsule diameters. Do not restate at fixed volume fraction.",
+      "licence": "©2007 Elsevier Ltd, all rights reserved. Author-hosted original PDF. No open licence indicated; separate reproduction permission not obtained."
+    },
+    {
+      "n": 3,
+      "authors": "F. Ahangaran, M. Hayaty, A. H. Navarchian and F. Picchioni",
+      "title": "Micromechanical assessment of PMMA microcapsules containing epoxy and mercaptan as self-healing agents",
+      "journal": "Polymer Testing",
+      "vol": "64",
+      "pages": "330–336",
+      "year": 2017,
+      "doi": "10.1016/j.polymertesting.2017.10.014",
+      "source": "https://pure.rug.nl/ws/files/52733603/1_s2.0_S0142941817311935_main.pdf",
+      "figures": [
+        {
+          "file": "ahangaran_fig1ab.png",
+          "caption": "Source: Ahangaran et al. [3], Fig. 1a,b. Epoxy-loaded PMMA capsules."
+        },
+        {
+          "file": "ahangaran_fig4.png",
+          "caption": "Source: Ahangaran et al. [3], Fig. 4. Measured nanoindentation curves."
+        }
+      ],
+      "summary": "Aim: Measure PMMA shell properties. Method: Nanoindentation and Taguchi design for epoxy/mercaptan capsules. Findings: Modulus 2.386–3.495 GPa; hardness 0.064–0.219 GPa. Relevance: Bounds nominal shell properties, without formulation-specific calibration.",
+      "table": {
+        "headers": [
+          "Property",
+          "Published range",
+          "MATLAB input"
+        ],
+        "rows": [
+          [
+            "Elastic modulus",
+            "2.386–3.495 GPa",
+            "3.12 GPa"
+          ],
+          [
+            "Hardness",
+            "0.064–0.219 GPa",
+            "Not independently assigned"
+          ]
+        ]
+      },
+      "verified": "Ranges verified in abstract p.330 and Table4 p.333. Run values E/H:1 3.495±.525/.064±.021;2 2.682±1.318/.189±.105;3 3.282±1.593/.153±.060;4 2.386±.715/.219±.055 GPa. Means across formulations, not uncertainty limits. PMMA shell with epoxy prepolymer EC157 or PETMP; not DCPD.",
+      "licence": "©2017 Elsevier Ltd, all rights reserved. Repository copy distributed under Dutch Taverne provision; not CC reuse. Separate reproduction permission not obtained."
+    },
+    {
+      "n": 4,
+      "authors": "F. A. Gilabert, D. Garoz and W. Van Paepegem",
+      "title": "Macro- and micro-modeling of crack propagation in encapsulation-based self-healing materials: Application of XFEM and cohesive surface techniques",
+      "journal": "Materials & Design",
+      "vol": "130",
+      "pages": "459–478",
+      "year": 2017,
+      "doi": "10.1016/j.matdes.2017.05.050",
+      "source": "https://backoffice.biblio.ugent.be/download/8520889/8652424",
+      "figures": [
+        {
+          "file": "gilabert_fig19.png",
+          "caption": "Source: Gilabert et al. [4], Fig. 19. Capsule breakage (left) and interface debonding (right)."
+        },
+        {
+          "file": "gilabert_fig18.png",
+          "caption": "Source: Gilabert et al. [4], Fig. 18. Crack evolution with and without a precrack."
+        }
+      ],
+      "summary": "Aim: Model crack–capsule interaction. Method: Three-dimensional XFEM and cohesive surfaces. Findings: Geometry and interface strength govern competing shell rupture and debonding. Relevance: Supports independent finite-element verification; prescribed-load elasticity alone does not predict arbitrary crack paths.",
+      "verified": "Use Figs15–22, section4 polymer microscale model. Figures1–14 are macro concrete beam; avoid confusion. Fig19 is polymer microscale. tc/Re and interface strength varied. No quantitative agreement with MATLAB can be claimed absent matched benchmark.",
+      "licence": "©2017 Elsevier Ltd, all rights reserved. Repository-hosted publisher PDF. No open licence indicated; separate reproduction permission not obtained."
+    },
+    {
+      "n": 5,
+      "authors": "S. A. McDonald, S. B. Coban, N. R. Sottos and P. J. Withers",
+      "title": "Tracking capsule activation and crack healing in a microcapsule-based self-healing polymer",
+      "journal": "Scientific Reports",
+      "vol": "9",
+      "article": "17773",
+      "year": 2019,
+      "doi": "10.1038/s41598-019-54242-7",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6883056/",
+      "figures": [
+        {
+          "file": "mcdonald_fig3.png",
+          "caption": "Source: McDonald et al. [5], Fig. 3 (CC BY 4.0). Filled capsules: yellow; empty capsules/crack: grey; filled crack: red."
+        },
+        {
+          "file": "mcdonald_fig3_step2.png",
+          "caption": "Source: McDonald et al. [5], Fig. 3a–c, step 2 (cropped; CC BY 4.0)."
+        },
+        {
+          "file": "mcdonald_fig3c_step2.png",
+          "caption": "Source: McDonald et al. [5], Fig. 3c, step 2 (cropped; CC BY 4.0). Blue arrows: unfilled crack; yellow: further liquid discharge."
+        }
+      ],
+      "summary": "Aim: Observe capsule activation and liquid release. Method: Time-lapse synchrotron X-ray tomography. Findings: Rupture and gradual delivery are separately visible. Relevance: Validate activation and transport separately; this solvent system does not verify DCPD-ROMP.",
+      "verified": "Paper uses UF capsules with EPON862 resin dissolved in ethyl phenylacetate solvent; EPON828/DETA matrix. Fig3 depicts 0,45,90min progressive crack loading; 500μm scale bars. Figure3 caption explains red as filled/healed crack, no toughness recovery measurement here.",
+      "licence": "Creative Commons Attribution 4.0: https://creativecommons.org/licenses/by/4.0/ ; preserve citation, licence link and identify cropped panels."
+    }
+  ]
+}

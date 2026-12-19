@@ -1,0 +1,43 @@
+{
+  "gap_count": 7,
+  "archive_only_missing": 2,
+  "existing_not_ready": 5,
+  "items": [
+    {
+      "name": "headroom proxy",
+      "status": "UNAVAILABLE",
+      "reason": "MCP stats responds but configured127.0.0.1:8787 proxy unreachable"
+    },
+    {
+      "name": "research_database strict read-only tool",
+      "status": "NEEDS_CONFIGURATION",
+      "reason": "EvidenceStore constructor creates schema/WAL; protocol checked only; new readonly_sqlite_summary supplies bounded read-only alternative"
+    },
+    {
+      "name": "MATLAB MCP candidate",
+      "status": "REQUIRES_AUTHORIZATION",
+      "reason": "Binary exists; disabled candidate; configuredR2026a path exists; not launched"
+    },
+    {
+      "name": "Mechanical MCP candidate",
+      "status": "REQUIRES_AUTHORIZATION",
+      "reason": "Installed0.3.1; disabled; arbitrary scripting/model-changing/solve tools not exposed"
+    },
+    {
+      "name": "Fluent MCP candidate",
+      "status": "REQUIRES_AUTHORIZATION",
+      "reason": "Installed0.8.0; disabled; no solver startup"
+    },
+    {
+      "name": "GitHub MCP server",
+      "status": "MISSING_INSTALLED_INSTANCE",
+      "reason": "Source ZIP only; connected GitHub plugin is available alternative"
+    },
+    {
+      "name": "ANSYS Workbench MCP",
+      "status": "MISSING_INSTALLED_INSTANCE",
+      "reason": "Source ZIP only; no configured/installed MCP endpoint found"
+    }
+  ],
+  "scope": "Explicit optional/unready integration entries; excludes scientific calibration blockers and unrelated skills"
+}

@@ -1,0 +1,13 @@
+{
+  "time_s": 1.65e-08,
+  "fixed_vent_parent_support_count": 132,
+  "coarse_abs_vent_defect_kg_s_per_m": 7.516245838265415e-07,
+  "fine_child_abs_vent_defect_kg_s_per_m": 0.00023515365129625888,
+  "coarse_defect_common_parent_support_kg_s_per_m": 7.516245859486287e-07,
+  "fine_conservative_aggregate_common_support_kg_s_per_m": 6.334114491500001e-07,
+  "coarse_global_L1_kg_s_per_m": 7.516272939567802e-07,
+  "fine_global_L1_kg_s_per_m": 0.00039763925820195426,
+  "fine_global_L1_after_parent_aggregation_kg_s_per_m": 6.334141571581345e-07,
+  "common_parent_defect_ratio": 0.8427231639190843,
+  "note": "Native face flux plus actual density storage. Conservative aggregation can hide opposite-signed errors among refined children."
+}

@@ -1,0 +1,15 @@
+import os
+from traceback import format_exc
+
+with open(os.path.join(folder, "linked_models.log"), "w") as log:
+    for label, system in (("hertz", h), ("prism_refresh", p)):
+        container = system.GetContainer(ComponentName="Model")
+        try:
+            system.GetComponent(Name="Model").Refresh()
+            container.SendCommand(Language="Python", Command=
+                "stage_path=%r; benchmark=%r; execfile(%r)" %
+                (folder, label, os.path.join(folder, "inspect_mechanical.py")))
+            log.write("INSPECTED " + label + "\n")
+        except Exception:
+            log.write(format_exc())
+    Save(Overwrite=True)

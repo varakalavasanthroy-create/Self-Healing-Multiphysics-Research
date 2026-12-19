@@ -1,0 +1,26 @@
+{
+  "level": 1,
+  "nodes": 254589,
+  "elements": 175663,
+  "units": "SI",
+  "diameter_m": 0.00017999999999999998,
+  "thickness_m": 1.7999999999999895e-06,
+  "L_m": 0.00031256382472068267,
+  "tip_m": -9.6e-05,
+  "tip_to_capsule_m": 6.00000000000001e-06,
+  "occ_volume_mm3": {
+    "1": 0.027482652533603505,
+    "2": 0.00017957775891068364
+  },
+  "mesh_volume_m3": {
+    "1": 2.7489416950776785e-11,
+    "2": 1.794497378787711e-13
+  },
+  "core_volume_m3": 2.8674139042372263e-12,
+  "cavity_nodes": 9650,
+  "crack_pairs": 2909,
+  "front_nodes": 315,
+  "core_representation": "HSFLD242 sealed uniform-pressure cavity; K=2GPa ASSUMED; tensile states require cavitation gate",
+  "shape": "G01_180um_not_legacy_40um",
+  "order": "straight-sided quadratic; geometry-facet error must converge"
+}

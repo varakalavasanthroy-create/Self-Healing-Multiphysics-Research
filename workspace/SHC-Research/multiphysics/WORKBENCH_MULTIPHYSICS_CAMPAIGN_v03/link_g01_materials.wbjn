@@ -1,0 +1,23 @@
+import os
+import traceback
+
+v03=r"C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\multiphysics\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v03"
+with open(os.path.join(v03,"Workbench_G01_material_transfer.log"),"w") as log:
+    analysis=next(s for s in GetAllSystems() if s.DisplayText=="G01 C01 M1 fixed-crack solid mesh review")
+    source=next(s for s in GetAllSystems() if s.DisplayText.startswith("G01 L0 original"))
+    try:
+        material=analysis.GetComponent(Name="Engineering Data")
+        source.GetComponent(Name="Setup").TransferData(TargetComponent=material)
+        material.Update(AllDependencies=True)
+        analysis.GetComponent(Name="Model").Update(AllDependencies=True)
+        Save(Overwrite=True)
+        log.write("Transferred native material definitions and refreshed the model.\n")
+        log.flush()
+        analysis.GetContainer(ComponentName="Model").SendCommand(Language="Python",
+            Command="v03=%r; execfile(%r)" % (v03,os.path.join(v03,"check_g01_materials.py")))
+        Save(Overwrite=True)
+        archive=os.path.join(v03,"G01_Mode_I_V03_Reviewed.wbpz")
+        if not os.path.exists(archive):
+            Archive(FilePath=archive,IncludeExternalImportedFiles=True,IncludeSkippedFiles=True,IncludeUserFiles=True)
+    except Exception:
+        log.write(traceback.format_exc())

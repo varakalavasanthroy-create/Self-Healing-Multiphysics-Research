@@ -1,0 +1,33 @@
+{
+  "call": {
+    "name": "evaluate_matlab_code",
+    "arguments": {
+      "project_path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10",
+      "code": "matlab_v10_pmma();"
+    }
+  },
+  "protocol": "2025-11-25",
+  "response": {
+    "_meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"matlab_version\":\"26.1.0.3346908 (R2026a) Update 5\",\"shell_family\":\"PMMA\",\"actual_shell_tensile_stress_V09_Pa\":1.7637967253152479E+6,\"shell_pressure_only_inner_hoop_Pa\":-1.3771658327775884E+6,\"pressure_only_compliance_increase_lower_modulus\":0.30762782900251473,\"bulk_PMMA_compared_UTS_Pa\":5.35E+7,\"bulk_PMMA_compared_KIc_Pa_sqrt_m\":1.62E+6,\"bulk_PMMA_compared_GIc_J_m2\":899.79428571428571,\"interface_test_comparator_G1c_J_m2\":47.3,\"terminal_V09_shell_peak_fraction_of_coupon_UTS\":0.03296816309000463,\"liquid_modulus_retained_Pa\":1.5E+9,\"liquid_density_retained_kg_m3\":970,\"liquid_equivalent_sound_speed_m_s\":1243.5400084345174,\"bulk_property_source\":\"https://www.mdpi.com/2073-4360/15/11/2454\",\"scope\":\"Unconfined pressure-only sphere equation and laboratory coupon comparators. Neither establishes the actual shell tensile failure, interface traction law, or liquid modulus.\"}\n",
+        "annotations": null,
+        "_meta": null
+      }
+    ],
+    "structuredContent": null,
+    "isError": false,
+    "resultType": "complete"
+  },
+  "input_sha256": {
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/matlab_v10_pmma.m": "566e442b46cbffa31d54783d9044348cde0c54b33a0c7ccb35c31880f92aacd7",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/MECHANICAL_V09_READBACK.json": "d36227b6d8c7de12806f20dd172633b0aa7a07e00b3ebebbbb05ed011f08598c",
+    "models/analytical-v1/engineering_enhancement/framework/+shm/+mechanics/thickSpherePressure.m": "79a0e50dd3edda2321d2cbb5476f21e7e334aedf49202e0b0cdcd7a3ad46294e"
+  },
+  "inputs_unchanged": true,
+  "available_ram_bytes": 12254789632,
+  "competing_solver_processes": [],
+  "result_sha256": "b65259efbfe023aa9781094838f90829f9157dfb7e4405a49ae92725dddf6ce4"
+}

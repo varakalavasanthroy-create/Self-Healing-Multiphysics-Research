@@ -1,0 +1,758 @@
+﻿[
+    {
+        "Slide":  1,
+        "Name":  "Title",
+        "Font":  "Times New Roman",
+        "FontSize":  36,
+        "Height":  88.5,
+        "BoundHeight":  86.4,
+        "Text":  "Analytical and Simulation Analysis of\rMicrocapsule-Based Self-Healing Polymer Composites"
+    },
+    {
+        "Slide":  1,
+        "Name":  "SlideNumber",
+        "Font":  "Times New Roman",
+        "FontSize":  12,
+        "Height":  18.75,
+        "BoundHeight":  14.4,
+        "Text":  "1"
+    },
+    {
+        "Slide":  1,
+        "Name":  "Identity",
+        "Font":  "Times New Roman",
+        "FontSize":  17,
+        "Height":  71.25,
+        "BoundHeight":  61.2,
+        "Text":  "Varakala Vasanth Roy (25MEM4R27) · M.Tech Machine Design\rSupervisor: Dr. Satish Ben · Department of Mechanical Engineering\rNational Institute of Technology Warangal"
+    },
+    {
+        "Slide":  1,
+        "Name":  "Motivation",
+        "Font":  "Times New Roman",
+        "FontSize":  24,
+        "Height":  161.25,
+        "BoundHeight":  144,
+        "Text":  "Internal microcracks weaken polymer composites.\r\rInaccessible damage is difficult to repair.\r\rEmbedded microcapsules enable local repair."
+    },
+    {
+        "Slide":  1,
+        "Name":  "ResearchQuestion",
+        "Font":  "Times New Roman",
+        "FontSize":  24,
+        "Height":  86.25,
+        "BoundHeight":  86.4,
+        "Text":  "Can microcapsule geometry and mechanical properties be selected to promote crack-triggered healing?"
+    },
+    {
+        "Slide":  1,
+        "Name":  "Source",
+        "Font":  "Times New Roman",
+        "FontSize":  14,
+        "Height":  33,
+        "BoundHeight":  33.6,
+        "Text":  "Source: White et al. [1], Fig. 1.\rCrack-triggered release and polymerisation."
+    },
+    {
+        "Slide":  1,
+        "Name":  "Takeaway",
+        "Font":  "Times New Roman",
+        "FontSize":  18,
+        "Height":  22.5,
+        "BoundHeight":  21.6,
+        "Text":  "Local repair can reach inaccessible internal damage."
+    },
+    {
+        "Slide":  2,
+        "Name":  "Title",
+        "Font":  "Times New Roman",
+        "FontSize":  32,
+        "Height":  45,
+        "BoundHeight":  38.4,
+        "Text":  "Microcapsule-Based Autonomous Healing Mechanism"
+    },
+    {
+        "Slide":  2,
+        "Name":  "SlideNumber",
+        "Font":  "Times New Roman",
+        "FontSize":  12,
+        "Height":  18.75,
+        "BoundHeight":  14.4,
+        "Text":  "2"
+    },
+    {
+        "Slide":  2,
+        "Name":  "Regions",
+        "Font":  "Times New Roman",
+        "FontSize":  25,
+        "Height":  127.5,
+        "BoundHeight":  150,
+        "Text":  "1. Polymer matrix\r\r2. Protective capsule shell\r\r3. Encapsulated healing agent"
+    },
+    {
+        "Slide":  2,
+        "Name":  "Eq_recovery",
+        "Font":  "Times New Roman",
+        "FontSize":  26,
+        "Height":  36,
+        "BoundHeight":  31.2,
+        "Text":  "ηK = KI,healed / KI,virgin"
+    },
+    {
+        "Slide":  2,
+        "Name":  "RecoveryDefinition",
+        "Font":  "Times New Roman",
+        "FontSize":  20,
+        "Height":  48.75,
+        "BoundHeight":  48,
+        "Text":  "Matched Mode I fracture recovery;\rnotation follows the seminar report [P]."
+    },
+    {
+        "Slide":  2,
+        "Name":  "Chemistry",
+        "Font":  "Times New Roman",
+        "FontSize":  22,
+        "Height":  52.5,
+        "BoundHeight":  52.8,
+        "Text":  "Published example [1]: DCPD + Grubbs catalyst\rRing-opening metathesis polymerisation (ROMP)"
+    },
+    {
+        "Slide":  2,
+        "Name":  "Source",
+        "Font":  "Times New Roman",
+        "FontSize":  14,
+        "Height":  33,
+        "BoundHeight":  33.6,
+        "Text":  "Source: MATLAB Engineering Report [P], §1; ti.pdf, p. 203.\rShell (orange), liquid core (blue); surrounding matrix."
+    },
+    {
+        "Slide":  2,
+        "Name":  "Sequence",
+        "Font":  "Times New Roman",
+        "FontSize":  22,
+        "Height":  56.25,
+        "BoundHeight":  52.8,
+        "Text":  "Crack initiation → capsule encounter → shell rupture → agent release\r→ polymerisation → potential mechanical recovery"
+    },
+    {
+        "Slide":  2,
+        "Name":  "Conditionality",
+        "Font":  "Times New Roman",
+        "FontSize":  20,
+        "Height":  26.25,
+        "BoundHeight":  24,
+        "Text":  "Each step is conditional: an encounter alone does not establish rupture or healing."
+    },
+    {
+        "Slide":  2,
+        "Name":  "Outline",
+        "Font":  "Times New Roman",
+        "FontSize":  15,
+        "Height":  21,
+        "BoundHeight":  18,
+        "Text":  "Outline: Introduction • Problem and methodology • Five-paper literature review • Implications and references"
+    },
+    {
+        "Slide":  3,
+        "Name":  "Title",
+        "Font":  "Times New Roman",
+        "FontSize":  32,
+        "Height":  45,
+        "BoundHeight":  38.4,
+        "Text":  "Predicting Microcapsule Activation and Healing Performance"
+    },
+    {
+        "Slide":  3,
+        "Name":  "SlideNumber",
+        "Font":  "Times New Roman",
+        "FontSize":  12,
+        "Height":  18.75,
+        "BoundHeight":  14.4,
+        "Text":  "3"
+    },
+    {
+        "Slide":  3,
+        "Name":  "Problem",
+        "Font":  "Times New Roman",
+        "FontSize":  23,
+        "Height":  62.25,
+        "BoundHeight":  55.2,
+        "Text":  "Protect the agent in processing; enable crack-triggered rupture."
+    },
+    {
+        "Slide":  3,
+        "Name":  "Objectives",
+        "Font":  "Times New Roman",
+        "FontSize":  22,
+        "Height":  84,
+        "BoundHeight":  79.2,
+        "Text":  "Objectives: shell stresses; encounter and rupture; geometry and concentration; delivery and curing; constrained design screening."
+    },
+    {
+        "Slide":  3,
+        "Name":  "Eq_geometry",
+        "Font":  "Times New Roman",
+        "FontSize":  25,
+        "Height":  33,
+        "BoundHeight":  30,
+        "Text":  "a = D/2 − h"
+    },
+    {
+        "Slide":  3,
+        "Name":  "Eq_stress",
+        "Font":  "Times New Roman",
+        "FontSize":  25,
+        "Height":  33,
+        "BoundHeight":  30,
+        "Text":  "p = KI / √(2πr)"
+    },
+    {
+        "Slide":  3,
+        "Name":  "Eq_weibull",
+        "Font":  "Times New Roman",
+        "FontSize":  25,
+        "Height":  33,
+        "BoundHeight":  30,
+        "Text":  "Pr = 1 − exp(−H)"
+    },
+    {
+        "Slide":  3,
+        "Name":  "VariableDefinitions",
+        "Font":  "Times New Roman",
+        "FontSize":  17,
+        "Height":  41.25,
+        "BoundHeight":  40.8,
+        "Text":  "a: core radius; D: diameter; h: shell thickness\rp: Mode I stress scale; H: Weibull hazard"
+    },
+    {
+        "Slide":  3,
+        "Name":  "Peak",
+        "Font":  "Times New Roman",
+        "FontSize":  20,
+        "Height":  42.75,
+        "BoundHeight":  48,
+        "Text":  "MATLAB analytical peak: 16.8009 MPa\rInner shell surface; specified near-tip loading case"
+    },
+    {
+        "Slide":  3,
+        "Name":  "Source",
+        "Font":  "Times New Roman",
+        "FontSize":  14,
+        "Height":  35.25,
+        "BoundHeight":  33.6,
+        "Text":  "Source: MATLAB Engineering Report [P], §15.1, Fig. 6 (near-tip panel).\rNominal D = 40.28 µm; h = 2.38 µm. Calculation, not a measurement."
+    },
+    {
+        "Slide":  3,
+        "Name":  "Workflow",
+        "Font":  "Times New Roman",
+        "FontSize":  18,
+        "Height":  63.75,
+        "BoundHeight":  64.8,
+        "Text":  "Geometry → MATLAB elasticity → rupture\r→ population/design → transport/curing\r→ validation"
+    },
+    {
+        "Slide":  3,
+        "Name":  "Status",
+        "Font":  "Times New Roman",
+        "FontSize":  19,
+        "Height":  39.75,
+        "BoundHeight":  45.6,
+        "Text":  "Completed: MATLAB mechanics, rupture/population/design screening; synthetic cure/inference.\rNext: matched ANSYS/Fluent verification and physical validation; benchmark trials exist."
+    },
+    {
+        "Slide":  4,
+        "Name":  "Title",
+        "Font":  "Times New Roman",
+        "FontSize":  32,
+        "Height":  45,
+        "BoundHeight":  38.4,
+        "Text":  "Paper 1: Autonomic Healing of Polymer Composites"
+    },
+    {
+        "Slide":  4,
+        "Name":  "SlideNumber",
+        "Font":  "Times New Roman",
+        "FontSize":  12,
+        "Height":  18.75,
+        "BoundHeight":  14.4,
+        "Text":  "4"
+    },
+    {
+        "Slide":  4,
+        "Name":  "Bibliography",
+        "Font":  "Times New Roman",
+        "FontSize":  17,
+        "Height":  24,
+        "BoundHeight":  20.4,
+        "Text":  "S. R. White et al., Nature, vol. 409, pp. 794–797, 2001. [1]"
+    },
+    {
+        "Slide":  4,
+        "Name":  "Aim",
+        "Font":  "Times New Roman",
+        "FontSize":  22,
+        "Height":  26.25,
+        "BoundHeight":  26.4,
+        "Text":  "Aim: Demonstrate autonomous crack repair in a structural polymer."
+    },
+    {
+        "Slide":  4,
+        "Name":  "Method",
+        "Font":  "Times New Roman",
+        "FontSize":  22,
+        "Height":  26.25,
+        "BoundHeight":  26.4,
+        "Text":  "Method: DCPD microcapsules and catalyst in epoxy; fracture experiments."
+    },
+    {
+        "Slide":  4,
+        "Name":  "Findings",
+        "Font":  "Times New Roman",
+        "FontSize":  22,
+        "Height":  31.5,
+        "BoundHeight":  26.4,
+        "Text":  "Findings: Catalytic polymerisation; up to 75% toughness recovery under the reported conditions."
+    },
+    {
+        "Slide":  4,
+        "Name":  "FigCaption1",
+        "Font":  "Times New Roman",
+        "FontSize":  14,
+        "Height":  33.75,
+        "BoundHeight":  33.6,
+        "Text":  "Source: White et al. [1], Fig. 4(a).\rVirgin and self-healed load–displacement response."
+    },
+    {
+        "Slide":  4,
+        "Name":  "FigCaption2",
+        "Font":  "Times New Roman",
+        "FontSize":  14,
+        "Height":  33.75,
+        "BoundHeight":  33.6,
+        "Text":  "Source: White et al. [1], Fig. 4(b).\rPolymer film on the healed fracture surface; scale bar 500 µm."
+    },
+    {
+        "Slide":  4,
+        "Name":  "Relevance",
+        "Font":  "Times New Roman",
+        "FontSize":  19,
+        "Height":  22.5,
+        "BoundHeight":  22.8,
+        "Text":  "Relevance: physical basis for capsule activation, ROMP curing and fracture recovery."
+    },
+    {
+        "Slide":  5,
+        "Name":  "Title",
+        "Font":  "Times New Roman",
+        "FontSize":  32,
+        "Height":  45,
+        "BoundHeight":  38.4,
+        "Text":  "Paper 2: Microcapsule Size and Healing Performance"
+    },
+    {
+        "Slide":  5,
+        "Name":  "SlideNumber",
+        "Font":  "Times New Roman",
+        "FontSize":  12,
+        "Height":  18.75,
+        "BoundHeight":  14.4,
+        "Text":  "5"
+    },
+    {
+        "Slide":  5,
+        "Name":  "Bibliography",
+        "Font":  "Times New Roman",
+        "FontSize":  17,
+        "Height":  24,
+        "BoundHeight":  20.4,
+        "Text":  "J. D. Rule, N. R. Sottos and S. R. White, Polymer, vol. 48, no. 12, pp. 3520–3529, 2007. [2]"
+    },
+    {
+        "Slide":  5,
+        "Name":  "Aim",
+        "Font":  "Times New Roman",
+        "FontSize":  22,
+        "Height":  26.25,
+        "BoundHeight":  26.4,
+        "Text":  "Aim: Relate capsule diameter and crack size to agent supply and recovery."
+    },
+    {
+        "Slide":  5,
+        "Name":  "Method",
+        "Font":  "Times New Roman",
+        "FontSize":  22,
+        "Height":  26.25,
+        "BoundHeight":  26.4,
+        "Text":  "Method: Compare DCPD capsule sizes and weight fractions in epoxy."
+    },
+    {
+        "Slide":  5,
+        "Name":  "Findings",
+        "Font":  "Times New Roman",
+        "FontSize":  22,
+        "Height":  26.25,
+        "BoundHeight":  26.4,
+        "Text":  "Findings: At fixed weight fraction, delivered liquid per crack area scales with diameter."
+    },
+    {
+        "Slide":  5,
+        "Name":  "SupplyCaveat",
+        "Font":  "Times New Roman",
+        "FontSize":  22,
+        "Height":  25.5,
+        "BoundHeight":  26.4,
+        "Text":  "Insufficient liquid limits recovery; select size and concentration together."
+    },
+    {
+        "Slide":  5,
+        "Name":  "FigCaption",
+        "Font":  "Times New Roman",
+        "FontSize":  14,
+        "Height":  21.75,
+        "BoundHeight":  16.8,
+        "Text":  "Source: Rule et al. [2], Fig. 3(a,b). Healed energy to failure and peak load versus capsule loading (wt%)."
+    },
+    {
+        "Slide":  5,
+        "Name":  "Eq_core",
+        "Font":  "Times New Roman",
+        "FontSize":  21,
+        "Height":  32.25,
+        "BoundHeight":  25.2,
+        "Text":  "Project geometry:  Vcore = 4πa3/3;    φ = nπD3/6"
+    },
+    {
+        "Slide":  5,
+        "Name":  "Relevance",
+        "Font":  "Times New Roman",
+        "FontSize":  17,
+        "Height":  39,
+        "BoundHeight":  81.6,
+        "Text":  "Relevance: jointly screen D, h and number density n.\rWeight-fraction evidence does not establish a volume-fraction law."
+    },
+    {
+        "Slide":  6,
+        "Name":  "Title",
+        "Font":  "Times New Roman",
+        "FontSize":  32,
+        "Height":  45,
+        "BoundHeight":  38.4,
+        "Text":  "Paper 3: Micromechanical Properties of PMMA Microcapsules"
+    },
+    {
+        "Slide":  6,
+        "Name":  "SlideNumber",
+        "Font":  "Times New Roman",
+        "FontSize":  12,
+        "Height":  18.75,
+        "BoundHeight":  14.4,
+        "Text":  "6"
+    },
+    {
+        "Slide":  6,
+        "Name":  "Bibliography",
+        "Font":  "Times New Roman",
+        "FontSize":  17,
+        "Height":  24,
+        "BoundHeight":  20.4,
+        "Text":  "F. Ahangaran, M. Hayaty, A. H. Navarchian and F. Picchioni, Polymer Testing, vol. 64, pp. 330–336, 2017. [3]"
+    },
+    {
+        "Slide":  6,
+        "Name":  "Aim",
+        "Font":  "Times New Roman",
+        "FontSize":  22,
+        "Height":  26.25,
+        "BoundHeight":  26.4,
+        "Text":  "Aim: Measure the mechanical response of PMMA capsule shells."
+    },
+    {
+        "Slide":  6,
+        "Name":  "Method",
+        "Font":  "Times New Roman",
+        "FontSize":  22,
+        "Height":  26.25,
+        "BoundHeight":  26.4,
+        "Text":  "Method: Nanoindentation and experimental design; epoxy or mercaptan cores."
+    },
+    {
+        "Slide":  6,
+        "Name":  "Findings",
+        "Font":  "Times New Roman",
+        "FontSize":  22,
+        "Height":  26.25,
+        "BoundHeight":  26.4,
+        "Text":  "Findings: Shell response depends on PMMA molecular weight and core type."
+    },
+    {
+        "Slide":  6,
+        "Name":  "CalibrationCaveat",
+        "Font":  "Times New Roman",
+        "FontSize":  21,
+        "Height":  67.5,
+        "BoundHeight":  75.6,
+        "Text":  "The nominal 3.12 GPa lies within the literature range.\rThis is not formulation-specific calibration."
+    },
+    {
+        "Slide":  6,
+        "Name":  "FigCaption",
+        "Font":  "Times New Roman",
+        "FontSize":  14,
+        "Height":  33,
+        "BoundHeight":  33.6,
+        "Text":  "Source: Ahangaran et al. [3], Fig. 4.\rEpoxy-filled and mercaptan-filled PMMA capsule indentation."
+    },
+    {
+        "Slide":  6,
+        "Name":  "Relevance",
+        "Font":  "Times New Roman",
+        "FontSize":  19,
+        "Height":  22.5,
+        "BoundHeight":  22.8,
+        "Text":  "Relevance: literature reference for elastic shell inputs; modulus does not determine fracture strength."
+    },
+    {
+        "Slide":  7,
+        "Name":  "Title",
+        "Font":  "Times New Roman",
+        "FontSize":  32,
+        "Height":  45,
+        "BoundHeight":  38.4,
+        "Text":  "Paper 4: Crack–Capsule Interaction and Fracture Modelling"
+    },
+    {
+        "Slide":  7,
+        "Name":  "SlideNumber",
+        "Font":  "Times New Roman",
+        "FontSize":  12,
+        "Height":  18.75,
+        "BoundHeight":  14.4,
+        "Text":  "7"
+    },
+    {
+        "Slide":  7,
+        "Name":  "Bibliography",
+        "Font":  "Times New Roman",
+        "FontSize":  17,
+        "Height":  24,
+        "BoundHeight":  20.4,
+        "Text":  "F. A. Gilabert, D. Garoz and W. Van Paepegem, Materials \u0026 Design, vol. 130, pp. 459–478, 2017. [4]"
+    },
+    {
+        "Slide":  7,
+        "Name":  "Aim",
+        "Font":  "Times New Roman",
+        "FontSize":  22,
+        "Height":  26.25,
+        "BoundHeight":  26.4,
+        "Text":  "Aim: Predict polymer crack–capsule interaction."
+    },
+    {
+        "Slide":  7,
+        "Name":  "Method",
+        "Font":  "Times New Roman",
+        "FontSize":  22,
+        "Height":  26.25,
+        "BoundHeight":  26.4,
+        "Text":  "Method: Three-dimensional XFEM and cohesive surfaces."
+    },
+    {
+        "Slide":  7,
+        "Name":  "Findings",
+        "Font":  "Times New Roman",
+        "FontSize":  22,
+        "Height":  26.25,
+        "BoundHeight":  26.4,
+        "Text":  "Findings: Geometry and interface strength govern competing rupture and debonding."
+    },
+    {
+        "Slide":  7,
+        "Name":  "Eq_equilibrium",
+        "Font":  "Times New Roman",
+        "FontSize":  25,
+        "Height":  33.75,
+        "BoundHeight":  30,
+        "Text":  "∇·σ = 0"
+    },
+    {
+        "Slide":  7,
+        "Name":  "Eq_elasticity",
+        "Font":  "Times New Roman",
+        "FontSize":  24,
+        "Height":  33.75,
+        "BoundHeight":  28.8,
+        "Text":  "σ = λ tr(ε)I + 2Gε"
+    },
+    {
+        "Slide":  7,
+        "Name":  "AnalyticalScope",
+        "Font":  "Times New Roman",
+        "FontSize":  21,
+        "Height":  95.25,
+        "BoundHeight":  151.2,
+        "Text":  "MATLAB: prescribed-load elasticity.\rArbitrary crack paths and interface\rdebonding require separate modelling."
+    },
+    {
+        "Slide":  7,
+        "Name":  "FigCaption",
+        "Font":  "Times New Roman",
+        "FontSize":  14,
+        "Height":  33.75,
+        "BoundHeight":  33.6,
+        "Text":  "Source: Gilabert et al. [4], Fig. 19. Polymer microcapsule model.\rShell breakage (left) and interface debonding (right)."
+    },
+    {
+        "Slide":  7,
+        "Name":  "Relevance",
+        "Font":  "Times New Roman",
+        "FontSize":  19,
+        "Height":  22.5,
+        "BoundHeight":  22.8,
+        "Text":  "Relevance: matched finite-element verification; quantitative agreement is not yet established."
+    },
+    {
+        "Slide":  8,
+        "Name":  "Title",
+        "Font":  "Times New Roman",
+        "FontSize":  32,
+        "Height":  45,
+        "BoundHeight":  38.4,
+        "Text":  "Paper 5: Capsule Activation and Crack Healing"
+    },
+    {
+        "Slide":  8,
+        "Name":  "SlideNumber",
+        "Font":  "Times New Roman",
+        "FontSize":  12,
+        "Height":  18.75,
+        "BoundHeight":  14.4,
+        "Text":  "8"
+    },
+    {
+        "Slide":  8,
+        "Name":  "Bibliography",
+        "Font":  "Times New Roman",
+        "FontSize":  17,
+        "Height":  24,
+        "BoundHeight":  20.4,
+        "Text":  "S. A. McDonald, S. B. Coban, N. R. Sottos and P. J. Withers, Scientific Reports, vol. 9, art. 17773, 2019. [5]"
+    },
+    {
+        "Slide":  8,
+        "Name":  "Aim",
+        "Font":  "Times New Roman",
+        "FontSize":  22,
+        "Height":  26.25,
+        "BoundHeight":  26.4,
+        "Text":  "Aim: Observe activation and liquid release."
+    },
+    {
+        "Slide":  8,
+        "Name":  "Method",
+        "Font":  "Times New Roman",
+        "FontSize":  22,
+        "Height":  26.25,
+        "BoundHeight":  26.4,
+        "Text":  "Method: Time-lapse synchrotron phase-contrast CT."
+    },
+    {
+        "Slide":  8,
+        "Name":  "Findings",
+        "Font":  "Times New Roman",
+        "FontSize":  22,
+        "Height":  45,
+        "BoundHeight":  52.8,
+        "Text":  "Findings: Rupture and crack filling can be tracked separately."
+    },
+    {
+        "Slide":  8,
+        "Name":  "ChemistryCaveat",
+        "Font":  "Times New Roman",
+        "FontSize":  20,
+        "Height":  26.25,
+        "BoundHeight":  24,
+        "Text":  "Solvent-based system; not DCPD-ROMP verification."
+    },
+    {
+        "Slide":  8,
+        "Name":  "FigCaption",
+        "Font":  "Times New Roman",
+        "FontSize":  14,
+        "Height":  37.5,
+        "BoundHeight":  50.4,
+        "Text":  "Source: McDonald et al. [5], Fig. 3(c), step 2 (cropped).\rBlue: unfilled crack; yellow: further discharge.\rScale bar 500 µm; CC BY 4.0."
+    },
+    {
+        "Slide":  8,
+        "Name":  "ResearchRelevance",
+        "Font":  "Times New Roman",
+        "FontSize":  18,
+        "Height":  48.75,
+        "BoundHeight":  43.2,
+        "Text":  "Relevance: separate encounter, rupture, delivery and recovery.\rValidate mechanics and supply before predicting recovery."
+    },
+    {
+        "Slide":  8,
+        "Name":  "ReferencesHeading",
+        "Font":  "Times New Roman",
+        "FontSize":  19,
+        "Height":  22.5,
+        "BoundHeight":  22.8,
+        "Text":  "References"
+    },
+    {
+        "Slide":  8,
+        "Name":  "Reference_1",
+        "Font":  "Times New Roman",
+        "FontSize":  14,
+        "Height":  28.5,
+        "BoundHeight":  33.6,
+        "Text":  "[1] S. R. White, N. R. Sottos, P. H. Geubelle, J. S. Moore, M. R. Kessler, S. R. Sriram, E. N. Brown, and S. Viswanathan, “Autonomic healing of polymer composites,” Nature, vol. 409, pp. 794–797, 2001. doi: 10.1038/35057232."
+    },
+    {
+        "Slide":  8,
+        "Name":  "Reference_2",
+        "Font":  "Times New Roman",
+        "FontSize":  14,
+        "Height":  28.5,
+        "BoundHeight":  33.6,
+        "Text":  "[2] J. D. Rule, N. R. Sottos, and S. R. White, “Effect of microcapsule size on the performance of self-healing polymers,” Polymer, vol. 48, no. 12, pp. 3520–3529, 2007. doi: 10.1016/j.polymer.2007.04.008."
+    },
+    {
+        "Slide":  8,
+        "Name":  "Reference_3",
+        "Font":  "Times New Roman",
+        "FontSize":  14,
+        "Height":  28.5,
+        "BoundHeight":  33.6,
+        "Text":  "[3] F. Ahangaran, M. Hayaty, A. H. Navarchian, and F. Picchioni, “Micromechanical assessment of PMMA microcapsules containing epoxy and mercaptan as self-healing agents,” Polymer Testing, vol. 64, pp. 330–336, 2017. doi: 10.1016/j.polymertesting.2017.10.014."
+    },
+    {
+        "Slide":  8,
+        "Name":  "Reference_4",
+        "Font":  "Times New Roman",
+        "FontSize":  14,
+        "Height":  28.5,
+        "BoundHeight":  33.6,
+        "Text":  "[4] F. A. Gilabert, D. Garoz, and W. Van Paepegem, “Macro- and micro-modeling of crack propagation in encapsulation-based self-healing materials: Application of XFEM and cohesive surface techniques,” Materials \u0026 Design, vol. 130, pp. 459–478, 2017. doi: 10.1016/j.matdes.2017.05.050."
+    },
+    {
+        "Slide":  8,
+        "Name":  "Reference_5",
+        "Font":  "Times New Roman",
+        "FontSize":  14,
+        "Height":  28.5,
+        "BoundHeight":  33.6,
+        "Text":  "[5] S. A. McDonald, S. B. Coban, N. R. Sottos, and P. J. Withers, “Tracking capsule activation and crack healing in a microcapsule-based self-healing polymer,” Scientific Reports, vol. 9, art. 17773, 2019. doi: 10.1038/s41598-019-54242-7."
+    },
+    {
+        "Slide":  8,
+        "Name":  "Reference_6",
+        "Font":  "Times New Roman",
+        "FontSize":  14,
+        "Height":  28.5,
+        "BoundHeight":  33.6,
+        "Text":  "[P] V. V. Roy, MATLAB Engineering Report, §§1, 4, 15.1; MATLAB Self-Healing 15-Stage Original Figures, slides 1, 4, 15; seminar report, §§3.1, 3.6–3.7, 2026."
+    }
+]

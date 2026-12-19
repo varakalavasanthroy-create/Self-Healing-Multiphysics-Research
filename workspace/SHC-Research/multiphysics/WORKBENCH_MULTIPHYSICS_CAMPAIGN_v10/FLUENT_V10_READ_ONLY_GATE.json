@@ -1,0 +1,265 @@
+{
+  "scope": "Read-only verification of archived Fluent evidence. No application launch or solve.",
+  "source_state": {
+    "time_s": 1.5e-08,
+    "continuation": "REJECTED",
+    "admission_basis": {
+      "physical_fracture": "BLOCKED",
+      "physical_rupture": "BLOCKED",
+      "hydraulic_connectivity": "DISCONNECTED",
+      "production_fluent_admitted_cases": 0
+    },
+    "saved_native_flux_kg_per_s_per_m": {
+      "solid_wall": {
+        "face_count": 828,
+        "raw_saved_liquid_flux_kg_s_m": 0.0,
+        "raw_saved_gas_flux_kg_s_m": 0.0
+      },
+      "gas_vent": {
+        "face_count": 15,
+        "raw_saved_liquid_flux_kg_s_m": 0.0,
+        "raw_saved_gas_flux_kg_s_m": -3.672432460981925e-08
+      },
+      "crack_exit": {
+        "face_count": 8,
+        "raw_saved_liquid_flux_kg_s_m": 0.0,
+        "raw_saved_gas_flux_kg_s_m": 3.672432368629268e-08
+      }
+    },
+    "computed_net_gas_flux_kg_per_s_per_m": -9.235265670443702e-16,
+    "computed_net_gas_fraction_of_max_port_flux": 2.5147543946865132e-08,
+    "interpretation": "Single saved time with zero boundary liquid flux. No time-integrated phase balance."
+  },
+  "static_vent_topology_from_native_adjacency": {
+    "cells": 14981,
+    "interior_faces": 22046,
+    "boundary_faces": 851,
+    "cells_by_face_count": {
+      "3": 14981
+    }
+  },
+  "frozen_limits": {
+    "original_continuity_momentum_limit": 1e-05,
+    "original_pressure_jump_relative_limit": 0.05,
+    "original_liquid_inventory_limit": 0.001,
+    "original_maximum_speed_limit_m_s": 0.08
+  },
+  "existing_css_probe": {
+    "controls_readback": {
+      "surface_tension_method": "Continuum Surface Stress",
+      "wall_adhesion": true,
+      "contact_angle": 1.047197551196598,
+      "surface_tension_coefficient": 0.032,
+      "fluid_materials": {
+        "phase-1": {
+          "name": "air",
+          "density": {
+            "option": "value",
+            "value": 1.225
+          },
+          "viscosity": {
+            "option": "value",
+            "value": 1.7894e-05
+          }
+        },
+        "phase-2": {
+          "name": "parameterized-healing-liquid",
+          "density": {
+            "option": "value",
+            "value": 970.0
+          },
+          "viscosity": {
+            "option": "value",
+            "value": 0.004
+          }
+        }
+      }
+    },
+    "terminal": {
+      "step": 11,
+      "time_s": 1.65e-08,
+      "last_iteration": 996,
+      "iteration_delta": 400,
+      "residuals": [
+        1.6452e-05,
+        1.154e-08,
+        1.0516e-08
+      ],
+      "terminal_converged_marker": false,
+      "passed": false
+    },
+    "bitwise_exported_field_agreement_vs_csf": {
+      "alpha": true,
+      "phase2_SV_VOF_CURVATURE": true,
+      "pressure_Pa": false,
+      "velocity_m_s": false,
+      "net_mass_flux": true
+    },
+    "max_shared_iteration_continuity_difference": 0.0
+  },
+  "modified_face_pressure_trial": {
+    "screen": "REJECTED_FOR_A03_TRANSFER",
+    "native_continuity": 8.1704e-06,
+    "native_pressure_jump_errors": [
+      0.03012988747221723,
+      0.03018882562479963
+    ],
+    "checks": {
+      "continuity_and_momentum": true,
+      "bulk_pressure_jump": true,
+      "historically_admitted_speed_ceiling": true,
+      "no_increase_in_peak_vent_speed": true,
+      "liquid_phase_closure": true,
+      "wall_force_mismatch_reduced": false,
+      "left_wall_force_mismatch_reduced": false,
+      "right_wall_force_mismatch_reduced": false,
+      "interior_force_mismatch_reduced": true
+    },
+    "area_weighted_balance_rms": {
+      "wall": {
+        "V07_previously_used_Pa_per_m": 1465741697.3447804,
+        "V09_modified_Pa_per_m": 1548623675.5816112,
+        "relative_change": 0.05654610112202785
+      },
+      "left_wall": {
+        "V07_previously_used_Pa_per_m": 1187433998.6691134,
+        "V09_modified_Pa_per_m": 1233441407.632162,
+        "relative_change": 0.03874523469482449
+      },
+      "right_wall": {
+        "V07_previously_used_Pa_per_m": 1705349692.2332702,
+        "V09_modified_Pa_per_m": 1816735788.5176404,
+        "relative_change": 0.06531569260642534
+      },
+      "interior": {
+        "V07_previously_used_Pa_per_m": 1109106611.2301273,
+        "V09_modified_Pa_per_m": 1089185650.6175823,
+        "relative_change": -0.017961267574133744
+      }
+    }
+  },
+  "fixed_field_projection_diagnostic": [
+    {
+      "force": "native_CSF",
+      "wall_face_pressure_variables_free": false,
+      "weighted_unprojectable_fraction": 0.8624946724442761
+    },
+    {
+      "force": "reference_curvature",
+      "wall_face_pressure_variables_free": false,
+      "weighted_unprojectable_fraction": 0.27416755252386515
+    },
+    {
+      "force": "reference_curvature_and_normal",
+      "wall_face_pressure_variables_free": false,
+      "weighted_unprojectable_fraction": 0.2513420517346107
+    },
+    {
+      "force": "native_CSF",
+      "wall_face_pressure_variables_free": true,
+      "weighted_unprojectable_fraction": 0.8397077385343884
+    },
+    {
+      "force": "reference_curvature",
+      "wall_face_pressure_variables_free": true,
+      "weighted_unprojectable_fraction": 0.02110932111004814
+    },
+    {
+      "force": "reference_curvature_and_normal",
+      "wall_face_pressure_variables_free": true,
+      "weighted_unprojectable_fraction": 0.022003582241122692
+    }
+  ],
+  "hashed_native_evidence": [
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02/FLUENT_PRESSURE_AMG_PROBE/accepted_step_10.cas.h5",
+      "size_bytes": 930468,
+      "sha256": "86de8624b97aeab884e5fd2df0e7e7c291bec6738544026ffe805f753f54f127"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02/FLUENT_PRESSURE_AMG_PROBE/accepted_step_10.dat.h5",
+      "size_bytes": 1870685,
+      "sha256": "7cd2707a04b1e844959cdceb96dd22846886555668ea84cf50f12c6a231591fd"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/CASE/endpoint.cas.h5",
+      "size_bytes": 930635,
+      "sha256": "36b1f42d9b604e7a918b94f8dd49cb1706295804544c79149a79b54c5b30c831"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/CASE/endpoint.dat.h5",
+      "size_bytes": 926441,
+      "sha256": "e53b0a43dd995a5de823bbc1648adc7672b9e0bb98198ae457892b9182528c6f"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/CASE/endpoint.npz",
+      "size_bytes": 702452,
+      "sha256": "c231d5b461169d574006ded6ee2cda2b4b3e6b821f8447591305d776faa747bc"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/CASE/initial.cas.h5",
+      "size_bytes": 930595,
+      "sha256": "d7877d139d8af7cb4ca08eab32e70e5d8ccec5a718e4208138f037d37903a685"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/CASE/initial.dat.h5",
+      "size_bytes": 189780,
+      "sha256": "ef088f65197560fd3a4e033938f53b64440cd2e8c3ec0e4dc1c311741fc2f0a1"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/CASE/initial.npz",
+      "size_bytes": 351305,
+      "sha256": "4e4c692b0f0bc9529681347d5292b84e4658e37105899aca7d035e12d2645496"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/FLUENT_FORCE_BALANCE/MODIFIED_PRESSURE_01/endpoint.cas.h5",
+      "size_bytes": 930411,
+      "sha256": "832bf5bcf981a40f36ff7d1d2ee54a03b03d25f16fe1ae4b436b0cf15e0cf9c0"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/FLUENT_FORCE_BALANCE/MODIFIED_PRESSURE_01/endpoint.dat.h5",
+      "size_bytes": 928511,
+      "sha256": "f19cfb7dbd1979adbc1371d8eb7af082351711dff38b70598a8455c12ca8ba6f"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/FLUENT_FORCE_BALANCE/MODIFIED_PRESSURE_01/endpoint.npz",
+      "size_bytes": 702841,
+      "sha256": "a1546ee16468b8e74917199d688ecdcb6dd69ec67fa8a6866c9ef5e62bd9c27e"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/FLUENT_FORCE_BALANCE/MODIFIED_PRESSURE_01/initial.cas.h5",
+      "size_bytes": 930371,
+      "sha256": "7c0af7ebaa754a1818026641e2edb70fc2645fd5513a2d9d53afc87a954fe879"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/FLUENT_FORCE_BALANCE/MODIFIED_PRESSURE_01/initial.dat.h5",
+      "size_bytes": 189798,
+      "sha256": "cbb34cb6649fd8b1796d0799c0398d63346905fced2550f0fe2915797154a2df"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04/A03_CSS_PROBE_01/baseline.npz",
+      "size_bytes": 823129,
+      "sha256": "e5f69666ce5d8e5503799aed5ed57fc789605c1b2c486defb247abaf13d4e601"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04/A03_CSS_PROBE_01/native.trn",
+      "size_bytes": 48808,
+      "sha256": "c481d236731d77919b9c783285d62cad0f87f6d56fdb65ef651b9e0d3b9d6b1f"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04/A03_CSS_PROBE_01/step_11_failed.cas.h5",
+      "size_bytes": 931062,
+      "sha256": "f5b28893d218db9d296459e3df588ce140b1ce7b4c03b2d0fe0f555403463e2d"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04/A03_CSS_PROBE_01/step_11_failed.dat.h5",
+      "size_bytes": 1886024,
+      "sha256": "76327846715f01a9ca59b5c26b9c7be0b70ba072ad1f29904bfd9ccc33388d49"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04/A03_CSS_PROBE_01/step_11_failed.npz",
+      "size_bytes": 822974,
+      "sha256": "ea2d8d68d9f9499874d61ffe105a2f28448a192ffc4fb1a35b41d6dc017dab57"
+    }
+  ]
+}

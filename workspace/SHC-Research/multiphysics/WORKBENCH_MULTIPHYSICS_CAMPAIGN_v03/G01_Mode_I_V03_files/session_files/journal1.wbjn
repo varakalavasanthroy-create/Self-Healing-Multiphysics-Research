@@ -1,0 +1,112 @@
+# encoding: utf-8
+# 2026 R1
+SetScriptVersion(Version="26.1.174")
+RunScript(FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/v20261118_06C7_Workbench/build_project.wbjn")
+system1 = GetSystem(Name="SYS 3")
+model1 = system1.GetContainer(ComponentName="Model")
+model1.Edit()
+system2 = GetSystem(Name="SYS")
+setup1 = system2.GetContainer(ComponentName="Setup")
+externalModelData1 = setup1.GetExternalModelData()
+externalModelFileData1 = externalModelData1.GetExternalModelFileData(Name="ExternalModelFileData")
+externalModelFileDataProperty1 = externalModelFileData1.GetDataProperty()
+externalModelFileDataProperty1.SetUnitSystem(System="NMM_STANDARD")
+externalModelFileDataProperty1.ProcessModelData = True
+setupComponent1 = system2.GetComponent(Name="Setup")
+setupComponent1.Update(AllDependencies=True)
+system3 = GetSystem(Name="SYS 2")
+setup2 = system3.GetContainer(ComponentName="Setup")
+externalModelData2 = setup2.GetExternalModelData()
+externalModelFileData2 = externalModelData2.GetExternalModelFileData(Name="ExternalModelFileData")
+externalModelFileDataProperty2 = externalModelFileData2.GetDataProperty()
+externalModelFileDataProperty2.SetUnitSystem(System="NMM_STANDARD")
+externalModelFileDataProperty2.ProcessModelData = True
+setupComponent2 = system3.GetComponent(Name="Setup")
+setupComponent2.Update(AllDependencies=True)
+Save(Overwrite=True)
+modelComponent1 = system1.GetComponent(Name="Model")
+modelComponent1.Refresh()
+model1.SendCommand(
+    Command=r'stage_path="C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench"; benchmark="prism"; execfile("C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench\\inspect_mechanical.py")',
+    Language="Python")
+model1.SendCommand(
+    Command=r'stage_path="C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench"; benchmark="prism"; execfile("C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench\\inspect_mechanical.py")',
+    Language="Python")
+system4 = GetSystem(Name="SYS 1")
+engineeringDataComponent1 = system4.GetComponent(Name="Engineering Data")
+setupComponent1.TransferData(TargetComponent=engineeringDataComponent1)
+engineeringDataComponent1.Update(AllDependencies=True)
+engineeringDataComponent2 = system1.GetComponent(Name="Engineering Data")
+setupComponent2.TransferData(TargetComponent=engineeringDataComponent2)
+engineeringDataComponent2.Update(AllDependencies=True)
+Save(Overwrite=True)
+model2 = system4.GetContainer(ComponentName="Model")
+meshConversionOptions1 = model2.GetMeshConversionOptions()
+meshConversionOptions1.GeometryImportAnalysisType = "TwoDimensional"
+model2.Edit()
+modelComponent2 = system4.GetComponent(Name="Model")
+modelComponent2.Refresh()
+model2.SendCommand(
+    Command=r"stage_path='C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench'; benchmark='hertz'; execfile('C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench\\inspect_mechanical.py')",
+    Language="Python")
+modelComponent1.Refresh()
+model1.SendCommand(
+    Command=r"stage_path='C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench'; benchmark='prism_refresh'; execfile('C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench\\inspect_mechanical.py')",
+    Language="Python")
+Save(Overwrite=True)
+model1.SendCommand(
+    Command=r'stage_path="C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench"; execfile("C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench\\prepare_prism_review.py")',
+    Language="Python")
+model1.SendCommand(
+    Command=r'stage_path="C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench"; execfile("C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench\\export_mechanical_input.py")',
+    Language="Python")
+model1.SendCommand(
+    Command=r'stage_path="C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench"; execfile("C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench\\restore_prism_contact.py")',
+    Language="Python")
+schematicSettings1 = GetSchematicSettings()
+schematicSettings1.ShowSystemCoordinates = False
+model1.SendCommand(
+    Command=r'stage_path="C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench"; execfile("C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench\\finalize_prism_input.py")',
+    Language="Python")
+model1.SendCommand(
+    Command=r'stage_path="C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench"; execfile("C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench\\solve_prism_in_mechanical.py")',
+    Language="Python")
+model1.SendCommand(
+    Command=r'stage_path="C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench"; execfile("C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench\\prism_retry_after_scope.py")',
+    Language="Python")
+model1.SendCommand(
+    Command=r'stage_path="C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench"; execfile("C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench\\prism_contours.py")',
+    Language="Python")
+Save(Overwrite=True)
+Archive(
+    FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/v20261118_06C7_Workbench/Stage6_Mechanical.wbpz",
+    IncludeExternalImportedFiles=True)
+Save()
+model1.SendCommand(
+    Command=r"stage_path='C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02'; case_label='PRISM'; execfile('C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02\\prepare_in_mechanical.py')",
+    Language="Python")
+model2.SendCommand(
+    Command=r"stage_path='C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02'; case_label='HERTZ'; execfile('C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02\\prepare_in_mechanical.py')",
+    Language="Python")
+Save(Overwrite=True)
+model1.SendCommand(
+    Command=r"stage_path='C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02'; case_label='PRISM'; execfile('C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02\\solve_in_mechanical.py')",
+    Language="Python")
+Save(Overwrite=True)
+model2.SendCommand(
+    Command=r"stage_path='C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02'; case_label='HERTZ'; execfile('C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02\\solve_in_mechanical.py')",
+    Language="Python")
+Save(Overwrite=True)
+Archive(
+    FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02/Stage6_Workbench_V02.wbpz",
+    IncludeExternalImportedFiles=True)
+model1.SendCommand(
+    Command=r"stage_path='C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02'; case_label='PRISM'; execfile('C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02\\solve_in_mechanical.py')",
+    Language="Python")
+Save(Overwrite=True)
+Archive(
+    FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02/Stage6_Workbench_V02_Final.wbpz",
+    IncludeExternalImportedFiles=True)
+RunScript(FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v03/open_g01.wbjn")
+RunScript(FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v03/archive_g01.wbjn")
+RunScript(FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v03/link_g01_materials.wbjn")

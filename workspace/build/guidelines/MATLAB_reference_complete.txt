@@ -1,0 +1,262 @@
+=== PAGE 1 ===
+Self-Healing Microcapsule Composites
+MATLAB Engineering Report, §1.  Capsule cutaway, ti.pdf, p. 203.
+1
+MATLAB-based analysis
+and optimization
+A crack approaching a microcapsule 
+alters shell stress.
+Shell rupture can release the healing 
+agent into the crack.
+The model predicts shell stress, rupture 
+probability and curing behaviour.
+Shell (orange) and healing-agent core (blue)
+
+
+=== PAGE 2 ===
+MATLAB Execution Workflow
+MATLAB Engineering Report, §2.  Archived benchmark differences, ti.pdf, p. 131.
+2
+Configuration
+MATLAB
+functions
+Numerical
+solver
+Result
+export
+Verification
+The desktop run completed 18 software phases.
+All 92 required software checks passed.
+Two optional tests were excluded. The Simulink comparison was not executed.
+
+
+=== PAGE 3 ===
+Computational Methodology
+MATLAB Engineering Report, §3.  Archived capsule placement, ti.pdf, p. 35.
+3
+Capsule geometry
+Crack-tip stresses
+Shell stresses
+Conditional rupture
+Statistical analysis
+Design optimization
+Cure and verification
+64 simulated centres in a 400 µm cube. Crack plane at z = 200 µm.
+
+
+=== PAGE 4 ===
+Microcapsule Geometry and Material Properties
+MATLAB Engineering Report, §4, Eqs. (1–2).  Original crack–capsule section, ti.pdf, p. 2.
+4
+𝑏= 𝐷
+2 ,
+𝑎= 𝑏−ℎ
+𝑉𝑐𝑜𝑟𝑒= 4𝜋𝑎3
+3
+𝑉𝑠ℎ𝑒𝑙𝑙= 4𝜋(𝑏3 −𝑎3)
+3
+𝜙= 𝑛𝜋𝐷3
+6
+n is the capsule number density.
+Region
+Elastic input (GPa)
+Poisson’s ratio
+Matrix
+E = 3.40
+0.35
+Shell
+E = 3.12
+0.37
+Core
+K = 1.50
+—
+𝐷= 40.28𝜇𝑚
+𝑎= 17.76𝜇𝑚
+𝑏= 20.14𝜇𝑚
+ℎ= 2.38𝜇𝑚
+
+
+=== PAGE 5 ===
+Mode I Crack-Tip Stress Field
+MATLAB Engineering Report, §5, Eq. (6).  Archived Williams field, ti.pdf, p. 3.
+5
+𝑝=
+𝐾𝐼
+2𝜋𝑟
+𝜎𝑥𝑥= 𝑝𝑐(1 −𝑠𝑆)
+𝜎𝑦𝑦= 𝑝𝑐(1 + 𝑠𝑆)
+𝜎𝑥𝑦= 𝑝𝑐𝑠𝐶
+c, s are cos and sin of θ/2.
+C, S use the angle 3θ/2.
+Plane strain (ν = 0.35)
+𝜎𝑧𝑧= 𝜈(𝜎𝑥𝑥+ 𝜎𝑦𝑦)
+𝐾𝐼= 0.4213𝑀𝑃𝑎𝑚
+𝑟= 201.4𝜇𝑚
+𝑝≈11.84𝑀𝑃𝑎
+Within the asymptotic field, stress increases as crack-tip distance decreases.
+
+
+=== PAGE 6 ===
+Core–Shell–Matrix Stress Distribution
+MATLAB Engineering Report, §6, Eq. (9).  Original radial profiles, ti.pdf, p. 7.
+6
+Hydrostatic component
+𝑢𝑟= 𝐴𝑟+ 𝐵
+𝑟2
+𝜎𝑟𝑟= 3𝐾𝐴−4𝐺𝐵
+𝑟3
+𝜎𝜃𝜃= 𝜎𝜙𝜙= 3𝐾𝐴+ 2𝐺𝐵
+𝑟3
+Match radial displacement and 
+normal traction at both 
+interfaces.
+Core–shell at r = a
+Shell–matrix at r = b
+The plotted radial and hoop stresses include directional loading.
+
+
+=== PAGE 7 ===
+Spherical Elastic Modes and Stress Reconstruction
+MATLAB Engineering Report, §§6–7, Eqs. (14–16).  Original traction curves, ti.pdf, p. 6.
+7
+𝑃= 𝑃2(𝑐𝑜𝑠𝜃) = 3𝑐𝑜𝑠2 𝜃−1
+2
+𝑢𝑟= 𝑟𝑘𝑃,
+𝑢𝜃= 𝑐𝑘𝑟𝑘𝑃′
+Elastic equilibrium gives k = 1, 3, −2, −4.
+𝑐1 = 1
+2 ,
+𝑐3 = 7 −4𝜈
+12𝜈
+𝑐−2 = 2𝜈−1
+4𝜈−5 ,
+𝑐−4 = −1
+3
+𝐻= 𝜆(𝑘+ 2 −6𝑐𝑘)𝑃
+Shear-free core
+Two inner traction conditions
+Four outer matching conditions
+The Legendre fit reproduces radial traction. Volume quadrature 
+integrates the Weibull hazard density.
+
+
+=== PAGE 8 ===
+Weibull Model for Capsule Rupture
+MATLAB Engineering Report, §8, Eqs. (17–18).  Archived point-law curves, ti.pdf, p. 9.
+8
+𝐻=
+1
+𝑉𝑟𝑒𝑓
+න
+𝑠ℎ𝑒𝑙𝑙
+(𝜎+
+𝜎0
+)𝑚𝑑𝑉
+𝑃𝑟= 1 −𝑒−𝐻
+𝜎+ = 𝑚𝑎𝑥(𝜎1, 0)
+Poisson encounter assumption
+𝑃𝑒𝑛𝑐= 1 −𝑒−2𝑛𝑅𝑎𝐴
+Mori–Tanaka gives effective 
+composite moduli.
+Encounter depends on geometry. Conditional rupture depends on shell stress and strength.
+Healing requires agent release and curing.
+
+
+=== PAGE 9 ===
+Monte Carlo Capsule Population
+MATLAB Engineering Report, §9.  Archived population convergence, ti.pdf, p. 133.
+9
+𝑧2 = 𝜌𝑧+
+1 −𝜌2𝜉
+𝑋= 𝑒𝑥𝑝(𝜇𝑋+ 𝑠𝑋𝑧)
+𝑆𝐸= 𝑠
+𝑁
+100,000 samples     Mean diameter 40.2036 µm     Nominal 95% half-width 0.06205 µm
+More samples narrow the interval for the mean. Individual capsule sizes still vary.
+
+
+=== PAGE 10 ===
+Weibull Parameters Dominate Rupture Sensitivity
+MATLAB Engineering Report, §10, Eq. (22).  Archived Sobol and Morris results, ti.pdf, p. 135.
+10
+𝑆𝑇𝑗= 𝑚𝑒𝑎𝑛[(𝑦𝐴−𝑦𝐴𝐵)2]
+2𝑉
+𝐸𝐸𝑗= 𝑓(𝑧+ 𝛿𝑒𝑗) −𝑓(𝑧)
+𝛿
+Total order   Shape 0.862, scale 0.597
+Morris μ*   Scale 0.04443, shape 0.03307
+The ranking applies to the archived model and the uncertainty distributions used in that run.
+
+
+=== PAGE 11 ===
+Capsule Design Optimization and Pareto Trade-Off
+MATLAB Engineering Report, §§11–11.1, Eqs. (23–24).  Design screens, ti.pdf, p. 129.
+11
+𝑥= [𝐷, ℎ, 𝑛],
+𝜙= 𝑛𝜋𝐷3
+6
+𝐽= −(𝐶+ 0.6𝑃𝑟) + 0.8 𝑚𝑎𝑥(𝜙−0.05,0)
+0.05
+The volume penalty applies above 5%. The desktop volume ceiling is 20%.
+The desktop grid returned six nondominated designs from 27 candidates.
+C is conditional coverage. The archive and desktop use separate scenarios and axis scales.
+
+
+=== PAGE 12 ===
+Weibull Strength Parameter Estimation
+MATLAB Engineering Report, §12, Eqs. (26–27).  Desktop Phase 11 fit.  Forward plot, ti.pdf, p. 10.
+12
+ℓ𝑒𝑥𝑎𝑐𝑡= 𝑙𝑛𝐻′(𝐹) −𝐻(𝐹)
+ℓ𝑟𝑖𝑔ℎ𝑡= −𝐻(𝐹𝐿)
+ℓ𝑖𝑛𝑡𝑒𝑟𝑣𝑎𝑙= 𝑙𝑛[𝑆(𝐹𝐿) −𝑆(𝐹𝑈)]
+𝑆(𝐹) = 𝑒−𝐻(𝐹)
+Forward rupture sensitivity (archived model)
+Strength scale and shape fitted to 240 exact synthetic failures
+𝜎0 = 119.996𝑀𝑃𝑎
+𝑚= 4.0123
+
+
+=== PAGE 13 ===
+ROMP Conversion and Network Growth
+MATLAB Engineering Report, §13, Eqs. (28, 31).  Saved synthetic cure states, ti.pdf, p. 139.
+13
+ሶ𝛼= 𝑘𝑝𝑐𝑎(1 −𝛼)𝑛𝑅
+ሶ𝛽= 𝑘𝑥𝑐𝑎𝑚𝑎𝑥(𝛼−𝛽, 0)
+Constant-activity synthetic fit
+𝛼(𝑡) = 1 −𝑒−𝑎𝑡
+𝛽(𝑡) = 1 −𝑏𝑒−𝑎𝑡−𝑎𝑒−𝑏𝑡
+𝑏−𝑎
+The curves track chemical 
+progress. Mechanical recovery 
+requires separate evidence.
+Conversion precedes network growth in the fitted synthetic model.
+
+
+=== PAGE 14 ===
+Synthetic Prediction Error
+MATLAB Engineering Report, §14, Eq. (32).  Desktop held-out residual, ti.pdf, p. 139.
+14
+𝑒𝑖= ො𝑦𝑖−𝑦𝑖
+𝑅𝑀𝑆𝐸=
+𝑚𝑒𝑎𝑛(𝑒𝑖
+2)
+𝑀𝐴𝐸= 𝑚𝑒𝑎𝑛(|𝑒𝑖|)
+40 held-out synthetic times
+𝑅𝑀𝑆𝐸= 1.41607 × 10−11
+𝑀𝐴𝐸= 1.29594 × 10−11
+𝑀𝐴𝑅𝐸= 2.21358 × 10−11
+Predictions agree with held-out synthetic targets. Independent experimental batches were unavailable.
+
+
+=== PAGE 15 ===
+Shell Stress Results and Analytical Verification
+MATLAB Engineering Report, §§15–15.1.  Archived Phase 4 stress maps, ti.pdf, p. 137.
+15
+𝜎1,𝑚𝑎𝑥= 16.8009𝑀𝑃𝑎,
+𝜃= 0∘
+𝜎1,𝑚𝑎𝑥= 5.5829𝑀𝑃𝑎,
+𝜃= 90∘
+Each colour bar is in MPa. Crosses mark the sampled peaks at r/b ≈ 0.8818272.
+Analytical limits satisfied. Four archived benchmarks passed. Interface residual ≈ 5.96 × 10⁻¹⁶.
+The MATLAB calculations reproduce analytical benchmarks. Experimental validation of capsule rupture, 
+curing and mechanical recovery remains necessary.

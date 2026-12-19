@@ -1,0 +1,124 @@
+{
+  "original_gate": "REJECTED",
+  "revised_gate": "PROPOSED_NOT_APPROVED",
+  "stage_6D": "BLOCKED",
+  "new_interactive_homogeneous_solves": 2,
+  "new_capsule_solves": 0,
+  "registry": {
+    "BLOCKED_MISSING_RUPTURE": 2,
+    "BLOCKED_INVALID_CONTACT": 2,
+    "BLOCKED_BASELINE_FRACTURE_QUALIFICATION": 236
+  },
+  "counts": {
+    "candidate_cases": 240,
+    "conditional_capsule_structural_cases": 4,
+    "capsule_contact_qualified": 0,
+    "capsule_fracture_qualified": 0,
+    "capsule_rupture": 0,
+    "capsule_hydraulically_connected": 0,
+    "capsule_CFD_admitted": 0,
+    "production_Fluent_completed": 0,
+    "experimentally_validated_cases": 0
+  },
+  "stages": [
+    {
+      "stage": 1,
+      "research_stage": "Analytical models",
+      "status": "VERIFIED_WITHIN_BENCHMARK_SCOPE",
+      "scope": "New MATLAB MCP shell, Hertz, manufactured prism and slit references. Original suite results retained.",
+      "evidence": "MATLAB_REFERENCE_RESULTS.json"
+    },
+    {
+      "stage": 2,
+      "research_stage": "Initial structural models",
+      "status": "CONDITIONAL",
+      "scope": "Four solved G01 cases. Fixed cracks and elastic evidence. Only compatible 1.5 GPa variants may be compared.",
+      "evidence": "multiphysics/v20261115_02/EXECUTION_RESULTS.md"
+    },
+    {
+      "stage": 3,
+      "research_stage": "Reproducibility",
+      "status": "VERIFIED_IN_SCOPE",
+      "scope": "104 integration snapshots checked. Both new native Mechanical files match their archive copies.",
+      "evidence": "INTEGRATION_NUMERICAL_CHECKS.json"
+    },
+    {
+      "stage": 4,
+      "research_stage": "Homogeneous fracture",
+      "status": "CONDITIONAL",
+      "scope": "Reference SIF/J checks have scoped agreement. Empty native CINT contour lists leave domain visibility unresolved.",
+      "evidence": "multiphysics/v20261116_04/FRACTURE_ADMISSION.json"
+    },
+    {
+      "stage": 5,
+      "research_stage": "Independent J integral",
+      "status": "VERIFIED_IN_SCOPE",
+      "scope": "Homogeneous stationary straight-front method. Applicability to contact-loaded heterogeneous domains remains open.",
+      "evidence": "multiphysics/v20261116_05/FRACTURE_ADMISSION.json"
+    },
+    {
+      "stage": 6,
+      "research_stage": "Nonlinear contact",
+      "status": "BLOCKED_REVISED_METHOD_UNAPPROVED",
+      "scope": "Hertz transmits force. Positive-opening variant meets terminal checks. Original full patch fails. Local 3D fracture scope and approval pending.",
+      "evidence": "STAGE6_CONTACT_QUALIFICATION.json"
+    },
+    {
+      "stage": 7,
+      "research_stage": "Heterogeneous propagation",
+      "status": "BLOCKED",
+      "scope": "Case-specific contact/fracture evidence and applicable fracture law required.",
+      "evidence": "multiphysics/v20261118_06C6/STAGE6D_CASE_PLAN.json"
+    },
+    {
+      "stage": 8,
+      "research_stage": "Shell rupture",
+      "status": "BLOCKED",
+      "scope": "No demonstrated breach or calibrated shell and interface damage.",
+      "evidence": "multiphysics/v20261115_02/FRACTURE_ADMISSION.json"
+    },
+    {
+      "stage": 9,
+      "research_stage": "Mechanical–Fluent transfer",
+      "status": "BLOCKED",
+      "scope": "Matched crack-face fields exist. The G01 core is disconnected across the intact ligament.",
+      "evidence": "multiphysics/v20261115_02/runs/G01_C01_M1/L0_A03/transfer.json"
+    },
+    {
+      "stage": 10,
+      "research_stage": "Fluent transport",
+      "status": "CONDITIONAL_BENCHMARK_ONLY",
+      "scope": "A02 reopened at 9 µs. Both diagnostic timesteps fail continuity at 16.5 ns. Zero capsule-release cases.",
+      "evidence": "FLUENT_PRESSURE_HALF_STEP_RESTART/PROBE_RESULT.json"
+    },
+    {
+      "stage": 11,
+      "research_stage": "Filling and wetting",
+      "status": "CONDITIONAL_BENCHMARK_ONLY",
+      "scope": "Filling estimates are conditional. Historical 4 µm screen at 30 µs failed.",
+      "evidence": "MICROCAPSULE_REAL_ANSYS_SIMULATION/remaining_stages_validation/v20261116_03/02_filling_gate/REVERSE_FLOW_DISCRIMINATION.json"
+    },
+    {
+      "stage": 12,
+      "research_stage": "Curing",
+      "status": "BLOCKED",
+      "scope": "Mathematical benchmark exists. Target formulation and kinetics calibration required.",
+      "evidence": "MICROCAPSULE_REAL_ANSYS_SIMULATION/remaining_stages_validation/v20261116_03/05_curing/CURING_EQUATION_VERIFICATION_AND_CALIBRATION.md"
+    },
+    {
+      "stage": 13,
+      "research_stage": "Mechanical recovery",
+      "status": "BLOCKED",
+      "scope": "Conditional calculations. Matched healed interface and fracture evidence required.",
+      "evidence": "MICROCAPSULE_REAL_ANSYS_SIMULATION/remaining_stages_validation/v20261116_03/06_mechanical_recovery/CONDITIONAL_RECOVERY_BENCHMARK.md"
+    },
+    {
+      "stage": 14,
+      "research_stage": "Optimization and experiments",
+      "status": "BLOCKED",
+      "scope": "Historical finite-grid screen. Independent target validation unavailable.",
+      "evidence": "multiphysics/v20261118_06C6/STAGE6C6_ADMISSION.json"
+    }
+  ],
+  "new_fluent_diagnostic_runs": 2
+}

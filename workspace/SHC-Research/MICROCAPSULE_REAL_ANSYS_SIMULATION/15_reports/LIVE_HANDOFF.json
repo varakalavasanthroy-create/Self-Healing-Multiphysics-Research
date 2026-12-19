@@ -1,0 +1,37 @@
+{
+  "observed_utc": "2026-11-10T07:19:26.176816+00:00",
+  "jobs": [
+    {
+      "case": "CFD01_L0_A07",
+      "prefect_id": "88d4814b-1634-44fb-8b3c-895006546dc5",
+      "prefect_state": "COMPLETED",
+      "native_status": "EXECUTED_REQUIRES_INDEPENDENT_RELEASE_AND_CONSERVATION_CHECKS",
+      "last_saved_step": 1200,
+      "last_saved_time_s": 3.000000000000052e-05,
+      "processors": 1
+    },
+    {
+      "case": "CFD01_L1_A01",
+      "prefect_id": "00051c2c-6ac2-44f4-9aa6-3fd18264514f",
+      "prefect_state": "RUNNING",
+      "native_status": "RUNNING",
+      "last_saved_step": 1000,
+      "last_saved_time_s": 4.999999999999957e-06,
+      "processors": 2
+    }
+  ],
+  "refinement_follow_on": {
+    "prefect_flow_id": "aec6252c-a6f2-420a-8dd1-2f586835b471",
+    "native_prefect_id": "00051c2c-6ac2-44f4-9aa6-3fd18264514f",
+    "status": "WAITING_FOR_ACTUAL_REFINED_NATIVE_RESULT",
+    "scope": "Combined spatial/time/partition diagnostic; not isolated mesh convergence or experimental validation"
+  },
+  "continue_instruction": "Inspect actual native/Prefect states before acting. Do not replay reserved attempts. A bounded native solve and its read-only comparison follow-on remain independent of LLM availability.",
+  "primary_result": "RESULTS.html",
+  "completed_case_report": "15_reports/CFD01_L0_A07_FINAL_DIAGNOSTIC_REPORT.md",
+  "physical_validation": "NOT_ESTABLISHED",
+  "original_resolution_gate": "FAILED",
+  "mechanical_fracture": "NOT_COMPUTED_PRESCRIBED_GEOMETRY",
+  "other_CFD_cases": "NOT_LAUNCHED",
+  "protected_baseline_files_unchanged": 355
+}

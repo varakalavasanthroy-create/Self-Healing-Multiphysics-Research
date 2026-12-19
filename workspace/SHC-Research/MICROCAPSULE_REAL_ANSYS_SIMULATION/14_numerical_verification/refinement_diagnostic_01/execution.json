@@ -1,0 +1,111 @@
+{
+  "prefect_flow_id": "aec6252c-a6f2-420a-8dd1-2f586835b471",
+  "native_prefect_id": "00051c2c-6ac2-44f4-9aa6-3fd18264514f",
+  "status": "EXECUTED_COMBINED_DISCRETIZATION_DIAGNOSTIC",
+  "scope": "Combined spatial/time/partition diagnostic; not isolated mesh convergence or experimental validation",
+  "mass_balance_max_relative": 2.2984390368273002e-11,
+  "common_time_comparisons": [
+    {
+      "time_s": 0.0,
+      "original_crack_liquid_m3": 0.0,
+      "refined_crack_liquid_m3": 0.0,
+      "original_core_liquid_m3": 2.8740085751796026e-12,
+      "refined_core_liquid_m3": 2.874218747590837e-12,
+      "original_x_front_alpha05_m": 0.0,
+      "refined_x_front_alpha05_m": 0.0
+    },
+    {
+      "time_s": 9.999999999999993e-07,
+      "original_crack_liquid_m3": 0.0,
+      "refined_crack_liquid_m3": 0.0,
+      "original_core_liquid_m3": 2.8737524916238934e-12,
+      "refined_core_liquid_m3": 2.8739239805684957e-12,
+      "original_x_front_alpha05_m": 0.0,
+      "refined_x_front_alpha05_m": 0.0
+    },
+    {
+      "time_s": 1.999999999999999e-06,
+      "original_crack_liquid_m3": 0.0,
+      "refined_crack_liquid_m3": 0.0,
+      "original_core_liquid_m3": 2.8733913751486144e-12,
+      "refined_core_liquid_m3": 2.8736333357122854e-12,
+      "original_x_front_alpha05_m": 0.0,
+      "refined_x_front_alpha05_m": 0.0
+    },
+    {
+      "time_s": 3.000000000000006e-06,
+      "original_crack_liquid_m3": 0.0,
+      "refined_crack_liquid_m3": 0.0,
+      "original_core_liquid_m3": 2.8730756528997564e-12,
+      "refined_core_liquid_m3": 2.8734139629510835e-12,
+      "original_x_front_alpha05_m": 0.0,
+      "refined_x_front_alpha05_m": 0.0
+    },
+    {
+      "time_s": 4.000000000000011e-06,
+      "original_crack_liquid_m3": 4.427279115187162e-18,
+      "refined_crack_liquid_m3": 0.0,
+      "original_core_liquid_m3": 2.8728135079430957e-12,
+      "refined_core_liquid_m3": 2.873306306832704e-12,
+      "original_x_front_alpha05_m": 0.0,
+      "refined_x_front_alpha05_m": 0.0
+    },
+    {
+      "time_s": 5.000000000000001e-06,
+      "original_crack_liquid_m3": 3.4252729900724737e-17,
+      "refined_crack_liquid_m3": 0.0,
+      "original_core_liquid_m3": 2.8725577102023135e-12,
+      "refined_core_liquid_m3": 2.8732132228006127e-12,
+      "original_x_front_alpha05_m": 0.0,
+      "refined_x_front_alpha05_m": 0.0
+    },
+    {
+      "time_s": 5.999999999999992e-06,
+      "original_crack_liquid_m3": 8.540947493290209e-17,
+      "refined_crack_liquid_m3": 0.0,
+      "original_core_liquid_m3": 2.872281872859847e-12,
+      "refined_core_liquid_m3": 2.8730608769697077e-12,
+      "original_x_front_alpha05_m": 0.0,
+      "refined_x_front_alpha05_m": 0.0
+    },
+    {
+      "time_s": 6.999999999999982e-06,
+      "original_crack_liquid_m3": 1.4286320377322217e-16,
+      "refined_crack_liquid_m3": 0.0,
+      "original_core_liquid_m3": 2.871983655195241e-12,
+      "refined_core_liquid_m3": 2.8728811079455985e-12,
+      "original_x_front_alpha05_m": 4.438609409318094e-08,
+      "refined_x_front_alpha05_m": 0.0
+    },
+    {
+      "time_s": 7.999999999999984e-06,
+      "original_crack_liquid_m3": 2.841217166186011e-16,
+      "refined_crack_liquid_m3": 5.585962562782712e-18,
+      "original_core_liquid_m3": 2.871678839213863e-12,
+      "refined_core_liquid_m3": 2.8726884491781798e-12,
+      "original_x_front_alpha05_m": 4.438609409318094e-08,
+      "refined_x_front_alpha05_m": 0.0
+    },
+    {
+      "time_s": 9.000000000000009e-06,
+      "original_crack_liquid_m3": 4.433899034236036e-16,
+      "refined_crack_liquid_m3": 1.5237003591105127e-17,
+      "original_core_liquid_m3": 2.871386848185523e-12,
+      "refined_core_liquid_m3": 2.8724880994475614e-12,
+      "original_x_front_alpha05_m": 1.5969625370266486e-07,
+      "refined_x_front_alpha05_m": 3.039583835565704e-07
+    },
+    {
+      "time_s": 1.000000000000003e-05,
+      "original_crack_liquid_m3": 6.136587366687526e-16,
+      "refined_crack_liquid_m3": 2.6738504600130933e-17,
+      "original_core_liquid_m3": 2.87111841054696e-12,
+      "refined_core_liquid_m3": 2.872287813119387e-12,
+      "original_x_front_alpha05_m": 1.5969625370266486e-07,
+      "refined_x_front_alpha05_m": 3.039583835565704e-07
+    }
+  ],
+  "isolated_mesh_convergence": "NOT_ESTABLISHED",
+  "isolated_time_convergence": "NOT_ESTABLISHED",
+  "physical_validation": "NOT_ESTABLISHED"
+}

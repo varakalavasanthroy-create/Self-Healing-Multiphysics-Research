@@ -1,0 +1,27 @@
+{
+  "exit_code": 0,
+  "plugin": {
+    "id": "shc-phone-research",
+    "status": "loaded",
+    "enabled": true,
+    "error": null
+  },
+  "typedHooks": [
+    {
+      "name": "before_dispatch"
+    },
+    {
+      "name": "message_received"
+    }
+  ],
+  "commands": [
+    "system",
+    "job"
+  ],
+  "services": [
+    "shc-phone-staged-media"
+  ],
+  "diagnostics": [],
+  "source_sha256": "0061caeafa15d89e344c641a58d231982ccd1dd4afda978c5d76bfa19fd2b2ac",
+  "scope": "Supported runtime inspection after packaged gateway restart; live phone ingress not yet verified"
+}

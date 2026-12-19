@@ -1,0 +1,25 @@
+{
+  "started_at": "2026-11-08T06:17:39.477262+00:00",
+  "job_id": "4e380ad2-4f5f-4b64-a375-44c94db679a8",
+  "scope": "Actual Prefect metadata job while packaged AI gateway restart is being reconciled; no Telegram ingress or numerical solver claim",
+  "job": {
+    "job_id": "4e380ad2-4f5f-4b64-a375-44c94db679a8",
+    "name": "shiny-marmoset",
+    "state": "COMPLETED",
+    "state_name": "Completed",
+    "state_timestamp": "2026-11-08T06:17:41.744061Z",
+    "start_time": "2026-11-08T06:17:41.627903Z",
+    "end_time": "2026-11-08T06:17:41.744061Z",
+    "deployment_id": "2182015a-586a-468e-b01f-69738bfbc0b6",
+    "stages": [
+      {
+        "name": "verified_health_checkpoint-6a0",
+        "state": "COMPLETED",
+        "start_time": "2026-11-08T06:17:41.710023Z",
+        "end_time": "2026-11-08T06:17:41.712533Z"
+      }
+    ],
+    "simulation_state": "Derived from Prefect run/task evidence; process presence is never a completion or running proof"
+  },
+  "passed": true
+}

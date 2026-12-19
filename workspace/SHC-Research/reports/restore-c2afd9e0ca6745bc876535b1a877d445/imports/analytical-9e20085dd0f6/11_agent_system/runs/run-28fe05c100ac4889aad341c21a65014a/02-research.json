@@ -1,0 +1,78 @@
+{
+  "agent": "RESEARCH",
+  "cited_passages": [
+    {
+      "Doc_ID": "D25",
+      "line_end": 136,
+      "line_start": 127,
+      "page": null,
+      "passage_id": "PASS-446c3416a5c8b01688c8d73a",
+      "quote": "train rate applied to the microcapsules will exceed quasistatic boundaries, requiring strain-rate scaling laws within the FEM solver to accurately predict the instantaneous failure strength<sup>23</sup> . \n\n### **DCPD–PMMA Compatibility** \n\nDCPD functions chemically as a non-polar hydrocarbon solvent. While high-density PMMA exhibits robust resistance to large aliphatic hydrocarbons, low-molecular-weight non-polar fluids can induce gradual permeation and swelling of the acrylic polymer matrix over extended durations. The diffusion coefficient of DCPD through the PMMA shell depends exclusively on the crosslink density of the PMMA achieved during the initial emulsion synthesis<sup>16</sup> . If the PMMA shell possesses insufficient crosslink density, the DCPD will slowly permeate and plasticize the shell wall, resulting in a gradual but severe reduction in the shell's Young's modulus. This plasticization lowers the mechanical triggering threshold over the service lifetime of the composite, potentially causing premature, un-triggered rupture under normal service loads. \n\n### **TETA–PMMA Compatibility** \n\nThe encapsulation of TETA within a pure PMMA shell presents a significantly higher risk of catastrophic chemical degradation. TETA contains highly nucleophilic primary and secondary amine groups, whereas the PMMA backbone is laden with susceptible ester linkages. At elevated curing temperatures, or over prolonged environmental storage periods, the primary \n",
+      "source_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\research\\PAPER_BY_PAPER_EXTRACTION\\F25_DCPD and TETA Fluid Mechanics and Kinetics Literature Search.pdf.md",
+      "source_sha256": "21fa26652151dc1951ba13b49834c443a956941a867952b85f4ce313a1214e43"
+    },
+    {
+      "Doc_ID": "D25",
+      "line_end": 130,
+      "line_start": 123,
+      "page": null,
+      "passage_id": "PASS-210f0b7f993142c46ad8dea6",
+      "quote": "l ranges from 0.064 GPa to 0.219 GPa<sup>16</sup> . \n\nUnder applied compressive stress within a composite, the failure mechanisms of spherical capsules rely heavily on their geometrical parameters—specifically, the critical ratio of shell \n\nthickness to external radius ( ), with typical optimal ratios identified at 0.132<sup>19</sup> . Empirical data derived from uniform pressure loading simulations indicate that for a PMMA microcapsule featuring a 100 µm diameter and a 5 µm shell thickness, the absolute failure strength is 255 MPa<sup>20</sup> . As the capsule diameter increases to 200 µm and 300 µm (maintaining a constant 5 µm shell thickness), the failure strength incrementally rises to 324 MPa and 378 MPa, respectively<sup>20</sup> . The inclusion of an incompressible liquid core (DCPD or TETA) fundamentally alters the shell's deformational behavior compared to a hollow sphere. The liquid core stabilizes the shell against inward buckling, forcing the PMMA shell to undergo large, multi-axial elastic-plastic stretching. Rupture initiates when the maximum von Mises stress causes extreme mechanical thinning at the capsule's equator, ultimately resulting in tensile failure and rupture along the meridians<sup>8</sup> . The ductile failure strain for these polymeric microcapsules is calculated to be approximately ~0.48 mm/mm<sup>22</sup> . Furthermore, the elastic modulus and hardness of PMMA are highly strain-rate sensitive<sup>23</sup> . Because crack propagation in structural composites occurs dynamically, the strain rate applied to the microcapsules will exceed quasistatic boundaries, requiring strain-rate scaling laws within the FEM solver to accurately predict the instantaneous failure strength<sup>23</sup> . \n\n### **DCPD–PMMA Compatibility** \n",
+      "source_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\research\\PAPER_BY_PAPER_EXTRACTION\\F25_DCPD and TETA Fluid Mechanics and Kinetics Literature Search.pdf.md",
+      "source_sha256": "21fa26652151dc1951ba13b49834c443a956941a867952b85f4ce313a1214e43"
+    },
+    {
+      "Doc_ID": "D25",
+      "line_end": 377,
+      "line_start": 354,
+      "page": null,
+      "passage_id": "PASS-ad22a1911607713e81c146ae",
+      "quote": "4. Modeling of Cure Kinetics and Rheological Behavior of an Epoxy, <u>https://www.mdpi.com/1420-3049/31/4/640</u> \n\n15. Thermal scanning rheometer analysis of curing kinetic of an epoxy, <u>https://cpsm.kpi.ua/polymer/1999/1/35-45.pdf</u> \n\n16. Micromechanical assessment of PMMA microcapsules containing, <u>https://www.researchgate.net/publication/320921005_Micromechanical_assessm ent_of_PMMA_microcapsules_containing_epoxy_and_mercaptan_as_self-healing _agents</u> \n\n17. Microcompression Method for Determining the Size-Dependent, <u>https://pubs.acs.org/doi/10.1021/acs.langmuir.0c00399</u> \n\n18. Determination of elastic moduli of elastic–plastic microspherical, <u>https://www.beilstein-journals.org/bjnano/content/pdf/2190-4286-12-17.pdf</u> \n\n19. Relationship between the Young's Moduli of Whole Microcapsules, <u>https://pmc.ncbi.nlm.nih.gov/articles/PMC9867421/</u> \n\n20. Numerical investigation into effect of self-healing composite, <u>https://www.emerald.com/wje/article/18/3/373/385625/Numerical-investigation-int o-efectf</u> -of-self \n\n21. Mechanical behaviour of micro-capsules and their rupture under, <u>https://www.researchgate.net/publication/285044295_Mechanical_behaviour_of_</u> \n\n<u>micro-capsules_and_their_rupture_under_compression</u> \n\n22. Failure of elastic-plastic core–shell microcapsules under compression, <u>https://www.researchgate.net/publication/260406912_Failure_of_elastic-plastic_c ore-shell_microcapsules_under_compression</u> \n\n23. Sensitivity of PMMA nanoindentation measurements to strain rate, <u>https://www.researchgate.net/publication/270961931_Sensitivity_of_PMMA_nanoi ndentation_measurements_to_strain_rate</u> \n\n24. Deriving Eshelby's Tensor for Inclusions | PDF - Scribd, tps://www.scribd.com/document/977513723/Derivation-Eshelby-Tensor-2018 \n",
+      "source_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\research\\PAPER_BY_PAPER_EXTRACTION\\F25_DCPD and TETA Fluid Mechanics and Kinetics Literature Search.pdf.md",
+      "source_sha256": "21fa26652151dc1951ba13b49834c443a956941a867952b85f4ce313a1214e43"
+    }
+  ],
+  "claims": [],
+  "coverage": {
+    "complete": true,
+    "duplicate_files": 0,
+    "failed_files": 0,
+    "indexed_unique_documents": 39,
+    "selected_files": 39
+  },
+  "diagnostics": [],
+  "limitations": [
+    "Local extracts may have OCR/layout errors; inspect original paper before approval.",
+    "Retrieved passages support source discovery; no parameter or validation approval is conferred."
+  ],
+  "mode": "LOCAL_BM25",
+  "online_metadata": [],
+  "query": "PMMA shell rupture",
+  "ranked_sources": [
+    {
+      "Doc_ID": "D25",
+      "aliases": [
+        "D25",
+        "F25"
+      ],
+      "applicability": "NEEDS_REVIEW: material mentions do not establish applicability to the requested system",
+      "material_mentions": [
+        "epoxy",
+        "polymer",
+        "urea-formaldehyde",
+        "DCPD",
+        "PMMA"
+      ],
+      "score": 13.06617427,
+      "source_kind": "ARTICLE_TEXT_EXTRACTION",
+      "title": "**Multiphysics Parameterization of Microcapsule-Based Self-Healing Composites: Comprehensive Modeling Data for DCPD and TETA Systems Introduction to Multiphysics Modeling of Autonomic Healing**"
+    }
+  ],
+  "rejected_claims": [],
+  "research_gaps": [
+    "Which retrieved results apply to the target matrix, shell, healing agent, and loading regime?",
+    "Are reported numerical parameters measured, fitted, or assumed?",
+    "Where are independent experimental benchmarks for the proposed mechanism?"
+  ],
+  "status": "RESEARCH_READY"
+}

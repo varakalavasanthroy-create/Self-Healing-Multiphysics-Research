@@ -1,0 +1,25 @@
+{
+  "pass": false,
+  "checks": {
+    "mesh_nodes": true,
+    "solid_connectivity": true,
+    "oriented_target_facets": true,
+    "contact_nodes": true,
+    "terminal_loads": true,
+    "solver_settings": false
+  },
+  "source_sha256": "ebf2da5a155b8c739449d6ba3883c4718c6a9e26f5daa86bb9a1eb12b274ea06",
+  "mechanical_deck": "prism_mechanical_restored.dat",
+  "deck_sha256": "1994b9918fffbf779a43a84a8e6c4b3288b652ce2c1825a3f4fcf4e5711de53c",
+  "nodes": 17917,
+  "solid_elements": 15552,
+  "target_facets": 324,
+  "contact_nodes": 342,
+  "max_coordinate_error_mm": 4.444455914409673e-11,
+  "unmatched_load_count": 0,
+  "unmatched_load_examples": [],
+  "load_value_mismatches": 0,
+  "missing_settings": [
+    "nsubst,8,128,4"
+  ]
+}

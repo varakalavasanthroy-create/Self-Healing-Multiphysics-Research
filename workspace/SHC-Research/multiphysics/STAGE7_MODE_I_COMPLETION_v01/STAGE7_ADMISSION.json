@@ -1,0 +1,37 @@
+{
+    "status":  "STAGE7_NUMERICAL_EVIDENCE_EXTENDED_PHYSICAL_ADMISSION_BLOCKED",
+    "physical_stage7":  "BLOCKED_TARGET_EPOXY_CALIBRATION",
+    "gate_6A_original":  "REJECTED",
+    "stationary_mode_I_10nm_admission":  "RETAINED",
+    "conditional_G01_matched_refinement":  "NATIVE_SOLVED_5_SAVED_STATES_DISCRETIZATION_RECONCILIATION_REQUIRED",
+    "refinement_postprocessing_available":  true,
+    "refined_common_gap":  "PASS_ADAPTIVE_CERTIFICATE_LOADED_STATES_ONLY_ORIGINAL_FAILED_BOUND_RETAINED",
+    "refined_native_damage_records_nonzero":  0,
+    "refined_whole_face_virgin_check":  "REJECTED",
+    "refined_quadrature_virgin_check":  "PASS_AT_SAVED_INTEGRATION_POINTS_ONLY",
+    "g01_physical_crack_growth_admitted":  false,
+    "physical_shell_rupture_admitted":  false,
+    "hydraulic_or_production_CFD_admitted":  false,
+    "registry_cases":  240,
+    "registry_sha256":  "ce6951fa6debd727936a77cdff116b1b76745c411532f6796a4a3d47aaf7dea3",
+    "native_archive":  {
+                           "path":  "D:/SHC-Research-Backups/STAGE7_MODE_I_COMPLETION_v01/REFINED_NATIVE/G01_Mode_I_Matched_Refinement.wbpz",
+                           "bytes":  529357610,
+                           "sha256":  "c78f394829b27431e741b5d0da847b1eeda0d86c2d18fbf217ad794f9393a2b3",
+                           "verified_crc_entries":  33
+                       },
+    "quantitative_evidence":  [
+                                  "refined/REFINED_NATIVE_READBACK.json",
+                                  "refined/REFINED_COHESIVE_QUADRATURE_DIAGNOSTICS.json",
+                                  "refined/REFINED_RAW_INTER204_SLOT_RECONCILIATION.json",
+                                  "refined/REFINED_ADAPTIVE_PROJECTION_DIAGNOSTIC.json",
+                                  "refined/REFINED_SUBFACE_EXCURSION_AREA.json",
+                                  "refined/REFINED_QUADRATURE_SPATIAL_SENSITIVITY.json",
+                                  "stiffness_coupon/INTER204_NATIVE_LAW_VERIFICATION.json",
+                                  "matlab/G01_INITIATION_SCREEN_MATLAB_MCP.json",
+                                  "hotspot_replay/HOTSPOT_NATIVE_REPLAY_RESULTS.json"
+                              ],
+    "next_numerical_need":  "Equilibrated, matched discrete cohesive crack-front band refinement with converged opening/damage and an independently qualified alternate stiffness sensitivity.",
+    "physical_missing":  "Target epoxy batch and cure provenance, replicated tensile and matched precracked Mode I fracture data with a held-out check.",
+    "native_hotspot_replay":  "NATIVE_DAMAGE_SENSITIVITY_CONFIRMED_FOR_FIXED_G01_TRACE_ONLY"
+}

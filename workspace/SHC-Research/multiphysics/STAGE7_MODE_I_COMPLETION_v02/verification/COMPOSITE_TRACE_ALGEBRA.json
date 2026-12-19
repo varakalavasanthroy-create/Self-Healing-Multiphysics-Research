@@ -1,0 +1,107 @@
+{
+  "status": "PASS_INDEPENDENT_COMPOSITE_TRACE_ALGEBRA",
+  "scope": "Dimensionless scalar normal-trace quadrature on one reference triangle. Exact parent polynomial restriction, positive composite sampling rank and virtual work are verified. This does not qualify assembled finite-element stability, damage evolution or material calibration.",
+  "native_CP_requirement": "Every degree in a CE must be free of coupled CP membership. Substitute existing rim primaries and convert the original rim CP relations to equivalent CE before assembling child interpolation constraints.",
+  "levels": [
+    {
+      "uniform_subdivision_level": 0,
+      "child_triangles": 1,
+      "integration_points": 3,
+      "local_trace_rank": 3,
+      "generalized_Gram_eigenvalues_vs_exact_L2_mass": [
+        -3.6203822435052114e-16,
+        1.6206965954834518e-16,
+        6.368921912445404e-16,
+        0.9999999999999998,
+        1.0416666666666665,
+        1.0416666666666667
+      ],
+      "max_relative_Gram_energy_operator_error": 1.0000000000000004,
+      "polynomial_reproduction_max_abs_error": 2.7755575615628914e-17,
+      "virtual_work_difference": -1.249000902703301e-16,
+      "scaled_CE_example_singular_values": [
+        1.4142135623730951,
+        1.4142135623730951,
+        1.4142135623730951,
+        1.4142135623730951,
+        1.4142135623730951,
+        1.4142135623730951
+      ]
+    },
+    {
+      "uniform_subdivision_level": 1,
+      "child_triangles": 4,
+      "integration_points": 12,
+      "local_trace_rank": 6,
+      "generalized_Gram_eigenvalues_vs_exact_L2_mass": [
+        0.9374999999999991,
+        0.9374999999999992,
+        0.9375000000000002,
+        0.9999999999999996,
+        1.0026041666666663,
+        1.0026041666666672
+      ],
+      "max_relative_Gram_energy_operator_error": 0.06250000000000089,
+      "polynomial_reproduction_max_abs_error": 6.661338147750939e-16,
+      "virtual_work_difference": -2.7755575615628914e-17,
+      "scaled_CE_example_singular_values": [
+        1.807058368267627,
+        1.6025483144812283,
+        1.4557605388762151,
+        1.0306493603243942,
+        1.0049696014076122,
+        1.0030893296151087
+      ]
+    },
+    {
+      "uniform_subdivision_level": 2,
+      "child_triangles": 16,
+      "integration_points": 48,
+      "local_trace_rank": 6,
+      "generalized_Gram_eigenvalues_vs_exact_L2_mass": [
+        0.9960937499999997,
+        0.9960937499999998,
+        0.9960937500000004,
+        0.9999999999999994,
+        1.0001627604166665,
+        1.000162760416667
+      ],
+      "max_relative_Gram_energy_operator_error": 0.003906250000000333,
+      "polynomial_reproduction_max_abs_error": 6.661338147750939e-16,
+      "virtual_work_difference": 5.551115123125783e-17,
+      "scaled_CE_example_singular_values": [
+        1.9666834528862138,
+        1.333419105043521,
+        1.2216204096345138,
+        1.0019399554669173,
+        1.000156889095373,
+        1.000086950743239
+      ]
+    },
+    {
+      "uniform_subdivision_level": 3,
+      "child_triangles": 64,
+      "integration_points": 192,
+      "local_trace_rank": 6,
+      "generalized_Gram_eigenvalues_vs_exact_L2_mass": [
+        0.9997558593749994,
+        0.9997558593749997,
+        0.9997558593750004,
+        1.0,
+        1.0000101725260415,
+        1.0000101725260415
+      ],
+      "max_relative_Gram_energy_operator_error": 0.0002441406250005551,
+      "polynomial_reproduction_max_abs_error": 6.661338147750939e-16,
+      "virtual_work_difference": -1.6653345369377348e-16,
+      "scaled_CE_example_singular_values": [
+        2.2069074713166845,
+        1.1216518604395138,
+        1.0616839134861211,
+        1.0001213190575209,
+        1.0000073898496094,
+        1.0000038987870434
+      ]
+    }
+  ]
+}

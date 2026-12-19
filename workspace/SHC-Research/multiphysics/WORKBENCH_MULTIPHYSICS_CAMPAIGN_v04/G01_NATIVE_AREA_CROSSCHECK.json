@@ -1,0 +1,119 @@
+{
+  "cases": [
+    {
+      "label": "less",
+      "amplitude_m": -2e-07,
+      "one_face_crack_area_m2": 1.8837373551471655e-08,
+      "preserved_orientation_min_det_ratio": 0.9598294815398649,
+      "modified_epoxy_geometry_nodes": 976,
+      "deck": "virtual_area_less.inp",
+      "sha256": "687ef7516cb5d3738d2e48645988fdb40734dc5e5e9f36f1ae5d2649213ee98b",
+      "native_solid_energy_J": 4.149211647062195e-11,
+      "core_pressure_increment_Pa": -29817.24460280656,
+      "core_elastic_energy_J": 8.491819807365974e-13,
+      "total_energy_J": 4.234129845135855e-11,
+      "reaction_half_work_J": 4.2341817657813406e-11,
+      "relative_work_energy_difference": 1.2262412203799579e-05,
+      "native_open_gap_certificate": {
+        "mesh_level": 0,
+        "time": 1.0,
+        "triangles": 836,
+        "exactly_shared_front_nodes": 211,
+        "reference_max_triangle_edge_m": 1.4450631801926178e-05,
+        "trace_u_xz_lipschitz_upper_bounds": [
+          0.03808553441438099,
+          0.03808683188919771
+        ],
+        "trace_u_y_lipschitz_upper_bounds": [
+          0.0007364764553086384,
+          0.00072036188466879
+        ],
+        "tangential_to_normal_clearance_bound_factor": 0.0007656361159516063,
+        "minimum_unshared_nodal_matched_gap_m": 7.398587844822739e-10,
+        "continuum_guarded_nonnegative": true,
+        "continuum_uncertified_triangles": 0,
+        "continuum_nominal_min_bernstein_m": 0.0,
+        "continuum_guarded_min_bernstein_m": 0.0,
+        "continuum_guarded_min_nonzero_bernstein_m": 8.765626845524468e-10,
+        "exact_zero_bernstein_coefficients": 421,
+        "physical_projection_samples": 7371,
+        "physical_sample_projection_max_roundtrip_m": 6.505213038150302e-19,
+        "physical_sample_max_vertical_gap_error_guard_m": 2.0000009852279413e-15,
+        "physical_sample_normal_min_m": 6.61410682634225e-11,
+        "physical_sample_normal_max_m": 8.300745904899936e-09,
+        "physical_sample_negative_count": 0,
+        "physical_sample_max_normals_dot_difference": 8.748294008098512e-07,
+        "normal_orientation": "Both normals oriented toward global +y for comparison. The upper outward normal into the crack is their negative.",
+        "front_treatment": "Shared node IDs on the entire crack front give identical traces and exact zero separation."
+      },
+      "arrays": {
+        "G01_V04_Energy_Check_files/dp0/APDL-1/ANSYS/g01_less.rst": "409532c9b1077dde29f03bfd268cfb3debf65948aad3ff3dda77312da548e193",
+        "G01_V04_Energy_Check_files/dp0/APDL-1/ANSYS/workbench_main.out": "aa239d6535775a3f07533cf67779137f0328645c1b189b7e5c9df3a1290c298d",
+        "G01_V04_Energy_Check_files/dp0/APDL-1/ANSYS/g01_less.mntr": "0cfb1e0327e5deab1f5b32c13e9e7830c66dafa66c11757ec6189f04f8756ae3"
+      },
+      "warnings_count": 2
+    },
+    {
+      "label": "more",
+      "amplitude_m": 2e-07,
+      "one_face_crack_area_m2": 1.8846516626178908e-08,
+      "preserved_orientation_min_det_ratio": 0.957740629917935,
+      "modified_epoxy_geometry_nodes": 976,
+      "deck": "virtual_area_more.inp",
+      "sha256": "583210c22946ec2d00c95af8535aa9a44c9e8a81d818901b681e710b95b18763",
+      "native_solid_energy_J": 4.148411620035191e-11,
+      "core_pressure_increment_Pa": -29824.18458306714,
+      "core_elastic_energy_J": 8.49577321895555e-13,
+      "total_energy_J": 4.233369352224746e-11,
+      "reaction_half_work_J": 4.233421058593496e-11,
+      "relative_work_energy_difference": 1.2213998932732586e-05,
+      "native_open_gap_certificate": {
+        "mesh_level": 0,
+        "time": 1.0,
+        "triangles": 836,
+        "exactly_shared_front_nodes": 211,
+        "reference_max_triangle_edge_m": 1.4450631801926178e-05,
+        "trace_u_xz_lipschitz_upper_bounds": [
+          0.03809444367802432,
+          0.038092961066170605
+        ],
+        "trace_u_y_lipschitz_upper_bounds": [
+          0.0007465186133192876,
+          0.000738797357937321
+        ],
+        "tangential_to_normal_clearance_bound_factor": 0.000776083065965166,
+        "minimum_unshared_nodal_matched_gap_m": 7.398009898395782e-10,
+        "continuum_guarded_nonnegative": true,
+        "continuum_uncertified_triangles": 0,
+        "continuum_nominal_min_bernstein_m": 0.0,
+        "continuum_guarded_min_bernstein_m": 0.0,
+        "continuum_guarded_min_nonzero_bernstein_m": 8.764875056619013e-10,
+        "exact_zero_bernstein_coefficients": 421,
+        "physical_projection_samples": 7371,
+        "physical_sample_projection_max_roundtrip_m": 6.369687763383995e-19,
+        "physical_sample_max_vertical_gap_error_guard_m": 2.0000009730497465e-15,
+        "physical_sample_normal_min_m": 2.072145964650567e-10,
+        "physical_sample_normal_max_m": 8.30775046568067e-09,
+        "physical_sample_negative_count": 0,
+        "physical_sample_max_normals_dot_difference": 7.763280970296549e-07,
+        "normal_orientation": "Both normals oriented toward global +y for comparison. The upper outward normal into the crack is their negative.",
+        "front_treatment": "Shared node IDs on the entire crack front give identical traces and exact zero separation."
+      },
+      "arrays": {
+        "G01_V04_Energy_Check_files/dp0/APDL-2/ANSYS/g01_more.rst": "6d4bea078fe41c9b347e7a6e1a1d719c975d0beae104de5c9314e7df395e7ebf",
+        "G01_V04_Energy_Check_files/dp0/APDL-2/ANSYS/workbench_main.out": "8bbf8208427180d5d8ec9aa4673c4c08d469fca355e3d0b0b72cc7d5372d0536",
+        "G01_V04_Energy_Check_files/dp0/APDL-2/ANSYS/g01_more.mntr": "1cefc57e440764129c8840e13c2d735b9fac227362a92a319fbff84b1c6d4428"
+      },
+      "warnings_count": 2
+    }
+  ],
+  "delta_crack_area_m2": 9.143074707253315e-12,
+  "re_equilibrated_native_G_J_m2": 0.0008317693286543831,
+  "reaction_half_work_G_J_m2": 0.0008320036882570232,
+  "fixed_field_FEM_G_J_m2": 0.0008328608679604319,
+  "volume_domain_J_J_m2": 0.0008461441523495292,
+  "native_vs_fixed_field_relative": 0.0013105902174535,
+  "native_vs_half_work_relative": 0.00028176033254223397,
+  "frozen_internal_diagnostic_outcome": "PASS",
+  "scientific_scope": "One central amplitude on the coarse mesh. This is a window-weighted stationary energy derivative under fixed prescribed displacement. It does not identify a local stress intensity factor, physical crack response or calibration."
+}

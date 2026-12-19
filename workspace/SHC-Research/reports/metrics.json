@@ -1,0 +1,20 @@
+{
+  "observed_at": "2026-12-20T03:15:30.899430+05:30",
+  "cpu_percent": 8.8,
+  "ram_available_bytes": 13525729280,
+  "ram_used_percent": 60.2,
+  "disk_free_bytes": 62824648704,
+  "prefect": {
+    "healthy": true,
+    "recent_run_counts": {
+      "COMPLETED": 82,
+      "FAILED": 63,
+      "CANCELLED": 3
+    },
+    "sample_limit": 200
+  },
+  "gpu": {
+    "used_mib": 725,
+    "total_mib": 4094
+  }
+}

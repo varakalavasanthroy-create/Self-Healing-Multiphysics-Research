@@ -1,0 +1,7 @@
+{
+  "workspace": "..",
+  "corpus_roots": ["research/PAPER_BY_PAPER_EXTRACTION"],
+  "output_root": "11_agent_system/runs",
+  "provider": {"mode": "ollama", "base_url": "http://localhost:11434", "model": "llama3.2:latest", "timeout_seconds": 180},
+  "matlab": {"executable": "C:/Program Files/MATLAB/R2025a/bin/matlab.exe", "timeout_seconds": 120}
+}

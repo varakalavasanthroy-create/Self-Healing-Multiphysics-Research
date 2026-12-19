@@ -1,0 +1,39 @@
+{
+  "status": "INTACT_GEOMETRY_VERIFIED_MANUFACTURED_SPLIT_DETECTED",
+  "levels": [
+    {
+      "mesh": "coarse",
+      "source_npz_sha256": "1439ad287b53d76180c10f8418887cb6d2fc78f9ddc0b65264e22a6dacc0c325",
+      "cavity_arc_quadratic_edges": 67,
+      "intact_cavity_boundary_edges": 0,
+      "split_inner_seam_boundary_edges_in_manufactured_identity_test": 134,
+      "maximum_reference_CAD_arc_chord_deviation_nm": 0.2869236024715793,
+      "max_zero_corner_manufactured_midside_gap_nm": 4.0,
+      "max_conservative_vector_norm_bound_nm_in_manufactured_test": 8.0,
+      "native_solver_results_used": false
+    },
+    {
+      "mesh": "medium",
+      "source_npz_sha256": "8ffb18a5a0abc084f4b4fd2b6624bce46d64b7ba968dfc9873d4432fa62486eb",
+      "cavity_arc_quadratic_edges": 134,
+      "intact_cavity_boundary_edges": 0,
+      "split_inner_seam_boundary_edges_in_manufactured_identity_test": 268,
+      "maximum_reference_CAD_arc_chord_deviation_nm": 0.07173092984391963,
+      "max_zero_corner_manufactured_midside_gap_nm": 4.0,
+      "max_conservative_vector_norm_bound_nm_in_manufactured_test": 8.0,
+      "native_solver_results_used": false
+    },
+    {
+      "mesh": "fine",
+      "source_npz_sha256": "edc10eb3d347f213936a98a671ec59d4466df736d67248a1c00e95959b4905ab",
+      "cavity_arc_quadratic_edges": 201,
+      "intact_cavity_boundary_edges": 0,
+      "split_inner_seam_boundary_edges_in_manufactured_identity_test": 402,
+      "maximum_reference_CAD_arc_chord_deviation_nm": 0.03188041570643084,
+      "max_zero_corner_manufactured_midside_gap_nm": 4.0,
+      "max_conservative_vector_norm_bound_nm_in_manufactured_test": 8.0,
+      "native_solver_results_used": false
+    }
+  ],
+  "limitations": "CAD chord error is geometric and does not bound a solved displacement or aperture. The 4 nm test is manufactured. Matching edge traces and cavity volume on actual native solved states are still required. No hydraulic or fracture admission."
+}

@@ -1,0 +1,8 @@
+{
+  "utc": "2026-11-15T18:37:39.368964+00:00",
+  "prefect_id": "4db8be17-9062-4c94-80ce-21b19c60a489",
+  "scope": "Read saved case and data only. No iterations, initialization, parameter edits or native source writes.",
+  "status": "FAILED_READBACK",
+  "error": "[Errno 13] Permission denied",
+  "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\paper_native_readback_20261116.py\", line 17, in run\n    with fixed_resource_slot('heavy-solver.lock'):\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Admin\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\Lib\\contextlib.py\", line 137, in __enter__\n    return next(self.gen)\n           ^^^^^^^^^^^^^^\n  File \"C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\workflows\\evidence_research.py\", line 59, in fixed_resource_slot\n    msvcrt.locking(f.fileno(),msvcrt.LK_NBLCK,1);locked=True\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nPermissionError: [Errno 13] Permission denied\n"
+}

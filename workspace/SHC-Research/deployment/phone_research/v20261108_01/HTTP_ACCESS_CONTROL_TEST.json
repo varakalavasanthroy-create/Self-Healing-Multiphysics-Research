@@ -1,0 +1,37 @@
+{
+  "observed_at": "2026-11-08T06:16:12.244850+00:00",
+  "results": [
+    {
+      "test": "No authentication",
+      "expected_status": 401,
+      "actual_status": 401,
+      "passed": true
+    },
+    {
+      "test": "Wrong authentication",
+      "expected_status": 401,
+      "actual_status": 401,
+      "passed": true
+    },
+    {
+      "test": "Malformed desktop upload",
+      "expected_status": 400,
+      "actual_status": 400,
+      "passed": true
+    },
+    {
+      "test": "Unauthorized Telegram account",
+      "expected_status": 403,
+      "actual_status": 403,
+      "passed": true
+    },
+    {
+      "test": "Unowned Prefect job lookup",
+      "expected_status": 403,
+      "actual_status": 403,
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "scope": "Actual private bridge responses; no new scientific jobs, external messages or simulated Telegram deliveries"
+}

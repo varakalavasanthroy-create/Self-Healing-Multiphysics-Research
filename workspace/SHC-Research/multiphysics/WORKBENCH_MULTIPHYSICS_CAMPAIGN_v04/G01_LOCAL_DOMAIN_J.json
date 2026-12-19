@@ -1,0 +1,181 @@
+{
+  "native_model": "G01 C01 M1 L0 and L1 coupled 1.5 GPa SERE fields",
+  "scope": "Stationary local reference-volume configurational energy integral in the epoxy. Native SOLID187 displacements reconstructed on straight-sided TET10 cells. This diagnostic is outside the already qualified mesh and domain scope.",
+  "q": "Quintic radial cutoff over radius R times (1-((z-zc)/L)^2)^3. Divide by front weight integral 32L/35 for a front-window average. Positive crack advance is +x.",
+  "regions": {
+    "0": {
+      "minimum_epoxy_to_shell_clearance_of_all_tested_cylinders_m": 7.500780620308355e-07,
+      "supporting_tetrahedral_candidates": 3427,
+      "shell_candidates": 0,
+      "minimum_axial_support_clearance_to_end_m": 7.128191236034134e-05,
+      "min_radius_touching_front_edges_m": 2.1040106998696797e-06,
+      "median_radius_touching_front_edges_m": 2.642202431796703e-06,
+      "max_radius_touching_front_edges_m": 3.520267527030607e-06,
+      "edge_touching_tetrahedra": 236,
+      "full_native_solid_energy_J": 4.148810461491778e-11,
+      "independently_reconstructed_solid_energy_J": 4.1488104618164616e-11,
+      "solid_energy_reconstruction_relative_difference": 7.825962100582728e-11,
+      "element_energy_trace_sha256": "5c66f2dd29da5fdbf3ec927724efee8faba77e0b343f4fae41289c5e61a7ecfa",
+      "captured_material_ids": [
+        1
+      ],
+      "crack_faces_recovered_traction_check_candidates": 533
+    },
+    "1": {
+      "minimum_epoxy_to_shell_clearance_of_all_tested_cylinders_m": 7.500439164594418e-07,
+      "supporting_tetrahedral_candidates": 8357,
+      "shell_candidates": 0,
+      "minimum_axial_support_clearance_to_end_m": 7.128191236034134e-05,
+      "min_radius_touching_front_edges_m": 1.700623713522531e-06,
+      "median_radius_touching_front_edges_m": 1.7256726664866552e-06,
+      "max_radius_touching_front_edges_m": 1.8875386599553624e-06,
+      "edge_touching_tetrahedra": 348,
+      "full_native_solid_energy_J": 4.144510709478097e-11,
+      "independently_reconstructed_solid_energy_J": 4.1445107102492714e-11,
+      "solid_energy_reconstruction_relative_difference": 1.860713805257319e-10,
+      "element_energy_trace_sha256": "6364c5c15bdfa4704beeb5a2bbf64205586895239ca97733d3e2ad3ec4ee42a2",
+      "captured_material_ids": [
+        1
+      ],
+      "crack_faces_recovered_traction_check_candidates": 1089
+    }
+  },
+  "z0_25um_profiles": [
+    {
+      "mesh_level": 0,
+      "radial_support_um": 2.5,
+      "z_center_um": 0.0,
+      "axial_half_width_um": 24.999999999999996,
+      "axis_normalization_length_m": 2.2857142857142855e-05,
+      "J_order4_J_m2": 0.0008513518796012024,
+      "J_order7_J_m2": 0.0008530789392847813,
+      "order4_vs_order7_relative": 0.0020245016071160707,
+      "absolute_integral_order7_J_m2": 0.0008568947114767779,
+      "supported_volume_ratio_order7": 0.9987091865886562,
+      "active_quadrature_points_order7": 82955,
+      "reconstructed_face_traction_work_diagnostic_signed_J_m2": 0.0009373878487342378,
+      "reconstructed_face_traction_work_diagnostic_absolute_J_m2": 0.0009535522342252461
+    },
+    {
+      "mesh_level": 0,
+      "radial_support_um": 3.5,
+      "z_center_um": 0.0,
+      "axial_half_width_um": 24.999999999999996,
+      "axis_normalization_length_m": 2.2857142857142855e-05,
+      "J_order4_J_m2": 0.0008401768389055224,
+      "J_order7_J_m2": 0.0008379988885773375,
+      "order4_vs_order7_relative": 0.002598989518807541,
+      "absolute_integral_order7_J_m2": 0.0008480810257048425,
+      "supported_volume_ratio_order7": 0.9997585137929327,
+      "active_quadrature_points_order7": 137751,
+      "reconstructed_face_traction_work_diagnostic_signed_J_m2": 0.0009326971774993589,
+      "reconstructed_face_traction_work_diagnostic_absolute_J_m2": 0.0010441747724671247
+    },
+    {
+      "mesh_level": 0,
+      "radial_support_um": 4.5,
+      "z_center_um": 0.0,
+      "axial_half_width_um": 24.999999999999996,
+      "axis_normalization_length_m": 2.2857142857142855e-05,
+      "J_order4_J_m2": 0.0008403210238644826,
+      "J_order7_J_m2": 0.0008419356837995402,
+      "order4_vs_order7_relative": 0.0019177948697587676,
+      "absolute_integral_order7_J_m2": 0.0008514310065506576,
+      "supported_volume_ratio_order7": 0.9990766454908487,
+      "active_quadrature_points_order7": 163106,
+      "reconstructed_face_traction_work_diagnostic_signed_J_m2": 0.0009054239936357345,
+      "reconstructed_face_traction_work_diagnostic_absolute_J_m2": 0.0011023570189497072
+    },
+    {
+      "mesh_level": 0,
+      "radial_support_um": 5.25,
+      "z_center_um": 0.0,
+      "axial_half_width_um": 24.999999999999996,
+      "axis_normalization_length_m": 2.2857142857142855e-05,
+      "J_order4_J_m2": 0.0008462960112462422,
+      "J_order7_J_m2": 0.0008461441523495292,
+      "order4_vs_order7_relative": 0.0001794716612899745,
+      "absolute_integral_order7_J_m2": 0.00085430662127995,
+      "supported_volume_ratio_order7": 1.0030984799085805,
+      "active_quadrature_points_order7": 193601,
+      "reconstructed_face_traction_work_diagnostic_signed_J_m2": 0.0008887724361416422,
+      "reconstructed_face_traction_work_diagnostic_absolute_J_m2": 0.0011301817333341498
+    },
+    {
+      "mesh_level": 1,
+      "radial_support_um": 2.5,
+      "z_center_um": 0.0,
+      "axial_half_width_um": 24.999999999999996,
+      "axis_normalization_length_m": 2.2857142857142855e-05,
+      "J_order4_J_m2": 0.0008588893908121754,
+      "J_order7_J_m2": 0.0008588873864409093,
+      "order4_vs_order7_relative": 2.3336834347768546e-06,
+      "absolute_integral_order7_J_m2": 0.0008684381593255271,
+      "supported_volume_ratio_order7": 0.9992925479989135,
+      "active_quadrature_points_order7": 241171,
+      "reconstructed_face_traction_work_diagnostic_signed_J_m2": 0.0009372829192985222,
+      "reconstructed_face_traction_work_diagnostic_absolute_J_m2": 0.0010550464888980926
+    },
+    {
+      "mesh_level": 1,
+      "radial_support_um": 3.5,
+      "z_center_um": 0.0,
+      "axial_half_width_um": 24.999999999999996,
+      "axis_normalization_length_m": 2.2857142857142855e-05,
+      "J_order4_J_m2": 0.0008593924988384719,
+      "J_order7_J_m2": 0.0008594166710515399,
+      "order4_vs_order7_relative": 2.8126302272439024e-05,
+      "absolute_integral_order7_J_m2": 0.0008675408906929331,
+      "supported_volume_ratio_order7": 0.9996118125062113,
+      "active_quadrature_points_order7": 386321,
+      "reconstructed_face_traction_work_diagnostic_signed_J_m2": 0.0009042839776609127,
+      "reconstructed_face_traction_work_diagnostic_absolute_J_m2": 0.0011180044450339037
+    },
+    {
+      "mesh_level": 1,
+      "radial_support_um": 4.5,
+      "z_center_um": 0.0,
+      "axial_half_width_um": 24.999999999999996,
+      "axis_normalization_length_m": 2.2857142857142855e-05,
+      "J_order4_J_m2": 0.0008571798219183964,
+      "J_order7_J_m2": 0.0008573576757566676,
+      "order4_vs_order7_relative": 0.00020744415463971552,
+      "absolute_integral_order7_J_m2": 0.0008635707065094911,
+      "supported_volume_ratio_order7": 0.9982296941924975,
+      "active_quadrature_points_order7": 515755,
+      "reconstructed_face_traction_work_diagnostic_signed_J_m2": 0.0008826035113628741,
+      "reconstructed_face_traction_work_diagnostic_absolute_J_m2": 0.0011498213199121203
+    },
+    {
+      "mesh_level": 1,
+      "radial_support_um": 5.25,
+      "z_center_um": 0.0,
+      "axial_half_width_um": 24.999999999999996,
+      "axis_normalization_length_m": 2.2857142857142855e-05,
+      "J_order4_J_m2": 0.0008553525766518692,
+      "J_order7_J_m2": 0.000855148072782367,
+      "order4_vs_order7_relative": 0.0002391443961709466,
+      "absolute_integral_order7_J_m2": 0.0008604132397252242,
+      "supported_volume_ratio_order7": 1.000314626670371,
+      "active_quadrature_points_order7": 587007,
+      "reconstructed_face_traction_work_diagnostic_signed_J_m2": 0.0008719380182162502,
+      "reconstructed_face_traction_work_diagnostic_absolute_J_m2": 0.001164183877255491
+    }
+  ],
+  "results_total": 120,
+  "mesh_comparison": {
+    "max_between_mesh_J_relative_to_L1": 0.028237637773257978,
+    "min_between_mesh_J_relative_to_L1": 0.0001496812215503479,
+    "L0_min_max_J_m2": [
+      0.0007034151470198114,
+      0.0008577478912725294
+    ],
+    "L1_min_max_J_m2": [
+      0.0007190152327801846,
+      0.0008654876144002265
+    ],
+    "max_order4_vs_order7_relative": 0.002598989518807541
+  },
+  "qualification": "CONDITIONAL_DIAGNOSTIC_ONLY",
+  "reason": "No frozen local heterogeneous-geometry validation result or independently perturbed crack area. No mixed-mode decomposition, process zone, calibration or growth implication."
+}

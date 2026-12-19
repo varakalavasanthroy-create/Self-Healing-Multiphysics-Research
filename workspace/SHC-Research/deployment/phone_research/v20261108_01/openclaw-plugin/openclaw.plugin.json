@@ -1,0 +1,9 @@
+{
+  "id":"shc-phone-research","name":"SHC authorized phone research",
+  "description":"Fixed local research receipts, verified status and restricted staged references; no model/code execution.",
+  "activation":{"onStartup":true},
+  "configSchema":{"type":"object","additionalProperties":false,"required":["authorizedUsers","authorizedChats","keyFile"],
+    "properties":{"authorizedUsers":{"type":"array","items":{"type":"string","pattern":"^[1-9][0-9]{3,19}$"},"minItems":1,"maxItems":5},
+    "authorizedChats":{"type":"array","items":{"type":"string","pattern":"^[1-9][0-9]{3,19}$"},"minItems":1,"maxItems":5},
+    "keyFile":{"type":"string"},"mediaRoot":{"type":"string"}}}
+}

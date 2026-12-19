@@ -1,0 +1,223 @@
+{
+  "execution_id": "geometry_library_20261109",
+  "date": "2026-11-09",
+  "software": "4.15.2",
+  "configuration": {
+    "id": "G12",
+    "shapes": [
+      "sphere"
+    ],
+    "crack": "straight",
+    "mode": "CFD",
+    "coefficients": [
+      1,
+      1,
+      1
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261121,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  "status": "CAD_GENERATED_REIMPORTED",
+  "units": "CAD:mm; user:um; SI length=CAD*1e-3",
+  "cell_side_mm": 0.31256382472068267,
+  "outer_inclusion_volume_mm3": 0.003053628059289278,
+  "actual_outer_inclusion_fraction": 0.09999524366573585,
+  "volume_partition_relative_error": 0.0001803641237129172,
+  "OCC_volume_comparison_tolerance": 0.001,
+  "prescribed_removed_solid_volume_mm3": 5.507649490588129e-06,
+  "region_volumes_mm3": {
+    "MATRIX_EPOXY": 0.027477290124870598,
+    "CAPSULE_SHELL": 0.000179432518152999,
+    "CAPSULE_CORE": 0.0028740503003785957
+  },
+  "regions": {
+    "MATRIX_EPOXY": [
+      6,
+      4
+    ],
+    "CAPSULE_SHELL": [
+      3
+    ],
+    "CAPSULE_CORE": [
+      2
+    ]
+  },
+  "named_surfaces": {
+    "MATRIX_EPOXY_BOUNDARY": [
+      128,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+    ],
+    "CAPSULE_SHELL_BOUNDARY": [
+      115,
+      116,
+      117,
+      118,
+      119,
+      120
+    ],
+    "CAPSULE_CORE_BOUNDARY": [
+      4
+    ],
+    "LOAD_PLUS": [
+      123
+    ],
+    "LOAD_MINUS": [
+      159
+    ]
+  },
+  "physical_groups": {
+    "(2, 1)": "MATRIX_CRACK",
+    "(2, 2)": "MATRIX_CRACK_PARTITION_SCAFFOLD",
+    "(2, 6)": "MATRIX_EPOXY_BOUNDARY",
+    "(2, 7)": "CAPSULE_SHELL_BOUNDARY",
+    "(2, 8)": "CAPSULE_CORE_BOUNDARY",
+    "(2, 9)": "LOAD_PLUS",
+    "(2, 10)": "LOAD_MINUS",
+    "(2, 11)": "SHELL_RUPTURE",
+    "(3, 3)": "MATRIX_EPOXY",
+    "(3, 4)": "CAPSULE_SHELL",
+    "(3, 5)": "CAPSULE_CORE"
+  },
+  "mechanical_step": {
+    "step_reimport_pass": true,
+    "solid_count": 4,
+    "volume_before_mm3": 0.030530772943402194,
+    "volume_after_mm3": 0.030530772943202104
+  },
+  "fluid_step": {
+    "step_reimport_pass": true,
+    "solid_count": 1,
+    "volume_before_mm3": 0.002895998396119488,
+    "volume_after_mm3": 0.002895998396098719
+  },
+  "fluid_connected_components": 1,
+  "core_initial_inventory_mm3": 0.0028740503003785957,
+  "structural_meshes": [
+    {
+      "level": "coarse",
+      "dimension": 2,
+      "elements": 0,
+      "minSICN": null,
+      "status": "SURFACE_MESH_ONLY_NOT_SOLID_STRESS_QUALIFIED",
+      "target_size_mm": 0.035
+    },
+    {
+      "level": "medium",
+      "dimension": 2,
+      "elements": 0,
+      "minSICN": null,
+      "status": "SURFACE_MESH_ONLY_NOT_SOLID_STRESS_QUALIFIED",
+      "target_size_mm": 0.025
+    },
+    {
+      "level": "fine",
+      "dimension": 2,
+      "elements": 0,
+      "minSICN": null,
+      "status": "SURFACE_MESH_ONLY_NOT_SOLID_STRESS_QUALIFIED",
+      "target_size_mm": 0.018
+    }
+  ],
+  "fluid_meshes": [
+    {
+      "level": "coarse",
+      "dimension": 3,
+      "elements": 0,
+      "minSICN": null,
+      "status": "VOLUME_MESH_NOT_APERTURE_CONVERGENCE_QUALIFIED",
+      "target_size_mm": 0.035
+    },
+    {
+      "level": "medium",
+      "dimension": 3,
+      "elements": 0,
+      "minSICN": null,
+      "status": "VOLUME_MESH_NOT_APERTURE_CONVERGENCE_QUALIFIED",
+      "target_size_mm": 0.025
+    },
+    {
+      "level": "fine",
+      "dimension": 3,
+      "elements": 0,
+      "minSICN": null,
+      "status": "VOLUME_MESH_NOT_APERTURE_CONVERGENCE_QUALIFIED",
+      "target_size_mm": 0.018
+    }
+  ],
+  "seconds": 0.44405674934387207,
+  "shell_definition": "Sphere: exact radial t. Exact surface-of-revolution spheroid; inner axes=outer axes-t, not constant normal offset; actual CAD volumes used. Irregular: homothetic inner loft, nonuniform normal thickness; containment checked by OCC difference.",
+  "crack_representation": "Zero-thickness full partition scaffold plus named sheet; crack extent and uncracked ligament MUST be separated before fracture solve. Branch sheets are imprints to be paired in Mechanical, not predicted growth.",
+  "fluid_representation": "Separate prescribed pre-opened finite-aperture slot and core union; not structurally predicted rupture; initial liquid=core inventory; endpoints require gas/pressure/wall review.",
+  "solver_readiness": "STEP reimport verified in OCC. Actual ANSYS import NOT TESTED (active Fluent job preserved). Surface structural mesh not solid-stress qualified. CFD mesh not aperture-resolution/convergence qualified.",
+  "simulated_fracture_or_flow": false
+}

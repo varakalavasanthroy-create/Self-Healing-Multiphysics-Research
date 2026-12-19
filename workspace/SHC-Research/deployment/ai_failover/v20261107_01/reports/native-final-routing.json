@@ -1,0 +1,11 @@
+{
+  "models.providers": [
+    "ollama",
+    "shc-omniroute"
+  ],
+  "agents.entries.shc-research.model": "shc-omniroute/shc-local",
+  "agents.entries.shc-failover-test.model": {
+    "primary": "shc-omniroute/shc-local",
+    "fallbacks": []
+  }
+}

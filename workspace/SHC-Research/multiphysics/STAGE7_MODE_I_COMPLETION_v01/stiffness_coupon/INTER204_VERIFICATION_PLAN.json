@@ -1,0 +1,78 @@
+{
+  "scope": "Native pure Mode I zero-thickness element verification using two kinematically translated quadratic tetrahedra. No target material calibration and no G01 growth inference.",
+  "label": "Mode I INTER204 law verification",
+  "matrix_E_Pa": 3400000000.0,
+  "matrix_nu": 0.35,
+  "conditional_KIc_Pa_sqrt_m": 550000.0,
+  "conditional_normal_traction_Pa": 39000000.0,
+  "normal_energy_J_per_m2": 78.0716911764706,
+  "initial_to_final_opening_ratio": 5e-05,
+  "peak_opening_m": 2.001838235294118e-10,
+  "final_opening_m": 4.0036764705882355e-06,
+  "interface_area_m2": 8.000000000000001e-10,
+  "tangential_placeholders": "Same stiffness scale, no calibrated tangential law. Zero tangential jumps imposed.",
+  "native_load_knots_time_s_and_opening_m": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.2,
+      1.000919117647059e-10
+    ],
+    [
+      0.3,
+      2.001838235294118e-10
+    ],
+    [
+      0.4,
+      1.0009191176470589e-06
+    ],
+    [
+      0.55,
+      2.0018382352941177e-06
+    ],
+    [
+      0.65,
+      1.0009191176470589e-06
+    ],
+    [
+      0.75,
+      2.0018382352941177e-06
+    ],
+    [
+      0.9,
+      4.0036764705882355e-06
+    ],
+    [
+      1.0,
+      4.404044117647059e-06
+    ]
+  ],
+  "native_substeps": 40,
+  "frozen_verification": {
+    "max_normal_reaction_error_over_peak": 0.005,
+    "max_force_balance_error_over_peak": 5e-05,
+    "max_relative_total_energy_error": 0.005,
+    "max_tangential_reaction_over_peak": 5e-05,
+    "max_opening_error_m": 1e-11,
+    "expected_complete_substeps": 40
+  },
+  "hashes": {
+    "inter204_support.cdb": "93a3027797b77b8aa0f9f20f91ea77e1834e9b57edc91fd1bca896dbf82ec7e6",
+    "inter204_mode_I.inp": "110b236fa909de36d1722b5a9711d71521840085b56ccc91dc6f9379ec006944"
+  },
+  "baseline_sources": {
+    "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/INTER204_VERIFICATION_02/INTER204_VERIFICATION_PLAN.json": "c8ce42989ae7b8e777e2f383ff541c0cd7deec029bae80ac79a450bab2b67d1a",
+    "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/INTER204_VERIFICATION_02/INTER204_NATIVE_LAW_VERIFICATION.json": "425a7656cd65a97670d10380934938a44bb978caae5928b62d6414a5360a45ee",
+    "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/prepare_inter204_verification.py": "e72e991537240a8b1ac5e87fc3e746d63175631f1579556e93d9ef51063ec406",
+    "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/verify_inter204_native_v11.py": "38150715cc2c0a7980628fe8276a0204d5cbda73b19f5c4c496e5599a9f0949b",
+    "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/configure_inter204.wbjn": "0a338383ce4ce94d25427b2cf2fbe1b46f0a3a34dd57f6769165f2a242c9776b",
+    "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/configure_inter204_mechanical.py": "b56ebc3a6ae8c745b94ba1dd12a9c487463d6e9d5dfe0b72ced977577ac52a7a",
+    "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/solve_inter204.wbjn": "e5dc2faead6719703730c767d3431f22b42bf92142e63d0001f601b1ebf91c0f",
+    "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/solve_inter204_mechanical.py": "efd0887c668869cde5d586288fd1e5295f551627c599cb17de34bc02d05d6ea6"
+  },
+  "change": "Halve initial normal stiffness and rematch the two ramp knots at half-onset and onset.",
+  "initial_normal_stiffness_Pa_per_m": 1.9482093663911843e+17,
+  "target_material_calibration": false
+}

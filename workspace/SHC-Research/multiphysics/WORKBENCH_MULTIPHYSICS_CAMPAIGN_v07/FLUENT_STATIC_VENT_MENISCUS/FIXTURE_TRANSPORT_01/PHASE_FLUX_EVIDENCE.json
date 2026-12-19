@@ -1,0 +1,218 @@
+{
+  "boundary": {
+    "gas_vent": {
+      "gas": {
+        "left_kg_m": 3.626944576577677e-21,
+        "right_kg_m": 3.626944576577677e-21,
+        "trapezoid_net_kg_m": 3.6269445765776816e-21,
+        "trapezoid_L1_faces_kg_m": 2.748534399136613e-19,
+        "trapezoid_inward_kg_m": 1.3561324766854178e-19,
+        "trapezoid_outward_kg_m": 1.3924019224511946e-19,
+        "native_nonzero_start_faces": 15,
+        "native_nonzero_end_faces": 15
+      },
+      "liquid": {
+        "left_kg_m": 0.0,
+        "right_kg_m": 0.0,
+        "trapezoid_net_kg_m": 0.0,
+        "trapezoid_L1_faces_kg_m": 0.0,
+        "trapezoid_inward_kg_m": -0.0,
+        "trapezoid_outward_kg_m": 0.0,
+        "native_nonzero_start_faces": 0,
+        "native_nonzero_end_faces": 0
+      }
+    },
+    "crack_exit": {
+      "gas": {
+        "left_kg_m": -3.658305207494552e-21,
+        "right_kg_m": -3.658305207494552e-21,
+        "trapezoid_net_kg_m": -3.658305207494552e-21,
+        "trapezoid_L1_faces_kg_m": 3.658305207494552e-21,
+        "trapezoid_inward_kg_m": 3.658305207494552e-21,
+        "trapezoid_outward_kg_m": 0.0,
+        "native_nonzero_start_faces": 8,
+        "native_nonzero_end_faces": 8
+      },
+      "liquid": {
+        "left_kg_m": 0.0,
+        "right_kg_m": 0.0,
+        "trapezoid_net_kg_m": 0.0,
+        "trapezoid_L1_faces_kg_m": 0.0,
+        "trapezoid_inward_kg_m": -0.0,
+        "trapezoid_outward_kg_m": 0.0,
+        "native_nonzero_start_faces": 0,
+        "native_nonzero_end_faces": 0
+      }
+    },
+    "solid_wall": {
+      "gas": {
+        "left_kg_m": 0.0,
+        "right_kg_m": 0.0,
+        "trapezoid_net_kg_m": 0.0,
+        "trapezoid_L1_faces_kg_m": 0.0,
+        "trapezoid_inward_kg_m": -0.0,
+        "trapezoid_outward_kg_m": 0.0,
+        "native_nonzero_start_faces": 0,
+        "native_nonzero_end_faces": 0
+      },
+      "liquid": {
+        "left_kg_m": 0.0,
+        "right_kg_m": 0.0,
+        "trapezoid_net_kg_m": 0.0,
+        "trapezoid_L1_faces_kg_m": 0.0,
+        "trapezoid_inward_kg_m": -0.0,
+        "trapezoid_outward_kg_m": 0.0,
+        "native_nonzero_start_faces": 0,
+        "native_nonzero_end_faces": 0
+      }
+    }
+  },
+  "cell_balance": {
+    "start_s": 1.5e-09,
+    "end_s": 3e-09,
+    "vent_band_cells": 212,
+    "phases": {
+      "liquid": {
+        "inventory_start_kg_m": 5.311052068040826e-07,
+        "inventory_end_kg_m": 5.311052068040826e-07,
+        "inventory_change_kg_m": 1.405403507622089e-23,
+        "endpoint_flux_variation_L1_kg_m": 9.447671864380732e-14,
+        "quadrature": {
+          "left": {
+            "global_net_kg_m": 1.40540366539427e-23,
+            "global_L1_kg_m": 9.447671866014292e-14,
+            "vent_band_L1_kg_m": 9.447671864486225e-14,
+            "global_net_relative_to_initial_inventory": 2.6461869463703152e-17
+          },
+          "right": {
+            "global_net_kg_m": 1.4054038740382328e-23,
+            "global_L1_kg_m": 1.8012701805801403e-23,
+            "vent_band_L1_kg_m": 2.7320283602669393e-24,
+            "global_net_relative_to_initial_inventory": 2.6461873392189636e-17
+          },
+          "trapezoid": {
+            "global_net_kg_m": 1.4054043753690847e-23,
+            "global_L1_kg_m": 4.723835933823925e-14,
+            "vent_band_L1_kg_m": 4.723835932295857e-14,
+            "global_net_relative_to_initial_inventory": 2.6461882831578397e-17
+          }
+        }
+      },
+      "gas": {
+        "inventory_start_kg_m": 3.3257610888316506e-08,
+        "inventory_end_kg_m": 3.3257610888316506e-08,
+        "inventory_change_kg_m": -1.7623748890548186e-26,
+        "endpoint_flux_variation_L1_kg_m": 1.1931338179243707e-16,
+        "quadrature": {
+          "left": {
+            "global_net_kg_m": -3.1378254664348015e-23,
+            "global_L1_kg_m": 1.1931341412344262e-16,
+            "vent_band_L1_kg_m": 1.1931338183960043e-16,
+            "global_net_relative_to_initial_inventory": -9.434909431624652e-16
+          },
+          "right": {
+            "global_net_kg_m": -3.13782546699326e-23,
+            "global_L1_kg_m": 3.2350666570180774e-23,
+            "vent_band_L1_kg_m": 6.682438043263698e-26,
+            "global_net_relative_to_initial_inventory": -9.434909433303843e-16
+          },
+          "trapezoid": {
+            "global_net_kg_m": -3.137825467051099e-23,
+            "global_L1_kg_m": 5.965672322722746e-17,
+            "vent_band_L1_kg_m": 5.965669094338528e-17,
+            "global_net_relative_to_initial_inventory": -9.434909433477755e-16
+          }
+        }
+      }
+    }
+  },
+  "svar_flux_metadata": {
+    "interior": {
+      "mixture": [
+        "SV_FLUX",
+        "SV_VFLUX",
+        "SV_VFLUX_M1"
+      ],
+      "phase-1": [
+        "SV_FLUX",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF"
+      ],
+      "phase-2": [
+        "SV_FLUX",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF"
+      ]
+    },
+    "solid_wall": {
+      "mixture": [
+        "SV_FLUX",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_WALL_DIFFUSIVE_BC_MFLUX"
+      ],
+      "phase-1": [
+        "SV_FLUX",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF",
+        "SV_WALL_DIFFUSIVE_BC_MFLUX"
+      ],
+      "phase-2": [
+        "SV_FLUX",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF",
+        "SV_WALL_DIFFUSIVE_BC_MFLUX"
+      ]
+    },
+    "gas_vent": {
+      "mixture": [
+        "SV_FLUX",
+        "SV_FLUX_LIMIT",
+        "SV_VFLUX",
+        "SV_VFLUX_M1"
+      ],
+      "phase-1": [
+        "SV_FLUX",
+        "SV_FLUX_LIMIT",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF"
+      ],
+      "phase-2": [
+        "SV_FLUX",
+        "SV_FLUX_LIMIT",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF"
+      ]
+    },
+    "crack_exit": {
+      "mixture": [
+        "SV_FLUX",
+        "SV_FLUX_LIMIT",
+        "SV_VFLUX",
+        "SV_VFLUX_M1"
+      ],
+      "phase-1": [
+        "SV_FLUX",
+        "SV_FLUX_LIMIT",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF"
+      ],
+      "phase-2": [
+        "SV_FLUX",
+        "SV_FLUX_LIMIT",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF"
+      ]
+    }
+  },
+  "scope": "Native instantaneous samples and two-endpoint quadrature.",
+  "exact_native_time_integrated_solver_flux_recovered": false
+}

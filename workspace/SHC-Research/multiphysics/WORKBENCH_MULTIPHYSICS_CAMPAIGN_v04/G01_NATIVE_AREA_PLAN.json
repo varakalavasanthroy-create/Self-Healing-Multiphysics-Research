@@ -1,0 +1,26 @@
+{
+  "purpose": "Stationary re-equilibrated area derivative. Both meshes prescribe the crack geometry.",
+  "frozen_diagnostic_check": "Each solve must converge on the prescribed 10 nm increment. Absolute agreement between the central energy derivative and fixed-field derivative must be within 5% of the fixed-field value. Failure blocks this cross-check. Passing does not qualify heterogeneous fracture or propagation.",
+  "base_deck_sha256": "ad94c3681a3ecb12abfbd685db77f0c6333fdadbf6cbf3fd58e9f275da555193",
+  "same_cavity_shell_and_boundaries": true,
+  "cases": [
+    {
+      "label": "less",
+      "amplitude_m": -2e-07,
+      "one_face_crack_area_m2": 1.8837373551471655e-08,
+      "preserved_orientation_min_det_ratio": 0.9598294815398649,
+      "modified_epoxy_geometry_nodes": 976,
+      "deck": "virtual_area_less.inp",
+      "sha256": "687ef7516cb5d3738d2e48645988fdb40734dc5e5e9f36f1ae5d2649213ee98b"
+    },
+    {
+      "label": "more",
+      "amplitude_m": 2e-07,
+      "one_face_crack_area_m2": 1.8846516626178908e-08,
+      "preserved_orientation_min_det_ratio": 0.957740629917935,
+      "modified_epoxy_geometry_nodes": 976,
+      "deck": "virtual_area_more.inp",
+      "sha256": "583210c22946ec2d00c95af8535aa9a44c9e8a81d818901b681e710b95b18763"
+    }
+  ]
+}

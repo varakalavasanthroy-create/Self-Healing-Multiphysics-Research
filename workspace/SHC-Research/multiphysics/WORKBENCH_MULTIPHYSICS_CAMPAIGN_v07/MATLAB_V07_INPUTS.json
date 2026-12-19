@@ -1,0 +1,57 @@
+{
+  "coarse_nominal_unperturbed_G01_reference": {
+    "separation_m": 1e-08,
+    "opening_m": 8.320061950611626e-09,
+    "maximum_displacement_m": 5e-09,
+    "matrix_max_element_averaged_principal_Pa": 966417.6978331093,
+    "shell_max_element_averaged_principal_Pa": 345174.6522415745,
+    "cavity_increment_Pa": -29820.72845546419,
+    "total_energy_J": 4.233748504442262e-11
+  },
+  "admitted_fine_window_G_J_m2": 0.0008480453707979197,
+  "coarse_paired_window_G_J_m2": 0.0008317693286543831,
+  "epoxy_literature_modulus_Pa": [
+    3300000000.0,
+    3400000000.0,
+    3500000000.0
+  ],
+  "epoxy_literature_Kic_Pa_sqrt_m": [
+    510000,
+    550000,
+    590000
+  ],
+  "epoxy_literature_tensile_strength_Pa": [
+    35000000.0,
+    39000000.0,
+    43000000.0
+  ],
+  "poisson_ratio_fixture": 0.35,
+  "cavity_bulk_modulus_Pa": 1500000000.0,
+  "candidate_conditional_support_separation_nm": [
+    15,
+    30
+  ],
+  "conditional_stress_fraction_of_literature_minimum": 0.25,
+  "illustrative_absolute_pressure_Pa": 101325.0,
+  "illustrative_planning_screen_min_absolute_pressure_Pa": 10000.0,
+  "surface_tension_N_m": 0.032,
+  "wall_contact_angle_deg": 60.00000000000002,
+  "local_diagnostic_width_m": [
+    2e-05,
+    1e-05
+  ],
+  "native_input_sha256": {
+    "multiphysics/v20261115_02/runs/G01_C01_M1/L0_A03/input.json": "697485c5ebda61a164a1232bfdd63573af372bedd4515650d7dbc7fe5df25d44",
+    "multiphysics/v20261115_02/runs/G01_C01_M1/L0_A03/metrics.json": "f50c721db580279977ad30b1a58875b5580d046e2e4e3c66528a857995ea8b22",
+    "multiphysics/v20261115_02/runs/G01_C01_M1/L0_A03/stress_energy.csv": "5c66f2dd29da5fdbf3ec927724efee8faba77e0b343f4fae41289c5e61a7ecfa",
+    "multiphysics/v20261115_02/meshes/L0/mesh.npz": "27656879376e914286096c4197a1ba0541ee115967957e8cffccc1ebab100896",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/MODE_I_NUMERICAL_ADMISSION.json": "e0431c6a031684e3fa0f6fd85bfdec6af2040cb3adb78bffe09937a5930d9f47",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/G01_V06_SCALING.json": "26fe25ef60dc1afc93cc2457f23a918c4bfe03a2aecc958297009f4c9afbaf84",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/UPDATED_240_CASE_REGISTRY.csv": "ce6951fa6debd727936a77cdff116b1b76745c411532f6796a4a3d47aaf7dea3",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/EPOXY_FRACTURE_PROPERTY_EVIDENCE.csv": "6a8af2bcaf7a6486e897a05c19be8ca3764d8ff1299956a71bf8d57e67d90a5e",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/A03_VOF_EACH_ITERATION_01/BASELINE_SETTINGS.json": "0a2fa27ad4b6c94229c354469dee75240b4df4a10dd2ab6af5cdf03a40ca113c",
+    "imports/analytical-9e20085dd0f6/research/PAPER_BY_PAPER_EXTRACTION/F22_B_JMSC.0000016173.73733.dc.pdf.md": "00a419664404004fd19573e75cc70a980fe2ace89de535e0e91fa6fb7ceebdf4"
+  },
+  "literature_source": "https://doi.org/10.1023/B%3AJMSC.0000016173.73733.dc",
+  "scope": "Conditional numerical screen. The G01 epoxy and PMMA failure properties and cavity absolute pressure remain uncalibrated."
+}

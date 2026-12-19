@@ -1,0 +1,45 @@
+{
+  "stage": "v20261118_06C6",
+  "frozen_utc": "2026-11-18T12:33:06.570926+00:00",
+  "budget_total_native_solves": 13,
+  "families": {
+    "HERTZ": 4,
+    "PRISM": 3,
+    "FRACTURE": 6
+  },
+  "use_existing_shared_lock": "logs/heavy-solver.lock",
+  "min_free_RAM_GiB": 8,
+  "min_disk_GiB": 4,
+  "cpu_threads": 2,
+  "initial_MAPDL_MB": 1024,
+  "attempt_deadline_s": 180,
+  "native_order": "Start with one corrected Hertz coarse mesh; admit each refinement after physical balance. Check the prism manufactured fields and scale the Q1 mesh. Run the separate normalized fracture references with the same traction and mesh positions per perturbation family.",
+  "authorization": "Local diagnostic homogeneous contact and fracture verification only",
+  "disallowed": [
+    "G01",
+    "Stage 6D",
+    "Stage 7",
+    "production CFD"
+  ],
+  "original_admission": "REJECTED",
+  "revised_approval": "PROPOSED_NOT_APPROVED",
+  "frozen_user_limits": "FROZEN_REVISED_ACCEPTANCE_CRITERIA.json, exact Stage 6C5 bytes",
+  "additional_screens": {
+    "Hertz_relative_axial_force_balance": 0.001,
+    "Hertz_pressure_integral_surface_normal_force_relative": 0.02,
+    "Hertz_min_scaled_Jacobian": 0.7,
+    "prism_terminal_force_on_exact_positive_gap_nodes_over_1N_scale": 1e-06,
+    "prism_terminal_total_residual_N": 1e-05,
+    "fracture_analytic_relative_G": 0.08,
+    "fracture_one_sided_spread_relative_G": 0.065,
+    "fracture_elastic_work_relative": 5e-05,
+    "fracture_global_equilibrium_relative": 1e-05,
+    "fracture_closed_normal_control_G_over_shear_reference": 0.01,
+    "fracture_closed_gap_nm": 1.5625
+  },
+  "geometry_experiments": {
+    "Hertz": "Preserve material, indentation, half-space dimensions and exact circular center. Control quadrilateral shapes with nested square shells. Use physical force and moment convergence in N-mm-MPa. Measure native pressure and support forces independently.",
+    "Prism": "Preserve continuum weak loads and existing opening criteria. Assess exactly zero reference-gap perimeter separately from opening interior. Compare controlled integer mesh refinements and improve perimeter observation before changing physics.",
+    "Fracture": "Small-strain 2D homogeneous central cracks under fixed far tractions, matched outer geometry/mesh across three exact crack lengths per mode. Test tension and compressed frictionless shear with an independent infinite-plate reference plus zero-release compression control."
+  }
+}

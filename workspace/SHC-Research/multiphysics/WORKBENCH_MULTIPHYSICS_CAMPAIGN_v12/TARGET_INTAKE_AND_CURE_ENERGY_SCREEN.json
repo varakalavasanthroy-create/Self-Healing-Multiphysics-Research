@@ -1,0 +1,314 @@
+{
+  "qualification": "CONDITIONAL_HEAT_INVENTORY_SCREEN_TARGET_CURE_AND_RECOVERY_NOT_ADMITTED",
+  "case": "G01_C01_M1",
+  "source_pins": [
+    {
+      "path": "models/analytical-v1/engineering_enhancement/priority_validation/calibration_experiments/templates/measurement_package.json",
+      "sha256": "98b8e71e5e71b07f30b7b87516b67c4aaff96f9ea8c54aa451dfbf21ca43d83c"
+    },
+    {
+      "path": "models/analytical-v1/engineering_enhancement/phase11_calibration/PHASE11_STATUS.json",
+      "sha256": "8cc4bb1deccf0e0fc4e3388da3a584d7568b0ffd6af874a6dfde4013016f8798"
+    },
+    {
+      "path": "models/analytical-v1/engineering_enhancement/framework/formulation/open_formulation.json",
+      "sha256": "dd62869f3cba8e9fbf35bedf8280025b136379f224613e9eebbed13d57d38636"
+    },
+    {
+      "path": "models/analytical-v1/engineering_enhancement/priority_validation/calibration_experiments/templates/formulation_evidence.csv",
+      "sha256": "0c55856f23903b621d6671c725deb898abc286113df6809c12f231367fd3b871"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_NATIVE_READBACK.json",
+      "sha256": "1550365ed3daef32490dac81249e01bc6ce24447c9729ea351c2ab022e240976"
+    },
+    {
+      "path": "models/analytical-v1/engineering_enhancement/priority_validation/calibration_experiments/validate_measurements.py",
+      "sha256": "6d7aa48f0f474b2c69d710b1b87a3deae3204caf10ef47c018a0e1b821399890"
+    }
+  ],
+  "target_intake": {
+    "check_templates_exit_code": 0,
+    "check_templates_result": {
+      "source": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\models\\analytical-v1\\engineering_enhancement\\priority_validation\\calibration_experiments\\templates",
+      "evidence_origin": "UNMEASURED_TEMPLATE",
+      "scientific_validation_status": "NOT_VALIDATED",
+      "ready_for_parameter_fit": false,
+      "ready_for_independent_validation_claim": false,
+      "errors": [],
+      "warnings": [],
+      "diagnostics": [],
+      "status": "EMPTY_CONTRACTS_OK_NOT_DATA"
+    },
+    "observation_table_rows": {
+      "specimens": 0,
+      "runs": 0,
+      "calibrations": 0,
+      "protocol_records": 0,
+      "observations": 0,
+      "capsule_tests": 0,
+      "release_tests": 0,
+      "cure_tests": 0,
+      "fracture_tests": 0,
+      "catalyst_location_trace": 0
+    },
+    "open_evidence_requirements": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F05",
+      "F06",
+      "F07",
+      "F08",
+      "F09"
+    ],
+    "actual_import_attempts": {
+      "rupture": {
+        "exit_code": 1,
+        "report": {
+          "source": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\models\\analytical-v1\\engineering_enhancement\\priority_validation\\calibration_experiments\\templates",
+          "evidence_origin": "IMPORTED_REAL",
+          "scientific_validation_status": "NOT_VALIDATED",
+          "ready_for_parameter_fit": false,
+          "ready_for_independent_validation_claim": false,
+          "errors": [
+            "Unfinalized formulation: fitting/import readiness requires FINALIZED formulation",
+            "Final formulation fields missing: matrix_batch_and_cure_record_id, pmma_shell_record_id, dcpd_supplier_grade_lot, endo_mole_fraction_within_dcpd, exo_mole_fraction_within_dcpd, feedstock_dcpd_purity_mass_fraction, core_component_mass_fractions, inhibitor_identity, inhibitor_mass_fraction_core, catalyst_identity, catalyst_generation_or_not_applicable, catalyst_lot, catalyst_loading_mass_fraction, catalyst_loading_basis, active_fraction, active_concentration_mol_m3, active_concentration_phase_basis, catalyst_location, catalyst_spatial_activity_trace_record_id, storage_and_exposure_record_id, selection_rationale_record_id, finalized_by, finalized_at_utc",
+            "Final formulation must reference accepted F01-F09 evidence",
+            "F01: accepted human-reviewed formulation evidence missing",
+            "F01: SHA-256 missing/invalid",
+            "F01: explicit valid UTC timestamp required",
+            "F02: accepted human-reviewed formulation evidence missing",
+            "F02: SHA-256 missing/invalid",
+            "F02: explicit valid UTC timestamp required",
+            "F03: accepted human-reviewed formulation evidence missing",
+            "F03: SHA-256 missing/invalid",
+            "F03: explicit valid UTC timestamp required",
+            "F04: accepted human-reviewed formulation evidence missing",
+            "F04: SHA-256 missing/invalid",
+            "F04: explicit valid UTC timestamp required",
+            "F05: accepted human-reviewed formulation evidence missing",
+            "F05: SHA-256 missing/invalid",
+            "F05: explicit valid UTC timestamp required",
+            "F06: accepted human-reviewed formulation evidence missing",
+            "F06: SHA-256 missing/invalid",
+            "F06: explicit valid UTC timestamp required",
+            "F07: accepted human-reviewed formulation evidence missing",
+            "F07: SHA-256 missing/invalid",
+            "F07: explicit valid UTC timestamp required",
+            "F08: accepted human-reviewed formulation evidence missing",
+            "F08: SHA-256 missing/invalid",
+            "F08: explicit valid UTC timestamp required",
+            "F09: accepted human-reviewed formulation evidence missing",
+            "F09: SHA-256 missing/invalid",
+            "F09: explicit valid UTC timestamp required",
+            "specimens: empty required data table",
+            "runs: empty required data table",
+            "calibrations: empty required data table",
+            "protocol_records: empty required data table",
+            "observations: empty required data table",
+            "No measurements for requested stage"
+          ],
+          "warnings": [
+            "No held-out measurements; independent prediction assessment unavailable",
+            "Hashes/metadata do not establish scientific truth; review chemistry, calibration, censoring, covariance, exclusions and preregistered tolerances"
+          ],
+          "diagnostics": [],
+          "status": "REJECTED",
+          "observation_count": 0,
+          "specimen_count": 0,
+          "stage": "rupture"
+        }
+      },
+      "release": {
+        "exit_code": 1,
+        "report": {
+          "source": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\models\\analytical-v1\\engineering_enhancement\\priority_validation\\calibration_experiments\\templates",
+          "evidence_origin": "IMPORTED_REAL",
+          "scientific_validation_status": "NOT_VALIDATED",
+          "ready_for_parameter_fit": false,
+          "ready_for_independent_validation_claim": false,
+          "errors": [
+            "Unfinalized formulation: fitting/import readiness requires FINALIZED formulation",
+            "Final formulation fields missing: matrix_batch_and_cure_record_id, pmma_shell_record_id, dcpd_supplier_grade_lot, endo_mole_fraction_within_dcpd, exo_mole_fraction_within_dcpd, feedstock_dcpd_purity_mass_fraction, core_component_mass_fractions, inhibitor_identity, inhibitor_mass_fraction_core, catalyst_identity, catalyst_generation_or_not_applicable, catalyst_lot, catalyst_loading_mass_fraction, catalyst_loading_basis, active_fraction, active_concentration_mol_m3, active_concentration_phase_basis, catalyst_location, catalyst_spatial_activity_trace_record_id, storage_and_exposure_record_id, selection_rationale_record_id, finalized_by, finalized_at_utc",
+            "Final formulation must reference accepted F01-F09 evidence",
+            "F01: accepted human-reviewed formulation evidence missing",
+            "F01: SHA-256 missing/invalid",
+            "F01: explicit valid UTC timestamp required",
+            "F02: accepted human-reviewed formulation evidence missing",
+            "F02: SHA-256 missing/invalid",
+            "F02: explicit valid UTC timestamp required",
+            "F03: accepted human-reviewed formulation evidence missing",
+            "F03: SHA-256 missing/invalid",
+            "F03: explicit valid UTC timestamp required",
+            "F04: accepted human-reviewed formulation evidence missing",
+            "F04: SHA-256 missing/invalid",
+            "F04: explicit valid UTC timestamp required",
+            "F05: accepted human-reviewed formulation evidence missing",
+            "F05: SHA-256 missing/invalid",
+            "F05: explicit valid UTC timestamp required",
+            "F06: accepted human-reviewed formulation evidence missing",
+            "F06: SHA-256 missing/invalid",
+            "F06: explicit valid UTC timestamp required",
+            "F07: accepted human-reviewed formulation evidence missing",
+            "F07: SHA-256 missing/invalid",
+            "F07: explicit valid UTC timestamp required",
+            "F08: accepted human-reviewed formulation evidence missing",
+            "F08: SHA-256 missing/invalid",
+            "F08: explicit valid UTC timestamp required",
+            "F09: accepted human-reviewed formulation evidence missing",
+            "F09: SHA-256 missing/invalid",
+            "F09: explicit valid UTC timestamp required",
+            "specimens: empty required data table",
+            "runs: empty required data table",
+            "calibrations: empty required data table",
+            "protocol_records: empty required data table",
+            "observations: empty required data table",
+            "No measurements for requested stage"
+          ],
+          "warnings": [
+            "No held-out measurements; independent prediction assessment unavailable",
+            "Hashes/metadata do not establish scientific truth; review chemistry, calibration, censoring, covariance, exclusions and preregistered tolerances"
+          ],
+          "diagnostics": [],
+          "status": "REJECTED",
+          "observation_count": 0,
+          "specimen_count": 0,
+          "stage": "release"
+        }
+      },
+      "cure": {
+        "exit_code": 1,
+        "report": {
+          "source": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\models\\analytical-v1\\engineering_enhancement\\priority_validation\\calibration_experiments\\templates",
+          "evidence_origin": "IMPORTED_REAL",
+          "scientific_validation_status": "NOT_VALIDATED",
+          "ready_for_parameter_fit": false,
+          "ready_for_independent_validation_claim": false,
+          "errors": [
+            "Unfinalized formulation: fitting/import readiness requires FINALIZED formulation",
+            "Final formulation fields missing: matrix_batch_and_cure_record_id, pmma_shell_record_id, dcpd_supplier_grade_lot, endo_mole_fraction_within_dcpd, exo_mole_fraction_within_dcpd, feedstock_dcpd_purity_mass_fraction, core_component_mass_fractions, inhibitor_identity, inhibitor_mass_fraction_core, catalyst_identity, catalyst_generation_or_not_applicable, catalyst_lot, catalyst_loading_mass_fraction, catalyst_loading_basis, active_fraction, active_concentration_mol_m3, active_concentration_phase_basis, catalyst_location, catalyst_spatial_activity_trace_record_id, storage_and_exposure_record_id, selection_rationale_record_id, finalized_by, finalized_at_utc",
+            "Final formulation must reference accepted F01-F09 evidence",
+            "F01: accepted human-reviewed formulation evidence missing",
+            "F01: SHA-256 missing/invalid",
+            "F01: explicit valid UTC timestamp required",
+            "F02: accepted human-reviewed formulation evidence missing",
+            "F02: SHA-256 missing/invalid",
+            "F02: explicit valid UTC timestamp required",
+            "F03: accepted human-reviewed formulation evidence missing",
+            "F03: SHA-256 missing/invalid",
+            "F03: explicit valid UTC timestamp required",
+            "F04: accepted human-reviewed formulation evidence missing",
+            "F04: SHA-256 missing/invalid",
+            "F04: explicit valid UTC timestamp required",
+            "F05: accepted human-reviewed formulation evidence missing",
+            "F05: SHA-256 missing/invalid",
+            "F05: explicit valid UTC timestamp required",
+            "F06: accepted human-reviewed formulation evidence missing",
+            "F06: SHA-256 missing/invalid",
+            "F06: explicit valid UTC timestamp required",
+            "F07: accepted human-reviewed formulation evidence missing",
+            "F07: SHA-256 missing/invalid",
+            "F07: explicit valid UTC timestamp required",
+            "F08: accepted human-reviewed formulation evidence missing",
+            "F08: SHA-256 missing/invalid",
+            "F08: explicit valid UTC timestamp required",
+            "F09: accepted human-reviewed formulation evidence missing",
+            "F09: SHA-256 missing/invalid",
+            "F09: explicit valid UTC timestamp required",
+            "specimens: empty required data table",
+            "runs: empty required data table",
+            "calibrations: empty required data table",
+            "protocol_records: empty required data table",
+            "observations: empty required data table",
+            "No measurements for requested stage"
+          ],
+          "warnings": [
+            "No held-out measurements; independent prediction assessment unavailable",
+            "Hashes/metadata do not establish scientific truth; review chemistry, calibration, censoring, covariance, exclusions and preregistered tolerances"
+          ],
+          "diagnostics": [],
+          "status": "REJECTED",
+          "observation_count": 0,
+          "specimen_count": 0,
+          "stage": "cure"
+        }
+      },
+      "fracture": {
+        "exit_code": 1,
+        "report": {
+          "source": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\models\\analytical-v1\\engineering_enhancement\\priority_validation\\calibration_experiments\\templates",
+          "evidence_origin": "IMPORTED_REAL",
+          "scientific_validation_status": "NOT_VALIDATED",
+          "ready_for_parameter_fit": false,
+          "ready_for_independent_validation_claim": false,
+          "errors": [
+            "Unfinalized formulation: fitting/import readiness requires FINALIZED formulation",
+            "Final formulation fields missing: matrix_batch_and_cure_record_id, pmma_shell_record_id, dcpd_supplier_grade_lot, endo_mole_fraction_within_dcpd, exo_mole_fraction_within_dcpd, feedstock_dcpd_purity_mass_fraction, core_component_mass_fractions, inhibitor_identity, inhibitor_mass_fraction_core, catalyst_identity, catalyst_generation_or_not_applicable, catalyst_lot, catalyst_loading_mass_fraction, catalyst_loading_basis, active_fraction, active_concentration_mol_m3, active_concentration_phase_basis, catalyst_location, catalyst_spatial_activity_trace_record_id, storage_and_exposure_record_id, selection_rationale_record_id, finalized_by, finalized_at_utc",
+            "Final formulation must reference accepted F01-F09 evidence",
+            "F01: accepted human-reviewed formulation evidence missing",
+            "F01: SHA-256 missing/invalid",
+            "F01: explicit valid UTC timestamp required",
+            "F02: accepted human-reviewed formulation evidence missing",
+            "F02: SHA-256 missing/invalid",
+            "F02: explicit valid UTC timestamp required",
+            "F03: accepted human-reviewed formulation evidence missing",
+            "F03: SHA-256 missing/invalid",
+            "F03: explicit valid UTC timestamp required",
+            "F04: accepted human-reviewed formulation evidence missing",
+            "F04: SHA-256 missing/invalid",
+            "F04: explicit valid UTC timestamp required",
+            "F05: accepted human-reviewed formulation evidence missing",
+            "F05: SHA-256 missing/invalid",
+            "F05: explicit valid UTC timestamp required",
+            "F06: accepted human-reviewed formulation evidence missing",
+            "F06: SHA-256 missing/invalid",
+            "F06: explicit valid UTC timestamp required",
+            "F07: accepted human-reviewed formulation evidence missing",
+            "F07: SHA-256 missing/invalid",
+            "F07: explicit valid UTC timestamp required",
+            "F08: accepted human-reviewed formulation evidence missing",
+            "F08: SHA-256 missing/invalid",
+            "F08: explicit valid UTC timestamp required",
+            "F09: accepted human-reviewed formulation evidence missing",
+            "F09: SHA-256 missing/invalid",
+            "F09: explicit valid UTC timestamp required",
+            "specimens: empty required data table",
+            "runs: empty required data table",
+            "calibrations: empty required data table",
+            "protocol_records: empty required data table",
+            "observations: empty required data table",
+            "No measurements for requested stage"
+          ],
+          "warnings": [
+            "No held-out measurements; independent prediction assessment unavailable",
+            "Hashes/metadata do not establish scientific truth; review chemistry, calibration, censoring, covariance, exclusions and preregistered tolerances"
+          ],
+          "diagnostics": [],
+          "status": "REJECTED",
+          "observation_count": 0,
+          "specimen_count": 0,
+          "stage": "fracture"
+        }
+      }
+    }
+  },
+  "screen": {
+    "native_retained_cavity_mass_kg": 2.77917155955265e-09,
+    "cavity_mass_unchanged_in_five_saved_states": true,
+    "comparator": "Kessler and White, J. Polym. Sci. A 40, 2373\u20132383 (2002), Table 2",
+    "comparator_doi": "10.1002/pola.10317",
+    "primary_source": "https://www.ideals.illinois.edu/items/292/bitstreams/2107/data.pdf",
+    "measured_heat_J_per_kg_sample": 461000.0,
+    "reported_heat_spread_J_per_kg_sample": 14100.0,
+    "conditional_full_core_conversion_energy_J": 0.0012811980889537715,
+    "propagated_cited_spread_only_J": 3.918631898969236e-05,
+    "limits": [
+      "The model's retained cavity mass is used as hypothetical mass of comparator mixture.",
+      "The core stays confined at all five saved G01 states. The screening energy requires access to the full inventory and complete reaction.",
+      "Chemical identity, catalyst activity, released fraction, dwell time, heat losses and material uncertainty are undetermined.",
+      "Heat inventory provides neither kinetic parameters nor recovered fracture energy, thermal rise or strength."
+    ]
+  }
+}

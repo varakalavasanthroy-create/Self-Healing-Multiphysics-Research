@@ -1,0 +1,10 @@
+{
+  "recorded_before_native_results": true,
+  "penetration_max_over_min_radial_cell": 0.0001,
+  "pressure_tolerance_over_E": 1e-08,
+  "reaction_balance_relative_max": 1e-05,
+  "pressure_jump_agreement_relative_max": 0.02,
+  "mesh_and_FKN_change_max": 0.05,
+  "required": "Native convergence,positive Jacobians,proper pairing,complementarity,3 meshes and FKN sensitivity before PASS",
+  "scope": "Homogeneous contact only; no K/J/contact overlap or rupture admission"
+}

@@ -1,0 +1,71 @@
+{
+  "complete": true,
+  "archive_scope_paths": 139,
+  "archive_scope_bytes": 15045700955,
+  "verified_derivative_paths": 118,
+  "verified_derivative_bytes": 9293202473,
+  "newly_cleared_original_paths": 17,
+  "newly_cleared_original_bytes": 1885185277,
+  "held_original_paths": 4,
+  "held_original_bytes": 1359516,
+  "held_reason_counts": {
+    "held_explicitly_private_phone_diagnostic_archive": 4
+  },
+  "remaining_missing_paths": 0,
+  "remaining_derivation_errors": 0,
+  "remaining_unresolved_nested_archives": 0,
+  "retained_top_level_member_count": 82325,
+  "retained_top_level_member_bytes": 33087220251,
+  "omitted_top_level_member_count": 116729,
+  "omitted_top_level_member_bytes": 6040708829,
+  "omission_rule_counts": {
+    "vendor_dependency_or_agent_runtime": 108566,
+    "application_state": 6828,
+    "credential_configuration_or_session_state": 3,
+    "credential_pattern_in_member_requires_omission": 102,
+    "confidential_or_credential_directory": 18,
+    "protected_credential_container": 42,
+    "embedded_git_history": 1177
+  },
+  "credential_pattern_member_omission_rows": 102,
+  "privacy_and_integrity_scope": "No content rescans or reconstruction. Completed worker evidence reconciled; all118 derived archives and17 newly cleared originals independently verified against recorded full SHA, metadata and retained-member/provenance catalogs.",
+  "limits": "Omitted credential-pattern members include upstream examples/tests; they are explicitly catalogued, not asserted to be live secrets. Private/app/vendor/Git material remains local. Native binary internal annotations were not parsed; retained scientific leaf bytes and original ZIP member timestamps were verified by the completed sanitizer.",
+  "source_writes": 0,
+  "uploads_performed": 0,
+  "superseded_v1_used": false,
+  "source_manifest": "D:\\SHC-GitHub-Publication\\20261219_01\\safety\\sanitized_archives_v2\\derivative_manifest.jsonl",
+  "source_manifest_sha256": "eb90aef9b292c21c2b20ad94c4bb73f35e3a16014092e2b0a5d4fae99d74a65a",
+  "exports": {
+    "FINAL_derivative_manifest.jsonl": {
+      "path": "D:\\SHC-GitHub-Publication\\20261219_01\\safety\\sanitized_archives_FINAL\\FINAL_derivative_manifest.jsonl",
+      "sha256": "ce1295727186f46b72539fbe88b33579b2dd8a3a6a63d8083a9fd8a33294631f",
+      "size_bytes": 219803,
+      "rows": 118
+    },
+    "FINAL_originals_newly_cleared.jsonl": {
+      "path": "D:\\SHC-GitHub-Publication\\20261219_01\\safety\\sanitized_archives_FINAL\\FINAL_originals_newly_cleared.jsonl",
+      "sha256": "e624f5107dfe0027a58813457c6a2e1e59c3876fdae291a618bd665ca02009b5",
+      "size_bytes": 29924,
+      "rows": 17
+    },
+    "FINAL_held_archives.jsonl": {
+      "path": "D:\\SHC-GitHub-Publication\\20261219_01\\safety\\sanitized_archives_FINAL\\FINAL_held_archives.jsonl",
+      "sha256": "7f55f5a81f30cd1ce2d7fbbd95c96c844a6404a5ab634f3f4b6688844150f202",
+      "size_bytes": 5248,
+      "rows": 4
+    },
+    "FINAL_archive_accounting.jsonl": {
+      "path": "D:\\SHC-GitHub-Publication\\20261219_01\\safety\\sanitized_archives_FINAL\\FINAL_archive_accounting.jsonl",
+      "sha256": "e0e8f63165889914ac93eb93f14b87825286c3729c448ecbc0a09db82a4db93d",
+      "size_bytes": 107039,
+      "rows": 139
+    },
+    "FINAL_credential_pattern_member_omissions.jsonl": {
+      "path": "D:\\SHC-GitHub-Publication\\20261219_01\\safety\\sanitized_archives_FINAL\\FINAL_credential_pattern_member_omissions.jsonl",
+      "sha256": "3a12240db3d7dc737dda2f3fbd5ab1b08a57d5894133fa04b4dfb997fc6c91d9",
+      "size_bytes": 40068,
+      "rows": 102
+    }
+  },
+  "completed_utc": "2026-12-19T21:40:00.808214+00:00"
+}

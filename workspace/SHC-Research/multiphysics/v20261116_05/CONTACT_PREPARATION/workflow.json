@@ -1,0 +1,20 @@
+{
+  "status": "PREPARED_NOT_EXECUTED_OR_CONTACT_QUALIFIED",
+  "common_core_bulk_Pa": 1500000000.0,
+  "core_evidence": "Preserved conditional1.5GPa comparison variant, not calibrated DCPD compressibility",
+  "friction": "Frictionless conditional contact trial only; no fabricated target friction law",
+  "required": [
+    "Paired native crack faces and local normals",
+    "Native contact status, pressure and normal gap",
+    "Separate sliding and tearing jumps",
+    "Mesh and contact-penalty sensitivity",
+    "Reaction/energy equilibrium",
+    "Accepted homogeneous fracture extraction outside contact-loaded domains",
+    "Actual local mixity; no nominal-load-only mode proof"
+  ],
+  "native_material_provenance": "Existing3.4GPa/.35 matrix and3.12GPa/.37 shell are ASSUMED_CONDITIONAL",
+  "source_mesh": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261115_02\\meshes\\L0\\mesh.npz",
+  "source_mesh_sha256": "27656879376e914286096c4197a1ba0541ee115967957e8cffccc1ebab100896",
+  "ligament_from_index_corrected_mesh_m": 6.000078062030835e-06,
+  "production_CFD_admitted": false
+}

@@ -1,0 +1,31 @@
+{
+  "status": "PASS_WORKBOOK_FINAL_VERIFICATION",
+  "workbook": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\STAGE7_MODE_I_COMPLETION_v02\\G01_MATLAB_MECHANICAL_COMPARISON.xlsx",
+  "bytes": 11168,
+  "sha256": "68b1996be7992f5e883852b6f1a0cbc949c8754832f4a43d39f23e8d53e03dae",
+  "authoring_tool": "Artifact Tool JS",
+  "provided_bundle_version": "26.1205.12249",
+  "source_sha256": {
+    "G01_COMPOSITE16_NATIVE_READBACK.json": "7c98d75666209b765768fd53463fefe5f5c91c3829b978b23e263f36724c7085",
+    "G01_COMPOSITE64_NATIVE_READBACK.json": "e82854623399cb0b280c3968d419f199b34d9a4ffe948f1ac0be18a6ea7358df",
+    "matlab/MATLAB_COMPOSITE_TRACE.json": "1059fc13325f7b9ecbe2eb743078f7c7611bb5a668732c0c09c14ac5563d7c58",
+    "verification/COMPOSITE_TRACE_ALGEBRA.json": "8f552573f214a578249edf798049d1a6cb20e378b7795ebf8324eeb9cafceaf7",
+    "STAGE7_ADMISSION.json": "d63e9e19b4a0966f667a59edf652e47c2bcbc6475222d0cdb965895efc248a42",
+    "FOURTEEN_STAGE_STATUS.json": "5dba51ce12667be89d1b25ad4867bb65ff34332a035e80dc9e84c7cfe4495072"
+  },
+  "builder_sha256": "e937b60d7aa2293de4c2279d0f730ef122aa6bc8d13e5e4229bce8d02ad0d052",
+  "unmodified_formatter_helper_sha256": "f0cb2f4ecb4775d582969810a36b60046505390af14ea559df2b29e19a7564d0",
+  "saved_font_style_formulas_XML_order_source_and_reimport_checks": "PASS",
+  "all_four_saved_sheet_renders_visually_reviewed": "PASS",
+  "native_and_mathematical_input_cells_verified": 106,
+  "stage_status_rows_verified": 14,
+  "cached_comparison_formula_values_verified": 20,
+  "sampled_peak_relative_difference": 0.06901160226566654,
+  "sampled_peak_screen": "Over 5%, different native positions; retained",
+  "physical_Stage7_admitted": false,
+  "native_Excel_application_used": false,
+  "new_engineering_solve_dispatched": false,
+  "preserved_draft_and_failed_check_records": "workbook_review/ and WORKBOOK_FORMAT_AGENT.log",
+  "windows_compatibility": "Process-only missing-fchmod writable-flag adapter. No dependency or global configuration changes.",
+  "print_layout_correction": "Repeated bundled formatter canonicalized Print_Area/Print_Titles order; all final checks pass."
+}

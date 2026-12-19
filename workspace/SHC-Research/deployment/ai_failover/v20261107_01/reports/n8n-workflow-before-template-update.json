@@ -1,0 +1,341 @@
+{
+  "updatedAt": "2026-11-07T07:22:19.055Z",
+  "createdAt": "2026-11-07T06:45:50.798Z",
+  "id": "G2phMHFsxS2mRVY2",
+  "name": "SHC AI transitions \u2014 receipt; Gmail OAuth pending",
+  "description": null,
+  "active": true,
+  "isArchived": false,
+  "nodes": [
+    {
+      "id": "incoming",
+      "name": "Authenticated local transition",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "shc-ai-transition-v1",
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "shc-ai-transitions",
+        "authentication": "headerAuth",
+        "responseMode": "responseNode"
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "FbmvImCp19Dn7vAl",
+          "name": "SHC local transition receiver"
+        }
+      }
+    },
+    {
+      "id": "gmail",
+      "name": "Gmail \u2014 AUTHORIZE OAUTH THEN ENABLE",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "disabled": true,
+      "position": [
+        260,
+        0
+      ],
+      "parameters": {
+        "resource": "message",
+        "operation": "send",
+        "sendTo": "varakalavasanthroy@gmail.com",
+        "subject": "={{ ($json.body.simulation ? \"[SIMULATION] \" : \"\") + \"SHC AI: \" + $json.body.kind }}",
+        "message": "={{ JSON.stringify($json.body, null, 2) }}",
+        "options": {}
+      },
+      "retryOnFail": false,
+      "webhookId": "6f7328c7-a362-4251-96f2-68d896e10009"
+    },
+    {
+      "id": "receipt-callback",
+      "name": "Enable delivery receipt after Gmail authorization",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "disabled": true,
+      "position": [
+        500,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:20130/notification-result",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { transition_id: $('Authenticated local transition').first().json.body.transition_id, message_id: $json.id } }}",
+        "options": {}
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "FbmvImCp19Dn7vAl",
+          "name": "SHC local transition receiver"
+        }
+      },
+      "retryOnFail": false
+    },
+    {
+      "id": "receipt",
+      "name": "Receipt does not claim Gmail delivery",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.4,
+      "position": [
+        760,
+        0
+      ],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ accepted: true, gmail_status: $json.gmail_status || 'OAUTH_REQUIRED' }) }}",
+        "options": {
+          "responseCode": 200
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Authenticated local transition": {
+      "main": [
+        [
+          {
+            "node": "Gmail \u2014 AUTHORIZE OAUTH THEN ENABLE",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gmail \u2014 AUTHORIZE OAUTH THEN ENABLE": {
+      "main": [
+        [
+          {
+            "node": "Enable delivery receipt after Gmail authorization",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Enable delivery receipt after Gmail authorization": {
+      "main": [
+        [
+          {
+            "node": "Receipt does not claim Gmail delivery",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "saveDataSuccessExecution": "none",
+    "saveDataErrorExecution": "all"
+  },
+  "staticData": null,
+  "meta": null,
+  "nodeGroups": [],
+  "pinData": null,
+  "versionId": "b126e2d3-8389-4abf-a6a5-2b24618e263e",
+  "activeVersionId": "b126e2d3-8389-4abf-a6a5-2b24618e263e",
+  "versionCounter": 3,
+  "triggerCount": 1,
+  "sourceWorkflowId": null,
+  "shared": [
+    {
+      "updatedAt": "2026-11-07T06:45:50.810Z",
+      "createdAt": "2026-11-07T06:45:50.810Z",
+      "role": "workflow:owner",
+      "workflowId": "G2phMHFsxS2mRVY2",
+      "projectId": "f7ZtC9DJ0mJUliEh",
+      "project": {
+        "updatedAt": "2026-11-07T06:45:46.518Z",
+        "createdAt": "2026-11-06T13:11:40.296Z",
+        "id": "f7ZtC9DJ0mJUliEh",
+        "name": "Vasanth Roy <varakalavasanthroy@gmail.com>",
+        "type": "personal",
+        "icon": null,
+        "description": null,
+        "customTelemetryTags": [],
+        "creatorId": "cd3e00c3-a2ae-4b50-b7e2-5ce3143ba25b"
+      }
+    }
+  ],
+  "tags": [],
+  "parentFolder": null,
+  "activeVersion": {
+    "updatedAt": "2026-11-07T07:22:19.056Z",
+    "createdAt": "2026-11-07T07:22:19.056Z",
+    "versionId": "b126e2d3-8389-4abf-a6a5-2b24618e263e",
+    "workflowId": "G2phMHFsxS2mRVY2",
+    "nodes": [
+      {
+        "id": "incoming",
+        "name": "Authenticated local transition",
+        "type": "n8n-nodes-base.webhook",
+        "typeVersion": 2,
+        "position": [
+          0,
+          0
+        ],
+        "webhookId": "shc-ai-transition-v1",
+        "parameters": {
+          "httpMethod": "POST",
+          "path": "shc-ai-transitions",
+          "authentication": "headerAuth",
+          "responseMode": "responseNode"
+        },
+        "credentials": {
+          "httpHeaderAuth": {
+            "id": "FbmvImCp19Dn7vAl",
+            "name": "SHC local transition receiver"
+          }
+        }
+      },
+      {
+        "id": "gmail",
+        "name": "Gmail \u2014 AUTHORIZE OAUTH THEN ENABLE",
+        "type": "n8n-nodes-base.gmail",
+        "typeVersion": 2.1,
+        "disabled": true,
+        "position": [
+          260,
+          0
+        ],
+        "parameters": {
+          "resource": "message",
+          "operation": "send",
+          "sendTo": "varakalavasanthroy@gmail.com",
+          "subject": "={{ ($json.body.simulation ? \"[SIMULATION] \" : \"\") + \"SHC AI: \" + $json.body.kind }}",
+          "message": "={{ JSON.stringify($json.body, null, 2) }}",
+          "options": {}
+        },
+        "retryOnFail": false,
+        "webhookId": "6f7328c7-a362-4251-96f2-68d896e10009"
+      },
+      {
+        "id": "receipt-callback",
+        "name": "Enable delivery receipt after Gmail authorization",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "disabled": true,
+        "position": [
+          500,
+          0
+        ],
+        "parameters": {
+          "method": "POST",
+          "url": "http://127.0.0.1:20130/notification-result",
+          "authentication": "genericCredentialType",
+          "genericAuthType": "httpHeaderAuth",
+          "sendBody": true,
+          "specifyBody": "json",
+          "jsonBody": "={{ { transition_id: $('Authenticated local transition').first().json.body.transition_id, message_id: $json.id } }}",
+          "options": {}
+        },
+        "credentials": {
+          "httpHeaderAuth": {
+            "id": "FbmvImCp19Dn7vAl",
+            "name": "SHC local transition receiver"
+          }
+        },
+        "retryOnFail": false
+      },
+      {
+        "id": "receipt",
+        "name": "Receipt does not claim Gmail delivery",
+        "type": "n8n-nodes-base.respondToWebhook",
+        "typeVersion": 1.4,
+        "position": [
+          760,
+          0
+        ],
+        "parameters": {
+          "respondWith": "json",
+          "responseBody": "={{ JSON.stringify({ accepted: true, gmail_status: $json.gmail_status || 'OAUTH_REQUIRED' }) }}",
+          "options": {
+            "responseCode": 200
+          }
+        }
+      }
+    ],
+    "connections": {
+      "Authenticated local transition": {
+        "main": [
+          [
+            {
+              "node": "Gmail \u2014 AUTHORIZE OAUTH THEN ENABLE",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Gmail \u2014 AUTHORIZE OAUTH THEN ENABLE": {
+        "main": [
+          [
+            {
+              "node": "Enable delivery receipt after Gmail authorization",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Enable delivery receipt after Gmail authorization": {
+        "main": [
+          [
+            {
+              "node": "Receipt does not claim Gmail delivery",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      }
+    },
+    "nodeGroups": [],
+    "authors": "Vasanth Roy",
+    "name": null,
+    "description": null,
+    "autosaved": false,
+    "workflowPublishHistory": [
+      {
+        "createdAt": "2026-11-07T07:22:19.204Z",
+        "id": 5,
+        "workflowId": "G2phMHFsxS2mRVY2",
+        "versionId": "b126e2d3-8389-4abf-a6a5-2b24618e263e",
+        "event": "activated",
+        "userId": "cd3e00c3-a2ae-4b50-b7e2-5ce3143ba25b"
+      }
+    ]
+  },
+  "scopes": [
+    "execution:delete",
+    "execution:list",
+    "execution:read",
+    "execution:reveal",
+    "workflow:create",
+    "workflow:delete",
+    "workflow:disableRedaction",
+    "workflow:enableRedaction",
+    "workflow:execute",
+    "workflow:execute-chat",
+    "workflow:export",
+    "workflow:import",
+    "workflow:list",
+    "workflow:move",
+    "workflow:publish",
+    "workflow:read",
+    "workflow:share",
+    "workflow:unpublish",
+    "workflow:unshare",
+    "workflow:update"
+  ],
+  "checksum": "7159b8587322c4cce68ce09a9194604fc789f41d3fd1283bf3afbbdef0efa68e"
+}

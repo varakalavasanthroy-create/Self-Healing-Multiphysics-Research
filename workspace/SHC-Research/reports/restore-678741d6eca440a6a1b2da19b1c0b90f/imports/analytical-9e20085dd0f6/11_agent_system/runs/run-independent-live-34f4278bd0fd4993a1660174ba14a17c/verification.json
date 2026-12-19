@@ -1,0 +1,66 @@
+{
+  "attempt_dir": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-independent-live-34f4278bd0fd4993a1660174ba14a17c\\attempt",
+  "bundle": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-independent-live-34f4278bd0fd4993a1660174ba14a17c\\matlab-bundle",
+  "bundle_sha256": "d2e41b0b08811ee4c78e43ad93fa2632420bf04213e13c4d89ac2f686288d148",
+  "command": [
+    "C:\\Program Files\\MATLAB\\R2025a\\bin\\matlab.exe",
+    "-wait",
+    "-noFigureWindows",
+    "-batch",
+    "agent_runner"
+  ],
+  "executable_sha256": "89e6527cc5fb2ff60a99a665940810b0c118198d6b0e5bc3ca19bf9a47ce3215",
+  "execution_route": "independent explicitly vetted fixture; no fabricated human approval",
+  "fixture_kind": "SOFTWARE_VERIFICATION_FIXTURE",
+  "kind": "positive",
+  "passed_checks": 6,
+  "protocol_valid": true,
+  "returncode": 0,
+  "runtime": {
+    "all_passed": true,
+    "checkcode": [],
+    "checks": [
+      {
+        "message": "",
+        "name": "unit distance hand calculation",
+        "passed": true
+      },
+      {
+        "message": "",
+        "name": "fourfold distance halves stress",
+        "passed": true
+      },
+      {
+        "message": "",
+        "name": "distance vector",
+        "passed": true
+      },
+      {
+        "message": "shm:InvalidDistance: Distance must contain finite positive values.",
+        "name": "zero distance guard",
+        "passed": true
+      },
+      {
+        "message": "shm:InvalidDistance: Distance must contain finite positive values.",
+        "name": "negative distance guard",
+        "passed": true
+      },
+      {
+        "message": "shm:InvalidStressIntensity: Stress intensity must be a finite positive scalar.",
+        "name": "zero intensity guard",
+        "passed": true
+      }
+    ],
+    "environment": {
+      "computer": "PCWIN64",
+      "matlab_version": "25.1.0.2973910 (R2025a) Update 1"
+    },
+    "nonce": "d02cbd166ba946b98661ff0286e25175",
+    "schema_version": 1,
+    "test_count": 6
+  },
+  "scientific_validation": "NOT_PERFORMED",
+  "source_sha256": "1e11a61c911248acc4c6b82858764b78a627685be03c42d74d9c90e884157134",
+  "status": "PASSED",
+  "test_count": 6
+}

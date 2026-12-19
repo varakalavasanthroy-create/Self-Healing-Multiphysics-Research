@@ -1,0 +1,93 @@
+{
+  "historical_terminal": [
+    {
+      "mesh_level": 0,
+      "time": 1.0,
+      "triangles": 836,
+      "exactly_shared_front_nodes": 211,
+      "reference_max_triangle_edge_m": 1.4450631801926178e-05,
+      "trace_u_xz_lipschitz_upper_bounds": [
+        0.0001819063727612255,
+        0.0001810287229071256
+      ],
+      "trace_u_y_lipschitz_upper_bounds": [
+        0.0007415189022137404,
+        0.000729770384686424
+      ],
+      "tangential_to_normal_clearance_bound_factor": 0.0007416538137688477,
+      "minimum_unshared_nodal_matched_gap_m": 7.398297438988457e-10,
+      "continuum_guarded_nonnegative": true,
+      "continuum_uncertified_triangles": 0,
+      "continuum_nominal_min_bernstein_m": 0.0,
+      "continuum_guarded_min_bernstein_m": 0.0,
+      "continuum_guarded_min_nonzero_bernstein_m": 8.765249310043519e-10,
+      "exact_zero_bernstein_coefficients": 421,
+      "physical_projection_samples": 8829,
+      "physical_sample_projection_max_roundtrip_m": 0.0,
+      "physical_sample_max_vertical_gap_error_guard_m": 2e-15,
+      "physical_sample_normal_min_m": 1.3553550627851951e-12,
+      "physical_sample_normal_max_m": 8.304284306414092e-09,
+      "physical_sample_negative_count": 0,
+      "physical_sample_max_normals_dot_difference": 9.134210560146627e-07,
+      "front_treatment": "Shared node IDs on the entire crack front give identical traces and exact zero separation."
+    },
+    {
+      "mesh_level": 1,
+      "time": 1.0,
+      "triangles": 1507,
+      "exactly_shared_front_nodes": 315,
+      "reference_max_triangle_edge_m": 1.2754944168667034e-05,
+      "trace_u_xz_lipschitz_upper_bounds": [
+        0.00021630490107823046,
+        0.0002168206760145747
+      ],
+      "trace_u_y_lipschitz_upper_bounds": [
+        0.0008525247791487035,
+        0.0008482883953108713
+      ],
+      "tangential_to_normal_clearance_bound_factor": 0.0008527092243331214,
+      "minimum_unshared_nodal_matched_gap_m": 6.267340573548806e-10,
+      "continuum_guarded_nonnegative": true,
+      "continuum_uncertified_triangles": 0,
+      "continuum_nominal_min_bernstein_m": 0.0,
+      "continuum_guarded_min_bernstein_m": 0.0,
+      "continuum_guarded_min_nonzero_bernstein_m": 7.485861319092802e-10,
+      "exact_zero_bernstein_coefficients": 629,
+      "physical_projection_samples": 8829,
+      "physical_sample_projection_max_roundtrip_m": 0.0,
+      "physical_sample_max_vertical_gap_error_guard_m": 2e-15,
+      "physical_sample_normal_min_m": 1.7006902508754267e-12,
+      "physical_sample_normal_max_m": 8.31771928634289e-09,
+      "physical_sample_negative_count": 0,
+      "physical_sample_max_normals_dot_difference": 1.3635644261489333e-06,
+      "front_treatment": "Shared node IDs on the entire crack front give identical traces and exact zero separation."
+    }
+  ],
+  "saved_set_history": [],
+  "common_projected_mesh_comparison": {
+    "shared_physical_points": 8829,
+    "max_absolute_gap_change_m": 2.1387391398128652e-10,
+    "rms_gap_change_m": 2.83937266209648e-11,
+    "finest_rms_gap_m": 5.32853140201683e-09,
+    "relative_rms_change": 0.005328621430328415,
+    "near_front_within_0p5_um": {
+      "shared_physical_points": 1539,
+      "max_absolute_gap_change_m": 9.120665242725956e-11,
+      "rms_gap_change_m": 2.0291163023446216e-11
+    }
+  },
+  "all_evaluated_FE_states_nonpenetrating": true,
+  "reference_axis": "Common global x-z projection. Signed aperture projects the common-coordinate height difference onto each lower local unit normal.",
+  "numerical_scope": "The global sufficient lower bound is on the represented continuous TRI6 geometry. A 2 fm engineering arithmetic guard is not a physical discretization error estimate or directed-rounding proof.",
+  "between_sets_scope": "No unsaved states are treated as observations; a solver-verified proportionality argument is required to cover the continuous load path.",
+  "sources_sha256": {
+    "runs/G01_C01_M1/L0_A03/actual_aperture.npz": "073a086edb7d373a54d08985b439879ee57b920a7eb629886252a0f84999a823",
+    "meshes/L0/mesh.npz": "27656879376e914286096c4197a1ba0541ee115967957e8cffccc1ebab100896",
+    "runs/G01_C01_M1/L0_A03/model.rst": "b9a2fe2302bc709de065ea06d866191118ab6b2ebc2cf18000ae31911abe5958",
+    "runs/G01_C01_M1/L0_A03/displacement.csv": "6faf93e881c5140e3c2223a4f2468bcf39ce3ffa91d01426db70b8ee0f1b6ac5",
+    "runs/G01_C01_M1/L1_A01/actual_aperture.npz": "2c3e782a0b6574e66345173d68bcbdf5a8352320f71a21b83dfaed6534382be5",
+    "meshes/L1/mesh.npz": "959a0d08294352b1a8e1cef12d264a5974c39214c13abd26e0705a4fff5534cb",
+    "runs/G01_C01_M1/L1_A01/model.rst": "e036297551a4c38325cfe8db128f05ed6efd197feb590be163ce7733d754f803",
+    "runs/G01_C01_M1/L1_A01/displacement.csv": "876d93651207d0720eb3dd678613dacc782999e55bc52f9a9e6c90189bd6c9bf"
+  }
+}

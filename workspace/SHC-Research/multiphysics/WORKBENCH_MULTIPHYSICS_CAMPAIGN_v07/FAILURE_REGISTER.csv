@@ -1,0 +1,12 @@
+scope,status,observed,required,evidence
+Original Gate 6A,REJECTED,"Full-patch pressure L1 12.7342%; L2 17.4857%; Linfinity 55.1986%",All three within 5%,DETERMINISTIC_GATE_READBACK.json
+G01 pointwise fracture driving force,UNQUALIFIED,"Fine modal opening fits differ by 12.06–12.71% from the matched stationary window reference",Converged local modal extraction and independent verification,FRACTURE_METHOD_AND_ADMISSION.md
+G01 target fracture calibration,BLOCKED,"Generic matrix fixture and unmatched literature comparator",Target resin and hardener and cure and validated precracked Mode I resistance,MATERIAL_PROPERTY_TRACEABILITY.csv
+G01 load envelope,BLOCKED_FOR_PHYSICAL_LOAD_EXPANSION,"−89.462 kPa cavity increment at 30 nm and unknown target p0",Absolute starting pressure and relevant cavitation or gas-state evidence,G01_V07_NATIVE_LOAD_STUDY.json
+G01 physical growth,BLOCKED,No calibrated local criterion or process-zone law,Matched data and verified supported coupled growth model,FRACTURE_METHOD_AND_ADMISSION.md
+G01 shell rupture and release,BLOCKED,Missing shell strength and interface fracture evidence plus intact ligament,Calibrated shell and interface behavior and a demonstrated hydraulic breach,MATERIAL_CALIBRATION.md
+A03 transient continuation,REJECTED,"Explicit 1.7619 and implicit 0.53635 with common denominator",Frozen 1e-5 and physical phase conservation,A03_RESIDUAL_SCALING_READBACK.json
+Strong phase balance,UNRESOLVED,"V06 stored phase flux endpoint samples",Native phase transport history or independently validated integration,../WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/V06_EXECUTION_AUDIT.md
+Target curing and recovery,BLOCKED,Only mathematical normalized benchmarks and conditional responses,"Target formulation/cure and calibrated post-cure mechanical properties",DOWNSTREAM_MATERIAL_EVIDENCE.md
+Target experimental validation,NONE,No matched target experiments,Independent material and application observations,SCIENTIFIC_ADMISSION_STATUS.json
+Native meniscus and Workbench archive,PENDING,"Separate V07 Mechanical APDL results viewer is open after completed solves",Normal release of the viewer without interrupting the user session,V07_EXECUTION_AUDIT.md

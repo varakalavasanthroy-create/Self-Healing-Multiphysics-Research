@@ -1,0 +1,772 @@
+{
+  "counts": {
+    "distinct_existing_implementations": 8,
+    "configuration_records_including_restore_copies": 48,
+    "current_configuration_records": 9,
+    "aliases": 9,
+    "operational_read_only_action_verified": 3,
+    "protocol_only_verified": 1,
+    "degraded_responding": 1,
+    "native_candidates_not_started": 3
+  },
+  "servers": [
+    {
+      "server_name": "shc_evidence",
+      "aliases": [
+        "research-evidence",
+        "shc_evidence"
+      ],
+      "absolute_installation_paths": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\mcp\\restricted_files.py"
+      ],
+      "configuration_sources": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.codex\\config.toml",
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\mcp\\codex.candidate.toml"
+      ],
+      "purpose": "Bounded text evidence in docs/reports/materials",
+      "transport": "stdio",
+      "startup_command_redacted": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\mcp\\restricted_files.py"
+      ],
+      "dependency_environment": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv",
+      "supported_tool_capabilities": [
+        "read_research_evidence"
+      ],
+      "current_status": "TESTED",
+      "enabled_in_any_discovered_config": true,
+      "current_Codex_connection": "NOT_ATTACHED_CURRENT_CODEX_TOOL_LIST; explicit reviewed client probe only",
+      "supports_read_only_operations": true,
+      "can_modify_files": false,
+      "can_execute_processes": false,
+      "can_contact_external_services": false,
+      "required_permissions": "Read-only reviewed tools only; execution/uploads/config changes require task authorization",
+      "compatibility": "READY_READ_ONLY",
+      "last_verification": "INITIALIZE_LIST_TOOLS_READ_ALLOWLISTED_TOOL",
+      "associated_stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "limitation": "No historical scientific execution attributed to this integration"
+    },
+    {
+      "server_name": "shc_scientific_database",
+      "aliases": [
+        "shc_scientific_database"
+      ],
+      "absolute_installation_paths": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\mcp\\research_database.py"
+      ],
+      "configuration_sources": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.codex\\config.toml"
+      ],
+      "purpose": "Published research/reference retrieval; constructor may write schema/WAL",
+      "transport": "stdio",
+      "startup_command_redacted": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\mcp\\research_database.py"
+      ],
+      "dependency_environment": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv",
+      "supported_tool_capabilities": [
+        "retrieve_research_evidence",
+        "retrieve_reference_pages"
+      ],
+      "current_status": "TESTED",
+      "enabled_in_any_discovered_config": true,
+      "current_Codex_connection": "NOT_ATTACHED_CURRENT_CODEX_TOOL_LIST; explicit reviewed client probe only",
+      "supports_read_only_operations": true,
+      "can_modify_files": true,
+      "can_execute_processes": false,
+      "can_contact_external_services": true,
+      "required_permissions": "Read-only reviewed tools only; execution/uploads/config changes require task authorization",
+      "compatibility": "NEEDS_CONFIGURATION",
+      "last_verification": "INITIALIZE_LIST_TOOLS",
+      "associated_stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "limitation": "Protocol/tool discovery only; database queries NOT executed. EvidenceStore initializes schema/WAL despite read-only annotation; existing path not admitted for strict read-only use."
+    },
+    {
+      "server_name": "matlab",
+      "aliases": [
+        "matlab"
+      ],
+      "absolute_installation_paths": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\mcp\\matlab-mcp-server-windows-x64.exe"
+      ],
+      "configuration_sources": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\mcp\\codex.candidate.toml"
+      ],
+      "purpose": "MATLAB toolbox/code inspection and code execution via native MCP candidate",
+      "transport": "stdio",
+      "startup_command_redacted": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\mcp\\matlab-mcp-server-windows-x64.exe",
+        "--matlab-root=C:\\Program Files\\MATLAB\\R2026a",
+        "--matlab-display-mode=nodesktop",
+        "--matlab-session-mode=new",
+        "--initial-working-folder=C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\matlab"
+      ],
+      "dependency_environment": "Native binary/runtime; see pinned config",
+      "supported_tool_capabilities": [
+        "NOT_ENUMERATED_THIS_TURN"
+      ],
+      "current_status": "INSTALLED_CONFIGURED_DISABLED",
+      "enabled_in_any_discovered_config": false,
+      "current_Codex_connection": "NOT_PROVEN",
+      "supports_read_only_operations": true,
+      "can_modify_files": true,
+      "can_execute_processes": true,
+      "can_contact_external_services": true,
+      "required_permissions": "Read-only reviewed tools only; execution/uploads/config changes require task authorization",
+      "compatibility": "REQUIRES_AUTHORIZATION",
+      "last_verification": "FILES_AND_CONFIG_ONLY_NO_STARTUP",
+      "associated_stages": [
+        1,
+        5,
+        11,
+        12,
+        14
+      ],
+      "limitation": "Disabled candidate; startup/solver/license not exercised this turn"
+    },
+    {
+      "server_name": "mechanical",
+      "aliases": [
+        "mechanical"
+      ],
+      "absolute_installation_paths": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\ansys-mechanical-mcp.exe"
+      ],
+      "configuration_sources": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\mcp\\codex.candidate.toml"
+      ],
+      "purpose": "Mechanical introspection, scripting, model modification and solver control",
+      "transport": "stdio",
+      "startup_command_redacted": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\ansys-mechanical-mcp.exe"
+      ],
+      "dependency_environment": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv",
+      "supported_tool_capabilities": [
+        "get_guidelines_for",
+        "check_mechanical_status",
+        "check_mechanical_installed",
+        "launch_mechanical",
+        "connect_to_mechanical",
+        "list_mechanical_instances"
+      ],
+      "current_status": "INSTALLED_CONFIGURED_DISABLED",
+      "enabled_in_any_discovered_config": false,
+      "current_Codex_connection": "NOT_PROVEN",
+      "supports_read_only_operations": true,
+      "can_modify_files": true,
+      "can_execute_processes": true,
+      "can_contact_external_services": true,
+      "required_permissions": "Read-only reviewed tools only; execution/uploads/config changes require task authorization",
+      "compatibility": "REQUIRES_AUTHORIZATION",
+      "last_verification": "FILES_AND_CONFIG_ONLY_NO_STARTUP",
+      "associated_stages": [
+        2,
+        4,
+        6,
+        7,
+        8,
+        13
+      ],
+      "limitation": "Disabled candidate; startup/solver/license not exercised this turn"
+    },
+    {
+      "server_name": "fluent",
+      "aliases": [
+        "fluent"
+      ],
+      "absolute_installation_paths": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\ansys-fluent-mcp.exe"
+      ],
+      "configuration_sources": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\mcp\\codex.candidate.toml"
+      ],
+      "purpose": "Fluent API assistance, scripting and solver control",
+      "transport": "stdio",
+      "startup_command_redacted": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\ansys-fluent-mcp.exe"
+      ],
+      "dependency_environment": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv",
+      "supported_tool_capabilities": [
+        "session_status",
+        "connect",
+        "disconnect",
+        "list_named_objects",
+        "find_named_object",
+        "select_named_objects",
+        "find_api",
+        "get_state",
+        "get_targeted_context",
+        "get_help",
+        "solver_status",
+        "run_code",
+        "validate_code",
+        "screenshot",
+        "summarize_setup",
+        "simulation_report",
+        "mesh_quality",
+        "list_fields",
+        "compare_files",
+        "probe_path",
+        "get_active_status",
+        "get_allowed_values",
+        "describe_named_object_template",
+        "describe_path"
+      ],
+      "current_status": "INSTALLED_CONFIGURED_DISABLED",
+      "enabled_in_any_discovered_config": false,
+      "current_Codex_connection": "NOT_PROVEN",
+      "supports_read_only_operations": true,
+      "can_modify_files": true,
+      "can_execute_processes": true,
+      "can_contact_external_services": true,
+      "required_permissions": "Read-only reviewed tools only; execution/uploads/config changes require task authorization",
+      "compatibility": "REQUIRES_AUTHORIZATION",
+      "last_verification": "FILES_AND_CONFIG_ONLY_NO_STARTUP",
+      "associated_stages": [
+        9,
+        10,
+        11
+      ],
+      "limitation": "Disabled candidate; startup/solver/license not exercised this turn"
+    },
+    {
+      "server_name": "node_repl",
+      "aliases": [
+        "node_repl"
+      ],
+      "absolute_installation_paths": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1106.6628.0_x64__2p2nqsd0c76g0\\app\\resources\\cua_node\\bin\\node_repl.exe"
+      ],
+      "configuration_sources": [
+        "C:\\Users\\Admin\\.codex\\config.toml"
+      ],
+      "purpose": "Current-session JavaScript runtime with broad host capability",
+      "transport": "stdio",
+      "startup_command_redacted": [
+        "C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1106.6628.0_x64__2p2nqsd0c76g0\\app\\resources\\cua_node\\bin\\node_repl.exe"
+      ],
+      "dependency_environment": "Native binary/runtime; see pinned config",
+      "supported_tool_capabilities": [
+        "js",
+        "js_reset",
+        "js_add_node_module_dir"
+      ],
+      "current_status": "TESTED",
+      "enabled_in_any_discovered_config": true,
+      "current_Codex_connection": "TESTED_CURRENT_SESSION",
+      "supports_read_only_operations": true,
+      "can_modify_files": true,
+      "can_execute_processes": true,
+      "can_contact_external_services": true,
+      "required_permissions": "Read-only reviewed tools only; execution/uploads/config changes require task authorization",
+      "compatibility": "READY_TO_USE",
+      "last_verification": "CURRENT_SESSION_READONLY_JS",
+      "associated_stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "limitation": "No historical scientific execution attributed to this integration"
+    },
+    {
+      "server_name": "headroom",
+      "aliases": [
+        "headroom"
+      ],
+      "absolute_installation_paths": [
+        "C:\\Users\\Admin\\.local\\bin\\headroom.EXE"
+      ],
+      "configuration_sources": [
+        "C:\\Users\\Admin\\.codex\\config.toml",
+        "C:\\Users\\Admin\\.claude.json"
+      ],
+      "purpose": "Context compression/statistics; configured proxy currently unreachable",
+      "transport": "stdio",
+      "startup_command_redacted": [
+        "C:\\Users\\Admin\\.local\\bin\\headroom.EXE",
+        "mcp",
+        "serve"
+      ],
+      "dependency_environment": "Native binary/runtime; see pinned config",
+      "supported_tool_capabilities": [
+        "headroom_stats",
+        "headroom_compress",
+        "headroom_retrieve"
+      ],
+      "current_status": "AVAILABLE_DEGRADED",
+      "enabled_in_any_discovered_config": true,
+      "current_Codex_connection": "TESTED_CURRENT_SESSION",
+      "supports_read_only_operations": true,
+      "can_modify_files": false,
+      "can_execute_processes": false,
+      "can_contact_external_services": true,
+      "required_permissions": "Read-only reviewed tools only; execution/uploads/config changes require task authorization",
+      "compatibility": "NEEDS_CONFIGURATION",
+      "last_verification": "CURRENT_SESSION_STATS_PROXY_UNREACHABLE",
+      "associated_stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "limitation": "Proxy127.0.0.1:8787 unreachable; MCP stats responds"
+    },
+    {
+      "server_name": "shc_local_scientific_agents",
+      "aliases": [
+        "shc_local_scientific_agents"
+      ],
+      "absolute_installation_paths": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\mcp\\local_scientific_agents.py"
+      ],
+      "configuration_sources": [
+        "UNCONFIGURED_LOCAL_SOURCE"
+      ],
+      "purpose": "Read hash-pinned role profiles and existing status; no inference delegation",
+      "transport": "stdio",
+      "startup_command_redacted": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\mcp\\local_scientific_agents.py"
+      ],
+      "dependency_environment": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv",
+      "supported_tool_capabilities": [
+        "scientific_role_context",
+        "scientific_agent_profiles",
+        "scientific_evidence_search",
+        "scientific_run_status"
+      ],
+      "current_status": "TESTED",
+      "enabled_in_any_discovered_config": false,
+      "current_Codex_connection": "NOT_ATTACHED_CURRENT_CODEX_TOOL_LIST; explicit reviewed client probe only",
+      "supports_read_only_operations": true,
+      "can_modify_files": false,
+      "can_execute_processes": false,
+      "can_contact_external_services": false,
+      "required_permissions": "Read-only reviewed tools only; execution/uploads/config changes require task authorization",
+      "compatibility": "READY_READ_ONLY",
+      "last_verification": "INITIALIZE_LIST_TOOLS_READ_ALLOWLISTED_TOOL",
+      "associated_stages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "limitation": "No historical scientific execution attributed to this integration"
+    }
+  ],
+  "archive_only_candidates": [
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\ansys mcp\\ansys-workbench-mcp-main.zip",
+      "size": 38151,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 27,
+      "manifest_examples": [
+        "ansys-workbench-mcp-main/pyproject.toml"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\ansys mcp\\gmsh-git-Windows64.zip",
+      "size": 41643263,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 435,
+      "manifest_examples": []
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\ansys mcp\\pyansys-geometry-main.zip",
+      "size": 24020341,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 672,
+      "manifest_examples": [
+        "pyansys-geometry-main/.github/skills/api-deprecation-and-versioning/SKILL.md",
+        "pyansys-geometry-main/.github/skills/reinstall-local-protos/SKILL.md",
+        "pyansys-geometry-main/.github/skills/writing-tests/SKILL.md",
+        "pyansys-geometry-main/pyproject.toml"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\ansys mcp\\pyansys-workflows-main.zip",
+      "size": 5923659,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 120,
+      "manifest_examples": [
+        "pyansys-workflows-main/pyproject.toml"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\ansys mcp\\pydpf-core-main.zip",
+      "size": 34009589,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 1685,
+      "manifest_examples": [
+        "pydpf-core-main/pyproject.toml"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\ansys mcp\\pydpf-post-main.zip",
+      "size": 1619170,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 221,
+      "manifest_examples": [
+        "pydpf-post-main/pyproject.toml"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\ansys mcp\\pyfluent-main.zip",
+      "size": 16681131,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 793,
+      "manifest_examples": [
+        "pyfluent-main/pyproject.toml"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\ansys mcp\\pyfluent-mcp-main.zip",
+      "size": 1140331,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 173,
+      "manifest_examples": [
+        "pyfluent-mcp-main/pyproject.toml",
+        "pyfluent-mcp-main/src/ansys/fluent/mcp/solve/skills/SKILL.md"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\ansys mcp\\pyfluent-visualization-main.zip",
+      "size": 1186360,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 131,
+      "manifest_examples": [
+        "pyfluent-visualization-main/pyproject.toml"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\ansys mcp\\pymapdl-main.zip",
+      "size": 28969772,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 1968,
+      "manifest_examples": [
+        "pymapdl-main/.github/actions/launch-mapdl-docker/package.json",
+        "pymapdl-main/pyproject.toml",
+        "pymapdl-main/src/ansys/mapdl/core/skills/pymapdl-cli/SKILL.md"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\ansys mcp\\pymechanical-main.zip",
+      "size": 1234994,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 315,
+      "manifest_examples": [
+        "pymechanical-main/.github/skills/doc/SKILL.md",
+        "pymechanical-main/.github/skills/test/SKILL.md",
+        "pymechanical-main/pyproject.toml"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\ansys mcp\\pymechanical-mcp-main.zip",
+      "size": 998607,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 139,
+      "manifest_examples": [
+        "pymechanical-mcp-main/pyproject.toml"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\ansys mcp\\pyoptislang-main.zip",
+      "size": 3791784,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 317,
+      "manifest_examples": [
+        "pyoptislang-main/pyproject.toml"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\ansys mcp\\pyprimemesh-main.zip",
+      "size": 27568573,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 515,
+      "manifest_examples": [
+        "pyprimemesh-main/pyproject.toml"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\ansys mcp\\pyworkbench-main.zip",
+      "size": 101327,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 198,
+      "manifest_examples": [
+        "pyworkbench-main/pyproject.toml"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\mcp\\apprise-master.zip",
+      "size": 4731239,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 715,
+      "manifest_examples": [
+        "apprise-master/pyproject.toml"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\mcp\\composio-mcp-plugin-master.zip",
+      "size": 17137,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 28,
+      "manifest_examples": [
+        "composio-mcp-plugin-master/.cursor-plugin/plugin.json",
+        "composio-mcp-plugin-master/skills/composio-activity-summary/SKILL.md",
+        "composio-mcp-plugin-master/skills/composio-mcp/SKILL.md"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\mcp\\composio-next.zip",
+      "size": 87205502,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 4829,
+      "manifest_examples": [
+        "composio-next/.agents/skills/bug-fixing/SKILL.md",
+        "composio-next/.agents/skills/cli-command/SKILL.md",
+        "composio-next/.agents/skills/cli-e2e/SKILL.md",
+        "composio-next/.agents/skills/cli-release/SKILL.md",
+        "composio-next/.agents/skills/cross-sdk-parity/SKILL.md",
+        "composio-next/.agents/skills/docs-decisions/SKILL.md",
+        "composio-next/.agents/skills/effect-v4/SKILL.md",
+        "composio-next/.agents/skills/eve/SKILL.md"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\mcp\\databasement-main.zip",
+      "size": 2568448,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 1214,
+      "manifest_examples": [
+        "databasement-main/.ai/skills/changelog/SKILL.md",
+        "databasement-main/.ai/skills/mary-ui/SKILL.md",
+        "databasement-main/.ai/skills/release-issues/SKILL.md",
+        "databasement-main/.ai/skills/worktree-development/SKILL.md",
+        "databasement-main/docs/package.json",
+        "databasement-main/package.json"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\mcp\\github-mcp-server-main.zip",
+      "size": 1781585,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 812,
+      "manifest_examples": [
+        "github-mcp-server-main/agent-plugin/plugin.json",
+        "github-mcp-server-main/ui/package.json"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\mcp\\hermes-official-plugins-main.zip",
+      "size": 10041373,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 879,
+      "manifest_examples": [
+        "hermes-official-plugins-main/accent-picker/package.json",
+        "hermes-official-plugins-main/agent-importers/pyproject.toml",
+        "hermes-official-plugins-main/agent-importers/skills/openclaw-migration/SKILL.md",
+        "hermes-official-plugins-main/blender/plugin.json",
+        "hermes-official-plugins-main/blender/skills/blender/SKILL.md",
+        "hermes-official-plugins-main/bubblewrap/pyproject.toml",
+        "hermes-official-plugins-main/camofox/pyproject.toml",
+        "hermes-official-plugins-main/claude-subscription-directsdk/pyproject.toml"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\mcp\\mcp-toolbox-main.zip",
+      "size": 22202719,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 2945,
+      "manifest_examples": [
+        "mcp-toolbox-main/.hugo/package.json",
+        "mcp-toolbox-main/docs/en/documentation/configuration/pre-post-processing/js/adk/package.json",
+        "mcp-toolbox-main/docs/en/documentation/configuration/pre-post-processing/js/langchain/package.json",
+        "mcp-toolbox-main/docs/en/documentation/getting-started/quickstart/js/adk/package.json",
+        "mcp-toolbox-main/docs/en/documentation/getting-started/quickstart/js/genAI/package.json",
+        "mcp-toolbox-main/docs/en/documentation/getting-started/quickstart/js/genkit/package.json",
+        "mcp-toolbox-main/docs/en/documentation/getting-started/quickstart/js/langchain/package.json",
+        "mcp-toolbox-main/npm/server-darwin-arm64/package.json"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\mcp\\mlflow-master.zip",
+      "size": 271807752,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 11837,
+      "manifest_examples": [
+        "mlflow-master/.claude/skills/analyze-ci/SKILL.md",
+        "mlflow-master/.claude/skills/github-actions-style/SKILL.md",
+        "mlflow-master/.claude/skills/nightly/SKILL.md",
+        "mlflow-master/.claude/skills/pyproject.toml",
+        "mlflow-master/.claude/skills/python-style/SKILL.md",
+        "mlflow-master/.claude/skills/triage/SKILL.md",
+        "mlflow-master/.claude/skills/upload-media/SKILL.md",
+        "mlflow-master/dev/clint/pyproject.toml"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\mcp\\n8n-master.zip",
+      "size": 81468160,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 40500,
+      "manifest_examples": [
+        "n8n-master/.agents/skills/agent-design-language/SKILL.md",
+        "n8n-master/.agents/skills/community-pr-readiness-check/SKILL.md",
+        "n8n-master/.agents/skills/content-design/SKILL.md",
+        "n8n-master/.agents/skills/conventions/SKILL.md",
+        "n8n-master/.agents/skills/create-agent-builder-eval/SKILL.md",
+        "n8n-master/.agents/skills/create-community-node-lint-rule/SKILL.md",
+        "n8n-master/.agents/skills/create-instance-ai-eval/SKILL.md",
+        "n8n-master/.agents/skills/create-issue/SKILL.md"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\mcp\\netbird-main.zip",
+      "size": 11617412,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 4110,
+      "manifest_examples": [
+        "netbird-main/client/ui/frontend/package.json",
+        "netbird-main/proxy/web/package.json"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\mcp\\omniroute-main.zip",
+      "size": 18051726,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 2772,
+      "manifest_examples": [
+        "omniroute-main/electron/package.json",
+        "omniroute-main/open-sse/package.json",
+        "omniroute-main/package.json"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\mcp\\OpenAlex-main.zip",
+      "size": 888,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 2,
+      "manifest_examples": []
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\mcp\\pydpf-composites-main.zip",
+      "size": 7854477,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 323,
+      "manifest_examples": [
+        "pydpf-composites-main/pyproject.toml"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\mcp\\pyvista-main.zip",
+      "size": 174063309,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 7188,
+      "manifest_examples": [
+        "pyvista-main/.claude/skills/pyvista-dev/SKILL.md",
+        "pyvista-main/.claude/skills/pyvista-doc-images/SKILL.md",
+        "pyvista-main/.claude/skills/pyvista-docs-style/SKILL.md",
+        "pyvista-main/.claude/skills/pyvista-pr/SKILL.md",
+        "pyvista-main/.claude/skills/pyvista-review/SKILL.md",
+        "pyvista-main/.claude/skills/pyvista-testing/SKILL.md",
+        "pyvista-main/.claude/skills/pyvista-vtk/SKILL.md",
+        "pyvista-main/pyproject.toml"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\mcp\\restic-master.zip",
+      "size": 24718939,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 1527,
+      "manifest_examples": []
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\mcp\\SALib-main.zip",
+      "size": 1183349,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 231,
+      "manifest_examples": [
+        "SALib-main/pyproject.toml"
+      ]
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\mcp\\streamlit-develop.zip",
+      "size": 128400555,
+      "status": "ARCHIVE_ONLY_NOT_INSTALLED",
+      "entry_count": 10813,
+      "manifest_examples": [
+        "streamlit-develop/.claude/skills/addressing-pr-review-comments/SKILL.md",
+        "streamlit-develop/.claude/skills/assessing-external-test-risk/SKILL.md",
+        "streamlit-develop/.claude/skills/checking-changes/SKILL.md",
+        "streamlit-develop/.claude/skills/creating-pull-requests/SKILL.md",
+        "streamlit-develop/.claude/skills/debugging-streamlit/SKILL.md",
+        "streamlit-develop/.claude/skills/discovering-make-commands/SKILL.md",
+        "streamlit-develop/.claude/skills/finalizing-pr/SKILL.md",
+        "streamlit-develop/.claude/skills/fixing-flaky-e2e-tests/SKILL.md"
+      ]
+    }
+  ]
+}

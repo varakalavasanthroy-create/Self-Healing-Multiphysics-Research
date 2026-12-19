@@ -1,0 +1,146 @@
+{
+  "agent": "RAG_EXTRACTION",
+  "assumptions": [
+    {
+      "Doc_ID": "D37",
+      "applicability": "NEEDS_REVIEW",
+      "confidence": "CONSERVATIVE_EXPLICIT_TEXT",
+      "evidence_id": "EVID-3328341f57932d40913ba85f",
+      "evidence_kind": "SOURCE_TEXT_CANDIDATE",
+      "kind": "ASSUMPTION",
+      "line_end": 170,
+      "line_start": 170,
+      "material": null,
+      "material_mentions": [],
+      "page": null,
+      "passage_id": "PASS-5da12140b24132c19664b0f5",
+      "quote": "followed by CZM formulation, which also includes ST. A quasi-isotropic ",
+      "record_id": "EVID-3328341f57932d40913ba85f",
+      "review_status": "NEEDS_REVIEW",
+      "source_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\research\\PAPER_BY_PAPER_EXTRACTION\\F37_1-s2.0-S1359835X22003803-main.pdf.md",
+      "source_sha256": "d5d87fb8e3e3301ff37a16225eb252ceaff753919c9689a2d03325a9cab91aef",
+      "statement": "followed by CZM formulation, which also includes ST. A quasi-isotropic ",
+      "unresolved_fields": [
+        "material_applicability",
+        "original_source_review",
+        "material_system",
+        "domain_of_validity"
+      ]
+    }
+  ],
+  "coverage": {
+    "complete": true,
+    "duplicate_files": 0,
+    "failed_files": 0,
+    "indexed_unique_documents": 39,
+    "selected_files": 39
+  },
+  "diagnostics": [],
+  "equations": [],
+  "limitations": [
+    "Candidates require human review of original article, units and applicability.",
+    "Markdown references cite extracted text lines; original PDF pages are unknown unless a PDF was indexed.",
+    "Offline scalar extraction accepts explicit symbol=value expressions; prose tables and damaged OCR remain unextracted."
+  ],
+  "mode": "DETERMINISTIC_LOCAL_RAG",
+  "parameters": [
+    {
+      "Doc_ID": "D37",
+      "applicability": "NEEDS_REVIEW",
+      "confidence": "CONSERVATIVE_EXPLICIT_TEXT",
+      "evidence_id": "EVID-cd01d264722628746473f821",
+      "evidence_kind": "SOURCE_TEXT_CANDIDATE",
+      "kind": "PARAMETER",
+      "line_end": 277,
+      "line_start": 277,
+      "material": null,
+      "material_mentions": [],
+      "name": "hi",
+      "page": null,
+      "passage_id": "PASS-9195db8ca0169e4c92e93ac5",
+      "quote": "hi = 1",
+      "record_id": "EVID-cd01d264722628746473f821",
+      "review_status": "NEEDS_REVIEW",
+      "source_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\research\\PAPER_BY_PAPER_EXTRACTION\\F37_1-s2.0-S1359835X22003803-main.pdf.md",
+      "source_sha256": "d5d87fb8e3e3301ff37a16225eb252ceaff753919c9689a2d03325a9cab91aef",
+      "units": null,
+      "unresolved_fields": [
+        "material_applicability",
+        "original_source_review",
+        "material_system",
+        "units_or_dimensionless_definition"
+      ],
+      "value": "1"
+    }
+  ],
+  "query": "Mode I stress intensity crack distance",
+  "records": [
+    {
+      "Doc_ID": "D37",
+      "applicability": "NEEDS_REVIEW",
+      "confidence": "CONSERVATIVE_EXPLICIT_TEXT",
+      "evidence_id": "EVID-3328341f57932d40913ba85f",
+      "evidence_kind": "SOURCE_TEXT_CANDIDATE",
+      "kind": "ASSUMPTION",
+      "line_end": 170,
+      "line_start": 170,
+      "material": null,
+      "material_mentions": [],
+      "page": null,
+      "passage_id": "PASS-5da12140b24132c19664b0f5",
+      "quote": "followed by CZM formulation, which also includes ST. A quasi-isotropic ",
+      "record_id": "EVID-3328341f57932d40913ba85f",
+      "review_status": "NEEDS_REVIEW",
+      "source_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\research\\PAPER_BY_PAPER_EXTRACTION\\F37_1-s2.0-S1359835X22003803-main.pdf.md",
+      "source_sha256": "d5d87fb8e3e3301ff37a16225eb252ceaff753919c9689a2d03325a9cab91aef",
+      "statement": "followed by CZM formulation, which also includes ST. A quasi-isotropic ",
+      "unresolved_fields": [
+        "material_applicability",
+        "original_source_review",
+        "material_system",
+        "domain_of_validity"
+      ]
+    },
+    {
+      "Doc_ID": "D37",
+      "applicability": "NEEDS_REVIEW",
+      "confidence": "CONSERVATIVE_EXPLICIT_TEXT",
+      "evidence_id": "EVID-cd01d264722628746473f821",
+      "evidence_kind": "SOURCE_TEXT_CANDIDATE",
+      "kind": "PARAMETER",
+      "line_end": 277,
+      "line_start": 277,
+      "material": null,
+      "material_mentions": [],
+      "name": "hi",
+      "page": null,
+      "passage_id": "PASS-9195db8ca0169e4c92e93ac5",
+      "quote": "hi = 1",
+      "record_id": "EVID-cd01d264722628746473f821",
+      "review_status": "NEEDS_REVIEW",
+      "source_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\research\\PAPER_BY_PAPER_EXTRACTION\\F37_1-s2.0-S1359835X22003803-main.pdf.md",
+      "source_sha256": "d5d87fb8e3e3301ff37a16225eb252ceaff753919c9689a2d03325a9cab91aef",
+      "units": null,
+      "unresolved_fields": [
+        "material_applicability",
+        "original_source_review",
+        "material_system",
+        "units_or_dimensionless_definition"
+      ],
+      "value": "1"
+    }
+  ],
+  "rejected_candidates": [],
+  "requested_material": null,
+  "retrieved_passage_ids": [
+    "PASS-24b66f60de6c7d56eb7112aa",
+    "PASS-4a69359410a6d0463b8c3de8",
+    "PASS-5da12140b24132c19664b0f5",
+    "PASS-7195d7c408152cd907005b0a",
+    "PASS-9195db8ca0169e4c92e93ac5",
+    "PASS-03caa8d8793558f27976af0e",
+    "PASS-b7533bed7fbc07dac2d4fe7e",
+    "PASS-892f6f6ccfdca98718b8830d"
+  ],
+  "status": "DRAFT_READY"
+}

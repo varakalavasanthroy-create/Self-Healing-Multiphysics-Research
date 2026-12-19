@@ -1,0 +1,30 @@
+{
+  "call": {
+    "name": "evaluate_matlab_code",
+    "arguments": {
+      "project_path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11",
+      "code": "matlab_v11_czm();"
+    }
+  },
+  "protocol": "2025-11-25",
+  "response": {
+    "_meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "                              version: '26.1.0.3346908 (R2026a) Update 5'\n                               target: 'Original G01 epoxy and PMMA capsule'\n                  nominal_matrix_E_Pa: 3.4000e+09\n                    nominal_matrix_nu: 0.3500\n               plane_strain_Eprime_Pa: 3.8746e+09\n            tensile_strength_proxy_Pa: [35000000 39000000 43000000]\n                         cohesive_law: [1\u00d71 struct]\n             comparator_KIc_Pa_sqrt_m: [510000 550000 590000]\n     comparator_Gc_corner_bounds_J_m2: [65.2108 92.5630]\n                               screen: [1\u00d71 struct]\n    meniscus_fixture_pressure_jump_Pa: 1.6000e+03\n                                scope: 'Same-project conditional matrix comparator. Critical displacement is a screening estimate. Retain 50 nm upper load and the V10 pressure-volume model, no physical onset inference.'\n                         material_doi: '10.1023/B:JMSC.0000016173.73733.dc'\n                     native_reference: '../WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/G01_PMMA_SHELL_SENSITIVITY.json'\n\n",
+        "annotations": null,
+        "_meta": null
+      }
+    ],
+    "structuredContent": null,
+    "isError": false,
+    "resultType": "complete"
+  },
+  "input_sha256": {
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/matlab_v11_czm.m": "8e779505c818505a591e3b5ceb4cba53411be35a9de073a07eeb06bbd3a717a6",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/G01_PMMA_SHELL_SENSITIVITY.json": "acfa417ae06944a5bd7e3d19e8808e136ead695f8aa18a8971487069a9a47483"
+  },
+  "guard_available_RAM_bytes": 13248499712,
+  "result_sha256": "82104ce12cabfc5738b14f67278cbe40c965238169b63c858f0b69f3e6ae41e6"
+}

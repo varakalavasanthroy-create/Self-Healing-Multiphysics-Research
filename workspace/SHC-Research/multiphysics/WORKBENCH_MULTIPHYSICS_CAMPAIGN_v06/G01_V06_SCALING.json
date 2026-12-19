@@ -1,0 +1,239 @@
+{
+  "coarse_stationary_diagnostic": "PASS",
+  "scope": "Reduced-load L0 stationary window check with paired prescribed virtual geometries and sealed coupled cavity.",
+  "frozen_relative_limit": 0.05,
+  "V04_G_10nm_J_m2": 0.0008317693286543831,
+  "one_face_delta_area_m2": 9.143074707253315e-12,
+  "cases": {
+    "less": {
+      "states": [
+        {
+          "time": 0.5,
+          "support_separation_nm": 2.5,
+          "pressure_increment_Pa": -7454.64474388468,
+          "solid_energy_J": 2.593260069675483e-12,
+          "cavity_energy_J": 5.3078624195719964e-14,
+          "energy_J": 2.646338693871203e-12,
+          "half_work_J": 2.6463749332632498e-12,
+          "axial_residual_N": 2.456395547037471e-19,
+          "axial_reaction_absolute_N": 0.00425331340104783,
+          "half_work_relative_error": 1.3694162478390578e-05,
+          "gap": {
+            "mesh_level": 0,
+            "time": 0.5,
+            "triangles": 836,
+            "exactly_shared_front_nodes": 211,
+            "reference_max_triangle_edge_m": 1.4450631801926178e-05,
+            "trace_u_xz_lipschitz_upper_bounds": [
+              0.038058348885220514,
+              0.03805867237495253
+            ],
+            "trace_u_y_lipschitz_upper_bounds": [
+              0.0001841359419604288,
+              0.00018010732810192057
+            ],
+            "tangential_to_normal_clearance_bound_factor": 0.0001914211134812974,
+            "minimum_unshared_nodal_matched_gap_m": 1.8496481990037552e-10,
+            "continuum_guarded_nonnegative": true,
+            "continuum_uncertified_triangles": 0,
+            "continuum_nominal_min_bernstein_m": 0.0,
+            "continuum_guarded_min_bernstein_m": 0.0,
+            "continuum_guarded_min_nonzero_bernstein_m": 2.1913946491643633e-10,
+            "exact_zero_bernstein_coefficients": 421,
+            "physical_projection_samples": 7371,
+            "physical_sample_projection_max_roundtrip_m": 6.505213035042157e-19,
+            "physical_sample_max_vertical_gap_error_guard_m": 2.000000243785198e-15,
+            "physical_sample_normal_min_m": 1.6753329427287725e-11,
+            "physical_sample_normal_max_m": 2.075188908478187e-09,
+            "physical_sample_negative_count": 0,
+            "physical_sample_max_normals_dot_difference": 5.465268992921324e-08,
+            "normal_orientation": "Both normals oriented toward global +y for comparison. The upper outward normal into the crack is their negative.",
+            "front_treatment": "Shared node IDs on the entire crack front give identical traces and exact zero separation."
+          }
+        },
+        {
+          "time": 1.0,
+          "support_separation_nm": 5.0,
+          "pressure_increment_Pa": -14909.06477984356,
+          "solid_energy_J": 1.037303648861619e-11,
+          "cavity_energy_J": 2.1230809696205633e-13,
+          "energy_J": 1.0585344585578247e-11,
+          "half_work_J": 1.0585484568504387e-11,
+          "axial_residual_N": 8.521151449378261e-19,
+          "axial_reaction_absolute_N": 0.008506614656794045,
+          "half_work_relative_error": 1.3224220053402579e-05,
+          "gap": {
+            "mesh_level": 0,
+            "time": 1.0,
+            "triangles": 836,
+            "exactly_shared_front_nodes": 211,
+            "reference_max_triangle_edge_m": 1.4450631801926178e-05,
+            "trace_u_xz_lipschitz_upper_bounds": [
+              0.038067408527412555,
+              0.038068056093177996
+            ],
+            "trace_u_y_lipschitz_upper_bounds": [
+              0.0003682492707082037,
+              0.00036019202371453924
+            ],
+            "tangential_to_normal_clearance_bound_factor": 0.00038282232452948114,
+            "minimum_unshared_nodal_matched_gap_m": 3.699295602838705e-10,
+            "continuum_guarded_nonnegative": true,
+            "continuum_uncertified_triangles": 0,
+            "continuum_nominal_min_bernstein_m": 0.0,
+            "continuum_guarded_min_bernstein_m": 0.0,
+            "continuum_guarded_min_nonzero_bernstein_m": 4.38280737572582e-10,
+            "exact_zero_bernstein_coefficients": 421,
+            "physical_projection_samples": 7371,
+            "physical_sample_projection_max_roundtrip_m": 6.505213035711788e-19,
+            "physical_sample_max_vertical_gap_error_guard_m": 2.0000004926194857e-15,
+            "physical_sample_normal_min_m": 3.336129896946618e-11,
+            "physical_sample_normal_max_m": 4.150376254180103e-09,
+            "physical_sample_negative_count": 0,
+            "physical_sample_max_normals_dot_difference": 2.1864296728679733e-07,
+            "normal_orientation": "Both normals oriented toward global +y for comparison. The upper outward normal into the crack is their negative.",
+            "front_treatment": "Shared node IDs on the entire crack front give identical traces and exact zero separation."
+          }
+        }
+      ],
+      "warnings": 2,
+      "warning_headers": [
+        "*** WARNING ***                         ELAPSED TIME =      20.957   TIME= 03:24:54",
+        "*** WARNING ***                         ELAPSED TIME =     102.583   TIME= 03:26:16",
+        "NUMBER OF WARNING MESSAGES ENCOUNTERED=          2"
+      ],
+      "source_files": {
+        "G01_Mode_I_V06_files/dp0/APDL-7/ANSYS/g01_v06_less.inp": "f3b58c5d442534f85dc1a8bae4bf1484c8abee94d12341a35ca013f82ba1a50e",
+        "G01_Mode_I_V06_files/dp0/APDL-7/ANSYS/v06less.rst": "801e19705746dd2927d2efd0a36fc308e63252d62519a042289d1ae590d2c2aa",
+        "G01_Mode_I_V06_files/dp0/APDL-7/ANSYS/workbench_main.out": "8c59a927e6565041db0ec11f41f1e54eb5f623b564ac2e07551dd628b3f096fd",
+        "G01_Mode_I_V06_files/dp0/APDL-7/ANSYS/scaled_energy.csv": "8a3a9a4daafd8d91f07b3422e4255adb1aa8c8c3ac948b7f21c225e66f44a439",
+        "G01_Mode_I_V06_files/dp0/APDL-7/ANSYS/v06less.mntr": "1fca3a4ffb7db3605993373c19d5d9af9bdd83fff0cde6a39455e9ce030a30fb"
+      }
+    },
+    "more": {
+      "states": [
+        {
+          "time": 0.5,
+          "support_separation_nm": 2.5,
+          "pressure_increment_Pa": -7456.379755979367,
+          "solid_energy_J": 2.592760053265959e-12,
+          "cavity_energy_J": 5.310333436635245e-14,
+          "energy_J": 2.6458633876323115e-12,
+          "half_work_J": 2.6458994931625917e-12,
+          "axial_residual_N": 4.103874629447085e-19,
+          "axial_reaction_absolute_N": 0.0042525498435769535,
+          "half_work_relative_error": 1.364602966614894e-05,
+          "gap": {
+            "mesh_level": 0,
+            "time": 0.5,
+            "triangles": 836,
+            "exactly_shared_front_nodes": 211,
+            "reference_max_triangle_edge_m": 1.4450631801926178e-05,
+            "trace_u_xz_lipschitz_upper_bounds": [
+              0.038060578407364015,
+              0.038060207647553766
+            ],
+            "trace_u_y_lipschitz_upper_bounds": [
+              0.0001866464789228597,
+              0.00018471619678925562
+            ],
+            "tangential_to_normal_clearance_bound_factor": 0.00019403142727411905,
+            "minimum_unshared_nodal_matched_gap_m": 1.8495037143177203e-10,
+            "continuum_guarded_nonnegative": true,
+            "continuum_uncertified_triangles": 0,
+            "continuum_nominal_min_bernstein_m": 0.0,
+            "continuum_guarded_min_bernstein_m": 0.0,
+            "continuum_guarded_min_nonzero_bernstein_m": 2.1912067226383855e-10,
+            "exact_zero_bernstein_coefficients": 421,
+            "physical_projection_samples": 7371,
+            "physical_sample_projection_max_roundtrip_m": 6.505213034914934e-19,
+            "physical_sample_max_vertical_gap_error_guard_m": 2.000000248508117e-15,
+            "physical_sample_normal_min_m": 5.179907319607786e-11,
+            "physical_sample_normal_max_m": 2.076940058363517e-09,
+            "physical_sample_negative_count": 0,
+            "physical_sample_max_normals_dot_difference": 4.8497419857795876e-08,
+            "normal_orientation": "Both normals oriented toward global +y for comparison. The upper outward normal into the crack is their negative.",
+            "front_treatment": "Shared node IDs on the entire crack front give identical traces and exact zero separation."
+          }
+        },
+        {
+          "time": 1.0,
+          "support_separation_nm": 5.0,
+          "pressure_increment_Pa": -14912.53480099569,
+          "solid_energy_J": 1.037103642570451e-11,
+          "cavity_energy_J": 2.124069360685432e-13,
+          "energy_J": 1.0583443361773053e-11,
+          "half_work_J": 1.0583582805772936e-11,
+          "axial_residual_N": -2.532628512290358e-19,
+          "axial_reaction_absolute_N": 0.00850508753999424,
+          "half_work_relative_error": 1.317567403320305e-05,
+          "gap": {
+            "mesh_level": 0,
+            "time": 1.0,
+            "triangles": 836,
+            "exactly_shared_front_nodes": 211,
+            "reference_max_triangle_edge_m": 1.4450631801926178e-05,
+            "trace_u_xz_lipschitz_upper_bounds": [
+              0.03807186609910538,
+              0.038071124650743596
+            ],
+            "trace_u_y_lipschitz_upper_bounds": [
+              0.00037327034635346027,
+              0.0003694097608897509
+            ],
+            "tangential_to_normal_clearance_bound_factor": 0.000388043901824289,
+            "minimum_unshared_nodal_matched_gap_m": 3.699006632076549e-10,
+            "continuum_guarded_nonnegative": true,
+            "continuum_uncertified_triangles": 0,
+            "continuum_nominal_min_bernstein_m": 0.0,
+            "continuum_guarded_min_bernstein_m": 0.0,
+            "continuum_guarded_min_nonzero_bernstein_m": 4.382431508746766e-10,
+            "exact_zero_bernstein_coefficients": 421,
+            "physical_projection_samples": 7371,
+            "physical_sample_projection_max_roundtrip_m": 6.369687763419917e-19,
+            "physical_sample_max_vertical_gap_error_guard_m": 2.000000491787111e-15,
+            "physical_sample_normal_min_m": 1.0360119600076004e-10,
+            "physical_sample_normal_max_m": 4.153878547318376e-09,
+            "physical_sample_negative_count": 0,
+            "physical_sample_max_normals_dot_difference": 1.9402046835814701e-07,
+            "normal_orientation": "Both normals oriented toward global +y for comparison. The upper outward normal into the crack is their negative.",
+            "front_treatment": "Shared node IDs on the entire crack front give identical traces and exact zero separation."
+          }
+        }
+      ],
+      "warnings": 2,
+      "warning_headers": [
+        "*** WARNING ***                         ELAPSED TIME =      20.657   TIME= 03:27:16",
+        "*** WARNING ***                         ELAPSED TIME =      99.070   TIME= 03:28:34",
+        "NUMBER OF WARNING MESSAGES ENCOUNTERED=          2"
+      ],
+      "source_files": {
+        "G01_Mode_I_V06_files/dp0/APDL-8/ANSYS/g01_v06_more.inp": "c3e99a803bc7bc70ea67e9c7b37687104955e98b419bc1ef6b82665699df3e0a",
+        "G01_Mode_I_V06_files/dp0/APDL-8/ANSYS/v06more.rst": "49fbdf377a715e98f62009e4efeebf0378e1985464fc566b1adf825026b357f9",
+        "G01_Mode_I_V06_files/dp0/APDL-8/ANSYS/workbench_main.out": "c84125cedb166d3c718bcc1d2070796ed5c09179fee91bbe9540f79189ca269e",
+        "G01_Mode_I_V06_files/dp0/APDL-8/ANSYS/scaled_energy.csv": "6681dd8a2ba1c94299e628d18e5038a7aa2d0930fbcf0247724baf437c4940b5",
+        "G01_Mode_I_V06_files/dp0/APDL-8/ANSYS/v06more.mntr": "a13c41bf672f246e07b2099360b900742f0354e5e03b1fc9de5c38c54531762e"
+      }
+    }
+  },
+  "results": [
+    {
+      "support_separation_nm": 2.5,
+      "native_G_J_m2": 5.198538282909253e-05,
+      "support_half_work_G_J_m2": 5.200002361141164e-05,
+      "quadratic_G_J_m2": 5.1985583040898944e-05,
+      "relative_quadratic_error": 3.851294814949391e-06,
+      "relative_half_work_G_error": 0.00028163267292358185,
+      "both_nonnegative": true
+    },
+    {
+      "support_separation_nm": 5.0,
+      "native_G_J_m2": 0.00020794140549738763,
+      "support_half_work_G_J_m2": 0.0002080003491541385,
+      "quadratic_G_J_m2": 0.00020794233216359578,
+      "relative_quadratic_error": 4.456361523463848e-06,
+      "relative_half_work_G_error": 0.0002834628178542964,
+      "both_nonnegative": true
+    }
+  ]
+}

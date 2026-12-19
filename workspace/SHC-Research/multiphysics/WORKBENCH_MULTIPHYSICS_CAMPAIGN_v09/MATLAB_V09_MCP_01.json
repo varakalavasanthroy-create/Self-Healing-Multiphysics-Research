@@ -1,0 +1,33 @@
+{
+  "call": {
+    "name": "evaluate_matlab_code",
+    "arguments": {
+      "project_path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09",
+      "code": "matlab_v09_cavity();"
+    }
+  },
+  "protocol": "2025-11-25",
+  "response": {
+    "_meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"matlab_version\":\"26.1.0.3346908 (R2026a) Update 5\",\"reference_case\":\"G01_C01_M1\",\"native_reference_load_m\":1E-8,\"volume_m3\":2.8654115605193751E-12,\"native_candidate_gas_fraction\":0.0001,\"native_candidate_polytropic_exponent\":1,\"native_candidate_initial_absolute_Pa\":101325,\"native_candidate_temperature_C\":22,\"native_candidate_density_kg_m3\":969.90312000000006,\"native_candidate_rows_u_Pabs_dP_VoverV0\":[[0,101325,0,1],[1.2500000000000001E-8,81805.272429954915,-19519.727570045085,1.0000368731447242],[2.5000000000000002E-8,66222.251738262392,-35102.748261737608,1.0000764072479271],[3.7500000000000005E-8,54202.569703669789,-47122.430296330211,1.0001183499369113],[5.0000000000000004E-8,45081.550923787319,-56243.449076212681,1.0001622519342213]],\"native_candidate_core_potential_J\":[0,1.0787226624076367E-12,4.2183498656184204E-12,9.1983444455587884E-12,1.5730239692724442E-11],\"maximum_comparative_volume_residual\":2.2204460492503131E-16,\"linear_full_liquid_screen_Pa\":[0,100,1000,10000],\"linear_full_liquid_screen_crossings_m\":[3.3964124262599813E-8,3.3930604278131422E-8,3.3628924417915877E-8,3.0612125815760458E-8],\"window_G50nm_scale_only_J_m2\":0.020805600401637498,\"scope\":\"Conditional isothermal or polytropic common-pressure gas-liquid volume model, no mass transfer. Variation of absolute pressure and filling are sensitivity inputs only. For gas-free hypothetical liquid the extrapolated negative absolute pressures are arithmetic outputs outside the physical model validity.\"}\n",
+        "annotations": null,
+        "_meta": null
+      }
+    ],
+    "structuredContent": null,
+    "isError": false,
+    "resultType": "complete"
+  },
+  "input_sha256": {
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/matlab_v09_cavity.m": "22f0e1104385560177e9ec3d502ac2eadd7bb318f80e507ec89be9424d03b5fc",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/CAVITY_INPUTS.json": "1b38cc46b4d0d1582d8ed20e110d0ab58c1e6a8b2e1ab45fc96be0c66ce3c0ff",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/prepare_v09_cavity.py": "f81d72c74c69468bb098a9332cb288bc37b86742cf2d965a4a1fd281c2e1c5a1"
+  },
+  "inputs_unchanged": true,
+  "available_ram_bytes": 16004603904,
+  "competing_solver_processes": [],
+  "result_sha256": "da6ecf228289626c9d5ef9700b0bd996e00b69e8859effb09559377ddd92d49c"
+}

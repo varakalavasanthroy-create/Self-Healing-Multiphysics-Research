@@ -1,0 +1,8 @@
+{
+  "enabled": false,
+  "it_approval_reference": "REPLACE_WITH_APPROVED_LOCAL_DOCUMENT_PATH",
+  "it_approval_sha256": "REPLACE_WITH_DOCUMENT_SHA256",
+  "approved_hostname": "REPLACE_WITH_IT_APPROVED_HTTPS_HOSTNAME",
+  "provider": "REPLACE_WITH_APPROVED_PROVIDER",
+  "notes": "Keep disabled until written IT permission, independent Gmail alert/recovery configuration and live acceptance tests. The check URL belongs only in DPAPI SHC_EXTERNAL_HEARTBEAT_URL."
+}

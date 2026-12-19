@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/RESEARCH_COMPLETION_20261129/fluent_offline/run_clsvof_first_step.py", line 265, in run
+    config.solution.run_calculation.dual_time_iterate(time_step_count=1, max_iter_per_step=400)
+  File "C:\Program Files/ANSYS Inc/v261/commonfiles/CPython/3_10/winx64/Release/Ansys/PyFluentCore\ansys\fluent\core\solver\flobject.py", line 1896, in __call__
+    return self.execute_command(**kwds)
+  File "C:\Program Files/ANSYS Inc/v261/commonfiles/CPython/3_10/winx64/Release/Ansys/PyFluentCore\ansys\fluent\core\solver\flobject.py", line 1836, in execute_command
+    ret = self._execute_command(*args, **scmKwds)
+  File "C:\Program Files/ANSYS Inc/v261/commonfiles/CPython/3_10/winx64/Release/Ansys/PyFluentCore\ansys\fluent\core\solver\flobject.py", line 1807, in _execute_command
+    ret = self.flproxy.execute_cmd(self._parent.path, self.obj_name, **kwds)
+  File "C:\Program Files/ANSYS Inc/v261/commonfiles/CPython/3_10/winx64/Release/Ansys/PyFluentCore\ansys\fluent\core\services\settings.py", line 146, in _fn
+    return fn(self, *args, **kwds)
+  File "C:\Program Files/ANSYS Inc/v261/commonfiles/CPython/3_10/winx64/Release/Ansys/PyFluentCore\ansys\fluent\core\services\settings.py", line 361, in execute_cmd
+    response = self._service_impl.execute_cmd(request)
+  File "C:\Program Files/ANSYS Inc/v261/commonfiles/CPython/3_10/winx64/Release/Ansys/PyFluentCore\ansys\fluent\core\services\settings.py", line 113, in execute_cmd
+    return self.__stub.ExecuteCommand(request, metadata=self.__metadata)
+  File "C:\Program Files\ANSYS Inc\v261\commonfiles\CPython\3_10\winx64\Release\python\lib\site-packages\grpc\_interceptor.py", line 277, in __call__
+    response, ignored_call = self._with_call(
+  File "C:\Program Files\ANSYS Inc\v261\commonfiles\CPython\3_10\winx64\Release\python\lib\site-packages\grpc\_interceptor.py", line 329, in _with_call
+    call = self._interceptor.intercept_unary_unary(
+  File "C:\Program Files/ANSYS Inc/v261/commonfiles/CPython/3_10/winx64/Release/Ansys/PyFluentCore\ansys\fluent\core\services\interceptors.py", line 174, in intercept_unary_unary
+    return self._intercept_call(continuation, client_call_details, request)
+  File "C:\Program Files/ANSYS Inc/v261/commonfiles/CPython/3_10/winx64/Release/Ansys/PyFluentCore\ansys\fluent\core\services\interceptors.py", line 164, in _intercept_call
+    raise new_ex from None
+RuntimeError: GENERAL-CAR-CDR: invalid argument [1]: improper list

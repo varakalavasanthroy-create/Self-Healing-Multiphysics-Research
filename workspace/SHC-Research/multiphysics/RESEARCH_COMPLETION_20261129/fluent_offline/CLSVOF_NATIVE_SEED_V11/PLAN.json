@@ -1,0 +1,24 @@
+{
+  "purpose": "Call the installed native levelset-auto-init on an unopened fixture copy, with no physical advance.",
+  "approved_scope": "Static fixture only, no A03 solution loaded",
+  "planned_max_physical_steps": 0,
+  "free_ram_bytes": 20842717184,
+  "pins": {
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/WALL_ALIGNED_FIXTURE/NATIVE_01/initial.cas.h5": "c3c5b444eba596251087c2bd23d6cf9170a4e791d1026234998e6ae1c9fee6f2",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/WALL_ALIGNED_FIXTURE/NATIVE_01/initial.dat.h5": "bf869e0e37aecc3a2c75e1b7af32f9f3115db15757217e4c3489c1161bcfeddb",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/WALL_ALIGNED_FIXTURE/NATIVE_01/initial.npz": "6041d4c477345017389ed6d633023ad050c6d8995592bccc1009a0da6e91a028",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/WALL_ALIGNED_FIXTURE/NATIVE_01/endpoint.cas.h5": "60dde21011a46519c58d060154721853ba8de96526c42503c3698b477e06cbbc",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/WALL_ALIGNED_FIXTURE/NATIVE_01/endpoint.dat.h5": "968650466e1c429ba823635c80cf6eb4ce32ebd705bcc199f56c4ad7e2c70f49",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/WALL_ALIGNED_FIXTURE/NATIVE_01/endpoint.npz": "ce4d118f79a9627a2438a9ff9c616a45537a8d1f9537786426dcd041d1875fbe",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/WALL_ALIGNED_FIXTURE/MENISCUS_INITIAL_GEOMETRY.npz": "0d04ab2eb9c1f79195601b5718eb9913c9c90262b978fc53a09bb0827b46d67d",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/WALL_ALIGNED_FIXTURE/CFD01_wall_aligned.msh": "1927a7bb708180a363e8ed7ed9b52e336813801dd2b0e31e945f8b27b225ea8d",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02/FLUENT_PRESSURE_AMG_PROBE/accepted_step_10.cas.h5": "86de8624b97aeab884e5fd2df0e7e7c291bec6738544026ffe805f753f54f127",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02/FLUENT_PRESSURE_AMG_PROBE/accepted_step_10.dat.h5": "7cd2707a04b1e844959cdceb96dd22846886555668ea84cf50f12c6a231591fd",
+    "multiphysics/RESEARCH_COMPLETION_20261129/fluent_offline/CLSVOF_STATIC_V11_04/initial.cas.h5": "de91bf333f0f5f4873c08170506c99bb574c72da0b3e88345ef511c8cb1188dc",
+    "multiphysics/RESEARCH_COMPLETION_20261129/fluent_offline/CLSVOF_STATIC_V11_04/initial.dat.h5": "8d49078206c5040d07fb76642d9083ea38df96384ed7b135e2a83ab7851570c1",
+    "multiphysics/RESEARCH_COMPLETION_20261129/fluent_offline/CLSVOF_STATIC_V11_04/initial.npz": "6041d4c477345017389ed6d633023ad050c6d8995592bccc1009a0da6e91a028",
+    "multiphysics/RESEARCH_COMPLETION_20261129/fluent_offline/ANALYTIC_LEVEL_SET_REFERENCE.npz": "2e8d12363832749fc290365cc52544a931951f27b2a673342295a5e53ad7ea12"
+  },
+  "PyFluent_API": "https://fluent.docs.pyansys.com/version/stable/api/solver/tui/solution/initialization/initialization_contents.html",
+  "sign_reference": "https://ansyshelp.ansys.com/public/views/secured/corp/v261/en/flu_th/graphics/flu_th_eqn_clsvof_1.svg"
+}

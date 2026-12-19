@@ -1,0 +1,11 @@
+# Executed orchestration dry run
+
+Execution toolchain_integration_20261116_01; 2026-11-16 Asia/Calcutta. Python3.12.14; Prefect3.9.1; existing ANSYS261 and MATLABR2026a are not launched. Scientific/configuration inputs: SCIENTIFIC_SOURCE_MANIFEST.json, DISCOVERY_RAW.json and the canonical inventories.
+
+The existing Prefect engine completed manual flow `8162f154-c572-473e-8b0a-464baa2d2365`. Exact command from SHC-Research: `rtk proxy .venv\Scripts\python.exe -B multiphysics\toolchain_integration_20261116_01\research_workflow\run_dry.py`. Evidence: WORKFLOW_DRY_RUN_RESULT.json and research_workflow/runs/a304e135-79c4-45de-9ce3-9cc1cb3df937/events.jsonl, result.json, OUTPUT_MANIFEST.json. Five tasks verified104 source snapshots,240 canonical IDs, original full-patch pressure fields, historical native/J/mesh scope and dependency gates. All tasks used retries0 and no persistent result cache. No server/deployment/schedule was created.
+
+Recomputed pressure L1=0.12734153200370377,L2=0.174856842450142,Linf=0.5519863184106285 against unchanged0.05 thresholds. Gate6A REJECTED and all eight downstream stage admission attempts BLOCKED, process_launch=False. Historical evidence was reused without attributing its native solves to this integration. Four historical conditional capsule IDs remain; all production admission counts stay zero. No registry file was changed. The scientific evaluator never treats task completion, test counts or file presence as physical qualification.
+
+The separate LangGraph compatibility command used .venv-coordinator\Scripts\python.exe -B research_workflow/langgraph_adapter.py from this increment's path. It compiled/invoked a deterministic saved-status graph and made zero model,solver or external-project requests. No existing reasoning graph/SQLite checkpoint was executed or changed.
+
+The30-method integration suite passed, including corruption/missing evidence, path traversal, duplicate/unknown case IDs, frozen thresholds/full-patch scope, no false promotion from homogeneous method/scheduler/tests, case-specific evidence requirements and synthetic-not-experimental rejection. These are software safeguards, not physical validation. No tests were excluded. Large simulation/calibration work remains blocked.

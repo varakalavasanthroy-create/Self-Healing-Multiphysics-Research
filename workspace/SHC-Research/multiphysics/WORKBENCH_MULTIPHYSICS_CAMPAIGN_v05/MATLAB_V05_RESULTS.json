@@ -1,0 +1,98 @@
+{
+  "matlab_version": "26.1.0.3346908 (R2026a) Update 5",
+  "numerical_assertions": "PASS",
+  "G01_energy_partition": {
+    "scope": "One L0 finite-area pair, fixed prescribed displacement and identical energy model",
+    "delta_crack_area_m2": 9.1430747072533154E-12,
+    "solid_G_J_m2": 0.00087500873898551247,
+    "core_G_J_m2": -4.3239410331405454E-5,
+    "total_G_J_m2": 0.00083176932865438311,
+    "reaction_half_work_G_J_m2": 0.0008320036882570232,
+    "core_fraction_of_solid_release": -0.049415975412471135,
+    "half_work_relative_difference": 0.00028176033254223576,
+    "per_state_work_minus_stored_J": [
+      5.1920645485465934E-16,
+      5.1706368749935894E-16
+    ],
+    "uncorrelated_response_mismatch_indicator_J_m2": 0.00011333934978480841,
+    "response_mismatch_indicator_relative_to_G": 0.13626295882797956
+  },
+  "G01_load_path": {
+    "scope": "Four L0 terminal fractions under prescribed displacement with linearized elastic expectations",
+    "load_fraction": [
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "reaction_scaling_relative": [
+      4.2898225887100239E-6,
+      2.8569985861537361E-6,
+      1.428022265992368E-6,
+      0
+    ],
+    "core_pressure_scaling_relative": [
+      4.4981481533312717E-5,
+      2.9910780642739E-5,
+      1.4944237973546493E-5,
+      0
+    ],
+    "stored_energy_scaling_relative": [
+      2.8692754272530152E-6,
+      1.9066472616291463E-6,
+      9.5248756681876046E-7,
+      0
+    ],
+    "max_absolute_reaction_scaling_relative": 4.2898225887100239E-6,
+    "max_absolute_core_pressure_scaling_relative": 4.4981481533312717E-5,
+    "max_absolute_stored_energy_scaling_relative": 2.8692754272530152E-6,
+    "maximum_net_to_top_reaction_ratio": 3.2210239081426391E-16,
+    "half_work_relative_to_segmented": [
+      0,
+      -7.1640944132589368E-7,
+      -1.2710527832471286E-6,
+      -1.7859826300092863E-6
+    ],
+    "segmented_reaction_work_J": [
+      2.6461365313681342E-12,
+      1.0584538542609195E-11,
+      2.3815190898540848E-11,
+      4.2338078494441829E-11
+    ],
+    "segmented_work_minus_energy_relative": [
+      1.3670682507793686E-5,
+      1.3916902586341706E-5,
+      1.399673266622159E-5,
+      1.403612971895285E-5
+    ],
+    "native_total_energy_J": [
+      2.6461003573702649E-12,
+      1.0584391240667363E-11,
+      2.3814857568345978E-11,
+      4.2337484240021061E-11
+    ]
+  },
+  "planar_static_capillary_check": {
+    "scope": "Independent planar V04 circular diagnostic. A03 has a different interface geometry.",
+    "surface_tension_N_m": 0.032,
+    "reference_circle_radius_m": 3E-5,
+    "circle_area_m2": 2.8274333882308137E-9,
+    "continuum_jump_Pa": 1066.6666666666667,
+    "initial_radius_from_native_liquid_area_m": 3.0008678244207526E-5,
+    "initial_liquid_area_relative_difference": 0.00057863329374874262,
+    "jump_from_liquid_area_equivalent_radius_Pa": 1066.3581961053833,
+    "native_terminal_jump_Pa": 1172.202252981381,
+    "native_terminal_jump_difference_relative": 0.098939612170044544,
+    "circle_radius_inferred_from_native_terminal_jump_m": 2.7299043248390926E-5,
+    "inferred_radius_relative_difference": -0.090031891720302459,
+    "slit_widths_m": [
+      1E-5,
+      2E-5
+    ],
+    "reference_angle_degrees": 60,
+    "ideal_slit_jump_Pa": [
+      3200,
+      1600
+    ]
+  }
+}

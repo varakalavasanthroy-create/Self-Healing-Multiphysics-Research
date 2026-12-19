@@ -1,0 +1,193 @@
+{
+  "V09_MODIFIED_PRESSURE": {
+    "registered_cell_count": 14981,
+    "registered_face_count": 22897,
+    "cell_registration_max_m": 5.421672566532815e-20,
+    "area_vectors_close_cellwise": true,
+    "momentum_pressure_provenance": "Gauss finite-volume divergence on archived native face pressure. Does not reproduce the exact assembled Fluent momentum operator.",
+    "body_force_provenance": "Native saved SV_BF_V is the body-force vector, not an independently isolated CSF force. Its equality with the surface-tension vector is reported only when directly checked.",
+    "raw_flux_convention": "Native CFF signs as stored. Face orientation for oriented fluxes is separately recorded in the preceding archive CSV.",
+    "boundary_flux": {
+      "solid_wall": {
+        "face_count": 828,
+        "raw_saved_liquid_flux_kg_s_m": 0.0,
+        "raw_saved_gas_flux_kg_s_m": 0.0
+      },
+      "gas_vent": {
+        "face_count": 15,
+        "raw_saved_liquid_flux_kg_s_m": 0.0,
+        "raw_saved_gas_flux_kg_s_m": 0.0
+      },
+      "crack_exit": {
+        "face_count": 8,
+        "raw_saved_liquid_flux_kg_s_m": 0.0,
+        "raw_saved_gas_flux_kg_s_m": 0.0
+      }
+    },
+    "zone_faces": {
+      "interior": [
+        0,
+        22046
+      ],
+      "solid_wall": [
+        22046,
+        22874
+      ],
+      "gas_vent": [
+        22874,
+        22889
+      ],
+      "crack_exit": [
+        22889,
+        22897
+      ]
+    },
+    "operator_limit": "Missing native face viscous, velocity and linearized pressure corrections. Remainder is a diagnostic and does not equal the true nonlinear solver residual.",
+    "regions": {
+      "wall": {
+        "cells": 10,
+        "area_m2": 6.791429926829585e-12,
+        "peak_velocity_m_s": 0.021951388967540002,
+        "native_body_force_rms": 1006669919.3697352,
+        "native_body_force_peak": 1811493342.3465574,
+        "pressure_gauss_N_m3_rms": 2314073983.32584,
+        "pressure_gauss_N_m3_peak": 4722649323.127716,
+        "pressure_LS_N_m3_rms": 2244603955.0241246,
+        "pressure_LS_N_m3_peak": 3688452792.1059656,
+        "vof_LS_m_inv_rms": 665347.6297644177,
+        "vof_LS_m_inv_peak": 890082.8321016298,
+        "net_capillary_pressure_N_m3_rms": 1548623675.5816112,
+        "net_capillary_pressure_N_m3_peak": 3153944519.3592105,
+        "momentum_accumulation_N_m3_rms": 1503560914.3275506,
+        "momentum_accumulation_N_m3_peak": 3081453413.0470896,
+        "momentum_convective_estimate_N_m3_rms": 0.0,
+        "momentum_convective_estimate_N_m3_peak": 0.0,
+        "remainder_without_viscous_N_m3_rms": 51574441.4340892,
+        "remainder_without_viscous_N_m3_peak": 115993020.31866962,
+        "pressure_body_imbalance_ratio": 0.4663484210042617,
+        "momentum_accumulation_over_imbalance": 0.9709014126772042
+      },
+      "interior": {
+        "cells": 47,
+        "area_m2": 4.6334270433057536e-11,
+        "peak_velocity_m_s": 0.01894668939360692,
+        "native_body_force_rms": 1246818267.1576161,
+        "native_body_force_peak": 3841677534.592868,
+        "pressure_gauss_N_m3_rms": 1020700806.5367551,
+        "pressure_gauss_N_m3_peak": 2419036356.69884,
+        "pressure_LS_N_m3_rms": 889455130.2203817,
+        "pressure_LS_N_m3_peak": 3827845496.669109,
+        "vof_LS_m_inv_rms": 608046.8844797155,
+        "vof_LS_m_inv_peak": 851968.5221080108,
+        "net_capillary_pressure_N_m3_rms": 1089185650.6175823,
+        "net_capillary_pressure_N_m3_peak": 6210466858.530601,
+        "momentum_accumulation_N_m3_rms": 1060252795.4164473,
+        "momentum_accumulation_N_m3_peak": 5995979444.816659,
+        "momentum_convective_estimate_N_m3_rms": 0.0,
+        "momentum_convective_estimate_N_m3_peak": 0.0,
+        "remainder_without_viscous_N_m3_rms": 41336494.97813509,
+        "remainder_without_viscous_N_m3_peak": 229389525.94538814,
+        "pressure_body_imbalance_ratio": 0.4803424426516594,
+        "momentum_accumulation_over_imbalance": 0.973436250115185
+      },
+      "left_wall": {
+        "cells": 5,
+        "area_m2": 3.4442626017040228e-12,
+        "peak_velocity_m_s": 0.014741091894513308,
+        "native_body_force_rms": 1015820418.5039772,
+        "native_body_force_peak": 1742214855.641996,
+        "pressure_gauss_N_m3_rms": 2124209831.2938766,
+        "pressure_gauss_N_m3_peak": 3837205717.8254576,
+        "pressure_LS_N_m3_rms": 1958852916.4836833,
+        "pressure_LS_N_m3_peak": 3417070239.025008,
+        "vof_LS_m_inv_rms": 641683.452383193,
+        "vof_LS_m_inv_peak": 890082.8321016298,
+        "net_capillary_pressure_N_m3_rms": 1233441407.632162,
+        "net_capillary_pressure_N_m3_peak": 2562496128.7346253,
+        "momentum_accumulation_N_m3_rms": 1203290026.9900415,
+        "momentum_accumulation_N_m3_peak": 2501716842.8134975,
+        "momentum_convective_estimate_N_m3_rms": 0.0,
+        "momentum_convective_estimate_N_m3_peak": 0.0,
+        "remainder_without_viscous_N_m3_rms": 38046857.50177622,
+        "remainder_without_viscous_N_m3_peak": 76925444.9658007,
+        "pressure_body_imbalance_ratio": 0.39281195068473224,
+        "momentum_accumulation_over_imbalance": 0.9755550766695905
+      },
+      "right_wall": {
+        "cells": 5,
+        "area_m2": 3.347167325125563e-12,
+        "peak_velocity_m_s": 0.021951388967540002,
+        "native_body_force_rms": 997166326.0264107,
+        "native_body_force_peak": 1811493342.3465574,
+        "pressure_gauss_N_m3_rms": 2494404489.301522,
+        "pressure_gauss_N_m3_peak": 4722649323.127716,
+        "pressure_LS_N_m3_rms": 2504841720.644091,
+        "pressure_LS_N_m3_peak": 3688452792.1059656,
+        "vof_LS_m_inv_rms": 688850.1301916385,
+        "vof_LS_m_inv_peak": 865075.9278211594,
+        "net_capillary_pressure_N_m3_rms": 1816735788.5176404,
+        "net_capillary_pressure_N_m3_peak": 3153944519.3592105,
+        "momentum_accumulation_N_m3_rms": 1759847005.8482656,
+        "momentum_accumulation_N_m3_peak": 3081453413.0470896,
+        "momentum_convective_estimate_N_m3_rms": 0.0,
+        "momentum_convective_estimate_N_m3_peak": 0.0,
+        "remainder_without_viscous_N_m3_rms": 62509607.38584252,
+        "remainder_without_viscous_N_m3_peak": 115993020.31866962,
+        "pressure_body_imbalance_ratio": 0.5203204759709307,
+        "momentum_accumulation_over_imbalance": 0.9686862652076706
+      },
+      "left_interior": {
+        "cells": 24,
+        "area_m2": 2.5484868530900742e-11,
+        "peak_velocity_m_s": 0.015650532801616865,
+        "native_body_force_rms": 1106442005.1592667,
+        "native_body_force_peak": 3841677534.592868,
+        "pressure_gauss_N_m3_rms": 880412414.3377068,
+        "pressure_gauss_N_m3_peak": 2419036356.69884,
+        "pressure_LS_N_m3_rms": 822399144.5941329,
+        "pressure_LS_N_m3_peak": 3430552733.3114457,
+        "vof_LS_m_inv_rms": 584491.8094380423,
+        "vof_LS_m_inv_peak": 839752.7505424268,
+        "net_capillary_pressure_N_m3_rms": 1112120483.0431287,
+        "net_capillary_pressure_N_m3_peak": 6210466858.530601,
+        "momentum_accumulation_N_m3_rms": 1082561359.8869498,
+        "momentum_accumulation_N_m3_peak": 5995979444.816659,
+        "momentum_convective_estimate_N_m3_rms": 0.0,
+        "momentum_convective_estimate_N_m3_peak": 0.0,
+        "remainder_without_viscous_N_m3_rms": 44710540.4931694,
+        "remainder_without_viscous_N_m3_peak": 229389525.94538814,
+        "pressure_body_imbalance_ratio": 0.5597392904733767,
+        "momentum_accumulation_over_imbalance": 0.9734209345058591
+      },
+      "right_interior": {
+        "cells": 23,
+        "area_m2": 2.0849401902156784e-11,
+        "peak_velocity_m_s": 0.01894668939360692,
+        "native_body_force_rms": 1399408048.011592,
+        "native_body_force_peak": 3465072349.675396,
+        "pressure_gauss_N_m3_rms": 1169542998.0763435,
+        "pressure_gauss_N_m3_peak": 2390454802.2235937,
+        "pressure_LS_N_m3_rms": 965112370.1515442,
+        "pressure_LS_N_m3_peak": 3827845496.669109,
+        "vof_LS_m_inv_rms": 635654.5467716476,
+        "vof_LS_m_inv_peak": 851968.5221080108,
+        "net_capillary_pressure_N_m3_rms": 1060478224.6731291,
+        "net_capillary_pressure_N_m3_peak": 4963637060.198937,
+        "momentum_accumulation_N_m3_rms": 1032329779.534407,
+        "momentum_accumulation_N_m3_peak": 4831783975.251028,
+        "momentum_convective_estimate_N_m3_rms": 0.0,
+        "momentum_convective_estimate_N_m3_peak": 0.0,
+        "remainder_without_viscous_N_m3_rms": 36794437.36256531,
+        "remainder_without_viscous_N_m3_peak": 148963183.63270134,
+        "pressure_body_imbalance_ratio": 0.4128059295984065,
+        "momentum_accumulation_over_imbalance": 0.9734568381661979
+      }
+    },
+    "source_project_relative": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/FLUENT_FORCE_BALANCE/MODIFIED_PRESSURE_01",
+    "endpoint_hashes": {
+      "endpoint.cas.h5": "832bf5bcf981a40f36ff7d1d2ee54a03b03d25f16fe1ae4b436b0cf15e0cf9c0",
+      "endpoint.dat.h5": "f19cfb7dbd1979adbc1371d8eb7af082351711dff38b70598a8455c12ca8ba6f",
+      "endpoint.npz": "a1546ee16468b8e74917199d688ecdcb6dd69ec67fa8a6866c9ef5e62bd9c27e"
+    }
+  }
+}

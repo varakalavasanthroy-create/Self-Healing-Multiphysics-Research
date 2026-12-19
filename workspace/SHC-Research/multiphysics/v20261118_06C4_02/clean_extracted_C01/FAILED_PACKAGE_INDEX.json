@@ -1,0 +1,36 @@
+{
+  "reason": "Root-name exclusion also omitted nested baseline DELIVERED_MANIFEST.json; clean extraction correctly failed closed. Native/source files unchanged. Repaired selection excludes only root manifest names.",
+  "files": [
+    {
+      "path": "FAILED_PACKAGE_A01/DELIVERED_MANIFEST.json",
+      "sha256": "ddde81175026018cf7507e7f9958313354cd640c58db243b8ad1004cca870160",
+      "size": 66464,
+      "packaged_binary": true
+    },
+    {
+      "path": "FAILED_PACKAGE_A01/REPRODUCIBLE_EVIDENCE_PACKAGE.zip",
+      "sha256": "7e25e1b447b0c804b0e77872ae24707f1a3a79f0c503106e61036bda32ac4ab0",
+      "size": 4206300,
+      "packaged_binary": false
+    },
+    {
+      "path": "FAILED_PACKAGE_A01/PACKAGE_SHA256.json",
+      "sha256": "64a43b29f51368122c2e18db329636e002cc7a6fcb8f1877eeeefca09e6e4af9",
+      "size": 169,
+      "packaged_binary": true
+    },
+    {
+      "path": "FAILED_PACKAGE_A01/CLEAN_VERIFICATION.log",
+      "sha256": "38f8df7dea61c9de2e667b9d74618012207a5ae0fe31c39b10eed9e434ac9743",
+      "size": 1517,
+      "packaged_binary": true
+    },
+    {
+      "path": "FAILED_PACKAGE_A01/CLEAN_VERIFICATION.json",
+      "sha256": "64330485424b444fb843dcb65766a575f92c1191d188f2c929ef0ab5deb31744",
+      "size": 552,
+      "packaged_binary": true
+    }
+  ],
+  "old_clean_extraction_preserved": true
+}

@@ -1,0 +1,98 @@
+# 15 Project architecture and data lineage
+The workspace contains an archived Claude research project, a local import of its analytical model, runnable versions of the model, native solver evidence, and derived publication outputs. Use WORKSPACE_FILE_MAP.csv to locate specific paths and distinguish native results from copied snapshots. The audit traverses the workspace, excluding dependency, renderer and local Git metadata directories, and separately enumerates Claude ZIP members. File indexing captures presence and role. Individual interpretation covers the cases and figures cited in this report and its companion guide.
+|Location|Role|Primary handoff
+|claude_code project (1).zip|Archived scientific stages, code, workflow docs, plots and project governance|03_architecture and 04_matlab_core describe the original design
+|SHC-Research/imports/analytical-9e20085dd0f6|Imported Claude content|Stage 7 CSV and Markdown evidence
+|SHC-Research/models/analytical-v1|Runnable model snapshot|ProjectConfig → local phases → saved phase records and plots
+|SHC-Research/matlab|Integration and regression wrappers|runImportedVerification.m writes versioned test outputs
+|SHC-Research/microcapsule_geometry_library|CAD, G01–G12 configuration and geometric checks|STEP or BREP, named regions and reimport evidence
+|SHC-Research/research/advanced_multiphysics/v20261109_01|Structural numerical experiments|MAPDL input and result → extraction → MATLAB comparison
+|SHC-Research/MICROCAPSULE_REAL_ANSYS_SIMULATION|Native CFD runs and geometry assets|Saved case/data and logs → cell fields → inventory reductions
+|SHC-Research/multiphysics|Candidate registry, benchmark revisions and clean replays|Execution receipts, comparison data and admission records
+|SHC-Research/reports and SELF_HEALING_RESEARCH_PAPER|Derived reports and evidence manifests|Figures and tables traced to native and reduced sources
+## Role of Claude and external orchestration
+Claude archive project files describe role boundaries, assumptions and validation interfaces. The agent templates and run logs belong to orchestration. MATLAB executes model functions from its resolved path; the orchestration layer can stage inputs, launch MATLAB, collect outputs and evaluate gates. The source audit identifies every discoverable MATLAB function declaration by path and line. Read the resolved configuration and run receipt to see what actually executed. A tool entry, case plan or installed executable alone is not a solver result.
+---
+# 16 Reproducibility findings
+|Finding|Evidence and what to do
+|Windows-dependent launcher|probe_mechanical_import.py specifies an absolute AnsysWBU.exe path under Program Files and version v261. The path index records source locations without copying configuration values. Check executable and license before another environment run.
+|Portable relative dependencies|runStage1.m needs the external SHC-Research root and the case registry beside its framework. Its results directory must not already exist. Preserve the archive and use a new version.
+|Diameter radius and volume|Geometry converts user micrometres to CAD millimetres and solver SI. Convert mm³ to m³ by 10⁻⁹. An effective depth converts CFD planar area to volume. Substituting diameter for radius in the sphere formula yields an eightfold volume error at fixed radius definition.
+|Torque and force scales|External contact checks may use N–mm–MPa. Convert displacements to metres and energy to joules before comparing SI work. Stage 6C6 corrects a prior 50 N physical absolute force criterion for a benchmark load near 0.0413 N.
+|Nonuniform shell definitions|The CAD library implements radial thickness for spheres. It subtracts from axes for spheroids and uses a homothetic inner loft for irregular configurations. These are not constant normal thickness definitions.
+|Field and geometry identity|An imposed crack coordinate, named sheet or volume mesh does not establish fracture or hydraulic connectivity. Read registry status and native results separately.
+|Angle ambiguity|MATLAB θ is measured from the polar axis. Fluent intended contact angle and the saved π/3 entry need version- and setting-specific native readback. Preserve θ in radians for functions expecting radians.
+|Reported original workbook|Stage 1 reported no original workbook identifiable as the asserted 48-case workbook. Its candidate registry derives from actual geometry JSON definitions. No target physical recovery dataset was identified for this report.
+## Output tracing rule
+For a number in a figure, identify the case, code version, quantity, units, sample set and reduction. Go from the graphic through the manifest to the actual native or tabular data. Use an independent calculation at one sample to check scale and sign. Prefer the authoritative dated record over a duplicate re-export. Minima and maxima in NUMERICAL_TABLE_INDEX.csv are discovery aids. Their headers may include IDs or mixed units, so numerical extrema alone have no engineering interpretation.
+---
+# 17 Numerical detail of the MATLAB solid model
+pdeIndependentCrossCheck.m uses createpde("structural","static-axisymmetric"). The first quadrant meridian is built with decsg and geometryFromEdges. Rectangular far boundaries lie at DomainFactor × b with DomainFactor = 40. The preliminary linear mesh (Hmax = domain/6) classifies faces. The final quadratic triangular mesh uses Hmax = domain/8, Hgrad = 1.3 and Hedge on the capsule boundaries, with target hₑ = meshScale × (b−a). There are two kinematic DOFs per mesh node, radial and axial displacement.
+=εrr = ∂uᵣ/∂r,   εzz = ∂u_z/∂z,   εφφ = uᵣ/r
+=γrz = ∂uᵣ/∂z + ∂u_z/∂r
+For fixed axisymmetric boundary r = 0, regularity requires uᵣ = 0. On the reflection boundary z = 0, the code applies ZDisplacement = 0. The outer radial and top edges receive negative Pressure entries for positive tensile far-field components. Deviatoric loading removes the fluid region to impose traction-free cavity behavior for that contribution. The hydrostatic model includes the core and uses νc = 0.3 and Ec = 3Kcore(1−2νc). A uniform spherical dilatation in the ideal model is governed by bulk modulus alone. The solid surrogate and finite boundary have their own approximation errors.
+The nodal result uses Stress.xx and Stress.yy for radial and axial components in the meridian coordinates, Stress.xy for shear, and Stress.hoop for the circumferential stress. Superpose the hydrostatic field interpolated onto the deviatoric sample grid before computing eigenvalues. The meridian tensor gives two eigenvalues and the third is the hoop stress.
+=σ± = (σrr+σzz)/2 ± √[((σrr−σzz)/2)² + σrz²]
+=σ₁ = max(σ+, σ−, σφφ)
+The surface traction expansion fits C₀ and C₂ against 1 and P₂. The least-squares residual is weighted by sinθ through row scaling with √sinθ. That axisymmetric angular weight gives low weight at the pole. The peak stress comparison and the fitted traction coefficients therefore test different aspects of the solution.
+MAPDL uses a separate native mesh and homogeneous SOLID185 fixed-crack experiment. It reports several contour values for a common point on the crack front. Preserve signed mode definitions and contour selection. J is an energy measure. A low residual and stable contours do not by themselves ensure accurate point stress at a singularity.
+---
+# 18 Quantitative structural comparison and tolerances
+|MeshScale|Shell target μm|Elements|DOF|Peak MPa|Angle deg|Successive change
+|0.50|1.190|1,147|4,906|16.25526|0.000|Baseline
+|0.30|0.714|1,759|7,410|16.47171|2.407|1.332%
+|0.18|0.4284|2,994|12,424|16.55082|8.372|0.480%
+|0.10|0.238|4,977|20,470|16.72091|3.294|1.028%
+Source: STAGE7_pde_convergence.csv. The code sets meshConverged if the finest successive change is below 2%. This checks one metric and one final interval. The nonmonotone angle and changes do not support an extrapolated convergence order.
+|Observable|Analytical|Finest PDE|Difference
+|Peak principal stress MPa|16.800872|16.720912|0.475929%
+|Peak angle degrees|0|3.293893|3.293893° absolute
+|Peak r/b|0.8818272|0.8845475|0.30848%
+|Traction C₀ MPa|8.371840|8.574673|2.42281%
+|Traction C₂ MPa|0.496025|0.474956|4.24750%
+Source: STAGE7_pde_comparison.csv. For nonzero references, relative difference is |v−vref|/|vref|. Use absolute angular difference because the reference angle is zero. A separate frozen reference table compares recomputed values with rounded values, including the remote 5.5829 MPa peak; that is a regression comparison. It does not reuse the PDE result as analytical ground truth.
+For a sampled vector e of errors and reference v, report ‖e‖₂/‖v‖₂ over common support. Use weights if integrating a field. Always retain signed error if the sign affects the conclusion. For force balance, report net residual divided by a physically meaningful reference force. A criterion on tiny displacement alone can miss force imbalance.
+---
+# 19 Discrete CFD and native solver setup
+For a control volume i of volume Ωᵢ, integrate each conservation law and replace boundary integrals with oriented face fluxes. Define Ff = u_f·n_f A_f as volumetric flux in m³/s, positive outward. A finite-volume representation of the continuity, liquid fraction and first-order momentum time update is shown below. The face fraction α_f in geometric reconstruction is determined by the interface transport construction rather than a naive cell-average approximation. These are conservation balances, with the detailed Fluent pressure and flux algebra internal to the solver.
+=Σ_f Ff = 0
+=Ωᵢ(αᵢⁿ⁺¹−αᵢⁿ)/Δt + Σ_f (αF)f = 0
+=(Ωᵢ/Δt)[(ρu)ᵢⁿ⁺¹−(ρu)ᵢⁿ] + Σ_f (ρu)f Ff = Σ_f tf Af + Ωᵢ sf
+Here t_f is the face traction in Pa and s_f denotes sources per volume in N/m³ in the cell, including surface tension as applicable. Pressure and velocity are coupled by correcting fluxes to satisfy continuity. Interface transients and source discretization can dominate error near the wall.
+|A07 setting|Saved value and role
+|Flow model|Transient laminar two-phase VOF with initially liquid-filled core and gas in connected openings
+|Velocity/pressure coupling|PISO with one skewness and one neighbor correction
+|Spatial methods|Least-squares cell gradients, second-order upwind momentum, PRESTO! pressure and Geo-Reconstruct volume fraction
+|Temporal methods|First-order transient form and explicit VOF with reported VOF Courant setting 0.25
+|Boundary/source treatment|Fixed walls, surface tension and contact angle. Implicit body-force treatment enabled. No imposed liquid supply
+|Historical time history|25 ns nominal solver step, 1,200 steps, 31 retained states through 30 μs
+Sources: setup.json, solution.json, execution.json and history.json under CFD01_L0_A07. Relevant controls must be read with the versioned case. A Courant bound based on local face transport limits interface advance per substep. A small residual measures iterative progress. Separately compare time histories, phase conservation, static force balance and spatial sensitivity.
+---
+# 20 MATLAB flow tests and coupling logic
+The independent integrator matlabOdeReferenceModel.m sets ode45 RelTol = 10⁻¹⁰ and AbsTol = 10⁻¹⁸ for its implemented state. Numerical integration tolerances differ from the benchmark acceptance thresholds. The recorded regression compares final time to the closed-form time, then compares fill length, final time and final volume to the ledger.
+|Stage 1 native MATLAB test|What it measures|Code tolerance
+|testFiniteLimit|Exact finite inventory target and sum of remaining plus filled volume|10⁻¹³ relative for filled volume, 10⁻²⁸ m³ absolute for inventory
+|testDifferentialFlux|Centred finite difference of volume versus Q|10⁻⁷ relative
+|testZeroPressure / testZeroSupply|Zero front or flux expected under stated gate|Exact output checks
+|testDomainLimit|Finite channel front and capacity|Exact position check, 10⁻¹³ relative volume
+|testBranchContinuityEnergy|Junction pressure, net flux and boundary power|10⁻¹² Pa absolute, 10⁻¹³ relative on balances
+|testSeriesAndParallel|Equivalent hydraulic conductance|10⁻¹³ relative
+|testUnanchored|Disconnected free-node system rejected|SHC:Network
+The network implementation builds edge incidence B, with +1 at the start and −1 at the end. Edge conductance gₑ has units m³/(Pa·s). Prescribe pressures on fixed nodes D. Solve pressures pF on free nodes F using MATLAB backslash.
+=K = Bᵀ diag(gₑ) B,   KFF pF = −KFD pD
+=q = diag(gₑ) Bp,   r = Bᵀq,   Pdis = Σₑ qₑ²/gₑ
+Require rcond(KFF) > 10⁻¹³. Free-node entries of r measure conservation in m³/s. Boundary power pDᵀrD equals viscous dissipation Pdis in watts for a steady resistive graph. Its validation scope ends at saturated, rigid, fixed geometry.
+For transfer, export matched structural faces, normals, mode-local slip, connected throat and compatible unit metadata. Validate a closed region and fluid volume before native mesh dispatch. Compare the mechanical gap against postprocessed geometry independently. The historical CFD opening is prescribed, so its VOF fields do not validate a mechanical crack-opening calculation.
+---
+# 21 Result coverage and engineering decisions
+|Result family|Evidence this report explains|Decision supported
+|Intact sphere|Analytical principal stress, PDE mesh and interface coefficients, matched MAPDL tensor and pressure|Use as conditional elasticity verification and test physical pressure admissibility separately
+|Fixed crack|Pure and mixed modes, native contours, K and J errors|Qualify extraction in a known singular field
+|Contact refinement|Hertz pressure and reaction, cracked-prism aperture and perimeter imbalance|Keep G01 revision gated until criteria and scope are satisfied
+|Reduced flow|Independent ODE, closed-form cap, graph pressure/flux and power|Use to verify known limiting behavior
+|Historical VOF|Mesh, interface, pressure, velocity, inventory and two refinement contrasts|Treat penetration as mesh-dependent preliminary evidence
+|Later static VOF|Bulk jump, curvature, wall forces and peak vent velocity|Reject the tested wall-aligned remap for transfer under its criteria
+|Calibration and physical recovery|Conditional Weibull, ROMP, coverage and surrogate strength|Require comparable physical data before predictive claims
+The figure guide explains the legacy numbered plots. The visual asset index catalogs paths and byte-identical raster and vector copies within its hashing size limit. The numerical table index profiles finite numeric columns and points to all original rows. Native binary files and logs are indexed and interpreted for the cited benchmark families. Project copies, binary solver histories, spreadsheets, animation frames and archived alternatives do not each receive a separate scientific narrative.
+## Priorities for a defensible next iteration
+First, reproduce the small set of admitted baseline benchmarks with pinned inputs, then capture exact native variable names, clocks, pressure references and tolerances. Second, qualify mechanical aperture and fluid-domain transfer on a controlled fracture fixture, then separate Fluent space, time and wall-force errors. Third, measure the matching material, shell strength and wetting parameters. Finally, test rupture, delivery, curing and recovered mechanical properties as distinct physical outcomes. The current evidence supports conditional numerical verification, preliminary flow interpretation and explicit design gates.

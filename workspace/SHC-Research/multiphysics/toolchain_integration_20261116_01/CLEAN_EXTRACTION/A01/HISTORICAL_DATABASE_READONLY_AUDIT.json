@@ -1,0 +1,24 @@
+{
+  "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261115_02\\campaign.sqlite",
+  "sha256": "9fb153c90f4ecdd346e3b5089b644754ac95223642e1b5fae59976719a59454a",
+  "tables": {
+    "cases": 240,
+    "attempts": 15
+  },
+  "columns": {
+    "cases": [
+      "id",
+      "input_sha256",
+      "source"
+    ],
+    "attempts": [
+      "id",
+      "case_id",
+      "input_sha256",
+      "status",
+      "evidence"
+    ]
+  },
+  "mode": "mode=ro plus PRAGMA query_only; no EvidenceStore constructor",
+  "unchanged": true
+}

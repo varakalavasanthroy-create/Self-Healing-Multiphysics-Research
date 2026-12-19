@@ -1,0 +1,7 @@
+Execution v20261118_06C4; 2026-11-18T06:20:43.944124+00:00. Software/environment: ENVIRONMENT.json. Inputs/criteria: FROZEN_PLAN.json; source hashes: SOURCE_MANIFEST.json. All new native mesh/field records are scoped benchmarks. Experimental validation: NONE.
+
+Historical frozen whole-contact-patch middle/fine differences remain L1=12.7341532004%,L2=17.4856842450%,Linf=55.1986318411%, each limit5%. Historical penetration success does not overturn those failures. No old data/threshold was changed.
+
+One additional original coarse diagnostic preserves every N,EN,MP,D,R,NLGEOM command byte-for-byte in the physical-command sequence. Only contact algorithm0->4,detection0->1,explicit sparse solver and job/output bookkeeping change. Source hash and invariant verification: ORIGINAL_TRANSFER_PLAN.json. Native result final time1,exit0,zero errors,204 warnings. Pressure min0,max5456789.970398Pa; conditional reference5456790.123457Pa. Boundary pressure still unrepresented. Native warnings explicitly identify prescribed contact DOFs and shared contact/target nodes. There is no automatic inference that every LM node actually fell back to penalty: no per-node fallback map was exported. Adoption fails because overconstraint and boundary observable remain unqualified.
+
+No original middle/fine runs were launched. A favorable scalar or a separate patch cannot waive the historical full-patch convergence requirements. Contact-compatible fracture, G01 and every release gate stay blocked.

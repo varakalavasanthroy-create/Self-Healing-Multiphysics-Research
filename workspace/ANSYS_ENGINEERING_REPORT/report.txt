@@ -1,0 +1,140 @@
+# ANSYS Structural and Flow Analysis of Self Healing Microcapsules
+Engineering evidence report and native image annex | Workbench, Mechanical, APDL, MAPDL and Fluent
+## Executive summary
+The workspace supports four distinct findings. Native MAPDL fixed-crack benchmarks verify extraction of stress intensity and energy release rate under imposed elastic fields. Workbench studies support limited numerical checks of a stationary opening and an assigned cohesive law. Fluent solutions demonstrate liquid entry into a prescribed opening, with a large unresolved discretization discrepancy. No archived result in these case families demonstrates target capsule rupture followed by measured healing or mechanical-property recovery.
+The strongest pure-mode fixed-crack relative stress-intensity discrepancies on the finest meshes are 0.111%, 0.172% and 0.069% for Modes I, II and III. The V11 Workbench G01 screen has five saved states and zero native damage energy under the prescribed 50 nm support separation. A separate one-element cohesive law check reaches its prescribed 39 MPa peak and softens. These findings answer different questions.
+For Fluent CFD01_L0_A07 at 30 μs, the archived centroid inventory corresponds to 1.7554 μm of equivalent fully occupied crack length. The 0.5 liquid-fraction threshold gives a 3.0616 μm furthest cell centre. Reintegrating cells clipped at the crack entrance gives 1.6893 μm equivalent length. At 10 μs the historical L0/L1 crack inventories differ by about 23-fold under combined mesh and numerical-setting changes. Global mass balance alone cannot establish local interface accuracy.
+## Evidence and navigation
+Part I explains the governing models, native setup, benchmark outcomes and remaining limits. Part II lists all discovered directory-based native evidence groups and the 240 historical registered candidates. Part III is a bookmarked atlas of the selected in-scope saved images and new native graphics. A case group can represent a project, input-only geometry, snapshot, failure or partial run. It is not necessarily a distinct simulation. File and image manifests accompanying the report give exact source paths and pages.
+---
+# 1 Workspace audit and case identification
+|Family|Native evidence chain|How to use it
+|Workbench|.wbpj and matching _files tree, .wbpz archive, Mechanical .mechdb and solver ds.dat/.rst|Use the exact project version with its companion tree. Inspect the project state before opening solver results.
+|APDL and MAPDL|.inp/.mac, element and material definitions, .db/.cdb, .rst, solver output and convergence records|Link by job name, saved set and directory. Confirm compatible mesh and result dimensions before comparing fields.
+|Fluent|.cas.h5 with matching .dat.h5, .msh, .jou, .trn, setup/solution/history JSON and frame exports|Confirm mesh, zone names, software release, physical time and data pairing.
+|CAD and case registry|STEP/BREP and geometric verification, per-case JSON, geometry matrix|A registered configuration or a generated mesh is an input. Require native output to admit a solved case.
+|Claude archive|Historical project documentation and standalone images|Archive plans and screenshots require a direct connection to native case evidence before citation as a result.
+The tree traversal covers the project workspace and scans the Claude ZIP. It excludes dependency environments, version-control internals and private or vendor caches from deep inspection. The audit records recognized native file types and review-only inputs. A directory may contain many checkpoint versions. Some Workbench companion folders also appear as solver groups because the native files carry separate evidence. The case atlas therefore retains both paths and artifact counts. Its status labels distinguish result-file presence from sufficient proof of successful convergence.
+The image manifest covers discovered supported visual files and PDF documents. It records the disposition of each item. The annex includes standalone visuals selected as in scope and verified new exports. It excludes unrelated illustrations, whole documents and mixed-source figures where solver provenance could not be established. Multiple identical copies map to the same image and page. The source location index preserves each copy.
+## Configuration admission
+Use the 240-case registry as a planned matrix of twelve geometry configurations, five paths and four load modes. The annex records the early per-case status and later runs are described under their actual native case IDs. Successful benchmarks and a small subset of later G01 cases do not authorize restating the full registry as solved.
+---
+# 2 Governing equations and nomenclature
+|Symbol|Definition|SI unit
+|x, u, n|Position, displacement and outward unit normal|m, m, 1
+|ε, σ, b|Infinitesimal strain, Cauchy stress and body force per volume|1, Pa, N/m³
+|E, ν, Gs, Kb|Young modulus, Poisson ratio, shear modulus and bulk modulus|Pa, 1, Pa, Pa
+|N, B, C, Ke|Shape function, strain–displacement matrix, material tangent and element stiffness|1, m⁻¹, Pa, N/m
+|KI, KII, KIII, J, 𝒢|Stress intensity factors, J integral and energy release rate|Pa√m, J/m²
+|gn, pn, δ, Tn|Signed normal gap, compressive contact pressure, opening and cohesive traction|m, Pa, m, Pa
+|ρ, μ, v, p|Density, dynamic viscosity, velocity and pressure|kg/m³, Pa·s, m/s, Pa
+|α, γ, κ, θ|Liquid volume fraction, surface tension, curvature and contact angle through liquid|1, N/m, m⁻¹, rad or explicitly degrees
+|Ω, Γ, Af, Δt|Domain/cell volume, boundary, face area and time step|m³, m², m², s
+|h, w, L, Q|Full crack aperture, width or effective depth, path length and volume rate|m, m, m, m³/s
+Subscript f denotes a face, i a control volume or a sampled node, and s, ℓ and g denote solid, liquid and gas. Superscripts n and n+1 are old and new time levels. A colon denotes tensor contraction. The use of scalar pressure in a sealed cavity element differs from resolving velocity and pressure fields in an open crack. Pressure reference and sign must be checked at each interface.
+## Structural strong and weak forms
+In quasi-static solid equilibrium, ∇·σ+b=0, ε=(∇u+∇uᵀ)/2 and σ=C:ε in an isotropic elastic region. Boundary conditions are u=ū on Γu and σn=t̄ on Γt. For linear isotropic material, λ=Eν/[(1+ν)(1−2ν)] and Gs=E/[2(1+ν)]. Strain work follows from multiplying by a virtual displacement w, integrating by parts and requiring w=0 on Γu.
+= ∫Ω ε(w):σ(u) dΩ = ∫Ω w·b dΩ + ∫Γt w·t̄ dΓ
+This is the conforming Galerkin statement when trial and test interpolations use the same shape functions. In a static model no velocity or acceleration initial data are prescribed. Where a schedule is used, the first saved set may be an unloaded reference. The boundary step controls load progression rather than physical transient inertia.
+---
+# 3 Structural discretization and fracture mechanics
+For element nodal DOF vector q, use u≈Nq and ε≈Bq, with spatial derivatives mapped through the isoparametric Jacobian. Element quadrature uses positive determinant det Je and reference weights wg. The assembled problem balances applied and internal nodal forces. For Newton iteration use the tangent at qk and solve for the correction.
+= Ke = Σg Bgᵀ Cg Bg det(Je,g) wg,    Kt(qk) Δq = fext − fint(qk)
+Brick corner interpolation on (ξ,η,ζ)∈[−1,1]³ uses Ni=(1+ξiξ)(1+ηiη)(1+ζiζ)/8. Quadratic tetrahedra use Ni=Li(2Li−1) at vertices and Nij=4LiLj at edge midpoints, where Li are barycentric coordinates with ΣLi=1. A quadratic 2D serendipity element uses corner Ni=(1+ξiξ)(1+ηiη)(ξiξ+ηiη−1)/4 and midside factors such as (1−ξ²)(1±η)/2. Reduced, enhanced or mixed element formulations modify strain or pressure handling. Check KEYOPT and degeneracy before treating the corner interpolation as the complete element implementation.
+|Representative family|Native formulation|Output implications
+|Small intact sphere|PLANE183 axisymmetric, KEYOPT(3)=1|Two displacement DOFs in the meridian plus hoop strain u/ r. Use r and z, with circumferential integration weight 2πr.
+|Homogeneous fixed crack|SOLID185 and KEYOPT(2)=2 in the cited deck|Three translations per node. Leading-field displacement boundaries impose the reference singularity.
+|Later Workbench capsule|SOLID187 plus HSFLD242 hydrostatic elements|Quadratic tetrahedral solids and a uniform cavity pressure DOF model. Cavity law depends on volume and reference state.
+|G01 prospective interface|211 INTER204 interface elements in the verified strip|Associated quadratic paired faces allow conditional separation law. Directions and connectivity follow the prospective plane.
+Opening, sliding and tearing are Modes I, II and III. In local polar coordinates the leading elastic field is Σm Km fᵐ(θ)/√(2πr). With homogeneous isotropic independent modes, J=𝒢 under applicable elastic, traction and contour assumptions.
+= 𝒢 = (KI² + KII²)/E′ + KIII²/(2Gs)
+Use E′=E/(1−ν²) in plane strain and E in plane stress. For an oriented stationary front, the local J contour includes stored elastic energy density and traction–displacement-gradient work. At contact, across heterogeneous regions or close to front endpoints, validate the domain and mode partition rather than applying a traction-free extraction uncritically.
+---
+# 4 Contact cavity and cohesive models
+Frictionless normal contact requires gn≥0, pn≥0 and gn pn=0. Penalty implementations permit small negative gn and use a numerical stiffness to compute pressure. Active sets, stabilization, penetrations and reaction balance must be checked together. A small displacement iteration metric can coexist with substantial unbalanced contact force. At fixed far traction and converged equilibria with fixed supports, use the difference of total potential Π=U−f·u for a stationary virtual extension. Projected additional crack area is counted once.
+= 𝒢 ≈ −[Π(a+Δa)−Π(a−Δa)]/[A(a+Δa)−A(a−Δa)]
+Hertz verification for a rigid sphere on an isotropic elastic half-space uses E*=E/(1−ν²), aH=√(Rδ), FH=4E*√R δ³ᐟ²/3 and p(r)=3FH√(1−r²/aH²)/(2πaH²) for r≤aH. R is sphere radius and δ is indentation. The pressure profile and force are independent checks. Finite boundary and discrete surface geometry can introduce differences from the half-space reference.
+For closed-cavity uniform pressure, the small-strain bulk law has Δp=−Kb ΔV/V₀. The V10/V11 finite Workbench study instead used the archived tabulated conditional gas–liquid equation of state. Distinguish absolute pressure from relative HDSP. A negative gauge pressure does not have a unique physical interpretation without a reference and suitable material closure.
+For the pure-opening bilinear interface fixture, initial Tn=Kδ with stiffness K in Pa/m. Maximum T0 is attained at δ0=T0/K. Then Tn=T0(δf−δ)/(δf−δ0) until complete separation. Under monotonically increasing opening and zero terminal traction, fracture work equals the area under the curve, 𝒢c=T0δf/2. An unloading path or mixed directions require the relevant internal-state and coupling law. Damage-free response below δ0 verifies elastic stiffness for that increment.
+|Check|Native or reference result|Scope
+|Hertz corrected finest|0.04224752 N pilot vs 0.04132953 N analytical|2.221% force difference. Saved balance and pressure-profile errors are separate.
+|Manufactured prism shape|Opening L2 errors 23.3425%, 5.1443%, 2.1520%|H3 is terminal only. Remaining perimeter force 118.577 μN exceeds diagnostic 10 μN.
+|Contact-compatible energy|Open tension 3.240602, closed pressure ≈0, closed shear 3.212035 J/m²|Nonzero reference 3.243232 J/m², homogeneous fixed-load checks.
+|Cohesive element fixture|39 MPa, 78.07169118 J/m² and 40 native states|Assigned pure Mode I law verification, including softening and unload.
+Sources: Stage 6C6 engineering findings and V11 INTER204 native law verification. The assembled G01 interface and its single-element law verification use separate result sets.
+---
+# 5 Flow equations and phase bookkeeping
+For the low-speed incompressible, immiscible two-phase description with no phase change, use a shared velocity v. Each phase has constant density and viscosity within a run, and the local mixture properties use the liquid volume fraction α. The momentum stress includes −pI and Newtonian viscous stress. Surface tension is represented by a localized continuum force with sign fixed by the interface normal and curvature convention.
+= ∇·v = 0,    ∂α/∂t + ∇·(αv) = 0
+= ρ = αρℓ + (1−α)ρg,    μ = αμℓ + (1−α)μg
+= ∂(ρv)/∂t + ∇·(ρv⊗v) = −∇p + ∇·[μ(∇v+∇vᵀ)] + ρg + fγ
+Here g is gravitational acceleration and fγ is surface body force per volume. The equilibrium normal-stress jump has magnitude γκ for a constant tension interface. Wall adhesion rotates the interface normal according to the specified contact angle. The input wetting angle must be independently matched to its native solver units and convention.
+The cited A07 case uses laminar VOF and fixed no-slip walls. No turbulence variable or wall function is active in that case. A thermal energy balance would add heat storage, advective transport, conductive flux −k∇T and sources. A species balance would add mass-fraction storage, diffusion and reaction. These equations are excluded from the A07 solution because temperature and species/curing evolution were not solved. Do not infer a flow case has radiation, energy, species, solidification or turbulence enabled from unused settings present in a serialized object.
+Let U, h and Δρ be representative liquid speed, crack height and phase density difference. The Reynolds Re=ρℓUh/μℓ compares inertia and viscosity, Ca=μℓU/γ viscosity and surface tension, We=ρℓU²h/γ inertia and surface tension, and Bo=Δρ g h²/γ gravity and surface tension. These numbers depend on the selected scales. A localized peak speed is a poor substitute for a representative meniscus speed.
+## Fluid initial and boundary conditions
+A07 initializes liquid in the circular core and gas in both openings. The native reread shows one fluid zone, stationary no-slip solid_wall, and two pressure outlets called crack_exit and gas_vent. Each outlet uses 0 Pa gauge and zero backflow liquid fraction. Operating pressure is 101,325 Pa and gravity is off. The gas model uses air density 1.225 kg/m³ and viscosity 1.7894×10⁻⁵ Pa·s. The wall value rereads as 1.047197551196598 for the liquid–gas pair. This raw setting is consistent with 60° if interpreted in radians. It does not independently verify realized wetting or curvature.
+---
+# 6 Finite volume and flow convergence
+For control volume Ωi use an outward face flux Ff=vf·nf Af. In an incompressible update the sum of these fluxes is zero. Explicit geometric reconstruction transfers liquid volume across each face from the reconstructed interface within the step.
+= Σf Ff = 0,    Ωi(αiⁿ⁺¹−αiⁿ)/Δt + Σf(αF)f = 0
+= Ωi[(ρv)iⁿ⁺¹−(ρv)iⁿ]/Δt + Σf(ρv)f Ff = Σf tf Af + Ωi sf
+The written equations are conservation balances. The solver implements pressure corrections, velocity interpolation, gradient reconstruction and surface-source discretization internally. tf is the outward face stress traction in Pa and sf is remaining body source density. At the cell level curvature noise can create localized parasitic velocities despite acceptable bulk pressure jumps or small residuals.
+|A07 native control|Recorded selection
+|Solver/coupling|Transient pressure-based solver with PISO and one skewness plus one neighbour correction
+|Spatial schemes|Least-squares cell gradients, second-order upwind momentum and PRESTO! pressure
+|Interface/time|Explicit VOF, Geo-Reconstruct, VOF Courant control 0.25, first-order transient form
+|Time history|25 ns nominal step, 1,200 steps, 31 retained states through 30 μs
+|Numerical surface treatment|Implicit body-force treatment enabled in the saved solution settings
+Use three independent checks: residual and force/flux convergence within each step, temporal comparison on a fixed mesh, and spatial comparison at fixed time step and controls. An estimated spatial order p from differences requires three appropriate refinements with a consistent output and meaningful mesh-size ratio. Early aborts and unmatched samples preclude a defensible GCI.
+Inventory calculation uses Vℓ=Σi αi Ai w in a planar fixture of effective depth w. For a partially intersected reported region, replace Ai with its clipped area. Global volume balance is the initial liquid volume plus integrated inward phase flux minus outward phase flux. The same volume integral over only the crack is a regional diagnostic and must not be confused with total conservation.
+---
+# 7 Geometry materials and preprocessing
+|Fixture|Geometry or loading|Material assignment
+|Intact axisymmetric MAPDL|D=40.28 μm, shell thickness 2.38 μm, radii 20.14/17.76 μm|Matrix 3.40 GPa, ν=.35. Shell 3.12 GPa, ν=.37. Model core bulk modulus 1.5 GPa.
+|Fixed-crack cylinder|1 mm radius, 2 mm depth; imposed active K=0.4213 MPa√m per mode|Homogeneous E=3.4 GPa and ν=.35.
+|Workbench G01 V11|Nominal D=180 μm, t=1.8 μm; 50 nm prescribed relative support separation|Matrix 3.4 GPa/.35; shell sensitivity assignment 2.386 GPa/.37; cavity density deck value 969.90312 kg/m³.
+|CFD01 A07|D=180 μm, t=1.8 μm; 200 μm long crack, 10 μm aperture; effective depth 117.6 μm; 20 μm separate gas access|Assigned liquid 970 kg/m³, 0.004 Pa·s, 0.032 N/m, intended contact angle 60°.
+|Hertz contact|1 mm rigid sphere, 0.4 μm indentation, 1 mm finite far dimensions|E=3.4 GPa and ν=.35; corrected deck uses N, mm, MPa.
+These are numerical assignments. Differences in shell modulus are deliberate sensitivity settings. The project does not establish formulation-specific rate, temperature and failure-property curves for every case. G01 uses a tabulated conditional cavity response with associated temperature/reference setting in the deck. It is not appropriate to transfer 40.28 μm geometry or its output pressures to the 180 μm configurations.
+## Preprocessing sequence
+Inspect dimension units on import. Retain coordinate axes, candidate geometry class, surface origin and shell-thickness convention. Check volumes and domain connectivity after STEP or BREP conversion. The geometry library uses radial thickness for spheres, reduced axes for spheroids and a homothetic inner loft for irregular families. The latter constructions do not guarantee constant local normal thickness. Resolve matching face orientation and geometric tolerances before creating contact pairs or extracting aperture.
+Generate structural geometry groups by solid material, fixed support, loading support, crack faces, front and cavity surfaces. Check element Jacobians, interface pairing and compatible quadratic midside nodes. Refine where singularity, curved contact and thin shell require it. The fluid mesh is independently registered to wall zones and open boundary ends. Check positive cell volumes and quality before initialization. A wall-normal layer or mesh transition should be reported only where actually present. Inspect near-throat spacing as well as a global quality summary.
+---
+# 8 Structural native results and limits
+|Result family|Native or recovered evidence|Interpretation
+|Pure Mode I, II, III fracture|Finest normalized K errors 0.110702%, 0.171807%, 0.069394%|The imposed singular reference is recovered in a capsule-free cylinder.
+|Pure-mode energy checks|J errors 0.262357%, 0.322254%, 0.036968%|The selected front sampling and contours must accompany the comparison.
+|Mixed-mode check|Four combinations on a single resolution, in addition to nine pure-mode mesh cases|Confirms benchmark superposition scope. Independent mixed-case convergence remains open.
+|Intact fixture|Quadratic axisymmetric mesh and native shell stress/displacement plots|Check pressure reference and admissible volumetric response before assigning physical meaning.
+|G01 stationary opening|10 nm support separation, 0.000848045 J/m² over retained centre window; 1.919% mesh change|Numerical admission is limited to the stated stationary Mode I window.
+|Workbench prism transfer|Restored deck matched geometry, loads and contact identities but missed NSUBST,8,128,4 in the diagnostic|Use version-specific transfer receipt. A screenshot cannot certify identical settings.
+The pure-mode cylinders use 768, 6,144 and 20,736 elements. Compare local quantities at the same central front position and contours 3–6. Singular point stresses cannot be interpreted as finite shell failure values. In nonmonotonic trends, do not compute a single refinement slope without demonstrating the relevant asymptotic regime.
+Stage 6C6 corrects a preceding Hertz force inconsistency. The previous 50 N force criterion was much larger than the ≈0.0413 N half-space load. The revised unit system, convergence scales and mesh were changed together. The design cannot isolate an individual contribution without a controlled repeat. The refined prism shows a shrinking total perimeter reaction, despite a rising number of active perimeter sites. Those data support contact-resolution diagnostics.
+## Workbench screen and native cohesive verification
+The G01 cohesive model overlays a prescribed near-front epoxy strip with 211 INTER204 facets. It retains the capsule and 3,702 hydrostatic cavity elements. The epoxy interface peak and fracture energy are conditional inputs. The terminal V11 absolute pressure is 44,978.63 Pa, gauge HDSP −56,346.37 Pa and independently reduced EOS pressure 44,925.76 Pa. The two support reactions balance at ±0.04113698 N. The terminal sampled existing-crack maximum opening is 43.8840 nm. The prospective interface’s separate opening remains below its assigned initiation threshold. Its maximum native-reconstructed normal traction is about 14.3693 MPa, and native reported damage energy is zero. The five saved sets verify a stationary numerical screen. They supply no unrestricted crack advance or capsule rupture evidence.
+---
+# 9 Fluent results and numerical decisions
+For A07 at 30 μs, divide centroid crack volume 2.064382×10⁻¹⁵ m³ by the crack cross-section wh to obtain 1.755427 μm. The total crack capacity division gives 0.87725%. At the α≥.5 threshold the outermost selected cell centre is 3.061635 μm beyond the entrance. That measure can respond to a single partial cell. Triangular clipping at x=90 μm gives 1.986574×10⁻¹⁵ m³ or 1.689264 μm. The centroid versus clipped value differs by 3.77%. The historical 4 μm equivalent-length screen remains unmet.
+|Diagnostic|Observed quantity|Decision
+|Historical 10 μs L0/L1|6.13659×10⁻¹⁶ vs 2.67385×10⁻¹⁷ m³ using a matched centroid region|22.95-fold difference. Mesh, step and execution partition varied together.
+|Same L1 two-CPU comparison|5 ns versus 7.5 ns at 9 μs differs by about 0.1504%|Two step sizes do not establish an order or spatial convergence.
+|A04 continuation|Last saved at 11.6 μs on a 16 μs target|Retain as a failure and partial history.
+|Controlled three-grid campaign|Coarse stopped at attempted step 13. Only 18 ns accepted. Medium/fine not executed.|Early continuity near 2.192×10⁻⁵ exceeded 10⁻⁵ criterion after 400 iterations. No three-grid result.
+|Later V11 static meniscus fixture|20 μm radius, 60°, 1600 Pa nominal jump; 15,029 mixed cells and one 1.5 ns step|Integrated and pressure checks passed while near-wall balance worsened. Rejected for A03 transfer.
+The V11 fixture velocity fell from 0.022048 to 0.012346 m/s. The near-wall reconstructed force RMS nevertheless rose on both arcs. The pressure/body-force diagnostic excludes viscous and native linearized terms. The fitted 60° apparent angle in the saved volume fraction is different from curvature stored in mixed cells. Do not infer complete force balance from a lower peak speed.
+A07 reports global liquid-inventory drift about 1.23×10⁻¹² relative to its initial volume. Core liquid and crack gas means at 30 μs are approximately −1772 Pa and −4.52 Pa gauge in separate spatial and phase regions. This difference is not a local meniscus pressure jump. Native phase-resolved neck-face flux was unavailable for that historical reduction. Preserve this gap separately from later static fixture flux readbacks.
+---
+# 10 Screenshot evidence and remaining work
+|Requested source|Verified coverage and limits
+|Workbench and Mechanical|Archived Workbench views remain available. The recovery focuses on the two previously failed Mechanical copies: INTER204 Mode I Verification and G01 Cohesive V11. See the per-view acceptance table and native replay records for exactly which images were recovered and which requested details remain unavailable.
+|APDL and MAPDL|Native read-only POST1 graphics were attempted on saved database/result pairs. Captures and logs are linked by case in the annex. Saved contact and fracture images come from the relevant archived decks. Full GUI menus and POST26 histories are unavailable unless saved or reproduced.
+|Fluent|A GUI-enabled native readback was used for selected endpoint graphics and settings. Archived setup, mesh and field captures are included if traceable. The replay does not advance physical time. A contour export shows the graphics window content and is distinct from a screenshot of a settings dialog.
+|Unexecuted or incomplete cases|A missing database, solver set, CAD project or physical feature is an explicit evidence gap. Geometry, plots and material curves cannot be created to imitate unavailable solver output.
+The annex page caption gives the source and distinguishes a new native export from an archived image. A panel visible in one project does not establish complete coverage for the other projects. Contours may use independent scales, deformed coordinates or elemental averaging. Read legends and axes before comparing.
+## Recommended next checks
+1. Verify geometry import and assigned engineering data directly from copied Workbench projects. Record node and element counts, options, dimensions and materials per release. Capture the project schematic, gate states and missing setup objects.
+2. For contact and fracture, repeat matched full histories with documented force norms, meaningful physical tolerances and independent projected-gap reconstruction. Compare energy extraction on a qualified 3D contact-compatible homogeneous reference.
+3. For Fluent, separate space, time and interface-wall balance errors using common initial conditions, geometry, time and sampling regions. Obtain native phase flux and contact-angle unit readback before interpreting throat resistance.
+4. Measure target shell/interface failure, viscosity, wetting, pressure response and recovered properties. Use matching formulations and independent validation data before admitting physical predictions.
+## Technical authorities and workspace evidence
+ANSYS Mechanical APDL Element Reference and Fracture Analysis Guide, Release 2026 R1. ANSYS Fluent User’s Guide, section 27.2, Release 2026 R1, and Fluent Theory Guide, VOF model theory. The native source links and archive case map accompany the report. Primary project sources include the advanced multiphysics fixed-crack cases, CFD01 native case directories, Stage 6C6 engineering findings, and V11 Workbench native law and cohesive readbacks.

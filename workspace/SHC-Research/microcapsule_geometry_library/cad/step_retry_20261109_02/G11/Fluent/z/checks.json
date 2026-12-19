@@ -1,0 +1,35 @@
+{
+  "case": "G11",
+  "kind": "Fluent",
+  "strategy": "z",
+  "length_unit": "mm",
+  "mass_relative_tolerance": 2e-06,
+  "centroid_tolerance_mm": 1e-06,
+  "status": "FAILED_CHECKS",
+  "solver_executed": false,
+  "source_solids": 1,
+  "export_solids": 2,
+  "source_total_mm3": 0.008648290990693691,
+  "export_total_mm3": 0.008648327909649877,
+  "source_partition_volume_change_relative": 4.268930847262098e-06,
+  "reimport_solids": 2,
+  "reimport_total_mm3": 0.007351009051357396,
+  "body_comparisons": [
+    {
+      "before_tag": 2,
+      "after_tag": 1,
+      "before_mm3": 0.0043241598083694705,
+      "after_mm3": 0.0043241640052502596,
+      "relative_volume_error": 9.70565606994711e-07,
+      "centroid_shift_mm": 0.0658459674053125
+    },
+    {
+      "before_tag": 1,
+      "after_tag": 2,
+      "before_mm3": 0.004324168101280407,
+      "after_mm3": 0.003026845046107136,
+      "relative_volume_error": 0.30001679508923984,
+      "centroid_shift_mm": 0.08694151692093655
+    }
+  ]
+}

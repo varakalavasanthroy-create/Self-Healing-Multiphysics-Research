@@ -1,0 +1,49 @@
+{
+  "scope": "Existing research workspace and native backup archive; originals retained locally",
+  "raw_totals": {
+    "files": 816318,
+    "bytes": 249710189360
+  },
+  "research_candidate_totals": {
+    "files": 87861,
+    "bytes": 225790455215
+  },
+  "environment_vendor_toolcache_totals": {
+    "files": 728403,
+    "bytes": 23919230783
+  },
+  "sensitive_filename_review_totals": {
+    "files": 52,
+    "bytes": 503216
+  },
+  "selection": {
+    "utc": "2026-12-19T16:08:45.733456+00:00",
+    "partial": false,
+    "safety_ledger": "safety/final_v4/per_path_decisions.jsonl",
+    "safety_rows_observed": 87861,
+    "stable_hash_rows_observed": 87861,
+    "eligible_files": 83348,
+    "eligible_logical_bytes": 210395879350,
+    "git_files": 65256,
+    "git_logical_bytes": 1073794509,
+    "release_files": 18210,
+    "release_logical_bytes": 218615287314,
+    "pending_or_held_files": 4513,
+    "held_reasons": {
+      "hold_confidential_state": 4492,
+      "excluded_confidential_or_nonresearch": 21
+    },
+    "git_budget_bytes": 1073739489,
+    "sanitized_derivative_files": 118,
+    "sanitized_derivative_bytes": 9293202473,
+    "published_occurrences_planned": 83466,
+    "unresolved_review_holds": 0
+  },
+  "credential_file_excluded": {
+    "relative_path": "telegeam_bot.txt",
+    "bytes": 106,
+    "reason": "Confirmed provider-shaped non-placeholder bot credential; value omitted"
+  },
+  "scientific_admissions_changed": false,
+  "note": "Safety review has declared limits for native scientific formats; this publication does not claim every opaque binary annotation was parsed. Further reviewed originals and sanitized derivatives may be added by subsequent immutable manifests."
+}

@@ -1,0 +1,127 @@
+{
+  "label": "independent_after_fixes",
+  "matlabVersion": "25.1.0.2973910 (R2025a) Update 1",
+  "executedAtUTC": "2026-10-30T18:34:14Z",
+  "total": 16,
+  "passed": 16,
+  "failed": 0,
+  "incomplete": 0,
+  "status": "PASSED",
+  "scientificValidation": "NOT_EXECUTED",
+  "criteria": [
+    {
+      "names": "testIndependentMechanics/testFivePointConstitutiveRecoveryBothPlanes",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 1.2120417
+    },
+    {
+      "names": "testIndependentMechanics/testActualFieldCircularJIntegral",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 1.4364337
+    },
+    {
+      "names": "testIndependentMechanics/testFaceJumpsSeparateApertureAndSigns",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.024441599999999997
+    },
+    {
+      "names": "testIndependentMechanics/testMTSFromTangentialProjectionOfActualTensor",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.1566805
+    },
+    {
+      "names": "testIndependentMechanics/testModeIIILimitsAndUndecidedPropagation",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.236067
+    },
+    {
+      "names": "testIndependentMechanics/testEnergyFiniteScaleAdversary",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.033472299999999997
+    },
+    {
+      "names": "testIndependentMechanics/testHydrostaticScalarEliminationClosedForm",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.12280140000000002
+    },
+    {
+      "names": "testIndependentMechanics/testLiquidVolumeFromPhysicalSurfaceDisplacement",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.28974950000000005
+    },
+    {
+      "names": "testIndependentMechanics/testAxisPolesPhiRotationAndRepeatedRemoteEigenvalues",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0784008
+    },
+    {
+      "names": "testIndependentMechanics/testQuadratureAngularMomentsAndGeometrySimilarity",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.3090813
+    },
+    {
+      "names": "testIndependentMechanics/testHazardReferenceVolumeAndPartitionIndependence",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.058079599999999995
+    },
+    {
+      "names": "testIndependentMechanics/testHazardInfiniteLogTermsSaturateWithoutNaN",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.17762609999999998
+    },
+    {
+      "names": "testIndependentMechanics/testInverseProbabilityAndIndependentFailureThresholds",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.097991500000000009
+    },
+    {
+      "names": "testIndependentMechanics/testPrincipalStrainCanTriggerUnderUniaxialCompression",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.036337600000000005
+    },
+    {
+      "names": "testIndependentMechanics/testBoundaryExtremaMustBeSampledSeparately",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.085367300000000007
+    },
+    {
+      "names": "testIndependentMechanics/testZeroLoadAndPureShearNullRoundoff",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 1.1449582999999999
+    }
+  ],
+  "csvPath": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\engineering_enhancement\\priority_validation\\execution\\independent_after_fixes_69bfc8b6-9f52-4a44-a83b-64e0f4e5b466.csv",
+  "jsonPath": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\engineering_enhancement\\priority_validation\\execution\\independent_after_fixes_69bfc8b6-9f52-4a44-a83b-64e0f4e5b466.json"
+}

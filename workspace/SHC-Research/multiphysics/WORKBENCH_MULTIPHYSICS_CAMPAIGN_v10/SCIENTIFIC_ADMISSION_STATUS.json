@@ -1,0 +1,82 @@
+{
+  "project": "SHC-Research, one original epoxy–PMMA project",
+  "target": {
+    "matrix": "epoxy",
+    "matrix_grade_and_cure": null,
+    "shell": "PMMA",
+    "shell_manufacturing_and_grade": null,
+    "capsule_outer_diameter_m": 0.00018,
+    "capsule_thickness_m": 1.8e-06,
+    "project_core_proposal": "DCPD",
+    "core_grade_and_composition": null,
+    "core_catalyst": null,
+    "model_bulk_Pa": 1500000000.0
+  },
+  "retained_elastic_assignments": {
+    "matrix_Youngs_modulus_Pa": 3400000000.0,
+    "matrix_nu": 0.35,
+    "shell_Youngs_modulus_Pa": 3120000000.0,
+    "shell_nu": 0.37,
+    "core_rho_kg_m3": 970
+  },
+  "Gate_6A_original": {
+    "outcome": "REJECTED",
+    "metrics": {
+      "L1": 0.12734153200370377,
+      "L2": 0.174856842450142,
+      "Linf": 0.5519863184106285
+    },
+    "threshold": 0.05,
+    "criteria": {
+      "L1": "REJECTED",
+      "L2": "REJECTED",
+      "Linf": "REJECTED"
+    },
+    "region": "FULL",
+    "source": "Native nearest-Gauss pressure exports, independently replayed full161 grid",
+    "provenance": "RECONSTRUCTED_FROM_NATIVE_EXPORT_NOT_NEW_SOLVER"
+  },
+  "existing_stationary_Mode_I_10nm_admission": "RETAINED",
+  "Gate_6A_general_revised_method": "NOT_APPROVED",
+  "PMMA_sensitivity": {
+    "decision": "FINITE_FIXED_CRACK_NUMERICAL_SENSITIVITY_ONLY",
+    "raw_checks": {
+      "native_zero_reference_pressure": true,
+      "independent_EOS_pressure": true,
+      "native_fluid_mass_conserved": true,
+      "energy_work": true,
+      "supported_positive_absolute_pressure": true,
+      "strict_all_saved_gap_certificate": false,
+      "loaded_sets_gap_certificate": true
+    },
+    "evidence": "G01_PMMA_SHELL_SENSITIVITY.json",
+    "stationary_support_separation_m": 5e-08
+  },
+  "preserved_first_modified_Newton_attempt": "REJECTED_MODIFIED_NEWTON_CONSTITUTIVE_STAGNATION",
+  "historical_conditional_structural_cases": 4,
+  "registered_candidates": 240,
+  "physical_capsule_fracture_admitted_cases": 0,
+  "rupture_admitted_cases": 0,
+  "hydraulically_connected_cases": 0,
+  "production_Fluent_admitted_cases": 0,
+  "experimentally_validated_cases": 0,
+  "A03_saved_checkpoint_time_s": 1.5e-08,
+  "remaining_Mode_II_III_mixed": "BLOCKED_UNQUALIFIED_ACTIVE_CONTACT_AND_LOCAL_FRACTURE",
+  "stage_status": {
+    "1": "ANALYTICAL_MODELS_VERIFIED_IN_SCOPE",
+    "2": "HISTORICAL_AND_FIXED_CRACK_SENSITIVITY",
+    "3": "PROVENANCE_AND_FILE_INTEGRITY_CHECKED",
+    "4": "HOMOGENEOUS_GLOBAL_REFERENCE_VERIFIED_IN_SCOPE",
+    "5": "STATIONARY_WEIGHTED_WINDOWS_ONLY",
+    "6": "ORIGINAL_REJECTED_LIMITED_10NM_MODE_I_RETAINED",
+    "7": "BLOCKED_UNCALIBRATED_TARGET_LAW_AND_POINTWISE_DRIVING_FORCE",
+    "8": "BLOCKED_PMMA_AND_INTERFACE_FAILURE_LAWS",
+    "9": "BLOCKED_NO_PHYSICAL_BREACH_OR_CONNECTED_APERTURE",
+    "10": "A03_REJECTED_BEYOND_15NS_NO_PRODUCTION_ADMISSION",
+    "11": "PRESCRIBED_GEOMETRY_VERIFICATION_ONLY",
+    "12": "BLOCKED_ACTUAL_DCPD_CATALYST_GRADE_AND_KINETICS",
+    "13": "BLOCKED_HEALED_MATERIAL_RESPONSE",
+    "14": "SENSITIVITY_ONLY_NO_MATCHED_EXPERIMENTS"
+  },
+  "registry_sha256": "ce6951fa6debd727936a77cdff116b1b76745c411532f6796a4a3d47aaf7dea3"
+}

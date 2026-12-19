@@ -1,0 +1,62 @@
+{
+  "status": "FAILED_FIXED_TOPOLOGY",
+  "scope": "Uniform-pressure fixed-topology closed cavity with prescribed walls and a finite starting slit. No fracture, physical wetting or G01 production admission.",
+  "metrics": {
+    "zero_flow_abs_max_kg_s": 0.0,
+    "relative_native_mass_drift": Infinity,
+    "reference_native_volume_relative_error": 2.661944331627808e-08,
+    "delta_volume_relative_error_vs_exact_max_abs_delta": 0.00591852890783305,
+    "pressure_max_absolute_EOS_error_Pa": 0.3823149222112079,
+    "reaction_relative_max_error_vs_peak_gauge_force": 0.00010063211927921286,
+    "work_branch_relative_error_vs_gauge_potential": 0.00018256443130975215,
+    "closed_cycle_work_relative_to_peak_gauge_potential": 4.040190654349749e-05,
+    "max_native_solver_errors": 0
+  },
+  "checks": {
+    "zero_flow_abs_max_kg_s": true,
+    "relative_native_mass_drift": false,
+    "reference_native_volume_relative_error": true,
+    "delta_volume_relative_error_vs_exact_max_abs_delta": false,
+    "pressure_max_absolute_EOS_error_Pa": true,
+    "reaction_relative_max_error_vs_peak_gauge_force": true,
+    "work_branch_relative_error_vs_gauge_potential": true,
+    "closed_cycle_work_relative_to_peak_gauge_potential": true,
+    "max_native_solver_errors": true,
+    "all_native_substeps": true,
+    "pressure_and_reaction_signs": true,
+    "no_topology_change": true,
+    "native_has_project_archive": true
+  },
+  "opening_endpoint": {
+    "time": 0.4,
+    "tip_stroke_m": 3e-08,
+    "native_pressure_gauge_Pa": -3798.75533235351,
+    "reference_gauge_pressure_Pa": -3799.1341625579516,
+    "native_reaction_N": 2.27925319941211e-06,
+    "reference_reaction_N": 2.279480497534771e-06,
+    "native_cavity_volume_m3": 2.80025807229689e-12,
+    "reference_cavity_volume_m3": 2.800258e-12,
+    "native_absolute_pressure_Pa": 97526.24466764649,
+    "integrated_native_reaction_work_J": 3.444986698796153e-14,
+    "reference_gauge_potential_J": 3.445615745675274e-14
+  },
+  "closing_endpoint": {
+    "time": 0.8,
+    "tip_stroke_m": -2e-08,
+    "native_pressure_gauge_Pa": 2631.6744126008,
+    "reference_gauge_pressure_Pa": 2631.402357444371,
+    "native_reaction_N": -1.57900464756048e-06,
+    "reference_reaction_N": -1.5788414144666225e-06,
+    "native_cavity_volume_m3": 2.8002279314765e-12,
+    "reference_cavity_volume_m3": 2.800228e-12,
+    "native_absolute_pressure_Pa": 103956.6744126008,
+    "integrated_native_reaction_work_J": 1.571419041001913e-14,
+    "reference_gauge_potential_J": 1.5708713928278147e-14
+  },
+  "native_results": {
+    "Sealed_Blind_Slit_files\\dp0\\SYS-1\\MECH\\sealed_slit_native.csv": "240b9af3264a25f578574d4f9d5d03edff22267c1180bd7c3dfc01769f5a81b3",
+    "Sealed_Blind_Slit_files\\dp0\\SYS-1\\MECH\\solve.out": "e93323389b1891dd06adacfdf1848f197b1dd34ec0023310ffc7add94ca083a8",
+    "Sealed_Blind_Slit_files\\dp0\\SYS-1\\MECH\\file.rst": "76b223867137bcecdd2976e7b6e0f505205a405d1b3eecdcd1009909136e84fe"
+  },
+  "physical_G01_gate_promoted": false
+}

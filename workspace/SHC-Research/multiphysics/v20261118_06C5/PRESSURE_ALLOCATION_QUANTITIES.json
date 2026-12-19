@@ -1,0 +1,32 @@
+{
+  "groups": {
+    "SAME_NODE_ZERO_JUMP": {
+      "pairs": 5,
+      "area": 1.25e-07,
+      "raw_repr_force": 0.0,
+      "affine_face_force": 0.6820987654320987
+    },
+    "BOTH_NORMAL_DISPLACEMENTS_PRESCRIBED": {
+      "pairs": 19,
+      "area": 5.625000000000001e-07,
+      "raw_repr_force": 1.2380869329753352e-08,
+      "affine_face_force": 3.0694444444444433
+    },
+    "ACTIVE": {
+      "pairs": 21,
+      "area": 1.3125000000000004e-06,
+      "raw_repr_force": 7.162036836147308,
+      "affine_face_force": 7.162037037037034
+    }
+  },
+  "physical_face_area_m2": 2.0000000000000003e-06,
+  "reference_affine_pressure_Pa": 5456790.12345679,
+  "conditional_face_force_N": 10.913580246913575,
+  "unsmoothed_Q1_pressure_integral_N": 7.162036848528178,
+  "solver_support_minus_bulk_inferred_max_abs_pressure_difference_Pa": 9.325873406851315e-09,
+  "max_opposing_reallocated_support_force_per_duplicate_N": 0.1705246906701986,
+  "norm_of_opposite_fixed_traction_shift_N": 1.0088376749932775,
+  "on_same_node_rows": "Equal/opposite force contributions cancel even when prescribed DOFs are retained.",
+  "on_fixed_duplicate_rows": "Arbitrary pressure variations leave free equilibrium invariant and shift prescribed reactions by equal and opposite nodal terms. The native reactions identify the solver's own small allocation when the independent bulk field is subtracted.",
+  "method": "Q1 nodal basis surface areas. Native CONTA174 pressures and reconstructed nodal force use identical paired normal directions. No raw pressure smoothing."
+}

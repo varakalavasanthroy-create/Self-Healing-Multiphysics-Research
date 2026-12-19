@@ -1,0 +1,45 @@
+{
+  "outcome": "PASS",
+  "platform": "Windows",
+  "POSIX": "NOT_TESTED",
+  "commands": [
+    {
+      "command": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+        "-B",
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\toolchain_integration_20261116_01\\verify_integration.py",
+        "--live-root",
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research"
+      ],
+      "returncode": 0,
+      "output": "{\"integrity\": \"PASS\", \"package_files\": 182, \"source_snapshots\": 104, \"live_originals_checked\": 104, \"workbook\": {\"stage_rows\": 14, \"matched_data_cells\": 196}, \"candidate_count\": 240, \"historical_conditional_capsule_cases\": 4, \"Gate6A\": \"REJECTED\", \"pressure_norms\": {\"L1\": 0.12734153200370377, \"L2\": 0.174856842450142, \"Linf\": 0.5519863184106285}, \"downstream\": \"Stages7..14 BLOCKED\", \"solver_launches\": 0, \"network_requests\": 0, \"experimental_validation\": \"NONE\", \"scope\": \"Integrity and deterministic replay only; no physical qualification\"}\n"
+    },
+    {
+      "command": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+        "-B",
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\toolchain_integration_20261116_01\\CLEAN_EXTRACTION\\A01\\verify_integration.py"
+      ],
+      "returncode": 0,
+      "output": "{\"integrity\": \"PASS\", \"package_files\": 182, \"source_snapshots\": 104, \"live_originals_checked\": 0, \"workbook\": {\"stage_rows\": 14, \"matched_data_cells\": 196}, \"candidate_count\": 240, \"historical_conditional_capsule_cases\": 4, \"Gate6A\": \"REJECTED\", \"pressure_norms\": {\"L1\": 0.12734153200370377, \"L2\": 0.174856842450142, \"Linf\": 0.5519863184106285}, \"downstream\": \"Stages7..14 BLOCKED\", \"solver_launches\": 0, \"network_requests\": 0, \"experimental_validation\": \"NONE\", \"scope\": \"Integrity and deterministic replay only; no physical qualification\"}\n"
+    },
+    {
+      "command": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\toolchain_integration_20261116_01\\CLEAN_EXTRACTION\\A01",
+        "-p",
+        "test_integration.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "output": "test_01_original_pressure_rejected (test_integration.GateTests.test_01_original_pressure_rejected) ... ok\ntest_02_full_patch_required (test_integration.GateTests.test_02_full_patch_required) ... ok\ntest_03_frozen_threshold (test_integration.GateTests.test_03_frozen_threshold) ... ok\ntest_04_missing_norm_blocks (test_integration.GateTests.test_04_missing_norm_blocks) ... ok\ntest_05_nonfinite_blocks (test_integration.GateTests.test_05_nonfinite_blocks) ... ok\ntest_06_rejected_not_completed (test_integration.GateTests.test_06_rejected_not_completed) ... ok\ntest_07_file_presence_not_pass (test_integration.GateTests.test_07_file_presence_not_pass) ... ok\ntest_08_scheduler_not_admission (test_integration.GateTests.test_08_scheduler_not_admission) ... ok\ntest_09_block_all_downstream (test_integration.GateTests.test_09_block_all_downstream) ... ok\ntest_10_homogeneous_pass_not_casepass (test_integration.GateTests.test_10_homogeneous_pass_not_casepass) ... ok\ntest_11_wrong_case_evidence (test_integration.GateTests.test_11_wrong_case_evidence) ... ok\ntest_12_boolean_claims_not_evidence (test_integration.GateTests.test_12_boolean_claims_not_evidence) ... ok\ntest_13_unknown_case (test_integration.GateTests.test_13_unknown_case) ... ok\ntest_14_240_ids_exact (test_integration.GateTests.test_14_240_ids_exact) ... ok\ntest_15_duplicate_ids_rejected (test_integration.GateTests.test_15_duplicate_ids_rejected) ... ok\ntest_16_missing_case_rejected (test_integration.GateTests.test_16_missing_case_rejected) ... ok\ntest_17_registry_promotion_denied (test_integration.GateTests.test_17_registry_promotion_denied) ... ok\ntest_18_readonly_no_registry_changes (test_integration.GateTests.test_18_readonly_no_registry_changes) ... ok\ntest_19_no_arbitrary_command (test_integration.GateTests.test_19_no_arbitrary_command) ... ok\ntest_20_production_dispatch_denied (test_integration.GateTests.test_20_production_dispatch_denied) ... ok\ntest_21_corrupt_and_missing_hash (test_integration.GateTests.test_21_corrupt_and_missing_hash) ... ok\ntest_22_portability_traversal (test_integration.GateTests.test_22_portability_traversal) ... ok\ntest_23_native_exit_not_physics (test_integration.GateTests.test_23_native_exit_not_physics) ... ok\ntest_24_method_scope_limited (test_integration.GateTests.test_24_method_scope_limited) ... ok\ntest_25_missing_DENE_not_zero_pass (test_integration.GateTests.test_25_missing_DENE_not_zero_pass) ... ok\ntest_26_native_warnings_preserved (test_integration.GateTests.test_26_native_warnings_preserved) ... ok\ntest_27_integrity_checks_actual (test_integration.GateTests.test_27_integrity_checks_actual) ... ok\ntest_28_prefect_dry_run_did_not_admit (test_integration.GateTests.test_28_prefect_dry_run_did_not_admit) ... ok\ntest_29_synthetic_not_experimental (test_integration.GateTests.test_29_synthetic_not_experimental) ... ok\ntest_30_no_inference_from_test_count (test_integration.GateTests.test_30_no_inference_from_test_count) ... ok\n\n----------------------------------------------------------------------\nRan 30 tests in 0.254s\n\nOK\n"
+    }
+  ],
+  "heavy_solver_launches": 0,
+  "network_requests_by_verifier": 0
+}

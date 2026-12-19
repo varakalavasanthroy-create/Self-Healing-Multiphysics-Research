@@ -1,0 +1,67 @@
+{
+  "surface_tension_method": "Continuum Surface Force",
+  "surface_tension_on": true,
+  "wall_adhesion": true,
+  "surface_tension_coefficient_method": "constant",
+  "surface_tension_coefficient": 0.032,
+  "contact_angle": 1.047197551196598,
+  "contact_angle_method": "value",
+  "fluid_materials": {
+    "phase-1": {
+      "name": "air",
+      "density": {
+        "option": "value",
+        "value": 1.225
+      },
+      "viscosity": {
+        "option": "value",
+        "value": 1.7894e-05
+      }
+    },
+    "phase-2": {
+      "name": "parameterized-healing-liquid",
+      "density": {
+        "option": "value",
+        "value": 970.0
+      },
+      "viscosity": {
+        "option": "value",
+        "value": 0.004
+      }
+    }
+  },
+  "multiphase_model": "vof",
+  "dt_s": 1.5e-09,
+  "spatial_discretization": {
+    "gradient_scheme": "least-square-cell-based",
+    "discretization_scheme": {
+      "mom": "second-order-upwind",
+      "mp": "geo-reconstruct",
+      "pressure": "modified-body-force-weighted"
+    }
+  },
+  "transient_formulation": "unsteady-1st-order",
+  "p_v_coupling": {
+    "flow_scheme": "PISO",
+    "skewness_correction_itr_count": 1,
+    "neighbor_correction_itr_count": 1,
+    "skewness_neighbor_coupling": true
+  },
+  "implicit_body_force": true,
+  "pressure_amg": {
+    "cycle_type": "v-cycle",
+    "termination_criteria": 0.001,
+    "stabilization": "none"
+  },
+  "under_relaxation": {
+    "body-force": 1.0,
+    "density": 1,
+    "mom": 0.98,
+    "pressure": 0.98
+  },
+  "thresholds": {
+    "continuity": 1e-05,
+    "x-velocity": 1e-05,
+    "y-velocity": 1e-05
+  }
+}

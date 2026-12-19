@@ -1,0 +1,15 @@
+{
+  "scope": "Synthetic physical-release latch and population-output verification",
+  "createdUTC": "2026-10-30T13:32:12Z",
+  "relativeTolerance": 1E-6,
+  "volumeAbsoluteToleranceM3": 1E-24,
+  "positionAbsoluteToleranceM": 1E-12,
+  "timeAbsoluteToleranceS": 1E-9,
+  "coverageAbsoluteTolerance": 1E-10,
+  "syntheticRuptureStrengthPa": 1.0E+7,
+  "configId": "CFG-48515042bd55ccb8e9524dfb2d151543a736021aa02ae0a60f9141733d0be829",
+  "releaseMode": "physical",
+  "startupRegularization": "Integrator begins at x0; speed capped at its x0*(1+1e-4) value",
+  "supplyMeaning": "Vrelease_out enables a fixed available bulk reservoir after the latch",
+  "excludedClaims": "No calibrated PMMA strength, rupture-neck flow, ROMP, mechanical healing, or transient convergence"
+}

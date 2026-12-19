@@ -1,0 +1,38 @@
+{
+  "execution_id": "phone_research_20261108_01",
+  "observed_at": "2026-11-08T06:21:03.205026+00:00",
+  "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "prefect": "3.9.1",
+    "mcp": "2.3.0",
+    "psutil": "7.2.2",
+    "pydantic": "2.14.3",
+    "pytest": "9.2.0"
+  },
+  "regression": {
+    "command": ".venv/Scripts/python.exe -m pytest tests research/evidence_workflow/v20261108_01/adapters research/evidence_workflow/v20261108_01/integrations -q --disable-warnings",
+    "passed": 95,
+    "failed": 0,
+    "duration_seconds": 10.73,
+    "evidence": "Actual command result recorded in this session; fixture injections are not phone delivery or physical validation"
+  },
+  "source_sha256": {
+    "shc/desktop_health.py": "b19873b4ffad0fbe2014a14754067af566c04359dba1485052c6db5653b9beb8",
+    "shc/phone_jobs.py": "27522eceaa50f15d9c5f529eadf957c36664160d8d5357a0a25a7ce4bfc5e909",
+    "shc/reference_ingest.py": "fab5a2fbf56061d9c00a7368220cb45c9232cab3f51b5b049cf3f6a6f63c930e",
+    "shc/reference_parser.py": "6f60591134290a20959e3b3890f63db8b27c07c1411d3be72e8998fec811519b",
+    "shc/reference_vision.py": "f614ff0022bf63a4f5853999d973d80ee551d681a4680e1c03d3112805c7a771",
+    "shc/external_heartbeat.py": "6009ac3983da77e4b84dec7da5573ed4c21687d413391884494dfda9803b3a02",
+    "shc/heartbeat_policy.py": "d88b59ddded2e114d31c8dc0cf75e75a6789543b0b537b4fab3073c04dc9371a",
+    "scripts/phone_service.py": "b59ba1a4779d70f7b8f57f2e9196e487e93dc3e2f1ce147c9e589d7ce876add1",
+    "scripts/phone_dashboard.py": "1f4d1c6269009fa13722fc8961e28a2dd61a3b32723fcb2606bd1a2df73d188f",
+    "scripts/watchdog.py": "0ebc8b168ef7abfcc0d691c592252079d0d890aa176adb4d1c137df53c2fff35",
+    "scripts/serve.py": "bb84014a5fd95acddd49d012a6514e47b4ba9c839c471a7f86f9ea05cfae6a45",
+    "workflows/phone_health.py": "56616c66caafac07a21f02a2c783eb9832f69bf3d9ff11f66017e720866d2e16",
+    "workflows/reference_review.py": "72c03509265934e430a1f3ae152a1f4e785dc1ebb7c9d43e17cd627308f74002",
+    "tests/test_phone_research.py": "4dba2f504f9e21f434758fbb1e93e53a4e3af0534d82afafabe62dcf6e60c5a3"
+  },
+  "source_validation_note": "Notification polling separation verified live by NOTIFICATION_MONITOR_INDEPENDENCE.json; subsequent DPAPI-only receipt logging is an observability addition.",
+  "dashboard_validation": "15second Streamlit status fragment verified through the live browser; upload form remains separate"
+}

@@ -1,0 +1,21 @@
+{
+  "command": [
+    "C:\\Program Files\\ANSYS Inc\\v261\\ansys\\bin\\winx64\\ANSYS261.exe",
+    "-b",
+    "-smp",
+    "-np",
+    "2",
+    "-m",
+    "1024",
+    "-j",
+    "probe",
+    "-i",
+    "probe.inp",
+    "-o",
+    "probe.out"
+  ],
+  "exit_code": 0,
+  "elapsed_s": 16.32799999997951,
+  "mode": "READ_ONLY_POST1_NO_SOLVE_NO_SAVE",
+  "input_sha256": "5ea43a1dc5857badbe072a0faa016f933068cfdc543b98f653e346f7c2becf89"
+}

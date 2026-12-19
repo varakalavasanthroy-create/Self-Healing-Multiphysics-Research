@@ -1,0 +1,9 @@
+import os
+systems=GetAllSystems()
+prism_v2=next(s for s in systems if s.DisplayText.startswith("Cracked prism"))
+hertz_v2=next(s for s in systems if s.DisplayText.startswith("Hertz N08"))
+for key,sys in (("PRISM",prism_v2),("HERTZ",hertz_v2)):
+    cmd=sys.GetContainer(ComponentName="Model")
+    cmd.SendCommand(Language="Python",Command=
+        "stage_path=%r; case_label=%r; execfile(%r)" % (v2,key,os.path.join(v2,"prepare_in_mechanical.py")))
+Save(Overwrite=True)

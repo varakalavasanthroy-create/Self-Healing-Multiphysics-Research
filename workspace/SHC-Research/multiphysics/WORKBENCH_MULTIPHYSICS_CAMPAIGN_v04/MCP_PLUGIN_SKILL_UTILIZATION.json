@@ -1,0 +1,23 @@
+{
+  "MATLAB_MCP": {
+    "executed": true,
+    "native_version": "R2026a Update 5",
+    "successful_receipt": "MATLAB_MCP_03.json"
+  },
+  "Mechanical_MCP": {
+    "operation": "list_mechanical_instances",
+    "execution_route": "Native Workbench GUI scripting and a Mechanical APDL system. The Workbench Mechanical reviewer had no detected gRPC endpoint.",
+    "local_only_receipt": "MCP_READ_ONLY_RECEIPTS.json"
+  },
+  "Fluent_MCP": {
+    "operation": "session_status",
+    "connected_backend": false,
+    "execution_route": "Installed Fluent 2026 R1 via bundled PyFluent and GUI"
+  },
+  "scientific_evidence_MCP": "Read-only project evidence call",
+  "local_scientific_agents_MCP": "Read-only scientific agent profiles call",
+  "Prefect": "Reused its deterministic evidence worker in read-only mode. No deployment, server, schedule or automated solver dispatch.",
+  "skills": ["computer-use for actual Workbench and Fluent windows", "spreadsheets for the verified stage and comparison workbook"],
+  "deterministic_workers": ["Python numpy/scipy", "PyDPF", "MAPDL RST reader", "ANSYS Mechanical APDL 2026 R1", "ANSYS Fluent 2026 R1", "MATLAB R2026a"],
+  "resource_control": "Sequential heavy jobs with the existing shared lock. The idle campaign Fluent sessions were exited normally after native output was saved. User application sessions were preserved."
+}

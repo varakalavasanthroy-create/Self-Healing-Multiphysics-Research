@@ -1,0 +1,1504 @@
+{
+  "classification": "Geometric apparent contact-angle fit to cell-average phase volumes",
+  "imposed_angle_deg": 59.99999999999999,
+  "method": "Constrained circle fit to exact liquid fraction of each triangle or quad. Area-weighted residual. Fixed physical arc region and fixed 3, 4 and 6 \u00b5m wall bands.",
+  "limits": "Diagnostic only; fitted apparent angle is not the imposed Fluent angle, PLIC normal or native cell curvature. Narrow-band fits can be poorly resolved or approach parameter bounds. Compare band scatter and Jacobian condition.",
+  "samples": {
+    "old_analytic": {
+      "state": "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07\\FLUENT_STATIC_VENT_MENISCUS\\MENISCUS_INITIAL_GEOMETRY.npz",
+      "geometry": "MICROCAPSULE_REAL_ANSYS_SIMULATION\\remaining_stages_validation\\v20261116_04\\07_numerical_verification\\three_grid_native_study\\07_fluent_meshes\\CFD01_L1\\topology.npz",
+      "state_sha256": "88819ce9f4d5051bd5ce5008db4372bdeb0cf20a349736a6a910977405aadd07",
+      "time_s": 0.0,
+      "arcs": {
+        "left": {
+          "whole_arc": {
+            "success": true,
+            "bounded_solution": false,
+            "sample_cells": 210,
+            "mixed_sample_cells": 30,
+            "circle_parameters_um": {
+              "x": -150.32050807568876,
+              "y": 0.0,
+              "radius": 20.0
+            },
+            "circle_curvature_m_inv": 50000.00000000001,
+            "wall_apparent_angles_deg": {
+              "-10.000000000000002": 59.99999999999999,
+              "10.000000000000002": 59.99999999999999
+            },
+            "wall_contact_positions_um": {
+              "-10.000000000000002": -133.0,
+              "10.000000000000002": -133.0
+            },
+            "area_weighted_vof_rms_error": 1.144252931053089e-14,
+            "jacobian_singular_values_um_inv": [
+              0.40723823741404264,
+              0.09322424929771025,
+              0.008923467576319488
+            ],
+            "jacobian_condition": 45.63677000348438
+          },
+          "lower_wall_band": {
+            "3.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 47,
+              "mixed_sample_cells": 6,
+              "circle_parameters_um": {
+                "x": -150.32050807568876,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "-10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "-10.000000000000002": -133.0
+              },
+              "area_weighted_vof_rms_error": 1.1362538270231915e-14,
+              "jacobian_singular_values_um_inv": [
+                0.4787944702322499,
+                0.01531880962640682,
+                0.00021130522148904153
+              ],
+              "jacobian_condition": 2265.890387649889
+            },
+            "4.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 59,
+              "mixed_sample_cells": 7,
+              "circle_parameters_um": {
+                "x": -150.32050807568876,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "-10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "-10.000000000000002": -133.0
+              },
+              "area_weighted_vof_rms_error": 1.107051157123655e-14,
+              "jacobian_singular_values_um_inv": [
+                0.4641045344691482,
+                0.019979765942175806,
+                0.0003427896948577473
+              ],
+              "jacobian_condition": 1353.9045701526843
+            },
+            "6.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 79,
+              "mixed_sample_cells": 10,
+              "circle_parameters_um": {
+                "x": -150.32050807568876,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "-10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "-10.000000000000002": -133.0
+              },
+              "area_weighted_vof_rms_error": 1.3189019716312153e-14,
+              "jacobian_singular_values_um_inv": [
+                0.4472871048120456,
+                0.028392876739665465,
+                0.0007221414046692964
+              ],
+              "jacobian_condition": 619.3899171546327
+            }
+          },
+          "upper_wall_band": {
+            "3.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 40,
+              "mixed_sample_cells": 5,
+              "circle_parameters_um": {
+                "x": -150.32050807568876,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "10.000000000000002": -133.0
+              },
+              "area_weighted_vof_rms_error": 1.2496139766446027e-14,
+              "jacobian_singular_values_um_inv": [
+                0.48279571866489135,
+                0.014600190237514521,
+                0.00016458351225556278
+              ],
+              "jacobian_condition": 2933.439152247605
+            },
+            "4.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 52,
+              "mixed_sample_cells": 7,
+              "circle_parameters_um": {
+                "x": -150.32050807568876,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "10.000000000000002": -133.0
+              },
+              "area_weighted_vof_rms_error": 1.2027045188206448e-14,
+              "jacobian_singular_values_um_inv": [
+                0.46830541750091476,
+                0.020630304053325228,
+                0.00039229979881825127
+              ],
+              "jacobian_condition": 1193.7437105795616
+            },
+            "6.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 76,
+              "mixed_sample_cells": 10,
+              "circle_parameters_um": {
+                "x": -150.32050807568876,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "10.000000000000002": -133.0
+              },
+              "area_weighted_vof_rms_error": 1.0625620042253306e-14,
+              "jacobian_singular_values_um_inv": [
+                0.4295124262305188,
+                0.027284051598358307,
+                0.0007061442509237899
+              ],
+              "jacobian_condition": 608.2502628444872
+            }
+          }
+        },
+        "right": {
+          "whole_arc": {
+            "success": true,
+            "bounded_solution": false,
+            "sample_cells": 216,
+            "mixed_sample_cells": 33,
+            "circle_parameters_um": {
+              "x": -84.67949192431124,
+              "y": 0.0,
+              "radius": 20.0
+            },
+            "circle_curvature_m_inv": 50000.00000000001,
+            "wall_apparent_angles_deg": {
+              "-10.000000000000002": 59.99999999999999,
+              "10.000000000000002": 59.99999999999999
+            },
+            "wall_contact_positions_um": {
+              "-10.000000000000002": -102.0,
+              "10.000000000000002": -102.0
+            },
+            "area_weighted_vof_rms_error": 6.640647158674496e-15,
+            "jacobian_singular_values_um_inv": [
+              0.45484384725642824,
+              0.10291437044692173,
+              0.009632002856341679
+            ],
+            "jacobian_condition": 47.22214621821468
+          },
+          "lower_wall_band": {
+            "3.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 42,
+              "mixed_sample_cells": 6,
+              "circle_parameters_um": {
+                "x": -84.67949192431124,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "-10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "-10.000000000000002": -102.0
+              },
+              "area_weighted_vof_rms_error": 1.127943121146756e-14,
+              "jacobian_singular_values_um_inv": [
+                0.520263981590651,
+                0.014114246792002245,
+                0.00017887067652199348
+              ],
+              "jacobian_condition": 2908.6040915525955
+            },
+            "4.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 56,
+              "mixed_sample_cells": 7,
+              "circle_parameters_um": {
+                "x": -84.67949192431124,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "-10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "-10.000000000000002": -102.0
+              },
+              "area_weighted_vof_rms_error": 9.958838247153659e-15,
+              "jacobian_singular_values_um_inv": [
+                0.49590449758330857,
+                0.02018180084532351,
+                0.0003428314076135514
+              ],
+              "jacobian_condition": 1446.496693623547
+            },
+            "6.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 79,
+              "mixed_sample_cells": 11,
+              "circle_parameters_um": {
+                "x": -84.67949192431124,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "-10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "-10.000000000000002": -102.0
+              },
+              "area_weighted_vof_rms_error": 8.54545125160079e-15,
+              "jacobian_singular_values_um_inv": [
+                0.5008097542435508,
+                0.03307391663626738,
+                0.0008676820766348542
+              ],
+              "jacobian_condition": 577.181167768095
+            }
+          },
+          "upper_wall_band": {
+            "3.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 43,
+              "mixed_sample_cells": 6,
+              "circle_parameters_um": {
+                "x": -84.67949192431124,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "10.000000000000002": -102.0
+              },
+              "area_weighted_vof_rms_error": 9.544198698517537e-15,
+              "jacobian_singular_values_um_inv": [
+                0.5320715914325668,
+                0.016159704624853034,
+                0.00016729954664944217
+              ],
+              "jacobian_condition": 3180.352858621096
+            },
+            "4.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 55,
+              "mixed_sample_cells": 8,
+              "circle_parameters_um": {
+                "x": -84.67949192431124,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "10.000000000000002": -102.0
+              },
+              "area_weighted_vof_rms_error": 8.912998835649127e-15,
+              "jacobian_singular_values_um_inv": [
+                0.5420429044621039,
+                0.023348412846618066,
+                0.0004538355272532679
+              ],
+              "jacobian_condition": 1194.3597887602373
+            },
+            "6.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 76,
+              "mixed_sample_cells": 11,
+              "circle_parameters_um": {
+                "x": -84.67949192431124,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "10.000000000000002": -102.0
+              },
+              "area_weighted_vof_rms_error": 7.80660217865306e-15,
+              "jacobian_singular_values_um_inv": [
+                0.5033651953678631,
+                0.030461661831761806,
+                0.0008613599852267652
+              ],
+              "jacobian_condition": 584.3842342355213
+            }
+          }
+        }
+      }
+    },
+    "old_native": {
+      "state": "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07\\FLUENT_STATIC_VENT_MENISCUS\\CASE\\endpoint.npz",
+      "geometry": "MICROCAPSULE_REAL_ANSYS_SIMULATION\\remaining_stages_validation\\v20261116_04\\07_numerical_verification\\three_grid_native_study\\07_fluent_meshes\\CFD01_L1\\topology.npz",
+      "state_sha256": "c231d5b461169d574006ded6ee2cda2b4b3e6b821f8447591305d776faa747bc",
+      "time_s": 1.5e-09,
+      "arcs": {
+        "left": {
+          "whole_arc": {
+            "success": true,
+            "bounded_solution": false,
+            "sample_cells": 210,
+            "mixed_sample_cells": 30,
+            "circle_parameters_um": {
+              "x": -150.32050807568876,
+              "y": 0.0,
+              "radius": 20.0
+            },
+            "circle_curvature_m_inv": 50000.00000000001,
+            "wall_apparent_angles_deg": {
+              "-10.000000000000002": 59.99999999999999,
+              "10.000000000000002": 59.99999999999999
+            },
+            "wall_contact_positions_um": {
+              "-10.000000000000002": -133.0,
+              "10.000000000000002": -133.0
+            },
+            "area_weighted_vof_rms_error": 1.144252931053089e-14,
+            "jacobian_singular_values_um_inv": [
+              0.40723823741404264,
+              0.09322424929771025,
+              0.008923467576319488
+            ],
+            "jacobian_condition": 45.63677000348438
+          },
+          "lower_wall_band": {
+            "3.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 47,
+              "mixed_sample_cells": 6,
+              "circle_parameters_um": {
+                "x": -150.32050807568876,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "-10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "-10.000000000000002": -133.0
+              },
+              "area_weighted_vof_rms_error": 1.1362538270231915e-14,
+              "jacobian_singular_values_um_inv": [
+                0.4787944702322499,
+                0.01531880962640682,
+                0.00021130522148904153
+              ],
+              "jacobian_condition": 2265.890387649889
+            },
+            "4.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 59,
+              "mixed_sample_cells": 7,
+              "circle_parameters_um": {
+                "x": -150.32050807568876,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "-10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "-10.000000000000002": -133.0
+              },
+              "area_weighted_vof_rms_error": 1.107051157123655e-14,
+              "jacobian_singular_values_um_inv": [
+                0.4641045344691482,
+                0.019979765942175806,
+                0.0003427896948577473
+              ],
+              "jacobian_condition": 1353.9045701526843
+            },
+            "6.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 79,
+              "mixed_sample_cells": 10,
+              "circle_parameters_um": {
+                "x": -150.32050807568876,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "-10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "-10.000000000000002": -133.0
+              },
+              "area_weighted_vof_rms_error": 1.3189019716312153e-14,
+              "jacobian_singular_values_um_inv": [
+                0.4472871048120456,
+                0.028392876739665465,
+                0.0007221414046692964
+              ],
+              "jacobian_condition": 619.3899171546327
+            }
+          },
+          "upper_wall_band": {
+            "3.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 40,
+              "mixed_sample_cells": 5,
+              "circle_parameters_um": {
+                "x": -150.32050807568876,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "10.000000000000002": -133.0
+              },
+              "area_weighted_vof_rms_error": 1.2496139766446027e-14,
+              "jacobian_singular_values_um_inv": [
+                0.48279571866489135,
+                0.014600190237514521,
+                0.00016458351225556278
+              ],
+              "jacobian_condition": 2933.439152247605
+            },
+            "4.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 52,
+              "mixed_sample_cells": 7,
+              "circle_parameters_um": {
+                "x": -150.32050807568876,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "10.000000000000002": -133.0
+              },
+              "area_weighted_vof_rms_error": 1.2027045188206448e-14,
+              "jacobian_singular_values_um_inv": [
+                0.46830541750091476,
+                0.020630304053325228,
+                0.00039229979881825127
+              ],
+              "jacobian_condition": 1193.7437105795616
+            },
+            "6.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 76,
+              "mixed_sample_cells": 10,
+              "circle_parameters_um": {
+                "x": -150.32050807568876,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "10.000000000000002": -133.0
+              },
+              "area_weighted_vof_rms_error": 1.0625620042253306e-14,
+              "jacobian_singular_values_um_inv": [
+                0.4295124262305188,
+                0.027284051598358307,
+                0.0007061442509237899
+              ],
+              "jacobian_condition": 608.2502628444872
+            }
+          }
+        },
+        "right": {
+          "whole_arc": {
+            "success": true,
+            "bounded_solution": false,
+            "sample_cells": 216,
+            "mixed_sample_cells": 33,
+            "circle_parameters_um": {
+              "x": -84.67949192431124,
+              "y": 0.0,
+              "radius": 20.0
+            },
+            "circle_curvature_m_inv": 50000.00000000001,
+            "wall_apparent_angles_deg": {
+              "-10.000000000000002": 59.99999999999999,
+              "10.000000000000002": 59.99999999999999
+            },
+            "wall_contact_positions_um": {
+              "-10.000000000000002": -102.0,
+              "10.000000000000002": -102.0
+            },
+            "area_weighted_vof_rms_error": 6.640647158674496e-15,
+            "jacobian_singular_values_um_inv": [
+              0.45484384725642824,
+              0.10291437044692173,
+              0.009632002856341679
+            ],
+            "jacobian_condition": 47.22214621821468
+          },
+          "lower_wall_band": {
+            "3.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 42,
+              "mixed_sample_cells": 6,
+              "circle_parameters_um": {
+                "x": -84.67949192431124,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "-10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "-10.000000000000002": -102.0
+              },
+              "area_weighted_vof_rms_error": 1.127943121146756e-14,
+              "jacobian_singular_values_um_inv": [
+                0.520263981590651,
+                0.014114246792002245,
+                0.00017887067652199348
+              ],
+              "jacobian_condition": 2908.6040915525955
+            },
+            "4.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 56,
+              "mixed_sample_cells": 7,
+              "circle_parameters_um": {
+                "x": -84.67949192431124,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "-10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "-10.000000000000002": -102.0
+              },
+              "area_weighted_vof_rms_error": 9.958838247153659e-15,
+              "jacobian_singular_values_um_inv": [
+                0.49590449758330857,
+                0.02018180084532351,
+                0.0003428314076135514
+              ],
+              "jacobian_condition": 1446.496693623547
+            },
+            "6.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 79,
+              "mixed_sample_cells": 11,
+              "circle_parameters_um": {
+                "x": -84.67949192431124,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "-10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "-10.000000000000002": -102.0
+              },
+              "area_weighted_vof_rms_error": 8.54545125160079e-15,
+              "jacobian_singular_values_um_inv": [
+                0.5008097542435508,
+                0.03307391663626738,
+                0.0008676820766348542
+              ],
+              "jacobian_condition": 577.181167768095
+            }
+          },
+          "upper_wall_band": {
+            "3.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 43,
+              "mixed_sample_cells": 6,
+              "circle_parameters_um": {
+                "x": -84.67949192431124,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "10.000000000000002": -102.0
+              },
+              "area_weighted_vof_rms_error": 9.544198698517537e-15,
+              "jacobian_singular_values_um_inv": [
+                0.5320715914325668,
+                0.016159704624853034,
+                0.00016729954664944217
+              ],
+              "jacobian_condition": 3180.352858621096
+            },
+            "4.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 55,
+              "mixed_sample_cells": 8,
+              "circle_parameters_um": {
+                "x": -84.67949192431124,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "10.000000000000002": -102.0
+              },
+              "area_weighted_vof_rms_error": 8.912998835649127e-15,
+              "jacobian_singular_values_um_inv": [
+                0.5420429044621039,
+                0.023348412846618066,
+                0.0004538355272532679
+              ],
+              "jacobian_condition": 1194.3597887602373
+            },
+            "6.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 76,
+              "mixed_sample_cells": 11,
+              "circle_parameters_um": {
+                "x": -84.67949192431124,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "10.000000000000002": -102.0
+              },
+              "area_weighted_vof_rms_error": 7.80660217865306e-15,
+              "jacobian_singular_values_um_inv": [
+                0.5033651953678631,
+                0.030461661831761806,
+                0.0008613599852267652
+              ],
+              "jacobian_condition": 584.3842342355213
+            }
+          }
+        }
+      }
+    },
+    "new_analytic": {
+      "state": "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11\\WALL_ALIGNED_FIXTURE\\MENISCUS_INITIAL_GEOMETRY.npz",
+      "geometry": "multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11\\WALL_ALIGNED_FIXTURE\\MIXED_TOPOLOGY.npz",
+      "state_sha256": "0d04ab2eb9c1f79195601b5718eb9913c9c90262b978fc53a09bb0827b46d67d",
+      "time_s": 0.0,
+      "arcs": {
+        "left": {
+          "whole_arc": {
+            "success": true,
+            "bounded_solution": false,
+            "sample_cells": 227,
+            "mixed_sample_cells": 32,
+            "circle_parameters_um": {
+              "x": -150.32050807568876,
+              "y": 0.0,
+              "radius": 20.0
+            },
+            "circle_curvature_m_inv": 50000.00000000001,
+            "wall_apparent_angles_deg": {
+              "-10.000000000000002": 59.99999999999999,
+              "10.000000000000002": 59.99999999999999
+            },
+            "wall_contact_positions_um": {
+              "-10.000000000000002": -133.0,
+              "10.000000000000002": -133.0
+            },
+            "area_weighted_vof_rms_error": 1.166695962095389e-14,
+            "jacobian_singular_values_um_inv": [
+              0.39208644062178627,
+              0.08436088342926627,
+              0.007819135660811405
+            ],
+            "jacobian_condition": 50.14447345975562
+          },
+          "lower_wall_band": {
+            "3.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 55,
+              "mixed_sample_cells": 6,
+              "circle_parameters_um": {
+                "x": -150.32050807568876,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "-10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "-10.000000000000002": -133.0
+              },
+              "area_weighted_vof_rms_error": 1.2643274289422114e-14,
+              "jacobian_singular_values_um_inv": [
+                0.422439378483399,
+                0.012509085078746379,
+                0.000218690587379852
+              ],
+              "jacobian_condition": 1931.6760887822209
+            },
+            "4.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 67,
+              "mixed_sample_cells": 7,
+              "circle_parameters_um": {
+                "x": -150.32050807568876,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "-10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "-10.000000000000002": -133.0
+              },
+              "area_weighted_vof_rms_error": 1.2090005388474838e-14,
+              "jacobian_singular_values_um_inv": [
+                0.41996650130515556,
+                0.016814020319167285,
+                0.00032329187883534084
+              ],
+              "jacobian_condition": 1299.0320165730272
+            },
+            "6.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 87,
+              "mixed_sample_cells": 10,
+              "circle_parameters_um": {
+                "x": -150.32050807568876,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "-10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "-10.000000000000002": -133.0
+              },
+              "area_weighted_vof_rms_error": 1.379765940067217e-14,
+              "jacobian_singular_values_um_inv": [
+                0.41614697523662914,
+                0.024718041907976822,
+                0.000646641285761414
+              ],
+              "jacobian_condition": 643.5515090049038
+            }
+          },
+          "upper_wall_band": {
+            "3.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 49,
+              "mixed_sample_cells": 7,
+              "circle_parameters_um": {
+                "x": -150.32050807568876,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "10.000000000000002": -133.0
+              },
+              "area_weighted_vof_rms_error": 1.2613306947514898e-14,
+              "jacobian_singular_values_um_inv": [
+                0.44006157713994276,
+                0.012776278125518582,
+                0.00018917356432766313
+              ],
+              "jacobian_condition": 2326.231885009696
+            },
+            "4.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 61,
+              "mixed_sample_cells": 9,
+              "circle_parameters_um": {
+                "x": -150.32050807568876,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "10.000000000000002": -133.0
+              },
+              "area_weighted_vof_rms_error": 1.2110113640455144e-14,
+              "jacobian_singular_values_um_inv": [
+                0.4363284432313401,
+                0.018137661816899065,
+                0.00039150014940068104
+              ],
+              "jacobian_condition": 1114.5038996773908
+            },
+            "6.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 85,
+              "mixed_sample_cells": 12,
+              "circle_parameters_um": {
+                "x": -150.32050807568876,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "10.000000000000002": -133.0
+              },
+              "area_weighted_vof_rms_error": 1.067381508781682e-14,
+              "jacobian_singular_values_um_inv": [
+                0.40718048232689946,
+                0.024445828382369524,
+                0.0006635389805726558
+              ],
+              "jacobian_condition": 613.649678841007
+            }
+          }
+        },
+        "right": {
+          "whole_arc": {
+            "success": true,
+            "bounded_solution": false,
+            "sample_cells": 232,
+            "mixed_sample_cells": 34,
+            "circle_parameters_um": {
+              "x": -84.67949192431124,
+              "y": 0.0,
+              "radius": 20.0
+            },
+            "circle_curvature_m_inv": 50000.00000000001,
+            "wall_apparent_angles_deg": {
+              "-10.000000000000002": 59.99999999999999,
+              "10.000000000000002": 59.99999999999999
+            },
+            "wall_contact_positions_um": {
+              "-10.000000000000002": -102.0,
+              "10.000000000000002": -102.0
+            },
+            "area_weighted_vof_rms_error": 7.054376488509294e-15,
+            "jacobian_singular_values_um_inv": [
+              0.4425510349361066,
+              0.09506531781086654,
+              0.008621877509697742
+            ],
+            "jacobian_condition": 51.32884739296431
+          },
+          "lower_wall_band": {
+            "3.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 50,
+              "mixed_sample_cells": 7,
+              "circle_parameters_um": {
+                "x": -84.67949192431124,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "-10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "-10.000000000000002": -102.0
+              },
+              "area_weighted_vof_rms_error": 1.0112963451346649e-14,
+              "jacobian_singular_values_um_inv": [
+                0.42524837249424224,
+                0.011359386409624122,
+                0.00018084590388169462
+              ],
+              "jacobian_condition": 2351.4404438622523
+            },
+            "4.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 64,
+              "mixed_sample_cells": 8,
+              "circle_parameters_um": {
+                "x": -84.67949192431124,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "-10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "-10.000000000000002": -102.0
+              },
+              "area_weighted_vof_rms_error": 8.992407217898145e-15,
+              "jacobian_singular_values_um_inv": [
+                0.4249314455853413,
+                0.016540129333304933,
+                0.0003133083883795245
+              ],
+              "jacobian_condition": 1356.2721629738262
+            },
+            "6.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 87,
+              "mixed_sample_cells": 12,
+              "circle_parameters_um": {
+                "x": -84.67949192431124,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "-10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "-10.000000000000002": -102.0
+              },
+              "area_weighted_vof_rms_error": 7.783986546434014e-15,
+              "jacobian_singular_values_um_inv": [
+                0.4551007049083631,
+                0.027643208139436947,
+                0.0007707448864340497
+              ],
+              "jacobian_condition": 590.468665986154
+            }
+          },
+          "upper_wall_band": {
+            "3.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 51,
+              "mixed_sample_cells": 6,
+              "circle_parameters_um": {
+                "x": -84.67949192431124,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "10.000000000000002": -102.0
+              },
+              "area_weighted_vof_rms_error": 1.2454008774879252e-14,
+              "jacobian_singular_values_um_inv": [
+                0.5355234368838335,
+                0.014430259097366473,
+                0.00016967971705710355
+              ],
+              "jacobian_condition": 3156.083980877985
+            },
+            "4.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 63,
+              "mixed_sample_cells": 8,
+              "circle_parameters_um": {
+                "x": -84.67949192431124,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "10.000000000000002": -102.0
+              },
+              "area_weighted_vof_rms_error": 1.1321178851760209e-14,
+              "jacobian_singular_values_um_inv": [
+                0.5447069505119763,
+                0.021980118388568257,
+                0.0004168385952795486
+              ],
+              "jacobian_condition": 1306.757475628364
+            },
+            "6.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 84,
+              "mixed_sample_cells": 11,
+              "circle_parameters_um": {
+                "x": -84.67949192431124,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "10.000000000000002": -102.0
+              },
+              "area_weighted_vof_rms_error": 9.686036101588318e-15,
+              "jacobian_singular_values_um_inv": [
+                0.5051660251325228,
+                0.029485850220654364,
+                0.0007933671015776662
+              ],
+              "jacobian_condition": 636.7367945153823
+            }
+          }
+        }
+      }
+    },
+    "new_native": {
+      "state": "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11\\WALL_ALIGNED_FIXTURE\\NATIVE_01\\endpoint.npz",
+      "geometry": "multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11\\WALL_ALIGNED_FIXTURE\\MIXED_TOPOLOGY.npz",
+      "state_sha256": "ce4d118f79a9627a2438a9ff9c616a45537a8d1f9537786426dcd041d1875fbe",
+      "time_s": 1.5e-09,
+      "arcs": {
+        "left": {
+          "whole_arc": {
+            "success": true,
+            "bounded_solution": false,
+            "sample_cells": 227,
+            "mixed_sample_cells": 32,
+            "circle_parameters_um": {
+              "x": -150.32050807568876,
+              "y": 0.0,
+              "radius": 20.0
+            },
+            "circle_curvature_m_inv": 50000.00000000001,
+            "wall_apparent_angles_deg": {
+              "-10.000000000000002": 59.99999999999999,
+              "10.000000000000002": 59.99999999999999
+            },
+            "wall_contact_positions_um": {
+              "-10.000000000000002": -133.0,
+              "10.000000000000002": -133.0
+            },
+            "area_weighted_vof_rms_error": 1.166695962095389e-14,
+            "jacobian_singular_values_um_inv": [
+              0.39208644062178627,
+              0.08436088342926627,
+              0.007819135660811405
+            ],
+            "jacobian_condition": 50.14447345975562
+          },
+          "lower_wall_band": {
+            "3.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 55,
+              "mixed_sample_cells": 6,
+              "circle_parameters_um": {
+                "x": -150.32050807568876,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "-10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "-10.000000000000002": -133.0
+              },
+              "area_weighted_vof_rms_error": 1.2643274289422114e-14,
+              "jacobian_singular_values_um_inv": [
+                0.422439378483399,
+                0.012509085078746379,
+                0.000218690587379852
+              ],
+              "jacobian_condition": 1931.6760887822209
+            },
+            "4.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 67,
+              "mixed_sample_cells": 7,
+              "circle_parameters_um": {
+                "x": -150.32050807568876,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "-10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "-10.000000000000002": -133.0
+              },
+              "area_weighted_vof_rms_error": 1.2090005388474838e-14,
+              "jacobian_singular_values_um_inv": [
+                0.41996650130515556,
+                0.016814020319167285,
+                0.00032329187883534084
+              ],
+              "jacobian_condition": 1299.0320165730272
+            },
+            "6.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 87,
+              "mixed_sample_cells": 10,
+              "circle_parameters_um": {
+                "x": -150.32050807568876,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "-10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "-10.000000000000002": -133.0
+              },
+              "area_weighted_vof_rms_error": 1.379765940067217e-14,
+              "jacobian_singular_values_um_inv": [
+                0.41614697523662914,
+                0.024718041907976822,
+                0.000646641285761414
+              ],
+              "jacobian_condition": 643.5515090049038
+            }
+          },
+          "upper_wall_band": {
+            "3.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 49,
+              "mixed_sample_cells": 7,
+              "circle_parameters_um": {
+                "x": -150.32050807568876,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "10.000000000000002": -133.0
+              },
+              "area_weighted_vof_rms_error": 1.2613306947514898e-14,
+              "jacobian_singular_values_um_inv": [
+                0.44006157713994276,
+                0.012776278125518582,
+                0.00018917356432766313
+              ],
+              "jacobian_condition": 2326.231885009696
+            },
+            "4.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 61,
+              "mixed_sample_cells": 9,
+              "circle_parameters_um": {
+                "x": -150.32050807568876,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "10.000000000000002": -133.0
+              },
+              "area_weighted_vof_rms_error": 1.2110113640455144e-14,
+              "jacobian_singular_values_um_inv": [
+                0.4363284432313401,
+                0.018137661816899065,
+                0.00039150014940068104
+              ],
+              "jacobian_condition": 1114.5038996773908
+            },
+            "6.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 85,
+              "mixed_sample_cells": 12,
+              "circle_parameters_um": {
+                "x": -150.32050807568876,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "10.000000000000002": -133.0
+              },
+              "area_weighted_vof_rms_error": 1.067381508781682e-14,
+              "jacobian_singular_values_um_inv": [
+                0.40718048232689946,
+                0.024445828382369524,
+                0.0006635389805726558
+              ],
+              "jacobian_condition": 613.649678841007
+            }
+          }
+        },
+        "right": {
+          "whole_arc": {
+            "success": true,
+            "bounded_solution": false,
+            "sample_cells": 232,
+            "mixed_sample_cells": 34,
+            "circle_parameters_um": {
+              "x": -84.67949192431124,
+              "y": 0.0,
+              "radius": 20.0
+            },
+            "circle_curvature_m_inv": 50000.00000000001,
+            "wall_apparent_angles_deg": {
+              "-10.000000000000002": 59.99999999999999,
+              "10.000000000000002": 59.99999999999999
+            },
+            "wall_contact_positions_um": {
+              "-10.000000000000002": -102.0,
+              "10.000000000000002": -102.0
+            },
+            "area_weighted_vof_rms_error": 7.054376488509294e-15,
+            "jacobian_singular_values_um_inv": [
+              0.4425510349361066,
+              0.09506531781086654,
+              0.008621877509697742
+            ],
+            "jacobian_condition": 51.32884739296431
+          },
+          "lower_wall_band": {
+            "3.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 50,
+              "mixed_sample_cells": 7,
+              "circle_parameters_um": {
+                "x": -84.67949192431124,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "-10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "-10.000000000000002": -102.0
+              },
+              "area_weighted_vof_rms_error": 1.0112963451346649e-14,
+              "jacobian_singular_values_um_inv": [
+                0.42524837249424224,
+                0.011359386409624122,
+                0.00018084590388169462
+              ],
+              "jacobian_condition": 2351.4404438622523
+            },
+            "4.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 64,
+              "mixed_sample_cells": 8,
+              "circle_parameters_um": {
+                "x": -84.67949192431124,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "-10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "-10.000000000000002": -102.0
+              },
+              "area_weighted_vof_rms_error": 8.992407217898145e-15,
+              "jacobian_singular_values_um_inv": [
+                0.4249314455853413,
+                0.016540129333304933,
+                0.0003133083883795245
+              ],
+              "jacobian_condition": 1356.2721629738262
+            },
+            "6.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 87,
+              "mixed_sample_cells": 12,
+              "circle_parameters_um": {
+                "x": -84.67949192431124,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "-10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "-10.000000000000002": -102.0
+              },
+              "area_weighted_vof_rms_error": 7.783986546434014e-15,
+              "jacobian_singular_values_um_inv": [
+                0.4551007049083631,
+                0.027643208139436947,
+                0.0007707448864340497
+              ],
+              "jacobian_condition": 590.468665986154
+            }
+          },
+          "upper_wall_band": {
+            "3.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 51,
+              "mixed_sample_cells": 6,
+              "circle_parameters_um": {
+                "x": -84.67949192431124,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "10.000000000000002": -102.0
+              },
+              "area_weighted_vof_rms_error": 1.2454008774879252e-14,
+              "jacobian_singular_values_um_inv": [
+                0.5355234368838335,
+                0.014430259097366473,
+                0.00016967971705710355
+              ],
+              "jacobian_condition": 3156.083980877985
+            },
+            "4.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 63,
+              "mixed_sample_cells": 8,
+              "circle_parameters_um": {
+                "x": -84.67949192431124,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "10.000000000000002": -102.0
+              },
+              "area_weighted_vof_rms_error": 1.1321178851760209e-14,
+              "jacobian_singular_values_um_inv": [
+                0.5447069505119763,
+                0.021980118388568257,
+                0.0004168385952795486
+              ],
+              "jacobian_condition": 1306.757475628364
+            },
+            "6.0": {
+              "success": true,
+              "bounded_solution": false,
+              "sample_cells": 84,
+              "mixed_sample_cells": 11,
+              "circle_parameters_um": {
+                "x": -84.67949192431124,
+                "y": 0.0,
+                "radius": 20.0
+              },
+              "circle_curvature_m_inv": 50000.00000000001,
+              "wall_apparent_angles_deg": {
+                "10.000000000000002": 59.99999999999999
+              },
+              "wall_contact_positions_um": {
+                "10.000000000000002": -102.0
+              },
+              "area_weighted_vof_rms_error": 9.686036101588318e-15,
+              "jacobian_singular_values_um_inv": [
+                0.5051660251325228,
+                0.029485850220654364,
+                0.0007933671015776662
+              ],
+              "jacobian_condition": 636.7367945153823
+            }
+          }
+        }
+      }
+    }
+  }
+}

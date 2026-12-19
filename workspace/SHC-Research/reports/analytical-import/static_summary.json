@@ -1,0 +1,80 @@
+{
+  "staged_files": 1218,
+  "extension_counts": {
+    ".md": 199,
+    ".csv": 196,
+    ".xlsx": 2,
+    ".py": 48,
+    ".txt": 26,
+    ".m": 207,
+    ".png": 114,
+    ".mp4": 13,
+    ".json": 270,
+    ".toml": 1,
+    ".ps1": 1,
+    ".log": 14,
+    ".mlsettings": 6,
+    ".jpg": 10,
+    ".js": 1,
+    ".html": 1,
+    ".mat": 71,
+    ".cjs": 1,
+    ".slx": 4,
+    ".inp": 8,
+    ".svg": 6,
+    ".l": 9,
+    ".pptx": 7,
+    ".mjs": 2,
+    ".ndjson": 1
+  },
+  "top_level_counts": {
+    "00_governance": 10,
+    "01_literature": 66,
+    "02_scientific_audit": 6,
+    "03_architecture": 9,
+    "04_matlab_core": 7,
+    "05_integration": 7,
+    "06_computational_workflow": 62,
+    "07_multiphysics_validation": 9,
+    "08_uncertainty_sensitivity_reliability": 14,
+    "09_optimization_engineering_design": 15,
+    "10_final_verification_validation_handover": 20,
+    "11_agent_system": 199,
+    "analysis": 69,
+    "engineering_enhancement": 630,
+    "images": 13,
+    "ppt": 39,
+    "research": 43
+  },
+  "duplicate_matlab_names": {
+    "crackPlaneStressField": [
+      "04_matlab_core/implementation/crackPlaneStressField.m",
+      "11_agent_system/runs/run-39a24242d0c44d8a80b98870fa9c7460/matlab-bundle/crackPlaneStressField.m",
+      "11_agent_system/runs/run-abaa2978401343359da66653b205be37/matlab-bundle/crackPlaneStressField.m"
+    ],
+    "agent_runner": [
+      "11_agent_system/runs/run-39a24242d0c44d8a80b98870fa9c7460/matlab-bundle/agent_runner.m",
+      "11_agent_system/runs/run-abaa2978401343359da66653b205be37/matlab-bundle/agent_runner.m",
+      "11_agent_system/runs/run-independent-live-20fec3c23e0b4704b5d7245f6e1ea1f3/matlab-bundle/agent_runner.m",
+      "11_agent_system/runs/run-independent-live-34f4278bd0fd4993a1660174ba14a17c/matlab-bundle/agent_runner.m",
+      "11_agent_system/runs/run-independent-live-ee05012ba06240bcba547064f6922522/matlab-bundle/agent_runner.m"
+    ],
+    "modeIStress": [
+      "11_agent_system/runs/run-independent-live-20fec3c23e0b4704b5d7245f6e1ea1f3/matlab-bundle/modeIStress.m",
+      "11_agent_system/runs/run-independent-live-34f4278bd0fd4993a1660174ba14a17c/matlab-bundle/modeIStress.m",
+      "11_agent_system/runs/run-independent-live-ee05012ba06240bcba547064f6922522/matlab-bundle/modeIStress.m",
+      "11_agent_system/templates/modeIStress.m"
+    ],
+    "volumetricWeibull": [
+      "engineering_enhancement/framework/+shm/+damage/volumetricWeibull.m",
+      "engineering_enhancement/matlab/volumetricWeibull.m"
+    ]
+  },
+  "static_findings_by_category": {
+    "machine-specific-path-review": 21934,
+    "external-execution-or-network-review": 3441,
+    "optional-toolbox-review": 9,
+    "symbolic-dependency": 10
+  },
+  "scope": "All staged files indexed; text scanned; semantic review limited to audit report. Binary media not individually visually reviewed."
+}

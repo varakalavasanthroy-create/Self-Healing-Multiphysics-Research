@@ -1,0 +1,27 @@
+{
+  "actual_MCP_calls": {
+    "MATLAB": "matlab/MATLAB_COMPOSITE_TRACE_MCP_02.json",
+    "Mechanical_installation_and_detached_status_only": "tool_use/MECHANICAL_MCP_READ_ONLY_STATUS.json",
+    "shc_evidence": "tool_use/SHC_EVIDENCE_MCP_READ.json",
+    "shc_local_scientific_agents": "tool_use/SHC_LOCAL_SCIENTIFIC_AGENTS_MCP_READ.json",
+    "Headroom_statistics_only": "tool_use/COORDINATOR_TOOL_OBSERVATIONS.json"
+  },
+  "actual_native_execution": "Workbench journals, Mechanical Solution.Solve(True), supporting APDL command objects",
+  "mechanical_MCP_model_backend": "NOT_CONNECTED",
+  "Fluent_execution_this_increment": false,
+  "scientific_database_MCP_mutation_requested": false,
+  "Prefect_heavy_worker_dispatch": "DISABLED_AUTHENTICATION_UNQUALIFIED",
+  "external_plugins_invoked_this_increment": [],
+  "token_tools": {
+    "RTK": "tool_use/RTK_EXECUTION.json",
+    "detached_token_optimizer": "tool_use/TOKEN_OPTIMIZER_EXECUTION.json",
+    "Axiom_immutable_graph_read": "tool_use/AXIOM_READ_ONLY_REVERIFICATION.json"
+  },
+  "reviewed_procedures": "tool_use/REVIEWED_PROCEDURE_READBACK.json",
+  "spreadsheet_skill": "All required scientific creation guides read; actual artifact-tool workbook and saved checks completed.",
+  "all_discovered_tools_used_claim": false,
+  "account_usage_limit_increased_claim": false,
+  "security_settings_or_credentials_changed": false,
+  "actual_Windows_GUI_reopen": "GUI_REOPEN_READBACK.json",
+  "corrected_latest_completion": "CORRECTED_ANALYSIS_COMPLETION.json"
+}

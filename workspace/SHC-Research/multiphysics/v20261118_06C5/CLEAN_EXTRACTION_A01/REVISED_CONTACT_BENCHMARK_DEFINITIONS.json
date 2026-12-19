@@ -1,0 +1,69 @@
+{
+  "frozen_utc": "2026-11-18T11:08:56.563332+00:00",
+  "scope": "Proposed contact verification only",
+  "B1_uniform": {
+    "existing_source": "v20261118_06C4/PATCH_QUALIFICATION.json",
+    "pressure_Pa": 1000000.0,
+    "force_N": 1.0,
+    "new_solve": false
+  },
+  "B2_Hertz": {
+    "material": {
+      "E_Pa": 3400000000.0,
+      "nu": 0.35
+    },
+    "sphere_radius_m": 0.001,
+    "indentation_m": 4e-07,
+    "domain_radius_m": 0.001,
+    "domain_depth_m": 0.001,
+    "cells_per_reference_radius": [
+      8,
+      16,
+      32
+    ],
+    "formulation": "PLANE182 axisymmetric, rigid analytical CARC TARGE169, CONTA172 augmented Lagrange Gauss, frictionless",
+    "reference": "Hertz load, radius and pressure in a homogeneous elastic half-space under a rigid sphere."
+  },
+  "B3_B4_slide_and_close_open": {
+    "material": {
+      "E_Pa": 3400000000.0,
+      "nu": 0.35
+    },
+    "side_m": 0.001,
+    "initial_gap_m": 2.5e-06,
+    "pressure_Pa": 1000000.0,
+    "tangent_travel_m": 5e-05,
+    "cells_per_side": 4,
+    "times_and_phases": {
+      "1": "initial_open",
+      "2": "compressed",
+      "3": "sliding_at_fixed_compression",
+      "4": "unloaded_open",
+      "5": "fully_reopened"
+    },
+    "formulation": "SOLID185 on oversized rigid flat TARGE170, CONTA174 pure nodal Lagrange multiplier, frictionless"
+  },
+  "B5_cracked_body": {
+    "material": {
+      "E_Pa": 3400000000.0,
+      "nu": 0.35
+    },
+    "half_extent_x_m": 0.001,
+    "half_extent_y_m": 0.001,
+    "extent_z_m": 0.001,
+    "x_cells_each_side": 6,
+    "y_cells_each_side": 4,
+    "z_cells": 6,
+    "formulation": "Matched SOLID185 cracked prism and flexible TARGE170 with independent CONTA175 nodal-force unilateral multipliers",
+    "sequence": {
+      "1": "affine compression",
+      "2": "compression plus manufactured tangential jumps",
+      "3": "unloaded and manufactured opening"
+    },
+    "pressure_Pa": 1000000.0,
+    "sliding_amplitude_m": 5e-07,
+    "tearing_amplitude_m": 4e-07,
+    "opening_amplitude_m": 5e-07,
+    "scope": "A manufactured exact smooth elasticity field verifies contact observables. It supplies no crack-growth or J reference."
+  }
+}

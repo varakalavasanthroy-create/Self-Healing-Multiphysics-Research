@@ -1,0 +1,17 @@
+[
+    {
+        "label":  "VERSION",
+        "command":  "axiomcode --version",
+        "exit_code":  0
+    },
+    {
+        "label":  "INDEX",
+        "command":  "axiomcode index --lang python",
+        "exit_code":  0
+    },
+    {
+        "label":  "PATH",
+        "command":  "axiomcode path compute double --no-refresh",
+        "exit_code":  0
+    }
+]

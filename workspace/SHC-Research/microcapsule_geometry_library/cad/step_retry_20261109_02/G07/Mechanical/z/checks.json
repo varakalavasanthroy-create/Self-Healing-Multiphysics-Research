@@ -1,0 +1,83 @@
+{
+  "case": "G07",
+  "kind": "Mechanical",
+  "strategy": "z",
+  "length_unit": "mm",
+  "mass_relative_tolerance": 2e-06,
+  "centroid_tolerance_mm": 1e-06,
+  "status": "FAILED_CHECKS",
+  "solver_executed": false,
+  "source_solids": 4,
+  "export_solids": 8,
+  "source_total_mm3": 0.030536318545738496,
+  "export_total_mm3": 0.030536300549961416,
+  "source_partition_volume_change_relative": 5.893237278176144e-07,
+  "reimport_solids": 8,
+  "reimport_total_mm3": 0.02933336704416434,
+  "body_comparisons": [
+    {
+      "before_tag": 4,
+      "after_tag": 3,
+      "before_mm3": 9.298839370483936e-05,
+      "after_mm3": 3.5402555904303256e-06,
+      "relative_volume_error": 0.9619279842421229,
+      "centroid_shift_mm": 0.032113456779093365
+    },
+    {
+      "before_tag": 3,
+      "after_tag": 2,
+      "before_mm3": 9.298854755090437e-05,
+      "after_mm3": 1.2180676330219427e-17,
+      "relative_volume_error": 0.999999999999869,
+      "centroid_shift_mm": 0.1563502754365159
+    },
+    {
+      "before_tag": 2,
+      "after_tag": 4,
+      "before_mm3": 0.0014338256480993363,
+      "after_mm3": -2.783183349130477e-05,
+      "relative_volume_error": 1.0194108910858153,
+      "centroid_shift_mm": 0.07266571323154773
+    },
+    {
+      "before_tag": 1,
+      "after_tag": 1,
+      "before_mm3": 0.0014338256480993412,
+      "after_mm3": 1.5883147277823636e-17,
+      "relative_volume_error": 0.9999999999999889,
+      "centroid_shift_mm": 0.28925299251803877
+    },
+    {
+      "before_tag": 8,
+      "after_tag": 8,
+      "before_mm3": 0.006388253496718608,
+      "after_mm3": 0.00638825316601761,
+      "relative_volume_error": 5.176704365172924e-08,
+      "centroid_shift_mm": 7.028786991304265e-09
+    },
+    {
+      "before_tag": 7,
+      "after_tag": 7,
+      "before_mm3": 0.00638825534121001,
+      "after_mm3": 0.0063882550267426045,
+      "relative_volume_error": 4.9225866605162594e-08,
+      "centroid_shift_mm": 6.780523062394098e-09
+    },
+    {
+      "before_tag": 6,
+      "after_tag": 6,
+      "before_mm3": 0.0073530800836510484,
+      "after_mm3": 0.008297150812307376,
+      "relative_volume_error": 0.12839119361087725,
+      "centroid_shift_mm": 0.011400346195445374
+    },
+    {
+      "before_tag": 5,
+      "after_tag": 5,
+      "before_mm3": 0.0073530833909273285,
+      "after_mm3": 0.008283999616997597,
+      "relative_volume_error": 0.12660215811218567,
+      "centroid_shift_mm": 0.011048938692873074
+    }
+  ]
+}

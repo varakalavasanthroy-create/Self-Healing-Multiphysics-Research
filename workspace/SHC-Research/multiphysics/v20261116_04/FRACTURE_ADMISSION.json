@@ -1,0 +1,24 @@
+{
+  "execution_id": "v20261116_04",
+  "utc": "2026-11-16T07:15:51.357571+00:00",
+  "reference_criteria": "PASS",
+  "activated_domain_identity": "BLOCKED",
+  "overall": "BLOCKED",
+  "reason": "Native CINT element lists remain empty under all three instruments. Reconstructed radial sets agree with actual RST connectivity/bounds/materials but are not proved to be native activated integration domains.",
+  "contact_trials_admitted": false,
+  "production_CFD_admitted": false,
+  "physical_capsule_fracture_qualified": 0,
+  "experimental_validation": "NONE",
+  "mesh_change_criteria": "PASS",
+  "native_benchmark_attempts": 26,
+  "distinct_homogeneous_mode_mesh_conditions": 12,
+  "distinct_homogeneous_loading_families": 4,
+  "newly_executed_capsule_cases": 0,
+  "previously_executed_capsule_case_ids": 4,
+  "warning_qualification": "High-aspect tip prism/shape warnings retained. Reference agreement is not a general mesh-quality or singular-field admission.",
+  "domain_diagnostic_variants": [
+    "A02 print-restored",
+    "UMM_A03 explicit UMM",
+    "ALL_A04 all-node/all-contour before and after solve"
+  ]
+}

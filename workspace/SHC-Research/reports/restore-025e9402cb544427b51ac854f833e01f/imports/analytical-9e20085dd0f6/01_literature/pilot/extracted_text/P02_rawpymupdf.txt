@@ -1,0 +1,1459 @@
+materials
+Article
+Factors of Stress Concentration around Spherical Cavity
+Embedded in Cylinder Subjected to Internal Pressure
+Mechri Abdelghani 1,2
+, Ghomari Tewﬁk 1,3, Maciej Witek 4,*
+and Djouadi Djahida 1,2
+
+
+Citation: Abdelghani, M.; Tewﬁk, G.;
+Witek, M.; Djahida, D. Factors of
+Stress Concentration around
+Spherical Cavity Embedded in
+Cylinder Subjected to Internal
+Pressure. Materials 2021, 14, 3057.
+https://doi.org/10.3390/ma14113057
+Academic Editors: Andrey Belyakov
+and Anna Bodyakova
+Received: 25 April 2021
+Accepted: 26 May 2021
+Published: 3 June 2021
+Publisher’s Note: MDPI stays neutral
+with regard to jurisdictional claims in
+published maps and institutional afﬁl-
+iations.
+Copyright: © 2021 by the authors.
+Licensee MDPI, Basel, Switzerland.
+This article is an open access article
+distributed
+under
+the
+terms
+and
+conditions of the Creative Commons
+Attribution (CC BY) license (https://
+creativecommons.org/licenses/by/
+4.0/).
+1
+Mechanical Engineering Faculty, University of Sciences and Technology, Mohamed Boudiaf (USTOMB),
+BP 1505, El M’naouer, Oran 31000, Algeria; abdelghani.mechri@univ-usto.dz (M.A.);
+tewﬁkghomari@yahoo.com (G.T.); djahida.djouadi@univ-usto.dz (D.D.)
+2
+Composite Structures and Innovative Materials Laboratory (LSCMI), University of Sciences and Technology,
+Mohamed Boudiaf (USTOMB), BP 1505, El M’naouer, Oran 31000, Algeria
+3
+Aeronautics and Propulsive Systems Laboratory (LASP), University of Sciences and Technology,
+Mohamed Boudiaf (USTOMB), BP 1505, El M’naouer, Oran 31000, Algeria
+4
+Gas Engineering Group, Warsaw University of Technology, 20 Nowowiejska St., 00-653 Warsaw, Poland
+*
+Correspondence: maciej.witek@pw.edu.pl
+Abstract: In this paper, an accurate distribution of stress as well as corresponding factors of stress
+concentration determination around a spherical cavity, which is considered as embedded in a
+cylinder exposed to the internal pressure only, is presented. This approach was applied at three main
+meridians of the porosity by combining the Eshelby’s equivalent inclusion method with Mura and
+Chang’s methodology employing the jump condition across the interface of the cavity and matrix,
+respectively. The distribution of stresses around the spherical ﬂaw and their concentration factors
+were formulated in the form of newly formulated analytical relations involving the geometric ratio of
+the cylinder, such as external radius and thickness, the angle around the cavity, depth of the porosity,
+as well as the material Poisson ratio. Subsequently, a comparison of the analytical results and the
+numerical simulation results is applied to validate obtained results. The results show that the stress
+concentration factors (SCFs) are not constant for an incorporated ﬂaw and vary with both the porosity
+depth and the Poisson ratio, regardless of whether the cylinder geometric ratio is thin or thick.
+Keywords: pressurized cylinder; spherical cavity; liner-elastic stress analysis; stress concentration
+factors; analytical solution; numerical simulation results
+1. Introduction
+Pressurized structures, such as pipelines and piping systems, are a reliable and inex-
+pensive way to transport energy products in the oil and gas industry [1,2]. Commonly,
+the cylindrical shells are manufactured according to different speciﬁcations depending
+on the service conditions in which they are supposed to be used. Low alloy steel is the
+most frequently applied material, owing to the mechanical properties which satisfy the
+growing demand for high-strength pipes in the oil and gas industry [3–5]. Although the
+usage of pipelines is highly favored, they are sensitive due to several factors that often
+weaken their ability to withstand the internal pressure. Thus, the load carrying capac-
+ity often leads to the rupture of pipelines and systems of tubes, which results in serious
+environmental, social, and economic consequences for the countries. It is inevitable that
+the welded joints of metal structures contain imperfections during the construction phase.
+Therefore, welded cylinders tend to contain typical defects such as cracks, cavities, solid
+inclusions, and others, see Singh [6]. Therefore, to ensure safer operation of the cylindrical
+structures, the study of ﬂaws has become an important factor for an adequate assessment
+of the latter. Unfortunately, volumetric defects, such as cavities and solid inclusions, are
+generally either rejected or accepted as a result of non-destructive testing based on the
+acceptability criteria of relevant codes, for example, British Standard BS 7910:2015 [7]
+Materials 2021, 14, 3057. https://doi.org/10.3390/ma14113057
+https://www.mdpi.com/journal/materials
+
+Materials 2021, 14, 3057
+2 of 16
+and American Petroleum Institute standard 579, see Anderson and Osage [8]. As a re-
+sult, these codes require appropriate evaluation methods for assessing volumetric defects.
+Commonly, the defects embedded in the materials are called inclusions and are classiﬁed
+by Mura, R. & Ting, T.C.T [9] as homogeneous inclusions, inhomogeneous inclusions,
+and inhomogeneities. Thus, a homogeneous inclusion demonstrates the same mechanical
+characteristics as the matrix; however, it is characterized by an eigenstrain referring to
+thermal expansion or the material transformation phase. On the other hand, inhomoge-
+neous inclusions present different mechanical properties and eigenstrain than the matrix.
+Inhomogeneity zone demonstrates also various mechanical properties compared to the
+matrix, however, is characterized by an eigenstrain.
+Since the 1930s, many theoretical studies have been conducted to elucidate the effect of
+the presence of one or more inclusions in an inﬁnite isotropic-elastic medium subjected to an
+external stress ﬁeld. Among the important works published earlier, the works by Eshelby,
+J.D. [10,11] are cited in the present paper. Eshelby, J.D. developed a method called the
+Equivalent Inclusion Method (EIM) in which inhomogeneity is reduced to a homogeneous
+inclusion leading to the resolution of the stress ﬁeld inside and outside an ellipsoidal
+inclusion embedded in an inﬁnite isotropic-elastic medium. Since its development, EIM
+has been used to determine the stress ﬁeld in innumerable studies on inclusions of different
+shapes and properties. More details related to EIM are discussed by Christensen [12],
+Mura and Ting [9], Murakami [13], Nemat-Nasser and al. [14], Qu &Cherkaoui [15], and
+Li & Gao [16]. However, the assessment of defect micromechanics of a single inclusion
+has been extended to the interaction of two or more inclusions in an inﬁnite medium, see
+Moschovidis& Mura [17], Fond, C and al. [18], Sabina, F.J and al. [19], Benedikt, and Lewis
+and Rangaswamy [20].
+As indicated in Figure 1, the above studies have shown that the interaction between
+two adjacent inclusions of various radii becomes negligible if the inter-inclusions distance
+d exceeds the largest inclusion radius at least ﬁvefold.
+Figure 1. Distance between two spherical inclusions of different radii embedded in an isotropic-
+elastic material.
+Studies of inhomogeneous materials for a certain number of technological applications
+are focused on the behavior of inclusions when they are close to a half-space. The effect of
+a half-space on an inclusion is also clariﬁed in numerous studies, among others, Ru [21],
+Sun and Peng [22], He and Li [23], Seo and Mura [24], and Mi and Kouris [25]. In these
+studies, the disturbance of the stress ﬁeld around an inclusion is negligible at a distance
+determined by porosity depth ∆exceeding the radius of the inclusion ﬁvefold ∆≥5ρ.
+Thus, an inclusion can be considered as isolated in a semi-inﬁnite matrix if its location
+
+Materials 2021, 14, 3057
+3 of 16
+relative to the nearest inclusion or a half-plane is greater than 5ρ (Figure 1). The objective
+of the present study is to determine stress concentration factors (SCFs) around a spherical
+cavity embedded in a cylinder subjected to the internal pressure. Therefore, such a porosity
+is subjected to a triaxial stress ﬁeld associated with the applied internal pressure. In order
+to resolve the stress discontinuity around the ﬂaw/matrix interface, EIM method is used
+with the Mura and Cheng jump condition [26] using a linear-elastic constitutive law for
+an isotropic homogeneous material, assuming that the porosity is an inhomogeneity with
+negligible mechanical characteristics. In order to satisfy the matrix inﬁnity condition, the
+location of the ﬂaw is assumed to be at least 5ρ from the nearest internal or external surface
+of the cylinder. These hypotheses lead to the determination of the stress distribution and
+the stress concentration factors Kt around the three main meridians of the spherical cavity.
+Subsequently, a ﬁnite element analysis (FEA) using ANSYS is carried out to validate the
+proposed approach. The contribution of the present paper is a useful analytical solution to
+evaluate an embedded welding defect such as cavity or porosity. This is the ﬁrst time that
+Eshelby’s theory has been used to describe the stress ﬁeld around inclusions and porosities
+in welded joints in a cylinder under internal pressure and it can be treated as novelty of the
+current paper.
+2. Theoretical Background
+2.1. Eshelby’s Homogenization Principle
+Eshelby’s problem, as shown in Figure 2, is a case in which an elastic inclusion Ωi
+with an elastic stiffness tensor Ci
+ijkl is embedded inside an inﬁnite and elastic matrix Ωm
+having a different elastic stiffness tensor Cm
+ijkl. Then, the overall solid body (inclusion and
+matrix) is subjected to a uniform deformation ϵ0
+ij related to the applied stress ﬁeld σ0
+ij.
+To resolve this issue, Eshelby introduced the concept of equivalent inclusion by replacing
+the heterogeneous inclusion with another homogeneous inclusion of the same form with
+the addition of an equivalent eigenstrain ϵ∗
+ij to achieve the same stress ﬁeld and deformation
+as in the case of the heterogeneous inclusion (Figure 2). The added eigenstrain ϵ∗
+ij can be
+expressed as follows:
+ϵ∗
+ij(X) =
+(
+0 ,
+∀X ∈Ωm
+ϵ∗
+ij
+, ∀X ∈Ωi
+(1)
+In the case illustrated in Figure 2, the difference in the elastic stiffness tensor between
+the matrix and the inclusion disrupts the total stress and strain ﬁelds by the amounts of
+σd
+ij(X) and ϵd
+ij(X). Taking into consideration the above statement, the distribution of the
+total stress and strain in solid V is described by the following equations:
+σij(X) = σ0
+ij + σd
+ij(X)
+(2)
+ϵij(X) = ϵ0
+ij + ϵd
+ij(X)
+(3)
+The stress σij(X) can be correlated with the stiffness tensor of the matrix Cm
+ijkl and the
+inclusion Ci
+ijkl using the following relations:
+σij(X) =
+
+
+
+Cm
+ijkl
+
+ϵ0
+kl + ϵd
+kl(X)
+
+, X ∈Ωm
+Ci
+ijkl
+
+ϵ0
+kl + ϵd
+kl(X)
+
+, X ∈Ωi
+(4)
+In Equation (4), the stiffness moduli Cm
+ijkl and Ci
+ijkl are given by the following expression:
+Cijkl = λδijδkl + µ
+
+δikδjl + δilδjk
+
+(5)
+
+Materials 2021, 14, 3057
+4 of 16
+where the ﬁrst and the second Lame’s coefﬁcients, λ and µ, are connected to the isotropic-
+elastic modulus E and Poisson’s ratio ν, respectively, using the expressions
+λ =
+E ν
+(1 + ν)(1 −2ν)
+(6)
+µ =
+E
+2(1 + ν)
+(7)
+Figure 2. Eshelby’s equivalent inclusion method.
+By applying the Eshelby’s equivalent inclusion principle, it is possible to express the
+total stress ﬁeld as
+σij(X) =
+
+
+
+Cm
+ijkl
+
+ϵ0
+kl + ϵd
+kl(X)
+
+, ∀X ∈Ωm
+Cm
+ijkl
+
+ϵ0
+kl + ϵd
+kl(X) −ϵ∗
+kl(X)
+
+, ∀X ∈Ωi
+(8)
+The Eshelby’s tensor, Sijkl,which was deﬁned in original studies by Eshelby, J.D. [10,11]
+and, in more detail, in Mura [9], connects deformation ϵd
+ij in the inclusionwith the eigen-
+strain ϵ∗
+ij through ϵd
+ij(X) = Sijklϵ∗
+kl, ∀X ∈Ωi; thus, the expression of the total stress
+ﬁeld is
+σij(X) =
+(
+Cm
+ijkl
+
+ϵ0
+kl + ϵd
+kl(X)
+
+, ∀X ∈Ωm
+Cm
+ijkl
+ ϵ0
+kl + Sklmnϵ∗
+mn(X) −ϵ∗
+kl(X)
+
+, ∀X ∈Ωi
+(9)
+Comparison of Equations (4) and (9) leads to the following fundamental relationship
+incorporating inhomogeneity into the matrix:
+Ci
+ijkl
+
+ϵ0
+kl + Sklmnϵ∗
+mn
+
+= Cm
+ijkl
+
+ϵ0
+kl + Sklmnϵ∗
+mn −ϵ∗
+kl
+
+(10)
+From Formula (10), the eigenstrain ﬁeld ϵ∗
+ij in Ωi can be solved if the stress ﬁeld σ0
+ij
+and deformation ϵ0
+ij are given.
+2.2. Jump Condition across Interface Ω
+It is worth noting that the stress ﬁeld presents a discontinuity across the boundary
+of the inclusion. Having the eigenstrain ϵ∗
+ij known, Mura and Cheng [26] solved stress
+discontinuity across the interface Ω, by deducing the stress jump ∆σij(X) through the
+interface Ω, with the following expression:
+∆σij(X) = σout
+ij
+−σin
+ij = Cm
+ijkl
+h
+−Cm
+pqmnϵ∗
+mn(X)Mkpnqnl + ϵ∗
+kl(X)
+i
+,
+∀X ∈Ω
+(11)
+where
+Mkp = 1
+µm
+
+δkp −
+nknp
+2(1 −νm)
+
+(12)
+
+Materials 2021, 14, 3057
+5 of 16
+In Equation (12), nk and np are the projections of the unit vector n on xk and xp axes,
+as indicated in Figure 3. δij is Kronecker’s delta operator, µm and νm the shear modulus
+and Poisson’s ratio of the matrix Ωm, respectively.
+Figure 3. Vector position of point M in plane x1 = 0 (n1 = 0).
+For an eigenstrain ﬁeld, ϵ∗
+ij, given in an embedded inclusion in an inﬁnite isotropic
+medium, and subjected to a ﬁeld stress σ0
+ij, Equation (11) can be used to solve the stress
+ﬁeld σij(X) = σout
+ij , ∀X ∈Ωaround the inclusion:
+σij(X) = σin
+ij + Cm
+ijkl
+h
+−Cm
+pqmnϵ∗
+mn(X)Mkpnqnl + ϵ∗
+kl(X)
+i
+,
+∀X ∈Ω
+(13)
+2.3. Inhomogeneity in the Form of Spherical Cavity
+If inhomogeneity Ωi is regarded as a spherical porosity of radius ρ, its characteristics
+νi, µi, and λi can be neglected and, according to Formula (5), the stiffness tensor of the
+cavity is Ci
+ijkl = 0. Thus, σin
+ij = 0 and then Equations (10) and (11) can be reduced to
+ϵ0
+kl + (Sklmn −Iklmn)ϵ∗
+mn = 0
+(14)
+σij = Cm
+ijkl
+h
+−Cm
+pqmnϵ∗
+mn(X)Mkpnqnl + ϵ∗
+kl(X)
+i
+;
+∀X ∈Ω
+(15)
+where the fourth-ranked unit tensor Iklmn = (δkmδln + δknδlm)/3.
+3. Spherical Cavity Embedded in a Cylinder Wall
+The long tube shown in Figure 4 is considered to be isotropic-elastic, and its inner
+and outer radii are ri and re, respectively. A cavity with radius ρ can be considered as
+incorporated if its location rc from the cylinder axis satisﬁes the following condition:
+ri + 5ρ ≤rc ≤re −5ρ
+(16)
+When the cylindrical shell is subjected to the internal pressure P, the average compo-
+nents of the nominal stress in the circumferential, axial and radial directions, acting on
+the surfaces of the elementary volume containing the cavity (Figure 4b), can be expressed
+using the below Lame equations, see Timoshenko and Goodier [27]:
+σ0
+11 = P
+r2
+i
+r2e −r2
+i
+
+1 + r2
+e
+r2c
+
+(17)
+σ0
+22 = P
+r2
+i
+r2e −r2
+i
+(18)
+
+Materials 2021, 14, 3057
+6 of 16
+σ0
+33 = P
+r2
+i
+r2e −r2
+i
+
+1 −r2
+e
+r2c
+
+(19)
+Figure 4. Spherical cavity embedded in the weld of an isotropic-elastic long cylinder: (a) elementary
+solid volume surrounding the porosity and (b) components of the average stress acting on the faces
+of the elementary volume of the solid body.
+The corresponding average components of deformation in the circumferential, axial
+and radial directions are obtained by substitution of Equations (17)–(19) into the formula
+of the strain tensor ϵ0
+ij = (1 + νm/Em)σ0
+ij −(νm/Em)σ0
+kkδij, as follows:
+ϵ0
+11 = P
+Em
+r2
+i
+(r2e −r2
+i )
+
+(1 + νm)r2
+e
+r2c
++ (1 −2νm)
+
+(20)
+ϵ0
+22 = P
+Em
+r2
+i
+(r2e −r2
+i )(1 −2νm)
+(21)
+ϵ0
+33 = −P
+Em
+r2
+i
+(r2e −r2
+i )
+
+(1 + νm)r2
+e
+r2c
+−(1 −2νm)
+
+(22)
+By applying to Formula (14) the tensor’s summation rule, the explicit expressions of
+eigenstrain components ϵ∗
+ij are obtained in the inclusion and the equators x1 = 0, x2 = 0
+and x3 = 0:
+ϵ∗
+11 =
+h
+C1ϵ0
+11 −C2ϵ0
+22 + C2ϵ0
+33
+i
+/C0
+(23)
+ϵ∗
+22 =
+h
+2C3ϵ0
+11 + (C4 + C5C0)ϵ0
+22 + (C4 −C5C0)ϵ0
+33
+i
+/2C0
+(24)
+ϵ∗
+33 =
+h
+2C3ϵ0
+11 + (C4 −C5C0)ϵ0
+22 + (C4 + C5C0)ϵ0
+33
+i
+/2C0
+(25)
+
+Materials 2021, 14, 3057
+7 of 16
+where the dimensionless constants C0−C5 in Equations from (23) to (25) are deﬁned by
+C0 = −1 + (S1111 + S2222 + S2233) −[S1111(S2222 + S2233) −2S1122S2211]
+C1 = S2222 + S2233 −1
+C2 = S1122
+C3 = −S1122
+C4 = S1111
+C5 = 1/(S2233 −S2222)
+where the components of the Eshelby’s tensor Sijkl for the spherical inclusion (as shown in
+Appendix A.1) are derived from the following expression:
+Sijkl = −(1 −5νm)
+15(1 −νm)δijδkl + (4 −5νm)
+15(1 −νm)
+
+δikδjl + δilδjk
+
+(26)
+In order to express the eigenstrain in the spherical cavity in terms of the applied pres-
+sure P, the mechanical characteristics and dimensions of the cylinder, Equations (20)–(22)
+are replaced in Equations (23)–(25) to provide
+ϵ∗
+11 = 3
+2
+P
+Em
+r2
+i
+(r2e −r2
+i )(1 −νm)
+
+10r2
+e
+r2c
+ 1 + νm
+7 −5νm
+
++ 1
+
+(27)
+ϵ∗
+22 = 3
+2
+P
+Em
+r2
+i
+(r2e −r2
+i )(1 −νm)
+(28)
+ϵ∗
+33 = −3
+2
+P
+Em
+r2
+i
+(r2e −r2
+i )(1 −νm)
+
+10r2
+e
+r2c
+ 1 + νm
+7 −5νm
+
+−1
+
+(29)
+As indicated in Appendix A.2, the successive substitution of the eigenstrain expression
+ϵ∗
+ij given by Equations (27)–(29) in Formula (15) leads to the determination of the stress
+components around the cavity in the equators x1 = 0, x2 = 0 and x3 = 0. The solution is
+provided in terms of P, angle θ, νm and dimensions of the cylinder, as follows:
+-
+stress components in equator x1 = 0:
+σ11 = 3
+2 P
+r2
+i
+(r2e −r2
+i )
+
+10 r2
+e
+r2c
+(νm cos2θ −1)
+(−7 + 5νm)
++ 1
+
+(30)
+σ22 = 3
+2 P
+r2
+i
+(r2e −r2
+i ) sin2θ
+
+10 r2
+e
+r2c
+(cos2θ −νm)
+(−7 + 5νm) + 1
+
+(31)
+σ33 = 3
+2 P
+r2
+i
+(r2e −r2
+i ) cos2θ
+
+10 r2
+e
+r2c
+(cos2θ −νm)
+(−7 + 5νm) + 1
+
+(32)
+-
+stress components in equator x2 = 0:
+σ11 = 3
+2 P
+r2
+i
+(r2e −r2
+i ) sin2θ
+
+10 r2
+e
+r2c
+(2 cos2θ −1)
+(−7 + 5νm) + 1
+
+(33)
+σ22 = 3
+2 P
+r2
+i
+(r2e −r2
+i )
+
+10 r2
+e
+r2c
+νm (2 cos2θ −1)
+(−7 + 5νm) + 1
+
+(34)
+σ33 = 3
+2 P
+r2
+i
+(r2e −r2
+i ) cos2θ
+
+10 r2
+e
+r2c
+(2 cos2θ −1)
+(−7 + 5νm) + 1
+
+(35)
+
+Materials 2021, 14, 3057
+8 of 16
+-
+stress components in equator x3 = 0:
+σ11 = 3
+2 P
+r2
+i
+(r2e −r2
+i ) sin2θ
+
+10 r2
+e
+r2c
+(sin2θ −νm)
+(7 −5νm)
++ 1
+
+(36)
+σ22 = 3
+2 P
+r2
+i
+(r2e −r2
+i ) cos2θ
+
+10 r2
+e
+r2c
+(sin2θ −νm)
+(7 −5νm)
++ 1
+
+(37)
+σ33 = 3
+2 P
+r2
+i
+(r2e −r2
+i )
+
+10 r2
+e
+r2c
+(νm sin2θ −1)
+(7 −5νm)
++ 1
+
+(38)
+4. Factors of Stress Concentration around a Cavity within the Tube Wall
+In order to deduce an explicit form for Kt factors, position rc can be decomposed into
+two parts rc = re −∆, where ∆is the depth of the porosity within the cylinder wall. Thus,
+if the geometric ratio is considered as κ = re/t, re/rc ratio can be expressed as follows:
+re
+rc
+=
+κ
+κ −∆/t
+(39)
+By substituting Formula (39) into Equations (30)–(38), the stress components σ11,
+σ22, and σ33 within three meridians can be fully described in terms of νm, the angle θ, the
+dimensionless depth of the cavity (∆/t), and the geometric ratio κ of the cylinder. Therefore,
+-
+stress components in equator x1 = 0:
+σ11 = 3
+2
+σ0
+11
+
+1 +
+
+κ
+κ−(∆/t)
+2
+"
+10
+
+κ
+κ −(∆/t)
+2 (νm cos2θ −1)
+(−7 + 5νm)
++ 1
+#
+(40)
+σ22 = 3
+2σ0
+22 sin2θ
+"
+10
+
+κ
+κ −(∆/t)
+2 (cos2θ −νm)
+(−7 + 5νm) + 1
+#
+(41)
+σ33 = 3
+2
+σ0
+33
+
+1 −
+
+κ
+κ−(∆/t)
+2 cos2θ
+"
+10
+
+κ
+κ −(∆/t)
+2 (cos2θ −νm)
+(−7 + 5νm) + 1
+#
+(42)
+-
+stress components in equator x2 = 0:
+σ11 = 3
+2
+σ0
+11
+
+1 +
+
+κ
+κ−(∆/t)
+2 sin2θ
+"
+10
+
+κ
+κ −(∆/t)
+2 (2 cos2θ −1)
+(−7 + 5νm) + 1
+#
+(43)
+σ22 = 3
+2σ0
+22
+"
+10
+
+κ
+κ −(∆/t)
+2
+νm (2 cos2θ −1)
+(−7 + 5νm) + 1
+#
+(44)
+σ33 = 3
+2
+σ0
+33
+
+1 −
+
+κ
+κ−(∆/t)
+2 cos2θ
+"
+10
+
+κ
+κ −(∆/t)
+2 (2 cos2θ −1)
+(−7 + 5νm) + 1
+#
+(45)
+-
+stress components in equator x3 = 0:
+σ11 = 3
+2
+σ0
+11
+
+1 +
+
+κ
+κ−(∆/t)
+2sin2θ
+"
+10
+
+κ
+κ −(∆/t)
+2 (sin2θ −νm)
+(7 −5νm)
++ 1
+#
+(46)
+σ22 = 3
+2 σ0
+22cos2θ
+"
+10
+
+κ
+κ −(∆/t)
+2 (sin2θ −νm)
+(7 −5νm)
++ 1
+#
+(47)
+
+Materials 2021, 14, 3057
+9 of 16
+σ33 = 3
+2
+σ0
+33
+
+1 −
+
+κ
+κ−(∆/t)
+2
+"
+10
+
+κ
+κ −(∆/t)
+2 (νmsin2θ −1)
+(7 −5νm)
++ 1
+#
+(48)
+5. Numerical Validation of the Presented Methodology
+In order to validate the determination of stress components around the three main
+equators of a spherical cavity identiﬁed by Equations (40)–(48), linear-elastic stress analyses
+were performed using the ANSYS code. The proposed solutions are, thus, validated by
+means of a comparison with the results obtained by FEA. Figure 5 illustrates the geometry
+of the solid body used in the numerical analysis, in which the symmetry with respect to x, y,
+and z planes allowed reducing the numerical model to an eighth model. A ﬁne and mapped
+mesh (using solid-186 elements) is applied around the porosity, and a relatively coarse
+mesh for the remaining parts of the cylinder mesh is used as a transition to connect both
+zones. The following boundary conditions are applied to the eighth model: the movements
+are constrained in the x = 0, y = 0, and z = 0 planes. However, the model may only expand
+in the radial direction. The pressure of 14 MPa is applied to the entire inner surface of
+the numerical model. The material of the pipeline is carbon steel, whose elastic modulus
+Em = 225 GPa and Poisson module νm = 0.26. The radii of the tube are re = 155 mm and
+ri = 150 mm. The focus of this validation was speciﬁcally set on the determination of
+stresses around the main equators of a spherical cavity of radius ρ = 0.5 mm. The location
+of the ﬂaw is selected as a dimensionless depth ∆/t = 0.75 which is related to the highest
+multi-axial stress condition.
+Figure 5. A typical mesh in the pipe containing a spherical cavity: (a) depth of the ﬂaw on the
+thickness of the cylinder and (b) magniﬁcation of the area occupied by the spherical porosity.
+In order to achieve the results that are reliable when using the ﬁnite element method,
+a stress convergence study is carried out. The presented model is required to produce
+accurate stresses only at defect region; the role of all elements away from the defect region
+is only to represent the geometry and transmit the applied load. Therefore, local reﬁnement
+at the defect region is studied and the stresses of interest do not affect the stresses elsewhere.
+Figure 6 shows the results of the mesh convergence study. Note that the stress asymptotes
+about a mesh density of around 6500 elements. In the present paper, a mesh density of
+8000 elements is used, therefore it would be an appropriate element density to demonstrate
+the proposed numerical model.
+
+Materials 2021, 14, 3057
+10 of 16
+Figure 6. Convergence curve of principal stress σ11 at angle θ = π/2.
+Figure 7a–c compares the evolution of stress components σ11, σ22, and σ33, respectively,
+obtained with FEM, in equators x1 = 0, x2 = 0, and x3 = 0 with those obtained with
+Equations (40)–(48). The obtained results correspond to the internal pressure load of 14 MPa.
+Figure 8a–c shows the stress distribution and locations of the maximum values obtained.
+As it is shown below, the components of circumferential and axial stresses reached their
+maximum values at angles θ = π/2 and −π/2, while the axial stress component reaches its
+maximum value at angles θ = 0 and π. However, a comparison of the analytical estimates
+and the numerical values indicates a satisfactory agreement with a maximum difference of
++1.182%. Therefore, this comparison validates the determination of the stresses around the
+cavity incorporated in the cylinder.
+Figure 6. Cont.
+
+Materials 2021, 14, 3057
+11 of 16
+Figure 7. Variations of stress components around the spherical cavity: (a) equator x1 = 0, (b) equator
+x2 = 0, and (c) equator x3 = 0. Porosity radius ρ = 0.5 mm, dimensionless geometric ratio of the
+cylinder κ = 15.5, and dimensionless depth ∆/t = 0.75.
+As indicated above, π/2 and −π/2 are angles at which circumferential and radial
+stress are concentrated and reach the maximum values. However, Equations (40) and (44)
+can be reduced to provide expressions of Kt1 and Kt2, respectively, in the following form:
+Kt1 = 3
+2
+1
+
+1 +
+
+κ
+κ−(∆/t)
+2
+"
+10
+(7 −5νm)
+
+κ
+κ −(∆/t)
+2
++ 1
+#
+(49)
+Kt2 = 3
+2
+"
+10
+(7 −5νm)
+
+κ
+κ −(∆/t)
+2
+νm + 1
+#
+(50)
+
+Materials 2021, 14, 3057
+12 of 16
+Figure 8. Repartition of the components of stress around the spherical cavity and the stress values at
+θ = 0, π/2, and −π/2, (a) component of hoop stress σ11, (b) component of axial stress σ22, and (c)
+component of radial stress σ33.
+Similarly, the axial compressive stress reaches its maximum value at angles 0 and π.
+Thus, Kt3 stress concentration factor can be derived from Formula (48) to obtain
+Kt3 = 3
+2
+1
+
+1 −
+
+κ
+κ−(∆/t)
+2
+"
+10
+(5νm −7)
+
+κ
+κ −(∆/t)
+2
++ 1
+#
+(51)
+Tables 1 and 2 compare the results obtained from Equations (49)–(51) with the results
+of FEA for three materials with Poisson ratios νm = 0.25, 0.3, and 0.35. Two geometric ratios
+for κ have been taken into account: κ = 15.5 for a thin-walled cylinder and κ = 3.1 for a
+
+Materials 2021, 14, 3057
+13 of 16
+thick tube. For each geometric ratio κ, three various dimensionless porosity depths were
+examined ∆/t = 5 ρ/t, ∆/t = 0.5, and ∆/t = 1−5 ρ/t.
+Table 1. Comparison of analytical and ﬁnite element analysis (FEA) results of stress concentration
+factors (SCFs) near the cavity of radius of 0.5 mm and κ = 15.5.
+SCF
+∆/t
+Proposed Approach
+(Equations (49)–(51))
+FEA Results
+νm
+νm
+0.35
+0.3
+0.25
+0.35
+0.3
+0.25
+Kt1
+5ρ/t
+2.190
+2.124
+2.063
+2.181
+2.116
+2.056
+0.50
+2.201
+2.134
+2.073
+2.189
+2.124
+2.064
+1 −5ρ/t
+2.212
+2.144
+2.082
+2.217
+2.149
+2.087
+Kt2
+5ρ/t
+2.533
+2.345
+2.174
+2.520
+2.333
+2.162
+0.50
+2.568
+2.374
+2.196
+2.550
+2.358
+2.182
+1 −5ρ/t
+2.604
+2.404
+2.220
+2.601
+2.398
+2.213
+Kt3
+5ρ/t
+43.913
+39.855
+36.149
+43.155
+39.165
+35.516
+0.50
+22.881
+20.835
+18.967
+22.030
+20.094
+18.310
+1 −5ρ/t
+15.872
+14.496
+13.241
+15.661
+14.307
+13.066
+Table 2. Comparison of analytical and FEA results of SCFs near the porosity of radius of 0.5 mm and
+κ = 3.1.
+SCF
+∆/t
+Presented Solution
+(Equations (49)–(51))
+FEA Results
+νm
+νm
+0.35
+0.3
+0.25
+0.35
+0.3
+0.25
+Kt1
+5ρ/t
+2.190
+2.124
+2.063
+2.189
+2.125
+2.066
+0.50
+2.297
+2.220
+2.151
+2.304
+2.228
+2.158
+1 −5ρ/t
+2.416
+2.329
+2.249
+2.444
+2.355
+2.227
+Kt2
+5ρ/t
+2.533
+2.345
+2.174
+2.492
+2.305
+2.134
+0.50
+2.912
+2.663
+2.427
+2.909
+2.651
+2.414
+1 −5ρ/t
+3.579
+3.201
+2.857
+3.615
+3.232
+2.834
+Kt3
+5ρ/t
+43.913
+39.855
+36.149
+43.519
+39.463
+35.921
+0.50
+6.076
+5.638
+5.238
+5.980
+5.549
+5.154
+1 −5ρ/t
+4.115
+3.865
+3.636
+4.095
+3.845
+3.617
+The results reported in Tables 1 and 2 are for a spherical cavity of radius ρ = 0.5 mm
+and the internal pressure of 10 MPa. The results show that the SCFs are not constant for an
+incorporated ﬂaw and vary with both the porosity depth and the Poisson ratio, regardless
+of whether the cylinder geometric ratio is thin or thick. The variation of the SCF in the
+circumferential direction Kt1 remains slightly greater than 2, while in the axial direction, the
+Kt2 increases slightly with the depth and Poisson ratio νm; however, it is less than Kt3. With
+SCF in the radial direction Kt3 decreases rapidly with an increasing depth, and it can reach
+high levels from 43,913 to 36,149 when νm is within a range from 0.35 to 0.25. A comparison
+of the numerical and analytical estimate showed that SCFs ﬂuctuate around an average
+value ME = 100.4% with a coefﬁcient of variation COV = 0.424%. The comparison showed
+that a better agreement is provided by Equations (49)–(51) for a spherical cavity subjected to
+the multiaxial stress ﬁeld generated by the internal pressure. In addition, this methodology
+is reliable regardless of the porosity depth, cylinder size, and the material grade.
+6. Conclusions
+Although construction codes may accept a single ﬂaw or a cluster of pores in pressure
+vessels and pipe welds, these volumetric defects need to meet certain acceptability criteria
+
+Materials 2021, 14, 3057
+14 of 16
+ﬁrst of all. These acceptance levels are commonly made only to help engineers make the
+decision to accept or reject quality of welds, solely based on two parameters: a cavity
+diameter and a thickness of the tube wall. However, these criteria are not supposed to
+assess the stress concentration generated by a porosity embedded into the weld of a cylinder.
+If a ﬂaw in the weld more signiﬁcant than the quality levels of non-destructive control,
+rejection is not necessarily automatic and the detailed assessment can be applied. In the
+present paper, a method allowing determination of exact stress and the corresponding SCFs
+with the usage of the main equators of the spherical cavity has been applied. The proposed
+approach allows evaluating the SCFs in terms of three variables: the cylinder geometric
+ratio, the cavity depth, and the Poisson ratio. Thus, this solution has been validated on two
+types of a tubes with different geometric ratios, several Poisson ratios and various ﬂaw
+depths. The developed analytical methodology has provided the results that are in good
+agreement with the numerical ones.
+Author Contributions: M.A.: Conceptualization, Methodology, Software, Validation, Formal analy-
+sis, Writing—Original Draft, Writing—Review & Editing, Visualization; G.T.: Methodology, Software,
+Validation, Formal analysis, Resources, Supervision; M.W.: Writing—Review & Editing, Visualization,
+Supervision, Project management; D.D.: Software, Validation, Writing—Original Draft. All authors
+have read and agreed to the published version of the manuscript.
+Funding: This research was funded by the Warsaw University of Technology within the IDUB-Open
+Science Program.
+Institutional Review Board Statement: Not applicable.
+Informed Consent Statement: Not applicable.
+Data Availability Statement: All data generated or analyzed during this study are included in this
+published article.
+Conﬂicts of Interest: The authors declare no conﬂict of interest.
+Nomenclature
+ϵ∗
+ij(X)
+Eigenstrain
+Ωm,Ωi
+Domain occupied by the matrix and the inclusion, respectively
+Cm
+ijkl,Ci
+ijkl
+Elastic stiffness of the matrix and the inclusion
+σ0
+ij,ϵ0
+ij
+Applied stress and the corresponding deformation
+σd
+ij(X),ϵd
+ij(X)
+Total stress and the corresponding deformation
+σij(X),ϵij(X)
+Perturbation stress and the corresponding deformation
+Sklmn
+Fourth rank Elshby’s tensor
+∆σij
+Stress jump across the interface
+n
+Unit vector normal to the interface
+σ0
+ij,ϵ0
+ij
+Average applied stress and corresponding deformation
+σr
+Reference stress
+P
+Applied internal pressure
+ri,re
+Internal and external radius of the tube
+rC
+Cavity position with respect to the cylinder axis
+ρ
+Porosity radius
+νm,Em,µm
+Poisson ratio, Young and shear modulus of the cylinder
+νi,Ei,µi
+Poisson ratio, Young and shear modulus of the inclusion
+Kt
+Stress concentration factor
+κ
+Geometric ratio of the cylinder
+∆
+Cavity depth
+d
+Distance between two inclusions
+t
+Cylinder wall thickness
+
+Materials 2021, 14, 3057
+15 of 16
+Appendix A
+Appendix A.1. Expressions of the Coefﬁcients C0 to C5
+Using the Eshelby’s solution, the eigenstrain ϵ∗can be determined in terms of the
+components of the Eshelby’s tensor for a spherical cavity. However, the dimensionless con-
+stants C0 to C5, which appear in Equations (23)–(25), are found by solving and rearranging
+Formula (15) into the following form:
+ϵ∗= [S −I]−1ϵ0
+where the components of the Eshelby’s tensor are given as follows:
+S1111 = S2222 = S3333 = (7−5νm)
+15(1−νm)
+S1122 = S2233 = S3311 = (5νm−1)
+15(1−νm)
+Appendix A.2. Components of Normal Constraint σ11 across a Spherical Porosity
+The stresses around the cavity are given in the main equators x11, x22, and x33 by
+Equation (15). Thus, the expression of the circumferential stress component in the equator
+x11 can be deducted with
+σ11 = Cm
+1111
+−(Cm
+11mnϵ∗
+mnM11n1 n1 + Cm
+22mnϵ∗
+mnM12n2 n1 + Cm
+33mnϵ∗
+mnM13n3 n1) + ϵ∗
+11
++
+Cm
+1122[−(Cm
+11mnϵ∗
+mnM21n1 n2 + Cm
+22mnϵ∗
+mnM22n2 n2 + Cm
+33mnϵ∗
+mnM23n3 n2) + ϵ∗
+22]+
+Cm
+1133[−(Cm
+11mnϵ∗
+mnM31n1 n3 + Cm
+22mnϵ∗
+mnM32n2 n3 + Cm
+33mnϵ∗
+mnM33n3 n3) + ϵ∗
+33]
+where n1 = 0, n2 = cosθ, n3 = sinθ, and the stiffness tensors Cm
+ijkl are provided by the
+Formula (5). Therefore, the previous equation has the following form:
+σ11 = Cm
+1111ϵ∗
+11 + Cm
+1122
+−
+ Cm
+22mnϵ∗
+mnM22 cos2θ + Cm
+33mnϵ∗
+mnM23cosθsinθ
+ + ϵ∗
+22
++
+Cm
+1133
+−
+ Cm
+22mnϵ∗
+mnM32cosθsinθ + Cm
+33mnϵ∗
+mnM33 sin2θ
+ + ϵ∗
+33
+
+where the coefﬁcients M22, M23, M32 and M33 can be obtained from Equation (12):
+M22 =
+1
+µm
+h
+1 −
+n2n2
+2(1−νm)
+i
+M23 =
+1
+µm
+h
+−
+n2n3
+2(1−νm)
+i
+M32 =
+1
+µm
+h
+−
+n3n2
+2(1−νm)
+i
+M33 =
+1
+µm
+h
+1 −
+n3n3
+2(1−νm)
+i
+References
+1.
+Witek, M.; Uilhoorn, F. Inﬂuence of gas transmission network failure on security of supply. J. Nat. Gas Sci. Eng. 2021, 90.
+[CrossRef]
+2.
+Yu, W.; Song, S.; Li, Y.; Min, Y.; Huang, W.; Wen, K.; Gong, J. Gas supply reliability assessment of natural gas transmission pipeline
+systems. Energy 2018, 126, 853–870. [CrossRef]
+3.
+Witek, M. Possibilities of using X80, X100, X120 high strength steels for onshore gas transmission pipelines. J. Nat. Gas Sci. Eng.
+2015, 27, 374–384. [CrossRef]
+4.
+Witek, M. Structural Integrity of Steel Pipeline with Clusters of Corrosion Defects. Materials 2021, 14, 852. [CrossRef] [PubMed]
+5.
+Liu, X.; Xia, M.; Bolati, D.; Liu, J.; Zheng, Q.; Zhang, H. An ANN-based failure pressure prediction method for buried high-strength
+pipes with stray current corrosion defect. Energy Sci. Eng. 2019, 8, 248–259. [CrossRef]
+6.
+Singh, R. Weld defects and inspection. In Applied Welding Engineering: Processes, Codes, and Standards; Elsevier Inc.: Amsterdam,
+The Netherlands, 2016; pp. 229–243. [CrossRef]
+7.
+BS 7910 Guide to Methods for Assessing the Acceptability of Flaws in Metallic Structures; BSI Standards Publication: London, UK, 2015.
+[CrossRef]
+
+Materials 2021, 14, 3057
+16 of 16
+8.
+Anderson, T.L.; Osage, D.A. API 579: A comprehensive ﬁtness-for-service guide. Int. J. Press. Vessel. Pip. 2000, 77, 953–963.
+[CrossRef]
+9.
+Mura, R.; Ting, T.C.T. Micromechanics of Defects in Solids (2nd rev. ed.). J. Appl. Mech. 1989. [CrossRef]
+10.
+Eshelby, J.D. The determination of the elastic ﬁeld of an ellipsoidal inclusion, and related problems. Proc. R. Soc. A Math. Phys.
+Eng. Sci. 1957, 241, 376–396. [CrossRef]
+11.
+Eshelby, J.D. The elastic ﬁeld outside an ellipsoidal inclusion. Proc. R. Soc. A Math. Phys. Eng. Sci. 1959, 252, 561–569. [CrossRef]
+12.
+Christensen, R.M. Mechanics of Composite Materials, 1st ed.; Wiley-Interscience: New York, NY, USA, 1980. [CrossRef]
+13.
+Murakami, Y. Metal Fatigue—Effects of Small Defects and Nonmetallic Inclusions, 1st ed.; Elsevier Ltd.: Oxford, UK, 2002; p. 561.
+ISBN 0-08-044064.
+14.
+Nemat-Nasser, S.; Lori, M.; Datta, S.K. Micromechanics: Overall properties of heterogeneous materials. J. Appl. Mech. 1996.
+[CrossRef]
+15.
+Qu, J.; Cherkaoui, M. Inclusions and inhomogeneities. In Fundamentals of Micromechanics of Solids; Wiley: Hoboken, NJ, USA,
+2007; pp. 71–98. [CrossRef]
+16.
+Li, S.; Gao, X.L. Micromechanical homogenization theory. In Introduction to Micromechanics and Nanomechanics; World Scientiﬁc
+Publishing Co. Pte Ltd.: Singapore, 2013; pp. 77–141. [CrossRef]
+17.
+Moschovidis, Z.A.; Mura, T. Two-ellipsoidal inhomogeneities by the equivalent inclusion method. J. Appl. Mech. Trans. ASME
+1975, 42, 847–852. [CrossRef]
+18.
+Fond, C.; Riccardi, A.; Schirrer, R.; Montheillet, F. Mechanical interaction between spherical inhomogeneities: An assessment of a
+method based on the equivalent inclusion. Eur. J. Mech. A/Solids 2001, 20, 59–75. [CrossRef]
+19.
+Sabina, F.J.; Bravo-Castillero, J.; Guinovart-Díaz, R.; Rodríguez-Ramos, R.; Valdiviezo-Mijangos, O.C. Overall behavior of
+two-dimensional periodic composites. Int. J. Solids Struct. 2001. [CrossRef]
+20.
+Benedikt, B.; Lewis, M.; Rangaswamy, P. On elastic interactions between spherical inclusions by the equivalent inclusion method.
+Comput. Mater. Sci. 2006, 37, 380–392. [CrossRef]
+21.
+Ru, C.Q. Eshelby inclusion of arbitrary shape in an anisotropic plane or half-plane. Acta Mech. 2003, 160, 219–234. [CrossRef]
+22.
+Sun, Y.F.; Peng, Y.Z. Analytic solutions for the problems of an inclusion of arbitrary shape embedded in a half-plane. Appl. Math.
+Comput. 2003, 140, 105–113. [CrossRef]
+23.
+He, L.H.; Li, Z.R. Impact of surface stress on stress concentration. Int. J. Solids Struct. 2006, 43, 6208–6219. [CrossRef]
+24.
+Seo, K.; Mura, T. Elastic ﬁeld in a half space due to ellipsoidal inclusions with uniform dilatational eigenstrains. J. Appl. Mech.
+1979, 46, 568–572. [CrossRef]
+25.
+Mi, C.; Kouris, D. Stress concentration around a nanovoid near the surface of an elastic half-space. Int. J. Solids Struct. 2013,
+50, 2737–2748. [CrossRef]
+26.
+Mura, T.; Cheng, P.C. The elastic ﬁeld outside an ellipsoidal inclusion. J. Appl. Mech. 1977, 44, 591–594. [CrossRef]
+27.
+Timoshenko, S.; Goodier, J.N. Theory of Elasticity, 2nd ed.; McGraw-Hill: New York, NY, USA, 1951.

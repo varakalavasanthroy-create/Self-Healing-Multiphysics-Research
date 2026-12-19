@@ -1,0 +1,29 @@
+{
+  "user_authorization": "V06 section 4, limited opening-only methodology approval",
+  "case": "G01_C01_M1",
+  "Gate_6A_original": "REJECTED",
+  "opening_only_stationary_method": "ADMITTED_NUMERICALLY_IN_DEMONSTRATED_SCOPE",
+  "authoritative_load_relative_displacement_m": 1e-08,
+  "method_scope": "Intact coupled epoxy-shell-cavity model, traction-free stationary crack, finite epoxy interior front window, native equilibria at the demonstrated loading. Center 25 um axial half-width and 5.25 um radial support.",
+  "stationary_center_window_G_J_m2": 0.0008480453707979197,
+  "mesh_relative_change": 0.01919241906623764,
+  "fixed_field_relative_difference": 0.000846515930877564,
+  "amplitude_relative_change": 8.922606165643562e-06,
+  "saved_gap_scope": "Terminal nonnegative gaps verified in four independent variants, V04 in four unperturbed saved states and their interpolation. No observation of nonlinear states between the saves.",
+  "other_admissions": {
+    "pointwise_fracture": "UNQUALIFIED",
+    "nonlinear_contact": "UNQUALIFIED",
+    "Mode_II_III": "UNQUALIFIED",
+    "physical_crack_initiation": "MISSING_TARGET_CALIBRATION",
+    "propagation_or_rupture": "BLOCKED",
+    "production_CFD": "BLOCKED",
+    "experimental": "NONE"
+  },
+  "evidence_sha256": {
+    "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v05/G01_L1_NATIVE_AREA.json": "a921487298b4c687b00b1cf102419821075d025816d27933ed170f77cd4cad32",
+    "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v05/G01_L1_AREA_PLAN.json": "cf1398f0c06521b15e7056f52a2b5bc6b68370a2b98c1eb895c01fdc221f8b9a",
+    "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v05/MODE_I_ADMISSION_BASIS.md": "7a193b9b770b2f2fb116441b148b14d47704acabbec9d2fdfe46f798f9099dab",
+    "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v05/SCIENTIFIC_ADMISSION_STATUS.json": "d664f8eb9b7d3f0eca0f8dd373f5dec802b161cc4394dc769756f464638701b0",
+    "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v05/G01_ALONG_FRONT_WINDOW_SUMMARY.json": "883ed3afc74e21fde4d32a00c39f15329aebc8a0a99c60d33c4111acb9120a5e"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "command": [
+    "C:/Program Files/ANSYS Inc/v261/ansys/bin/winx64/ANSYS261.exe",
+    "-b",
+    "-smp",
+    "-np",
+    "2",
+    "-m",
+    "1024",
+    "-j",
+    "crack",
+    "-i",
+    "crack.inp",
+    "-o",
+    "solver.out"
+  ],
+  "cwd": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_06B\\CORRECTED_NATIVE_CONTACT_ATTEMPTS\\compression_s2_fkn1",
+  "input_sha256": "168656a74e1f65746c0fc4e4daf621f53200b63d6a964133e7b0730daad5da96",
+  "utc": "2026-11-16T11:11:50.305102+00:00",
+  "pid": 17760,
+  "exit_code": 0,
+  "errors": 0,
+  "warnings": 1544,
+  "status": "SOLVED_NOT_QUALIFIED"
+}

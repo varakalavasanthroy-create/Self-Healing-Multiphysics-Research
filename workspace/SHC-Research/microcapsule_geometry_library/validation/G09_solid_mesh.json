@@ -1,0 +1,86 @@
+[
+  {
+    "case": "G09",
+    "level": "coarse",
+    "dimension": 3,
+    "qualification": "NOT_SHELL_STRESS_OR_FRACTURE_QUALIFIED",
+    "status": "EXECUTED_PRELIMINARY",
+    "tetrahedra": 388309,
+    "minSICN": 0.031826371019790946,
+    "solids": 8,
+    "region_map": {
+      "CAPSULE_CORE": [
+        1,
+        2,
+        3
+      ],
+      "CAPSULE_SHELL": [
+        4,
+        5,
+        6
+      ],
+      "MATRIX_EPOXY": [
+        7,
+        8
+      ]
+    },
+    "shell_surface_target_mm": 0.0054,
+    "topology": "Shared OCC fragments; auxiliary crack sheets excluded; material names recovered from XAO by volume and centroid; review solver import"
+  },
+  {
+    "case": "G09",
+    "level": "medium",
+    "dimension": 3,
+    "qualification": "NOT_SHELL_STRESS_OR_FRACTURE_QUALIFIED",
+    "status": "EXECUTED_PRELIMINARY",
+    "tetrahedra": 1095897,
+    "minSICN": 0.016000455134603433,
+    "solids": 8,
+    "region_map": {
+      "CAPSULE_CORE": [
+        1,
+        2,
+        3
+      ],
+      "CAPSULE_SHELL": [
+        4,
+        5,
+        6
+      ],
+      "MATRIX_EPOXY": [
+        7,
+        8
+      ]
+    },
+    "shell_surface_target_mm": 0.0036,
+    "topology": "Shared OCC fragments; auxiliary crack sheets excluded; material names recovered from XAO by volume and centroid; review solver import"
+  },
+  {
+    "case": "G09",
+    "level": "fine",
+    "dimension": 3,
+    "qualification": "NOT_SHELL_STRESS_OR_FRACTURE_QUALIFIED",
+    "status": "EXECUTED_PRELIMINARY",
+    "tetrahedra": 2434310,
+    "minSICN": 0.10344682610940997,
+    "solids": 8,
+    "region_map": {
+      "CAPSULE_CORE": [
+        1,
+        2,
+        3
+      ],
+      "CAPSULE_SHELL": [
+        4,
+        5,
+        6
+      ],
+      "MATRIX_EPOXY": [
+        7,
+        8
+      ]
+    },
+    "shell_surface_target_mm": 0.0027,
+    "topology": "Shared OCC fragments; auxiliary crack sheets excluded; material names recovered from XAO by volume and centroid; review solver import"
+  }
+]

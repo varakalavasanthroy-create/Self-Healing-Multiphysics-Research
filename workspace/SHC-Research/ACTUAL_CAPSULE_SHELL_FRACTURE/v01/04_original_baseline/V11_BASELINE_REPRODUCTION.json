@@ -1,0 +1,27 @@
+{
+  "status": "PASS_ARCHIVED_NATIVE_REPLAY",
+  "hashes_verified": {
+    "file.rst": "1ca391359288cd61598557e3bb2e5772d76e240d9a94d7e35bddd4eb14e30bf4",
+    "solve.out": "ef26728672afc7eefda3805fcc09c13796b5075efc02d575bab7a4913cb722d7",
+    "ds.dat": "b4a9ec75f5245d034b43c39ed2985a1e1678ece6b45c2830c6a59b7503eb36b7",
+    "v09_hydro_readback.csv": "94859e0a1b7e6dbd2c0ae91f3cff9fdff2698ed5741a29e96e4dd0639d4e8538",
+    "v11_matrix_czm_results.csv": "4f9e96ab4aa903296edc14d7c04126c1487c6bd03eec23a64a1fd3cae303c86e",
+    "G01_MECHANICAL_NATIVE_SOLVE.log": "483cc530b3c82e48be12d55c4838178d6183cf2954346ea0b84b736b13f2097d"
+  },
+  "native_states": 5,
+  "native_epoxy_cohesive_elements": 211,
+  "HSFLD242": 3702,
+  "terminal": {
+    "set": 5,
+    "pseudo_time_s": 1.0,
+    "applied_support_separation_m": 4.999999999999998e-08,
+    "top_reaction_N": 0.04113697994297956,
+    "bottom_reaction_N": -0.04113697994297956,
+    "matrix_cohesive_peak_normal_traction_Pa": 14369299.0,
+    "maximum_raw_cohesive_damage_energy": 0,
+    "cavity_absolute_pressure_Pa_conditional": 44978.6301200997,
+    "native_cavity_volume_m3": 2.8658783245844e-12,
+    "indexed_projected_crack_opening_m": 4.388401475026252e-08
+  },
+  "method": "Direct native RST displacement and reactions and native cohesive and cavity field exports. No Mechanical rerun."
+}

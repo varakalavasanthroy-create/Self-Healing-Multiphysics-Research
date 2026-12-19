@@ -1,0 +1,175 @@
+{
+  "status": "FAILED_FIXED_TOPOLOGY",
+  "scope": "Uniform-pressure fixed-topology closed cavity with prescribed walls and a finite starting slit. No fracture, physical wetting or G01 production admission.",
+  "metrics": {
+    "zero_flow_abs_max_kg_s": 0.0,
+    "relative_native_mass_drift": null,
+    "reference_native_volume_relative_error": 2.661944331627808e-08,
+    "delta_volume_relative_error_vs_exact_max_abs_delta": 0.00591852890783305,
+    "pressure_max_absolute_EOS_error_Pa": 0.3823149222112079,
+    "reaction_relative_max_error_vs_peak_gauge_force": 0.00010063211927921286,
+    "work_branch_relative_error_vs_gauge_potential": 0.00018256443130975215,
+    "closed_cycle_work_relative_to_peak_gauge_potential": 4.040190654349749e-05,
+    "max_native_solver_errors": 0
+  },
+  "checks": {
+    "zero_flow_abs_max_kg_s": true,
+    "relative_native_mass_drift": false,
+    "reference_native_volume_relative_error": true,
+    "delta_volume_relative_error_vs_exact_max_abs_delta": false,
+    "pressure_max_absolute_EOS_error_Pa": true,
+    "reaction_relative_max_error_vs_peak_gauge_force": true,
+    "work_branch_relative_error_vs_gauge_potential": true,
+    "closed_cycle_work_relative_to_peak_gauge_potential": true,
+    "max_native_solver_errors": true,
+    "all_native_substeps": true,
+    "pressure_and_reaction_signs": true,
+    "no_topology_change": true,
+    "native_has_project_archive": true
+  },
+  "opening_endpoint": {
+    "time": 0.4,
+    "tip_stroke_m": 3e-08,
+    "native_pressure_gauge_Pa": -3798.75533235351,
+    "reference_gauge_pressure_Pa": -3799.1341625579516,
+    "native_reaction_N": 2.27925319941211e-06,
+    "reference_reaction_N": 2.279480497534771e-06,
+    "native_cavity_volume_m3": 2.80025807229689e-12,
+    "reference_cavity_volume_m3": 2.800258e-12,
+    "native_absolute_pressure_Pa": 97526.24466764649,
+    "integrated_native_reaction_work_J": 3.444986698796153e-14,
+    "reference_gauge_potential_J": 3.445615745675274e-14
+  },
+  "closing_endpoint": {
+    "time": 0.8,
+    "tip_stroke_m": -2e-08,
+    "native_pressure_gauge_Pa": 2631.6744126008,
+    "reference_gauge_pressure_Pa": 2631.402357444371,
+    "native_reaction_N": -1.57900464756048e-06,
+    "reference_reaction_N": -1.5788414144666225e-06,
+    "native_cavity_volume_m3": 2.8002279314765e-12,
+    "reference_cavity_volume_m3": 2.800228e-12,
+    "native_absolute_pressure_Pa": 103956.6744126008,
+    "integrated_native_reaction_work_J": 1.571419041001913e-14,
+    "reference_gauge_potential_J": 1.5708713928278147e-14
+  },
+  "physical_G01_gate_promoted": false,
+  "failed_or_unobservable": {
+    "relative_native_mass_drift": "UNOBSERVABLE_ZERO_RECORDED_NATIVE_MASS",
+    "delta_volume_relative_error_vs_exact_max_abs_delta": "FAIL_REPORTED_VOLUME_PRECISION_INSUFFICIENT"
+  },
+  "recorded_zero_native_boundary_mass_flow_kg_s_is_not_a_measurement_of_stored_mass": true,
+  "historical_or_downstream_gate_changes": [],
+  "native_evidence": [
+    {
+      "path": "FROZEN_NATIVE_ACCEPTANCE.json",
+      "bytes": 3294,
+      "sha256": "d53a327ea8a6d7f2f21624a95f483192fc3de72269e31729760716454db6c780"
+    },
+    {
+      "path": "MECHANICAL_FINAL_PREVIEW.dat",
+      "bytes": 15973,
+      "sha256": "420986928b8d59a870c8842744a2ada2d7563b3e66544518ad8d553c59393b76"
+    },
+    {
+      "path": "MECHANICAL_NATIVE_SOLVE.log",
+      "bytes": 655,
+      "sha256": "e40bc5de7a719e242251cb61207cadf8746f65c409efc64979b97a5d9f893acc"
+    },
+    {
+      "path": "V11_NATIVE_HSFLD_ORIENTATION.json",
+      "bytes": 560,
+      "sha256": "a367460da9799e4ef0d05affc588d3cca4e94f771ab548dcde8bc2858045170c"
+    },
+    {
+      "path": "NATIVE_VOLUME_MASS_DIAGNOSTIC.json",
+      "bytes": 1214,
+      "sha256": "e235e6f4ae01efe2236c9e57ea9cfcfd68e4754d44e960209add263222e66a69"
+    },
+    {
+      "path": "Sealed_Blind_Slit_files/dp0/SYS-1/MECH/solve.out",
+      "bytes": 39395,
+      "sha256": "b6f1b9fb781c804e6057d669ebefd4ebf585dbb846bac44a1329dd477c149071"
+    },
+    {
+      "path": "Sealed_Blind_Slit_files/dp0/SYS-1/MECH/file0.err",
+      "bytes": 944,
+      "sha256": "929b2ed1e38ef0ca6029f03c9cf42d967af8371766b7c924337883f0f0dff791"
+    },
+    {
+      "path": "Sealed_Blind_Slit_files/dp0/SYS-1/MECH/ds.dat",
+      "bytes": 15958,
+      "sha256": "74607945b7ca70cff87e1c457e7d40ae1ffcb64ab6ee1fba420ad70307c9d28c"
+    },
+    {
+      "path": "retry_inward/FROZEN_NATIVE_ACCEPTANCE.json",
+      "bytes": 3711,
+      "sha256": "8f6ecdbfafc41e6bb3a2b876382f896f5bf4346c969f3b74d2bd3e7ee22bef4a"
+    },
+    {
+      "path": "retry_inward/MECHANICAL_PRE_SOLVE_RECEIPT.json",
+      "bytes": 463,
+      "sha256": "6e28de7f618cbde6a682da9ff6c19a9f5083dbca7a38a3668d093a6388635fd5"
+    },
+    {
+      "path": "retry_inward/MECHANICAL_FINAL_PREVIEW.dat",
+      "bytes": 16025,
+      "sha256": "447a8f4e5fdb18ddeea46c8b9e8bc8e4c434027dc102aabe71accce015aeadf1"
+    },
+    {
+      "path": "retry_inward/MECHANICAL_NATIVE_SOLVE.log",
+      "bytes": 344,
+      "sha256": "c3bd9a5ecd988045ac5f7f188b23597a9019dac1e4cde5e3fd9b485f2704d735"
+    },
+    {
+      "path": "retry_inward/WORKBENCH_NATIVE_EXECUTION.log",
+      "bytes": 103,
+      "sha256": "9185aa6910261b6cc7df3471aabc1872bf04aa597803ca1c3970f6e55adbe7fe"
+    },
+    {
+      "path": "retry_inward/Sealed_Blind_Slit.wbpj",
+      "bytes": 57438,
+      "sha256": "3635071be3f7117abf8c6203c6b5034086fbc39e08e164233ab5e9fbe000c47c"
+    },
+    {
+      "path": "retry_inward/Sealed_Blind_Slit.wbpz",
+      "bytes": 227338,
+      "sha256": "f32d84398a4bd2a2de7f340210ca53f06d88cd40860ed2be27ee68b97a5f02ce"
+    },
+    {
+      "path": "retry_inward/NATIVE_CAVITY_PRESSURE_WORK_COMPARISON.csv",
+      "bytes": 7786,
+      "sha256": "5b878120a8459bb6fdc72c57a56a75cefac20c8fe29d07b0e5d69c6c095dfa5e"
+    },
+    {
+      "path": "retry_inward/NATIVE_CAVITY_VERIFICATION.json",
+      "bytes": 3048,
+      "sha256": "ee632cfaadaab75e026b619eb9a4717ac706a776ec32a40813b377b4648ce397"
+    },
+    {
+      "path": "retry_inward/Sealed_Blind_Slit_files/dp0/SYS-1/MECH/solve.out",
+      "bytes": 96854,
+      "sha256": "e93323389b1891dd06adacfdf1848f197b1dd34ec0023310ffc7add94ca083a8"
+    },
+    {
+      "path": "retry_inward/Sealed_Blind_Slit_files/dp0/SYS-1/MECH/file0.err",
+      "bytes": 706,
+      "sha256": "e7461919bbe61be847ffc17971a605bf934209647d5a662ad8e5bf180e514e4a"
+    },
+    {
+      "path": "retry_inward/Sealed_Blind_Slit_files/dp0/SYS-1/MECH/ds.dat",
+      "bytes": 16010,
+      "sha256": "b0deb806532bf544bf304d27708d63f9e411bbc8fe0cd194fbee79661ae8af8e"
+    },
+    {
+      "path": "retry_inward/Sealed_Blind_Slit_files/dp0/SYS-1/MECH/file.rst",
+      "bytes": 720896,
+      "sha256": "76b223867137bcecdd2976e7b6e0f505205a405d1b3eecdcd1009909136e84fe"
+    },
+    {
+      "path": "retry_inward/Sealed_Blind_Slit_files/dp0/SYS-1/MECH/sealed_slit_native.csv",
+      "bytes": 7736,
+      "sha256": "240b9af3264a25f578574d4f9d5d03edff22267c1180bd7c3dfc01769f5a81b3"
+    }
+  ]
+}

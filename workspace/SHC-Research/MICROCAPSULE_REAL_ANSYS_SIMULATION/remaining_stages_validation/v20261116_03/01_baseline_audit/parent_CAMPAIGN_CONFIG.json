@@ -1,0 +1,67 @@
+{
+  "study_id": "controlled_three_grid_20261116_02",
+  "status": "PREPARED_NOT_LAUNCHED",
+  "physics": "Same prescribed-open180um capsule,1.8um shell,10um crack,20um left gas opening;970kg/m3,.004Pa s,.032N/m,60deg. No material law changes.",
+  "dt_s": 1.5e-09,
+  "steps": 6000,
+  "common_end_time_s": 9e-06,
+  "cadence": 100,
+  "processors": 2,
+  "max_iter": 400,
+  "retry_count": 0,
+  "cases": [
+    {
+      "case_id": "CFD01_L1_A01",
+      "level": 1,
+      "cells": 14981,
+      "minSICN": 0.7403627797035706,
+      "min_edge_m": 3.3957027268238525e-07,
+      "capillary_dt_screen_s": 7.774821519184682e-09,
+      "mesh_input_sha256": {
+        "CFD01_fluent.msh": "473091c5ce28bd0bd3bc50aec45c8cb2a37184371db1faac76a9824519408d01",
+        "geometry.json": "1560d05a837f5a4351409755dcb645d1aa63189424b6b44160c299834c30576c",
+        "topology.npz": "aff6a6a24b0a6d065439ac95dcf8bc153309f8848ed0505c9af04800f834b3e3"
+      },
+      "source_mesh": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\07_fluent_meshes\\CFD01_L1"
+    },
+    {
+      "case_id": "CFD01_L2_A01",
+      "level": 2,
+      "cells": 33449,
+      "minSICN": 0.6686698306454514,
+      "min_edge_m": 2.3610837051000402e-07,
+      "capillary_dt_screen_s": 4.507783077757794e-09,
+      "mesh_input_sha256": {
+        "CFD01_fluent.msh": "86b315c5239588a61dcb6b72d5b5751ad20bb05a8bb1bb25a3985d045520690a",
+        "geometry.json": "e6168f40f3eb2575393ae776c45f5efacc7b50f6544a7716fc578d681ab52a46",
+        "topology.npz": "342a02df0d38ac79d3bcdbad1bd817d3fd4bc96285ef65f17afbddc1620514b6"
+      },
+      "source_mesh": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\remaining_stages_validation\\v20261116_02\\07_numerical_verification\\controlled_spatial_preparation\\07_fluent_meshes\\CFD01_L2"
+    },
+    {
+      "case_id": "CFD01_L3_A01",
+      "level": 3,
+      "cells": 75273,
+      "minSICN": 0.6943140458627298,
+      "min_edge_m": 1.314940578788924e-07,
+      "capillary_dt_screen_s": 1.8735061570100472e-09,
+      "mesh_input_sha256": {
+        "CFD01_fluent.msh": "4942192cd6e48f0ccfd5772be7d6177e4cd314d43ac46f1c5779fe5057655d95",
+        "geometry.json": "a413bb3735490e2eeae7c68fb83445c59d65c62e8eecb69ca84b1f39bbb533dc",
+        "topology.npz": "1f8759fbbfb43982c0199aeae23149e11f59fa4a394ec15449518de04a77b60e"
+      },
+      "source_mesh": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\remaining_stages_validation\\v20261116_02\\07_numerical_verification\\controlled_spatial_preparation\\07_fluent_meshes\\CFD01_L3"
+    }
+  ],
+  "original_native_adapter": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\scripts\\run_capsule_native.py",
+  "original_adapter_sha256": "2321585f6f8c9e92d237533184ce64b9cf88359c7a678dfc12e7016f207b2650",
+  "derived_adapter_sha256": "3d317119e498ce649bdf2e398d4a77ceccd20000b31686efc8de4ef076b2fe9c",
+  "adapter_changes": [
+    "New output root only",
+    "Admit reviewed level3 mesh",
+    "Extend bounded steps5000->6000 solely to reach9us at common1.5ns below finest capillary screen",
+    "Read/assert native angle units without changing its intended value",
+    "Add diagnostic phase face-flux sampling each time step; no evolved field edits"
+  ],
+  "interpretation": "Controlled finite-time spatial sensitivity study. Original4um gate and30us baseline remain unchanged. No numerical/physical convergence claim before results. Temporal convergence remains a separate study."
+}

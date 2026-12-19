@@ -1,0 +1,10 @@
+{
+  "parent_sha256": "ed4bf075131424ac59e81be045e8c9c78be6c3004d3607a7a43f6b9b3ac9bb2b",
+  "deck_sha256": "a19ce2459d95dc102be4e30eeb8971fc95c97ef9da1f30bf91b13361181d5226",
+  "only_change": "Force unit N -> MN: E numeric3.4e9 ->3400 MN/m2. Geometry,meter displacements,FTOLN,FKN,BCs unchanged.",
+  "force_unit_N": 1000000.0,
+  "pressure_to_Pa": 1000000.0,
+  "energy_to_J": 1000000.0,
+  "raw_stress_header_caveat": "Inherited labels _Pa in raw native stress export are overridden by this explicit MN/m2 schema; apply1e6 for SI. Raw contact pressure is MN/m2.",
+  "criteria_sha256": "d1fa7f7cc8d9e5eb0abcbe885ad2ff6855ac6bfdf0694870938b722c342623ce"
+}

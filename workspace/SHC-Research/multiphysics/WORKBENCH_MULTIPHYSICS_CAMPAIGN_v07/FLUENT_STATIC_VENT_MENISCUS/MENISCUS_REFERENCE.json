@@ -1,0 +1,29 @@
+{
+  "classification": "Independent stationary wetting-slug fixture on the unchanged full A03 native geometry.",
+  "physical_distinction": "Finite liquid volume only in the straight vent, with gas on both sides at original 0 Pa outlets. Production checkpoint remains unchanged.",
+  "fields": {
+    "planar_dimension": 2,
+    "wall_contact_angle_rad": 1.0471975511965976,
+    "surface_tension_N_m": 0.032,
+    "vent_height_m": 2e-05,
+    "historical_crack_height_m": 1e-05,
+    "arc_radius_m": 1.9999999999999998e-05,
+    "uniform_liquid_gauge_Pa": -1600.0000000000002,
+    "gas_minus_liquid_Pa": 1600.0000000000002,
+    "straight_crack_gas_minus_liquid_Pa": 3200.0000000000005,
+    "fluid_wall_contact_x_m": [
+      -0.000133,
+      -0.000102
+    ],
+    "meniscus_centreline_x_m": [
+      -0.0001303205080756888,
+      -0.00010467949192431123
+    ]
+  },
+  "mesh_cells": 14981,
+  "mixed_initial_cells": 64,
+  "geometric_liquid_area_per_unit_depth_m2": 5.475311410351368e-10,
+  "initialized_liquid_area_per_unit_depth_m2": 5.475311410351366e-10,
+  "mesh_sha256": "aff6a6a24b0a6d065439ac95dcf8bc153309f8848ed0505c9af04800f834b3e3",
+  "v06_boundary_receipt_sha256": "0a2fa27ad4b6c94229c354469dee75240b4df4a10dd2ab6af5cdf03a40ca113c"
+}

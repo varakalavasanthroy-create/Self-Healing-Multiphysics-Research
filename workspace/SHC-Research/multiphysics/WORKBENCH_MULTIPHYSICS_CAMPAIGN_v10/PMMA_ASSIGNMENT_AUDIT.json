@@ -1,0 +1,336 @@
+{
+  "one_project_target": {
+    "matrix": "epoxy",
+    "shell": "PMMA",
+    "proposed_original_healing_agent": "DCPD",
+    "nominal_capsule_outer_diameter_m": 0.00018,
+    "nominal_capsule_shell_thickness_m": 1.8e-06,
+    "nominal_liquid_bulk_modulus_Pa": 1500000000.0,
+    "physical_material_calibration": "NOT_IDENTIFIED"
+  },
+  "input_deck_scope": "V01 through V09 Workbench project and archived G01 companion native input files, plus original G01 legacy decks and capsule named-scope geometry assets. Repeated identical staged files are listed by distinct SHA-pinned path.",
+  "retained_g01_native_and_review_input_files": 61,
+  "distinct_material_confirmed_input_hashes": 31,
+  "by_campaign": {
+    "V03": 1,
+    "V04": 4,
+    "V05": 10,
+    "V06": 10,
+    "V07": 12,
+    "V08": 5,
+    "V09": 4,
+    "ARCHIVED_G01": 15
+  },
+  "classified_benchmark_decks": [
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02/Stage6_Workbench_V02_files/dp0/SYS-1/MECH/ds.dat",
+      "campaign": "V02",
+      "scope": "separate homogeneous verification deck or no G01 capsule assignment"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02/Stage6_Workbench_V02_files/dp0/SYS-3/MECH/ds.dat",
+      "campaign": "V02",
+      "scope": "separate homogeneous verification deck or no G01 capsule assignment"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02/Stage6_Workbench_V02_files/dp0/SYS-4/MECH/ds.dat",
+      "campaign": "V02",
+      "scope": "separate homogeneous verification deck or no G01 capsule assignment"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v03/G01_Mode_I_V03_files/dp0/SYS-1/MECH/ds.dat",
+      "campaign": "V03",
+      "scope": "separate homogeneous verification deck or no G01 capsule assignment"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v03/G01_Mode_I_V03_files/dp0/SYS-3/MECH/ds.dat",
+      "campaign": "V03",
+      "scope": "separate homogeneous verification deck or no G01 capsule assignment"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v03/G01_Mode_I_V03_files/dp0/SYS-4/MECH/ds.dat",
+      "campaign": "V03",
+      "scope": "separate homogeneous verification deck or no G01 capsule assignment"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04/G01_Mode_I_V04_files/dp0/SYS-1/MECH/ds.dat",
+      "campaign": "V04",
+      "scope": "separate homogeneous verification deck or no G01 capsule assignment"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04/G01_Mode_I_V04_files/dp0/SYS-3/MECH/ds.dat",
+      "campaign": "V04",
+      "scope": "separate homogeneous verification deck or no G01 capsule assignment"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04/G01_Mode_I_V04_files/dp0/SYS-4/MECH/ds.dat",
+      "campaign": "V04",
+      "scope": "separate homogeneous verification deck or no G01 capsule assignment"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04/G01_V04_Energy_Check_files/dp0/SYS-1/MECH/ds.dat",
+      "campaign": "V04",
+      "scope": "separate homogeneous verification deck or no G01 capsule assignment"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04/G01_V04_Energy_Check_files/dp0/SYS-3/MECH/ds.dat",
+      "campaign": "V04",
+      "scope": "separate homogeneous verification deck or no G01 capsule assignment"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04/G01_V04_Energy_Check_files/dp0/SYS-4/MECH/ds.dat",
+      "campaign": "V04",
+      "scope": "separate homogeneous verification deck or no G01 capsule assignment"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v05/G01_Mode_I_V05_files/dp0/SYS-1/MECH/ds.dat",
+      "campaign": "V05",
+      "scope": "separate homogeneous verification deck or no G01 capsule assignment"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v05/G01_Mode_I_V05_files/dp0/SYS-3/MECH/ds.dat",
+      "campaign": "V05",
+      "scope": "separate homogeneous verification deck or no G01 capsule assignment"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v05/G01_Mode_I_V05_files/dp0/SYS-4/MECH/ds.dat",
+      "campaign": "V05",
+      "scope": "separate homogeneous verification deck or no G01 capsule assignment"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/G01_Mode_I_V06_files/dp0/SYS-1/MECH/ds.dat",
+      "campaign": "V06",
+      "scope": "separate homogeneous verification deck or no G01 capsule assignment"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/G01_Mode_I_V06_files/dp0/SYS-3/MECH/ds.dat",
+      "campaign": "V06",
+      "scope": "separate homogeneous verification deck or no G01 capsule assignment"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/G01_Mode_I_V06_files/dp0/SYS-4/MECH/ds.dat",
+      "campaign": "V06",
+      "scope": "separate homogeneous verification deck or no G01 capsule assignment"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/G01_Mode_I_V07_files/dp0/SYS-1/MECH/ds.dat",
+      "campaign": "V07",
+      "scope": "separate homogeneous verification deck or no G01 capsule assignment"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/G01_Mode_I_V07_files/dp0/SYS-3/MECH/ds.dat",
+      "campaign": "V07",
+      "scope": "separate homogeneous verification deck or no G01 capsule assignment"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/G01_Mode_I_V07_files/dp0/SYS-4/MECH/ds.dat",
+      "campaign": "V07",
+      "scope": "separate homogeneous verification deck or no G01 capsule assignment"
+    }
+  ],
+  "native_projects_and_archives": [
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02/Stage6_Workbench_V02.wbpj",
+      "bytes": 98819,
+      "sha256": "dfe7563d35a57439fa70cc923f003aa47ac7c00234e28ee55daaf7d6a6ff75db",
+      "campaign": "V02",
+      "native_g01_capsule_part": false,
+      "status": "NO_G01_CAPSULE_IN_PROJECT"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02/Stage6_Workbench_V02.wbpz",
+      "bytes": 58627339,
+      "campaign": "V02",
+      "archive_listing_entries": 57,
+      "native_g01_capsule_part": false,
+      "status": "ARCHIVE_MEMBER_INDEX_READ; NO_RESULT_MODIFICATION"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02/Stage6_Workbench_V02_Final.wbpz",
+      "bytes": 106187787,
+      "campaign": "V02",
+      "archive_listing_entries": 66,
+      "native_g01_capsule_part": false,
+      "status": "ARCHIVE_MEMBER_INDEX_READ; NO_RESULT_MODIFICATION"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v03/G01_Mode_I_V03.wbpj",
+      "bytes": 128527,
+      "sha256": "5661b1c8c87bbc50a31e13e1a92a9b494f85b93b6035ad3670ada45359c84840",
+      "campaign": "V03",
+      "native_g01_capsule_part": true,
+      "status": "G01_MATERIAL_READ_FROM_COMPANION_DECKS"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v03/G01_Mode_I_V03.wbpz",
+      "bytes": 152736762,
+      "campaign": "V03",
+      "archive_listing_entries": 78,
+      "native_g01_capsule_part": true,
+      "status": "ARCHIVE_MEMBER_INDEX_READ; NO_RESULT_MODIFICATION"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v03/G01_Mode_I_V03_Reviewed.wbpz",
+      "bytes": 152745509,
+      "campaign": "V03",
+      "archive_listing_entries": 79,
+      "native_g01_capsule_part": true,
+      "status": "ARCHIVE_MEMBER_INDEX_READ; NO_RESULT_MODIFICATION"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04/G01_Mode_I_V04.wbpj",
+      "bytes": 131411,
+      "sha256": "1a69b1e5799e68a3d2a45c84b3c70ad17361e9cd12b738ef58e5e061c4feb1dd",
+      "campaign": "V04",
+      "native_g01_capsule_part": true,
+      "status": "G01_MATERIAL_READ_FROM_COMPANION_DECKS"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04/G01_Mode_I_V04.wbpz",
+      "bytes": 752170753,
+      "campaign": "V04",
+      "archive_listing_entries": 97,
+      "native_g01_capsule_part": true,
+      "status": "ARCHIVE_MEMBER_INDEX_READ; NO_RESULT_MODIFICATION"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04/G01_V04_Energy_Check.wbpj",
+      "bytes": 135913,
+      "sha256": "ece2d39912e5a690e1966f4257d469f91979da2f502cf0dad0b261c2b5d053b3",
+      "campaign": "V04",
+      "native_g01_capsule_part": true,
+      "status": "G01_MATERIAL_READ_FROM_COMPANION_DECKS"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04/G01_V04_Energy_Check.wbpz",
+      "bytes": 1690923415,
+      "campaign": "V04",
+      "archive_listing_entries": 131,
+      "native_g01_capsule_part": true,
+      "status": "ARCHIVE_MEMBER_INDEX_READ; NO_RESULT_MODIFICATION"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v05/G01_Mode_I_V05.wbpj",
+      "bytes": 144941,
+      "sha256": "eec76068620ac50fc489f40d465c1c920d648449f1cf90972ab928c4b89aa72e",
+      "campaign": "V05",
+      "native_g01_capsule_part": true,
+      "status": "G01_MATERIAL_READ_FROM_COMPANION_DECKS"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v05/G01_Mode_I_V05.wbpz",
+      "bytes": 4812684263,
+      "campaign": "V05",
+      "archive_listing_entries": 199,
+      "native_g01_capsule_part": true,
+      "status": "ARCHIVE_MEMBER_INDEX_READ; NO_RESULT_MODIFICATION"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/G01_Mode_I_V06.wbpj",
+      "bytes": 149735,
+      "sha256": "8e253d23523a85a3fc8e5cf2f8c4dd3b937874fc1fdc727d2dfdacbb1e89b975",
+      "campaign": "V06",
+      "native_g01_capsule_part": true,
+      "status": "G01_MATERIAL_READ_FROM_COMPANION_DECKS"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/G01_Mode_I_V06.wbpz",
+      "bytes": 5851206936,
+      "campaign": "V06",
+      "archive_listing_entries": 233,
+      "native_g01_capsule_part": true,
+      "status": "ARCHIVE_MEMBER_INDEX_READ; NO_RESULT_MODIFICATION"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/G01_Mode_I_V07.wbpj",
+      "bytes": 154991,
+      "sha256": "7a2f1080801a2dbffbd0cc70c4e0a31a937579dd6c30d00bfa5cf540235ece5d",
+      "campaign": "V07",
+      "native_g01_capsule_part": true,
+      "status": "G01_MATERIAL_READ_FROM_COMPANION_DECKS"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/G01_Mode_I_V07.wbpz",
+      "bytes": 7002550643,
+      "campaign": "V07",
+      "archive_listing_entries": 270,
+      "native_g01_capsule_part": true,
+      "status": "ARCHIVE_MEMBER_INDEX_READ; NO_RESULT_MODIFICATION"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v08/G01_Mode_I_V08.wbpj",
+      "bytes": 58709,
+      "sha256": "294ffaba2da4024dfb2657049bb284e3b90a9ffd81ddf4dab9ac725eec1086bd",
+      "campaign": "V08",
+      "native_g01_capsule_part": true,
+      "status": "G01_MATERIAL_READ_FROM_COMPANION_DECKS"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v08/G01_Mode_I_V08.wbpz",
+      "bytes": 240828773,
+      "campaign": "V08",
+      "archive_listing_entries": 33,
+      "native_g01_capsule_part": true,
+      "status": "ARCHIVE_MEMBER_INDEX_READ; NO_RESULT_MODIFICATION"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/G01_Mode_I_V09.wbpj",
+      "bytes": 58699,
+      "sha256": "3bd63fc904f3aded743b0874f624920529dc18d94f7e49ef378d174079371d71",
+      "campaign": "V09",
+      "native_g01_capsule_part": true,
+      "status": "G01_MATERIAL_READ_FROM_COMPANION_DECKS"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/G01_Mode_I_V09.wbpz",
+      "bytes": 283356153,
+      "campaign": "V09",
+      "archive_listing_entries": 32,
+      "native_g01_capsule_part": true,
+      "status": "ARCHIVE_MEMBER_INDEX_READ; NO_RESULT_MODIFICATION"
+    }
+  ],
+  "historical_core_bulk_modulus_Pa_observed": [
+    1500000000.0,
+    2000000000.0
+  ],
+  "named_scope_assets_without_assignment": 12,
+  "legacy_dof_notes": {
+    "V01": "Verified reopening reuses legacy G01 L0_A03 results.",
+    "V02": "Contact benchmark Workbench project has no G01 capsule body. G01 output references the archived legacy case.",
+    "V03": "G01 review imports two solid bodies, with capsule shell connected to MAT2. Authoritative full cavity solution is the legacy source.",
+    "V04_to_V07": "Native G01 coupled or perturbed decks retain the intended PMMA linear elastic fingerprint.",
+    "V08": "Native fully filled 1.5 GPa liquid with the preserved PMMA shell.",
+    "V09": "Native conditional PVDATA gas sensitivity with the preserved PMMA shell. Nominal liquid basis remains 1.5 GPa."
+  },
+  "evidence": [
+    {
+      "path": "models/analytical-v1/engineering_enhancement/framework/formulation/open_formulation.json",
+      "bytes": 827,
+      "sha256": "dd62869f3cba8e9fbf35bedf8280025b136379f224613e9eebbed13d57d38636"
+    },
+    {
+      "path": "models/analytical-v1/engineering_enhancement/corrected_model/config/ProjectConfig.m",
+      "bytes": 12018,
+      "sha256": "55301b1d761d28f17296275f28fbd8c6e0d3923ff5f6fd7fdae744571fdc716e"
+    },
+    {
+      "path": "config/matlab18_target_inputs.template.json",
+      "bytes": 1716,
+      "sha256": "27e8460a1c64291f9066f9c08234bc1b76751e38bb8c115eab47c9d966512142"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v03/G01_NATIVE_REVIEW/EXPORT_RECEIPT.json",
+      "bytes": 839,
+      "sha256": "f88d0ac6894fe1dff5febdce5a7a9e16127f233bc8c2a0bb4ec9968a1ab719a1"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v03/G01_MECHANICAL_MATERIAL_VERIFICATION.txt",
+      "bytes": 529,
+      "sha256": "870188a07fa5ddfe4879af2e814efee21fb69e879ac2a3774bd227b31ea487d2"
+    }
+  ],
+  "identity_limits": "Numeric MAT2 fingerprint and region mapping check the retained intended shell assignment. Exact PMMA grade, capsule processing and measured constitutive response remain unverified.",
+  "formulation_status": "Epoxy identity/cure open, original proposed DCPD retained, DCPD grade/isomer purity and catalyst still open.",
+  "no_historical_or_native_edits": true
+}

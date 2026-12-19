@@ -1,0 +1,35 @@
+{
+  "call": {
+    "name": "evaluate_matlab_code",
+    "arguments": {
+      "project_path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06",
+      "code": "matlab_v06_reference();"
+    }
+  },
+  "protocol": "2025-11-25",
+  "response": {
+    "_meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "                             matlab_version: '26.1.0.3346908 (R2026a) Update 5'\n                                    command: 'matlab_v06_reference()'\n                                 assertions: 'PASS'\n                              separation_nm: [2.5000 5]\n                               solid_G_J_m2: [5.4688e-05 2.1875e-04]\n                              cavity_G_J_m2: [-2.7026e-06 -1.0810e-05]\n                                     G_J_m2: [5.1985e-05 2.0794e-04]\n                relative_partition_mismatch: [5.8788e-14 2.9850e-13]\n                             L0_10nm_G_J_m2: 8.3177e-04\n                   coarse_loglog_G_exponent: 2.0000\n             baseline_L1_10nm_window_G_J_m2: 8.4805e-04\n                      comparator_modulus_Pa: [3.3000e+09 3.4000e+09 3.5000e+09]\n             comparator_toughness_Pa_sqrt_m: [510000 550000 590000]\n                  poisson_ratio_conditional: 0.3500\n           conditional_plane_strain_Gc_J_m2: [3\u00d73 double]\n               window_G_over_conditional_Gc: [3\u00d73 double]\n      formal_linear_displacement_multiplier: [3\u00d73 double]\n    formal_relative_support_displacement_nm: [3\u00d73 double]\n                 physical_target_initiation: 'BLOCKED BY TARGET MATERIAL AND LOCAL FRACTURE QUALIFICATION'\n                          comparator_source: 'https://doi.org/10.1023/B%3AJMSC.0000016173.73733.dc'\n\n",
+        "annotations": null,
+        "_meta": null
+      }
+    ],
+    "structuredContent": null,
+    "isError": false,
+    "resultType": "complete"
+  },
+  "input_sha256": {
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04/MATLAB_V04_RESULTS.json": "034fd477fd0c23d3644f819155b6348d7815db63a4e23d4c3168678e7ac3c89f",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v05/G01_L1_NATIVE_AREA.json": "a921487298b4c687b00b1cf102419821075d025816d27933ed170f77cd4cad32",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/G01_V06_SCALING.json": "26fe25ef60dc1afc93cc2457f23a918c4bfe03a2aecc958297009f4c9afbaf84",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/MODE_I_NUMERICAL_ADMISSION.json": "e0431c6a031684e3fa0f6fd85bfdec6af2040cb3adb78bffe09937a5930d9f47",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/matlab_v06_reference.m": "e3cea506a7bff576045886787d8ab4f7035787c0cc4399112fa98cfe420a8507"
+  },
+  "inputs_unchanged": true,
+  "available_ram_bytes": 16264642560,
+  "competing_solver_processes": [],
+  "result_sha256": "5d57c10db83bb56afffd24eee39404eda3d85938c8f7639a8ec00654018b89b8"
+}

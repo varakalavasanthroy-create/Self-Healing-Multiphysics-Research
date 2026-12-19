@@ -1,0 +1,24 @@
+{
+  "PRISM": {
+    "deck_sha256": "969874b6cbbff071fbfda5c80e229d10df7f9f26e8f834b3fa05ecc1069aea50",
+    "checked": {
+      "nodes": 17917,
+      "solids": 15552,
+      "contact_nodes": 342,
+      "oriented_targets": 324,
+      "pure_Lagrange": true,
+      "original_mesh": true
+    }
+  },
+  "HERTZ": {
+    "deck_sha256": "32a53864c5f58e2debdbc6de76cb7d74b91856828e102757cbeb0ff86905d208",
+    "checked": {
+      "substrate_nodes": 1576,
+      "solids": 1504,
+      "axisymmetric_native": true,
+      "exact_CARC_radius_mm": 1.0,
+      "pilot_axis": true,
+      "physical_model_same_as_N08": true
+    }
+  }
+}

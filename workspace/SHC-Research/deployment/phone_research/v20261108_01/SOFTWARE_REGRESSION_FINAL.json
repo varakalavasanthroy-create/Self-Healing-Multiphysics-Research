@@ -1,0 +1,21 @@
+{
+  "execution_id": "phone_research_20261108_01",
+  "observed_at": "2026-11-08T06:34:00.943259+00:00",
+  "python_command": [
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+    "-m",
+    "pytest",
+    "tests",
+    "research/evidence_workflow/v20261108_01/adapters",
+    "research/evidence_workflow/v20261108_01/integrations",
+    "-q",
+    "--disable-warnings"
+  ],
+  "python_exit_code": 0,
+  "python_stdout": "........................................................................ [ 75%]\n.......................                                                  [100%]\n95 passed in 10.73s\n",
+  "python_stderr": "",
+  "node_exit_code": 0,
+  "node_stdout": "\u00e2\u0153\u201d Native Telegram identity and private chat are both required (1.0852ms)\n\u00e2\u0153\u201d Only already-staged contained regular files are readable (5.2774ms)\n\u00e2\u0153\u201d Native status is preserved; commands have authorization and no model/exec tools (0.9449ms)\n\u00e2\u201e\u00b9 tests 3\n\u00e2\u201e\u00b9 suites 0\n\u00e2\u201e\u00b9 pass 3\n\u00e2\u201e\u00b9 fail 0\n\u00e2\u201e\u00b9 cancelled 0\n\u00e2\u201e\u00b9 skipped 0\n\u00e2\u201e\u00b9 todo 0\n\u00e2\u201e\u00b9 duration_ms 63.5852\n",
+  "source_sha256": "b59ba1a4779d70f7b8f57f2e9196e487e93dc3e2f1ce147c9e589d7ce876add1",
+  "input_configuration_sha256": "e1bf6202780d0d054b3426e46901aa2388f0256b79fd766e6e8cb699f4f9e739"
+}

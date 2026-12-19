@@ -1,0 +1,857 @@
+
+View
+Online 
+Export
+Citation
+RESEARCH ARTICLE | JANUARY 30 2024
+A modified Halpin–Tsai model for predicting the elastic
+modulus of composite materials
+Dong Zhou 
+ ; Xiaoyan Tong; Hongjun Liu  
+ ; Shengli Lv; T. S. Srivatsan 
+ ; Xiaosheng Gao 
+AIP Advances 14, 015157 (2024)
+https://doi.org/10.1063/5.0160256
+Articles You May Be Interested In
+Prediction of particle-reinforced composite material properties based on an improved Halpin–Tsai model
+AIP Advances (April 2024)
+Structural investigation and simulation of elastic properties for unidirectional composite materials
+AIP Conf. Proc. (May 2024)
+Modeling quasi-3D needle-punched C/C composites using a linear simplification representative volume
+element model
+AIP Advances (March 2019)
+ 30 August 2026 08:25:34
+
+AIP Advances
+ARTICLE
+pubs.aip.org/aip/adv
+A modified Halpin–Tsai model for predicting
+the elastic modulus of composite materials
+Cite as: AIP Advances 14, 015157 (2024); doi: 10.1063/5.0160256
+Submitted: 31 May 2023 • Accepted: 31 July 2023 •
+Published Online: 30 January 2024
+Dong Zhou,1
+Xiaoyan Tong,2 Hongjun Liu,2,a)
+Shengli Lv,2 T. S. Srivatsan,3
+and Xiaosheng Gao3
+AFFILIATIONS
+1School of Aeronautics, Northwestern Polytechnical University, Xi’an 710072, China
+2National Key Laboratory of Science and Technology on UAV, Northwestern Polytechnical University, Xi’an 710065, China
+3Department of Mechanical Engineering, The University of Akron, Akron, Ohio 44325, USA
+a)Author to whom correspondence should be addressed: hjliu@nwpu.edu.cn
+ABSTRACT
+Composite materials have been widely used in recent years due to an attractive combination of superior physical properties. Since the
+macroscopic properties of a composite material are determined by the microscopic structure of the bottom layers, it is critical to cal-
+culate the macroscopic elastic modulus of single-layer plates using the elastic modulus of the component material(s) in a scientific and
+effective manner. The traditional Halpin–Tsai model only considers two materials when calculating the macroscopic elastic modulus.
+This paper proposes an improved model considering three-phase components (fiber, matrix, and interface). A finite element repre-
+sentative volume element is created to determine the empirical parameter ξ, and its overall validity is established by comparing it
+with the experimental results. This improved model offers more convenience in predicting the macroscopic elastic modulus of a com-
+posite material and can even predict the overall mechanical properties based solely on the mechanical properties of the component
+material.
+© 2024 Author(s). All article content, except where otherwise noted, is licensed under a Creative Commons Attribution (CC BY) license
+(http://creativecommons.org/licenses/by/4.0/). https://doi.org/10.1063/5.0160256
+I. INTRODUCTION
+Composite is a multi-phase, namely, fiber, interface, and
+matrix, material that is formed by complex spatial combinations.
+The mechanical properties and failure mechanisms of a composite
+material are not only related to the macroscopic properties, such as
+load, constraints, and boundary conditions, but also to the micro-
+scopic properties, such as properties of the matrix, arrangement of
+the reinforcing fibers, and characteristics of the fiber-matrix inter-
+face.1 One of the primary goals of research on composite materials
+has always been to establish a relationship between the macroscopic
+properties of a composite material with parameters governing the
+performance of the microscopic component. The homogenization
+method2 not only analyzes the macroscopic properties of a com-
+posite material but also reflects its microscopic structural properties
+while concurrently establishing both a relationship and interaction
+between them. This helps in establishing a relationship between
+the macroscopic properties and fine microscopic properties of the
+chosen composite material.
+The primary goal of research specific to material microme-
+chanics of a composite material is to predict the macroscopic
+mechanical properties of the specific composite material based
+on properties of the component materials, i.e., reinforcing fiber
+and the matrix. Typically, analytical, experimental, and numerical
+methods have been used.3 There are many methods for determin-
+ing equivalent elastic properties of a composite material includ-
+ing the following: (1) Direct equivalent methods, such as the
+hybrid methods, and the Chamis methods;4 (2) boundary methods
+based on variational principles,5 such as Voigt upper limits,6 Reuss
+lower limits,7 and Hashin–Shtrikman upper limit and lower limit;8
+and (3) equivalent methods based on Eshelby inclusion theory,9
+such as the sparse method,10 self-consistent method,11 generalized
+self-consistent method,12 and the Mori–Tanaka method.13
+In all of the above methods, the theoretical derivation is often
+given in a tensor form, which is inconvenient for practical engi-
+neering applications. As a result, many scholars have provided
+concise expressions that can safely be applied directly to engineer-
+ing problems in conjunction with practical engineering problems.
+AIP Advances 14, 015157 (2024); doi: 10.1063/5.0160256
+14, 015157-1
+© Author(s) 2024
+ 30 August 2026 08:25:34
+
+AIP Advances
+ARTICLE
+pubs.aip.org/aip/adv
+The general method of estimating elastic modulus is to use a semi-
+empirical formula to adjust the experimental results using the appro-
+priate curve fitting parameters. Some of the semi-empirical formula
+terms include curve fitting parameters. The Halpin–Tsai model,
+proposed by Halpin and Tsai14 and based on the self-consistent
+method, is the most widely used semi-empirical approach. For fiber-
+reinforced composites, its overall simplicity requires only a few
+engineering material constants [i.e., modulus of the reinforcing fiber
+(Ef ), modulus of the matrix (Em), and volume fraction of the rein-
+forcing fibers (Cf )] to provide an expression that is practical for
+engineering applications, and it can be used to calculate elastic
+properties of the chosen composite material.
+For the study of the Halpin–Tsai model and its parameters,
+Miyagawa et al.15 compared experimental values with the theoretical
+values of carbon fiber. In comparison to the Mori–Tanaka equation
+and Uemura equation, the Halpin–Tsai equation yields a value that
+is close to the experimental results. Jones16 proved that, when ξ = 0,
+the Halpin–Tsai formula degenerates to an inverse hybrid method,
+while when ξ = ∞, a hybrid method is obtained. Giner et al.17 consid-
+ered randomly distributed unidirectional fibers of different volume
+fractions and found the Halpin–Tsai equation ξ = 1.5 to be more
+suitable for calculating the transverse modulus (E2) for a volume
+fraction range of 0.25 to 0.55 for the reinforcing fibers. Shokrieh and
+Moshrefzadeh-Sani18 found the coefficient ξ to depend on both the
+volume fraction and stiffness ratio of the matrix and reinforcement.
+It was shown by Mori–Tanaka that the constant coefficient of the
+Halpin–Tsai method is a variable and not a constant. Furthermore,
+the Halpin–Tsai model with a non-constant coefficient can obtain
+more accurate results.
+Since the load is transferred to the reinforcing fiber through the
+interface, which plays an important role in load transfer, the classi-
+cal Halpin–Tsai model only considers the fiber and matrix, ignoring
+the force at the interface. Simultaneously, the empirical parameter
+ξ in the Halpin–Tsai formula has not as yet been identified effec-
+tively, and the value is often adjusted several times based on the
+experimental data to ensure that the calculated results are consis-
+tent with the experimental results. Obviously, this flaw limits the
+Halpin–Tsai formula’s predictive ability with respect to research
+on emerging materials. In this paper, an attempt is made to fur-
+ther discuss the Halpin–Tsai model and its principle. The purpose
+is to derive and bring forth an improved Halpin–Tsai model by
+considering three-phase (i.e., fiber, matrix, and interface) materials,
+establish the representative volume element (RVE) for the different
+fiber volume fractions using the finite element method, and calcu-
+late and discuss the value of the coefficient ξ. Also, the improved
+Halpin–Tsai model is verified by comparing with the experimental
+results.
+II. METHODS
+A. The classic Halpin–Tsai model
+The hybrid method has traditionally been used to calculate
+the elastic modulus of a composite material. Many parameters are
+ignored in this model, which assumes a linear relationship to exist
+between the reinforcing fiber volume fraction and the elastic modu-
+lus of the composite.19 A large number of comparative experiments
+have shown, with the exception of longitudinal modulus (E1) and
+longitudinal Poisson’s ratio, and the other calculated values dif-
+fer significantly from the experimental values.20 The traditional
+Halpin–Tsai method is a semi-empirical method for calculating the
+elastic modulus of a composite material that contains the reinforcing
+fibers and the matrix. The hybrid method is an easy way to calculate
+both the longitudinal modulus (E1) and the transverse modulus (E2)
+using the relationship
+E1 ≈E1fc f + Emcm
+v12 ≈v f c f + vmcm
+E2 = Em
+1 + ξηc f
+1 −ηc f
+, G12 = Gm
+1 + ξηc f
+1 −ηc f
+ηe2 = (E2 f /Em) −1
+(E2 f /Em) + ξ , ηg = (G f /Gm) −1
+(G f /Gm) + ξ ,
+(1)
+where Cf + Cm = l, Cf is the fiber volume content, Cm is the matrix
+volume content, E1 is the longitudinal modulus of the reinforcing
+fiber, Em is the elastic modulus of the matrix, E2 is the transverse
+modulus of the reinforcing fiber, νf is Poisson’s ratio of the reinforc-
+ing fiber, νm is Poisson’s ratio of the matrix, Gf is the shear modulus
+of the reinforcing fiber, Gm is the shear modulus of the matrix,
+and ξ is an empirical parameter that is related to fiber geometry,
+arrangement, and loading condition.
+Equation (1) can now be rewritten as
+E2
+Em
+= ξ(1 −Cf) + (1 + ξCf)Ef/Em
+ξ + Cf + (1 −Cf)Ef/Em
+.
+(2)
+B. Improved Halpin–Tsai model
+The traditional Halpin–Tsai model takes into account an
+approximate value of the transverse modulus of a two-phase com-
+posite while ignoring the interface. Properties of the interface have
+a significant impact on the macroscopic response of the compos-
+ite material, and the three-phase model is best suited for explaining
+the occurrence of load interaction between the phases. The goal of
+this study is to develop a better Halpin–Tsai model. The three-phase
+composite model is divided into two two-phase composite models,
+i.e., Sub-model 1 and Sub-model 2, using a two-step homogeniza-
+tion method in order to introduce parameters of the interface into
+the Halpin–Tsai equation. Sub-model 1 consists of the reinforcing
+fiber and interface, while Sub-model 2 is a three-phase composite
+material consisting of a “new fiber” (i.e., fiber and interface of Sub-
+model 1) and the matrix. The two-step homogenization method is
+shown in Fig. 1.
+In Sub-model 1, the mixed phase composed of fiber and inter-
+face phase is embedded in the matrix. While the matrix remains
+essentially unchanged, the mixture phase is the “new” fiber phase.
+When parameters of the mixture and matrix phase are substituted
+into Eqs. (1) and (2), we obtain
+E1 = E1 f C f + EmCm + ECCC,
+v12 = v f C f + vmCm + vCCC,
+(3)
+E2
+Em
+= ξ(1 −C f +c) + (1 + ξC f +c)E f +c/Em
+ξ + C f +c + (1 −C f +c)Ef + c/Em
+.
+(4)
+AIP Advances 14, 015157 (2024); doi: 10.1063/5.0160256
+14, 015157-2
+© Author(s) 2024
+ 30 August 2026 08:25:34
+
+AIP Advances
+ARTICLE
+pubs.aip.org/aip/adv
+FIG. 1. The two-step homogenization method.
+Since Cm + C f +c = 1, Eq. (4) can now be rewritten as
+E2
+Em
+= ξCm + (1 + ξ −ξCm)E f +c/Em
+ξ + 1 −Cm + CmE f +c/Em
+.
+(5)
+Fiber and interface are included in Sub-model 2, and the
+reinforcing fibers are embedded in the interface. Sub-model 2 con-
+siders the interface to be a “new matrix,” while the reinforcing
+fibers remain unchanged. Similarly, by incorporating the fiber and
+interface parameters into Eq. (2), we obtain
+E f +c
+Ec
+= ξ(1 −Cf) + (1 + ξCf)Ef/Ec
+ξ + Cf + (1 −Cf)Ef/Ec
+.
+(6)
+Since the volume fraction of the reinforcing fibers and interfaces are
+such that C f + Cc = 1, Eq. (6) can now be written as
+E f +c
+Ec
+= ξCc + (1 + ξ −ξCc)Ef/Ec
+ξ + 1 −Cc + CcEf/Ec
+.
+(7)
+Since
+E f +c
+Em
+= E f +c
+Ec
+. Ec
+Em
+.
+(8)
+Substituting Eqs. (7) and (8) into Eq. (5), the lateral diffu-
+sivity of the three phases in the composite material can now be
+expressed as
+E2
+Em
+= βξCm + ∂(1 + ξ −ξCm)Ec/Em
+β(ξ + 1 −Cm) + ∂CmEc/Em
+,
+(9)
+where ∂= ξCc + (1 + ξ −ξCc)Ef/Ec and β = ξ + 1 −Cc + CcE f /Ec.
+Similarly, the formula for shear modulus G12 can be obtained.
+C. Interface equivalent elastic modulus (Ec)
+The interface is the transition region or an area between the
+reinforcing fiber and the matrix. Although the proportion of the
+interface transition area is small, it is directly related to the effective
+transmission and dispersion of the load between the matrix and the
+reinforcing fiber, which determines the strength and toughness of
+the chosen composite material.21 Its structure should be taken into
+account while executing micromechanics numerical analysis.
+The transition area is from fiber radius Rf to Ri, and the
+diameter of the reinforcing fiber embedded in the matrix is
+Rf = 7 μm. Wu22 estimated the thickness of the interface layer
+using Transmission Electron Microscopy (TEM) to be 200 nm, i.e.,
+Ri −Rf = 200 nm, where “f ” represents the fiber, “i” represents the
+interface area and “m” represents the matrix. A schematic showing
+cross-section of the representative volume element (RVE) is shown
+in Fig. 2.
+Due to limitations in the experimental conditions, the mechan-
+ical properties of the interface cannot be measured directly. This
+study revealed the physical properties and chemical properties of
+the interface boundary to conform with the mechanical proper-
+ties of the adjacent phases. This often results in the formation of a
+strong gradient in this area. In order to adapt to properties of an
+isotropic material, Young’s modulus (r = Rf ) of the fiber surface
+boundary is considered to be the average fraction of the modu-
+lus [Ef(r = r f ) = (E f 1 + E f 2 + E f 3)/3] of the reinforcing fibers in
+all directions. Young’s modulus on the right boundary (r = Ri) is
+modulus of the matrix Ei(r = ri) = Em.
+FIG. 2. Schematic showing cross-section of the representative volume element
+(RVE).
+AIP Advances 14, 015157 (2024); doi: 10.1063/5.0160256
+14, 015157-3
+© Author(s) 2024
+ 30 August 2026 08:25:34
+
+AIP Advances
+ARTICLE
+pubs.aip.org/aip/adv
+The gradient model proposed by Kiritsi and Anifantis23 was
+used to calculate the equivalent elastic modulus (Ec) of the inter-
+face. This consists of two parts. In the first part, Young’s modulus
+decreases from the left boundary value Ef to the lowest value Ems.
+In the second part, it gradually increases from the lowest value to
+the right boundary value (Em) of the matrix. The downward trend
+shown by the first part is caused by the curing of the epoxy resin,
+including the presence of impurities. The upward trend of the sec-
+ond part is essentially due to hardening of the inherent epoxy resin
+by cross-linking. The lowest position (Ris) is assumed to be at the
+interphase width [Ris −Rf = 0.75(Ri −Rf )], which is three-quarters
+(0.75) away from the fiber surface, and the position is on the side
+that is close to the substrate, as shown in Fig. 3.
+It is assumed that a change in Young’s modulus at the interface
+region follows the exponential function:
+Ei =
+⎧⎪⎪⎨⎪⎪⎩
+Ems + (E f −Ems)R(r)
+r f < r < ris
+Em + (Ems −Em)Q(r)
+ris < r < ri
+.
+(10)
+R(r) and Q(r) are constructed to match the boundary
+conditions
+R(r) =
+1 −(r/ris) exp (1 −r/ris)
+1 −(r f /ris) exp (1 −r f /ris),
+Q(r) =
+1 −(r/ri) exp (1 −r/ri)
+1 −(ris/ri) exp (1 −ris/ri).
+(11)
+The average interface Young’s modulus is obtained using the
+following relationship:
+Ei = ∫
+ri
+r f
+Ei(r)dr/(ri −r f ).
+(12)
+III. CALCULATION
+Since the microstructure of a composite material is often com-
+plex, predicting the mechanical properties of an actual composite
+material is extremely difficult. As a result, mechanical models of
+all types tend to simplify the actual micro-structure of a compos-
+ite material, simplify and assume the internal structure, and simplify
+the actual materials to be model materials that can be solved or
+easily handled mathematically. Before applying micromechanics to
+develop a mechanical relationship between the component materials
+and the composite material, the following assumptions are made:
+(1)
+The fiber, matrix, and interface are homogeneous, linear elas-
+tic, isotropic or transversely isotropic, and evenly distributed.
+This assumption reduces the number of independent elastic
+constants to five because E2 = E3, G12 = G13, υ12 = υ13, and
+G23 = E2/2 ∗(1 + υ23);
+(2)
+The bonded interface is perfect and with no defects (voids);
+(3)
+All analyses are essentially in the linear elastic stage, that
+is, the damage, failure, and destruction of the component
+materials are not considered.
+A. Material model
+The material properties chosen for this paper are based on
+Hinton’s24 experimental results and information provided by man-
+ufacturers of the material. These parameters essentially include the
+type of composite material (fiber and matrix) as well as meso-
+mechanical properties of both the reinforcing fiber and the matrix.
+These values are typical for carbon fiber, glass fiber, and epoxy resin,
+and the sensitivity of the model to material properties can be inves-
+tigated. Tables I and II list the elastic constants for the AS4/3501-6
+and E-glass 21xK43 Gevetex fiber and LY556 matrix:
+FIG. 3. Changes in Young’s modulus at the interface region.
+AIP Advances 14, 015157 (2024); doi: 10.1063/5.0160256
+14, 015157-4
+© Author(s) 2024
+ 30 August 2026 08:25:34
+
+AIP Advances
+ARTICLE
+pubs.aip.org/aip/adv
+TABLE I. AS4/3501-6 elastic constants of epoxy fiber and matrix.
+Fiber
+E1f (GPa)
+E2f (GPa)
+υf
+G12f (GPa)
+G23f (GPa)
+Matrix
+Em (GPa)
+υm
+AS4
+230
+15
+0.2
+7
+6.25
+3501-6
+4.2
+0.34
+TABLE II. E-glass 21xK43 Gevetex/LY556 fiber and matrix elastic constants.
+Fiber
+E1f (GPa)
+E2f (GPa)
+υf
+Gf (GPa)
+Matrix
+Em (GPa)
+υm
+21xK43
+80
+80
+0.2
+33.33
+LY556
+3.35
+0.35
+Substituting the material parameters summarized in Tables I
+and II into the relationship given by Eqs. (10)–(12), we obtain
+EC1 = 23.28 GPa and EC2 = 21.27 GPa.
+B. Finite element model
+The test is the best way to verify the equivalent mechanical
+properties of a composite material. However, as the preparation
+of the test materials is often costly, time-consuming, and difficult,
+accurate results are often difficult to obtain. More importantly,
+both the experimental methods and theoretical analysis approach
+make it difficult to quantify the overall properties of a composite
+material. The finite element numerical simulation method is a viable
+compensation for this shortcoming.
+The finite element method (FEM) is a popular numerical
+method for calculating both the “global” response and “local” field.
+This method is often used to test the effectiveness of other methods.
+Its main advantages are an overall universality of geometric model-
+ing coupled with an ability to model the constitutive relationship of
+each component. It should be noted that the results are often subject
+to the accuracy of the finite element modeling and experimental val-
+ues of macroscopic transverse modulus of the chosen carbon fiber
+reinforced plastic (CFRP). In micromechanics, the representative
+volume element (RVE)25 is established based on the composition of
+the chosen composite material. Equivalent mechanical properties of
+the representative volume element (RVE) for different fiber volume
+fractions of the reinforcing fiber and under appropriate boundary
+conditions are then predicted using the finite element method. Yang
+and co-workers26 proposed the random sequential expansion (RSE)
+algorithm for the purpose of random generation of the reinforcing
+fibers and for different volume fractions. For the representative vol-
+ume element (RVE) with a high Cf , there exists a need to constantly
+modify spacing of the reinforcing fiber, which makes it inefficient.
+Park and co-workers27 proposed an improved random sequential
+adsorption algorithm (RSA) based on this basis.
+The randomness of fiber distribution will often result in vari-
+ability in the predictions. According to the research of Balasubra-
+maniam28 on the size of the representative volume element (RVE),
+the RVE model should have at least 12 fibers to produce an over-
+all macroscopic response of the chosen composite material for the
+purpose of statistical analysis of the microstructure and an esti-
+mation of the equivalent mechanical properties. In this paper, the
+random sequential adsorption (RSA) algorithm is implemented in
+Python language, and a 3D representative volume element (RVE) is
+constructed using the finite element software ABAQUS. This algo-
+rithm cannot generate a random geometric model for Cf > 0.7.
+This is because the square arrangement of Cf > 0.7 is close to
+the theoretical maximum (Cf max = 0.785), which is unrealistic in
+practice.
+Furthermore, the fiber matrix is meshed using a hexahedral
+solid element (C3D6), and the interface is a three-dimensional cohe-
+sive force element (COH3D6) that applies a positive load along the
+transverse direction. Periodic boundary conditions are imposed on
+the surface nodes to ensure that the deformation of the boundary
+of the representative volume element (RVE) is geometrically com-
+patible with the deformation of the adjacent RVE. At this time, the
+representative volume element (RVE) stacked material models expe-
+rience the same stress and displacement at the contact surface. This
+results in continuous internal deformation of the entire material
+model. In finite element analysis, periodic boundary conditions are
+often realized by multi-point constraints, as shown in Fig. 4.
+In order to avoid problems from possible fiber contact and
+stacking, seven representative volume element (RVE) models were
+built around fiber volume fractions of Cf = 0.3, and Cf = 0.6, using
+an increment of 0.05 and with the X axis being the fiber direction.
+The representative volume element (RVE) finite element models for
+Cf = 30%, Cf = 40%, Cf = 50%, and Cf = 60% are shown in Fig. 5.
+One of the primary goals of all composite microstructure
+representative volume elements (RVEs) is to express macroscopic
+material parameters (equivalent properties) in terms of the micro-
+scopic material parameters (i.e., mechanical properties of the com-
+ponent material). Furthermore, since the micromechanics method
+does not need to specify the stress, strain, and displacement at each
+node, it only needs to deal with the response’s average value para-
+meter. The effective elastic constant for the finite element model
+of the representative volume element (RVE) can now be calculated
+using the following relationships.
+The stress homogenization is obtained using the relationship
+σi j = 1
+V ∫σdV =
+Element⋅No=M
+∑
+Element⋅No=1
+Int.Point=n
+∑
+Int.Point=1
+(σi j ∗IVOL)
+VRVE
+.
+(13)
+The strain homogenization is calculated using the expression
+εi j = 1
+V ∫εdV =
+Element⋅No=M
+∑
+Element⋅No=1
+Int.Point=n
+∑
+Int.Point=1
+(εi j ∗IVOL)
+VRVE
+.
+(14)
+AIP Advances 14, 015157 (2024); doi: 10.1063/5.0160256
+14, 015157-5
+© Author(s) 2024
+ 30 August 2026 08:25:34
+
+AIP Advances
+ARTICLE
+pubs.aip.org/aip/adv
+FIG. 4. Finite element model of the RVE and boundary conditions.
+The average modulus is calculated using the relationship
+Ei j = σi j
+εi j
+,
+(15)
+where σij is the stress at the cell integration point, σi j is the homog-
+enized stress of the full domain model, εij is the strain at the cell
+FIG. 5. Representative volume element (RVE) for the different fiber volume
+fractions. (a) Cf = 30%. (b) Cf = 40%. (c) Cf = 50%. (d) Cf = 60%.
+integration point, εi j is the homogenized strain of the full domain
+model, “n” is the number of individual cell integration points, “m”
+is the total number of cells, and “IVOL” is the integration point
+volume.
+IV. RESULTS AND DISCUSSION
+The goal of the improved Halpin–Tsai model is to predict the
+transverse modulus (E2) of a composite material. The model for fiber
+volume fractions of Cf = 0.4 and Cf = 0.6 is established using the
+finite element method and the transverse modulus (E2) is then cal-
+culated. The ξ of the improved Halpin–Tsai model is deduced using
+the finite element method, and compared with the other numerical
+analysis methods and experimental results.
+The results of finite element calculation indicate that, under the
+force of uniaxial tensile load, the stress is mainly concentrated on
+the fibers. The finite element results of the RVE model are shown in
+Fig. 6.
+A. Sensitivity to material properties
+It is worth noting that the value of ξ of this model is not the
+same as that of the classic Halpin–Tsai model. It is possible that, in
+the “Sub-model 1” of the reinforcing fiber and interface, the fiber
+volume content is greater than the interface volume content. Because
+the original research focused primarily on the volume fractions [0.5,
+0.6], the original value of ξ is no longer applicable to this model.
+Here, the value of ξ is deduced from results of the finite element
+analysis.
+Comparing the results in Tables III and IV, for the 3D repre-
+sentative volume element (RVE) model, the transverse modulus (E2)
+increases with an increase in the volume fraction of the fiber rein-
+forcement, while the magnitude of the coefficient ξ decreases with
+an increase in volume fraction of the fiber reinforcement. The model
+proposed in this paper considers a possible change of the fitting
+AIP Advances 14, 015157 (2024); doi: 10.1063/5.0160256
+14, 015157-6
+© Author(s) 2024
+ 30 August 2026 08:25:34
+
+AIP Advances
+ARTICLE
+pubs.aip.org/aip/adv
+FIG. 6. RVE finite element calculation results.
+parameter (ξ) with a change in fiber volume content. This method
+essentially ensures a high accuracy of the model. It can be concluded
+that the empirical coefficient (ξ) of this model has nothing to do with
+the expected material properties, but ξ does depend on the geometric
+distribution of the reinforcing fibers.
+B. Calculate the value of coefficient ξ
+The transverse modulus (E2) and ξ are calculated for differ-
+ent fiber volume fractions of AS4/3501-6 epoxy, E-glass 21xK43
+Gevetex/LY556 and shown in Fig. 7.
+TABLE III. AS4/3501-6 E2 calculated for different fiber volume fractions of the epoxy.
+Cf
+30%
+35%
+40%
+45%
+50%
+55%
+60%
+E2 (GPa)
+6.62
+7.42
+7.49
+7.95
+8.43
+8.94
+9.45
+ξ
+4.25
+4.04
+3.96
+3.76
+3.63
+3.53
+3.37
+TABLE IV. E-glass 21xK43 Gevetex/LY556 E2 calculated for the different fiber volume
+fractions.
+Cf
+30%
+35%
+40%
+45%
+50%
+55%
+60%
+E2 (GPa)
+8.95
+10.10
+11.34
+12.81
+14.30
+16.34
+18.35
+ξ
+4.15
+3.99
+3.83
+3.75
+3.58
+3.57
+3.41
+The value of coefficient ξ is obtained by linear fitting the above
+curve using the following formula:
+ξ = −2.82 Cf + 5.06.
+(16)
+Combined with engineering, when the fiber volume fraction
+is between 50% and 60%, it can meet both the resin flowabil-
+ity requirements and mechanical performance requirements. For
+the purpose of simplicity, this paper assumes ξ = 3.4 for the
+improved Halpin–Tsai model, which is convenient for the purpose
+of calculating the transverse modulus (E2).
+C. Verification of the model
+To validate the accuracy of the improved Halpin–Tsai model
+proposed in this paper, the results of the Mori-Tanaka method
+(analytical method), Halpin–Tsai model, and improved Halpin–Tsai
+model predict an equivalent elastic modulus (E2) when compared
+with the experimental data available in the published literature.
+Materials 1–329 and Materials 4–629 are typical carbon fiber and
+glass-fiber experimental data, respectively. Table V provides a
+summary of the errors for the various prediction methods.
+The results in Table V show the following. When compared
+with the experimental results for carbon fiber and glass fiber epoxy
+resin, the predicted errors for the three theoretical models are
+mostly between 10% and 30% and agree well with results obtained
+from the numerical approach. The Mori–Tanaka method and the
+Halpin–Tsai model both tend to underestimate the transverse elastic
+AIP Advances 14, 015157 (2024); doi: 10.1063/5.0160256
+14, 015157-7
+© Author(s) 2024
+ 30 August 2026 08:25:34
+
+AIP Advances
+ARTICLE
+pubs.aip.org/aip/adv
+FIG. 7. Transverse modulus (E2) and ξ corresponding to different fiber volume fractions (Cf).
+TABLE V. A comparison between experimental values of the chosen materials and predictions made by the different methods.
+Material
+Cf
+E2
+M-T method
+(error)
+H-T (error)
+Improved H-T
+(error)
+AS4/3501-6 epoxy
+60%
+11
+9.34 (15.09%)
+9.03 (17.91%)
+9.45 (14.09%)
+Carbon/Epoxy29
+40%
+6.2
+7.50 (20.97%)
+7.03 (13.39%)
+6.65 (10.83%)
+AS carbon/Epoxy30
+60%
+10
+8.17 (18.3%)
+7.95 (20.5%)
+8.51 (14.90%)
+21xK43/LY556
+60%
+17.7
+12.18 (31.19%)
+14.70 (16.95%)
+18.35 (3.67%)
+E-glass/MY75030
+60%
+16.2
+12.39 (23.52%)
+14.47 (10.68%)
+18.10 (11.73%)
+S2-glass30
+60%
+19
+11.86 (35.58%)
+14.39 (24.26%)
+17.05 (10.26%)
+modulus (E2), whereas the improved Halpin–Tsai equation pre-
+sented in this paper provides results that are close to the exper-
+imental value, with the predicted error being less than 15%. At
+the same time, based on specific properties of the chosen material,
+the parameter ξ can be calibrated. The calibration parameter (ξ)
+is suitable for both the carbon fiber composite and the glass fiber
+composite.
+The improved Halpin–Tsai model provides a good prediction
+among the models studied, proving an overall correctness of the
+model proposed in this paper. It should be noted in this regard that
+the experimental data on a composite material can be highly uncer-
+tain due to an irregular arrangement of the reinforcing fibers. The
+fiber and matrix properties, such as fiber-matrix porosity, residual
+stress, and test methods, can all exert a significant impact on the
+curing process.
+V. CONCLUSION
+The Halpin–Tsai method is commonly used in engineering
+design practice. It is less complicated than the analytical method,
+and it includes an empirical coefficient. In this study, a three-phase
+improved Halpin–Tsai model with interface properties was devel-
+oped. Using the homogenization method, the gradient model was
+used to compute the interface equivalent modulus, and the finite
+element RVE model was used to compute the equivalent trans-
+verse modulus E2 of various fiber-reinforced composites. The new
+empirical coefficient ξ was calculated using the geometric distribu-
+tion of the fiber-reinforced phase. The results are then compared
+to experimental data from the literature. According to the find-
+ings, the improved Halpin–Tsai model can produce more accurate
+results.
+AIP Advances 14, 015157 (2024); doi: 10.1063/5.0160256
+14, 015157-8
+© Author(s) 2024
+ 30 August 2026 08:25:34
+
+AIP Advances
+ARTICLE
+pubs.aip.org/aip/adv
+The improved Halpin–Tsai model proposed in this paper
+requires only the volume ratio, geometric properties of fibers, and
+material parameters of interfaces and main components to be input;
+thus, the material properties of macro composite single-layer plates
+can be easily obtained, providing an effective method for studying
+fiber reinforced composites.
+AUTHOR DECLARATIONS
+Conflict of Interest
+The authors have no conflicts to disclose.
+Author Contributions
+Dong Zhou: Writing – original draft (equal). Xiaoyan Tong: Writ-
+ing – review & editing (equal). Hongjun Liu: Writing – review &
+editing (equal). Shengli Lv: Writing – review & editing (equal). T.
+S. Srivatsan: Writing – review & editing (equal). Xiaosheng Gao:
+Writing – review & editing (equal).
+DATA AVAILABILITY
+The data that support the findings of this study are available
+from the corresponding author upon reasonable request.
+REFERENCES
+1Z. Li, S. Ghosh, N. Getinet, and D. J. O’Brien, “Micromechanical modeling and
+characterization of damage evolution in glass fiber epoxy matrix composites,”
+Mech. Mater. 99, 37–52 (2016).
+2W. Shu and I. Stanciulescu, “Multiscale homogenization method for the predic-
+tion of elastic properties of fiber-reinforced composites,” Int. J. Solids Struct. 203,
+249–263 (2020).
+3L. L. Vignoli et al., “Comparative analysis of micromechanical models for the
+elastic composite laminae,” Composites, Part B 174, 106961 (2019).
+4J. J. Caruso and C. C. Chamis, “Assessment of simplified composite microme-
+chanics using three-dimensional finite-element analysis,” J. Compos. Technol.
+Res. 8(3), 7 (1986).
+5Y. Huang, K. sC. Hwang, K. X. Hu, and A. Chandra, “A unified energy approach
+to a class of micromechanics models for composite materials,” Acta Mech. Sin.
+11(1), 59–75 (1995).
+6W. Voigt, “Ueber die beziehung zwischen den beiden elasticittsconstanten
+isotroper Krper,” Ann. Phys. 38, 274 (1889).
+7A. Reuss, “Berechnung der fliessgrenze von mischkristallen auf grand der
+plastizitatsbedingung fun einkristalle,” Z. Angew. Math. Mech. 9, 49–58 (1929).
+8Z. Hashin and S. Shtrikman, “On some variational principles in anisotropic and
+nonhomogeneous elasticity,” J. Mech. Phys. Solids 10(4), 335–342 (1962).
+9J. D. Eshelby, “The determination of the elastic field of an ellipsoidal inclusion,
+and related problems,” Proc. R. Soc. London 241(1226), 376–396 (1957).
+10B. Budiansky, “On the elastic moduli of some heterogeneous materials,” J. Mech.
+Phys. Solids 13(4), 223–227 (1965).
+11R. Hill, “A self-consistent mechanics of composite materials,” J. Mech. Phys.
+Solids 13(4), 213–222 (1965).
+12R. M. Christensen and K. H. Lo, “Solutions for effective shear properties in three
+phase sphere and cylinder models,” J. Mech. Phys. Solids 27(4), 315–330 (1979).
+13T. Mori and K. Tanaka, “Average stress in matrix and average elastic energy of
+materials with misfitting inclusions,” Acta Metall. 21(5), 571–574 (1973).
+14J. C. Halpin, Effects of Environmental Factors on Composite Materials (Air Force
+Materials Lab, Wright-Patterson AFB, OH, 1969).
+15H. Miyagawa, T. Mase, C. Sato et al., “Comparison of experimental and the-
+oretical transverse elastic modulus of carbon fibers,” Carbon 44(10), 2002–2008
+(2006).
+16R. M. Jones, Mechanics of Composite Materials (Taylor & Francis, CRC Press,
+2014).
+17E. Giner, A. Vercher, M. Marco et al., “Estimation of the reinforcement factor
+for calculating the transverse stiffness with the Halpin-Tsai equations using the
+finite element method,” Compos. Struct. 124, 402–408 (2015).
+18M. M. Shokrieh and H. Moshrefzadeh-Sani, “On the constant parameters of
+Halpin-Tsai equation,” Polymer 106, 14–20 (2016).
+19H. Chandekar, V. V. Chaudhari, and S. Waigaonkar, “Theoretical models for
+stiffness prediction of short fiber composites,” Mater. Today: Proc. 57, 711–714
+(2022).
+20E. Câmara César Bezerra and R. Carlos Silverio Freire, Jr., “Using neu-
+ral networks to modeling the transverse elasticity modulus of unidirectional
+composites,” Compos. Part B 42(7) 2024–2029 (2011).
+21H. Zheng, W. Zhang, B. Li et al., “Recent advances of interphases in carbon
+fiber-reinforced polymer composites: A review,” Compos. Part B 233, 109639
+(2022).
+22Q. Wu et al., “Nano-analysis on the structure and chemical composition of the
+interphase region in carbon fiber composite,” Compos. Part A 56, 143–149 (2014).
+23C. C. Kiritsi and N. K. Anifantis, “Load carrying characteristics of short fiber
+composites containing a heterogeneous interphase region,” Comput. Mater. Sci.
+20(1), 86–97 (2001).
+24P. D. Soden, M. J. Hinton, and A. S. Kaddour, “Lamina properties, lay-up
+configurations and loading conditions for a range of fiber-reinforced composite
+laminates,” Compos. Sci. Technol. 7(58), 1011–1022 (1998).
+25C. T. Sun and R. S. Vaidya, “Prediction of composite properties from a
+representative volume element,” Compos. Sci. Technol. 56(2), 171–179 (1996).
+26Y. Lei, Y. Yan, Z. Ran et al., “A new method for generating random fiber
+distributions for fiber reinforced composites,” Compos. Sci. Technol. 76, 14–20
+(2013).
+27S. M. Park, J. H. Lim, M. R. Seong et al., “Efficient generator of random fiber
+distribution with diverse volume fractions by random fiber removal,” Compos.
+Part B 167, 302–316 (2019).
+28N. K. Balasubramani, B. Zhang, N. T. Chowdhury et al., “Micro-mechanical
+analysis on random RVE size and shape in multiscale finite element modelling
+of unidirectional FRP composites,” Compos. Struct. 282, 115081 (2022).
+29A. S. Kaddour and M. J. Hinton, “Input data for test cases used in benchmarking
+triaxial failure theories of composites,” J. Compos. Mater. 46(19-20), 2295–2312
+(2012).
+AIP Advances 14, 015157 (2024); doi: 10.1063/5.0160256
+14, 015157-9
+© Author(s) 2024
+ 30 August 2026 08:25:34
+

@@ -1,0 +1,27 @@
+{
+  "fixture_kind": "SOFTWARE_VERIFICATION_FIXTURE",
+  "records": [
+    {
+      "Doc_ID": "SOFTWARE_VERIFICATION_FIXTURE",
+      "evidence_id": "FIXTURE-vetted-modeIStress",
+      "expression": "p = stressIntensity ./ sqrt(2*pi*distance);",
+      "kind": "EQUATION",
+      "limitations": "Existing template source citation only; no independent literature or physical validation.",
+      "line_end": 10,
+      "line_start": 10,
+      "material": null,
+      "page": null,
+      "passage_id": "LOCAL_SOURCE-modeIStress-line10",
+      "quote": "p = stressIntensity ./ sqrt(2*pi*distance);",
+      "record_id": "FIXTURE-vetted-modeIStress",
+      "review_status": "NEEDS_REVIEW",
+      "source_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\templates\\modeIStress.m",
+      "source_sha256": "1e11a61c911248acc4c6b82858764b78a627685be03c42d74d9c90e884157134",
+      "unresolved_fields": [
+        "independent_literature_review",
+        "physical_validation"
+      ]
+    }
+  ],
+  "status": "NEEDS_REVIEW"
+}

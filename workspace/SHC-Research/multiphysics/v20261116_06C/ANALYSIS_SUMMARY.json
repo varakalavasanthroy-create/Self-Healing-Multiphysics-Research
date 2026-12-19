@@ -1,0 +1,258 @@
+{
+  "energy": [
+    {
+      "case": "compression_s1_fkn1",
+      "time": 1.0,
+      "incremental_contact_work_accum_J": 1.7410952661409225e-10,
+      "external_work_accum_J": 1.6947680391983703e-05,
+      "native_total_SENE_J": 1.6947680315221196e-05,
+      "work_energy_residual_J": 7.67625065345879e-14,
+      "relative_total_energy_residual": 4.529381293436284e-09,
+      "contact_work_fraction": 1.027335438166786e-05
+    },
+    {
+      "case": "compression_s2_fkn1",
+      "time": 1.0,
+      "incremental_contact_work_accum_J": 1.957955421197939e-10,
+      "external_work_accum_J": 1.7093901900862543e-05,
+      "native_total_SENE_J": 1.70939010803048e-05,
+      "work_energy_residual_J": 8.205577432536092e-13,
+      "relative_total_energy_residual": 4.8002951462603435e-08,
+      "contact_work_fraction": 1.1454116401002292e-05
+    },
+    {
+      "case": "compression_s3_fkn1",
+      "time": 1.0,
+      "incremental_contact_work_accum_J": 2.033760363939853e-10,
+      "external_work_accum_J": 1.712106011116397e-05,
+      "native_total_SENE_J": 1.7121058074721492e-05,
+      "work_energy_residual_J": 2.0364424766449157e-12,
+      "relative_total_energy_residual": 1.189437139652954e-07,
+      "contact_work_fraction": 1.1878705820404883e-05
+    },
+    {
+      "case": "FTOL_absolute_0p5nm_A01",
+      "time": 1.0,
+      "incremental_contact_work_accum_J": 1.7418543707500147e-10,
+      "external_work_accum_J": 1.6947680316023902e-05,
+      "native_total_SENE_J": 1.6947680326050892e-05,
+      "work_energy_residual_J": -1.0026989682348011e-14,
+      "relative_total_energy_residual": 5.916437822388926e-10,
+      "contact_work_fraction": 1.0277833533968095e-05
+    },
+    {
+      "case": "FORCE_UNITS_MN_A02",
+      "time": 1.0,
+      "incremental_contact_work_accum_J": 1.7418543735095709e-10,
+      "external_work_accum_J": 1.69476803160239e-05,
+      "native_total_SENE_J": 1.6947680237198884e-05,
+      "work_energy_residual_J": 7.882501482049317e-14,
+      "relative_total_energy_residual": 4.651079873507216e-09,
+      "contact_work_fraction": 1.0277833550250894e-05
+    },
+    {
+      "case": "ENFORCEMENT_FKN0p5_A06",
+      "time": 1.0,
+      "incremental_contact_work_accum_J": 4.0670880673042517e-10,
+      "external_work_accum_J": 1.712085877943477e-05,
+      "native_total_SENE_J": 1.712085472270463e-05,
+      "work_energy_residual_J": 4.056730141020022e-12,
+      "relative_total_energy_residual": 2.3694665047368326e-07,
+      "contact_work_fraction": 2.3755163918468597e-05
+    }
+  ],
+  "force_area": [
+    {
+      "case": "compression_s1_fkn1",
+      "pressure_force_N": 8.67906039301306,
+      "native_force_N": 8.431956018739584,
+      "contact_area_m2": 2.0000000000000003e-06,
+      "max_force_pair_residual_N": 2.8421709430404007e-08
+    },
+    {
+      "case": "compression_s2_fkn1",
+      "pressure_force_N": 9.760133225587198,
+      "native_force_N": 9.626408527196872,
+      "contact_area_m2": 1.9999999999999965e-06,
+      "max_force_pair_residual_N": 8.881784197001252e-09
+    },
+    {
+      "case": "compression_s3_fkn1",
+      "pressure_force_N": 10.138052663093227,
+      "native_force_N": 10.046597081370123,
+      "contact_area_m2": 2.0000000000000054e-06,
+      "max_force_pair_residual_N": 4.440892098500626e-09
+    },
+    {
+      "case": "FTOL_absolute_0p5nm_A01",
+      "pressure_force_N": 8.6828467421875,
+      "native_force_N": 8.655192103236914,
+      "contact_area_m2": 1.9999999999999995e-06,
+      "max_force_pair_residual_N": 2.9802322387695312e-08
+    },
+    {
+      "case": "FORCE_UNITS_MN_A02",
+      "pressure_force_N": 8.682846787502058,
+      "native_force_N": 8.65519221804334,
+      "contact_area_m2": 1.9999999999999995e-06,
+      "max_force_pair_residual_N": 3.197442310920451e-08
+    },
+    {
+      "case": "ENFORCEMENT_FKN0p5_A06",
+      "pressure_force_N": 10.137513391777047,
+      "native_force_N": 10.046075145098143,
+      "contact_area_m2": 2.0000000000000054e-06,
+      "max_force_pair_residual_N": 5.329070518200751e-09
+    }
+  ],
+  "point_residual_max_m": 9.88523281068135e-18,
+  "projection_tangent_residual_max_m": 3.9091465258659384e-19,
+  "positive_deformed_jacobians": true,
+  "min_deformed_scaled_jac": 0.9970489217210152,
+  "spatial": [
+    {
+      "region": "FULL",
+      "n": 81,
+      "interpolation": "bilinear",
+      "comparison": "coarse_middle",
+      "relative_L1": 0.2776605415482782,
+      "relative_L2": 0.33183026895285106,
+      "relative_Linf": 0.7046674746755961
+    },
+    {
+      "region": "FULL",
+      "n": 81,
+      "interpolation": "bilinear",
+      "comparison": "middle_fine",
+      "relative_L1": 0.12723171474387363,
+      "relative_L2": 0.17507935057845642,
+      "relative_Linf": 0.5304082585088641
+    },
+    {
+      "region": "FULL",
+      "n": 81,
+      "interpolation": "mean",
+      "comparison": "coarse_middle",
+      "relative_L1": 0.2236798739177427,
+      "relative_L2": 0.3022169783683888,
+      "relative_Linf": 0.6619314072051126
+    },
+    {
+      "region": "FULL",
+      "n": 81,
+      "interpolation": "mean",
+      "comparison": "middle_fine",
+      "relative_L1": 0.09640408835230263,
+      "relative_L2": 0.17971095586801586,
+      "relative_Linf": 0.6666559050130884
+    },
+    {
+      "region": "FULL",
+      "n": 161,
+      "interpolation": "bilinear",
+      "comparison": "coarse_middle",
+      "relative_L1": 0.27797984987354246,
+      "relative_L2": 0.3325489749334424,
+      "relative_Linf": 0.7259834316813948
+    },
+    {
+      "region": "FULL",
+      "n": 161,
+      "interpolation": "bilinear",
+      "comparison": "middle_fine",
+      "relative_L1": 0.12734153200370368,
+      "relative_L2": 0.17485684245014185,
+      "relative_Linf": 0.5519863184106285
+    },
+    {
+      "region": "FULL",
+      "n": 161,
+      "interpolation": "mean",
+      "comparison": "coarse_middle",
+      "relative_L1": 0.22461920624434084,
+      "relative_L2": 0.30321563293109893,
+      "relative_Linf": 0.6619314072051126
+    },
+    {
+      "region": "FULL",
+      "n": 161,
+      "interpolation": "mean",
+      "comparison": "middle_fine",
+      "relative_L1": 0.09847561151492483,
+      "relative_L2": 0.18085798783398568,
+      "relative_Linf": 0.6666559050130884
+    },
+    {
+      "region": "INTERIOR",
+      "n": 81,
+      "interpolation": "bilinear",
+      "comparison": "coarse_middle",
+      "relative_L1": 0.1293751479155464,
+      "relative_L2": 0.16255805545906057,
+      "relative_Linf": 0.3940424999130909
+    },
+    {
+      "region": "INTERIOR",
+      "n": 81,
+      "interpolation": "bilinear",
+      "comparison": "middle_fine",
+      "relative_L1": 0.021961847270721844,
+      "relative_L2": 0.032461326424025536,
+      "relative_Linf": 0.09036156888149208
+    },
+    {
+      "region": "INTERIOR",
+      "n": 81,
+      "interpolation": "mean",
+      "comparison": "coarse_middle",
+      "relative_L1": 0.09024305696066387,
+      "relative_L2": 0.10166689668870312,
+      "relative_Linf": 0.19290117265085602
+    },
+    {
+      "region": "INTERIOR",
+      "n": 81,
+      "interpolation": "mean",
+      "comparison": "middle_fine",
+      "relative_L1": 0.017570149810487004,
+      "relative_L2": 0.02126932790889694,
+      "relative_Linf": 0.034414392477343576
+    },
+    {
+      "region": "INTERIOR",
+      "n": 161,
+      "interpolation": "bilinear",
+      "comparison": "coarse_middle",
+      "relative_L1": 0.1293779712824806,
+      "relative_L2": 0.16257836141674784,
+      "relative_Linf": 0.4030508571935493
+    },
+    {
+      "region": "INTERIOR",
+      "n": 161,
+      "interpolation": "bilinear",
+      "comparison": "middle_fine",
+      "relative_L1": 0.021971981043925247,
+      "relative_L2": 0.03247639863123047,
+      "relative_Linf": 0.092306108179454
+    },
+    {
+      "region": "INTERIOR",
+      "n": 161,
+      "interpolation": "mean",
+      "comparison": "coarse_middle",
+      "relative_L1": 0.08924489781261256,
+      "relative_L2": 0.10031993858071694,
+      "relative_Linf": 0.19290117265085602
+    },
+    {
+      "region": "INTERIOR",
+      "n": 161,
+      "interpolation": "mean",
+      "comparison": "middle_fine",
+      "relative_L1": 0.017641504098861078,
+      "relative_L2": 0.021375188043388227,
+      "relative_Linf": 0.034414392477343576
+    }
+  ]
+}

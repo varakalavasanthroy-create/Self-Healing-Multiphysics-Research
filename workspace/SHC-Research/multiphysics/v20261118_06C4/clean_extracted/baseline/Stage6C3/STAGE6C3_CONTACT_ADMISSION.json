@@ -1,0 +1,62 @@
+{
+  "execution": "v20261116_06C3",
+  "date": "2026-11-16 Asia/Calcutta",
+  "Gate_6A": "REJECTED",
+  "historical_Stage6C_and_6C2_rejections_preserved": true,
+  "criteria": [
+    {
+      "criterion": "frozen_full_patch_L1",
+      "outcome": "REJECTED",
+      "value": 0.12734153200370377,
+      "limit": 0.05,
+      "evidence": "SPATIAL_PRESSURE_COMPARISON.csv/bilinear_CELL_CENTER161"
+    },
+    {
+      "criterion": "frozen_full_patch_L2",
+      "outcome": "REJECTED",
+      "value": 0.17485684245014196,
+      "limit": 0.05,
+      "evidence": "SPATIAL_PRESSURE_COMPARISON.csv/bilinear_CELL_CENTER161"
+    },
+    {
+      "criterion": "frozen_full_patch_Linf",
+      "outcome": "REJECTED",
+      "value": 0.5519863184106284,
+      "limit": 0.05,
+      "evidence": "SPATIAL_PRESSURE_COMPARISON.csv/bilinear_CELL_CENTER161"
+    },
+    {
+      "criterion": "independent_pressure_space_explanation",
+      "outcome": "PASS",
+      "scope": "DIAGNOSTIC_MODEL_ONLY",
+      "evidence": "CONSTRAINED_TRACE_OPERATOR_DIAGNOSTICS.csv"
+    },
+    {
+      "criterion": "separate_stabilization_energy",
+      "outcome": "BLOCKED",
+      "evidence": "Stage6C2 unchanged ENG11 record limitation"
+    },
+    {
+      "criterion": "native_internal_projected_point_coordinates",
+      "outcome": "CONDITIONAL",
+      "evidence": "Native nearest-Gauss coordinates reconstructed and checked; exact internal projected coordinates remain unexported"
+    },
+    {
+      "criterion": "general_mesh_quality",
+      "outcome": "CONDITIONAL",
+      "evidence": "Historical max aspect142.4 and wedge warnings retained"
+    },
+    {
+      "criterion": "full_system_dimensionless_condition",
+      "outcome": "BLOCKED",
+      "evidence": "Reduced trace mass conditioning is a different matrix; full-system condition not computed"
+    }
+  ],
+  "diagnostic_explanation": "SUPPORTED",
+  "new_native_solves": 0,
+  "native_conditions_reused": 4,
+  "original_thresholds_changed": false,
+  "conditional_recovered_pressure_admitted": false,
+  "production_dispatch_enabled": false,
+  "experimental_validation": "NONE"
+}

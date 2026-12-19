@@ -1,0 +1,305 @@
+{
+  "native_origin": "Native face SV_FLUX separately requested from each phase and mixture, matched to mesh centroids and outward normals.",
+  "time_quadrature": "Trapezoid from two outer-step samples, with endpoint rules for sensitivity. Internal explicit-advection flux integral not observed.",
+  "boundary_flux": {
+    "gas_vent": {
+      "gas": {
+        "left_kg_m": -5.92410071560477e-17,
+        "right_kg_m": -6.292844841209169e-17,
+        "trapezoid_net_kg_m": -6.108472778406969e-17,
+        "trapezoid_L1_faces_kg_m": 6.108472778406969e-17,
+        "trapezoid_inward_kg_m": 6.108472778406969e-17,
+        "trapezoid_outward_kg_m": 0.0,
+        "native_nonzero_start_faces": 15,
+        "native_nonzero_end_faces": 15
+      },
+      "liquid": {
+        "left_kg_m": 0.0,
+        "right_kg_m": 0.0,
+        "trapezoid_net_kg_m": 0.0,
+        "trapezoid_L1_faces_kg_m": 0.0,
+        "trapezoid_inward_kg_m": -0.0,
+        "trapezoid_outward_kg_m": 0.0,
+        "native_nonzero_start_faces": 0,
+        "native_nonzero_end_faces": 0
+      }
+    },
+    "crack_exit": {
+      "gas": {
+        "left_kg_m": 5.924100546733088e-17,
+        "right_kg_m": 6.289872006926473e-17,
+        "trapezoid_net_kg_m": 6.10698627682978e-17,
+        "trapezoid_L1_faces_kg_m": 6.10698627682978e-17,
+        "trapezoid_inward_kg_m": -0.0,
+        "trapezoid_outward_kg_m": 6.10698627682978e-17,
+        "native_nonzero_start_faces": 8,
+        "native_nonzero_end_faces": 8
+      },
+      "liquid": {
+        "left_kg_m": 0.0,
+        "right_kg_m": 0.0,
+        "trapezoid_net_kg_m": 0.0,
+        "trapezoid_L1_faces_kg_m": 0.0,
+        "trapezoid_inward_kg_m": -0.0,
+        "trapezoid_outward_kg_m": 0.0,
+        "native_nonzero_start_faces": 0,
+        "native_nonzero_end_faces": 0
+      }
+    },
+    "solid_wall": {
+      "gas": {
+        "left_kg_m": 0.0,
+        "right_kg_m": 0.0,
+        "trapezoid_net_kg_m": 0.0,
+        "trapezoid_L1_faces_kg_m": 0.0,
+        "trapezoid_inward_kg_m": -0.0,
+        "trapezoid_outward_kg_m": 0.0,
+        "native_nonzero_start_faces": 0,
+        "native_nonzero_end_faces": 0
+      },
+      "liquid": {
+        "left_kg_m": 0.0,
+        "right_kg_m": 0.0,
+        "trapezoid_net_kg_m": 0.0,
+        "trapezoid_L1_faces_kg_m": 0.0,
+        "trapezoid_inward_kg_m": -0.0,
+        "trapezoid_outward_kg_m": 0.0,
+        "native_nonzero_start_faces": 0,
+        "native_nonzero_end_faces": 0
+      }
+    }
+  },
+  "phase_balances": {
+    "start_s": 1.5e-08,
+    "end_s": 1.65e-08,
+    "vent_band_cells": 94,
+    "phases": {
+      "liquid": {
+        "inventory_start_kg_m": 2.3707416540502654e-05,
+        "inventory_end_kg_m": 2.370741654050765e-05,
+        "inventory_change_kg_m": 4.999677833102376e-18,
+        "endpoint_flux_variation_L1_kg_m": 1.2267614227339545e-13,
+        "quadrature": {
+          "left": {
+            "global_net_kg_m": 4.9996778330645105e-18,
+            "global_L1_kg_m": 1.23079622178565e-13,
+            "vent_band_L1_kg_m": 4.3180912125556994e-14,
+            "global_net_relative_to_initial_inventory": 2.1089087562632017e-13
+          },
+          "right": {
+            "global_net_kg_m": 4.999677833050656e-18,
+            "global_L1_kg_m": 1.269777582189158e-15,
+            "vent_band_L1_kg_m": 1.2457859237241717e-15,
+            "global_net_relative_to_initial_inventory": 2.1089087562573578e-13
+          },
+          "trapezoid": {
+            "global_net_kg_m": 4.999677833073977e-18,
+            "global_L1_kg_m": 6.197665738756243e-14,
+            "vent_band_L1_kg_m": 2.2015368550311748e-14,
+            "global_net_relative_to_initial_inventory": 2.1089087562671947e-13
+          }
+        }
+      },
+      "gas": {
+        "inventory_start_kg_m": 3.988557915346665e-09,
+        "inventory_end_kg_m": 3.9885579153403505e-09,
+        "inventory_change_kg_m": -6.314026287435949e-21,
+        "endpoint_flux_variation_L1_kg_m": 1.5508667707421063e-16,
+        "quadrature": {
+          "left": {
+            "global_net_kg_m": -6.315715004317687e-21,
+            "global_L1_kg_m": 1.5543560165654535e-16,
+            "vent_band_L1_kg_m": 5.453259521467731e-17,
+            "global_net_relative_to_initial_inventory": -1.583458266963326e-12
+          },
+          "right": {
+            "global_net_kg_m": -3.604236911436306e-20,
+            "global_L1_kg_m": 1.7641292461825207e-18,
+            "vent_band_L1_kg_m": 1.5733354839742415e-18,
+            "global_net_relative_to_initial_inventory": -9.036441209912941e-12
+          },
+          "trapezoid": {
+            "global_net_kg_m": -2.1179042059296846e-20,
+            "global_L1_kg_m": 7.834987885908808e-17,
+            "vent_band_L1_kg_m": 2.780301648175005e-17,
+            "global_net_relative_to_initial_inventory": -5.3099497384272205e-12
+          }
+        }
+      }
+    }
+  },
+  "native_phase_flux_metadata_before": {
+    "interior": {
+      "mixture": [
+        "SV_FLUX",
+        "SV_VFLUX",
+        "SV_VFLUX_M1"
+      ],
+      "phase-1": [
+        "SV_FLUX",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF"
+      ],
+      "phase-2": [
+        "SV_FLUX",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF"
+      ]
+    },
+    "solid_wall": {
+      "mixture": [
+        "SV_FLUX",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_WALL_DIFFUSIVE_BC_MFLUX"
+      ],
+      "phase-1": [
+        "SV_FLUX",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF",
+        "SV_WALL_DIFFUSIVE_BC_MFLUX"
+      ],
+      "phase-2": [
+        "SV_FLUX",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF",
+        "SV_WALL_DIFFUSIVE_BC_MFLUX"
+      ]
+    },
+    "gas_vent": {
+      "mixture": [
+        "SV_FLUX",
+        "SV_FLUX_LIMIT",
+        "SV_VFLUX",
+        "SV_VFLUX_M1"
+      ],
+      "phase-1": [
+        "SV_FLUX",
+        "SV_FLUX_LIMIT",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF"
+      ],
+      "phase-2": [
+        "SV_FLUX",
+        "SV_FLUX_LIMIT",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF"
+      ]
+    },
+    "crack_exit": {
+      "mixture": [
+        "SV_FLUX",
+        "SV_FLUX_LIMIT",
+        "SV_VFLUX",
+        "SV_VFLUX_M1"
+      ],
+      "phase-1": [
+        "SV_FLUX",
+        "SV_FLUX_LIMIT",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF"
+      ],
+      "phase-2": [
+        "SV_FLUX",
+        "SV_FLUX_LIMIT",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF"
+      ]
+    }
+  },
+  "native_phase_flux_metadata_after": {
+    "interior": {
+      "mixture": [
+        "SV_FLUX",
+        "SV_VFLUX",
+        "SV_VFLUX_M1"
+      ],
+      "phase-1": [
+        "SV_FLUX",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF"
+      ],
+      "phase-2": [
+        "SV_FLUX",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF"
+      ]
+    },
+    "solid_wall": {
+      "mixture": [
+        "SV_FLUX",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_WALL_DIFFUSIVE_BC_MFLUX"
+      ],
+      "phase-1": [
+        "SV_FLUX",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF",
+        "SV_WALL_DIFFUSIVE_BC_MFLUX"
+      ],
+      "phase-2": [
+        "SV_FLUX",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF",
+        "SV_WALL_DIFFUSIVE_BC_MFLUX"
+      ]
+    },
+    "gas_vent": {
+      "mixture": [
+        "SV_FLUX",
+        "SV_FLUX_LIMIT",
+        "SV_VFLUX",
+        "SV_VFLUX_M1"
+      ],
+      "phase-1": [
+        "SV_FLUX",
+        "SV_FLUX_LIMIT",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF"
+      ],
+      "phase-2": [
+        "SV_FLUX",
+        "SV_FLUX_LIMIT",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF"
+      ]
+    },
+    "crack_exit": {
+      "mixture": [
+        "SV_FLUX",
+        "SV_FLUX_LIMIT",
+        "SV_VFLUX",
+        "SV_VFLUX_M1"
+      ],
+      "phase-1": [
+        "SV_FLUX",
+        "SV_FLUX_LIMIT",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF"
+      ],
+      "phase-2": [
+        "SV_FLUX",
+        "SV_FLUX_LIMIT",
+        "SV_VFLUX",
+        "SV_VFLUX_M1",
+        "SV_VOF"
+      ]
+    }
+  }
+}

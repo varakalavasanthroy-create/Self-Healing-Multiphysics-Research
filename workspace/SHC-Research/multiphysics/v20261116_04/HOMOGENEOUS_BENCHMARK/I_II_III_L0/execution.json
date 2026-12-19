@@ -1,0 +1,34 @@
+{
+  "status": "SOLVED_NOT_QUALIFIED",
+  "input_sha256": "f6b103598e3384d6002f0a28441390f392d79f7772d8aeb464f42c551e5db4ce",
+  "utc": "2026-11-16T06:53:41.337189+00:00",
+  "command": [
+    "C:\\Program Files\\ANSYS Inc\\v261\\ansys\\bin\\winx64\\ANSYS261.exe",
+    "-b",
+    "-smp",
+    "-np",
+    "2",
+    "-m",
+    "1024",
+    "-j",
+    "crack",
+    "-i",
+    "crack.inp",
+    "-o",
+    "solver.out"
+  ],
+  "pid": 7592,
+  "exit_code": 0,
+  "errors": 0,
+  "warnings": 490,
+  "hashes": {
+    "contour_domains.txt": "6bdf66b5bf2a44e658bea2ee86695ab150a06e600bf67cd5cce245ad54962c61",
+    "crack.err": "a6176c296b6f919e8a2a5a5529d30ddf771fcfd478ef291b0984773b157e243a",
+    "crack.inp": "f6b103598e3384d6002f0a28441390f392d79f7772d8aeb464f42c551e5db4ce",
+    "crack.rst": "68cb4ffadef885467e1b55a101d0e17af450263a5ac0de1526775e61fb887f3f",
+    "displacement.csv": "9c8c76bf6bd441035750c597d4096e2a43525000ffdcc2c0d87a80a31ba6eafc",
+    "fracture.csv": "1412067e6f1d2e5b33d44538ca0de08c80067bedc77b52b3e69522144cfd443e",
+    "solver.out": "c65fdf6049367293bac6816f85d7055bbe1c95517e8777a8885abb95082285c2",
+    "stress.csv": "cf9a3805ddc9b84a35f21af2b10c554baa3586045877d92f16e85488113a6584"
+  }
+}

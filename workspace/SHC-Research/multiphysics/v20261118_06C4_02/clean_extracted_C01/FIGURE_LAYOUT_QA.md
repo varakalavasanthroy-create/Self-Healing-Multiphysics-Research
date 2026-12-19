@@ -1,0 +1,1 @@
+The first package passed numerical and clean-extraction checks. Visual QA found bottom captions overlapping labels and a legend covering boundary markers. Its bytes and figures are retained in PACKAGE_B01_BEFORE_FIGURE_LAYOUT_QA. The final figures use the same unmodified numeric inputs with outside legends and additional margins. No scientific criterion or result changed.

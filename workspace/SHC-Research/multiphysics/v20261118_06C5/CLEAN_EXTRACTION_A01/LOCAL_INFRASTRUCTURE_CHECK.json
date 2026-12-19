@@ -1,0 +1,84 @@
+{
+  "utc": "2026-11-18T11:35:49.279511+00:00",
+  "source_pins_verified": 89,
+  "settings": {
+    "config_hash_checks": [
+      {
+        "basename": "config.toml",
+        "sha256": "0b9764a2038959afa575c2ee928e6fc9c7eb6a3f7c70624c1715b511187e102c",
+        "same_bytes_as_C4_02": true
+      },
+      {
+        "basename": "codex.candidate.toml",
+        "sha256": "0a9db705d83e8455b54d3a8b2bdcf96d15bf208a60b68d432b4b104ab88aadc4",
+        "same_bytes_as_C4_02": true
+      },
+      {
+        "basename": "config.toml",
+        "sha256": "94f7a539fd65743a09e0246862ccc6e18ea2b6039143674b661f31e1857f4dd0",
+        "same_bytes_as_C4_02": true
+      },
+      {
+        "basename": ".claude.json",
+        "sha256": "ee5fcfe440f2850717efcd9f02f26bb9af418a7bf8e6d377404ab4fadd84b052",
+        "same_bytes_as_C4_02": true
+      },
+      {
+        "basename": "settings.json",
+        "sha256": "52efeecedd475e67fbbb3694504026ed2c805ae42a7aed7138ba48802ba0eb44",
+        "same_bytes_as_C4_02": true
+      },
+      {
+        "basename": "local_scientific_agents.py",
+        "sha256": "386a70260c5642459f670b225e6ab52e328d4786c3e62d4139f5275bca7f0020",
+        "same_bytes_as_C4_02": true
+      },
+      {
+        "basename": "research_database.py",
+        "sha256": "ad030a2d225bbe58751bfa99f38ff1e22591462f52ec48e140327f933c0b6a05",
+        "same_bytes_as_C4_02": true
+      },
+      {
+        "basename": "evidence.py",
+        "sha256": "ee1bf9dfff125b80a8451986a584e3cabb4e704061cb86e8cace9c2a1904bc94",
+        "same_bytes_as_C4_02": true
+      }
+    ],
+    "listeners_port_4200": [
+      "127.0.0.1"
+    ],
+    "GET_without_authorization": {
+      "health": 200,
+      "prior_run": 200
+    },
+    "Prefect_authentication_qualified": false,
+    "loopback_only_observed": true,
+    "heavy_dispatch": false,
+    "scheduled": false,
+    "configuration_change": false,
+    "available_CPU": 28,
+    "available_RAM_GiB": 17.845462799072266
+  },
+  "database": {
+    "method": "Sealed byte-copy, mode=ro&immutable=1, PRAGMA query_only",
+    "counts": {
+      "cases": 240,
+      "attempts": 15
+    },
+    "source": "multiphysics/v20261115_02/campaign.sqlite",
+    "source_SHA256": "9fb153c90f4ecdd346e3b5089b644754ac95223642e1b5fae59976719a59454a",
+    "source_and_sidecars_unchanged": true,
+    "snapshot_no_sidecars": true,
+    "database_MCP_invoked": false
+  },
+  "Python": "3.12.14",
+  "Windows": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "psutil": "7.2.2",
+    "prefect": "3.9.1",
+    "mcp": "2.3.0",
+    "ansys-mapdl-reader": "0.56.0"
+  }
+}

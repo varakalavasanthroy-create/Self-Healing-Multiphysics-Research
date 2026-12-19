@@ -1,0 +1,47 @@
+[
+  {
+    "id": "s01_open",
+    "after": "A crack approaching a microcapsule alters shell stress.",
+    "review_basis": "Blader candidate. Shortens the opening without changing its physical claim."
+  },
+  {
+    "id": "s05_tip",
+    "after": "Within the asymptotic field, stress increases as crack-tip distance decreases.",
+    "review_basis": "MyClaw candidate. Keeps the scope of the leading Mode I field."
+  },
+  {
+    "id": "s07_fit",
+    "after": "The Legendre fit reproduces radial traction. Volume quadrature integrates the Weibull hazard density.",
+    "review_basis": "Technical correction following the Lynote and Aboudjem passes. The shell integral uses the Weibull hazard density, as defined in report Sections 7 and 8."
+  },
+  {
+    "id": "s08_encounter",
+    "after": "Encounter depends on geometry. Conditional rupture depends on shell stress and strength.",
+    "review_basis": "Edited from the Blader pass. Keeps the two probabilities physically distinct."
+  },
+  {
+    "id": "s09_mean",
+    "after": "More samples narrow the interval for the mean. Individual capsule sizes still vary.",
+    "review_basis": "Reviewed against the Lynote, Harshaneel and Aboudjem passes. Names the quantity that narrows as sample count increases."
+  },
+  {
+    "id": "s10_scope",
+    "after": "The ranking applies to the archived model and the uncertainty distributions used in that run.",
+    "review_basis": "Copyedited after the Harshaneel and MyClaw passes. Retains both limits on the reported ranking."
+  },
+  {
+    "id": "s11_constraint",
+    "after": "The volume penalty applies above 5%. The desktop volume ceiling is 20%.",
+    "review_basis": "Aboudjem constraint comparison, Kevin's candidate comparison and report equations (23)–(24). Retained 'above 5%' because the penalty is zero at exactly 5%, and identified 20% as the desktop ceiling."
+  },
+  {
+    "id": "s13_limits",
+    "after": "The curves track chemical progress. Mechanical recovery requires separate evidence.",
+    "review_basis": "Copyedited against the conservative Lynote and MyClaw candidates. Retains the evidence boundary."
+  },
+  {
+    "id": "s14_limits",
+    "after": "Predictions agree with held-out synthetic targets. Independent experimental batches were unavailable.",
+    "review_basis": "Copyedited after comparing the Aboudjem, Harshaneel and Lynote passes. Names the evaluated data and retains the qualification."
+  }
+]

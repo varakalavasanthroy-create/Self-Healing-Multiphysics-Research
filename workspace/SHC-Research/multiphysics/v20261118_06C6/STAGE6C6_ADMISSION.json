@@ -1,0 +1,56 @@
+{
+  "utc": "2026-11-18T13:01:13.840865+00:00",
+  "increment": "v20261118_06C6",
+  "Gate_6A_original": "REJECTED",
+  "Gate_6A_revised": "PROPOSED_NOT_APPROVED",
+  "original_pressure_differences_fraction": {
+    "frozen_full_patch_L1": 0.12734153200370377,
+    "frozen_full_patch_L2": 0.17485684245014196,
+    "frozen_full_patch_Linf": 0.5519863184106284
+  },
+  "frozen_original_limit_each": 0.05,
+  "Stage6C6_technical_readiness_for_revised_approval": false,
+  "determination": "OPTION_B",
+  "gates": {
+    "Hertz_force_transmission_and_three_mesh_scoped_verification": true,
+    "cracked_prism_opening_limit_resolved": true,
+    "cracked_prism_refined_full_path_inherited_checks": true,
+    "cracked_prism_terminal_open_interior_force": true,
+    "cracked_prism_total_terminal_residual_at_10uN": false,
+    "contact_compatible_fracture_homogeneous_2D": "VERIFIED_SCOPED_HOMOGENEOUS_2D",
+    "contact_compatible_local_fracture_3D_G01": "BLOCKED_NOT_VERIFIED"
+  },
+  "stage_6D": "BLOCKED",
+  "stage_7": "BLOCKED",
+  "capsule_solver_dispatch": false,
+  "experimental_validation": "NONE",
+  "campaign": {
+    "candidate_cases": 240,
+    "conditional_capsule_structural_cases": 4,
+    "capsule_contact_qualified": 0,
+    "capsule_fracture_qualified": 0,
+    "capsule_rupture": 0,
+    "capsule_hydraulically_connected": 0,
+    "capsule_CFD_admitted": 0,
+    "production_Fluent_completed": 0,
+    "experimentally_validated_cases": 0
+  },
+  "new_benchmark_attempts": 11,
+  "new_native_load_step_commands": 14,
+  "historic_case_status_counts": {
+    "BLOCKED_MISSING_RUPTURE": 2,
+    "BLOCKED_INVALID_CONTACT": 2,
+    "BLOCKED_BASELINE_FRACTURE_QUALIFICATION": 236
+  },
+  "nature_of_remaining_prism_force": {
+    "scope": "Degenerate zero-gap perimeter",
+    "limit_N": 1e-05,
+    "maximum_refined_perimeter_force_N": 0.00011857705030544896,
+    "terminal_observed_opening_rate": [
+      2.1819230346175034,
+      2.149297051372786
+    ],
+    "no_positive_reference_gap_force": true
+  },
+  "mandatory_approval_for_revised_methodology": true
+}

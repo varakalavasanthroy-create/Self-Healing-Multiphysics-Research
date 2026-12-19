@@ -1,0 +1,80 @@
+{
+  "verified_on": "2026-11-25",
+  "scope": "Five published primary research papers only; no internal MATLAB/project source entries are needed in the revised bibliography.",
+  "overall": "All five existing eight-slide author lists, titles, journals, years, volumes, page ranges or article number, and DOIs agree with official records and publisher bylines. No author correction is required.",
+  "papers": [
+    {
+      "number": 1,
+      "authors": ["S. R. White", "N. R. Sottos", "P. H. Geubelle", "J. S. Moore", "M. R. Kessler", "S. R. Sriram", "E. N. Brown", "S. Viswanathan"],
+      "title": "Autonomic healing of polymer composites",
+      "journal": "Nature",
+      "volume": "409",
+      "issue": "6822",
+      "pages": "794–797",
+      "year": 2001,
+      "doi": "10.1038/35057232",
+      "matches_previous": true,
+      "note": "Issue 6822 can be added for bibliographic completeness; previous omission was not a factual error. Erratum DOI 10.1038/415817a concerns Figure 3b, not selected Figures 1 and 4.",
+      "official_sources": ["https://www.nature.com/articles/35057232", "https://pubmed.ncbi.nlm.nih.gov/11236987/", "https://api.crossref.org/works/10.1038%2F35057232"]
+    },
+    {
+      "number": 2,
+      "authors": ["J. D. Rule", "N. R. Sottos", "S. R. White"],
+      "title": "Effect of microcapsule size on the performance of self-healing polymers",
+      "journal": "Polymer",
+      "volume": "48",
+      "issue": "12",
+      "pages": "3520–3529",
+      "year": 2007,
+      "doi": "10.1016/j.polymer.2007.04.008",
+      "matches_previous": true,
+      "official_sources": ["https://experts.illinois.edu/en/publications/effect-of-microcapsule-size-on-the-performance-of-self-healing-po/", "https://doi.org/10.1016/j.polymer.2007.04.008"],
+      "verification_note": "Full institution-maintained citation and author list verified; Crossref API request returned 429 for this item, so no raw Crossref snapshot was used for its verification."
+    },
+    {
+      "number": 3,
+      "authors": ["F. Ahangaran", "M. Hayaty", "A. H. Navarchian", "F. Picchioni"],
+      "title": "Micromechanical assessment of PMMA microcapsules containing epoxy and mercaptan as self-healing agents",
+      "journal": "Polymer Testing",
+      "volume": "64",
+      "issue": null,
+      "pages": "330–336",
+      "year": 2017,
+      "doi": "10.1016/j.polymertesting.2017.10.014",
+      "matches_previous": true,
+      "note": "No issue number in publisher-deposited metadata; omit rather than invent one.",
+      "official_sources": ["https://pure.rug.nl/ws/files/52733603/1_s2.0_S0142941817311935_main.pdf", "https://api.crossref.org/works/10.1016%2Fj.polymertesting.2017.10.014"]
+    },
+    {
+      "number": 4,
+      "authors": ["F. A. Gilabert", "D. Garoz", "W. Van Paepegem"],
+      "title": "Macro- and micro-modeling of crack propagation in encapsulation-based self-healing materials: Application of XFEM and cohesive surface techniques",
+      "journal": "Materials & Design",
+      "volume": "130",
+      "issue": null,
+      "pages": "459–478",
+      "year": 2017,
+      "doi": "10.1016/j.matdes.2017.05.050",
+      "matches_previous": true,
+      "note": "The institution profile expands D. Garoz to David Garoz Gómez, but the published byline and Crossref use D. Garoz. Retaining the published form is correct. No issue number in deposited metadata.",
+      "licence_metadata_note": "Ghent repository record currently declares CC BY-NC-ND 4.0, while downloaded publisher PDF carries the standard 2017 Elsevier copyright notice. Distinguish this repository metadata from PDF-printed licence information in figure manifest.",
+      "official_sources": ["https://biblio.ugent.be/publication/8520889", "https://backoffice.biblio.ugent.be/download/8520889/8652424", "https://api.crossref.org/works/10.1016%2Fj.matdes.2017.05.050"]
+    },
+    {
+      "number": 5,
+      "authors": ["S. A. McDonald", "S. B. Coban", "N. R. Sottos", "P. J. Withers"],
+      "title": "Tracking capsule activation and crack healing in a microcapsule-based self-healing polymer",
+      "journal": "Scientific Reports",
+      "volume": "9",
+      "issue": "1",
+      "article_number": "17773",
+      "pages": null,
+      "year": 2019,
+      "doi": "10.1038/s41598-019-54242-7",
+      "matches_previous": true,
+      "note": "17773 is the article number, not a page range. Issue 1 is optional in an article-number citation.",
+      "official_sources": ["https://www.nature.com/articles/s41598-019-54242-7", "https://pmc.ncbi.nlm.nih.gov/articles/PMC6883056/", "https://api.crossref.org/works/10.1038%2Fs41598-019-54242-7"]
+    }
+  ],
+  "access_note": "Some direct Nature/ScienceDirect web opens were blocked or redirected. Indexed official publisher pages, institution-maintained primary publication records, repository publisher PDFs, PubMed and publisher-deposited Crossref metadata supplied verification. Raw successful Crossref records are retained beside this file."
+}

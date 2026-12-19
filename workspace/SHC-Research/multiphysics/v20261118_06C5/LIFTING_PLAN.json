@@ -1,0 +1,16 @@
+{
+  "utc": "2026-11-18T11:02:30.038223+00:00",
+  "hypothesis": "The original solid block can be exported before essential-DOF elimination by assembling the identical linear SOLID185 topology and settings under WRFULL. Native mixed FF is independently checked against solid FF.",
+  "scope": "Structural assembly only. No displacements, stresses, or coupled model results are produced by WRFULL.",
+  "source": "multiphysics\\v20261118_06C4\\NATIVE_CONTACT_ATTEMPTS\\ORIGINAL_CYLINDER_PURE_LM\\patch.inp",
+  "source_sha256": "09c4172a703e096c9098901b06cf63a4b192c07e5a7afc8dfdb9119685bb4026",
+  "numerical_limits": {
+    "structural_internal_force_vs_ENF_relative": 5e-06,
+    "solid_vs_mixed_free_tangent_asymmetry_or_difference_relative": 1e-08,
+    "native_support_reaction_relative": 5e-06,
+    "free_equilibrium_relative_to_reaction_norm": 5e-06,
+    "prescribed_DOF_match_m": 1e-14,
+    "geometric_constraint_m": 1.5625e-09
+  },
+  "docs": "MAPDL 2026 R1 Command Reference WRFULL and HBMAT. WRFULL only on separate linear structural model."
+}

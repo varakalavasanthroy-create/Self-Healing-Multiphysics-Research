@@ -1,0 +1,426 @@
+PAGE 1
+Analytical and Simulation Analysis of
+Microcapsule-Based Self-Healing Polymer Composites
+Varakala Vasanth Roy (25MEM4R27) · M.Tech Machine Design
+Supervisor Dr. Satish Ben · Department of Mechanical Engineering
+National Institute of Technology Warangal
+1. Introduction
+1.1 Autonomous repair of polymer composites
+A crack can grow inside a polymer matrix where it is hard to detect or reach. For a load-
+bearing part, early repair is useful if the repaired plane can carry load. Self-healing polymers 
+include a mechanism that restores a targeted function after damage. Intrinsic systems rely on 
+mobility and reversible interactions or bonds within the polymer network. Extrinsic systems 
+introduce a separate healing agent in capsules or vessels. Microcapsules favour local, damage-
+triggered delivery within a solid matrix, with a finite supply at each rupture site [1], [2].
+In the epoxy system demonstrated by White et al., an advancing crack opens capsules 
+containing dicyclopentadiene (DCPD). The liquid enters the crack by capillary action and 
+meets ruthenium catalyst dispersed in the matrix. Ring-opening metathesis polymerization 
+(ROMP) produces a polymer layer across the crack faces. A crack may deflect at the shell 
+interface, a fractured capsule may release only part of its contents, and a filled crack may 
+develop weak adhesion after cure [1], [2], [3]. Fig. 1 shows a separate heat-assisted scratch-
+repair experiment in DCPD-containing epoxy [4].
+Fig. 1. Optical micrographs of scratches in capsule-bearing epoxy without heating and after 30 or 60 min at 
+60 °C. Cropped and arranged from Fig. 2(g–i) of Wang et al. [4]. Scale bars 100 µm. CC BY 4.0.
+Capsule systems are studied for protective coatings, bonded joints and polymer-matrix 
+structures where damage can be hard to access. A coating can benefit from a restored barrier. 
+For a load-bearing component, a fracture or strength test is needed after repair. Capsule 
+incorporation can alter virgin properties and processing behaviour. Recovery also depends on 
+crack opening and available liquid, so a formulation tested on a narrow laboratory crack 
+cannot establish performance over an arbitrary range of apertures [2].
+The project focuses on Mode I loading of a representative capsule and the subsequent delivery 
+of liquid to a crack. The study asks whether local tensile stress can predict shell rupture and, 
+in turn, the liquid available to the crack. Fracture and transport tests provide separate checks.
+1
+
+PAGE 2
+1.2 Capsule architecture and problem statement
+A microcapsule has a liquid core inside a solid shell embedded in the host matrix (Fig. 2). The 
+shell must protect the core during fabrication and handling and open under crack-induced 
+loading. A strong shell helps retain the liquid, but a crack may deflect along the shell–matrix 
+interface before the shell breaks. Increasing diameter can increase the amount released at an 
+encounter. At a fixed capsule volume fraction, it also reduces the number of capsules per unit 
+volume. Shell thickness changes the stored volume and the stress associated with a given 
+applied load [5], [6].
+Fig. 2. SEM of capsules in sectioned epoxy and detail of a capsule wall before repair. Cropped and 
+arranged from Fig. 5(b,c) of Wang et al. [4]. Scale bars 500 and 50 µm. CC BY 4.0.
+After a crack meets a capsule, the amount of liquid that reaches the fracture plane can still 
+vary. Some intersected capsules contribute more liquid than others, and aperture changes the 
+volume needed to wet a given fracture area. The geometric probability that a crack reaches a 
+capsule differs from the probability that an encountered shell ruptures. The subsequent supply 
+of liquid depends on both the ruptured population and its release fraction [3], [7].
+The midterm review asks how capsule size, thickness and spatial distribution influence the 
+chain from shell loading to potential recovery. The first objective is to calculate shell stress 
+and estimate rupture across a range of geometries. An independent finite-element model 
+provides a second way to evaluate the stress calculation. The next step is to estimate how 
+much liquid the ruptured capsules deliver and identify the measurements that link cure to 
+recovery. Benchmark comparisons and specimen tests are planned to establish where each 
+model applies. The design study then examines conditions that supply enough agent while 
+accounting for capsule effects on the virgin composite.
+The mechanics model uses a stationary opening crack, linear elasticity and a straight crack 
+front. The transport model starts from a finite reservoir and prescribed crack geometry. The 
+stages share capsule geometry. The mechanics model uses the applied stress intensity, and the 
+transport model uses the prescribed crack opening. The two models can be checked separately 
+before adding crack advance, changes in aperture and cure-dependent viscosity. Shell stress 
+and the amount of liquid in the crack provide intermediate checks before a fracture recovery 
+test.
+2
+
+PAGE 3
+2. Literature Review
+2.1 Damage-triggered healing and assessment
+White et al. [1] asked whether a thermoset could repair internal cracking autonomously. Their 
+design physically separated DCPD from Grubbs catalyst until a crack opened a capsule. 
+Microscopy and spectroscopy supported the proposed mechanism, and fracture tests 
+compared virgin and healed resistance using a tapered double-cantilever beam. A 
+representative specimen recovered about 75% of its virgin fracture load. Four independently 
+prepared specimens averaged 60% recovery. In that epoxy, rupture released enough liquid for 
+the cure reaction to produce measurable recovery. The result depends on the capsule 
+chemistry, catalyst, specimen and healing protocol. The tests establish feasibility and a 
+recovery endpoint for this project, while the stresses needed to trigger individual capsules 
+require a separate model and measurements.
+Adil et al. [2] critically reviewed healing approaches for polymers and composites. Their 
+capsule discussion distinguishes catalyst-based, latent-curing and multicapsule formulations, 
+and considers how preparation changes the capsule size distribution and thermal stability. For 
+instance, agitation and the core-to-shell ratio affect capsule dimensions, whereas the 
+compatibility of the healing agent and matrix influences the condition of the repaired 
+interface. The coating and reinforcement examples support the choice of a damage-triggered 
+architecture for inaccessible cracks. The reported efficiencies span different damage 
+geometries, loading modes and healing schedules. A reported recovery percentage therefore 
+applies to the formulation and test conditions used.
+The initial matrix also matters when evaluating such efficiencies. White et al. [1] reported a 
+higher average virgin critical load for the capsule-and-catalyst formulation than for neat 
+epoxy. A change in capsule content can therefore change the denominator of a normalized 
+recovery measure as well as the absolute healed resistance. A design comparison should 
+record both K I ,v ir gin and K I ,he al e d under the same specimen geometry. These values help 
+distinguish changes in virgin toughness from changes associated with healing [1].
+A filled gap may restore a barrier even if the polymer–matrix interface transfers little load. 
+White et al. [1] retested fractured Mode I specimens after 48 h, using controls to check the 
+role of the repair chemistry. Repeating the same fracture measurement after healing allows 
+recovery to be normalized to the virgin condition. That ratio can then be interpreted alongside 
+capsule-free and catalyst-free controls. Transport measurements and chemical conversion are 
+intermediate evidence in this framework. The recovery test covers adhesion, cured material 
+response and the part of the original fracture plane that participates in reloading [1].
+3
+
+PAGE 4
+2.2 Capsule dimensions, shell mechanics and delivery
+Rule et al. [5] varied capsule size and concentration to ask how much liquid reaches a fracture 
+plane and whether the supply explains differences in healing. Their model multiplied the 
+expected intersections per unit fracture area by the payload per capsule, assuming that 
+intersected thin-walled capsules rupture. At fixed capsule mass fraction, the delivered mass 
+per area rose approximately linearly with diameter in their system. Manual injection tests 
+established the amount of agent needed to heal a specimen with the test aperture. The 
+measured dose provides a benchmark for the predicted supply. A larger aperture increases the 
+volume needed in the crack. Incomplete drainage and shell rupture probability affect how 
+much reaches it.
+Ahangaran et al. [6] used a Taguchi experiment and nanoindentation to study poly(methyl 
+methacrylate) (PMMA) shells containing epoxy or mercaptan. PMMA molecular weight and 
+the core chemistry had a stronger influence on the measured response than size over their 
+tested range. The mean indentation moduli across formulations ranged from 2.386 to 3.495 
+GPa. This variation supports recording the fabrication route and the core chemistry alongside 
+shell properties. Indentation applies local contact loads to a curved wall, whereas the project 
+requires tensile failure under tractions transmitted by the surrounding epoxy. The indentation 
+data guide shell characterization. The tensile rupture law still needs tests on the target 
+formulation.
+McDonald et al. [3] used time-lapse synchrotron X-ray phase-contrast tomography to track 
+the liquid inventory of individual capsules during wedge-driven crack growth. Capsules near 
+the mean crack plane contributed, and some continued releasing as the crack extended. Parts 
+of the crack remained unfilled. A transport model therefore needs both the available liquid 
+volume and its release history. The wedge test used one specimen with a solvent-diluted 
+epoxy agent. The observed activation distances and drainage history apply to that setup. A 
+fixed-aperture CFD benchmark checks capillarity and conservation, while a test with timed 
+imaging could assess the effect of crack advance.
+Together these papers distinguish three geometrical effects of diameter. Diameter sets the 
+storage per capsule and affects how many capsules an advancing crack can intercept. At fixed 
+thickness it also changes shell slenderness. A diameter trend inferred from only one effect 
+need not extend to a different distribution or loading protocol [3], [5], [6].
+A post-mortem section can show whether a crack crossed a shell. Sequential imaging can 
+show how much of the capsule emptied. A compression or indentation test can guide shell 
+material modelling, but its contact stresses differ from the embedded-capsule stresses near a 
+crack. For a design comparison, geometry and liquid released per capsule should be recorded 
+alongside the load at activation [3], [6].
+4
+
+PAGE 5
+2.3 Geometric encounter and research gap
+Lv et al. [7] adapted Buffon-type geometric probability to estimate hits between randomly 
+oriented needle-like capsules and irregular two-dimensional crack networks. Monte Carlo 
+sampling checked the intersection and dosage models. The paper connects capsule geometry 
+and dosage to geometric coverage for a specified network. It neglects interference between 
+capsules and leaves internal three-dimensional networks for further study. In the present 
+spherical analogue, a planar hit occurs when the centre lies within a radius of the plane. A hit 
+still permits competing shell rupture and interface debonding, so the project assigns rupture a 
+separate conditional probability.
+Table I summarizes what the six principal papers establish at each stage. The review and 
+fracture tests establish the physical chain and its testable endpoint, while the micromechanics, 
+imaging and probability studies constrain distinct parts of the chain. Spherical geometry can 
+be retained across these parts, although each study uses its own formulation and observation 
+scale.
+Table I. Evidence from the six principal papers and its role in the project.
+Study
+Methodology
+Contribution
+Limitation
+Relevance
+White et al. [1]
+Epoxy fracture 
+tests
+Autonomous 
+DCPD repair
+Specific chemistry 
+and specimen
+Recovery 
+endpoint
+Adil et al. [2]
+Critical review
+Architecture and 
+tradeoffs
+Diverse protocols
+Defines scope
+Rule et al. [5]
+Size and 
+concentration tests
+Supply per crack 
+area
+Mean release and 
+aperture
+Delivery 
+benchmark
+Ahangaran et al. 
+[6]
+Nanoindentation
+Shell response and 
+geometry
+Contact loading
+Shell 
+characterization
+McDonald et al. 
+[3]
+Time-lapse 
+tomography
+Spatial and 
+temporal release
+Specific test 
+geometry
+Transport 
+observations
+Lv et al. [7]
+Geometrical 
+probability
+Capsule 
+intersections
+Ideal random 
+placement
+Encounter prior
+Within this literature, recovery tests, intersection statistics, shell response and time-resolved 
+release are each demonstrated at different scales. Combining them for a specified capsule 
+population requires common inputs and uncertainty bounds. This project seeks to calibrate 
+and check a model for a specified epoxy, shell and liquid. The model links local crack loading 
+to conditional rupture and finite liquid delivery. A separate fracture test measures recovery. 
+The modelling comparison must hold the load, aperture and geometry fixed where possible so 
+that differences can be assigned to particular assumptions [1], [3], [5], [6], [7].
+A measured intersection count can test the assumed capsule distribution before the shell-
+fracture law is evaluated. Observed crack filling can then be compared with the amount 
+predicted from ruptured reservoirs. Agreement at one stage still leaves the next stage open to 
+a separate test [3], [5], [7].
+5
+
+PAGE 6
+3. Research Methodology
+3.1 Capsule geometry and constitutive inputs
+The concentric inclusion has diameter D, thickness h, outer radius b and core radius a. A 
+representative volume element (RVE) of volume V RV E contains N capsules at number density 
+nc=N /V RV E. For a monodisperse population the capsule volume fraction ϕ is nc 4 π b
+3/3. 
+When capsule diameters vary, the population estimate averages b
+3. In a sampled RVE, the 
+individual capsule volumes are summed and divided by V RV E.
+b=D/2,a=b−h,V c=4 π a
+3/3,V s=4 π(b
+3−a
+3)/3
+(1)
+The matrix and shell are isotropic linear elastic solids. For either solid, K=E/[3(1−2ν)] and 
+G=E/[2(1+ν)], with Young’s modulus E and Poisson’s ratio ν. The core has bulk modulus 
+K c and zero equilibrium shear stiffness. Assigned E values of 3.40 GPa for epoxy and 3.12 
+GPa for PMMA serve as analog inputs. The model adopts ν=0.35 and 0.37 for the matrix and 
+shell, respectively, and K c=1.50 GPa. The nominal D=40.28 µm and h=2.38 µm are 
+geometry inputs.
+3.2 Mode I crack loading in MATLAB
+For a straight Mode I crack front, MATLAB evaluates the leading Williams term at the 
+capsule centre, using crack-tip distance R, polar angle ϑ, and stress intensity factor K I (Fig. 
+3). Let q=K I cos(ϑ /2)/√2π R, s=sin(ϑ /2) and u=3ϑ /2. Equation (2) gives the in-plane 
+stresses [8].
+σ x x=q(1−ssinu),σ y y=q(1+ssinu),τ x y=q scosu
+(2)
+Fig. 3. Local crack-tip coordinates. The source labels the radial distance r, written R in this report. 
+Bbanerje, Cracktipcoords.svg (2011). Grayscale rendition. Wikimedia Commons. CC BY-SA 3.0.
+In plane strain, σ z z=νm(σ x x+σ y y), with zero out-of-plane shear. The two in-plane principal 
+stresses are the eigenvalues of the x–y stress block. The third is σ z z. MATLAB separates the 
+mean stress ¯σ=t r(σ )/3 from the deviator S=σ −¯σ I, where I is the identity tensor. On ϑ=0, 
+equal in-plane normal stresses and zero shear make the deviator axisymmetric about the crack 
+front. This condition supports the spherical reduction on the crack axis [8].
+The leading term assumes that the evaluation point lies outside the fracture process zone and 
+inside the specimen-scale domain of K I dominance. Using the centre value for the capsule 
+assumes the incident field varies little across it. Check stress variation across the capsule 
+before using that approximation when b/R is appreciable [8].
+6
+
+PAGE 7
+3.3 Three-region elasticity and shell failure
+The mean load excites a spherical mode with radial displacement u0=A r+B/r
+2, where A ,B 
+vary by region and r is capsule-centred. The inverse term vanishes in the core to keep 
+displacement finite. Normal displacement and traction are continuous at a, with core traction 
+−pc and uc=−pcr/(3 K c). The matrix approaches the applied mean load far away.
+(ur ,uθ)2=∑k Ak(r/b)
+k( P2,ck ∂θ P2),k ∈{1,3,−2,−4 }
+(3)
+The deviatoric mode uses P2=P2(cosθ) and ratios ck from the Navier equation. The shell 
+solution retains all four powers. In the matrix, two decaying terms supplement the prescribed 
+far-field mode. At a, the radial and shear tractions of degree two vanish. At b, ur ,uθ,σ r r ,σ r θ 
+are continuous. Differentiating the displacement gives small strains ϵ. With Lamé constant 
+λ=K −2G/3, the stress is λt r(ϵ )I +2G ϵ. MATLAB diagonalizes the reconstructed tensor at 
+each shell point. Fig. 4 illustrates the three-region geometry.
+Fig. 4. Coated-sphere section. The inner and outer radii r₁ and r₂ correspond to a and b here. Cropped from 
+Fig. 8 of J. Lendvai and M. Schneider (2024). Published source. CC BY 4.0.
+The deterministic screen compares the sampled peak tensile principal stress σ1,max with a shell 
+strength to be calibrated. The MATLAB statistical model applies a Weibull-type weakest-link 
+volume hazard to the tensile stress field. With Weibull shape m, scale σ 0 and reference 
+volume V r e f, Eq. (4) gives the probability of shell rupture given a crack–capsule encounter.
+H= 1
+V r e f
+∫V s(
+max(σ1,0)
+σ 0
+)
+m
+d V , Pr |e=1−e
+−H
+(4)
+MATLAB uses Gauss–Legendre quadrature in r
+3 and cosθ, with midpoint azimuth weights. 
+The peak-stress screen uses separate samples on the shell boundaries. For spherical capture 
+radius Ra and crack-plane area Af, Poisson centres give Pe=1−exp(−2nc Ra Af ). The 
+encounter calculation supplies an expected count per area of 2nc Ra. A core-breach criterion 
+can use Ra=a [7].
+Monte Carlo sampling links lognormal size and thickness distributions with a Gaussian 
+copula. With spatial exclusion, centres depart from a Poisson process, so the model can count 
+intersections directly. Latin hypercube sampling propagates input uncertainty. Morris 
+elementary effects screen inputs, and Sobol indices assess variance contributions for the 
+assigned distributions. The shell law requires failure data to calibrate σ 0,m.
+7
+
+PAGE 8
+3.4 Finite-element methodology
+The MATLAB PDE Toolbox benchmark uses an intact axisymmetric capsule with a bulk-
+calibrated core for mean loading and a traction-free cavity for degree two. Quadratic elements 
+resolve the shell, and far-field tractions match the analytical cases. Compare peak σ1, its 
+location and interface traction harmonics.
+Fig. 5. Published Mode I double-cantilever beam mesh and crack-tip refinement. Cropped and arranged 
+from Fig. 2 of Crews, Shivakumar and Raju, NASA TM-89033 (1986). NASA Technical Reports Server.
+The matched ANSYS MAPDL/Workbench model would use quadratic SOLID187 tetrahedra, 
+a bonded shell–matrix interface and normal core pressure. Apply K I-consistent far loading, 
+restrain rigid motion and leave crack faces traction-free. Refine the tip and shell separately. 
+Compare shell stresses away from the tip singularity before assessing rupture.
+3.5 Transport and CFD methodology
+The breach feeds a crack of full opening w( x) and depth B. The MATLAB slit model uses 
+Rh=∫x0
+L 12 μ/(B w
+3)d x from entry x0 to front L. Capillarity supplies Δ pc=2γ cosθw/w( L), 
+with viscosity μ, surface tension γ and contact angle θw. For an advancing wetting front, the 
+flow Q=Δ pc/Rh satisfies B w( L) ˙L=Q. The delivered volume is bounded by the releasable 
+share of V c. For w=k √x, use x0>0.
+Fig. 6. X-ray tomographic slices before loading and after crack-growth steps 1 and 2 in capsule-bearing 
+epoxy. Cropped and arranged from Fig. 3(c) of McDonald et al. [3]. Scale bar 500 µm. CC BY 4.0.
+The ANSYS Fluent fixed-gap benchmark uses transient laminar volume of fluid (VOF). The 
+liquid starts in the core. The crack walls impose no slip and prescribed wettability. The gas 
+vent and crack exit are zero-gauge-pressure openings with gas backflow. For velocity u, 
+liquid fraction χ and mixture density ρ, the incompressible, no-gravity balances are Eqs. (5) 
+and (6).
+∇·u=0,∂t χ+∇·( χ u)=0
+(5)
+∂t( ρu)+∇·( ρu⊗u)=−∇p+∇·τ+f γ
+(6)
+Here τ is Newtonian viscous stress and f γ is capillary force. Check the pressure jump, slit 
+filling and liquid mass balance on finer grids and smaller time steps. Include liquid outflow in 
+the balance.
+8
+
+PAGE 9
+3.6 Curing, recovery and capsule design
+For DCPD, contact with active Grubbs catalyst enables ROMP. The reaction forms a cross-
+linked polymer network [1]. The MATLAB kinetic model allows an activation delay and 
+tracks precursor C p, active catalyst Ca, conversion α and network progress β. The rate 
+constants may depend on temperature.
+˙C p=−kaC p, ˙Ca=kaC p−kdCa
+(7)
+˙α=k pCa(1−α )
+q, ˙β=k xCamax(α −β ,0)
+(8)
+Here q is the conversion order. The constants ka,kd ,k p,k x describe activation, deactivation, 
+conversion and network formation. Fracture tests establish whether cured agent adheres and 
+transfers load. For a matched Mode I test, report K I ,he al e d/K I ,v ir gin with the unhealed baseline 
+[1].
+Project workflow
+Geometry and materials → Crack-tip loading → Shell stress → Rupture
+Rupture → Agent release → Transport → Curing → Mechanical recovery
+Mechanical recovery → Design optimization and validation
+The midterm concept minimizes −ηhe alin g+W Δ K v ir gin over D ,h,ϕ, using recovery and a 
+weighted virgin-toughness term. The constraints require a tensile trigger, point Weibull 
+probability Pf ≥0.90 and release sufficient to fill the crack void. The bounds are D=10–250 
+µm, h=0.5–5.0 µm, ϕ=0.01–0.15 and h/D≥0.02. The MATLAB objective over D ,h,nc is 
+given by Eq. (9).
+J=−(C+0.6 Pr ,sc r)+0.8max(ϕ−0.05,0)/0.05
+(9)
+The design screen uses Pr ,sc r from a scalar shell-stress coefficient and uniform-volume 
+Weibull scaling. Multiply 2nc a Pr ,sc r by the released volume per rupture, divide by the mean 
+aperture and cap at one to obtain C. The continuous bounds are D=15–90 µm, h=0.8–6 µm, 
+nc=2×10
+11–4×10
+12 m⁻³, 0.006≤h/D≤0.225 and ϕ≤0.20. A separate grid screens discrete 
+candidates. The objective penalizes capsule content above its threshold. Candidate rankings 
+depend on the assumed shell-strength distribution and releasable volume.
+3.7 Proposed verification and validation
+Check interface residuals, elastic limits and numerical convergence, then match independent 
+FEA and flow benchmarks. On target batches, measure paired D ,h, shell rupture and 
+debonding, aperture, liquid properties and release fraction. Estimate conversion by 
+calorimetry and identify gelation by rheometry. Test the proposed recovery relation on 
+independent specimens, with virgin, unhealed and catalyst-free controls.
+9
+
+PAGE 10
+References
+[1]
+S. R. White, N. R. Sottos, P. H. Geubelle, J. S. Moore, M. R. Kessler, S. R. Sriram, E. N. Brown, 
+and S. Viswanathan, “Autonomic healing of polymer composites,” Nature, vol. 409, no. 6822, 
+pp. 794–797, 2001, doi: 10.1038/35057232.
+[2]
+Md. M. Adil, M. S. Rabbi, and T. Tasnim, “Development of microcapsule-based self-healing 
+composite: A critical review on influencing factors of microencapsulation, healing efficiency, 
+thermal stability and application,” Alexandria Eng. J., vol. 122, pp. 1–17, 2025, doi: 
+10.1016/j.aej.2025.02.092.
+[3]
+S. A. McDonald, S. B. Coban, N. R. Sottos, and P. J. Withers, “Tracking capsule activation and 
+crack healing in a microcapsule-based self-healing polymer,” Sci. Rep., vol. 9, Art. no. 17773, 
+2019, doi: 10.1038/s41598-019-54242-7.
+[4]
+Y. Wang, Y. Li, Z. Zhang, H. Zhao, and Y. Zhang, “Repair performance of self-healing 
+microcapsule/epoxy resin insulating composite to physical damage,” Appl. Sci., vol. 9, no. 19, 
+Art. no. 4098, 2019, doi: 10.3390/app9194098.
+[5]
+J. D. Rule, N. R. Sottos, and S. R. White, “Effect of microcapsule size on the performance of 
+self-healing polymers,” Polymer, vol. 48, no. 12, pp. 3520–3529, 2007, doi: 
+10.1016/j.polymer.2007.04.008.
+[6]
+F. Ahangaran, M. Hayaty, A. H. Navarchian, and F. Picchioni, “Micromechanical assessment of 
+PMMA microcapsules containing epoxy and mercaptan as self-healing agents,” Polym. Test., 
+vol. 64, pp. 330–336, 2017, doi: 10.1016/j.polymertesting.2017.10.014.
+[7]
+Z. Lv, J. Yao, G. Cui, and H. Chen, “Geometrical probability of a capsule hitting irregular crack 
+networks: Application to capsule-based self-healing materials,” Appl. Math. Model., vol. 101, 
+pp. 406–419, 2022, doi: 10.1016/j.apm.2021.08.031.
+[8]
+M. L. Williams, “On the stress distribution at the base of a stationary crack,” J. Appl. Mech., vol. 
+24, no. 1, pp. 109–114, 1957, doi: 10.1115/1.4011454.
+10

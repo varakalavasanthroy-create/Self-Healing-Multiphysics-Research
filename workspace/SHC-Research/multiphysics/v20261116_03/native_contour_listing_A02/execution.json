@@ -1,0 +1,27 @@
+{
+  "operation": "READ_ONLY_NO_SOLVE",
+  "status": "EXECUTED_LISTING_REVIEW_WARNINGS",
+  "exit_code": 0,
+  "errors": 0,
+  "warnings": 0,
+  "sources_unchanged": true,
+  "source_sha256": {
+    "model.db": "58c23a2acb80112dfa5b9eee8e4e492a365984b10af945c46b7e56a4e9916731",
+    "model.rst": "2bcfd22d061edd4ab60d24a37523209b9febd2323afe410b9b49535f61668dbb"
+  },
+  "command": [
+    "C:\\Program Files\\ANSYS Inc\\v261\\ansys\\bin\\winx64\\ANSYS261.exe",
+    "-b",
+    "-smp",
+    "-np",
+    "1",
+    "-m",
+    "1024",
+    "-j",
+    "contour_audit",
+    "-i",
+    "probe.inp",
+    "-o",
+    "probe.out"
+  ]
+}

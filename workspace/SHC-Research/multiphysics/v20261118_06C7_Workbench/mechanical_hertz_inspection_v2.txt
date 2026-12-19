@@ -1,0 +1,73 @@
+Model [Model]
+  ObjectState = NoState
+  Import Summary [DataModelObject]
+    ObjectState = NoState
+  Geometry Imports [GeometryImportGroup]
+    ObjectState = Solved
+    Geometry Import [GeometryImport]
+      ObjectState = Solved
+  Geometry [Geometry]
+    ObjectState = FullyDefined
+    AnalysisType = Surface
+    Imported [TreeGroupingFolder]
+      Suppressed = False
+      ObjectState = FullyDefined
+      Nodal Orientations(Hertz_N08 source) [ImportedNodalOrientations]
+        Suppressed = False
+        ObjectState = FullyDefined
+    Surface Body 1(Hertz_N08 source) [Part]
+      Suppressed = False
+      ObjectState = Meshed
+      Material = MAT1 (Setup, File1)
+      Surface Body 1(Hertz_N08 source) [Body]
+        Suppressed = False
+        ObjectState = Meshed
+        Material = MAT1 (Setup, File1)
+    Nodal Orientations(Hertz_N08 source) [ImportedNodalOrientations]
+      Suppressed = False
+      ObjectState = FullyDefined
+  Materials [Materials]
+    ObjectState = FullyDefined
+    Structural Steel [Material]
+      ObjectState = FullyDefined
+    MAT1 (Setup, File1) [Material]
+      ObjectState = FullyDefined
+  Coordinate Systems [CoordinateSystems]
+    ObjectState = FullyDefined
+    Global Coordinate System [CoordinateSystem]
+      Suppressed = False
+      ObjectState = FullyDefined
+  Remote Points [RemotePoints]
+    ObjectState = FullyDefined
+  Connections [Connections]
+    ObjectState = FullyDefined
+    Imported [TreeGroupingFolder]
+      Suppressed = False
+      ObjectState = FullyDefined
+      Rigid Remote Connectors(Hertz_N08 source) [ImportedRigidRemoteConnectors]
+        Suppressed = False
+        ObjectState = FullyDefined
+    Rigid Remote Connectors(Hertz_N08 source) [ImportedRigidRemoteConnectors]
+      Suppressed = False
+      ObjectState = FullyDefined
+  Mesh [Mesh]
+    ObjectState = Solved
+  Named Selections [NamedSelections]
+    ObjectState = NoState
+  Boundary Conditions [DataModelObject]
+    ObjectState = FullyDefined
+  Static Structural [Analysis]
+    ObjectState = NotSolved
+    AnalysisType = Static
+    Analysis Settings [ANSYSAnalysisSettings]
+      ObjectState = FullyDefined
+      NumberOfSteps = 1
+      LargeDeflection = False
+    Solution [Solution]
+      ObjectState = NotSolved
+      Solution Information [SolutionInformation]
+        ObjectState = NotSolved
+X coordinate range (mesh API coordinates) 0 0.001
+Y coordinate range (mesh API coordinates) -0.001 0
+Z coordinate range (mesh API coordinates) 0 0
+Global mesh nodes 1576 elements 1504

@@ -1,0 +1,19 @@
+{
+  "whole_patch_pressure_limits": {
+    "L1": 0.05,
+    "L2": 0.05,
+    "Linf": 0.05
+  },
+  "input_binding": "SHA256 pinned scientific snapshots and case IDs",
+  "outcomes": [
+    "PASS",
+    "CONDITIONAL",
+    "BLOCKED",
+    "REJECTED",
+    "NOT_EXECUTED"
+  ],
+  "homogeneous_method_does_not_admit_capsule": true,
+  "synthetic_is_not_experimental": true,
+  "registry_promotion_enabled": false,
+  "solver_dispatch_enabled": false
+}

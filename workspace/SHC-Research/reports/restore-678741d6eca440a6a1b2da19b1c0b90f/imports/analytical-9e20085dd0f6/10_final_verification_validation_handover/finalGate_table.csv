@@ -1,0 +1,9 @@
+gateId,gateName,status,evidence
+A,Analytical correctness,GREEN,"Navier residuals identically zero; five limiting cases pass; interface continuity and Legendre reconstruction at machine precision."
+B,MATLAB verification,GREEN,"All frozen regression benchmarks reproduced; worst relative error 8.84e-04."
+C,Simulink verification,GREEN,"Simulink architecture matches MATLAB dynamically; worst error 4.07e-08."
+D,ANSYS validation,NOT EXECUTED,"ANSYS is not available in this environment. An independent APDL deck carrying geometry, materials and loading only has been generated; no ANSYS solution exists to compare against."
+E,CFD validation,NOT EXECUTED,"No CFD solver is available in this environment. A solver-neutral case specification has been generated; no CFD solution exists to compare against."
+F,Experimental validation,NOT EXECUTED,"No experimental data exist for this system. DG-01, DG-02, DG-12, DG-13, DG-14 and DG-15 all remain open. The experimental programme is specified in the Phase 9 experimental design."
+G,Uncertainty quantification,GREEN,"Latin hypercube, Morris screening and Sobol decomposition executed over the declared admissible intervals."
+H,Engineering readiness,AMBER,"The computational framework is verified and internally consistent, so it is fit for DESIGN EXPLORATION. It is not yet fit for a design decision that depends on an absolute rupture probability, because sigma0 and m are unmeasured and no independent numerical or physical validation has been run."

@@ -1,0 +1,11 @@
+# Independent downstream evidence
+
+The G01 core stays mechanically sealed across approximately 6 µm of intact material. No separate manufactured breach or release model is available for structural transfer in this increment. The A03 prescribed-aperture and static-meniscus pathways are independent fluid benchmarks. They establish numerical evidence for the given geometry and prescribed conditions. Physical fill volume, reservoir depletion and wetting for the target system require a demonstrated breach and matched fluid data. [V06 admission record](../WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/MODE_I_NUMERICAL_ADMISSION.json)
+
+## Curing
+
+The previous project ran MATLAB and independent numerical checks of the isothermal two-rate model α′ = a(1−α), β′ = b(α−β). New V07 postprocessing computes the sensitivity to log a and log b and compares the observation designs for the same two nondimensional rate ratios. Conversion-only observations have rank one. Observing both conversion and a separately calibrated network-state proxy produces rank two for the tested schedules. Finite-difference sensitivities were checked at two perturbation sizes. These are checks of the normalized model and its assumed observables. The target resin, agent grade, catalyst activity and loading, temperature history, gel criterion and validation curves remain required. Target curing remains blocked. [V07 numerical design](CURE_MEASUREMENT_IDENTIFIABILITY.json) · [Prior checked curing equations](../../MICROCAPSULE_REAL_ANSYS_SIMULATION/remaining_stages_validation/v20261116_03/05_curing/CURING_EQUATION_VERIFICATION_AND_CALIBRATION.md)
+
+## Recovery, validation and optimization
+
+The saved eighteen MATLAB bar models have a verified normalized lost-stiffness response. Their imposed segment modulus cannot establish healed-material fracture energy, interface traction or recovery for the epoxy–capsule specimen. Physical recovery needs paired virgin, damaged and healed measurements under matched loading and cure conditions. Candidate optimization stays conditional on the assumed inputs. Experimental validation of the target remains unavailable. [Prior recovery benchmark](../../MICROCAPSULE_REAL_ANSYS_SIMULATION/remaining_stages_validation/v20261116_03/06_mechanical_recovery/CONDITIONAL_RECOVERY_BENCHMARK.md)

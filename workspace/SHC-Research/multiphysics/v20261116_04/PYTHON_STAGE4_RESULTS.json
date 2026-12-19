@@ -1,0 +1,60 @@
+{
+  "utc": "2026-11-16T07:15:51.357571+00:00",
+  "runs": [
+    {
+      "label": "stage4_paths",
+      "command": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "test_portability",
+        "-v"
+      ],
+      "cwd": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_04",
+      "exit_code": 0,
+      "tests": 6
+    },
+    {
+      "label": "stage4_numerical_gate",
+      "command": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "test_qualification",
+        "-v"
+      ],
+      "cwd": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_04",
+      "exit_code": 0,
+      "tests": 4
+    },
+    {
+      "label": "stage3_portable_original",
+      "command": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "test_workflow",
+        "-v"
+      ],
+      "cwd": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_03\\portable",
+      "exit_code": 0,
+      "tests": 4
+    },
+    {
+      "label": "stage3_adverse_geometry",
+      "command": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+        "-m",
+        "unittest",
+        "test_evidence",
+        "-v"
+      ],
+      "cwd": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_03",
+      "exit_code": 0,
+      "tests": 4
+    }
+  ],
+  "new_tests": 10,
+  "reproduced_prior_tests": 8,
+  "MATLAB": "NOT RERUN in Stage4; historical 99 passing and two optimizer EXCLUDED retained as historical evidence"
+}

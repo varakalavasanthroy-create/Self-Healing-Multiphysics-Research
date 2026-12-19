@@ -1,0 +1,97 @@
+{
+  "status": "SOLVED_NOT_YET_NUMERICALLY_VERIFIED",
+  "kind": "capsule",
+  "domain_factor": 40,
+  "mesh_level": 2,
+  "family": "I",
+  "depth_ratio": 2,
+  "started_utc": "2026-11-06T14:59:56.647486+00:00",
+  "configuration": {
+    "parameter_status": "Existing uncalibrated verification working points; not measured target-system properties",
+    "outer_radius_m": 2.014e-05,
+    "inner_radius_m": 1.776e-05,
+    "matrix_E_Pa": 3400000000,
+    "matrix_nu": 0.35,
+    "shell_E_Pa": 3120000000,
+    "shell_nu": 0.37,
+    "core_bulk_Pa": 1500000000,
+    "KI_reference_Pa_sqrt_m": 421300,
+    "standoff_m": 0.0002014,
+    "core_initial_absolute_pressure_Pa": null,
+    "core_cavitation_pressure_Pa": null,
+    "domain_factors": [
+      20,
+      40,
+      80
+    ],
+    "shell_layers": [
+      4,
+      8,
+      12
+    ],
+    "matrix_layers": [
+      12,
+      18,
+      24
+    ],
+    "angular_cells": [
+      16,
+      24,
+      32
+    ],
+    "crack_radius_m": 0.001,
+    "crack_refinement_factors": [
+      1,
+      2,
+      3
+    ],
+    "crack_domain_factors": [
+      1,
+      2
+    ],
+    "crack_depth_radius_ratios": [
+      2,
+      4
+    ]
+  },
+  "generator_version": "v3",
+  "execution_id": "engineering_05ae65d5-83d9-479b-ac56-a64f2f11a249",
+  "created_utc": "2026-11-06T14:45:54.400077+00:00",
+  "software": "Python 3.12; current MATLAB and solver versions recorded by actual runs",
+  "input_configuration": "Preserved analytical-v1 and formal connected_consistent; conditional SI verification fixtures",
+  "target_formulation": "PMMA shell / DCPD core / epoxy; actual formulation UNIDENTIFIED",
+  "physical_validation": "NOT_COMPLETED",
+  "structural_authorization": "Latest user master prompt reopens local structural verification; no background scheduling",
+  "input_sha256": "11a4158fe30eaa837a7e68a8c9385a926a5cbb30d8d25e82cccad71cd6cacca7",
+  "command": [
+    "C:\\Program Files\\ANSYS Inc\\v261\\ansys\\bin\\winx64\\ANSYS261.exe",
+    "-b",
+    "-smp",
+    "-np",
+    "2",
+    "-m",
+    "1024",
+    "-j",
+    "bench",
+    "-i",
+    "capsule.inp",
+    "-o",
+    "solver.out"
+  ],
+  "launcher_pid": 37336,
+  "exit_code": 0,
+  "elapsed_seconds": 18.29699999999866,
+  "solver_error_markers": 0,
+  "solver_warning_markers": 1,
+  "required_exports_present": true,
+  "finished_utc": "2026-11-06T15:00:17.433295+00:00",
+  "output_checksums": {
+    "deviator_displacement.csv": "a1dfad96d10665ffa498b3fb9eafdd2d9ee27a51fb3ea1cbef2f4a212dfd06d2",
+    "deviator_stress.csv": "03f146ee5de5c0508a68db47a8a716dc6084d66878d1141ccfacbc2d4860d750",
+    "deviator_volume.csv": "f610c2d0b9ac755c78ce582664172bea045e6c540d7932066ea412ee42427237",
+    "hydro_displacement.csv": "f67886f8ee4a6d61006e1abf28424f7f8994bfe72d7464fe714c42904f809fbc",
+    "hydro_stress.csv": "2af0de536153acb9837f8e88f51d1107d6ee758494901fbc300a8b4f8043dfd2",
+    "liquid_closure.csv": "6bbb6fedd81a702a7a3c9bebca0b370277f049ae30f6ae5ff58d08ba3ff5f0e7",
+    "liquid_residual.csv": "cdc29b68854496190177c4d1b83c872a10ba35e0595dcac4eace759fc0c876ab"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "status": "BLOCKED_EXISTING_FLUENT",
+  "external_processes": [
+    {
+      "pid": 8700,
+      "name": "fluent.exe",
+      "cwd": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\08_fluent_cases\\CFD01_L1_A04"
+    },
+    {
+      "pid": 38596,
+      "name": "fluent.exe",
+      "cwd": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\08_fluent_cases\\CFD01_L1_A04"
+    }
+  ],
+  "new_structural_launches": false,
+  "locks": "Future launches share logs/heavy-solver.lock with existing Prefect workflow; external services unchanged"
+}

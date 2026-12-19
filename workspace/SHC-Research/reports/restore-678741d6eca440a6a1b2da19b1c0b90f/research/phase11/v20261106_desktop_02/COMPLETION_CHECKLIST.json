@@ -1,0 +1,44 @@
+{
+  "run_context": {
+    "version": "v20261106_desktop_02",
+    "execution_id": "phase11_2fa4ec99-73e1-40cb-a4de-e9fc44bfa2e2",
+    "created_utc": "2026-11-06T13:50:40.489328+00:00",
+    "historical_baseline": "run_c9e315ec-c470-4c95-b927-1bf1101fa23e",
+    "historical_matlab": "25.1.0.2973910 (R2025a) Update 1",
+    "desktop_matlab": "26.1.0.3346908 (R2026a) Update 5",
+    "python": "standard library; no new dependency",
+    "input_configuration": "Frozen formal connected_consistent; OPEN PMMA/DCPD/epoxy target; synthetic inference/planning fixtures only",
+    "target_calibration": "OPEN",
+    "experimental_validation": "NOT_COMPLETED",
+    "ANSYS": "DEFERRED"
+  },
+  "preparation_status": "ACCEPTED_WITH_EXPLICIT_EVIDENCE_LIMITS",
+  "phase11_target_identification": "OPEN",
+  "phase12_entry": false,
+  "experimental_validation": "NOT_COMPLETED",
+  "ANSYS": "DEFERRED",
+  "checks": {
+    "baseline_preserved": true,
+    "formal_run_found": true,
+    "parameter_matrix_rows": 73,
+    "paper_applicability_rows": 39,
+    "protocols_delivered": true,
+    "estimator_byte_preserved": true,
+    "phase11_matlab_inference_tests_passed": 6,
+    "additional_matlab_planning_tests_passed": 3,
+    "desktop_portable_regression_tests_passed": 86,
+    "original_optimizer_tests_excluded": 2,
+    "independent_python_inference_planning_checks_passed": 23,
+    "formal_scalar_checks_recomputed_on_copies": 1350,
+    "python_package_tests_passed": 6
+  },
+  "blockers": [
+    "No finalized target formulation/process record",
+    "No target paired geometry and cause-classified failure/activation observations",
+    "No qualified target load-to-shell-stress reduction",
+    "No pilot instrument/measurement/batch uncertainty or accepted precision/power criteria",
+    "No actual DCPD wetting/release/retention evidence",
+    "No approved catalyst/activity/kinetics and mode-specific recovery observations"
+  ],
+  "stop": "Stop at Phase11 preparation gate. Do not start Phase12 calibration or calibrated design optimization."
+}

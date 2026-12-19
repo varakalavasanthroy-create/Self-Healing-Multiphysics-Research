@@ -1,0 +1,10 @@
+{
+  "case": "PURE_LM_N12",
+  "attempt": "Default ARPACK whichLM,k2,ncv20,tol1e-10,maxiter2000",
+  "failure": "ArpackNoConvergence:2001 iterations,0/2 eigenvectors converged at largest-magnitude step",
+  "native_matrix_sha256": "c45d4fe352c00ac11ab1eeca0b82805d9fee9951c432bd313e56025c79b1486d",
+  "acceptance_changed": false,
+  "new_attempt": "Separate LA/SA k1,ncv64,maxiter600,tol1e-10; same eigenpair residual acceptance1e-8; no native model change",
+  "status": "FAILED_ATTEMPT_RETAINED",
+  "native_SOLVE_commands": 0
+}

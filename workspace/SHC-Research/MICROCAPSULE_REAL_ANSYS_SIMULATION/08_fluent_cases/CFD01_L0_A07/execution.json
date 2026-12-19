@@ -1,0 +1,133 @@
+{
+  "execution_id": "CFD01_L0_A07",
+  "status": "EXECUTED_REQUIRES_INDEPENDENT_RELEASE_AND_CONSERVATION_CHECKS",
+  "software": "Fluent2026R1",
+  "pyfluent": "0.43.0",
+  "processor_count": 1,
+  "date_utc": "2026-11-10T06:01:53.097512+00:00",
+  "configuration": {
+    "case": "CFD01",
+    "attempt": "A07",
+    "level": 0,
+    "steps": 1200,
+    "dt": 2.5e-08,
+    "cadence": 40,
+    "max_iter": 400
+  },
+  "geometry": {
+    "case_id": "CFD01",
+    "capsule_shape": "Circular section of spherical capsule",
+    "D_m": 0.00018,
+    "t_m": 1.8e-06,
+    "Ro_m": 8.999999999999999e-05,
+    "Ri_m": 8.82e-05,
+    "aperture_m": 1e-05,
+    "crack_paths_m": [
+      [
+        8.5e-05,
+        0.0
+      ],
+      [
+        0.00029,
+        0.0
+      ]
+    ],
+    "paths_mm": [
+      [
+        [
+          0.085,
+          0
+        ],
+        [
+          0.29,
+          0
+        ]
+      ]
+    ],
+    "seed": null,
+    "CAD_units": "mm",
+    "solver_units": "m",
+    "matrix_bounds_m": [
+      -0.00015,
+      0.00029,
+      -0.00014,
+      0.00014
+    ],
+    "rupture_origin": "PRESCRIBED_PRE_RUPTURED",
+    "rupture_computed": false,
+    "coupling": "NONE",
+    "initialization": "Liquid only in circular core; gas in opening, vent and crack",
+    "gas_replacement": "Additional prescribed 20um-wide gas access opening at left, pressure-outlet with gas-only backflow",
+    "input_evidence": "User-authorized geometry defaults; uncalibrated demonstration, not a paper-validated target formulation",
+    "spherical_core_volume_m3": 2.8740503003785955e-12,
+    "equivalent_depth_m": 0.0001176,
+    "mechanical_fracture_status": "BLOCKED_UNCALIBRATED",
+    "mesh_level": 0,
+    "cells": 16519,
+    "nodes": 8533,
+    "connected_components": 1,
+    "fluid_area_m2": 2.769551064240358e-08,
+    "CAD_fluid_area_m2": 2.7697462484106545e-08,
+    "mesh_area_relative_error": 7.047005494043024e-05,
+    "min_cell_area_m2": 9.35435647659372e-13,
+    "min_edge_m": 1.3890293330208027e-06,
+    "minSICN": 0.8678188952542278,
+    "meanSICN": 0.9960771520505871,
+    "STEP_roundtrip_passed": true,
+    "nominal_wall_cell_m": 2e-06,
+    "boundary_face_counts": {
+      "interior": 24506,
+      "solid_wall": 530,
+      "gas_vent": 10,
+      "crack_exit": 5
+    }
+  },
+  "source_sha256": "e06047e6eb057a27854037e3618f9314b6d60f4608c8b978610573cd6828f69d",
+  "input_evidence_status": "PARAMETERIZED_DEMONSTRATION_NOT_TARGET_CALIBRATION",
+  "rupture_origin": "PRESCRIBED_PRE_RUPTURED",
+  "rupture_computed": false,
+  "physical_validation": "NOT_ESTABLISHED",
+  "mesh_verification": "NOT_ESTABLISHED",
+  "time_step_verification": "NOT_ESTABLISHED",
+  "curing_simulated": false,
+  "recovery_calculated": false,
+  "capillary_screening_dt_s": 1.6080630294042172e-07,
+  "mass_tolerance_relative": 0.001,
+  "mass_tolerance_basis": "Retained 0.1% inventory budget; separates conservation from spatial/time accuracy; no measurable liquid inflow allowed",
+  "numerics_change_basis": "Documented PISO relaxation0.98 and implicit bodyforce for surface-tension-dominated VOF; independent capsule case, not relabelled slit recovery",
+  "started_epoch": 1794290513.1030576,
+  "actual_solver_version": "Ansys Fluent 2026 R1",
+  "initialization_method": "Native SVAR centroid-based initial VOF at t=0; no evolved field edited",
+  "initial_register_differing_cells": 108,
+  "initial_core_cells": 14524,
+  "crack_cells": 1207,
+  "crack_capacity_m3": 2.3532467903804793e-13,
+  "initial_liquid_m3": 2.8740085751796026e-12,
+  "initial_sphere_inventory_error": -1.451790839823719e-05,
+  "steps_completed": 1200,
+  "time_s": 3.000000000000052e-05,
+  "latest": {
+    "step": 1200,
+    "physical_time_s": 3.000000000000052e-05,
+    "total_liquid_m3": 2.874008575176059e-12,
+    "capsule_liquid_m3": 2.8696928086630303e-12,
+    "crack_liquid_m3": 2.064382206280598e-15,
+    "other_opening_liquid_m3": 2.2513843067477086e-15,
+    "crack_filling_fraction": 0.008772484954486322,
+    "equivalent_crack_liquid_length_m": 1.7554270461569711e-06,
+    "x_front_alpha05_m": 3.0616354152900223e-06,
+    "max_speed_m_s": 0.8418242872736181,
+    "mean_speed_m_s": 0.012098803327446997,
+    "min_pressure_Pa": -6013.7887710988,
+    "max_pressure_Pa": 1031.9731509660717,
+    "alpha_min": 0.0,
+    "alpha_max": 1.0,
+    "npz": "10_raw_field_exports/CFD01_L0_A07/field_001200.npz",
+    "npz_sha256": "a11d1f6a084a0dd0a8b81f5e568f2da4533fa45e33d9e2d521d4e663d49881af",
+    "data_file": "09_fluent_transient_data/CFD01_L0_A07/state_001200.dat.h5",
+    "data_sha256": "5e5f96a75d511fab61aec8e00c5a57fca14adc8a1b8dfccfb6458107c22034b0",
+    "native_png": "11_animation_frames/CFD01_L0_A07/native/state_001200.png"
+  },
+  "elapsed_s": 2301.300874710083,
+  "native_saved_states": 31
+}

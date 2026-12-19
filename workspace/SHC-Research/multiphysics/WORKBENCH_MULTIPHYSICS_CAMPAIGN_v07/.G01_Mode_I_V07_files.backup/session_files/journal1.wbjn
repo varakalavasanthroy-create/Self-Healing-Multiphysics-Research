@@ -1,0 +1,338 @@
+# encoding: utf-8
+# 2026 R1
+SetScriptVersion(Version="26.1.174")
+RunScript(FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/v20261118_06C7_Workbench/build_project.wbjn")
+system1 = GetSystem(Name="SYS 3")
+model1 = system1.GetContainer(ComponentName="Model")
+model1.Edit()
+system2 = GetSystem(Name="SYS")
+setup1 = system2.GetContainer(ComponentName="Setup")
+externalModelData1 = setup1.GetExternalModelData()
+externalModelFileData1 = externalModelData1.GetExternalModelFileData(Name="ExternalModelFileData")
+externalModelFileDataProperty1 = externalModelFileData1.GetDataProperty()
+externalModelFileDataProperty1.SetUnitSystem(System="NMM_STANDARD")
+externalModelFileDataProperty1.ProcessModelData = True
+setupComponent1 = system2.GetComponent(Name="Setup")
+setupComponent1.Update(AllDependencies=True)
+system3 = GetSystem(Name="SYS 2")
+setup2 = system3.GetContainer(ComponentName="Setup")
+externalModelData2 = setup2.GetExternalModelData()
+externalModelFileData2 = externalModelData2.GetExternalModelFileData(Name="ExternalModelFileData")
+externalModelFileDataProperty2 = externalModelFileData2.GetDataProperty()
+externalModelFileDataProperty2.SetUnitSystem(System="NMM_STANDARD")
+externalModelFileDataProperty2.ProcessModelData = True
+setupComponent2 = system3.GetComponent(Name="Setup")
+setupComponent2.Update(AllDependencies=True)
+Save(Overwrite=True)
+modelComponent1 = system1.GetComponent(Name="Model")
+modelComponent1.Refresh()
+model1.SendCommand(
+    Command=r'stage_path="C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench"; benchmark="prism"; execfile("C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench\\inspect_mechanical.py")',
+    Language="Python")
+model1.SendCommand(
+    Command=r'stage_path="C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench"; benchmark="prism"; execfile("C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench\\inspect_mechanical.py")',
+    Language="Python")
+system4 = GetSystem(Name="SYS 1")
+engineeringDataComponent1 = system4.GetComponent(Name="Engineering Data")
+setupComponent1.TransferData(TargetComponent=engineeringDataComponent1)
+engineeringDataComponent1.Update(AllDependencies=True)
+engineeringDataComponent2 = system1.GetComponent(Name="Engineering Data")
+setupComponent2.TransferData(TargetComponent=engineeringDataComponent2)
+engineeringDataComponent2.Update(AllDependencies=True)
+Save(Overwrite=True)
+model2 = system4.GetContainer(ComponentName="Model")
+meshConversionOptions1 = model2.GetMeshConversionOptions()
+meshConversionOptions1.GeometryImportAnalysisType = "TwoDimensional"
+model2.Edit()
+modelComponent2 = system4.GetComponent(Name="Model")
+modelComponent2.Refresh()
+model2.SendCommand(
+    Command=r"stage_path='C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench'; benchmark='hertz'; execfile('C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench\\inspect_mechanical.py')",
+    Language="Python")
+modelComponent1.Refresh()
+model1.SendCommand(
+    Command=r"stage_path='C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench'; benchmark='prism_refresh'; execfile('C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench\\inspect_mechanical.py')",
+    Language="Python")
+Save(Overwrite=True)
+model1.SendCommand(
+    Command=r'stage_path="C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench"; execfile("C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench\\prepare_prism_review.py")',
+    Language="Python")
+model1.SendCommand(
+    Command=r'stage_path="C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench"; execfile("C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench\\export_mechanical_input.py")',
+    Language="Python")
+model1.SendCommand(
+    Command=r'stage_path="C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench"; execfile("C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench\\restore_prism_contact.py")',
+    Language="Python")
+schematicSettings1 = GetSchematicSettings()
+schematicSettings1.ShowSystemCoordinates = False
+model1.SendCommand(
+    Command=r'stage_path="C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench"; execfile("C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench\\finalize_prism_input.py")',
+    Language="Python")
+model1.SendCommand(
+    Command=r'stage_path="C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench"; execfile("C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench\\solve_prism_in_mechanical.py")',
+    Language="Python")
+model1.SendCommand(
+    Command=r'stage_path="C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench"; execfile("C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench\\prism_retry_after_scope.py")',
+    Language="Python")
+model1.SendCommand(
+    Command=r'stage_path="C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench"; execfile("C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C7_Workbench\\prism_contours.py")',
+    Language="Python")
+Save(Overwrite=True)
+Archive(
+    FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/v20261118_06C7_Workbench/Stage6_Mechanical.wbpz",
+    IncludeExternalImportedFiles=True)
+Save()
+model1.SendCommand(
+    Command=r"stage_path='C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02'; case_label='PRISM'; execfile('C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02\\prepare_in_mechanical.py')",
+    Language="Python")
+model2.SendCommand(
+    Command=r"stage_path='C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02'; case_label='HERTZ'; execfile('C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02\\prepare_in_mechanical.py')",
+    Language="Python")
+Save(Overwrite=True)
+model1.SendCommand(
+    Command=r"stage_path='C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02'; case_label='PRISM'; execfile('C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02\\solve_in_mechanical.py')",
+    Language="Python")
+Save(Overwrite=True)
+model2.SendCommand(
+    Command=r"stage_path='C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02'; case_label='HERTZ'; execfile('C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02\\solve_in_mechanical.py')",
+    Language="Python")
+Save(Overwrite=True)
+Archive(
+    FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02/Stage6_Workbench_V02.wbpz",
+    IncludeExternalImportedFiles=True)
+model1.SendCommand(
+    Command=r"stage_path='C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02'; case_label='PRISM'; execfile('C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02\\solve_in_mechanical.py')",
+    Language="Python")
+Save(Overwrite=True)
+Archive(
+    FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02/Stage6_Workbench_V02_Final.wbpz",
+    IncludeExternalImportedFiles=True)
+RunScript(FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v03/open_g01.wbjn")
+RunScript(FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v03/archive_g01.wbjn")
+RunScript(FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v03/link_g01_materials.wbjn")
+Save()
+template1 = GetTemplate(TemplateName="Mechanical APDL")
+system5 = template1.CreateSystem()
+system5.DisplayText = "G01 C01 Mode I coupled 1.5 GPa load path"
+setup3 = system5.GetContainer(ComponentName="Setup")
+mapdlInputFile1 = setup3.AddInputFile(FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04/coupled_g01_mode_i.inp")
+Save(Overwrite=True)
+mapdlSetup1 = setup3.GetAnalysisSettings()
+mapdlSetup1.WorkspaceMemory = 2048
+mapdlSetup1.JobName = "g01v04"
+mapdlSetup1.ReadStartAns = False
+solutionSettings1 = setup3.GetSolutionSettings()
+solutionSettings1.Distributed = False
+solutionSettings1.Cores = 2
+extendedComponentSettingsForRsmDpUpdate1 = setup3.GetComponentSettingsForRsmDpUpdate()
+extendedComponentSettingsForRsmDpUpdate1.LimitOnNumberOfCores = 2
+extendedComponentSettingsForRsmDpUpdate1.UseLimitOnNumberOfCores = True
+Save(Overwrite=True)
+setupComponent3 = system5.GetComponent(Name="Setup")
+setupComponent3.Update(AllDependencies=True)
+Save(Overwrite=True)
+Save(Overwrite=True)
+Archive(
+    FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04/G01_Mode_I_V04.wbpz",
+    IncludeExternalImportedFiles=True)
+Save()
+system6 = template1.CreateSystem()
+system6.DisplayText = "G01 prescribed virtual area less"
+setup4 = system6.GetContainer(ComponentName="Setup")
+mapdlInputFile2 = setup4.AddInputFile(FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04/virtual_area_less.inp")
+mapdlSetup2 = setup4.GetAnalysisSettings()
+mapdlSetup2.WorkspaceMemory = 2048
+mapdlSetup2.JobName = "g01_less"
+mapdlSetup2.ReadStartAns = False
+solutionSettings2 = setup4.GetSolutionSettings()
+solutionSettings2.Distributed = False
+solutionSettings2.Cores = 2
+extendedComponentSettingsForRsmDpUpdate2 = setup4.GetComponentSettingsForRsmDpUpdate()
+extendedComponentSettingsForRsmDpUpdate2.LimitOnNumberOfCores = 2
+extendedComponentSettingsForRsmDpUpdate2.UseLimitOnNumberOfCores = True
+Save(Overwrite=True)
+setupComponent4 = system6.GetComponent(Name="Setup")
+setupComponent4.Update(AllDependencies=True)
+Save(Overwrite=True)
+system7 = template1.CreateSystem()
+system7.DisplayText = "G01 prescribed virtual area more"
+setup5 = system7.GetContainer(ComponentName="Setup")
+mapdlInputFile3 = setup5.AddInputFile(FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04/virtual_area_more.inp")
+mapdlSetup3 = setup5.GetAnalysisSettings()
+mapdlSetup3.WorkspaceMemory = 2048
+mapdlSetup3.JobName = "g01_more"
+mapdlSetup3.ReadStartAns = False
+solutionSettings3 = setup5.GetSolutionSettings()
+solutionSettings3.Distributed = False
+solutionSettings3.Cores = 2
+extendedComponentSettingsForRsmDpUpdate3 = setup5.GetComponentSettingsForRsmDpUpdate()
+extendedComponentSettingsForRsmDpUpdate3.LimitOnNumberOfCores = 2
+extendedComponentSettingsForRsmDpUpdate3.UseLimitOnNumberOfCores = True
+Save(Overwrite=True)
+setupComponent5 = system7.GetComponent(Name="Setup")
+setupComponent5.Update(AllDependencies=True)
+Save(Overwrite=True)
+Save(Overwrite=True)
+Archive(
+    FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04/G01_V04_Energy_Check.wbpz",
+    IncludeExternalImportedFiles=True)
+Save()
+system8 = template1.CreateSystem()
+system8.DisplayText = "G01 L1 prescribed crack area less200"
+setup6 = system8.GetContainer(ComponentName="Setup")
+mapdlInputFile4 = setup6.AddInputFile(FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v05/g01_l1_area_less200.inp")
+mapdlSetup4 = setup6.GetAnalysisSettings()
+mapdlSetup4.WorkspaceMemory = 2048
+mapdlSetup4.JobName = "g01less200"
+mapdlSetup4.ReadStartAns = False
+solutionSettings4 = setup6.GetSolutionSettings()
+solutionSettings4.Distributed = False
+solutionSettings4.Cores = 2
+extendedComponentSettingsForRsmDpUpdate4 = setup6.GetComponentSettingsForRsmDpUpdate()
+extendedComponentSettingsForRsmDpUpdate4.LimitOnNumberOfCores = 2
+extendedComponentSettingsForRsmDpUpdate4.UseLimitOnNumberOfCores = True
+system9 = template1.CreateSystem()
+system9.DisplayText = "G01 L1 prescribed crack area more200"
+setup7 = system9.GetContainer(ComponentName="Setup")
+mapdlInputFile5 = setup7.AddInputFile(FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v05/g01_l1_area_more200.inp")
+mapdlSetup5 = setup7.GetAnalysisSettings()
+mapdlSetup5.WorkspaceMemory = 2048
+mapdlSetup5.JobName = "g01more200"
+mapdlSetup5.ReadStartAns = False
+solutionSettings5 = setup7.GetSolutionSettings()
+solutionSettings5.Distributed = False
+solutionSettings5.Cores = 2
+extendedComponentSettingsForRsmDpUpdate5 = setup7.GetComponentSettingsForRsmDpUpdate()
+extendedComponentSettingsForRsmDpUpdate5.LimitOnNumberOfCores = 2
+extendedComponentSettingsForRsmDpUpdate5.UseLimitOnNumberOfCores = True
+system10 = template1.CreateSystem()
+system10.DisplayText = "G01 L1 prescribed crack area less100"
+setup8 = system10.GetContainer(ComponentName="Setup")
+mapdlInputFile6 = setup8.AddInputFile(FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v05/g01_l1_area_less100.inp")
+mapdlSetup6 = setup8.GetAnalysisSettings()
+mapdlSetup6.WorkspaceMemory = 2048
+mapdlSetup6.JobName = "g01less100"
+mapdlSetup6.ReadStartAns = False
+solutionSettings6 = setup8.GetSolutionSettings()
+solutionSettings6.Distributed = False
+solutionSettings6.Cores = 2
+extendedComponentSettingsForRsmDpUpdate6 = setup8.GetComponentSettingsForRsmDpUpdate()
+extendedComponentSettingsForRsmDpUpdate6.LimitOnNumberOfCores = 2
+extendedComponentSettingsForRsmDpUpdate6.UseLimitOnNumberOfCores = True
+system11 = template1.CreateSystem()
+system11.DisplayText = "G01 L1 prescribed crack area more100"
+setup9 = system11.GetContainer(ComponentName="Setup")
+mapdlInputFile7 = setup9.AddInputFile(FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v05/g01_l1_area_more100.inp")
+mapdlSetup7 = setup9.GetAnalysisSettings()
+mapdlSetup7.WorkspaceMemory = 2048
+mapdlSetup7.JobName = "g01more100"
+mapdlSetup7.ReadStartAns = False
+solutionSettings7 = setup9.GetSolutionSettings()
+solutionSettings7.Distributed = False
+solutionSettings7.Cores = 2
+extendedComponentSettingsForRsmDpUpdate7 = setup9.GetComponentSettingsForRsmDpUpdate()
+extendedComponentSettingsForRsmDpUpdate7.LimitOnNumberOfCores = 2
+extendedComponentSettingsForRsmDpUpdate7.UseLimitOnNumberOfCores = True
+Save(Overwrite=True)
+setupComponent6 = system8.GetComponent(Name="Setup")
+setupComponent6.Update(AllDependencies=True)
+Save(Overwrite=True)
+setupComponent7 = system9.GetComponent(Name="Setup")
+setupComponent7.Update(AllDependencies=True)
+Save(Overwrite=True)
+setupComponent8 = system10.GetComponent(Name="Setup")
+setupComponent8.Update(AllDependencies=True)
+Save(Overwrite=True)
+setupComponent9 = system11.GetComponent(Name="Setup")
+setupComponent9.Update(AllDependencies=True)
+Save(Overwrite=True)
+Save(Overwrite=True)
+Archive(
+    FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v05/G01_Mode_I_V05.wbpz",
+    IncludeExternalImportedFiles=True)
+Save()
+system12 = template1.CreateSystem()
+system12.DisplayText = "G01 V06 load scaling less"
+setup10 = system12.GetContainer(ComponentName="Setup")
+mapdlInputFile8 = setup10.AddInputFile(FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/g01_v06_less.inp")
+mapdlSetup8 = setup10.GetAnalysisSettings()
+mapdlSetup8.WorkspaceMemory = 2048
+mapdlSetup8.JobName = "v06less"
+mapdlSetup8.ReadStartAns = False
+solutionSettings8 = setup10.GetSolutionSettings()
+solutionSettings8.Distributed = False
+solutionSettings8.Cores = 2
+extendedComponentSettingsForRsmDpUpdate8 = setup10.GetComponentSettingsForRsmDpUpdate()
+extendedComponentSettingsForRsmDpUpdate8.LimitOnNumberOfCores = 2
+extendedComponentSettingsForRsmDpUpdate8.UseLimitOnNumberOfCores = True
+system13 = template1.CreateSystem()
+system13.DisplayText = "G01 V06 load scaling more"
+setup11 = system13.GetContainer(ComponentName="Setup")
+mapdlInputFile9 = setup11.AddInputFile(FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/g01_v06_more.inp")
+mapdlSetup9 = setup11.GetAnalysisSettings()
+mapdlSetup9.WorkspaceMemory = 2048
+mapdlSetup9.JobName = "v06more"
+mapdlSetup9.ReadStartAns = False
+solutionSettings9 = setup11.GetSolutionSettings()
+solutionSettings9.Distributed = False
+solutionSettings9.Cores = 2
+extendedComponentSettingsForRsmDpUpdate9 = setup11.GetComponentSettingsForRsmDpUpdate()
+extendedComponentSettingsForRsmDpUpdate9.LimitOnNumberOfCores = 2
+extendedComponentSettingsForRsmDpUpdate9.UseLimitOnNumberOfCores = True
+Save(Overwrite=True)
+setupComponent10 = system12.GetComponent(Name="Setup")
+setupComponent10.Update(AllDependencies=True)
+Save(Overwrite=True)
+setupComponent11 = system13.GetComponent(Name="Setup")
+setupComponent11.Update(AllDependencies=True)
+Save(Overwrite=True)
+Save(Overwrite=True)
+Archive(
+    FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/G01_Mode_I_V06.wbpz",
+    IncludeExternalImportedFiles=True)
+Save()
+system14 = template1.CreateSystem()
+system14.DisplayText = "G01 V07 load scaling less"
+setup12 = system14.GetContainer(ComponentName="Setup")
+mapdlInputFile10 = setup12.AddInputFile(FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/g01_v07_less.inp")
+mapdlSetup10 = setup12.GetAnalysisSettings()
+mapdlSetup10.WorkspaceMemory = 2048
+mapdlSetup10.JobName = "v07less"
+mapdlSetup10.ReadStartAns = False
+solutionSettings10 = setup12.GetSolutionSettings()
+solutionSettings10.Distributed = False
+solutionSettings10.Cores = 2
+extendedComponentSettingsForRsmDpUpdate10 = setup12.GetComponentSettingsForRsmDpUpdate()
+extendedComponentSettingsForRsmDpUpdate10.LimitOnNumberOfCores = 2
+extendedComponentSettingsForRsmDpUpdate10.UseLimitOnNumberOfCores = True
+system15 = template1.CreateSystem()
+system15.DisplayText = "G01 V07 load scaling more"
+setup13 = system15.GetContainer(ComponentName="Setup")
+mapdlInputFile11 = setup13.AddInputFile(FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/g01_v07_more.inp")
+mapdlSetup11 = setup13.GetAnalysisSettings()
+mapdlSetup11.WorkspaceMemory = 2048
+mapdlSetup11.JobName = "v07more"
+mapdlSetup11.ReadStartAns = False
+solutionSettings11 = setup13.GetSolutionSettings()
+solutionSettings11.Distributed = False
+solutionSettings11.Cores = 2
+extendedComponentSettingsForRsmDpUpdate11 = setup13.GetComponentSettingsForRsmDpUpdate()
+extendedComponentSettingsForRsmDpUpdate11.LimitOnNumberOfCores = 2
+extendedComponentSettingsForRsmDpUpdate11.UseLimitOnNumberOfCores = True
+Save(Overwrite=True)
+setupComponent12 = system14.GetComponent(Name="Setup")
+setupComponent12.Update(AllDependencies=True)
+Save(Overwrite=True)
+setupComponent13 = system15.GetComponent(Name="Setup")
+setupComponent13.Update(AllDependencies=True)
+Save(Overwrite=True)
+system16 = GetSystem(Name="SYS 6")
+setup14 = system16.GetContainer(ComponentName="Setup")
+setup14.Edit()
+setupComponent13.Refresh()
+setup13.Edit(
+    Interactive=True,
+    LoadInputFiles=True)
+Save(Overwrite=True)
+setup13.Exit()
+Save(Overwrite=True)

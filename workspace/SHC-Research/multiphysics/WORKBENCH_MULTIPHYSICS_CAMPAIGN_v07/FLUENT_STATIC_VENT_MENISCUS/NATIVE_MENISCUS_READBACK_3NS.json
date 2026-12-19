@@ -1,0 +1,330 @@
+{
+  "scope": "Same straight-vent stationary reference. Native CFF face variables and pressure are snapshots.",
+  "start": {
+    "time_s": 1.5e-09,
+    "residual_history": {
+      "iteration": 37,
+      "continuity_raw_history_column": 9.479209428460348e-12,
+      "saved_global_continuity_scale": 1.00231568998284e-06,
+      "scaled_continuity": 9.457309232206706e-06,
+      "history_initial_five_max_raw": 1.00231568998284e-06
+    },
+    "CFF_face_diagnostics": {
+      "interior": {
+        "SV_FLUX": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "SV_VFLUX": {
+          "nonzero": 22046,
+          "native_order_net": 4.132622587677348e-08,
+          "native_order_L1": 8.608323602768279e-07,
+          "native_min_max": [
+            -1.8542376474341153e-08,
+            2.0618642695737334e-08
+          ]
+        },
+        "SV_VFLUX_M1": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "solid_wall": {
+        "SV_FLUX": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "SV_VFLUX": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "SV_VFLUX_M1": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "face_velocity_dot_outward_area": {
+          "signed_kinematic_volume_rate_m2_s": 0.0,
+          "L1_kinematic_volume_rate_m2_s": 0.0
+        }
+      },
+      "gas_vent": {
+        "SV_FLUX": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "SV_VFLUX": {
+          "nonzero": 15,
+          "native_order_net": 1.9738473886137e-12,
+          "native_order_L1": 1.4958010335437343e-10,
+          "native_min_max": [
+            -1.0067680651552748e-11,
+            2.1375393871457505e-11
+          ]
+        },
+        "SV_VFLUX_M1": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "face_velocity_dot_outward_area": {
+          "signed_kinematic_volume_rate_m2_s": 1.8181942463144029e-12,
+          "L1_kinematic_volume_rate_m2_s": 1.4973575649667276e-10
+        }
+      },
+      "crack_exit": {
+        "SV_FLUX": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "SV_VFLUX": {
+          "nonzero": 8,
+          "native_order_net": -1.9909143986364903e-12,
+          "native_order_L1": 1.9909143986364903e-12,
+          "native_min_max": [
+            -2.5121470852983214e-13,
+            -2.431958068485331e-13
+          ]
+        },
+        "SV_VFLUX_M1": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "face_velocity_dot_outward_area": {
+          "signed_kinematic_volume_rate_m2_s": -1.9957709998055623e-12,
+          "L1_kinematic_volume_rate_m2_s": 1.9957709998055623e-12
+        }
+      }
+    },
+    "mixed_curvature_samples": 57,
+    "mixed_wall_curvature_samples": 10,
+    "fraction_squared_curvature_error_within_1p5um_of_wall": 0.8982023412973541,
+    "native_phi_cell_arrays": {
+      "CFF_CAS_SHA256": "36b1f42d9b604e7a918b94f8dd49cb1706295804544c79149a79b54c5b30c831",
+      "CFF_DAT_SHA256": "e53b0a43dd995a5de823bbc1648adc7672b9e0bb98198ae457892b9182528c6f",
+      "NPZ_SHA256": "c231d5b461169d574006ded6ee2cda2b4b3e6b821f8447591305d776faa747bc"
+    }
+  },
+  "end": {
+    "time_s": 3e-09,
+    "residual_history": {
+      "iteration": 71,
+      "continuity_raw_history_column": 7.965869420325021e-12,
+      "saved_global_continuity_scale": 1.00231568998284e-06,
+      "scaled_continuity": 7.947465553952767e-06,
+      "history_initial_five_max_raw": 1.00231568998284e-06
+    },
+    "CFF_face_diagnostics": {
+      "interior": {
+        "SV_FLUX": {
+          "nonzero": 22046,
+          "native_order_net": 2.858916302797396e-05,
+          "native_order_L1": 0.000338414991965835,
+          "native_min_max": [
+            -1.798610518011092e-05,
+            2.0000083414865213e-05
+          ]
+        },
+        "SV_VFLUX": {
+          "nonzero": 22046,
+          "native_order_net": 8.89218372154319e-08,
+          "native_order_L1": 1.6693377752542638e-06,
+          "native_min_max": [
+            -3.6204426991903985e-08,
+            4.032188943131936e-08
+          ]
+        },
+        "SV_VFLUX_M1": {
+          "nonzero": 22046,
+          "native_order_net": 0.025490809809771402,
+          "native_order_L1": 0.6545608617523204,
+          "native_min_max": [
+            -0.017542081519066496,
+            0.021320337347125365
+          ]
+        }
+      },
+      "solid_wall": {
+        "SV_FLUX": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "SV_VFLUX": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "SV_VFLUX_M1": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "face_velocity_dot_outward_area": {
+          "signed_kinematic_volume_rate_m2_s": 0.0,
+          "L1_kinematic_volume_rate_m2_s": 0.0
+        }
+      },
+      "gas_vent": {
+        "SV_FLUX": {
+          "nonzero": 15,
+          "native_order_net": 2.417963051051785e-12,
+          "native_order_L1": 1.8323562660910747e-10,
+          "native_min_max": [
+            -1.2332908798152117e-11,
+            2.6184857492535444e-11
+          ]
+        },
+        "SV_VFLUX": {
+          "nonzero": 15,
+          "native_order_net": 1.3972046832957595e-11,
+          "native_order_L1": 2.820892350634766e-10,
+          "native_min_max": [
+            -1.8625328123484e-11,
+            4.0781791507200624e-11
+          ]
+        },
+        "SV_VFLUX_M1": {
+          "nonzero": 15,
+          "native_order_net": 1.4803855414602877e-06,
+          "native_order_L1": 0.0001121850775157801,
+          "native_min_max": [
+            -7.550760488664558e-06,
+            1.6031545403593134e-05
+          ]
+        },
+        "face_velocity_dot_outward_area": {
+          "signed_kinematic_volume_rate_m2_s": 1.3652962766787584e-11,
+          "L1_kinematic_volume_rate_m2_s": 2.8240831912964663e-10
+        }
+      },
+      "crack_exit": {
+        "SV_FLUX": {
+          "nonzero": 8,
+          "native_order_net": -2.438870138329701e-12,
+          "native_order_L1": 2.438870138329701e-12,
+          "native_min_max": [
+            -3.077380179490444e-13,
+            -2.979148633894531e-13
+          ]
+        },
+        "SV_VFLUX": {
+          "nonzero": 8,
+          "native_order_net": -1.3965244017533856e-11,
+          "native_order_L1": 1.3965244017533856e-11,
+          "native_min_max": [
+            -1.7641450894916016e-12,
+            -1.7002339664327969e-12
+          ]
+        },
+        "SV_VFLUX_M1": {
+          "nonzero": 8,
+          "native_order_net": -1.5927315189091922e-06,
+          "native_order_L1": 1.5927315189091922e-06,
+          "native_min_max": [
+            -2.0097176682386578e-07,
+            -1.9455664547882656e-07
+          ]
+        },
+        "face_velocity_dot_outward_area": {
+          "signed_kinematic_volume_rate_m2_s": -1.4004035587292706e-11,
+          "L1_kinematic_volume_rate_m2_s": 1.4004035587292706e-11
+        }
+      }
+    },
+    "mixed_curvature_samples": 57,
+    "mixed_wall_curvature_samples": 10,
+    "fraction_squared_curvature_error_within_1p5um_of_wall": 0.8982043503777813,
+    "native_phi_cell_arrays": {
+      "CFF_CAS_SHA256": "82ab08fb51bc512b32c28c9172b8b347c62d610836d8810b990a9a3063f81c94",
+      "CFF_DAT_SHA256": "9bccfdb79e3e815a7a5c9429c808386c6f84847df26f8a3c87b82457697c189c",
+      "NPZ_SHA256": "63fe06d7aec10aab109c05f8edb5fc09cab1bb45f6042d6d7fe7ca2b3a422b76"
+    }
+  },
+  "native_field_changes": {
+    "alpha": {
+      "identical": false,
+      "max_absolute_change": 6.301543461045833e-05
+    },
+    "net_mass_flux": {
+      "identical": false,
+      "max_absolute_change": 1.9352102707508416e-05
+    },
+    "liquid_net_flux": {
+      "identical": false,
+      "max_absolute_change": 1.9376573122018182e-05
+    },
+    "gas_net_flux": {
+      "identical": false,
+      "max_absolute_change": 2.4470414509762926e-08
+    },
+    "density": {
+      "identical": false,
+      "max_absolute_change": 0.06104777766475422
+    },
+    "velocity_m_s": {
+      "identical": false,
+      "max_absolute_change": 0.020747869290797992
+    },
+    "pressure_Pa": {
+      "identical": false,
+      "max_absolute_change": 166.65095009224206
+    }
+  },
+  "interpretation": "SV_VFLUX is a separate mixture face field, while SV_FLUX is the mass-flux storage exposed by the native phase sampler. Face-speed dot outward area is a reconstructed kinematic volume rate. None supplies a documented time-integrated per-phase VOF flux from the internal advection update."
+}

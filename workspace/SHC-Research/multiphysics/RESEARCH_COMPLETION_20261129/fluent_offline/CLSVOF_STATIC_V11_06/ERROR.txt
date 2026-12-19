@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/RESEARCH_COMPLETION_20261129/fluent_offline/run_clsvof_legacy_seeded_step.py", line 263, in run
+    assert seed_phi.min() < 0 < seed_phi.max() and seed_agreement >= .95, "Native geometric seed did not pass independent phase sign check"
+AssertionError: Native geometric seed did not pass independent phase sign check

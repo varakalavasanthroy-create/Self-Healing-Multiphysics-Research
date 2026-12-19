@@ -1,0 +1,14 @@
+{
+  "execution_id": "CFD01_L0_A07",
+  "physical_time_s": 3.000000000000052e-05,
+  "max_saved_mixture_speed_m_s": 0.8418242872736181,
+  "speed_peak_location_m": [
+    -8.65028383295591e-05,
+    -9.865673116993213e-06
+  ],
+  "minimum_gauge_pressure_Pa": -6013.7887710988,
+  "maximum_gauge_pressure_Pa": 1031.9731509660717,
+  "source_field": "10_raw_field_exports/CFD01_L0_A07/field_001200.npz",
+  "source_sha256": "a11d1f6a084a0dd0a8b81f5e568f2da4533fa45e33d9e2d521d4e663d49881af",
+  "interpretation": "Actual saved mixture quantities. High local speeds and limited net transport require investigation; no distinction between physical recirculation and spurious interface currents is established without further verification."
+}

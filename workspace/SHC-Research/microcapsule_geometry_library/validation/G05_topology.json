@@ -1,0 +1,42 @@
+{
+  "case": "G05",
+  "closure": {
+    "1": {
+      "raw_parametric_edges_including_seams": 2,
+      "surface_mesh_open_or_nonmanifold_edges": 0,
+      "closed_boundary_mesh": true,
+      "merge_tolerance_mm": 1e-08
+    },
+    "2": {
+      "raw_parametric_edges_including_seams": 4,
+      "surface_mesh_open_or_nonmanifold_edges": 0,
+      "closed_boundary_mesh": true,
+      "merge_tolerance_mm": 1e-08
+    },
+    "3": {
+      "raw_parametric_edges_including_seams": 2,
+      "surface_mesh_open_or_nonmanifold_edges": 0,
+      "closed_boundary_mesh": true,
+      "merge_tolerance_mm": 1e-08
+    },
+    "4": {
+      "raw_parametric_edges_including_seams": 4,
+      "surface_mesh_open_or_nonmanifold_edges": 0,
+      "closed_boundary_mesh": true,
+      "merge_tolerance_mm": 1e-08
+    }
+  },
+  "main_crack_intersection_z0": {
+    "CAPSULE_SHELL": {
+      "intersection_length_mm": 0,
+      "intersects": false
+    },
+    "CAPSULE_CORE": {
+      "intersection_length_mm": 0,
+      "intersects": false
+    }
+  },
+  "branch_interface_imprint_status": "REQUIRES_MECHANICAL_PAIRING",
+  "watertight_check_scope": "Closed topological edge loops and positive BREP volume, not a general CAD-kernel validity certificate",
+  "simulation": false
+}

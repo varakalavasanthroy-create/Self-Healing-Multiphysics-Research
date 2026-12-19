@@ -1,0 +1,1981 @@
+[
+  {
+    "repository": "ansys mcp\\ansys-workbench-mcp-main.zip",
+    "found": true,
+    "sha256": "7ed4ba79003a3b83d3bee896d164033be0d9b5bad52522dd82626ceb7be34423",
+    "version_commit": "Unverified source snapshot",
+    "category": "Requires review or approval",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "Not established",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 22,
+    "requirements": [
+      "requires-python = \">=3.10\""
+    ],
+    "declared_urls": [],
+    "archive_flags": [],
+    "installer_candidates": [
+      "ansys-workbench-mcp-main/setup.ps1"
+    ],
+    "root_documents": [
+      "ansys-workbench-mcp-main/README.md",
+      "ansys-workbench-mcp-main/README.zh-CN.md",
+      "ansys-workbench-mcp-main/pyproject.toml"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "ansys mcp\\gmsh-git-Windows64.zip",
+    "found": true,
+    "sha256": "045941ebae72eea6d7fa68fc9a2a866a2f7e3a5078bc54c35d137986fec3ad49",
+    "version_commit": "Unverified source snapshot",
+    "category": "Optional \u2014 useful later",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "GPL (inspect version)",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 421,
+    "requirements": [],
+    "declared_urls": [],
+    "archive_flags": [],
+    "installer_candidates": [],
+    "root_documents": [
+      "gmsh-git-Windows64/LICENSE.txt",
+      "gmsh-git-Windows64/README.txt"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "ansys mcp\\pyansys-geometry-main.zip",
+    "found": true,
+    "sha256": "f9806551e97eb0fa9e99734fe02ec2366e9a5eb0b26d781e6dba582c4cdfde27",
+    "version_commit": "Unverified source snapshot",
+    "category": "Optional \u2014 useful later",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "MIT",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 583,
+    "requirements": [
+      "requires-python = \">=3.12,<4\""
+    ],
+    "declared_urls": [
+      "https://github.com/ansys/pyansys-geometry",
+      "https://github.com/astral-sh/ruff"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "pyansys-geometry-main/doc/Makefile",
+      "pyansys-geometry-main/doc/make.bat"
+    ],
+    "root_documents": [
+      "pyansys-geometry-main/LICENSE",
+      "pyansys-geometry-main/README.rst",
+      "pyansys-geometry-main/pyproject.toml"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "ansys mcp\\pyansys-workflows-main.zip",
+    "found": true,
+    "sha256": "f32e20f8dfaa84a7759cbaab42fd7565fc2788e0a8b6ac1fcbd0b6bdfd51a09c",
+    "version_commit": "Unverified source snapshot",
+    "category": "Reference/example only",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "MIT",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 97,
+    "requirements": [],
+    "declared_urls": [
+      "https://github.com/ansys/pyansys-workflows",
+      "https://github.com/ansys/pyansys-workflows.git"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "pyansys-workflows-main/doc/Makefile",
+      "pyansys-workflows-main/doc/make.bat",
+      "pyansys-workflows-main/mapdl-dpf/.ci/start_mapdl.sh"
+    ],
+    "root_documents": [
+      "pyansys-workflows-main/LICENSE",
+      "pyansys-workflows-main/README.md",
+      "pyansys-workflows-main/pyproject.toml"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "ansys mcp\\pydpf-core-main.zip",
+    "found": true,
+    "sha256": "c6dc27b3bacaebe6161fc5074947110fbbabe2a9974351b20dd0aadd3f54ee36",
+    "version_commit": "Unverified source snapshot",
+    "category": "Essential \u2014 install/configure",
+    "required": true,
+    "compatibility": "Backend/runtime verification required",
+    "license": "MIT",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 1567,
+    "requirements": [
+      "requires-python = \">=3.10, <4\""
+    ],
+    "declared_urls": [
+      "https://github.com/ansys/pydpf-core",
+      "https://github.com/ansys/pydpf-post"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "pydpf-core-main/.github/workflows/scripts/separate_long_core_tests.ps1",
+      "pydpf-core-main/doc/make.bat",
+      "pydpf-core-main/doc/source/tutorials/custom_operators_and_plugins/create_sites_for_python_operators.ps1",
+      "pydpf-core-main/doc/source/tutorials/custom_operators_and_plugins/create_sites_for_python_operators.sh",
+      "pydpf-core-main/doc/source/tutorials/custom_operators_and_plugins/install_ansys_dpf_core_in_ansys.ps1",
+      "pydpf-core-main/doc/source/tutorials/custom_operators_and_plugins/install_ansys_dpf_core_in_ansys.sh",
+      "pydpf-core-main/doc/source/tutorials/custom_operators_and_plugins/uninstall_ansys_dpf_core_in_ansys.ps1",
+      "pydpf-core-main/doc/source/tutorials/custom_operators_and_plugins/uninstall_ansys_dpf_core_in_ansys.sh"
+    ],
+    "root_documents": [
+      "pydpf-core-main/LICENSE",
+      "pydpf-core-main/README.md",
+      "pydpf-core-main/pyproject.toml"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "ansys mcp\\pydpf-post-main.zip",
+    "found": true,
+    "sha256": "9571ffcda6fa95bbdc7d4cdb71e562b0b7ae247c6613c017f753eb7972cdf134",
+    "version_commit": "Unverified source snapshot",
+    "category": "Optional \u2014 useful later",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "MIT",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 188,
+    "requirements": [
+      "requires-python = \">=3.10,<4.0\""
+    ],
+    "declared_urls": [
+      "https://github.com/ansys/pydpf-core",
+      "https://github.com/ansys/pydpf-post"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "pydpf-post-main/doc/Makefile",
+      "pydpf-post-main/doc/make.bat"
+    ],
+    "root_documents": [
+      "pydpf-post-main/LICENSE",
+      "pydpf-post-main/README.md",
+      "pydpf-post-main/pyproject.toml"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "ansys mcp\\pyfluent-main.zip",
+    "found": true,
+    "sha256": "9d9389015207b5a548571ef57e64f911648c98ef35a306d3589cc16e8b08139b",
+    "version_commit": "Unverified source snapshot",
+    "category": "Optional \u2014 useful later",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "MIT",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 700,
+    "requirements": [
+      "requires-python = \">=3.12,<3.15\""
+    ],
+    "declared_urls": [
+      "https://github.com/ansys/pyfluent",
+      "https://github.com/psf/black",
+      "https://github.com/ansys/pyfluent.git"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "pyfluent-main/.ci/generate_certs.sh",
+      "pyfluent-main/Makefile",
+      "pyfluent-main/doc/Makefile",
+      "pyfluent-main/doc/make.bat",
+      "pyfluent-main/docker/fluent_261/entrypoint_xvfb.sh"
+    ],
+    "root_documents": [
+      "pyfluent-main/LICENSE",
+      "pyfluent-main/README.rst",
+      "pyfluent-main/pyproject.toml"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "ansys mcp\\pyfluent-mcp-main.zip",
+    "found": true,
+    "sha256": "41a5b07b46348ede81facdd7a54b6c851466f68439a4c84f81ceb5379b033ad5",
+    "version_commit": "Unverified source snapshot",
+    "category": "Optional \u2014 useful later",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "Apache-2.0",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 142,
+    "requirements": [
+      "requires-python = \">=3.12,<4\""
+    ],
+    "declared_urls": [
+      "https://github.com/ansys/pyansys-common-mcp",
+      "https://github.com/ansys/pyfluent-mcp.git",
+      "https://github.com/ansys/pyfluent-mcp"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "pyfluent-mcp-main/doc/Makefile",
+      "pyfluent-mcp-main/doc/make.bat"
+    ],
+    "root_documents": [
+      "pyfluent-mcp-main/LICENSE",
+      "pyfluent-mcp-main/README.md",
+      "pyfluent-mcp-main/pyproject.toml"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "ansys mcp\\pyfluent-visualization-main.zip",
+    "found": true,
+    "sha256": "3d3ba9225462b48e1a3eface3b8f7c0f36d92afeca91defa6d55a78bae3eb99d",
+    "version_commit": "Unverified source snapshot",
+    "category": "Optional \u2014 useful later",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "MIT",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 96,
+    "requirements": [],
+    "declared_urls": [
+      "https://github.com/ansys/pyfluent-visualization",
+      "https://github.com/psf/black",
+      "https://github.com/ansys/pyfluent",
+      "https://github.com/pyvista/pyvista-wheels",
+      "https://github.com/ansys/pyfluent-visualization.git"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "pyfluent-visualization-main/.ci/generate_certs.bat",
+      "pyfluent-visualization-main/.ci/generate_certs.sh",
+      "pyfluent-visualization-main/.ci/pull_fluent_image.sh",
+      "pyfluent-visualization-main/Makefile",
+      "pyfluent-visualization-main/doc/Makefile",
+      "pyfluent-visualization-main/doc/make.bat"
+    ],
+    "root_documents": [
+      "pyfluent-visualization-main/LICENSE",
+      "pyfluent-visualization-main/README.rst",
+      "pyfluent-visualization-main/pyproject.toml"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "ansys mcp\\pymapdl-main.zip",
+    "found": true,
+    "sha256": "b7b3bc6ba62c530437409cbd2269a2edce38437ef1bb3e91e7a027e273a25acc",
+    "version_commit": "Unverified source snapshot",
+    "category": "Essential \u2014 install/configure",
+    "required": true,
+    "compatibility": "Backend/runtime verification required",
+    "license": "MIT",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 1834,
+    "requirements": [
+      "requires-python = \">=3.12,<3.15\" # Update also 'MINIMUM_PYTHON_VERSION' in src/ansys/mapdl/core/__init__.py"
+    ],
+    "declared_urls": [
+      "https://github.com/ansys/pymapdl",
+      "https://github.com/psf/black",
+      "https://github.com/ansys/pymapdl-reader",
+      "https://github.com/ansys/pymapdl-corba"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "pymapdl-main/.ci/build_matrix.sh",
+      "pymapdl-main/.ci/collect_mapdl_logs_locals.sh",
+      "pymapdl-main/.ci/collect_mapdl_logs_remote.sh",
+      "pymapdl-main/.ci/display_logs_locals.sh",
+      "pymapdl-main/.ci/entrypoint.sh",
+      "pymapdl-main/.ci/start_mapdl.sh",
+      "pymapdl-main/.ci/substitute_defective_gif.sh",
+      "pymapdl-main/.ci/waiting_services.sh",
+      "pymapdl-main/.devcontainer/codespaces-dev/start.sh",
+      "pymapdl-main/.devcontainer/codespaces-docs/start.sh",
+      "pymapdl-main/.devcontainer/devcontainer-local/start.sh",
+      "pymapdl-main/.github/actions/launch-mapdl-docker/entrypoint.sh",
+      "pymapdl-main/.github/actions/launch-mapdl-docker/package.json",
+      "pymapdl-main/.github/actions/launch-mapdl-docker/start-mapdl.sh",
+      "pymapdl-main/.github/actions/launch-mapdl-docker/wait-services.sh",
+      "pymapdl-main/doc/Makefile",
+      "pymapdl-main/doc/make.bat",
+      "pymapdl-main/doc/webserver.sh",
+      "pymapdl-main/docker/testing/start.sh"
+    ],
+    "root_documents": [
+      "pymapdl-main/LICENSE",
+      "pymapdl-main/README.md",
+      "pymapdl-main/pyproject.toml"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "ansys mcp\\pymechanical-main.zip",
+    "found": true,
+    "sha256": "74da3ce5a87f4ae85f8a1177c635c5db2bc9520edbeafa8b447ecff535ec303f",
+    "version_commit": "Unverified source snapshot",
+    "category": "Essential \u2014 install/configure",
+    "required": true,
+    "compatibility": "Backend/runtime verification required",
+    "license": "MIT",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 249,
+    "requirements": [
+      "requires-python = \">=3.12,<4.0\""
+    ],
+    "declared_urls": [
+      "https://github.com/ansys/pymechanical",
+      "https://github.com/astral-sh/ruff"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "pymechanical-main/doc/Makefile",
+      "pymechanical-main/doc/make.bat"
+    ],
+    "root_documents": [
+      "pymechanical-main/LICENSE",
+      "pymechanical-main/README.rst",
+      "pymechanical-main/pyproject.toml"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "ansys mcp\\pymechanical-mcp-main.zip",
+    "found": true,
+    "sha256": "d70d3a250fc363252683eafc95434b366f82101a0c8938f0770581f2012f3254",
+    "version_commit": "Unverified source snapshot",
+    "category": "Recommended \u2014 install after core testing",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "Apache-2.0",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 110,
+    "requirements": [
+      "requires-python = \">=3.12,<4\""
+    ],
+    "declared_urls": [
+      "https://github.com/ansys/pymechanical-mcp",
+      "https://github.com/ansys/pymechanical-mcp.git"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "pymechanical-mcp-main/doc/Makefile",
+      "pymechanical-mcp-main/doc/make.bat"
+    ],
+    "root_documents": [
+      "pymechanical-mcp-main/LICENSE",
+      "pymechanical-mcp-main/README.md",
+      "pymechanical-mcp-main/pyproject.toml"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "ansys mcp\\pyoptislang-main.zip",
+    "found": true,
+    "sha256": "f196c0bd38eef4bf0dd248734b47ad56f4fb3d864fb8c7ca666be7ab92fb3c21",
+    "version_commit": "Unverified source snapshot",
+    "category": "Optional \u2014 useful later",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "MIT",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 260,
+    "requirements": [
+      "requires-python = \">=3.12,<4\""
+    ],
+    "declared_urls": [
+      "https://github.com/ansys/pyoptislang",
+      "https://github.com/psf/black",
+      "https://github.com/ansys/pyoptislang.git"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "pyoptislang-main/doc/Makefile",
+      "pyoptislang-main/doc/make.bat",
+      "pyoptislang-main/src/ansys/optislang/core/examples/00_run_script/oscillator/files/oscillator.bat",
+      "pyoptislang-main/src/ansys/optislang/core/examples/00_run_script/oscillator/files/oscillator.sh"
+    ],
+    "root_documents": [
+      "pyoptislang-main/LICENSE",
+      "pyoptislang-main/README.rst",
+      "pyoptislang-main/pyproject.toml"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "ansys mcp\\pyprimemesh-main.zip",
+    "found": true,
+    "sha256": "5a572c74c7f0e33fca4b423d3c521d97b5927bf10a0afc7a3aa27a02e622009b",
+    "version_commit": "Unverified source snapshot",
+    "category": "Optional \u2014 useful later",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "MIT",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 467,
+    "requirements": [
+      "requires-python = \">=3.12,<4\""
+    ],
+    "declared_urls": [
+      "https://github.com/ansys/pyprimemesh",
+      "https://github.com/psf/black"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "pyprimemesh-main/Makefile",
+      "pyprimemesh-main/doc/Makefile",
+      "pyprimemesh-main/doc/make.bat"
+    ],
+    "root_documents": [
+      "pyprimemesh-main/LICENSE",
+      "pyprimemesh-main/README.md",
+      "pyprimemesh-main/pyproject.toml"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "ansys mcp\\pyworkbench-main.zip",
+    "found": true,
+    "sha256": "4484164a48969903e6d7d1006339d230fc9a0673d59d179a83724c6ae70e6487",
+    "version_commit": "Unverified source snapshot",
+    "category": "Recommended \u2014 install after core testing",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "MIT",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 175,
+    "requirements": [
+      "requires-python = \">=3.10,<4.0\""
+    ],
+    "declared_urls": [
+      "https://github.com/ansys/pyworkbench",
+      "https://github.com/astral-sh/ruff"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "pyworkbench-main/doc/Makefile",
+      "pyworkbench-main/doc/make.bat"
+    ],
+    "root_documents": [
+      "pyworkbench-main/LICENSE",
+      "pyworkbench-main/README.rst",
+      "pyworkbench-main/pyproject.toml"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "apprise-master.zip",
+    "found": true,
+    "sha256": "d4cc6f13c6c9d96c14611203e4d386de748061303922310e66021b65ee446426",
+    "version_commit": "Unverified source snapshot",
+    "category": "Optional \u2014 useful later",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "BSD (inspect variant)",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 639,
+    "requirements": [
+      "requires-python = \">=3.9\""
+    ],
+    "declared_urls": [
+      "https://github.com/caronc/apprise",
+      "https://github.com/caronc/apprise-api",
+      "https://github.com/caronc/apprise-docs"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "apprise-master/bin/build-rpm.sh",
+      "apprise-master/bin/checkdone.sh",
+      "apprise-master/bin/test.sh",
+      "apprise-master/packaging/i18n_normalize.sh",
+      "apprise-master/setup.py"
+    ],
+    "root_documents": [
+      "apprise-master/LICENSE",
+      "apprise-master/README.md",
+      "apprise-master/pyproject.toml"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "composio-mcp-plugin-master.zip",
+    "found": true,
+    "sha256": "b7121794b76218969599beee38001260239b42d91f5e69b00043fbfffacef130",
+    "version_commit": "Unverified source snapshot",
+    "category": "Optional \u2014 useful later",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "MIT",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 19,
+    "requirements": [],
+    "declared_urls": [],
+    "archive_flags": [],
+    "installer_candidates": [
+      "composio-mcp-plugin-master/Makefile"
+    ],
+    "root_documents": [
+      "composio-mcp-plugin-master/LICENSE",
+      "composio-mcp-plugin-master/README.md"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "composio-next.zip",
+    "found": true,
+    "sha256": "39f0a199c0a4d4b19336a66fdc69dfb0ba781202e497a68a5f711e91347336c6",
+    "version_commit": "Unverified source snapshot",
+    "category": "Optional \u2014 useful later",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "MIT",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 3922,
+    "requirements": [],
+    "declared_urls": [
+      "https://github.com/ComposioHQ/composio"
+    ],
+    "archive_flags": [
+      "Symlink entry: composio-next/.claude/skills",
+      "Symlink entry: composio-next/ts/packages/cli/CLAUDE.md"
+    ],
+    "installer_candidates": [
+      "composio-next/.github/scripts/check-action-repos.sh",
+      "composio-next/.github/scripts/check-orphan-ci.sh",
+      "composio-next/.github/scripts/cli-release/create-or-resume-draft.sh",
+      "composio-next/.github/scripts/cli-release/resolve-release-target.sh",
+      "composio-next/.github/scripts/cli-release/verify-archive-companions.sh",
+      "composio-next/.github/scripts/cli-release/verify-assets.sh",
+      "composio-next/.github/scripts/install-mise.sh",
+      "composio-next/.github/scripts/read-mise-lock-version.sh",
+      "composio-next/docs/package.json",
+      "composio-next/docs/scripts/resolve-kb-refresh-source.sh",
+      "composio-next/docs/scripts/vercel-build.sh",
+      "composio-next/install.sh",
+      "composio-next/install/bash.sh",
+      "composio-next/install/fish.sh",
+      "composio-next/install/zsh.sh",
+      "composio-next/package.json",
+      "composio-next/python/Makefile",
+      "composio-next/python/providers/anthropic/setup.py",
+      "composio-next/python/providers/autogen/setup.py",
+      "composio-next/python/providers/claude_agent_sdk/setup.py",
+      "composio-next/python/providers/crewai/setup.py",
+      "composio-next/python/providers/gemini/setup.py",
+      "composio-next/python/providers/google/setup.py",
+      "composio-next/python/providers/google_adk/setup.py",
+      "composio-next/python/providers/langchain/setup.py",
+      "composio-next/python/providers/langgraph/setup.py",
+      "composio-next/python/providers/llamaindex/setup.py",
+      "composio-next/python/providers/openai/setup.py",
+      "composio-next/python/providers/openai_agents/setup.py",
+      "composio-next/python/providers/typesafe/setup.py",
+      "composio-next/python/scripts/create-provider.sh",
+      "composio-next/python/setup.py",
+      "composio-next/test/install-sh-atomic-replace.test.sh",
+      "composio-next/test/install-sh-release-resolution.test.sh",
+      "composio-next/test/install-sh-uninstall-snippet.test.sh",
+      "composio-next/ts/e2e-tests/_utils/package.json",
+      "composio-next/ts/e2e-tests/cli/agent-signin/package.json",
+      "composio-next/ts/e2e-tests/cli/install/package.json",
+      "composio-next/ts/e2e-tests/cli/run/package.json",
+      "composio-next/ts/e2e-tests/cli/setup-plugins/fixtures/fake-agent-host.sh",
+      "composio-next/ts/e2e-tests/cli/setup-plugins/package.json",
+      "composio-next/ts/e2e-tests/cli/toolkits/info/package.json",
+      "composio-next/ts/e2e-tests/cli/toolkits/list/package.json",
+      "composio-next/ts/e2e-tests/cli/toolkits/search/package.json",
+      "composio-next/ts/e2e-tests/cli/upgrade/package.json",
+      "composio-next/ts/e2e-tests/cli/version/package.json",
+      "composio-next/ts/e2e-tests/cli/whoami/package.json",
+      "composio-next/ts/e2e-tests/runtimes/cloudflare/cf-workers-basic/package.json",
+      "composio-next/ts/e2e-tests/runtimes/cloudflare/cf-workers-files/package.json",
+      "composio-next/ts/e2e-tests/runtimes/cloudflare/cf-workers-tool-router-ai/package.json",
+      "composio-next/ts/e2e-tests/runtimes/node/cjs-basic/package.json",
+      "composio-next/ts/e2e-tests/runtimes/node/claude-agent-sdk/package.json",
+      "composio-next/ts/e2e-tests/runtimes/node/custom-tools/package.json",
+      "composio-next/ts/e2e-tests/runtimes/node/esm-basic/package.json",
+      "composio-next/ts/e2e-tests/runtimes/node/file-roundtrip/package.json",
+      "composio-next/ts/e2e-tests/runtimes/node/json-schema-to-zod-v3/package.json",
+      "composio-next/ts/e2e-tests/runtimes/node/json-schema-to-zod-v4/package.json",
+      "composio-next/ts/e2e-tests/runtimes/node/mastra-tool-router-zod-v3/package.json",
+      "composio-next/ts/e2e-tests/runtimes/node/mastra-tool-router-zod-v4/package.json",
+      "composio-next/ts/e2e-tests/runtimes/node/openai-zod4-compat/fixtures/package.json",
+      "composio-next/ts/e2e-tests/runtimes/node/openai-zod4-compat/package.json",
+      "composio-next/ts/e2e-tests/runtimes/node/tool-router-files/package.json",
+      "composio-next/ts/e2e-tests/runtimes/node/tool-router-pagination/package.json",
+      "composio-next/ts/e2e-tests/runtimes/node/tool-router-proxy-execute/package.json",
+      "composio-next/ts/e2e-tests/runtimes/node/tool-router-session-update/package.json",
+      "composio-next/ts/e2e-tests/runtimes/node/typescript-mjs-import-nodenext/package.json",
+      "composio-next/ts/e2e-tests/runtimes/node/vercel-ai-sdk-v6/fixtures/package.json",
+      "composio-next/ts/e2e-tests/runtimes/node/vercel-ai-sdk-v6/package.json",
+      "composio-next/ts/e2e-tests/runtimes/node/vercel-ai-sdk-v7/fixtures/package.json",
+      "composio-next/ts/e2e-tests/runtimes/node/vercel-ai-sdk-v7/package.json",
+      "composio-next/ts/examples/anthropic/package.json",
+      "composio-next/ts/examples/approvals/package.json",
+      "composio-next/ts/examples/cloudflare-wrangler/package.json",
+      "composio-next/ts/examples/connected-accounts/package.json",
+      "composio-next/ts/examples/error-handling-demo/package.json",
+      "composio-next/ts/examples/file-handling/package.json",
+      "composio-next/ts/examples/google/package.json",
+      "composio-next/ts/examples/json-schema-to-zod/package.json",
+      "composio-next/ts/examples/langchain/package.json",
+      "composio-next/ts/examples/llamaindex/package.json",
+      "composio-next/ts/examples/mastra/package.json",
+      "composio-next/ts/examples/mcp/package.json",
+      "composio-next/ts/examples/modifiers/package.json",
+      "composio-next/ts/examples/openai/package.json",
+      "composio-next/ts/examples/session-management/package.json",
+      "composio-next/ts/examples/tool-router/package.json",
+      "composio-next/ts/examples/toolkits/package.json",
+      "composio-next/ts/examples/tools/package.json",
+      "composio-next/ts/examples/triggers/package.json",
+      "composio-next/ts/examples/typesafe/package.json",
+      "composio-next/ts/examples/vercel/package.json",
+      "composio-next/ts/examples/versioning/package.json",
+      "composio-next/ts/packages/cli-keyring/package.json",
+      "composio-next/ts/packages/cli/package.json",
+      "composio-next/ts/packages/cli/test/__fixtures__/ambiguous-project/package.json",
+      "composio-next/ts/packages/cli/test/__fixtures__/python-project-with-composio-core/setup.sh",
+      "composio-next/ts/packages/cli/test/__fixtures__/python-project/setup.py",
+      "composio-next/ts/packages/cli/test/__fixtures__/typescript-bun-project/package.json",
+      "composio-next/ts/packages/cli/test/__fixtures__/typescript-pnpm-monorepo/package.json",
+      "composio-next/ts/packages/cli/test/__fixtures__/typescript-project-with-composio-core/package.json",
+      "composio-next/ts/packages/cli/test/__fixtures__/typescript-project/package.json",
+      "composio-next/ts/packages/core/package.json",
+      "composio-next/ts/packages/experimental/package.json",
+      "composio-next/ts/packages/json-schema-to-effect-schema/package.json",
+      "composio-next/ts/packages/json-schema-to-zod/package.json",
+      "composio-next/ts/packages/providers/anthropic/package.json",
+      "composio-next/ts/packages/providers/claude-agent-sdk/package.json",
+      "composio-next/ts/packages/providers/cloudflare/package.json",
+      "composio-next/ts/packages/providers/google/package.json",
+      "composio-next/ts/packages/providers/langchain/package.json",
+      "composio-next/ts/packages/providers/llamaindex/package.json",
+      "composio-next/ts/packages/providers/mastra/package.json",
+      "composio-next/ts/packages/providers/openai-agents/package.json",
+      "composio-next/ts/packages/providers/openai/package.json",
+      "composio-next/ts/packages/providers/typesafe/package.json",
+      "composio-next/ts/packages/providers/vercel/package.json",
+      "composio-next/ts/packages/slim/package.json",
+      "composio-next/ts/packages/ts-builders/package.json",
+      "composio-next/ts/scripts/changeset-release.sh",
+      "composio-next/ts/scripts/create-example.sh",
+      "composio-next/ts/scripts/create-provider.sh"
+    ],
+    "root_documents": [
+      "composio-next/LICENSE",
+      "composio-next/README.md",
+      "composio-next/package.json",
+      "composio-next/pyproject.toml"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "databasement-main.zip",
+    "found": true,
+    "sha256": "5c5f112d91e1fd936a808cd02015961ae3cf7e5e5ce0005d8ddd497cf0b9b223",
+    "version_commit": "Unverified source snapshot",
+    "category": "Optional \u2014 useful later",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "MIT",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 988,
+    "requirements": [],
+    "declared_urls": [
+      "https://github.com/vrana/adminer"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "databasement-main/Makefile",
+      "databasement-main/docker/php/scripts/docker-entrypoint.sh",
+      "databasement-main/docker/php/scripts/fix-permissions.sh",
+      "databasement-main/docker/php/scripts/start-frankenphp.sh",
+      "databasement-main/docker/php/scripts/start.sh",
+      "databasement-main/docs/package.json",
+      "databasement-main/docs/scripts/prepare-versions.sh",
+      "databasement-main/docs/static/img/render-banner.sh",
+      "databasement-main/package.json",
+      "databasement-main/test-docker.sh"
+    ],
+    "root_documents": [
+      "databasement-main/LICENSE",
+      "databasement-main/composer.json",
+      "databasement-main/package.json"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "files\\fs-mcp-rs-main.zip",
+    "found": true,
+    "sha256": "8a8032496edb584767d20f29f6537d64ed8183b99510387264fb106844438cdb",
+    "version_commit": "Unverified source snapshot",
+    "category": "Optional \u2014 useful later",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "GPL (inspect version)",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 166,
+    "requirements": [
+      "rust-version = \"1.85\"",
+      "rust-version = \"1.85\""
+    ],
+    "declared_urls": [
+      "https://github.com/nihmadev/fs-mcp-rs",
+      "https://github.com/nihmadev/fs-mcp-rs.git"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "fs-mcp-rs-main/apps/desktop/package.json",
+      "fs-mcp-rs-main/npm/package.json",
+      "fs-mcp-rs-main/scripts/build.sh"
+    ],
+    "root_documents": [
+      "fs-mcp-rs-main/Cargo.toml",
+      "fs-mcp-rs-main/LICENSE",
+      "fs-mcp-rs-main/README.md",
+      "fs-mcp-rs-main/README_RU.md"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "files\\llama.cpp-workbench-main.zip",
+    "found": true,
+    "sha256": "827baa18204fb7e6c86b07b66974291bda6f5a5930074e736edeb7113dc6670d",
+    "version_commit": "Unverified source snapshot",
+    "category": "Reference/example only",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "Not established",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 15,
+    "requirements": [
+      "requires-python = \">=3.11\""
+    ],
+    "declared_urls": [
+      "https://github.com/ggml-org/llama.cpp"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "llama.cpp-workbench-main/Makefile",
+      "llama.cpp-workbench-main/llama/Makefile"
+    ],
+    "root_documents": [
+      "llama.cpp-workbench-main/README.md",
+      "llama.cpp-workbench-main/pyproject.toml"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "files\\remote-fs-mcp-main.zip",
+    "found": true,
+    "sha256": "37419bd704c840ce34b372282ece7a109c86e68a3347dc175200c9d808becc48",
+    "version_commit": "Unverified source snapshot",
+    "category": "Optional \u2014 useful later",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "MIT",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 21,
+    "requirements": [
+      "requires-python = \">=3.10\""
+    ],
+    "declared_urls": [
+      "https://github.com/RaheesAhmed/remote-fs-mcp.git"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [],
+    "root_documents": [
+      "remote-fs-mcp-main/LICENSE",
+      "remote-fs-mcp-main/README.md",
+      "remote-fs-mcp-main/pyproject.toml"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "files\\servers-main.zip",
+    "found": true,
+    "sha256": "001db1acbaa408df30ed4156ce317e984151345beec01e588240160d31624f43",
+    "version_commit": "Unverified source snapshot",
+    "category": "Optional \u2014 useful later",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "MIT",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 390,
+    "requirements": [],
+    "declared_urls": [
+      "https://github.com/modelcontextprotocol/csharp-sdk",
+      "https://github.com/modelcontextprotocol/go-sdk",
+      "https://github.com/modelcontextprotocol/java-sdk",
+      "https://github.com/modelcontextprotocol/kotlin-sdk",
+      "https://github.com/modelcontextprotocol/php-sdk",
+      "https://github.com/modelcontextprotocol/python-sdk",
+      "https://github.com/modelcontextprotocol/ruby-sdk",
+      "https://github.com/modelcontextprotocol/rust-sdk",
+      "https://github.com/modelcontextprotocol/swift-sdk",
+      "https://github.com/modelcontextprotocol/typescript-sdk",
+      "https://github.com/modelcontextprotocol/servers-archived",
+      "https://github.com/brave/brave-search-mcp-server"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "servers-main/package.json",
+      "servers-main/src/everything/package.json",
+      "servers-main/src/filesystem/package.json",
+      "servers-main/src/memory/package.json",
+      "servers-main/src/sequentialthinking/package.json"
+    ],
+    "root_documents": [
+      "servers-main/LICENSE",
+      "servers-main/README.md",
+      "servers-main/package.json"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "github-mcp-server-main.zip",
+    "found": true,
+    "sha256": "db4ac454706cc673fc0a8e52757ee019d3a8bbf7fe31be3690a5528b90c5655c",
+    "version_commit": "Unverified source snapshot",
+    "category": "Optional \u2014 useful later",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "MIT",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 667,
+    "requirements": [
+      "go 1.27.3"
+    ],
+    "declared_urls": [
+      "https://github.com/github/github-mcp-server",
+      "https://github.com/settings/personal-access-tokens"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "github-mcp-server-main/ui/package.json"
+    ],
+    "root_documents": [
+      "github-mcp-server-main/LICENSE",
+      "github-mcp-server-main/README.md",
+      "github-mcp-server-main/go.mod"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "hermes-official-plugins-main.zip",
+    "found": true,
+    "sha256": "8c89baa8568d9b840635896619c969fc16dd10728ee697601fb173a53154d924",
+    "version_commit": "Unverified source snapshot",
+    "category": "Optional \u2014 useful later",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "MIT",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 719,
+    "requirements": [],
+    "declared_urls": [
+      "https://github.com/NousResearch/hermes-agent",
+      "https://github.com/NousResearch/hermes-official-plugins",
+      "https://github.com/jo-inc/camofox-browser",
+      "https://github.com/NousResearch/hermes-labs-plugins",
+      "https://github.com/NousResearch/hermes-example-plugins"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "hermes-official-plugins-main/accent-picker/package.json",
+      "hermes-official-plugins-main/claude-subscription-directsdk/evals/ci.sh",
+      "hermes-official-plugins-main/elevenlabs-music/package.json",
+      "hermes-official-plugins-main/elevenlabs-sound-effects/package.json",
+      "hermes-official-plugins-main/memory-wiki/package.json",
+      "hermes-official-plugins-main/meshy/package.json",
+      "hermes-official-plugins-main/touchdesigner/skills/touchdesigner-mcp/scripts/setup.sh"
+    ],
+    "root_documents": [
+      "hermes-official-plugins-main/LICENSE",
+      "hermes-official-plugins-main/README.md"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "matlab files\\llms-with-matlab-main.zip",
+    "found": true,
+    "sha256": "04af4704a622a935c1ffd17fdf88ccc5b774857556f390c81917335900c9a4e0",
+    "version_commit": "Unverified source snapshot",
+    "category": "Optional \u2014 useful later",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "Not established",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 199,
+    "requirements": [],
+    "declared_urls": [
+      "https://github.com/mathworks/OpenTelemetry-MATLAB"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [],
+    "root_documents": [
+      "llms-with-matlab-main/README.md",
+      "llms-with-matlab-main/license.txt"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "matlab files\\matlab-agentic-toolkit-main.zip",
+    "found": true,
+    "sha256": "7b438abc623da07afbc56629b3baadd1e3788a7a61acfbecb69701fa64806c47",
+    "version_commit": "Unverified source snapshot",
+    "category": "Recommended \u2014 install after core testing",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "Not established",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 1433,
+    "requirements": [],
+    "declared_urls": [
+      "https://github.com/matlab/matlab-agentic-toolkit",
+      "https://github.com/matlab/matlab-mcp-server",
+      "https://github.com/matlab/simulink-agentic-toolkit",
+      "https://github.com/matlab/agentic-toolkit-installer"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [],
+    "root_documents": [
+      "matlab-agentic-toolkit-main/LICENSE.md",
+      "matlab-agentic-toolkit-main/README.md"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "matlab files\\matlab-mcp-server-main.zip",
+    "found": true,
+    "sha256": "36ceb8d3dd89c8382e5ab185a6577c495ffb662be6999bdc718387cf11a0f7f9",
+    "version_commit": "Unverified source snapshot",
+    "category": "Essential \u2014 install/configure",
+    "required": true,
+    "compatibility": "Backend/runtime verification required",
+    "license": "Not established",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 2053,
+    "requirements": [
+      "go 1.27.2"
+    ],
+    "declared_urls": [
+      "https://github.com/matlab/agentic-toolkit-installer",
+      "https://github.com/matlab/matlab-mcp-server",
+      "https://github.com/matlab/rules"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "matlab-mcp-server-main/.github/scripts/package.json",
+      "matlab-mcp-server-main/Makefile",
+      "matlab-mcp-server-main/internal/adaptors/mcpb/mcpbstagebuilder/assets/bundle/bin/launch-matlab-mcp.sh",
+      "matlab-mcp-server-main/internal/adaptors/mcpb/mcpbstagebuilder/assets/package.json"
+    ],
+    "root_documents": [
+      "matlab-mcp-server-main/LICENSE.md",
+      "matlab-mcp-server-main/README.md",
+      "matlab-mcp-server-main/go.mod"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "mcp-toolbox-main.zip",
+    "found": true,
+    "sha256": "d62578baff376ffce2d4ab027cd5c3b44985f887a01fad6a5dc5e86709eb0ba4",
+    "version_commit": "Unverified source snapshot",
+    "category": "Optional \u2014 useful later",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "Apache-2.0",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 2109,
+    "requirements": [
+      "go 1.27.3"
+    ],
+    "declared_urls": [
+      "https://github.com/googleapis/mcp-toolbox.git",
+      "https://github.com/googleapis/mcp-toolbox",
+      "https://github.com/gemini-cli-extensions/cloud-sql-postgres",
+      "https://github.com/gemini-cli-extensions/mcp-toolbox",
+      "https://github.com/googleapis/mcp-toolbox-sdk-python",
+      "https://github.com/googleapis/genai-toolbox-llamaindex-python",
+      "https://github.com/googleapis/mcp-toolbox-sdk-js",
+      "https://github.com/googleapis/mcp-toolbox-sdk-go"
+    ],
+    "archive_flags": [
+      "Symlink entry: mcp-toolbox-main/.gemini/styleguide.md",
+      "Symlink entry: mcp-toolbox-main/AGENTS.md",
+      "Symlink entry: mcp-toolbox-main/CLAUDE.md",
+      "Symlink entry: mcp-toolbox-main/skills/maintainer/docsite-link-sweep/references/DEVELOPER.md",
+      "Symlink entry: mcp-toolbox-main/skills/maintainer/reproduce-bug/references/DEVELOPER.md",
+      "Symlink entry: mcp-toolbox-main/skills/maintainer/review-prs/references/CONTRIBUTING.md",
+      "Symlink entry: mcp-toolbox-main/skills/maintainer/review-prs/references/DEVELOPER.md",
+      "Symlink entry: mcp-toolbox-main/skills/maintainer/review-prs/references/maintainer-playbook.md",
+      "Symlink entry: mcp-toolbox-main/skills/maintainer/stale-sweep/references/maintainer-playbook.md",
+      "Symlink entry: mcp-toolbox-main/skills/maintainer/triage-issues/references/maintainer-playbook.md"
+    ],
+    "installer_candidates": [
+      "mcp-toolbox-main/.ci/dataproc/recreate_dataproc_cluster.sh",
+      "mcp-toolbox-main/.ci/generate_release_table.sh",
+      "mcp-toolbox-main/.ci/lint-docs-sample-filters.sh",
+      "mcp-toolbox-main/.ci/lint-docs-source-page.sh",
+      "mcp-toolbox-main/.ci/lint-docs-tool-page.sh",
+      "mcp-toolbox-main/.ci/promote_artifacts.sh",
+      "mcp-toolbox-main/.ci/publish_npm_to_ar.sh",
+      "mcp-toolbox-main/.ci/publish_pypi_to_ar.sh",
+      "mcp-toolbox-main/.ci/run_evals.sh",
+      "mcp-toolbox-main/.ci/sample_tests/run_tests.sh",
+      "mcp-toolbox-main/.ci/setup_apt.sh",
+      "mcp-toolbox-main/.ci/test_prompts_with_coverage.sh",
+      "mcp-toolbox-main/.ci/test_with_coverage.sh",
+      "mcp-toolbox-main/.ci/trigger_exit_gate.sh",
+      "mcp-toolbox-main/.hugo/package.json",
+      "mcp-toolbox-main/docs/en/documentation/configuration/pre-post-processing/js/adk/package.json",
+      "mcp-toolbox-main/docs/en/documentation/configuration/pre-post-processing/js/langchain/package.json",
+      "mcp-toolbox-main/docs/en/documentation/getting-started/quickstart/js/adk/package.json",
+      "mcp-toolbox-main/docs/en/documentation/getting-started/quickstart/js/genAI/package.json",
+      "mcp-toolbox-main/docs/en/documentation/getting-started/quickstart/js/genkit/package.json",
+      "mcp-toolbox-main/docs/en/documentation/getting-started/quickstart/js/langchain/package.json",
+      "mcp-toolbox-main/docs/en/integrations/snowflake/samples/snowflake-env.sh",
+      "mcp-toolbox-main/docs/en/integrations/snowflake/samples/test-snowflake.sh",
+      "mcp-toolbox-main/evals/setup/bigquery.sh",
+      "mcp-toolbox-main/evals/setup/dispatch.sh",
+      "mcp-toolbox-main/evals/teardown/alloydb-postgres-admin.sh",
+      "mcp-toolbox-main/evals/teardown/bigquery.sh",
+      "mcp-toolbox-main/evals/teardown/cloud-sql-postgres-admin.sh",
+      "mcp-toolbox-main/evals/teardown/dispatch.sh",
+      "mcp-toolbox-main/npm/server-darwin-arm64/package.json",
+      "mcp-toolbox-main/npm/server-darwin-x64/package.json",
+      "mcp-toolbox-main/npm/server-linux-x64/package.json",
+      "mcp-toolbox-main/npm/server-win32-arm64/package.json",
+      "mcp-toolbox-main/npm/server-win32-x64/package.json",
+      "mcp-toolbox-main/npm/server/package.json",
+      "mcp-toolbox-main/pypi/setup.py"
+    ],
+    "root_documents": [
+      "mcp-toolbox-main/LICENSE",
+      "mcp-toolbox-main/README.md",
+      "mcp-toolbox-main/go.mod"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "mlflow-master.zip",
+    "found": true,
+    "sha256": "7e6c6208cfffcd8c47cc0a31005cdb07cf91a0bf170ea357115533291868eb83",
+    "version_commit": "Unverified source snapshot",
+    "category": "Optional \u2014 useful later",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "Apache-2.0",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 10369,
+    "requirements": [
+      "requires-python = \">=3.11\""
+    ],
+    "declared_urls": [
+      "https://github.com/mlflow/mlflow",
+      "https://github.com/scikit-learn/scikit-learn",
+      "https://github.com/crate-ci/typos",
+      "https://github.com/pytest-dev/pytest-timeout"
+    ],
+    "archive_flags": [
+      "Symlink entry: mlflow-master/.agents/skills",
+      "Symlink entry: mlflow-master/AGENTS.md",
+      "Symlink entry: mlflow-master/libs/skinny/LICENSE.txt",
+      "Symlink entry: mlflow-master/libs/skinny/MANIFEST.in",
+      "Symlink entry: mlflow-master/libs/skinny/mlflow",
+      "Symlink entry: mlflow-master/libs/tracing/LICENSE.txt",
+      "Symlink entry: mlflow-master/libs/tracing/MANIFEST.in",
+      "Symlink entry: mlflow-master/libs/tracing/mlflow"
+    ],
+    "installer_candidates": [
+      "mlflow-master/.claude/hooks/cap-timeout.sh",
+      "mlflow-master/.claude/hooks/enforce-uv.sh",
+      "mlflow-master/.claude/hooks/stop.sh",
+      "mlflow-master/.claude/scripts/install-agent-browser.sh",
+      "mlflow-master/.claude/scripts/install-claude.sh",
+      "mlflow-master/.claude/scripts/statusline.sh",
+      "mlflow-master/.claude/scripts/stream.sh",
+      "mlflow-master/.github/workflows/retry.sh",
+      "mlflow-master/dev/build-docs.sh",
+      "mlflow-master/dev/dev-env-setup.sh",
+      "mlflow-master/dev/find-unused-media.sh",
+      "mlflow-master/dev/generate-protos.sh",
+      "mlflow-master/dev/install-common-deps.sh",
+      "mlflow-master/dev/install-skinny.sh",
+      "mlflow-master/dev/js.sh",
+      "mlflow-master/dev/mlflow-typo.sh",
+      "mlflow-master/dev/profile.sh",
+      "mlflow-master/dev/proto-plugin.sh",
+      "mlflow-master/dev/publish_model_catalog.sh",
+      "mlflow-master/dev/remove-conda-envs.sh",
+      "mlflow-master/dev/run-python-skinny-tests.sh",
+      "mlflow-master/dev/setup-ssh.sh",
+      "mlflow-master/dev/test-dev-env-setup.sh",
+      "mlflow-master/dev/test-generate-protos.sh",
+      "mlflow-master/docs/api_reference/Makefile",
+      "mlflow-master/docs/api_reference/build-javadoc.sh",
+      "mlflow-master/docs/api_reference/build-rdoc.sh",
+      "mlflow-master/docs/api_reference/build-tsdoc.sh",
+      "mlflow-master/docs/api_reference/make.bat",
+      "mlflow-master/docs/package.json",
+      "mlflow-master/examples/llama_index/workflow/install.sh",
+      "mlflow-master/examples/mlflow_artifacts/build.sh",
+      "mlflow-master/examples/rapids/mlflow_project/src/sample_server_query.sh",
+      "mlflow-master/libs/skinny/setup.py",
+      "mlflow-master/libs/tracing/setup.py",
+      "mlflow-master/libs/typescript/core/package.json",
+      "mlflow-master/libs/typescript/integrations/anthropic/package.json",
+      "mlflow-master/libs/typescript/integrations/claude-code/package.json",
+      "mlflow-master/libs/typescript/integrations/codex/package.json",
+      "mlflow-master/libs/typescript/integrations/gemini/package.json",
+      "mlflow-master/libs/typescript/integrations/openai/package.json",
+      "mlflow-master/libs/typescript/integrations/openclaw/package.json",
+      "mlflow-master/libs/typescript/integrations/opencode/package.json",
+      "mlflow-master/libs/typescript/integrations/qwen-code/package.json",
+      "mlflow-master/libs/typescript/integrations/typesafe/package.json",
+      "mlflow-master/libs/typescript/integrations/vercel/package.json",
+      "mlflow-master/libs/typescript/package.json",
+      "mlflow-master/libs/typescript/scripts/check-min-mlflow-deps.sh",
+      "mlflow-master/mlflow/R/mlflow/build-package.sh",
+      "mlflow-master/mlflow/agent/setup/setup.sh",
+      "mlflow-master/mlflow/protos/opentelemetry/update.sh",
+      "mlflow-master/mlflow/sagemaker/push_image_to_ecr.sh",
+      "mlflow-master/mlflow/server/js/config-eslint/package.json",
+      "mlflow-master/mlflow/server/js/eslint-plugin/package.json",
+      "mlflow-master/mlflow/server/js/lint.sh",
+      "mlflow-master/mlflow/server/js/mlflow-eslint-plugin/package.json",
+      "mlflow-master/mlflow/server/js/package.json",
+      "mlflow-master/mlflow/server/js/vendor/design-system/package.json",
+      "mlflow-master/tests/db/check_migration.sh",
+      "mlflow-master/tests/db/compose.sh",
+      "mlflow-master/tests/db/entrypoint.sh",
+      "mlflow-master/tests/db/init-mssql-db.sh",
+      "mlflow-master/tests/db/update_schemas.sh"
+    ],
+    "root_documents": [
+      "mlflow-master/LICENSE.txt",
+      "mlflow-master/README.md",
+      "mlflow-master/pyproject.toml"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "n8n-master.zip",
+    "found": true,
+    "sha256": "a4edab9cabd960e6952d3449115facd07b7a58ddd9b6201fd608c51dca426efa",
+    "version_commit": "Unverified source snapshot",
+    "category": "Optional \u2014 useful later",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "Source-available Sustainable Use License",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 33264,
+    "requirements": [
+      "\"node\": \">=24.0.0\""
+    ],
+    "declared_urls": [
+      "https://github.com/n8n-io/n8n"
+    ],
+    "archive_flags": [
+      "Symlink entry: n8n-master/.claude/plugins/n8n/skills/agent-design-language",
+      "Symlink entry: n8n-master/.claude/plugins/n8n/skills/community-pr-readiness-check",
+      "Symlink entry: n8n-master/.claude/plugins/n8n/skills/content-design",
+      "Symlink entry: n8n-master/.claude/plugins/n8n/skills/conventions",
+      "Symlink entry: n8n-master/.claude/plugins/n8n/skills/create-agent-builder-eval",
+      "Symlink entry: n8n-master/.claude/plugins/n8n/skills/create-community-node-lint-rule",
+      "Symlink entry: n8n-master/.claude/plugins/n8n/skills/create-instance-ai-eval",
+      "Symlink entry: n8n-master/.claude/plugins/n8n/skills/create-issue",
+      "Symlink entry: n8n-master/.claude/plugins/n8n/skills/create-pr",
+      "Symlink entry: n8n-master/.claude/plugins/n8n/skills/create-skill",
+      "Symlink entry: n8n-master/.claude/plugins/n8n/skills/db-migrations",
+      "Symlink entry: n8n-master/.claude/plugins/n8n/skills/env-var-docs",
+      "Symlink entry: n8n-master/.claude/plugins/n8n/skills/experiments",
+      "Symlink entry: n8n-master/.claude/plugins/n8n/skills/gh-stack",
+      "Symlink entry: n8n-master/.claude/plugins/n8n/skills/human-like-code-review",
+      "Symlink entry: n8n-master/.claude/plugins/n8n/skills/linear-issue",
+      "Symlink entry: n8n-master/.claude/plugins/n8n/skills/loom-transcript",
+      "Symlink entry: n8n-master/.claude/plugins/n8n/skills/nathan",
+      "Symlink entry: n8n-master/.claude/plugins/n8n/skills/node-add-oauth",
+      "Symlink entry: n8n-master/.claude/plugins/n8n/skills/protect-endpoints",
+      "Symlink entry: n8n-master/.claude/plugins/n8n/skills/public-api",
+      "Symlink entry: n8n-master/.claude/plugins/n8n/skills/reproduce-bug",
+      "Symlink entry: n8n-master/.claude/plugins/n8n/skills/spec-driven-development",
+      "Symlink entry: n8n-master/.claude/plugins/n8n/skills/telemetry",
+      "Symlink entry: n8n-master/.claude/plugins/n8n/skills/testmax-assistant-ui",
+      "Symlink entry: n8n-master/.claude/plugins/n8n/skills/testmax-n8n-ai",
+      "Symlink entry: n8n-master/.claude/plugins/n8n/skills/ui-design"
+    ],
+    "installer_candidates": [
+      "n8n-master/.devcontainer/codespaces/codespaces-env.sh",
+      "n8n-master/.devcontainer/codespaces/codespaces-secrets.sh",
+      "n8n-master/.devcontainer/codespaces/gh-shim.sh",
+      "n8n-master/.devcontainer/codespaces/gitcredential-refresh.sh",
+      "n8n-master/.github/scripts/package.json",
+      "n8n-master/docker/get-n8n.sh",
+      "n8n-master/docker/images/n8n/docker-entrypoint.sh",
+      "n8n-master/docker/test-get-n8n.sh",
+      "n8n-master/package.json",
+      "n8n-master/packages/@n8n/agents/package.json",
+      "n8n-master/packages/@n8n/ai-node-sdk/package.json",
+      "n8n-master/packages/@n8n/ai-utilities/package.json",
+      "n8n-master/packages/@n8n/ai-workflow-builder.ee/package.json",
+      "n8n-master/packages/@n8n/api-types/package.json",
+      "n8n-master/packages/@n8n/app-sdk/package.json",
+      "n8n-master/packages/@n8n/backend-common/package.json",
+      "n8n-master/packages/@n8n/backend-network/package.json",
+      "n8n-master/packages/@n8n/backend-services/package.json",
+      "n8n-master/packages/@n8n/backend-test-utils/package.json",
+      "n8n-master/packages/@n8n/blob-storage/package.json",
+      "n8n-master/packages/@n8n/chat-hub/package.json",
+      "n8n-master/packages/@n8n/cli/package.json",
+      "n8n-master/packages/@n8n/client-oauth2/package.json",
+      "n8n-master/packages/@n8n/codemirror-lang-html/package.json",
+      "n8n-master/packages/@n8n/codemirror-lang-sql/package.json",
+      "n8n-master/packages/@n8n/codemirror-lang/package.json",
+      "n8n-master/packages/@n8n/config/package.json",
+      "n8n-master/packages/@n8n/constants/package.json",
+      "n8n-master/packages/@n8n/crdt/package.json",
+      "n8n-master/packages/@n8n/create-node/package.json",
+      "n8n-master/packages/@n8n/db/package.json",
+      "n8n-master/packages/@n8n/decorators/package.json",
+      "n8n-master/packages/@n8n/di/package.json",
+      "n8n-master/packages/@n8n/engine/package.json",
+      "n8n-master/packages/@n8n/errors/package.json",
+      "n8n-master/packages/@n8n/eslint-config/package.json",
+      "n8n-master/packages/@n8n/eslint-plugin-community-nodes/package.json",
+      "n8n-master/packages/@n8n/expression-runtime/package.json",
+      "n8n-master/packages/@n8n/extension-sdk/package.json",
+      "n8n-master/packages/@n8n/imap/package.json",
+      "n8n-master/packages/@n8n/inbound-auth/package.json",
+      "n8n-master/packages/@n8n/instance-ai/package.json",
+      "n8n-master/packages/@n8n/instance-ai/scripts/run-eval-lanes.sh",
+      "n8n-master/packages/@n8n/json-schema-to-zod/package.json",
+      "n8n-master/packages/@n8n/mcp-apps/package.json",
+      "n8n-master/packages/@n8n/mcp-browser-extension/package.json",
+      "n8n-master/packages/@n8n/mcp-browser/package.json",
+      "n8n-master/packages/@n8n/module-cli/package.json",
+      "n8n-master/packages/@n8n/node-cli/package.json",
+      "n8n-master/packages/@n8n/node-cli/src/template/templates/declarative/custom/template/package.json",
+      "n8n-master/packages/@n8n/node-cli/src/template/templates/declarative/github-issues/template/package.json",
+      "n8n-master/packages/@n8n/node-cli/src/template/templates/programmatic/ai/memory-custom/template/package.json",
+      "n8n-master/packages/@n8n/node-cli/src/template/templates/programmatic/ai/model-ai-custom-example/template/package.json",
+      "n8n-master/packages/@n8n/node-cli/src/template/templates/programmatic/ai/model-ai-custom/template/package.json",
+      "n8n-master/packages/@n8n/node-cli/src/template/templates/programmatic/ai/model-openai-compatible/template/package.json",
+      "n8n-master/packages/@n8n/node-cli/src/template/templates/programmatic/example/template/package.json",
+      "n8n-master/packages/@n8n/node-engine-compatibility/package.json",
+      "n8n-master/packages/@n8n/nodes-langchain/package.json",
+      "n8n-master/packages/@n8n/oxlint-config/package.json",
+      "n8n-master/packages/@n8n/permissions/package.json",
+      "n8n-master/packages/@n8n/scan-community-package/package.json",
+      "n8n-master/packages/@n8n/scheduler/package.json",
+      "n8n-master/packages/@n8n/stylelint-config/package.json",
+      "n8n-master/packages/@n8n/syslog-client/package.json",
+      "n8n-master/packages/@n8n/syslog-client/test/fixtures/regenerate.sh",
+      "n8n-master/packages/@n8n/task-runner/package.json",
+      "n8n-master/packages/@n8n/task-runner/scripts/debug.sh",
+      "n8n-master/packages/@n8n/telemetry/package.json",
+      "n8n-master/packages/@n8n/tournament/package.json",
+      "n8n-master/packages/@n8n/typeorm/package.json",
+      "n8n-master/packages/@n8n/typescript-config/package.json",
+      "n8n-master/packages/@n8n/utils/package.json",
+      "n8n-master/packages/@n8n/vitest-config/package.json",
+      "n8n-master/packages/@n8n/workflow-sdk/package.json",
+      "n8n-master/packages/cli/package.json",
+      "n8n-master/packages/core/package.json",
+      "n8n-master/packages/frontend/@n8n/chat/package.json",
+      "n8n-master/packages/frontend/@n8n/composables/package.json",
+      "n8n-master/packages/frontend/@n8n/design-system/package.json",
+      "n8n-master/packages/frontend/@n8n/eslint-plugin-design-system/package.json",
+      "n8n-master/packages/frontend/@n8n/frontend-constants/package.json",
+      "n8n-master/packages/frontend/@n8n/frontend-module-sdk/package.json",
+      "n8n-master/packages/frontend/@n8n/frontend-test-utils/package.json",
+      "n8n-master/packages/frontend/@n8n/frontend-utils/package.json",
+      "n8n-master/packages/frontend/@n8n/frontend-vite-config/package.json",
+      "n8n-master/packages/frontend/@n8n/i18n/package.json",
+      "n8n-master/packages/frontend/@n8n/rest-api-client/package.json",
+      "n8n-master/packages/frontend/@n8n/stores/package.json",
+      "n8n-master/packages/frontend/@n8n/storybook/package.json",
+      "n8n-master/packages/frontend/editor-ui/package.json",
+      "n8n-master/packages/modules/apps/backend/package.json",
+      "n8n-master/packages/modules/apps/frontend/package.json",
+      "n8n-master/packages/modules/data-table/backend/package.json",
+      "n8n-master/packages/modules/execution-limits/backend/package.json",
+      "n8n-master/packages/modules/inbox/frontend/package.json",
+      "n8n-master/packages/modules/insights/backend/package.json",
+      "n8n-master/packages/modules/insights/frontend/package.json",
+      "n8n-master/packages/modules/instance-registry/frontend/package.json",
+      "n8n-master/packages/modules/mcp/frontend/package.json",
+      "n8n-master/packages/modules/otel/frontend/package.json",
+      "n8n-master/packages/modules/quick-connect/backend/package.json",
+      "n8n-master/packages/modules/self-healing/frontend/package.json",
+      "n8n-master/packages/modules/type-availability-policies/frontend/package.json",
+      "n8n-master/packages/modules/workflow-builder/backend/package.json",
+      "n8n-master/packages/node-dev/package.json",
+      "n8n-master/packages/nodes-base/package.json",
+      "n8n-master/packages/quality/efficiency/microbenchmarks/package.json",
+      "n8n-master/packages/quality/efficiency/package.json",
+      "n8n-master/packages/quality/efficiency/scale/benchmark/package.json",
+      "n8n-master/packages/quality/efficiency/scale/benchmark/scripts/bootstrap.sh",
+      "n8n-master/packages/quality/environments/containers/package.json",
+      "n8n-master/packages/quality/policy/code-health/package.json",
+      "n8n-master/packages/quality/policy/rules-engine/package.json",
+      "n8n-master/packages/quality/testing/janitor/package.json",
+      "n8n-master/packages/quality/testing/playwright/fixtures/community-packages/packages/n8n-nodes-compat-legacy-1.0.0/package.json",
+      "n8n-master/packages/quality/testing/playwright/fixtures/community-packages/packages/n8n-nodes-compat-legacy-2.0.0/package.json",
+      "n8n-master/packages/quality/testing/playwright/fixtures/community-packages/packages/n8n-nodes-compat-malformed-1.0.0/package.json",
+      "n8n-master/packages/quality/testing/playwright/fixtures/community-packages/packages/n8n-nodes-compat-v1-1.0.0/package.json",
+      "n8n-master/packages/quality/testing/playwright/fixtures/community-packages/packages/n8n-nodes-compat-v3-1.0.0/package.json",
+      "n8n-master/packages/quality/testing/playwright/package.json",
+      "n8n-master/packages/quality/testing/test-impact/package.json",
+      "n8n-master/packages/workflow/package.json",
+      "n8n-master/scripts/dev-metrics/shadow-shim.sh",
+      "n8n-master/scripts/dev-metrics/test/selfcheck.sh"
+    ],
+    "root_documents": [
+      "n8n-master/LICENSE.md",
+      "n8n-master/LICENSE_EE.md",
+      "n8n-master/README.md",
+      "n8n-master/package.json"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "netbird-main.zip",
+    "found": true,
+    "sha256": "bd73302d6cf75c578b02036af166a170b3a547f540badba9aecc40b2d8958ab9",
+    "version_commit": "Unverified source snapshot",
+    "category": "Optional \u2014 useful later",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "BSD (inspect variant)",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 3474,
+    "requirements": [
+      "go 1.26.0"
+    ],
+    "declared_urls": [
+      "https://github.com/netbirdio/netbird",
+      "https://github.com/user-attachments/assets",
+      "https://github.com/netbirdio/dashboard",
+      "https://github.com/netbirdio/ansible-netbird",
+      "https://github.com/pion/ice",
+      "https://github.com/physk/netbird-installer",
+      "https://github.com/n0pashkov/netbird-tui",
+      "https://github.com/lixmal/caddy-netbird"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "netbird-main/.github/scripts/test-homebrew-cask.sh",
+      "netbird-main/Makefile",
+      "netbird-main/client/internal/metrics/infra/influxdb/scripts/create-tokens.sh",
+      "netbird-main/client/netbird-entrypoint.sh",
+      "netbird-main/client/proto/generate.sh",
+      "netbird-main/client/test/json-socket-docker.sh",
+      "netbird-main/client/ui/build/linux/appimage/build.sh",
+      "netbird-main/client/ui/build/linux/nfpm/scripts/postinstall.sh",
+      "netbird-main/client/ui/build/linux/nfpm/scripts/postremove.sh",
+      "netbird-main/client/ui/build/linux/nfpm/scripts/preinstall.sh",
+      "netbird-main/client/ui/build/linux/nfpm/scripts/preremove.sh",
+      "netbird-main/client/ui/frontend/package.json",
+      "netbird-main/docs/netbird-macos.sh",
+      "netbird-main/docs/netbird-policy.reg.ps1",
+      "netbird-main/encryption/testprotos/generate.sh",
+      "netbird-main/flow/proto/generate.sh",
+      "netbird-main/infrastructure_files/configure.sh",
+      "netbird-main/infrastructure_files/getting-started-enterprise.sh",
+      "netbird-main/infrastructure_files/getting-started-with-dex.sh",
+      "netbird-main/infrastructure_files/getting-started-with-zitadel.sh",
+      "netbird-main/infrastructure_files/getting-started.sh",
+      "netbird-main/infrastructure_files/migrate-to-enterprise.sh",
+      "netbird-main/infrastructure_files/migrate.sh",
+      "netbird-main/infrastructure_files/tests/test-getting-started-enterprise.sh",
+      "netbird-main/infrastructure_files/tests/test-getting-started-networks.sh",
+      "netbird-main/infrastructure_files/tests/test-getting-started.sh",
+      "netbird-main/proxy/web/package.json",
+      "netbird-main/release_files/collect-licenses.sh",
+      "netbird-main/release_files/darwin-ui-installer.sh",
+      "netbird-main/release_files/darwin-ui-uninstaller.sh",
+      "netbird-main/release_files/freebsd-port-diff.sh",
+      "netbird-main/release_files/freebsd-port-issue-body.sh",
+      "netbird-main/release_files/freebsd-port-lib.sh",
+      "netbird-main/release_files/install.sh",
+      "netbird-main/release_files/post_install.sh",
+      "netbird-main/release_files/pre_remove.sh",
+      "netbird-main/release_files/rpm-changelog.sh",
+      "netbird-main/release_files/rpm-provides.sh",
+      "netbird-main/release_files/skip-latest.sh",
+      "netbird-main/release_files/ui-post-install.sh",
+      "netbird-main/shared/management/http/api/generate.sh",
+      "netbird-main/shared/management/proto/generate.sh",
+      "netbird-main/shared/signal/proto/generate.sh"
+    ],
+    "root_documents": [
+      "netbird-main/LICENSE",
+      "netbird-main/README.md",
+      "netbird-main/go.mod"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "omniroute-main.zip",
+    "found": true,
+    "sha256": "8735d2d0b266f52b31ba5196a61da7704d7c70cf302cea8f3d08f233816065c2",
+    "version_commit": "Unverified source snapshot",
+    "category": "Optional \u2014 useful later",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "MIT",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 2169,
+    "requirements": [
+      "\"node\": \">=18.0.0 <24.0.0\""
+    ],
+    "declared_urls": [
+      "https://github.com/diegosouzapw/OmniRoute",
+      "https://github.com/openclaw/openclaw",
+      "https://github.com/HKUDS/nanobot",
+      "https://github.com/sipeed/picoclaw",
+      "https://github.com/zeroclaw-labs/zeroclaw",
+      "https://github.com/nearai/ironclaw",
+      "https://github.com/anomalyco/opencode",
+      "https://github.com/openai/codex",
+      "https://github.com/anthropics/claude-code",
+      "https://github.com/google-gemini/gemini-cli",
+      "https://github.com/Kilo-Org/kilocode",
+      "https://github.com/decolua/9router"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "omniroute-main/electron/package.json",
+      "omniroute-main/open-sse/package.json",
+      "omniroute-main/package.json",
+      "omniroute-main/tests/security/test-cli-runtime.sh",
+      "omniroute-main/tests/security/test-cloud-openai-compatible.sh",
+      "omniroute-main/tests/security/test-cloud-sync-and-call.sh",
+      "omniroute-main/tests/security/test-docker-hardening.sh"
+    ],
+    "root_documents": [
+      "omniroute-main/LICENSE",
+      "omniroute-main/README.md",
+      "omniroute-main/package.json"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "OpenAlex-main.zip",
+    "found": true,
+    "sha256": "d24a8255e49388785a1bf22c388499ad9739b8a03b11c43c09c87a42a93f89bf",
+    "version_commit": "Unverified source snapshot",
+    "category": "Reference/example only",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "Not established",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 1,
+    "requirements": [],
+    "declared_urls": [
+      "https://github.com/ourresearch/openalex-guts",
+      "https://github.com/ourresearch/openalex-elastic-api",
+      "https://github.com/ourresearch/openalex-docs",
+      "https://github.com/ourresearch/openalex-website",
+      "https://github.com/ourresearch/openalex-api-tutorials",
+      "https://github.com/ourresearch/openalex-ngrams-api",
+      "https://github.com/ourresearch/openalex-elasticsearch"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [],
+    "root_documents": [
+      "OpenAlex-main/README.md"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "prefect\\prefect-main.zip",
+    "found": true,
+    "sha256": "bd38de949191f624f51aa287fce5d62d11c2618d81b1faeedc9b222f7178e4db",
+    "version_commit": "Unverified source snapshot",
+    "category": "Essential \u2014 install/configure",
+    "required": true,
+    "compatibility": "Backend/runtime verification required",
+    "license": "Apache-2.0",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 5513,
+    "requirements": [
+      "requires-python = \">=3.11,<3.16\""
+    ],
+    "declared_urls": [
+      "https://github.com/PrefectHQ/prefect",
+      "https://github.com/prefecthq/prefect",
+      "https://github.com/zzstoatzz/python-cli-bench.git"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "prefect-main/.claude/hooks/symlink-agents-to-claude.sh",
+      "prefect-main/client/build_client.sh",
+      "prefect-main/load_testing/populate-server.sh",
+      "prefect-main/load_testing/run-server.sh",
+      "prefect-main/scripts/entrypoint.sh",
+      "prefect-main/scripts/wait-for-healthy-container.sh",
+      "prefect-main/src/integrations/prefect-aws/infra/package.json",
+      "prefect-main/ui-v2/package.json",
+      "prefect-main/ui/package.json"
+    ],
+    "root_documents": [
+      "prefect-main/LICENSE",
+      "prefect-main/README.md",
+      "prefect-main/pyproject.toml"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "pydpf-composites-main.zip",
+    "found": true,
+    "sha256": "2ef242bfe6c88872d5dd7f9519f922354f559d2ae5c9701125676a445c497b92",
+    "version_commit": "Unverified source snapshot",
+    "category": "Optional \u2014 useful later",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "MIT",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 267,
+    "requirements": [],
+    "declared_urls": [
+      "https://github.com/ansys/pydpf-composites",
+      "https://github.com/psf/black",
+      "https://github.com/PyCQA/isort",
+      "https://github.com/ansys/pydpf-core.git"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "pydpf-composites-main/doc/Makefile",
+      "pydpf-composites-main/doc/make.bat"
+    ],
+    "root_documents": [
+      "pydpf-composites-main/LICENSE",
+      "pydpf-composites-main/README.rst",
+      "pydpf-composites-main/pyproject.toml"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "pyvista-main.zip",
+    "found": true,
+    "sha256": "b6f8810be362d9c25111c0df031776690bdd9a1e7e8a8adaf864d3e49f127fc5",
+    "version_commit": "Unverified source snapshot",
+    "category": "Recommended \u2014 install after core testing",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "MIT",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 6980,
+    "requirements": [
+      "requires-python = '>=3.11'"
+    ],
+    "declared_urls": [
+      "https://github.com/pyvista/pyvista",
+      "https://github.com/pyvista/awesome-pyvista",
+      "https://github.com/codespaces/badge.svg",
+      "https://github.com/astral-sh/ruff",
+      "https://github.com/prettier/prettier",
+      "https://github.com/nschloe/awesome-scientific-computing",
+      "https://github.com/matplotlib/cmocean",
+      "https://github.com/microsoft/debugpy"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "pyvista-main/.devcontainer/offscreen/oncreatecommand.sh",
+      "pyvista-main/.devcontainer/oncreatecommand.sh",
+      "pyvista-main/.github/scripts/vtk-master-failure-report.sh",
+      "pyvista-main/.github/scripts/vtk-master-failure-summary.sh",
+      "pyvista-main/Makefile",
+      "pyvista-main/doc/Makefile",
+      "pyvista-main/doc/intersphinx/update.sh"
+    ],
+    "root_documents": [
+      "pyvista-main/LICENSE",
+      "pyvista-main/README.md",
+      "pyvista-main/README.rst",
+      "pyvista-main/pyproject.toml"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "restic-master.zip",
+    "found": true,
+    "sha256": "3b60e06cd722432cbd83f37e1716df0d6b9d61ca98fa432cdb11f35dadab0bf7",
+    "version_commit": "Unverified source snapshot",
+    "category": "Optional \u2014 useful later",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "BSD (inspect variant)",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 1399,
+    "requirements": [
+      "go 1.26.10"
+    ],
+    "declared_urls": [
+      "https://github.com/restic/restic",
+      "https://github.com/restic/rest-server",
+      "https://github.com/restic/builder"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "restic-master/Makefile",
+      "restic-master/doc/Makefile",
+      "restic-master/doc/bash-completion.sh",
+      "restic-master/doc/powershell-completion.ps1",
+      "restic-master/docker/build.sh",
+      "restic-master/docker/entrypoint.sh",
+      "restic-master/helpers/verify-release-binaries.sh"
+    ],
+    "root_documents": [
+      "restic-master/LICENSE",
+      "restic-master/README.md",
+      "restic-master/go.mod"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "SALib-main.zip",
+    "found": true,
+    "sha256": "25ae17727ff061dfb418e2157cf14b7aaac4ea7350786f80894b8083e5b2bc12",
+    "version_commit": "Unverified source snapshot",
+    "category": "Recommended \u2014 install after core testing",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "MIT",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 190,
+    "requirements": [
+      "requires-python = \">=3.10\""
+    ],
+    "declared_urls": [
+      "https://github.com/SALib/SALib",
+      "https://github.com/architecture-building-systems/CEAforArcGIS",
+      "https://github.com/flohorovicic/pynoddy",
+      "https://github.com/houghb/savvy",
+      "https://github.com/Project-Platypus/Rhodium",
+      "https://github.com/MastenSpace/pysur",
+      "https://github.com/quaquel/EMAworkbench",
+      "https://github.com/bcmd/BCMD",
+      "https://github.com/JoelForamitti/agentpy",
+      "https://github.com/simetenn/uncertainpy",
+      "https://github.com/CLIMADA-project/climada_python"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "SALib-main/docs/Makefile",
+      "SALib-main/examples/delta/delta.bat",
+      "SALib-main/examples/delta/delta.sh",
+      "SALib-main/examples/dgsm/dgsm.bat",
+      "SALib-main/examples/dgsm/dgsm.sh",
+      "SALib-main/examples/enhanced_hdmr/enhanced_hdmr.bat",
+      "SALib-main/examples/enhanced_hdmr/enhanced_hdmr.sh",
+      "SALib-main/examples/fast/fast.bat",
+      "SALib-main/examples/fast/fast.sh",
+      "SALib-main/examples/ff/ff.bat",
+      "SALib-main/examples/ff/ff.sh",
+      "SALib-main/examples/hdmr/hdmr.bat",
+      "SALib-main/examples/hdmr/hdmr.sh",
+      "SALib-main/examples/morris/morris.bat",
+      "SALib-main/examples/morris/morris.sh",
+      "SALib-main/examples/pawn/pawn.bat",
+      "SALib-main/examples/pawn/pawn.sh",
+      "SALib-main/examples/rbd_fast/rbd_fast.bat",
+      "SALib-main/examples/rbd_fast/rbd_fast.sh",
+      "SALib-main/examples/shapley/shapley.bat",
+      "SALib-main/examples/shapley/shapley.sh",
+      "SALib-main/examples/sobol/sobol.bat",
+      "SALib-main/examples/sobol/sobol.sh",
+      "SALib-main/src/SALib/scripts/salib.bat"
+    ],
+    "root_documents": [
+      "SALib-main/LICENSE.md",
+      "SALib-main/README-advanced.md",
+      "SALib-main/README.rst",
+      "SALib-main/pyproject.toml"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "scienrific agent skills\\AI-Research-SKILLs-main.zip",
+    "found": true,
+    "sha256": "b9ec7843ab15d57bf30c51067594913efb1ebc62a3c14b363f65ce56142d1de1",
+    "version_commit": "Unverified source snapshot",
+    "category": "Reference/example only",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "MIT",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 529,
+    "requirements": [],
+    "declared_urls": [
+      "https://github.com/zechenzhangAGI/Nemo-Eval-Skill-Demo",
+      "https://github.com/AmberLJC/llama-quantization-experiment",
+      "https://github.com/AmberLJC/faiss-demo",
+      "https://github.com/orchestra-research/AI-research-SKILLs",
+      "https://github.com/orchestra-research/AI-research-SKILLs.",
+      "https://github.com/yusufkaraaslan/Skill_Seekers",
+      "https://github.com/Orchestra-Research/Agent-Native-Research-Artifact-Init",
+      "https://github.com/Skill-Evolve/meta-skill",
+      "https://github.com/Orchestra-Research/AI-research-SKILLs.git",
+      "https://github.com/Orchestra-Research/AI-research-SKILLs"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "AI-Research-SKILLs-main/20-ml-paper-writing/ml-paper-writing/templates/neurips2025/Makefile",
+      "AI-Research-SKILLs-main/package.json",
+      "AI-Research-SKILLs-main/packages/ai-research-skills/package.json",
+      "AI-Research-SKILLs-main/scripts/check-inventory.sh",
+      "AI-Research-SKILLs-main/video-promo/ai-research-skills-promo/package.json"
+    ],
+    "root_documents": [
+      "AI-Research-SKILLs-main/LICENSE",
+      "AI-Research-SKILLs-main/README.md",
+      "AI-Research-SKILLs-main/package.json"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "scienrific agent skills\\science-skills-main.zip",
+    "found": true,
+    "sha256": "81d9bfaddb145dba1be1c7ad02fb45713b2e965b544a9e69b8aa828ae253a43a",
+    "version_commit": "Unverified source snapshot",
+    "category": "Reference/example only",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "Apache-2.0",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 240,
+    "requirements": [],
+    "declared_urls": [
+      "https://github.com/user-attachments/assets"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [],
+    "root_documents": [
+      "science-skills-main/LICENSE",
+      "science-skills-main/README.md"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "scienrific agent skills\\scientific-agent-skills-main.zip",
+    "found": true,
+    "sha256": "cac2775314c2be6fe885f4c4c94711e8498512863a6a78464cea712b27483e42",
+    "version_commit": "Unverified source snapshot",
+    "category": "Reference/example only",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "MIT",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 2780,
+    "requirements": [
+      "requires-python = \">=3.13\""
+    ],
+    "declared_urls": [
+      "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "https://github.com/K-Dense-AI/k-dense-byok",
+      "https://github.com/anthropics/skills",
+      "https://github.com/K-Dense-AI/scientific-agent-skills.git",
+      "https://github.com/cisco-ai-defense/skill-scanner",
+      "https://github.com/agentskills/agentskills.git"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "scientific-agent-skills-main/skills/latex-posters/scripts/review_poster.sh",
+      "scientific-agent-skills-main/skills/scientific-schematics/scripts/example_usage.sh",
+      "scientific-agent-skills-main/skills/timesfm-forecasting/examples/global-temperature/run_example.sh"
+    ],
+    "root_documents": [
+      "scientific-agent-skills-main/LICENSE.md",
+      "scientific-agent-skills-main/README.md",
+      "scientific-agent-skills-main/pyproject.toml"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "scienrific agent skills\\skills-main.zip",
+    "found": true,
+    "sha256": "d239b61f2f8915d2b2eed4a55977b6d242afb6300a18c41f60141ab8cc647254",
+    "version_commit": "Unverified source snapshot",
+    "category": "Reference/example only",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "Not established",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 783,
+    "requirements": [],
+    "declared_urls": [
+      "https://github.com/openai/plugins",
+      "https://github.com/openai/skills"
+    ],
+    "archive_flags": [],
+    "installer_candidates": [
+      "skills-main/skills/.curated/figma-create-design-system-rules/scripts/check_agents_md.sh",
+      "skills-main/skills/.curated/playwright/scripts/playwright_cli.sh",
+      "skills-main/skills/.curated/screenshot/scripts/ensure_macos_permissions.sh",
+      "skills-main/skills/.curated/screenshot/scripts/take_screenshot.ps1",
+      "skills-main/skills/.curated/vercel-deploy/scripts/deploy.sh"
+    ],
+    "root_documents": [
+      "skills-main/README.md"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  },
+  {
+    "repository": "streamlit-develop.zip",
+    "found": true,
+    "sha256": "b56d5a146ccf2126a8992883b2c57b2d51d017ac2e4e49cbb54240b167bf2557",
+    "version_commit": "Unverified source snapshot",
+    "category": "Optional \u2014 useful later",
+    "required": false,
+    "compatibility": "Backend/runtime verification required",
+    "license": "Apache-2.0",
+    "risk": "Unverified provenance; never executed",
+    "action": "Retain compressed; review before installation",
+    "files": 10236,
+    "requirements": [
+      "requires-python = \">=3.11\""
+    ],
+    "declared_urls": [
+      "https://github.com/streamlit/streamlit",
+      "https://github.com/arnaudmiribel/streamlit-extras",
+      "https://github.com/pytest-dev/pytest-rerunfailures",
+      "https://github.com/pytest-dev/pytest-github-actions-annotate-failures"
+    ],
+    "archive_flags": [
+      "Symlink entry: streamlit-develop/.codex/skills",
+      "Symlink entry: streamlit-develop/frontend/app/performance/apps/multipage/pages/1_Animation_Demo.py",
+      "Symlink entry: streamlit-develop/frontend/app/performance/apps/multipage/pages/2_Mapping_Demo.py",
+      "Symlink entry: streamlit-develop/frontend/app/performance/apps/multipage/pages/3_Plotting_Demo.py"
+    ],
+    "installer_candidates": [
+      "streamlit-develop/.claude/hooks/post_edit_autofix.sh",
+      "streamlit-develop/.claude/hooks/stop_check.sh",
+      "streamlit-develop/.github/actions/apt_mirror_fix/apt_mirror_fix.sh",
+      "streamlit-develop/Makefile",
+      "streamlit-develop/frontend/app/package.json",
+      "streamlit-develop/frontend/component-lib/package.json",
+      "streamlit-develop/frontend/component-v2-lib/package.json",
+      "streamlit-develop/frontend/connection/package.json",
+      "streamlit-develop/frontend/eslint-plugin-streamlit-custom/package.json",
+      "streamlit-develop/frontend/lib/package.json",
+      "streamlit-develop/frontend/package.json",
+      "streamlit-develop/frontend/protobuf/package.json",
+      "streamlit-develop/frontend/typescript-config/package.json",
+      "streamlit-develop/frontend/utils/package.json",
+      "streamlit-develop/scripts/append_license.sh",
+      "streamlit-develop/scripts/check_yarn_dedupe.sh",
+      "streamlit-develop/scripts/create_release_branch.sh",
+      "streamlit-develop/scripts/ensure_relative_imports.sh"
+    ],
+    "root_documents": [
+      "streamlit-develop/LICENSE",
+      "streamlit-develop/README.md",
+      "streamlit-develop/pyproject.toml"
+    ],
+    "readable": true,
+    "provenance": "Declared URLs only; origin not cryptographically verified"
+  }
+]

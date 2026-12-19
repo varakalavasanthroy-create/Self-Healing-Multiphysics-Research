@@ -1,0 +1,29 @@
+{
+  "case": "G05",
+  "units": "mm",
+  "groups": {
+    "GAS_PORT_LEFT_REQUIRES_BC_REVIEW": [
+      11
+    ],
+    "GAS_PORT_RIGHT_REQUIRES_BC_REVIEW": [
+      10
+    ],
+    "FLUID_WALLS": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  },
+  "all_boundary_faces_covered": true,
+  "gas_ports_detected": true,
+  "initial_liquid_volume_mm3": 0.002871088323993912,
+  "initial_gas_volume_mm3": 1.272613942462095e-05,
+  "classification": "GEOMETRIC_BOUNDARY_CANDIDATES_NOT_SOLVER_BCS",
+  "warning": "Assign pressure, vent, trapped gas and wetting from physics evidence. No infinite liquid inlet. Review end-face normals and assign liquid inventory using original core geometry. Do not overlay the intact structural solid with this pre-opened fluid domain."
+}

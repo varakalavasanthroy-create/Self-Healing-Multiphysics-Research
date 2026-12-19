@@ -1,0 +1,77 @@
+{
+  "agent": "RESEARCH",
+  "cited_passages": [
+    {
+      "Doc_ID": "D27",
+      "line_end": 315,
+      "line_start": 308,
+      "page": null,
+      "passage_id": "PASS-6a2508841613e797451dc160",
+      "quote": " an average relative error less than 10%. It thus demonstrated that the FE model combined with the newly proposed theory could be utilized to accurately predict the microcompression behaviors of microcapsules. \n\n## ■<sup>CONCLUSIONS</sup> \n\nThe main purpose of the present work is to establish a microcompression method for an accurate determination of the elastic modulus of microcapsule shells. The microcompression of a single microcapsule was modeled as a microsphere with a core−shell structure compressed by two parallel rigid plates. Based on the Reissner’s shallow shell theory and the modified Hertz contact theory and assuming that the contact pressure between the plates and the microsphere approximates parabolic distribution, a new method to extract the shell elastic modulus from the microcompression load−displacement curves was proposed through theoretical analysis. Applications were carried out on n-octadecane@PMMA microcapsules prepared by emulsion polymerization. The average elastic modulus of the PMMA shell determined by the proposed microcompression method was 3.12 ± 0.32 GPa, which agrees well with the elastic modulus (3.33 ± 0.04 GPa) of the bulk PMMA sample. It thus demonstrated that the proposed microcompression method could evaluate the elastic properties of microcapsules with reasonable accuracy. \n\nWith the proposed microcompression method, the elastic modulus of the PMMA shell was found to have size dependence. The elastic modulus of the PMMA shell increases with the increase of the microcapsule diameter, mainly because larger microcapsule tends to have denser distribution of oligomeric free radicals to form a more compact shell. Finally, \n",
+      "source_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\research\\PAPER_BY_PAPER_EXTRACTION\\F26_la0c00399.pdf.md",
+      "source_sha256": "d3c0b84005d89b042c04e7bbb74a9ed57f23bac7e5373b97d3e11d22c0f9351a"
+    },
+    {
+      "Doc_ID": "D27",
+      "line_end": 271,
+      "line_start": 261,
+      "page": null,
+      "passage_id": "PASS-fc684547f31365ea30bfed1d",
+      "quote": "the plates and shell might occur, finite sliding and surface-to-surface contact were used to describe the contact interactions. The classical isotropic Coulomb friction model with frictionless was adopted to describe the friction behavior \n\nTo verify the accuracy of the elastic modulus of the PMMA shell calculated by the microcompression methods, the elastic modulus of the bulk PMMA sample was determined by nanoindentation. The average elastic modulus of the bulk PMMA sample was 3.33 ± 0.04 GPa, which could be regarded as the reference value for the elastic modulus of PMMA. It is evident that the average elastic modulus of PMMA shell calculated by the proposed microcompression method agrees well with the reference value with a relative error of −6.3%, whereas that calculated by the Reissner’s method deviates from the nominal value with a relative error of −32.4%. The results demonstrate that the newly proposed method could evaluate the elastic modulus of microcapsule shells with better accuracy. This is mainly because Reissner’s theory is based on the assumptions that the microcapsule can be regarded as a hollow spherical shell and the contact pressure between the microcapsule and the rigid plates is uniformly distributed. However, \n\n5181 \n\nhttps://dx.doi.org/10.1021/acs.langmuir.0c00399 Langmuir 2020, 36, 5176−5185 \n\n\n\n<!-- Start of picture text -->",
+      "source_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\research\\PAPER_BY_PAPER_EXTRACTION\\F26_la0c00399.pdf.md",
+      "source_sha256": "d3c0b84005d89b042c04e7bbb74a9ed57f23bac7e5373b97d3e11d22c0f9351a"
+    },
+    {
+      "Doc_ID": "D27",
+      "line_end": 237,
+      "line_start": 228,
+      "page": null,
+      "passage_id": "PASS-634498181723fd78fcc38126",
+      "quote": " were crushed in order to measure the shell thickness. \n\nNanoindentation Tests on the Bulk PMMA Sample. At the room temperature of 22 °C, an Agilent Nano Indenter G200 system with a Berkovich indenter was utilized to determine the elastic \n\nmodulus of the bulk PMMA sample via the continuous stiffness method. The maximum indentation depth was set to be 2000 nm, and the loading strain rate was 0.05 s<sup>−1</sup> . The elastic modulus of the PMMA bulk sample was obtained by averaging the elastic modulus in the depth range from 500 to 2000 nm. To obtain reliable and repeatable results, five nanoindentation tests were carried out on the bulk PMMA sample. The average elastic modulus of the bulk PMMA could be regarded as the reference value for the elastic modulus of PMMA shells. \n\n## ■<sup>RESULTSANDDISCUSSION</sup> \n\nMorphology and Dimensions of Microcapsules. Figure 3a,b shows the representative morphology of prepared n-octadecane@PMMA microcapsules. The majority of the microcapsules exhibited a regular spherical geometry and smooth and compact surfaces. To determine the thickness of the shell, the microcapsules need to be crushed before SEM observation. As illustrated in Figure 3c, it can be clearly seen that the microcapsule possesses a typical core−shell structure and has a shell thickness of 2.38 μm. Through the particle size analysis, the size distribution shown in Figure 3d indicates that the diameter of prepared microcapsules ranges from 1.92 to 114.90 μm and approximately obeys normal distribution. The half-content diameter (D50) was 50.03 μm. \n",
+      "source_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\research\\PAPER_BY_PAPER_EXTRACTION\\F26_la0c00399.pdf.md",
+      "source_sha256": "d3c0b84005d89b042c04e7bbb74a9ed57f23bac7e5373b97d3e11d22c0f9351a"
+    }
+  ],
+  "claims": [],
+  "coverage": {
+    "complete": true,
+    "duplicate_files": 0,
+    "failed_files": 0,
+    "indexed_unique_documents": 39,
+    "selected_files": 39
+  },
+  "diagnostics": [],
+  "limitations": [
+    "Local extracts may have OCR/layout errors; inspect original paper before approval.",
+    "Retrieved passages support source discovery; no parameter or validation approval is conferred."
+  ],
+  "mode": "LOCAL_BM25",
+  "online_metadata": [],
+  "query": "PMMA shell modulus",
+  "ranked_sources": [
+    {
+      "Doc_ID": "D27",
+      "aliases": [
+        "D27",
+        "F26"
+      ],
+      "applicability": "NEEDS_REVIEW: material mentions do not establish applicability to the requested system",
+      "material_mentions": [
+        "epoxy",
+        "polymer",
+        "urea-formaldehyde",
+        "PMMA"
+      ],
+      "score": 13.85565021,
+      "source_kind": "ARTICLE_TEXT_EXTRACTION",
+      "title": "Microcompression Method for Determining the Size-Dependent Elastic Properties of PMMA Microcapsules Containing n‑Octadecane"
+    }
+  ],
+  "rejected_claims": [],
+  "research_gaps": [
+    "Which retrieved results apply to the target matrix, shell, healing agent, and loading regime?",
+    "Are reported numerical parameters measured, fitted, or assumed?",
+    "Where are independent experimental benchmarks for the proposed mechanism?"
+  ],
+  "status": "RESEARCH_READY"
+}

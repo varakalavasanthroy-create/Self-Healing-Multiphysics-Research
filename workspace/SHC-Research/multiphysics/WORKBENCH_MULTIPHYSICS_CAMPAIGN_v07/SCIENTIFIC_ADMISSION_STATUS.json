@@ -1,0 +1,387 @@
+{
+  "Gate_6A_original": "REJECTED",
+  "Gate_6A_revised": "GENERAL_METHODOLOGY_NOT_APPROVED",
+  "G01_Mode_I_saved_opening": {
+    "status": "NUMERICALLY_VERIFIED_IN_SCOPE",
+    "states": [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "evidence": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04/G01_PHYSICAL_GAP_HISTORY.json",
+    "scope": "Piecewise-linear interpolation certified separately. Unsaved nonlinear states are unobserved."
+  },
+  "G01_Mode_I_local_fracture": {
+    "stationary_window_outcome": "PASS_IN_NUMERICAL_SCOPE",
+    "supported_quantity": "Window-weighted elastic energy release for the specified stationary G01 Mode I analysis",
+    "pointwise_front_and_cavity_interface": "UNQUALIFIED",
+    "prescribed_re_equilibrated_V05_solves": 4,
+    "evidence": [
+      "G01_L1_NATIVE_AREA.json",
+      "G01_ALONG_FRONT_WINDOW_SUMMARY.json",
+      "G01_CONFIG_BALANCE.json"
+    ],
+    "scientific_dependencies": [
+      "Target fracture calibration and qualified local driving quantities for Stage 7"
+    ],
+    "scope": "Intact coupled epoxy-shell-cavity model, traction-free stationary crack, finite epoxy interior front window, native equilibria at the demonstrated loading. Center 25 um axial half-width and 5.25 um radial support.",
+    "admission_record": "MODE_I_NUMERICAL_ADMISSION.json"
+  },
+  "G01_opening_application_6D": "ADMITTED_NUMERICALLY_IN_DEMONSTRATED_SCOPE",
+  "G01_Mode_II_III_mixed": "BLOCKED_ACTIVE_CONTACT_FRACTURE",
+  "G01_stage_7_propagation": "BLOCKED_TARGET_CALIBRATION_LOCAL_FRACTURE_AND_CAVITY_STATE",
+  "G01_rupture": "BLOCKED",
+  "G01_core_to_crack": "INTACT_LIGAMENT_DISCONNECTED",
+  "G01_production_CFD": "BLOCKED",
+  "independent_A03": {
+    "status": "CONTINUATION_REJECTED",
+    "qualified_time_s": 1.5e-08,
+    "frozen_continuity": 1e-05,
+    "qualified_predecessor_s": 1.5e-08,
+    "trials": [
+      {
+        "evidence": "A03_VOF_EACH_ITERATION_01/EXECUTION.json",
+        "native": {
+          "step": 11,
+          "time_s": 1.65e-08,
+          "last_iteration": 996,
+          "iteration_delta": 400,
+          "residuals": [
+            1.7619,
+            0.0003365,
+            0.00019584
+          ],
+          "terminal_converged_marker": false,
+          "passed": false
+        },
+        "passed": false,
+        "source_unchanged": true,
+        "last_qualified_time_s": 1.5e-08,
+        "local_mixture_metrics": {
+          "liquid_inventory_error_relative": 2.1078342386204577e-13,
+          "global_net_mixture_mass_defect_kg_s_per_m": 3.309090419930509e-09,
+          "global_l1_mixture_mass_defect_kg_s_per_m": 8.455973733870505e-07,
+          "vent_band_l1_mixture_mass_defect_kg_s_per_m": 8.2947573856611e-07,
+          "vent_band_l1_liquid_mass_defect_kg_s_per_m": 8.305239491494288e-07,
+          "vent_band_net_liquid_mass_defect_kg_s_per_m": 1.8710073919206653e-10,
+          "vent_band_relative_mixture_residual_to_storage_plus_net_flux": 0.0012576598529666745,
+          "mass_defect_fraction_in_2um_band": 0.9829943994217355,
+          "area_per_depth_m2": 2.4440635608770788e-08,
+          "liquid_outlet_net_flux_kg_s_per_m": 0.0,
+          "native_cellwise_finite_volume_residual_reconstructed": true,
+          "pressure_min_max_Pa": [
+            -27453.784634308548,
+            9224.136828553055
+          ],
+          "vent_band_pressure_min_max_Pa": [
+            -2470.52819514239,
+            701.166846674238
+          ],
+          "crack_band_pressure_min_max_Pa": [
+            -27453.784634308548,
+            9224.136828553055
+          ],
+          "phase_2_max_absolute_curvature_in_vent_band_m_inv": 2910111.507446176,
+          "max_velocity_m_s": 0.6673061845368919,
+          "outlets": {
+            "gas_vent": {
+              "mixture": -4.1952298941394456e-08,
+              "liquid": 0.0,
+              "gas": -4.1952298941394456e-08
+            },
+            "crack_exit": {
+              "mixture": 4.193248004617648e-08,
+              "liquid": 0.0,
+              "gas": 4.193248004617648e-08
+            }
+          }
+        },
+        "vent_defect_comparison_kg_s_m": 7.516245838265415e-07,
+        "vent_defect_reduced": false,
+        "native_curvature": {
+          "mixture": [],
+          "phase-1": [
+            "SV_VOF_CURVATURE"
+          ],
+          "phase-2": [
+            "SV_VOF_CURVATURE"
+          ]
+        },
+        "native_output_sha256": {
+          ".cas.h5": "39ed9ade313883d1a68063e18779a1f3d891323c9838a13b38fa8d24ae129aef",
+          ".dat.h5": "3cce9700af5bb2b98489deddfe53ef5f0b7a62d6b4947519111b3787a2ba2a78",
+          ".npz": "41f6e81f7adcd12b1fe69b3c0208fb584a81897afafa5cfd972724ce7cd2ebdf"
+        }
+      },
+      {
+        "evidence": "A03_VOF_IMPLICIT_COMPRESSIVE_02/EXECUTION.json",
+        "native": {
+          "step": 11,
+          "time_s": 1.65e-08,
+          "last_iteration": 996,
+          "iteration_delta": 400,
+          "residual_names": [
+            "continuity",
+            "x-velocity",
+            "y-velocity",
+            "vf-phase-2"
+          ],
+          "residuals": [
+            0.53635,
+            0.00046993,
+            0.00055622,
+            4.1944e-10
+          ],
+          "terminal_converged_marker": false,
+          "passed": false
+        },
+        "passed": false,
+        "source_unchanged": true,
+        "last_qualified_time_s": 1.5e-08,
+        "local_mixture_metrics": {
+          "liquid_inventory_error_relative": 6.056808210396871e-13,
+          "global_net_mixture_mass_defect_kg_s_per_m": 9.54232517256918e-09,
+          "global_l1_mixture_mass_defect_kg_s_per_m": 6.658869897005281e-06,
+          "vent_band_l1_mixture_mass_defect_kg_s_per_m": 1.0965881964763301e-07,
+          "vent_band_l1_liquid_mass_defect_kg_s_per_m": 1.097969627183237e-07,
+          "vent_band_net_liquid_mass_defect_kg_s_per_m": -7.959592455929443e-08,
+          "vent_band_relative_mixture_residual_to_storage_plus_net_flux": 0.0001660640412772474,
+          "mass_defect_fraction_in_2um_band": 0.9977107663733537,
+          "area_per_depth_m2": 2.444063560878044e-08,
+          "liquid_outlet_net_flux_kg_s_per_m": 0.0,
+          "native_cellwise_finite_volume_residual_reconstructed": true,
+          "pressure_min_max_Pa": [
+            -26302.18026315901,
+            10559.616561084133
+          ],
+          "vent_band_pressure_min_max_Pa": [
+            -2456.9728456216876,
+            705.4245204686558
+          ],
+          "crack_band_pressure_min_max_Pa": [
+            -26302.18026315901,
+            10559.616561084133
+          ],
+          "phase_2_max_absolute_curvature_in_vent_band_m_inv": 2910111.52060676,
+          "max_velocity_m_s": 0.559121883262015,
+          "outlets": {
+            "gas_vent": {
+              "mixture": -4.1950971380157185e-08,
+              "liquid": 0.0,
+              "gas": -4.1950971380157185e-08
+            },
+            "crack_exit": {
+              "mixture": 4.193177389871326e-08,
+              "liquid": 0.0,
+              "gas": 4.193177389871326e-08
+            }
+          }
+        },
+        "vent_defect_comparison_kg_s_m": 7.516245838265415e-07,
+        "vent_defect_reduced": true,
+        "native_curvature": {
+          "mixture": [],
+          "phase-1": [
+            "SV_VOF_CURVATURE"
+          ],
+          "phase-2": [
+            "SV_VOF_CURVATURE"
+          ]
+        },
+        "readback_ram_bytes": 16704753664,
+        "native_saved_after_result_by_gui": true,
+        "native_output_sha256": {
+          ".cas.h5": "20a33cb6d59a198f53781e643d825989607a842c40787a80e5e7049fc73c2e1b",
+          ".dat.h5": "d3dd71b6d4f070799a801750bfae338fa27847bee56a9c928e3560adecdad708",
+          ".npz": "97b608d1df4f10d287a4534d4e7e934b7ba29cd88877851a9a8c4000145b84bf"
+        }
+      }
+    ],
+    "exact_internal_time_integrated_flux": "UNEXPORTED",
+    "mesh_or_timestep_convergence": "BLOCKED_PENDING_ADMITTED_CONTINUATION",
+    "V07_static_vent_fixture": {
+      "scope": "Separately initialized planar liquid slug on the original fixed A03 mesh and boundary case",
+      "status": "NOT_EXECUTED_SHARED_RESOURCE_GUARD",
+      "evidence": "FLUENT_STATIC_VENT_MENISCUS/MENISCUS_REFERENCE.json",
+      "does_not_advance_A03_time": true
+    }
+  },
+  "independent_static_capillary": {
+    "status": "NATIVE_ONE_STEP_SCREEN_PASS",
+    "latest_native_case": {
+      "case": "Coarse modified pressure interpolation, A03_CIRCULAR_GEOMETRY_MBFW_01",
+      "cells": 14981,
+      "pressure_jump_Pa": 1172.8590759506408,
+      "reference_pressure_jump_Pa": 1066.6666666666667,
+      "relative_pressure_error": 0.09955538370372574,
+      "pressure_criterion_pass": false,
+      "continuity_residual": 7.3372e-06,
+      "native_convergence": true,
+      "full_diagnostic_pass": false,
+      "peak_speed_m_s": 9.432983951504766e-05,
+      "mean_abs_curvature_m_inv": 33316.53688103091,
+      "median_abs_curvature_m_inv": 33657.47596553564,
+      "curvature_rms_relative_magnitude_error": 0.1078765410253988,
+      "mixed_samples_for_curvature": 95,
+      "liquid_area_m2": 2.8274333882308137e-09
+    },
+    "evidence": "FLUENT_CIRCLE_READBACK_ALL.json",
+    "passing_cases": [
+      {
+        "case": "Locally refined mesh, A03_CIRCULAR_REFINED_01",
+        "cells": 15905,
+        "pressure_jump_Pa": 1117.8009503612689,
+        "reference_pressure_jump_Pa": 1066.6666666666667,
+        "relative_pressure_error": 0.04793839096368946,
+        "pressure_criterion_pass": true,
+        "continuity_residual": 9.1291e-06,
+        "native_convergence": true,
+        "full_diagnostic_pass": true,
+        "peak_speed_m_s": 0.00029640698846313565,
+        "mean_abs_curvature_m_inv": 33330.13638050518,
+        "median_abs_curvature_m_inv": 33403.43867633409,
+        "curvature_rms_relative_magnitude_error": 0.1412153270486935,
+        "mixed_samples_for_curvature": 183,
+        "liquid_area_m2": 2.827433388230814e-09
+      }
+    ],
+    "planar_sigma_over_r_reference": true,
+    "frozen_relative_pressure_limit": 0.05,
+    "scope": "Stationary planar circle at one 1.5 ns endpoint. Passing bulk pressure does not establish local curvature or vent model accuracy."
+  },
+  "counts": {
+    "candidates": 240,
+    "conditional_capsule_structural_identities": 4,
+    "physically_fracture_qualified": 0,
+    "ruptured": 0,
+    "connected": 0,
+    "production_CFD_admitted": 0,
+    "production_Fluent_completed": 0,
+    "experimental_validation": 0
+  },
+  "stages": [
+    [
+      1,
+      "Analytical models",
+      "VERIFIED_IN_SCOPE",
+      "MATLAB MCP computed the G01 load-envelope and planar vent pressure reference.",
+      "MATLAB_V07_RESULTS.json"
+    ],
+    [
+      2,
+      "Initial structural models",
+      "CONDITIONAL",
+      "Same bonded G01 matrix, shell and coupled cavity. Native 15 and 30 nm fixed-crack diagnostic.",
+      "G01_V07_NATIVE_LOAD_STUDY.json"
+    ],
+    [
+      3,
+      "Reproducibility",
+      "VERIFIED_IN_SCOPE",
+      "Source and output SHA-256, native project and two indexed solver results, and 240 preserved candidate records.",
+      "NATIVE_MANIFEST.json"
+    ],
+    [
+      4,
+      "Homogeneous fracture",
+      "OPEN_GLOBAL_REFERENCE_VERIFIED",
+      "Eight native 3D open-reference models with two meshes and multiple advances. Local fracture remains conditional.",
+      "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v03/FRACTURE_3D_OPEN_REFERENCE/SUMMARY.json"
+    ],
+    [
+      5,
+      "Independent J integral",
+      "STATIONARY WINDOW VERIFIED IN SCOPE",
+      "The V07 opening fit shows that pointwise fracture remains unresolved.",
+      "G01_OPENING_FIT_SENSITIVITY.json"
+    ],
+    [
+      6,
+      "Nonlinear contact",
+      "MODE I STATIONARY 10 nm ADMITTED",
+      "Limited V06 admission applies. Original Gate 6A remains rejected.",
+      "MODE_I_NUMERICAL_ADMISSION.json"
+    ],
+    [
+      7,
+      "Heterogeneous propagation",
+      "BLOCKED",
+      "Unknown target fracture calibration, unresolved local fracture and absolute core pressure.",
+      "FRACTURE_METHOD_AND_ADMISSION.md"
+    ],
+    [
+      8,
+      "Shell rupture",
+      "BLOCKED",
+      "No demonstrated breach or calibrated shell and interface damage.",
+      "multiphysics/v20261115_02/FRACTURE_ADMISSION.json"
+    ],
+    [
+      9,
+      "Mechanical–Fluent transfer",
+      "BLOCKED",
+      "Matched crack-face fields exist. The G01 core is disconnected across the intact ligament.",
+      "multiphysics/v20261115_02/runs/G01_C01_M1/L0_A03/transfer.json"
+    ],
+    [
+      10,
+      "Fluent transport",
+      "PRESCRIBED_OPENING_ONLY",
+      "A03 remains at 15 ns. The static vent fixture is an independent diagnostic.",
+      "FLUENT_STATIC_VENT_MENISCUS/MENISCUS_REFERENCE.json"
+    ],
+    [
+      11,
+      "Filling and wetting",
+      "PRESCRIBED_OPENING_ONLY",
+      "Vent geometry and analytical jump prepared. Native fixture awaits the shared solver guard.",
+      "FLUENT_STATIC_VENT_MENISCUS/MENISCUS_REFERENCE.json"
+    ],
+    [
+      12,
+      "Curing",
+      "BLOCKED",
+      "Mathematical benchmark exists. Target formulation and kinetics calibration required.",
+      "DOWNSTREAM_MATERIAL_EVIDENCE.md"
+    ],
+    [
+      13,
+      "Mechanical recovery",
+      "BLOCKED",
+      "Conditional calculations. Matched healed interface and fracture evidence required.",
+      "DOWNSTREAM_MATERIAL_EVIDENCE.md"
+    ],
+    [
+      14,
+      "Optimization and experiments",
+      "BLOCKED",
+      "Historical finite-grid screen. Independent target validation unavailable.",
+      "DOWNSTREAM_MATERIAL_EVIDENCE.md"
+    ]
+  ],
+  "experimental_validation": "NONE",
+  "G01_reduced_load_scaling": {
+    "status": "PASS",
+    "evidence": "G01_V06_SCALING.json",
+    "extends_10nm_methodology_approval": false
+  },
+  "G01_reduced_load_scaling_V07": {
+    "state": "PASS_IN_TESTED_NUMERICAL_SCOPE",
+    "support_separation_nm": [
+      15,
+      30
+    ],
+    "evidence": "G01_V07_NATIVE_LOAD_STUDY.json",
+    "extends_V06_numerical_admission": false
+  },
+  "G01_initiation_status": "UNDETERMINED_FOR_TARGET_MATERIAL",
+  "G01_local_fracture_V07": {
+    "status": "UNQUALIFIED",
+    "evidence": "G01_OPENING_FIT_SENSITIVITY.json"
+  },
+  "material_calibration_V07": {
+    "status": "GENERIC_ASSUMED_EPOXY_FIXTURE",
+    "evidence": "MATERIAL_PROPERTY_TRACEABILITY.csv"
+  }
+}

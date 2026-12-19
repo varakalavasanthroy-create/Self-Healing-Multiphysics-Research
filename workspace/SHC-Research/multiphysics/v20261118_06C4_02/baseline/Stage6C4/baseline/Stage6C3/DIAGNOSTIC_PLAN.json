@@ -1,0 +1,28 @@
+{
+  "frozen_before_diagnostic_results": true,
+  "original_full_patch_limits": {
+    "L1": 0.05,
+    "L2": 0.05,
+    "Linf": 0.05
+  },
+  "original_frozen_sampling": "81/161 cell-center full patch; bilinear and mean sensitivity retained",
+  "hypotheses": [
+    "Compatible uniform affine compression is an admissible constant-traction continuum reference for this homogeneous fixture",
+    "Native Gauss pressures are approximately a constrained Q1 normal-gap trace projection, producing a shrinking oscillatory edge layer",
+    "Conservative supermesh transfer preserves native pressure integral while point sampling may alias it"
+  ],
+  "physical_values": "Read actual native material/BC/mesh before deriving reference; do not insert target-material values",
+  "diagnostic_acceptance": {
+    "native_field_to_constrained_projection_area_L2_relative_max": 0.005,
+    "weak_nullspace_relative_max": 1e-10,
+    "conservative_transfer_relative_error_max": 1e-10,
+    "normal_gap_reconstruction_absolute_max_m": 1e-12
+  },
+  "non_admission": "Diagnostic fits do not alter original Gate6A or prove full-system conditioning,contact damage or physical validation",
+  "native_execution": "Disabled initially; decide only after actual saved-field/rank/reference diagnostics. No identical mesh rerun or stiffness tuning.",
+  "next_choice": "C/D or retain E if evidence supports; a physical singularity requires proof and is not assumed",
+  "software": {
+    "python": "3.12.14",
+    "native_source": "MAPDL2026R1,existing4 compression mesh conditions"
+  }
+}

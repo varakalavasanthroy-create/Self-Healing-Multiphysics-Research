@@ -1,0 +1,73 @@
+{
+  "role": "structural",
+  "observed_at": "2026-11-10T11:36:44.381397+00:00",
+  "model": {
+    "name": "qwen3:4b",
+    "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "weight_bytes": 2497293931,
+    "capabilities": [
+      "completion",
+      "tools",
+      "thinking"
+    ],
+    "context_configured": 4096,
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "4.0B",
+      "quantization_level": "Q4_K_M"
+    }
+  },
+  "backend": "NATIVE_OLLAMA_WITH_HERMES_PROPOSAL_CONTRACT",
+  "prompt_sha256": "917bf22f7a28e32ed07b9a83ff4e1ce195ef9bcc7233dad5a3a56255e20ce4f0",
+  "execution_rights": [],
+  "scientific_approval": false,
+  "automatic_retries": 0,
+  "status": "PROPOSAL_SCHEMA_VERIFIED",
+  "proposal": {
+    "role": "structural",
+    "decision": "REQUIRES_REVIEW",
+    "evidence_ids": [
+      "CFD01_EXECUTION_0",
+      "CFD01_EXECUTION_1",
+      "CFD01_EXECUTION_2"
+    ],
+    "gaps": [
+      "CFD01_EXECUTION_1 shows no mechanical rupture at 30us, but requires validation of finite-capsule transport against analytical volume partition",
+      "CFD01_EXECUTION_2 indicates transport accuracy changes but lacks convergence proof for liquid volume partition",
+      "No evidence of overlap/clearance checks for multi-capsule generation before meshing"
+    ],
+    "proposed_next_role": "cfd"
+  },
+  "metrics": {
+    "load_duration": 3040905800,
+    "eval_count": 158,
+    "eval_duration": 8796818000,
+    "prompt_eval_count": 967,
+    "prompt_eval_duration": 1414623000,
+    "done_reason": "stop"
+  },
+  "scope": "Schema-verified local proposal; scientific conclusions remain unreviewed",
+  "skill_sources": [
+    {
+      "path": "skills/microcapsule-geometry-generator/SKILL.md",
+      "sha256": "79e9dc868eb77d5a19ce71402ea2d828a5940a41631443ee029164b9237cd33f"
+    },
+    {
+      "path": "skills/microcapsule-mesh-validator/SKILL.md",
+      "sha256": "ebbb87ec922d181caa3433eb4c1176398f0196f0eed759deca5fc532385e4631"
+    },
+    {
+      "path": "skills/composite-fracture-analysis/SKILL.md",
+      "sha256": "a999abd8eb478d4fc68bf32c5d48928aa5b416c84d714725d7818cabcdad155d"
+    },
+    {
+      "path": "skills/ansys-result-extractor/SKILL.md",
+      "sha256": "11fd0ac27c20d4f9e78f047a92d22f61f9a6cff42a109ff12a857df0440f0156"
+    }
+  ]
+}

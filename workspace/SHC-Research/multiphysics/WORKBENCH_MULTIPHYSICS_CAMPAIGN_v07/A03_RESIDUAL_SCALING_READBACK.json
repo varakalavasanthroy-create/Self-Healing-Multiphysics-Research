@@ -1,0 +1,74 @@
+{
+  "common_saved_history_through": 596,
+  "records": {
+    "accepted_15ns": {
+      "path_from_project": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02/FLUENT_PRESSURE_AMG_PROBE/accepted_step_10",
+      "settings_from_CFF": {
+        "scale?": "#t",
+        "local?": "#f",
+        "compute-local?": "#f",
+        "normalize?": "#f",
+        "transient/normalize-by-max?": "#f",
+        "transient/normalize-by-first-every-dt?": "#f",
+        "consistent-scaling?": "#t",
+        "continuity-scaling-method": "0",
+        "enhanced-continuity-residual?": "#t",
+        "n-maximize-norms": "5",
+        "convergence-criterion-type": "0"
+      },
+      "recorded_last_iteration": 596,
+      "native_history_column_1_last": 9.624312064823955e-12,
+      "native_history_column_2_last": 9.767554455264712e-07,
+      "columns_ratio_matches_continuity_report": 9.85334876698481e-06,
+      "reported_terminal_residual": null,
+      "first_five_history_column_1_max": 9.767554455264712e-07
+    },
+    "explicit_every_iteration_16p5ns": {
+      "path_from_project": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/A03_VOF_EACH_ITERATION_01/step_11_failed",
+      "settings_from_CFF": {
+        "scale?": "#t",
+        "local?": "#f",
+        "compute-local?": "#f",
+        "normalize?": "#f",
+        "transient/normalize-by-max?": "#f",
+        "transient/normalize-by-first-every-dt?": "#f",
+        "consistent-scaling?": "#t",
+        "continuity-scaling-method": "0",
+        "enhanced-continuity-residual?": "#t",
+        "n-maximize-norms": "5",
+        "convergence-criterion-type": "0"
+      },
+      "recorded_last_iteration": 996,
+      "native_history_column_1_last": 1.7209209676463025e-06,
+      "native_history_column_2_last": 9.767554455264712e-07,
+      "columns_ratio_matches_continuity_report": 1.7618749662754387,
+      "reported_terminal_residual": 1.7619,
+      "first_five_history_column_1_max": 9.767554455264712e-07
+    },
+    "implicit_compressive_16p5ns": {
+      "path_from_project": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06/A03_VOF_IMPLICIT_COMPRESSIVE_02/step_11_failed",
+      "settings_from_CFF": {
+        "scale?": "#t",
+        "local?": "#f",
+        "compute-local?": "#f",
+        "normalize?": "#f",
+        "transient/normalize-by-max?": "#f",
+        "transient/normalize-by-first-every-dt?": "#f",
+        "consistent-scaling?": "#t",
+        "continuity-scaling-method": "0",
+        "enhanced-continuity-residual?": "#t",
+        "n-maximize-norms": "5",
+        "convergence-criterion-type": "0"
+      },
+      "recorded_last_iteration": 996,
+      "native_history_column_1_last": 5.238874450112894e-07,
+      "native_history_column_2_last": 9.767554455264712e-07,
+      "columns_ratio_matches_continuity_report": 0.536354772743462,
+      "reported_terminal_residual": 0.53635,
+      "first_five_history_column_1_max": 9.767554455264712e-07
+    }
+  },
+  "same_scale_options_and_predecessor": true,
+  "terminal_continuity_scale_common": true,
+  "interpretation": "Common native reporting convention and retained scale. Comparison establishes numeric gate outcomes only. A scaled continuity residual is not a physical phase flux or a local conservation norm."
+}

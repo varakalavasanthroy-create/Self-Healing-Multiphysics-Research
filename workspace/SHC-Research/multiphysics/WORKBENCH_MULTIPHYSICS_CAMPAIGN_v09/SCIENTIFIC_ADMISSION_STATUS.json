@@ -1,0 +1,120 @@
+{
+  "stages": {
+    "1": {
+      "name": "Analytical models",
+      "status": "VERIFIED IN CONDITIONAL SCOPE",
+      "scope": "MATLAB MCP liquid, gas and illustrative equilibrium vapor models.",
+      "evidence": "MATLAB_V09_CAVITY_RESULTS.json"
+    },
+    "2": {
+      "name": "Initial structural models",
+      "status": "CONDITIONAL_SCREENS_NOT_ALL_PASSED",
+      "scope": "Original G01 mesh and physically separate conditional EOS solve.",
+      "evidence": "MECHANICAL_V09_READBACK.json"
+    },
+    "3": {
+      "name": "Reproducibility",
+      "status": "VERIFIED IN SCOPE",
+      "scope": "240 candidate IDs preserved byte-for-byte. Actual native solver files indexed.",
+      "evidence": "NATIVE_MANIFEST.json"
+    },
+    "4": {
+      "name": "Homogeneous fracture",
+      "status": "OPEN_GLOBAL_REFERENCE_VERIFIED",
+      "scope": "Eight native 3D open-reference models with two meshes and multiple advances. Local fracture remains conditional.",
+      "evidence": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v03/FRACTURE_3D_OPEN_REFERENCE/SUMMARY.json"
+    },
+    "5": {
+      "name": "Independent J integral",
+      "status": "WEIGHTED WINDOWS ONLY",
+      "scope": "Independent epoxy-only modal interaction checks on three archived meshes.",
+      "evidence": "MATERIAL_FRACTURE/G01_INTERACTION_INTEGRAL_V09.json"
+    },
+    "6": {
+      "name": "Contact",
+      "status": "LIMITED MODE I ONLY",
+      "scope": "Original Gate 6A rejected. Prior stationary opening-only 10 nm approval retained.",
+      "evidence": "MODE_I_NUMERICAL_ADMISSION.json"
+    },
+    "7": {
+      "name": "Heterogeneous propagation",
+      "status": "PHYSICAL GROWTH BLOCKED",
+      "scope": "Generic target epoxy and cavity state uncalibrated. Weighted mode-I reference screen below comparator.",
+      "evidence": "MATERIAL_FRACTURE/MATERIAL_AND_FRACTURE_DECISION_V09.md"
+    },
+    "8": {
+      "name": "Capsule rupture",
+      "status": "BLOCKED",
+      "scope": "Capsule shell and interface law absent. No new breach, intact ligament retained.",
+      "evidence": "MATERIAL_FRACTURE/MATERIAL_PROPERTY_TRACEABILITY_V09.csv"
+    },
+    "9": {
+      "name": "Structural-fluid transfer",
+      "status": "BLOCKED",
+      "scope": "Closed capsule and unqualified rupture or connecting crack path.",
+      "evidence": "SCIENTIFIC_ADMISSION_STATUS.json"
+    },
+    "10": {
+      "name": "Fluent transport",
+      "status": "A03 REJECTED BEYOND 15 NS",
+      "scope": "One bounded pressure discretization change failed wall-force criterion.",
+      "evidence": "FLUENT_FORCE_BALANCE/FLUENT_A03_ADMISSION.json"
+    },
+    "11": {
+      "name": "Crack filling and wetting",
+      "status": "CONDITIONAL BENCHMARKS ONLY",
+      "scope": "Prescribed-opening or vent fixtures. System-level filling remains blocked.",
+      "evidence": "FLUENT_FORCE_BALANCE/FLUENT_FORCE_BALANCE_REPORT.md"
+    },
+    "12": {
+      "name": "Curing",
+      "status": "BLOCKED TARGET INPUTS",
+      "scope": "No matched liquid chemistry or cure trajectory for the target.",
+      "evidence": "MATERIAL_FRACTURE/MATERIAL_REFERENCE_V09.json"
+    },
+    "13": {
+      "name": "Mechanical recovery",
+      "status": "BLOCKED",
+      "scope": "No calibrated cured composite constitutive response.",
+      "evidence": "MATERIAL_FRACTURE/MATERIAL_REFERENCE_V09.json"
+    },
+    "14": {
+      "name": "Optimization and validation",
+      "status": "NO EXPERIMENTAL VALIDATION",
+      "scope": "240 retained candidate IDs. No matched independent specimen data.",
+      "evidence": "SCIENTIFIC_ADMISSION_STATUS.json"
+    }
+  },
+  "Gate_6A_original": "REJECTED",
+  "Gate_6A_original_metrics": {
+    "outcome": "REJECTED",
+    "metrics": {
+      "L1": 0.12734153200370377,
+      "L2": 0.174856842450142,
+      "Linf": 0.5519863184106285
+    },
+    "threshold": 0.05,
+    "criteria": {
+      "L1": "REJECTED",
+      "L2": "REJECTED",
+      "Linf": "REJECTED"
+    },
+    "region": "FULL",
+    "source": "Native nearest-Gauss pressure exports, independently replayed full161 grid",
+    "provenance": "RECONSTRUCTED_FROM_NATIVE_EXPORT_NOT_NEW_SOLVER"
+  },
+  "Gate_6A_revised_general": "NOT_APPROVED",
+  "G01_Mode_I_stationary_10nm_numeric_scope": "ADMISSION_RETAINED",
+  "G01_mode_I_partial_filling_50nm": "CONDITIONAL_SCREENS_NOT_ALL_PASSED",
+  "G01_local_crack_front_pointwise": "UNQUALIFIED",
+  "physical_capsule_fracture": "BLOCKED",
+  "physical_rupture": "BLOCKED",
+  "hydraulic_connectivity": "DISCONNECTED",
+  "A03_last_qualified_time_s": 1.5e-08,
+  "A03_restart_qualification": "REJECTED",
+  "registered_candidates": 240,
+  "historical_conditional_structural_cases": 4,
+  "production_Fluent_admitted_cases": 0,
+  "experimentally_validated_cases": 0,
+  "registry_sha256": "ce6951fa6debd727936a77cdff116b1b76745c411532f6796a4a3d47aaf7dea3"
+}

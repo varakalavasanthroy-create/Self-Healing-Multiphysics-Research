@@ -1,0 +1,188 @@
+{
+  "case": "G07",
+  "method": "Exact affine spherical octants for spheroids; same semiaxes and inner axes-minus-t shell law",
+  "software": "4.15.2",
+  "source_revision": "v6",
+  "revision": "step_repair_octants_01",
+  "tolerances": {
+    "relative_volume": 2e-06,
+    "centroid_mm": 1e-06
+  },
+  "checks": {
+    "Mechanical": {
+      "per_body_roundtrip_pass": true,
+      "before_solids": 18,
+      "after_solids": 18,
+      "body_comparisons": [
+        {
+          "before_tag": 10,
+          "after_tag": 10,
+          "before_mm3": 2.32471164956672e-05,
+          "after_mm3": 2.324711649569222e-05,
+          "relative_volume_error": 1.0762502000716268e-12,
+          "centroid_shift_mm": 1.1001011768055049e-14
+        },
+        {
+          "before_tag": 11,
+          "after_tag": 11,
+          "before_mm3": 2.3247116495674194e-05,
+          "after_mm3": 2.3247116495700513e-05,
+          "relative_volume_error": 1.1322054405127346e-12,
+          "centroid_shift_mm": 1.2383493851388217e-14
+        },
+        {
+          "before_tag": 9,
+          "after_tag": 9,
+          "before_mm3": 2.3247116495679046e-05,
+          "after_mm3": 2.3247116495703088e-05,
+          "relative_volume_error": 1.0342837697407958e-12,
+          "centroid_shift_mm": 9.622584769308108e-15
+        },
+        {
+          "before_tag": 12,
+          "after_tag": 12,
+          "before_mm3": 2.324711649568005e-05,
+          "after_mm3": 2.3247116495703305e-05,
+          "relative_volume_error": 1.000310945187266e-12,
+          "centroid_shift_mm": 8.755050221266235e-15
+        },
+        {
+          "before_tag": 14,
+          "after_tag": 14,
+          "before_mm3": 2.3247116495696366e-05,
+          "after_mm3": 2.3247116495721845e-05,
+          "relative_volume_error": 1.0960121699099545e-12,
+          "centroid_shift_mm": 9.063744071550185e-15
+        },
+        {
+          "before_tag": 15,
+          "after_tag": 15,
+          "before_mm3": 2.3247116495703413e-05,
+          "after_mm3": 2.3247116495730166e-05,
+          "relative_volume_error": 1.1508571873264373e-12,
+          "centroid_shift_mm": 9.948215502302367e-15
+        },
+        {
+          "before_tag": 13,
+          "after_tag": 13,
+          "before_mm3": 2.3247116495708292e-05,
+          "after_mm3": 2.3247116495732795e-05,
+          "relative_volume_error": 1.0540457395791236e-12,
+          "centroid_shift_mm": 7.692385926491738e-15
+        },
+        {
+          "before_tag": 16,
+          "after_tag": 16,
+          "before_mm3": 2.3247116495709187e-05,
+          "after_mm3": 2.324711649573285e-05,
+          "relative_volume_error": 1.0178524689763435e-12,
+          "centroid_shift_mm": 7.229984490566682e-15
+        },
+        {
+          "before_tag": 5,
+          "after_tag": 5,
+          "before_mm3": 0.00035845640679071824,
+          "after_mm3": 0.0003584564067907643,
+          "relative_volume_error": 1.2856382625159313e-13,
+          "centroid_shift_mm": 2.9299166250818075e-15
+        },
+        {
+          "before_tag": 6,
+          "after_tag": 6,
+          "before_mm3": 0.00035845640679071824,
+          "after_mm3": 0.0003584564067907643,
+          "relative_volume_error": 1.2856382625159313e-13,
+          "centroid_shift_mm": 2.9353407613426444e-15
+        },
+        {
+          "before_tag": 7,
+          "after_tag": 7,
+          "before_mm3": 0.00035845640679071824,
+          "after_mm3": 0.0003584564067907643,
+          "relative_volume_error": 1.2856382625159313e-13,
+          "centroid_shift_mm": 2.9353407613426444e-15
+        },
+        {
+          "before_tag": 8,
+          "after_tag": 8,
+          "before_mm3": 0.00035845640679071835,
+          "after_mm3": 0.0003584564067907643,
+          "relative_volume_error": 1.283417816466681e-13,
+          "centroid_shift_mm": 2.9461713321037903e-15
+        },
+        {
+          "before_tag": 2,
+          "after_tag": 2,
+          "before_mm3": 0.0003584564067907206,
+          "after_mm3": 0.0003584564067907642,
+          "relative_volume_error": 1.2168044349891716e-13,
+          "centroid_shift_mm": 2.8814879627971783e-15
+        },
+        {
+          "before_tag": 3,
+          "after_tag": 3,
+          "before_mm3": 0.0003584564067907206,
+          "after_mm3": 0.0003584564067907642,
+          "relative_volume_error": 1.2168044349891716e-13,
+          "centroid_shift_mm": 2.89109661930268e-15
+        },
+        {
+          "before_tag": 1,
+          "after_tag": 1,
+          "before_mm3": 0.00035845640679072074,
+          "after_mm3": 0.0003584564067907642,
+          "relative_volume_error": 1.212363542890671e-13,
+          "centroid_shift_mm": 2.8910633111623387e-15
+        },
+        {
+          "before_tag": 4,
+          "after_tag": 4,
+          "before_mm3": 0.00035845640679072074,
+          "after_mm3": 0.00035845640679076416,
+          "relative_volume_error": 1.212363542890671e-13,
+          "centroid_shift_mm": 2.9006402485567384e-15
+        },
+        {
+          "before_tag": 18,
+          "after_tag": 18,
+          "before_mm3": 0.012776506817631237,
+          "after_mm3": 0.012776506817634975,
+          "relative_volume_error": 2.9265478929119126e-13,
+          "centroid_shift_mm": 1.1571169857971279e-14
+        },
+        {
+          "before_tag": 17,
+          "after_tag": 17,
+          "before_mm3": 0.014706158746416004,
+          "after_mm3": 0.014706158746422568,
+          "relative_volume_error": 4.4630965589931293e-13,
+          "centroid_shift_mm": 5.7558545255900765e-15
+        }
+      ]
+    },
+    "Fluent": {
+      "per_body_roundtrip_pass": true,
+      "before_solids": 1,
+      "after_solids": 1,
+      "body_comparisons": [
+        {
+          "before_tag": 1,
+          "after_tag": 1,
+          "before_mm3": 0.0028762548821708433,
+          "after_mm3": 0.0028762548821705527,
+          "relative_volume_error": 1.0103029524088925e-13,
+          "centroid_shift_mm": 4.501795842178921e-15
+        }
+      ]
+    }
+  },
+  "solver_executed": false,
+  "source_region_volume_errors": {
+    "MATRIX_EPOXY": 9.068399602352173e-07,
+    "CAPSULE_SHELL": 6.764853801577431e-07,
+    "CAPSULE_CORE": 4.1546366347233743e-10
+  },
+  "source_side_relative_error": 1.3848788782411248e-10,
+  "status": "ROUNDTRIP_PASS",
+  "fluid_source_volume_error": 9.050643567931616e-10
+}

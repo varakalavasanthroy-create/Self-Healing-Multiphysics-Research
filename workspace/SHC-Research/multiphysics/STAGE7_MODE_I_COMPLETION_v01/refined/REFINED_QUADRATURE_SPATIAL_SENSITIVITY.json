@@ -1,0 +1,50 @@
+{
+  "status": "FIXED_DISPLACEMENT_QUADRATURE_SENSITIVITY_MEASURED",
+  "method": "Registered native global normal displacement jump. Child quadrature samples on an unchanged saved polynomial. The decomposition is in the planar triangular L2 product and concerns the local sampling operator, not the assembled model stiffness.",
+  "terminal_support_separation_m": 5e-08,
+  "peak_facet_id": 202311,
+  "local_3_point_sampling_rank": 3,
+  "local_TRI6_space_dimension": 6,
+  "peak_facet_L2_norm_fraction_invisible_to_3_point_sampling": 0.7512685616682451,
+  "full_plane_L2_norm_fraction_invisible_to_3_point_sampling": 0.7507381520577106,
+  "states": [
+    {
+      "uniform_subdivision_level": 0,
+      "points_per_original_facet": 3,
+      "peak_sampled_opening_m": 6.196540170711596e-11,
+      "peak_sampled_opening_in_exact_peak_facet_m": 6.027509733012113e-11,
+      "original_facets_with_any_sample_above_onset": 0
+    },
+    {
+      "uniform_subdivision_level": 1,
+      "points_per_original_facet": 12,
+      "peak_sampled_opening_m": 1.2845043428281536e-10,
+      "peak_sampled_opening_in_exact_peak_facet_m": 1.2734530516818585e-10,
+      "original_facets_with_any_sample_above_onset": 55
+    },
+    {
+      "uniform_subdivision_level": 2,
+      "points_per_original_facet": 48,
+      "peak_sampled_opening_m": 1.6791087688751972e-10,
+      "peak_sampled_opening_in_exact_peak_facet_m": 1.6731937109411612e-10,
+      "original_facets_with_any_sample_above_onset": 295
+    },
+    {
+      "uniform_subdivision_level": 3,
+      "points_per_original_facet": 192,
+      "peak_sampled_opening_m": 1.891955797690856e-10,
+      "peak_sampled_opening_in_exact_peak_facet_m": 1.8891614455880572e-10,
+      "original_facets_with_any_sample_above_onset": 417
+    },
+    {
+      "uniform_subdivision_level": 4,
+      "points_per_original_facet": 768,
+      "peak_sampled_opening_m": 2.0022655160467194e-10,
+      "peak_sampled_opening_in_exact_peak_facet_m": 2.0011696641658165e-10,
+      "original_facets_with_any_sample_above_onset": 459
+    }
+  ],
+  "native_RST_sha256": "b615f67c3561d9ce0a263aca2fe5e5ee64cc25ed51c2f8c70f4ec4a6b3d40fe9",
+  "no_new_equilibrium_solution": true,
+  "no_physical_growth_admission": true
+}

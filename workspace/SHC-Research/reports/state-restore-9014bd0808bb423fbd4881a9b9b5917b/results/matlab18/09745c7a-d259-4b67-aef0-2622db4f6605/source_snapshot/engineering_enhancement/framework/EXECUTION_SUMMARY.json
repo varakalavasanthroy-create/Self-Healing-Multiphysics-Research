@@ -1,0 +1,106 @@
+{
+  "preparedClientDate": "2026-10-30",
+  "status": "VERIFIED_CONDITIONAL_RESEARCH_PACKAGE",
+  "formulationStatus": "OPEN_TARGET_FORMULATION",
+  "latestRun": "results/run_5b2b2ae1-a27b-4625-8775-665e5a0a4b31",
+  "newMatlabTests": {
+    "passed": 51,
+    "total": 51,
+    "failed": 0,
+    "incomplete": 0,
+    "record": "results/run_5b2b2ae1-a27b-4625-8775-665e5a0a4b31/framework_21e1485d-b96a-4168-9e60-60e42f948138.json"
+  },
+  "originalRegression": {
+    "passed": 29,
+    "total": 29,
+    "record": "results/regression/original29_corrected_620ad7cd-7344-47b7-befb-9cdea3ecfe0a.csv"
+  },
+  "simulinkPhysicalFixtures": {
+    "passed": 46,
+    "total": 46,
+    "record": "results/simulink_causality_0437f805-587e-43a2-80a1-51cc5578bed2/run_20261030_190212_117_e603abc1/summary.json"
+  },
+  "pde": {
+    "record": "results/pde_f5859199-3666-4e13-a351-5bc3d3b2d78d/corrected_observable_comparison.csv",
+    "peakRelativeError": 0.00475929393177276,
+    "C0RelativeError": 0.0031032364266724,
+    "C2RelativeError": 0.00842229432053242,
+    "scope": "Actual axisymmetric PDE Toolbox numerical check; not ANSYS or experiments"
+  },
+  "taperFinestRelativeTimeError": 1.43678085160472e-06,
+  "populationPrecision": {
+    "samplesPerFinalSeed": 1000000.0,
+    "finalRelativeSE": [
+      0.041461727799985054,
+      0.04110647048476347,
+      0.040087972901658664
+    ],
+    "targetMet": true,
+    "scope": "IID mixture sampling precision only; unmeasured common strength distributions are not calibrated epistemic uncertainty"
+  },
+  "conditionalDesign": {
+    "gridRows": 80,
+    "returnedParetoRows": 9,
+    "distinctParetoDesigns": 8,
+    "allReturnedDesignsWithinDeclaredEnvelope": true,
+    "scope": "Conditional numerical ranking, not calibrated engineering design"
+  },
+  "ansysGenerator": {
+    "status": "INPUT_GENERATOR_CHECKS_PASSED",
+    "solver_executed": false,
+    "capsule_elements_checked": 832,
+    "minimum_positive_meridional_area_m2": 2.6142536200180077e-13,
+    "pressure_resultant_relative_error": 0.0,
+    "pressure_volume_relative_error": 1.814203576255835e-08,
+    "face_jump_absolute_errors_m": {
+      "I": 8.470329472543003e-22,
+      "II": 8.470329472543003e-22,
+      "III": 0.0,
+      "I_II": 8.470329472543003e-22,
+      "I_III": 8.470329472543003e-22,
+      "II_III": 8.470329472543003e-22,
+      "I_II_III": 8.470329472543003e-22
+    },
+    "checks": [
+      "explicit shell/matrix material tags",
+      "positive mesh orientation",
+      "pressure-only cavity work",
+      "seven-family signed displacement jumps",
+      "3D crack duplicate face nodes and positive prisms"
+    ],
+    "not_checked": [
+      "MAPDL parser/runtime",
+      "solver convergence",
+      "interaction-integral accuracy",
+      "FEA/CFD/experimental validation"
+    ]
+  },
+  "ANSYS": "NOT_EXECUTED_NO_SOLVER_DETECTED",
+  "Fluent": "NOT_EXECUTED_NO_SOLVER_DETECTED",
+  "targetCalibration": "NOT_PERFORMED_OPEN_FORMULATION",
+  "experimentalValidation": "NOT_EXECUTED_NO_TARGET_DATA",
+  "sourcePreservation": {
+    "originalArchiveFilesChecked": 286,
+    "changedArchiveFiles": [],
+    "originalMatlabSourcesChecked": 128,
+    "changedOriginalMatlabSources": [],
+    "passed": true
+  },
+  "retainedFailedAttempts": [
+    {
+      "path": "results/run_a9809429-df03-42db-8ca2-4a9c71ccb5da/run_report.json",
+      "status": "CONDITIONAL_STUDY_FAILED",
+      "error": {
+        "identifier": "shm:NonSymmetricStress",
+        "message": "Stress must be symmetric."
+      }
+    },
+    {
+      "path": "results/test_attempts/baseline_initial_3ec7694e-b537-4328-a195-764f9bc5282e.json",
+      "status": "FAILED",
+      "passed": 12,
+      "total": 15
+    }
+  ],
+  "authorization": "User approved all remaining phases; open formulation confirmed separately."
+}

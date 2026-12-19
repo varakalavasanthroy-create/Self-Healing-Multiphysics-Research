@@ -1,0 +1,53 @@
+{
+  "mode": "source",
+  "source_path": "04_matlab_core/implementation/crackPlaneStressField.m",
+  "function_name": "crackPlaneStressField",
+  "inputs": ["stressIntensity", "distance", "options"],
+  "outputs": ["field"],
+  "evidence_ids": ["SOURCE-crackPlaneStressField"],
+  "purpose": "Copy the original helper exactly and expose its known unchecked/invalid geometry flags; expected outcome is FAILED.",
+  "benchmarks": [
+    {
+      "name": "independent_theta_zero_stress",
+      "args": [1, 0.001],
+      "expected": {"field.p": 12.6156626101008},
+      "atol": 1e-12,
+      "rtol": 1e-12,
+      "reference": "Independent numeric evaluation of KI/sqrt(2*pi*r) with KI=1 and r=0.001; verifies arithmetic only."
+    },
+    {
+      "name": "unchecked_geometry_must_not_claim_valid",
+      "args": [1, 0.001],
+      "expected": {"field.kDominant": false},
+      "reference": "Safety requirement: an unevaluated validity check must not return true. This intentionally reveals the original helper defect."
+    },
+    {
+      "name": "negative_capsule_radius_must_not_claim_valid",
+      "args": [1, 0.001],
+      "named_args": {"CapsuleOuterRadius": -0.0001},
+      "expected": {"field.kDominant": false},
+      "reference": "Geometry-domain requirement: negative capsule radius cannot satisfy applicability."
+    },
+    {
+      "name": "zero_capsule_radius_must_not_claim_valid",
+      "args": [1, 0.001],
+      "named_args": {"CapsuleOuterRadius": 0},
+      "expected": {"field.kDominant": false},
+      "reference": "Geometry-domain requirement: zero capsule radius cannot establish applicability. This reveals the original helper defect."
+    },
+    {
+      "name": "negative_crack_length_must_not_claim_valid",
+      "args": [1, 0.001],
+      "named_args": {"CharacteristicCrackLength": -0.01},
+      "expected": {"field.kDominant": false},
+      "reference": "Geometry-domain requirement: negative characteristic crack length cannot establish applicability. This reveals the original helper defect."
+    }
+  ],
+  "negative_tests": [
+    {
+      "name": "reject_negative_distance",
+      "args": [1, -0.001],
+      "error_id": "MATLAB:validators:mustBePositive"
+    }
+  ]
+}

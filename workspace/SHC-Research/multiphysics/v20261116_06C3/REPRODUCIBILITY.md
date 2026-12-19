@@ -1,0 +1,7 @@
+# Reproducibility
+
+Stage6C3 is a saved-field diagnostic increment: no new native solve. Offline verification requires existing Python3.12/NumPy only. Run `rtk proxy <python> -B verify.py`; add --live-root <SHC-Research> to hash-check original reports/inputs/RSTs when available. It replays frozen pressure norms,the actual contact-trace operators,conservative force mapping and240-ID admission. It makes no network request,starts no server/solver and never promotes Gate6A. Full native reexport uses the separately installed ansys-mapdl-reader and indexed original RSTs; scientific figures use existing matplotlib; the original manual workflow used existing Prefect/MCP. No dependency was installed.
+
+The ZIP includes raw native-field JSON exports,pinned native decks/pairings,configuration/criteria,source,tests,numerical tables,derivation,plots and historical failure snapshots. Native RST/DB/CAS/DAT and the redundant readonly SQLite snapshot are excluded. EXTERNAL_NATIVE_BINARY_INDEX.json records exact local native paths,sizes,SHA256. Original source snapshots and hashes are preserved. Attempted numerical quadrature failures remain under analysis_attempts. Re-execution writers require a fresh increment/attempt; the sealed directory is not a scratch workspace.
+
+PACKAGE_VERIFICATION.json/log and PACKAGE_SHA256.json are post-seal sidecars outside the ZIP to avoid self-referential checksums. Windows clean extraction is tested; POSIX runtime is untested. Tests/integrity/diagnostic explanation do not establish experimental validation.

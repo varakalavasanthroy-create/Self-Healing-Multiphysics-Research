@@ -1,0 +1,1208 @@
+Contents lists available at ScienceDirect
+Composite Structures
+journal homepage: www.elsevier.com/locate/compstruct
+Healing eﬃciency characterization of self-repairing polymer composites
+based on damage continuum mechanics
+P.S. Tan1, A.A. Somashekar⁎, P. Casari2, D. Bhattacharyya
+Centre for Advanced Composite Materials, Faculty of Engineering, The University of Auckland, Private Bag 92019, Victoria Street West, Auckland 1010, New Zealand
+A R T I C L E I N F O
+Keywords:
+Self-healing composites
+Healing eﬃciency
+Damage mechanics
+Material energy protocol
+A B S T R A C T
+Self-healing polymer composites are part of a class of materials which have the capability to repair themselves
+when damaged. They are often tested by inﬂicting damage onto them and then performing a mechanical test to
+initiate and measure self-healing. Self-healing eﬃciency is commonly deﬁned as the ratio of a recovered
+property value to its original value. Applying this in practice can be challenging as most self-healing experiments
+are idealized scenarios. In this work, microcapsules containing epoxy and mercaptan self-healing agents were
+incorporated into ± 45° composite weaves that were subjected to cyclic tensile loading and unloading. A damage
+mechanics theory was applied to quantify the change in stiﬀness and determine self-healing eﬀectiveness. As this
+method did not enable a direct comparison between the damaged and healed states of the material, a new
+methodology was developed to take into account the energy levels of the material in order to quantify self-
+healing performance.
+1. Introduction
+Polymer composites have gained increasing use over the past sev-
+eral decades, displacing more traditional materials such as metals. They
+are used in a wide range of applications, primarily due to their speciﬁc
+strength and stiﬀness properties. However, composites are susceptible
+to mechanical, chemical, thermal and ultraviolet damages. An im-
+perfection or vulnerability may initiate degradation in the material,
+which can eventually evolve into a form of physical damage. This can
+lead to the material experiencing premature failure if it is not carefully
+monitored and maintained while in use. Damage in composites can
+often be miniscule (e.g. micro-cracking or ﬁbre-matrix de-bonding) and
+not readily detectable, and can coalesce into a major ﬂaw, resulting in
+catastrophic failure of a structure. Generous safety factors are therefore
+often incorporated in composite design criteria to address this short-
+coming. Hence there is an impetus for the development of a type of
+material that has the ability to repair itself when it is triggered by an
+external stimulus (usually damage). This has led to researchers creating
+a new class of materials called self-healing materials, motivated by one
+or more of the following reasons: (i) repairing low-level damages before
+they coalesce into larger defects; (ii) allowing material servicing in
+places that are diﬃcult to reach, or would be expensive to access; and
+(iii) extending the useful life of components before they require re-
+placement or maintenance. An ideal self-healing system should be one
+that has capabilities similar to those of a biological system, which
+would under most circumstances: (i) be capable of repeated self-
+healing; (ii) have the ability to recover 100% of its properties; (iii) be
+robust (i.e. not be deactivated by environmental conditions); and (iv)
+last indeﬁnitely (i.e. the chemicals required for self-healing do not ex-
+pire). However, synthetic materials do not typically possess these
+properties as there is usually no energy input into the system, unlike in
+biological systems. Preferably, the addition of self-healing functionality
+to the system should not create any ﬂaws or imperfections in the ma-
+terial, nor require signiﬁcant external energy source to self-heal.
+Two main approaches to self-healing materials have been attempted
+– intrinsic (with many diﬀerent types) and extrinsic (with approaches
+such as vascular and capsule-based). Dry [1] pioneered the concept of
+using hollow glass ﬁbres (HGFs) as a method of storing healing agents
+inside a composite material. While there are several papers prior to
+2000, self-healing began receiving global interest in 2001 due to a
+seminal paper by White et al. [2]. They encapsulated dicyclopentadiene
+(DCPD) in an urea-formaldehyde shell, and used it alongside a ruthe-
+nium-based Grubbs’ catalyst in an epoxy resin matrix. The experimental
+protocol developed by White et al. used fracture specimens based on the
+https://doi.org/10.1016/j.compstruct.2018.09.091
+Received 7 February 2018; Received in revised form 30 August 2018; Accepted 24 September 2018
+⁎ Corresponding author.
+1 Present address: Lanaco, Auckland, New Zealand.
+2 Permanent address: Université de Nantes, 44606 Saint Nazaire Cedex, France.
+E-mail addresses: ptan048@aucklanduni.ac.nz (P.S. Tan), a.somashekar@auckland.ac.nz (A.A. Somashekar), pascal.casari@univ-nantes.fr (P. Casari),
+d.bhattacharyya@auckland.ac.nz (D. Bhattacharyya).
+Composite Structures 208 (2019) 367–376
+Available online 25 September 2018
+0263-8223/ © 2018 Elsevier Ltd. All rights reserved.
+T
+
+Mode-I tapered double cantilevered beam (TDCB) test specimen. The
+DCPD-Grubbs’ system was improved upon by White and his research
+team over the following years [3,4]. Other research groups expanded
+on this concept by introducing other two-part healing systems using
+diﬀerent microencapsulated healing agents (e.g. epoxy resin and an
+amine hardener) [5,6]. In recent years there has also been an increasing
+amount of research across a broad range of smart materials, of which
+self-healing materials form a subset [7]. In addition, there are several
+excellent review papers in the literature, covering the types, metho-
+dology, materials, techniques and applications of self-healing in
+polymer composites, with some also listing the healing eﬃciencies
+achieved [8–14]. Self-healing of unentangled polymer networks [15]
+and in supramolecular rubbers [16] have also been reported. One
+practical application of the self-healing elastomer is its implementation
+into a ﬂexible laminate, tested by its ability to reseal puncture damage
+by measuring leakage over time [17]. In this case, the degree of self-
+healing eﬃciency depended heavily on the size of damage and micro-
+capsule sizes; however, it was discovered that complete self-sealing (i.e.
+100% self-healing eﬃciency) was achievable when the damage volume
+could be completely ﬁlled with the released healing agents. Yin et al.
+[18] introduced the concept of dissolving one phase of the healing
+agent into the material as a latent hardener, so that when the other
+microencapsulated phase is released, it is activated upon contact with
+the crack surfaces. This increases the probability of self-healing occur-
+ring when the damage volume is very small and liquids from the two
+diﬀerent phases might not otherwise interact. Yan et al. [19] from the
+same research group developed a two-part epoxy/mercaptan micro-
+capsule system, which was also used in the current study. This group
+has substantial experience working with self-healing materials [20–24].
+The
+microcapsules
+were
+manufactured
+by
+using
+melamine
+for-
+maldehyde to encapsulate epoxy resin (diglycidyl tetrahydro-o-ptha-
+late) and its hardener (pentaerythritol tetrakis(3-mercaptopropionate).
+Physically, both the resin and hardener microcapsules appear as a white
+powder. The average size of both resin and hardener microcapsules is
+100 µm. A crack in the composite is expected to rupture a suﬃcient
+number of resin and hardener microcapsules, causing the two liquids to
+mix, cure and repair the damage. These researchers found that healing
+eﬃciencies increase with additional microcapsule concentration, and
+that healing eﬃciencies above 100% are achievable. However, the la-
+minate strength and modulus were found to decrease with increasing
+microcapsule concentration. A 1:1 ratio for resin and hardener micro-
+capsules yielded optimal results. This self-healing mechanism was also
+explored for a fatigue application whereby TDCB specimens containing
+the epoxy/mercaptan system exhibited signiﬁcantly extended fatigue
+life. The primary challenge with using microcapsules as carriers of self-
+healing agents is the microencapsulation process, as healing agents are
+typically reactive. Nonetheless, a key advantage of microencapsulation
+is the ability to ﬁnely and uniformly disperse the self-healing agents
+across the material.
+1.1. Current test protocols and measurements of self-healing performance
+Experimental results and literature demonstrate that a micro-
+capsule-based self-healing method has the highest potential in real life
+applications, with positive results readily obtainable without the large
+trade-oﬀs of other methods such as HGFs containing repair chemicals,
+which have been shown to induce large ﬂaws into the material [25].
+The term “self-healing eﬃciency” has been widely used in the litera-
+ture, and is a simple measure of a self-repairing material’s ability to
+recover functional properties after damage has occurred. It is com-
+monly quantiﬁed as shown in Eq. (1):
+=
+η
+Healing efficiency,
+Property value
+Property value
+healed
+initial
+(1)
+The precise deﬁnition is dependent on the testing protocol used. For
+a test protocol such as the TDCB fracture toughness test [26], where the
+mode of damage (crack propagation through fracture) is similar to the
+mechanism used to measure performance (fracture toughness), it is
+written as Eq. (2):
+=
+η
+Peak load
+Peak load
+healed
+initial
+(2)
+However, when using a test protocol such as compression after
+impact (CAI) [25], where the mode of damage (low velocity impact) is
+qualitatively diﬀerent to the mechanism used to measure performance
+(compression testing), the healing eﬃciency measurement is modiﬁed,
+Eq. (3):
+=
+−
+−
+η
+Failure load
+Failure load
+Failure load
+Failure load
+healed
+lower
+upper
+lower
+(3)
+Considering only microcapsule-based self-healing, very little of the
+quantitative information currently available can be applied to the de-
+sign process, a requirement for self-healing technology adoption in
+critical applications. Some self-healing test protocols are in fact limited
+to conceptually proving that self-healing is possible; they are idealised
+situations, far from a real-world application of the material. The widely
+used monotonic TDCB test has some drawbacks: (i) very few structural
+applications are appropriate for an epoxy-microcapsule material with
+no ﬁbre reinforcements; self-healing eﬃciency therefore does not re-
+ﬂect a real loading scenario; and (ii) a large number of microcapsules
+are required to rupture to repair only a small damage volume. As a
+result, the healing eﬃciency can be very large (sometimes even greater
+than 100%) in this idealised scenario, while in a real-world application
+there will be diﬃculties ensuring suﬃcient microcapsule rupture and
+eﬀective resin-catalyst mixing. It is interesting to note that one im-
+portant issue that covers the probability of triggering the right number
+of capsules (especially when embedded in a ﬁbre composite), which
+might eventually control the healing eﬃciency, has remained relatively
+untouched. Understanding the interactions between ﬁbres, matrix and
+the microcapsules is important. The protocols used in the testing of
+microcapsules in ﬁbre-reinforced composites have been limited to
+evaluations using double cantilever beam or CAI testing. New materials
+are typically characterised by performing mechanical testing to provide
+quantitative data to be used by designers and engineers in the design of
+structures and components. Proper characterisation of the capabilities
+of a self-healing material is necessary to provide conﬁdence that it will
+recover its functional properties eﬀectively and reliably. One method in
+which ﬁbre-matrix damage can be reliably generated and controlled is
+by triggering the activation of microcapsules in a composite matrix
+using shear, as opposed to fracture, which has been previously devel-
+oped by Ladeveze and Le Dantec [27]. In this paper, it has therefore
+been proposed that a new self-healing protocol be developed which
+uses this damage mechanics theory as a basis for modelling self-healing
+eﬀectiveness. This study investigated self-healing and its eﬃciency after
+in-plane shear, followed by brittle damage of the matrix. Thermosetting
+polymer composites with embedded microcapsules for self-healing
+were manufactured and characterised to develop this model.
+2. Mechanics and modelling of composite laminate damage
+The objectives of damage mechanics are to simulate the non-linear
+response of a composite in the presence of damage and to predict the
+conditions for failure. One method used to evaluate the mechanical
+behaviour of an elementary ply of a ﬁbre-composite laminate was
+proposed by Ladeveze and Le Dantec [27]. This formed the basis for
+further studies characterising a 3D woven composite by Casari et al.
+[28], modelling the shear behaviour and sea water aging of glass
+composites by Davies et al. [29], and modelling the mechanical beha-
+viour of carbon ﬁbre reinforced composites by Hochard et al. in both
+static and fatigue loadings [30–32]. The mesoscale composite damage
+theory applied to 3D woven composites [28] states that the response of
+P.S. Tan et al.
+Composite Structures 208 (2019) 367–376
+368
+
+a damaged layer, at any load state, can be expressed in terms of elastic
+modulus degradation (using a damage parameter ‘d’ to describe this
+behaviour) and inelastic strains due to damage and/or matrix plasticity
+(Fig. 1). The change of elastic moduli and matrix plasticity is expressed
+in terms of damage parameters that are functions of the associated
+thermodynamic forces, which serve as damage evolution parameters
+and consider the loading history. The micro-level damage mechanisms
+taken into account are matrix micro-cracking, ﬁbre-matrix de-bonding
+and ﬁbre fracture. As damage occurs, the material loses stiﬀness and
+exhibits a non-linear, inelastic response with permanent strains after
+unloading. When applied to a composite with self-healing capabilities,
+this modelling protocol allows an alternative quantiﬁcation of the self-
+healing abilities of microcapsule-laden composites. Introducing self-
+healing to a composite undergoing a load-unload cycle, Fig. 1, will
+change the responses in terms of the elastic moduli degradation as well
+as the inelastic strains, as the released healing agents repair micro-level
+damage, particularly those due to mechanisms such as micro-cracking
+and ﬁbre-matrix de-bonding.
+The eﬀective stress is the stress acting over a damaged area. In a
+general case, any stress component σi can be aﬀected by a damage
+parameter di, ranging from 0 (undamaged state) to 1 (macroscopic
+damage or failure). In the present case, only the shear stress is aﬀected
+by the scalar damage variable d as shown [28]. In the usual applications
+of damage theory [27], a damage variable also aﬀects the transverse
+stress. However, in order to simplify the model, this variable has not
+been taken into account, leading to Eq. (4):
+=
+=
+=
+−
+σ
+σ
+σ
+σ
+σ
+σ
+d
+~
+; ~
+; ~
+(1
+)
+1
+1
+2
+2
+12
+12
+(4)
+The principle of strain equivalence states that any deformation be-
+haviour of a damaged material is represented by the constitutive laws of
+the virgin material in which the normal stress is replaced by the ef-
+fective stress [28]. Therefore, the elastic constitutive equations for the
+damaged material in plane stress conditions can be written as follows,
+Eq. (5):
+=
+−
+=
+−
+=
+−
+ε
+σ
+ε
+σ
+ε
+;
+;
+e
+σ
+E
+ν
+E
+e
+σ
+E
+ν
+E
+e
+σ
+G
+d
+1
+2
+2
+1
+12
+2
+(1
+)
+1
+10
+120
+10
+2
+20
+120
+10
+12
+120
+(5)
+From Eq. (5) the damage parameter d is the internal variable re-
+presenting the reduction of the shear modulus after damage has oc-
+curred, resulting in Eq. (6).
+=
+G
+G (1-d)
+12
+12
+0
+(6)
+where G12 and G12
+0 are the current and original shear moduli. The strain
+energy of a woven composite ply can be written as Eq. (7):
+=
+⎡
+⎣⎢
+〈〉
+−
++ 〈〉
++
+〈
+〉
+−
++ 〈
+〉−
++
+−
+⎤
+⎦⎥
++
+−
++
+−
+σ
+σ
+σ
+σ
+ν σ σ
+σ
+E
+1
+2
+E (1 d )
+E
+E (1 d )
+E
+2 E
+(
+)
+G (1 d )
+D
+1
+2
+1
+0
+1
+1
+2
+1
+0
+2
+2
+2
+0
+2
+2
+2
+2
+0
+12
+0
+1
+0
+1 2
+12
+2
+12
+0
+12
+(7)
+The chosen damage kinematics uses three internal variables for
+damage (d1, d2 and d12) which represent, respectively, the brittle
+fracture of ﬁbres in the warp direction, the weft direction, and the
+decrease of stiﬀness in shear. These scalar damage variables are con-
+stant throughout the ply thickness. In both the longitudinal and trans-
+verse directions, the energy is split into “tension” and “compression”
+energy components; if transverse micro-cracks are closed in compres-
+sion, they have no eﬀect on the behaviour. The thermodynamic forces
+are connected to internal variables (d1, d2 and d12) for tension and
+shear. These “thermodynamic forces” are analogous to energy-release
+rates that govern damage development, and are deﬁned as the partial
+derivatives of the mean value of the strain energy density in terms of
+the stress component and damage variable, Eq. (8):
+= ∂
+∂
+=
+−
+σ
+Y
+E
+d
+2G (1 d )
+d
+D
+12
+12
+2
+12
+0
+12 2
+12
+(8)
+In characterisation experiments performed by Casari et al. [28] and
+Davies et al. [29], [ ± 45°] specimens were mainly used, as they reveal
+a progressive decrease in ﬁbre-matrix bonding up to failure. A uni-
+directional or [0°/90°] biaxial laminate would have most of its tensile
+behaviour dictated by the stiﬀness of the ﬁbres; when the stiﬀness is
+reduced, ﬁbre breakage is likely to have occurred. This cannot be re-
+paired by resin stored within the microcapsules, so these ﬁbre align-
+ments were not used in self-healing studies. In a [ ± 45°] laminate, the
+plies are loaded in shear and so there is a signiﬁcant variation in elastic
+modulus due to the specimen being more matrix-dependent. For these
+reasons, [ ± 45°] laminates were used and only the shear direction, and
+therefore the shear damage variable d12 (referred to as ‘d’ henceforth),
+needs to be taken into account. It ranges from 0 (for undamaged) to 1
+(macroscopic damage or failure), and also represents the reduction of
+shear modulus. The stiﬀness degradation can be attributed to micro-
+cracking and ﬁbre-matrix de-bonding, both of which can be repaired.
+Therefore, the diﬀerences in stiﬀness due to self-healing are more easily
+detected and quantiﬁed. Eq. (8) can now be rewritten as Eq. (9):
+=
+−
+σ
+Y
+2G (1 d)
+d
+12
+2
+12
+0
+2
+(9)
+where Yd is the thermodynamic force. The changes in the internal
+variables depend on the thermodynamic forces, and more precisely on
+their maximum values during the history of the loading. Damage grows
+as Yd increases, but no more damage occurs for any value of Yd below a
+previous maximum already reached. This is expressed in the deﬁnition
+of the maximum value of Yd (Y
+_ d
+) attained through the load history,
+where τ represents time, Eq. (10):
+=
+≤≤
+Y
+τ̲
+max{Y ( )}
+τ
+d
+0
+t
+d
+(10)
+The damage variable (d) itself is related to the mean value of the
+strain energy density and consequently to the thermodynamic force, Yd,
+the maximum value of which can establish a convenient law for carbon
+and glass laminates, Eq. (11), using other damage evolution parameters
+(Y0 and YC) which can be determined from experimental results:
+= 〈
+−
+〉
+Y
+d̲
+Y
+Y
+d
+0
+c
+(11)
+Eq. (11) describes a linear relationship between
+Yd and d, with
+Y0
+being the x-intercept (Y0 is the value of the thermodynamic force from
+the ﬁrst cycle of loading and unloading; d = 0) and
+Y
+1
+c is the slope of
+the line. For simplicity, this study will ignore plasticity and inelastic
+strains in modelling.
+Fig. 1. Theoretical inelastic stress/strain response of damaged composites.
+Reproduced from [28].
+P.S. Tan et al.
+Composite Structures 208 (2019) 367–376
+369
+
+3. Composite laminate manufacture
+Composite panels of size 200 mm square with [ ± 45°] layup were
+manufactured, using eight layers of 290 gsm E-glass plain weave fabric
+and EPIKOTE 828 resin cured with TETA. As mentioned earlier, the self-
+healing system used was a dual epoxy/mercaptan microcapsule system
+developed by Yan et al. [19]. Microcapsules are normally in resin-rich
+areas in a composite laminate [3], so a glass weave fabric enables the
+placement of microcapsules in close proximity to potential damage
+sites. Previous work [19] reported that microcapsule concentrations of
+5 wt% (2.5 wt% epoxy and 2.5 wt% mercaptan) were typically able to
+repair fracture damage from TDCB testing to a healing eﬃciency of
+about 80%. In the current study, [ ± 45°] layup composite laminates
+with microcapsule concentrations of 5 wt%, 10 wt%, 15 wt% and 20 wt
+% were manufactured, with the ratio of epoxy to mercaptan micro-
+capsules being 1:1 in each case. The microcapsules were thoroughly
+mixed with epoxy resin and manually applied in the middle region
+using droppers. The epoxy resin was evenly spread using rollers, with
+care taken to not cross-contaminate regions containing microcapsules
+with non-microcapsule laden epoxy. The arrangement was then vacuum
+bagged and the lamination process completed in about 72 h at around
+30 °C. The eﬀectiveness of localised placement of microcapsules along
+the expected crack region, as opposed to composing an entire specimen
+out of microcapsules, has been previously demonstrated by Rule et al.
+[33]. In addition, some [ ± 45°] samples without any microcapsules
+were also manufactured for comparison purposes. The composite fab-
+rication arrangement is shown in Fig. 2. The use of a perforated ﬁlm
+allowed excess resin to escape into the bleeder material, which acted as
+a sponge. This bleeder was partially separated from the breather by a
+plastic ﬁlm, to allow the bleeder to fully saturate before entering the
+breather and to ensure atmospheric pressure was applied to the top of
+the reinforcement stack at all times. The nominal volume fraction of the
+pure composite laminates (i.e. those without microcapsules) was 0.42,
+and they had a thickness of around 2.6 mm. Composite laminates with
+microcapsules had an average volume fraction of 0.37. The void content
+of the panels manufactured was about 1%, based on the diﬀerence
+between the measured and theoretical densities, as per ASTM D2734.
+After demoulding and post-curing at 70 °C for 8 h, the composite
+panels were machined into tensile specimens using a diamond-bladed
+saw. The specimens were shorter than a standard tensile specimen, so a
+relatively large portion of the specimen (approximately 100 mm) re-
+mained in the test machine grips. Since force in a tensile test is trans-
+mitted through shear, the extent of damage is highest in the area be-
+tween the grips; this area was therefore prioritised when placing the
+microcapsules in the specimens. A schematic is shown in Fig. 3.
+4. Characterisation and damage modelling of composite laminates
+To characterise the damage behaviour, [ ± 45°] samples with 5 wt%
+microcapsule concentration and pure [ ± 45°] samples (i.e. those
+without microcapsules) were subjected to multiple tensile load-unload
+cycles, with each loading cycle progressively increasing to tensile stress
+levels of 20, 40, 55, 65 and 75 MPa, which corresponded to a range of
+diﬀerent strains. The minimum to which the specimens were unloaded
+was 1 MPa instead of zero, to prevent them from being loaded in
+compression in case of accidental overshoot beyond the 0 MPa point.
+The measured tensile (longitudinal) stress σ
+( ),
+1
+longitudinal strain ε( )
+1
+and transverse strain ε( )
+2
+were converted into shear stress and shear
+strain using Eq. (12):
+=
+=
+−
+=
+σ
+σ
+ε
+ε
+ε
+σ
+ε
+2 ;
+2
+;
+2G
+12
+1
+12
+1
+2
+12
+12 12
+(12)
+where G12 is the shear modulus. For model simpliﬁcation purposes, the
+transverse strain was discounted and the shear strain was taken to be
+half of the longitudinal strain.
+Hence Eq. (13) results as
+=
+=
+G
+σ
+ε
+E
+1
+2
+1
+2
+12
+12
+12
+1
+(13)
+The shear stress and shear strain values so determined are plotted in
+Fig. 4, which shows the results for both types of samples; MC (5 wt%
+microcapsules) and Pure (no microcapsules). The stiﬀness at each
+loading curve was determined from the slope of a straight line between
+its peak stress and the subsequent minimum stress point. It can be noted
+that there is some diﬀerence between the MC sample and the Pure
+sample. Microcapsules can act as particle stiﬀeners or as ﬂaws in the
+laminate. In addition, there were slight thickness diﬀerences, with the
+MC samples being around 15% thicker than the Pure samples. The
+stiﬀness values obtained from each load-unload cycle were compared to
+the original stiﬀness to determine the damage variable d for that cycle
+(Fig. 1). In the present case, Eq. (6) is
+=
+G
+G (1-d)
+12
+12
+0
+(6)
+where G12 is the current shear modulus and G12
+0 is the original shear
+stiﬀness.
+As the material becomes more damaged, the d value increases. If a
+material has self-healing capabilities, a load-unload test would show a
+reduction in the d value, indicating that the specimen had healed. This
+eﬀect could also be considered from the viewpoint of the thermo-
+dynamic force. If the damage variable decreased, then the thermo-
+dynamic force Yd will also decrease. From the curves in Fig. 4, it can be
+noted that the stiﬀness values decreased for both sample types from
+cycle-to-cycle as the test progressed, with increasing peak stress. This
+led to the damage variable d increasing from cycle-to-cycle. The tests
+Breather (under vacuum) 
+Bleeder 
+Perforated film 
+Wet reinforcement 
+Fig. 2. Schematic of 8-ply composite laminate construction using wet hand
+layup.
+6 specimens machined 
+190 mm x 25 mm 
+Filled region 
+80 mm 
+200 mm x 200 mm 
+8 layers of 290 gsm 
+plain weave 
+Fig. 3. Schematic of 8-ply composite laminate showing specimens and region
+with microcapsules.
+P.S. Tan et al.
+Composite Structures 208 (2019) 367–376
+370
+
+occurred over only a few minutes, hence there would have been no
+opportunity for the specimens containing microcapsules to heal before
+being re-tested. The damage variable d from each load-unload cycle
+was determined and plotted against the corresponding thermodynamic
+force for both sample types (damage curve, Fig. 5). The Pure and MC
+curves are slightly non-linear. The previously stated damage evolution
+law, Eq. (11), predicts a straight line relationship between
+Y
+_ d
+and d.
+However, it is important to recognise that this approximates the be-
+haviour of the material; some degree of non-linearity has been observed
+in previous studies as well [19]. Both curves fall roughly within the
+same vicinity, illustrating that the behaviour of both samples is some-
+what similar when subjected to damage. Fitting a master curve (straight
+line) to the Pure line allows Eq. (11) to be solved, yielding the values
+shown in Eq. (14).
+= <
+−
+>
+√
+= −
+√
+=
+Y
+d̲
+Y
+Y
+;
+Y
+0.0242,
+Y
+1.3885
+d
+0
+c
+0
+c
+(14)
+The negative value of √Y0 can be attributed to the non-linearity and
+experimental variation. If the damage variable d is modelled as a cube
+root of the thermodynamic force, a better straight line ﬁt is obtained,
+and the curves appear as shown in Fig. 6. Solving for a modiﬁed cube
+root-based damage law gives the results shown in Eq. (5):
+=
+−
+=
+=
+Y
+Y
+Y
+d̲
+Y
+Y
+;
+0.0894,
+1.3716
+c
+d
+0
+c
+0
+3
+3
+3
+3
+3
+(15)
+Fig. 4. Typical shear stress-strain curves for the two diﬀerent types of laminate samples.
+Fig. 5. Damage variable versus square root of the thermodynamic force for various samples, with a straight line ﬁtted to the Pure curve.
+P.S. Tan et al.
+Composite Structures 208 (2019) 367–376
+371
+
+In addition to the characterisation of damage behaviour using these
+cyclic load-unload tests, some 5 wt% microcapsule-bearing specimens
+were loaded to a single mid-range damage level (27.5 MPa shear stress),
+unloaded, and then placed in an oven overnight (at 70 °C for about
+18 h) to self-heal, before re-testing. These experimental values (MC-
+single-initial and MC-single-retest) are also plotted in Figs. 5 and 6. The
+reduction in the damage variable from the MC-single-initial data point
+to the MC-single-retest data point suggests there was a self-healing ef-
+fect. However, while the repeated load-unload experiments reached a
+damage level around 0.3d–0.4d during the 27.5 MPa loading stage, the
+single loading-unloading test produced damage levels up to 0.6d during
+testing to the same stress level. It was also observed that the stiﬀness of
+a specimen that was cyclically loaded and unloaded up to 27.5 MPa was
+higher than that of the single loading cycle up to 27.5 MPa. There is a
+possibility that when a specimen gets loaded, resin cracking occurs and
+cracked resin particles fall into the crack spaces. This would cause
+improper crack closure when the specimen is unloaded, as these par-
+ticles resist the reduction in crack volume. It can be expected that a
+specimen that has undergone multiple load-unload cycles might have
+more resin particles trapped within the damage volume of the material,
+compared to a specimen that has only undergone a single load-unload
+cycle. This could explain the higher overall stiﬀness resulting from the
+multi-cycle load-unload MC specimens, as compared to the single cycle
+load-unload sample. Hence it is diﬃcult to compare the single-cycle
+self-healing curves to the other MC curves characterised using multiple
+load-unload cycles.
+In further experimentation the individual load-unload cycles on
+specimens with microcapsules were therefore compared to other in-
+dividual load-unload cycles to determine the degree of self-healing. The
+test method was also changed to a peak strain value, allowing the range
+of damage to be more conﬁned. In addition, graphs were henceforth
+plotted on tensile values for convenience, noting that the shear values
+are approximately equal to half their tensile counterparts. The damage
+level was then set at 3.0% additional tensile strain (i.e. over and above
+any residual strain that may have been present). It was thought that
+higher damage levels would produce more pronounced changes in the
+stress - strain curves and would also allow self-healing to be observed
+more easily. A micro-CT scan of a specimen containing 5 wt% micro-
+capsules (Fig. 7) shows an interlaminar region with resin-rich areas
+between the ﬁbre layers containing the microcapsules. However, given
+the size of the microcapsules and the increased level of damage, it was
+thought that a higher concentration of microcapsules was necessary,
+and this was hence increased to 10 wt% for further work. Fig. 8 presents
+results of a test following an iterative implementation of these changes
+to the experimental protocol, with 10 wt% microcapsules. The MC
+specimen was subjected to a single load-unload cycle (Initial) and then
+removed from the machine. It was then allowed to rest (i.e. to recover
+from viscoelastic eﬀects in an unloaded state for around 18 h) before
+retesting (Retest1) to the same added strain level (3.0%). After Retest1,
+the microcapsule-laden specimen was placed into an oven overnight
+(for approximately 18 h) at 70 °C for self-healing and then subjected to
+a second retest (Retest2). The stiﬀness was previously deﬁned as the
+slope of the line connecting a peak stress point and the following
+minima. Since all three curves start and end at approximately the same
+stress and strain, it was diﬃcult to distinguish the overall changes in
+stiﬀness between tests. From these observations it was clear that an-
+other method of determining and measuring self-healing was required.
+Fig. 6. Damage variable versus cube root of the thermodynamic force for various samples, with a straight line ﬁtted to the Pure curve.
+Fig. 7. Micro-CT scan of a 5 wt% microcapsule specimen.
+P.S. Tan et al.
+Composite Structures 208 (2019) 367–376
+372
+
+5. Material energy comparison protocol
+Comparing the Initial and Retest1 curves in Fig. 8 side by side, the
+Initial test had higher stiﬀness than Retest1 at the start. However, this
+diﬀerence in stiﬀness values, though large at ﬁrst, eventually decreased
+and converged to approximately zero. These two curves represent the
+two energy states that the material was in, new material being tested for
+the ﬁrst time and retested after damage. They were placed alongside
+that of the second retest curve (Retest2), which corresponds to testing
+of the damaged and healed material, also seen in Fig. 8. There appears
+to be a slight increase in the initial stiﬀness in Retest2, as compared to
+that of Retest1. This could be interpreted as the specimen recovering
+energy after it had been dissipated during the damage process in the
+Initial test and Retest1, with Retest2 representing testing the healed
+material. The experimental data portrayed this way allows the self-
+healing process to be quantiﬁed. A simple method that utilised the
+loading portions of these curves was used to determine self-healing.
+These sections of the curves were separated from the full load-unload
+curves and ﬁtted to fourth order polynomial equations using the Linest
+function in Microsoft Excel (Fig. 9). Deﬁnite integrals were then ob-
+tained by integrating the polynomials between two selected strain va-
+lues (0.0% and 2.5%) on the curves, and the areas under the curves
+were determined (Fig. 10). The upper limit of 2.5% was chosen as the
+majority of the recovered energy was at lower strain levels, and the
+curves sometimes overlapped at higher strains, as can be noted from
+Fig. 9. Self healing could then be quantiﬁed by comparing the areas
+under the loading sections of the three curves. This was seen as a
+measurement of the material’s energy state at each testing stage. The
+areas under the curves for the ﬁrst test (Initial, representing the new
+specimen being tested for the ﬁrst time), the ﬁrst retest (Retest1, da-
+maged specimen, unhealed, being re-tested), and the second retest
+(Retest2, damaged specimen, healed and being retested) were com-
+pared to compute the amount of recovery achievable. The integrals
+could be perceived as the ‘stored potential energy’ in a material. As
+damage occurred, this potential energy was lost; however, a portion of
+the material’s dissipated energy was able to be restored via self-healing.
+This could also be thought of as healing agents reacting and transferring
+their chemical energy to the specimen, which moves it back to a higher
+energy state and helps recover some of its mechanical properties. In
+terms of thermodynamics, the entropy of a material system is increased
+every time damage is inﬂicted on it (i.e. higher chaos). Upon self-
+healing, there is a reduction of material entropy due to the addition of
+energy to the system. In the present case, the average value of the in-
+tegral for the Initial test was 1.335 units, while the average integrals for
+Retest1 and Retest2 were 1.214 and 1.244, respectively. These values
+could be applied to a variant of Eq. (3) by substituting the failure loads
+with the integrals, resulting in Eq. (16):
+=
+−
+−
+=
+−
+−
+=
+−
+−
+η
+FailureLoad
+FailureLoad
+FailureLoad
+FailureLoad
+Integral
+Integral
+Integral
+Integral
+Integral
+Integral
+Integral
+Integral
+healed
+lower
+upper
+lower
+healed
+lower
+upper
+lower
+Retest2
+Retest1
+Initial
+Retest1
+(16)
+This yielded an average self-healing eﬃciency of 23.8%. This
+methodology was then also applied to composite laminates with mi-
+crocapsule concentrations of 5 wt%, 15 wt% and 20 wt%, to investigate
+the eﬀect of increasing microcapsule concentration on self-healing ef-
+ﬁciency. Pure samples (i.e. those with no microcapsules) were also in-
+cluded for comparison. Table 1 presents self-healing data obtained
+using this approach, testing up to eight specimens of each type. The self-
+healing eﬃciency values had an average COV of around 20%. The
+average integral for the Initial tests increased with the addition of a
+small quantity of microcapsules; however, this gradually decreased as
+the microcapsule concentration increased. This suggested that small
+quantities of microcapsules elevated the energy state of the material,
+but beyond a certain point this eﬀect became negative. All the me-
+chanical tests were performed on an Instron 1185 universal testing
+machine following ASTM D3039 standards. The Young’s moduli were
+calculated by taking eight equally spaced points up to a stress level of
+20 MPa (∼0.25% strain) and ﬁtting a straight line to the curve. The
+average values are given in Table 1. It is clear that the modulus in-
+creased once 5 wt% microcapsules were added, but started decreasing
+as the microcapsule concentration increased, implying that the micro-
+capsules acted in a limited manner. These results indicate that the
+healing eﬃciency was highest at the 10 wt% microcapsule concentra-
+tion, based on the concentrations tested. However, it is likely that the
+optimal microcapsule concentration is dependent on the level of da-
+mage.
+Fig. 8. Sample behaviour with 10 wt% microcapsules at initial, retest and self-healed retest stages.
+P.S. Tan et al.
+Composite Structures 208 (2019) 367–376
+373
+
+6. Viability of material energy comparison protocol
+Further testing was required to determine the viability of this pro-
+tocol and ascertain whether there is a need to track the history and
+behaviour of the material as it experienced damage and self-healed,
+especially when it was removed from the universal testing machine and
+the material was in an unknown state. To monitor the behaviour of the
+samples at all times, a clip-on extensometer was attached to new Pure
+and MC (10 wt% microcapsules) specimens for as long as possible
+during the testing as well as relaxation and healing. For this purpose,
+the specimens remained in an unloaded state inside an environmental
+chamber in the test machine during both the resting and heating per-
+iods. Fig. 11 (Pure specimen) shows that while there was a reduction of
+strain (relaxation) between the end of the initial test and the start of the
+Fig. 9. Modelling of loading curves with quartic equations for the initial, retest and self-healed retest stages.
+Fig. 10. Material energy method: area under Retest2 curve representing self-healing that has occurred.
+Table 1
+Self-healing eﬃciencies obtained with [ ± 45°] composites over a range of
+microcapsule concentrations.
+Microcapsule
+concentration (wt%)
+(Epoxy + Hardener)
+Initial
+integral
+value
+COV (%)
+Young’s
+modulus
+of Initial
+tests
+(GPa)
+COV (%)
+Average
+healing
+eﬃciency
+(%)
+Pure (0)
+1.373
+2.52
+9.26
+9.0
+−10.90
+5 (2.5 + 2.5)
+1.497
+3.60
+9.70
+8.3
+8.82
+10 (5 + 5)
+1.335
+2.06
+8.51
+4.5
+23.81
+15 (7.5 + 7.5)
+1.243
+3.96
+7.84
+6.7
+20.34
+20 (10 + 10)
+1.094
+4.00
+6.50
+6.6
+14.69
+P.S. Tan et al.
+Composite Structures 208 (2019) 367–376
+374
+
+ﬁrst retest, there was still a signiﬁcant amount of residual (plastic)
+strain when the ﬁrst retest began, which was at approximately 0.5%
+strain and increased to 3.5% strain overall. Immediately after the ﬁrst
+retest ended, the specimen was heated. During the 12-hour 70 °C
+heating period, strain increased to 1.05%, and dropped to approxi-
+mately 0.25% during the three hour cooling that followed. The second
+retest then peaked at 3.25% strain, before dropping to 0.5% strain at
+the end. Fig. 12 shows a specimen with 10 wt% MC displaying similar
+behaviour after the initial test, in that the residual strain was ap-
+proximately 0.5% when the ﬁrst retest began, and the ﬁrst retest
+peaked at approximately 3.5% strain. However, following the 12-hour
+heating and 3-hour cooling processes, the strain decreased to approxi-
+mately 0.5%. The second retest then reached a maximum of 3.5%
+strain, and reduced to 0.8% strain at the end. There were some diﬀer-
+ences in waiting time between the tests for the two diﬀerent specimens,
+but they were nonetheless comparable as the reduction in strain
+reached a plateau in both cases. Both specimens expanded as they were
+heated, leading to an increase in measured strain, but the shrinkage
+during cooling in the microcapsule-loaded specimen was less than that
+of the pure specimen. This was likely caused by a release of healing
+agents during the damage process and the subsequent ﬁlling and cure of
+the damage volume as the specimen was heated. When the temperature
+was reduced and the specimen cooled, the cured healant resisted the
+closure of cracks and reduction of the damage volume, which resulted
+in less shrinkage during cooling.
+7. Concluding remarks
+A mesoscale damage mechanics theory was applied to a composite
+laminate containing microcapsules in order to evaluate the self-healing
+performance of the material. This model used the variation in specimen
+stiﬀness to quantify the amount of damage that the material had sus-
+tained and eventually recovered after healing. Various [ ± 45°] glass/
+epoxy
+composites
+containing
+0 wt%
+(Pure)
+and
+5 wt%
+epoxy/
+mercaptan self-healing microcapsules were characterised using mul-
+tiple load-unload cycles, and a damage variable master curve was de-
+veloped to model the damage behaviour of the samples. It was apparent
+that this procedure did not allow suﬃcient time for self-healing to
+occur. Corresponding single cycle tests showed self-healing; however,
+there was a disparity in stiﬀness between specimens that had undergone
+single cycle and multiple cycle tests. Changes were hence made to the
+test protocol in order to compare the behaviours of the diﬀerent types
+of samples. As stiﬀness changes could not be employed to determine
+self-healing, a successful protocol was developed in which the area
+under the loading section of the stress-strain curve was used as a metric
+to measure the energy state of the material and relate it to the healing
+eﬃciency achieved after damage and repair. This method of compar-
+ison was applied to specimens containing a range of microcapsule
+concentrations (5–20 wt%), at a damage level of 3.0% additional tensile
+strain. An average self-healing eﬃciency of 23.8% was found to be at
+the 10 wt% microcapsule concentration level.
+Acknowledgements
+The authors thank the Materials Science Institute, Zhongshan
+University, Guangzhou, China, for the supply of epoxy/mercaptan mi-
+crocapsules. They also acknowledge the contribution of the technical
+staﬀof the Centre for Advanced Composite Materials at The University
+of Auckland, which also provided a doctoral scholarship to the ﬁrst
+author. In addition, the authors thank the Ministry of Business,
+Innovation and Employment (MBIE UOAX 1014 & 1415) for providing
+general support for the research staﬀinvolved in this project.
+References
+[1] Dry C. Procedures developed for self-repair of polymer matrix composite materials.
+Compos Struct 1996;35(3):263–9.
+[2] White SR, Sottos NR, Geubelle PH, Moore JS, Kessler MR, Sriram SR, et al.
+Autonomic healing of polymer composites. Nature 2001;409(6822):794–7.
+[3] Kessler MR, Sottos NR, White SR. Self-healing structural composite materials.
+Composites, Part A 2003;34(8):743–53.
+[4] Brown EN, White SR, Sottos NR. Retardation and repair of fatigue cracks in a mi-
+crocapsule t. oughened epoxy composite—part II: in situ self-healing. Compos Sci
+Technol 2005;65(15–16):2474–80.
+[5] Keller MW, White SR, Sottos NR. A self-healing poly(dimethyl siloxane) elastomer.
+Adv Funct Mater 2007;17(14):2399–404.
+[6] Keller MW, White SR, Sottos NR. Torsion fatigue response of self-healing poly(di-
+methylsiloxane) elastomers. Polymer 2008;49(13–14):3136–45.
+[7] Gibson RF. A review of recent research on mechanics of multifunctional composite
+materials and structures. Compos Struct 2010;92(12):2793–810.
+[8] van der Zwaag S, Grande AM, Post W, Garcia SJ, Bor TC. Review of current stra-
+tegies to induce self-healing behaviour in ﬁbre reinforced polymer based compo-
+sites. Mater Sci Technol 2014;30(13a):1633–41.
+[9] Dong YZ, Rong MZ, Zhang MQ. Self-healing polymeric materials based on micro-
+encapsulated healing agents: from design to preparation. Prog Polym Sci
+2015;49–50:175–220.
+[10] Wang Y, Pham DT, Ji C. Self-healing composites: a review. Cogent Eng
+2015;2(1075686):1–28.
+[11] Bekas DG, Tsirka K, Baltzis D, Paipetis AS. Self-healing materials: a review of ad-
+vances in materials, evaluation, characterization and monitoring techniques.
+Compos B 2016;87:92–119.
+[12] Scheiner M, Dickens TJ, Okoli O. Progress towards self-healing polymers for com-
+posite structural applications. Polymer 2016;83:260–82.
+[13] Zhang P, Li G. Advances in healing-on-demand polymers and polymer composites.
+Prog Polym Sci 2016;57:32–63.
+[14] Ullah H, Azizli KAM, Man ZB, Ismail MBC, Khan MI. The potential of micro-
+encapsulated self-healing materials for microcracks recovery in self-healing com-
+posite systems: a review. Polym Rev (Philadelphia, PA, U. S.) 2016;56(3):429–85.
+[15] Stukalin EB, Cai LH, Kumar NA, Leibler L, Rubinstein M. Self-healing of un-
+entangled polymer networks with reversible bonds. Macromolecules
+2013;46(18):7525–41.
+[16] Maes F, Montarnal D, Cantournet S, Tournilhac F, Corté L, Leibler L. Activation and
+deactivation of self-healing in supramolecular rubbers. Soft Matter
+2012;8(5):1681–7.
+[17] Beiermann BA, Keller MW, Sottos NR. Self-healing ﬂexible laminates for resealing of
+puncture damage. Smart Mater Struct 2009;18(8):7.
+[18] Yin T, Rong MZ, Zhang MQ, Yang GC. Self-healing epoxy composites - preparation
+and eﬀect of the healant consisting of microencapsulated epoxy and latent curing
+agent. Compos Sci Technol 2007;67(2):201–12.
+[19] Yan CY, Min ZR, Ming QZ, Chen J, Gui CY, Xue ML. Self-healing polymeric
+0.0%
+0.5%
+1.0%
+1.5%
+2.0%
+2.5%
+3.0%
+3.5%
+4.0%
+0
+200
+400
+600
+800
+1000
+1200
+Tensile Strain (%)
+Time (min)
+Initial
+Retest1 
+Retest2 
+Resting 
+Heating
+Cooling
+Fig. 11. Behaviour of Pure specimen over multiple testing cycles.
+0.0%
+0.5%
+1.0%
+1.5%
+2.0%
+2.5%
+3.0%
+3.5%
+4.0%
+0
+200
+400
+600
+800
+1000
+1200
+Tensile Strain (%)
+Time (min)
+Heating
+Cooling
+Initial
+Retest1
+Resting
+Retest2 
+Fig. 12. Behaviour of specimen with 10 wt% microcapsules over multiple
+testing cycles.
+P.S. Tan et al.
+Composite Structures 208 (2019) 367–376
+375
+
+materials using epoxy/mercaptan as the healant. Macromolecules
+2008;41(14):5197–202.
+[20] Yin T, Zhou L, Rong MZ, Zhang MQ. Self-healing woven glass fabric/epoxy com-
+posites with the healant consisting of micro-encapsulated epoxy and latent curing
+agent. Smart Mater Struct 2007;17(1):8.
+[21] Yin T, Rong MZ, Wu J, Chen H, Zhang MQ. Healing of impact damage in woven
+glass fabric reinforced epoxy composites. Composites, Part A 2008;39(9):1479–87.
+[22] Yuan YC, Ye Y, Rong MZ, Chen H, Wu J, Zhang MQ, et al. GC. Self-healing of low-
+velocity impact damage in glass fabric/epoxy composites using an epox-
+y–mercaptan healing agent. Smart Mater Struct 2010;20(1):11.
+[23] Yuan YC, Rong MZ, Zhang MQ, Yang GC. Study of factors related to performance
+improvement of self-healing epoxy based on dual encapsulated healant. Polymer
+2009;50(24):5771–81.
+[24] Yuan YC, Rong MZ, Zhang MQ, Yang GC, Zhao JQ. Self-healing of fatigue crack in
+epoxy materials with epoxy/mercaptan system. eXPRESS. Polym Lett
+2011;5(1):47–59.
+[25] Williams G, Trask R, Bond I. A self-healing carbon ﬁbre reinforced polymer for
+aerospace applications. Composites, Part A 2007;38(6):1525–32.
+[26] Brown EN, Sottos NR, White SR. Fracture testing of a self-healing polymer
+composite. Exp Mech 2002;42(4):372–9.
+[27] Ladeveze P, LeDantec E. Damage modelling of the elementary ply for laminated
+composites. Compos Sci Technol 1992;43(3):257–67.
+[28] Casari P, Ladeveze P, Chou T-W. Damage modeling and characterization of a three-
+dimensional woven composite Paris Paper #717 Textiles; Design and Processing,
+Proceedings of the 12th International Conference on Composite Materials (ICCM/
+12)1999. p. 10.
+[29] Davies P, Mazeas F, Casari P. Sea water aging of glass reinforced composites: shear
+behaviour and damage modelling. J Compos Mater 2001;35(15):1343–72.
+[30] Hochard C, Aubourg PA, Charles JP. Modelling of the mechanical behaviour of
+woven-fabric CFRP laminates up to failure. Compos Sci Technol
+2001;61(2):221–30.
+[31] Hochard C, Payan J, Montagnier O. Design and computation of laminated compo-
+site structures. Compos Sci Technol 2005;65(3–4):467–74.
+[32] Hochard C, Payan J, Bordreuil C. A progressive ﬁrst ply failure model for woven ply
+CFRP laminates under static and fatigue loads. Int J Fatigue 2006;28(10):1270–6.
+[33] Rule JD, Sottos NR, White SR. Eﬀect of microcapsule size on the performance of
+self-healing polymers. Polymer 2007;48(12):3520–9.
+P.S. Tan et al.
+Composite Structures 208 (2019) 367–376
+376

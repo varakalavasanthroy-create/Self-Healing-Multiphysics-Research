@@ -1,0 +1,124 @@
+{
+  "qualifications": "Static force-balance diagnostic only",
+  "provisional_screen": "CHECK_FORCE_BALANCE",
+  "checks": {
+    "continuity_and_momentum": true,
+    "bulk_pressure_jump": true,
+    "historically_admitted_speed_ceiling": true,
+    "no_increase_in_peak_vent_speed": true,
+    "liquid_phase_closure": true
+  },
+  "endpoint": {
+    "native_phase_bulk_pressure_medians_Pa": {
+      "gas_left": -0.048295359870406604,
+      "gas_right": -0.14259640400226659,
+      "liquid": -1551.8404754043231
+    },
+    "gas_minus_liquid_pressure_jumps_Pa": [
+      1551.7921800444526,
+      1551.6978790003209
+    ],
+    "absolute_relative_jump_errors": [
+      0.03012988747221723,
+      0.03018882562479963
+    ],
+    "expected_curvature_m_inv": 50000.00000000001,
+    "mixed_cell_curvature_abs_rms_relative": 2.848774162777557,
+    "mixed_voltage_fraction_cell_count": 57,
+    "contact_line_and_interior_bins": {
+      "left_wall_1p5um": {
+        "samples": 5,
+        "median_signed_curvature_m_inv": 144642.2870136539,
+        "relative_abs_curvature_rms": 6.389946535454243,
+        "min_max_curvature_m_inv": [
+          -606985.3767134781,
+          160956.0521585018
+        ],
+        "peak_velocity_m_per_s": 0.014741091894513308
+      },
+      "left_away_1p5um": {
+        "samples": 24,
+        "median_signed_curvature_m_inv": -38475.08408279528,
+        "relative_abs_curvature_rms": 0.9871208577819911,
+        "min_max_curvature_m_inv": [
+          -151672.43483892592,
+          209936.19825836932
+        ],
+        "peak_velocity_m_per_s": 0.015650532801616865
+      },
+      "right_wall_1p5um": {
+        "samples": 5,
+        "median_signed_curvature_m_inv": 107819.95660782479,
+        "relative_abs_curvature_rms": 6.501341825848959,
+        "min_max_curvature_m_inv": [
+          -642642.2773990664,
+          167869.19344579248
+        ],
+        "peak_velocity_m_per_s": 0.021951388967540002
+      },
+      "right_away_1p5um": {
+        "samples": 23,
+        "median_signed_curvature_m_inv": -36847.91846604283,
+        "relative_abs_curvature_rms": 1.0151936572096336,
+        "min_max_curvature_m_inv": [
+          -121499.92392673025,
+          220570.7596181288
+        ],
+        "peak_velocity_m_per_s": 0.01894668939360692
+      }
+    },
+    "peak_native_velocity_m_per_s": 0.021951388967540002,
+    "peak_vent_velocity_m_per_s": 0.021951388967540002,
+    "peak_vent_capillary_number": 0.0027439236209425002,
+    "phase_bulk_cell_counts": [
+      89,
+      60,
+      168
+    ],
+    "liquid_area_per_unit_depth_m2": 5.475311410351366e-10
+  },
+  "terminal": {
+    "step": 1,
+    "time_s": 1.5e-09,
+    "last_iteration": 10,
+    "iteration_delta": 9,
+    "residuals": [
+      8.1704e-06,
+      1.7776e-07,
+      1.0618e-07
+    ],
+    "terminal_converged_marker": true,
+    "passed": true
+  },
+  "native_file_sha256": {
+    "initial.cas.h5": "7c0af7ebaa754a1818026641e2edb70fc2645fd5513a2d9d53afc87a954fe879",
+    "initial.dat.h5": "cbb34cb6649fd8b1796d0799c0398d63346905fced2550f0fe2915797154a2df",
+    "endpoint.cas.h5": "832bf5bcf981a40f36ff7d1d2ee54a03b03d25f16fe1ae4b436b0cf15e0cf9c0",
+    "endpoint.dat.h5": "f19cfb7dbd1979adbc1371d8eb7af082351711dff38b70598a8455c12ca8ba6f",
+    "endpoint.npz": "a1546ee16468b8e74917199d688ecdcb6dd69ec67fa8a6866c9ef5e62bd9c27e"
+  },
+  "endpoint_outlets_kg_s_m": {
+    "gas_vent": {
+      "mixture": 0.0,
+      "liquid": 0.0,
+      "gas": 0.0
+    },
+    "crack_exit": {
+      "mixture": 0.0,
+      "liquid": 0.0,
+      "gas": 0.0
+    }
+  },
+  "release": "Ansys Fluent 2026 R1",
+  "a03_file_hashes_unchanged": true,
+  "a03_time_advanced_s": 0.0,
+  "native_curvature_metadata": {
+    "mixture": [],
+    "phase-1": [
+      "SV_VOF_CURVATURE"
+    ],
+    "phase-2": [
+      "SV_VOF_CURVATURE"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "project": "Original G01 mode I epoxy and PMMA microcapsule",
+  "actual_operations": [
+    {
+      "interface": "MATLAB MCP",
+      "job": "freeze bilinear normal traction-separation reference and analytical meniscus pressure",
+      "evidence": "MATLAB_V11_MCP_EXECUTION.json"
+    },
+    {
+      "interface": "Workbench and Mechanical journal automation",
+      "job": "graphical native verification fixture preprocessing, pinned Workbench solver API, and G01 setup and solver dispatch",
+      "evidence": [
+        "INTER204_VERIFICATION_02/WORKBENCH_CONFIGURATION.log",
+        "INTER204_VERIFICATION_02/MECHANICAL_NATIVE_SOLVE_03.log",
+        "G01_COHESIVE_WORKBENCH/WORKBENCH_G01_COHESIVE_PREPROCESS.log",
+        "G01_COHESIVE_WORKBENCH/G01_MECHANICAL_NATIVE_SOLVE.log"
+      ]
+    },
+    {
+      "interface": "Graphical ANSYS Fluent and PyFluent",
+      "job": "replace fixture mesh, verify zones and initialization, run one bounded native step, export native fields and contours",
+      "evidence": "WALL_ALIGNED_FIXTURE/NATIVE_01/EXECUTION.json"
+    },
+    {
+      "interface": "Windows computer-use skill",
+      "job": "verify live Fluent, save a new native case and data with contour definitions, and exit normally",
+      "evidence": [
+        "WALL_ALIGNED_FIXTURE/NATIVE_01/endpoint_with_contours.cas.h5",
+        "FLUENT_READBACK_VERIFICATION.log"
+      ]
+    },
+    {
+      "interface": "Mechanical, Fluent, scientific evidence and local scientific agents MCP",
+      "job": "project-scoped read-only probes",
+      "evidence": "MCP_READ_ONLY_V11.json"
+    },
+    {
+      "interface": "Existing workflow's deterministic scientific gate evaluator",
+      "job": "verify preserved 240 candidate registry and frozen historical gates without worker dispatch",
+      "evidence": "DETERMINISTIC_GATE_READBACK.json"
+    }
+  ],
+  "solver_coordination": "Same Windows heavy-solver file lock and resource thresholds. Solvers dispatched sequentially.",
+  "prefect_auto_dispatch": false
+}

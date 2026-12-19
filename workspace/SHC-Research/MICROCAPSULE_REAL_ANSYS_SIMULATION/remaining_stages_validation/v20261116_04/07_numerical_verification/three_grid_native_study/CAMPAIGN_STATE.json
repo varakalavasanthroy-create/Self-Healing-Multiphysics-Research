@@ -1,0 +1,71 @@
+{
+  "study_id": "controlled_three_grid_20261116_04",
+  "prefect_id": "0d7bd675-ad81-493c-8d3f-b1b3caedf21a",
+  "status": "FAILED_OR_BLOCKED_REQUIRES_REVIEW",
+  "started_utc": "2026-11-16T10:08:12.618911+00:00",
+  "case_results": [
+    {
+      "case_id": "CFD01_L1_A03",
+      "return_code": 1,
+      "native_status": "FAILED",
+      "steps_completed": 0,
+      "time_s": 0.0,
+      "elapsed_s": 182.15745973587036,
+      "reason": "Physical step 13 did not meet residual criteria within 400 iterations; no continuation or video",
+      "execution_file": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\remaining_stages_validation\\v20261116_04\\07_numerical_verification\\three_grid_native_study\\08_fluent_cases\\CFD01_L1_A03\\execution.json"
+    }
+  ],
+  "physical_validation": "NOT_ESTABLISHED",
+  "original_4um_gate": "FAILED_UNCHANGED",
+  "force_terminate_allowed": false,
+  "native_adapter_changes": [
+    "New output root only",
+    "Admit reviewed level3 mesh",
+    "Extend bounded steps5000->6000 solely to reach9us at common1.5ns below finest capillary screen",
+    "Read/assert native angle units without changing its intended value",
+    "Add diagnostic phase face-flux sampling each time step; no evolved field edits",
+    "Continuation03: native phase2 cell-VOF inventories and both external phase2 face outflows recorded on EVERY step along with oriented crack-entry flux. Diagnostic-only change."
+  ],
+  "updated_utc": "2026-11-16T10:11:30.157732+00:00",
+  "current_case": "CFD01_L1_A03",
+  "preflight": {
+    "applications": [],
+    "ram_available_GiB": 17.07443618774414,
+    "disk_available_GiB": 27.838539123535156,
+    "cpu_percent": 7.7,
+    "license": "Native checkout must succeed at launch; installed product alone is not entitlement"
+  },
+  "command": [
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+    "-E",
+    "-X",
+    "utf8",
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\remaining_stages_validation\\v20261116_04\\07_numerical_verification\\three_grid_native_study\\run_native_controlled.py",
+    "CFD01",
+    "--attempt",
+    "A03",
+    "--level",
+    "1",
+    "--steps",
+    "6000",
+    "--dt",
+    "1.5e-09",
+    "--cadence",
+    "100",
+    "--processors",
+    "2",
+    "--max-iter",
+    "400"
+  ],
+  "owned_launcher_pid": 47544,
+  "native_progress": {
+    "status": "RUNNING",
+    "steps_completed": 0,
+    "time_s": 0.0,
+    "elapsed_s": 93.42518329620361,
+    "reason": null,
+    "actual_solver_version": "Ansys Fluent 2026 R1"
+  },
+  "reason": "Native case failed; no automatic retry or downstream convergence claim",
+  "error_type": "RuntimeError"
+}

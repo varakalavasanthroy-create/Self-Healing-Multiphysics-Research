@@ -1,0 +1,30 @@
+{
+  "call": {
+    "name": "evaluate_matlab_code",
+    "arguments": {
+      "project_path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\ACTUAL_CAPSULE_SHELL_FRACTURE\\v01\\13_matlab_comparison",
+      "code": "addpath('C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\ACTUAL_CAPSULE_SHELL_FRACTURE\\v01\\13_matlab_comparison'); geometry_a_intact_comparison('C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\ACTUAL_CAPSULE_SHELL_FRACTURE\\v01\\13_matlab_comparison');"
+    }
+  },
+  "protocol": "2025-11-25",
+  "response": {
+    "_meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "                         MATLAB_version: '26.1.0.3346908 (R2026a) Update 5'\n                           executed_UTC: '2026-11-28T13:57:31Z'\n                     ANSYS_execution_id: 'engineering_05ae65d5-83d9-479b-ac56-a64f2f11a249'\n                    ANSYS_configuration: [1\u00d71 struct]\n                  ANSYS_new_solve_count: 0\n                 ANSYS_saved_node_count: 1241\n              ANSYS_saved_element_count: 384\n                     incident_tensor_Pa: [3\u00d73 double]\n                         virtual_mode_I: [1\u00d71 struct]\n                         uniform_remote: [1\u00d71 struct]\n          node_displacement_relative_L2: 2.5717e-05\n            element_stress_relative_RMS: 9.7943e-05\n        MATLAB_cavity_gauge_pressure_Pa: -7.3173e+06\n         ANSYS_cavity_gauge_pressure_Pa: -7.3174e+06\n    cavity_pressure_relative_difference: 1.6169e-05\n      native_cavity_closure_residual_Pa: 1.6764e-08\n                  legacy_capsule_limits: [0.0100 0.0200 0.0050]\n\n",
+        "annotations": null,
+        "_meta": null
+      }
+    ],
+    "structuredContent": null,
+    "isError": false,
+    "resultType": "complete"
+  },
+  "guard_available_RAM_bytes": 21150003200,
+  "output_sha256": {
+    "GEOMETRY_A_MATLAB_ANGULAR_STRESSES.csv": "3791c706f07fc71474d49509ee63e4912b97964088d411f91a8e4e43a1694034",
+    "MATLAB_ANSYS_MATCHED_COMPARISON.csv": "db98642b4849b08778112a3d51f4e987031d3214b0c9a2aedfbf6117ed4ff181",
+    "GEOMETRY_A_COMPARISON_METRICS.json": "d6893ce6d0286edc453f41122625f940adccb0635208467a44cfe576b5307269"
+  }
+}

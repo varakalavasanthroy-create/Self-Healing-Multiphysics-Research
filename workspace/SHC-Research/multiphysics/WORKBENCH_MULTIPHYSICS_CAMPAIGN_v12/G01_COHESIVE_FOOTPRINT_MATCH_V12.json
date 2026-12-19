@@ -1,0 +1,105 @@
+{
+  "status": "REFINED_ARCHIVE_WHOLE_FACET_MATCH_REJECTED",
+  "reference_facet_map_sha256": "a18fb962181e93c3806d5061d20c46f1b493c28f4e269f1cf2a32fdf5e986479",
+  "reference_facet_count": 211,
+  "reference_footprint_area_um2": 794.763809237611,
+  "facet_intersection_area_tolerance_um2": 1e-08,
+  "method": "Exact triangle half-plane clipping in micrometre (x-tip,z) chart. Straight-sided TRI6 footprints. Each positive overlap partitions the solved V11 footprint. Including a whole facet iff at least half its area overlaps minimizes symmetric difference over unconstrained complete native facets.",
+  "levels": {
+    "L0": {
+      "conforming_epoxy_pairs_ahead_of_tip": 1552,
+      "target_partition_overlap_area_max_error_um2": 8.881784197001252e-16,
+      "exact_same_facet_union_available": true,
+      "facets_crossing_frozen_strip_boundary": 0,
+      "contained_only": {
+        "facet_count": 211,
+        "selected_area_um2": 794.763809237611,
+        "matched_overlap_um2": 794.763809237611,
+        "target_area_missing_percent": 0.0,
+        "outside_area_over_target_percent": 0.0,
+        "symmetric_difference_over_target_percent": 0.0
+      },
+      "all_intersecting": {
+        "facet_count": 211,
+        "selected_area_um2": 794.763809237611,
+        "matched_overlap_um2": 794.763809237611,
+        "target_area_missing_percent": 0.0,
+        "outside_area_over_target_percent": 0.0,
+        "symmetric_difference_over_target_percent": 0.0
+      },
+      "best_whole_facet_area_match": {
+        "facet_count": 211,
+        "selected_area_um2": 794.763809237611,
+        "matched_overlap_um2": 794.763809237611,
+        "target_area_missing_percent": 0.0,
+        "outside_area_over_target_percent": 0.0,
+        "symmetric_difference_over_target_percent": 0.0
+      },
+      "source_mesh_sha256": "27656879376e914286096c4197a1ba0541ee115967957e8cffccc1ebab100896"
+    },
+    "L1": {
+      "conforming_epoxy_pairs_ahead_of_tip": 2456,
+      "target_partition_overlap_area_max_error_um2": 3.019806626980426e-14,
+      "exact_same_facet_union_available": false,
+      "facets_crossing_frozen_strip_boundary": 315,
+      "contained_only": {
+        "facet_count": 315,
+        "selected_area_um2": 538.338756840385,
+        "matched_overlap_um2": 538.3387568403847,
+        "target_area_missing_percent": 32.264309146538245,
+        "outside_area_over_target_percent": 4.291344286197625e-14,
+        "symmetric_difference_over_target_percent": 32.26430914653829
+      },
+      "all_intersecting": {
+        "facet_count": 630,
+        "selected_area_um2": 1098.0880277831875,
+        "matched_overlap_um2": 794.7638092376109,
+        "target_area_missing_percent": 1.430448095399208e-14,
+        "outside_area_over_target_percent": 38.16532849382572,
+        "symmetric_difference_over_target_percent": 38.16532849382573
+      },
+      "best_whole_facet_area_match": {
+        "facet_count": 464,
+        "selected_area_um2": 798.2027604070931,
+        "matched_overlap_um2": 724.2794097293821,
+        "target_area_missing_percent": 8.868597020773013,
+        "outside_area_over_target_percent": 9.301298048362709,
+        "symmetric_difference_over_target_percent": 18.169895069135723
+      },
+      "source_mesh_sha256": "959a0d08294352b1a8e1cef12d264a5974c39214c13abd26e0705a4fff5534cb"
+    },
+    "L2": {
+      "conforming_epoxy_pairs_ahead_of_tip": 4398,
+      "target_partition_overlap_area_max_error_um2": 2.6201263381153694e-14,
+      "exact_same_facet_union_available": false,
+      "facets_crossing_frozen_strip_boundary": 507,
+      "contained_only": {
+        "facet_count": 922,
+        "selected_area_um2": 655.4885306836001,
+        "matched_overlap_um2": 655.4885306835994,
+        "target_area_missing_percent": 17.52410929325198,
+        "outside_area_over_target_percent": 8.58268857239525e-14,
+        "symmetric_difference_over_target_percent": 17.524109293252064
+      },
+      "all_intersecting": {
+        "facet_count": 1429,
+        "selected_area_um2": 1042.073320944387,
+        "matched_overlap_um2": 794.7638092376093,
+        "target_area_missing_percent": 2.1456721430988125e-13,
+        "outside_area_over_target_percent": 31.117359501310588,
+        "symmetric_difference_over_target_percent": 31.117359501310805
+      },
+      "best_whole_facet_area_match": {
+        "facet_count": 1101,
+        "selected_area_um2": 781.4083777094198,
+        "matched_overlap_um2": 750.2638624788118,
+        "target_area_missing_percent": 5.599141058207774,
+        "outside_area_over_target_percent": 3.9187133169140984,
+        "symmetric_difference_over_target_percent": 9.517854375121871
+      },
+      "source_mesh_sha256": "f0c7ef8244cb4088853bc4acae7acbdd9b07071a17ba4b55765f465da9d30262"
+    }
+  },
+  "remesh_requirement": "Recover the exact V11 polygon boundary into the planar epoxy CAD partition before local remeshing, with shared boundary edges on both sides. The existing crack and intact shell/cavity remain unchanged. Revalidate positive Jacobians, whole-facet area, connected full-front coverage, original gap, tied interface and cavity metadata before solving.",
+  "scope": "Geometry comparison only. No mesh/solver/case mutation. The trial is conditioned on the archived straight-sided facet footprints and does not establish physical initiation."
+}

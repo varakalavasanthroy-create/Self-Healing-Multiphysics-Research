@@ -1,0 +1,14 @@
+item,status,reason,evidence,next_action
+ORIGINAL_GATE_6A,REJECTED,"Frozen full-patch L1, L2, Linf exceed 5%",ORIGINAL_BENCHMARK_SUITABILITY_REPORT.md,Keep unchanged
+HERTZ_N08,REJECTED,Native converged status with roughly one reference-load unit of residual reaction imbalance,HERTZ_DIAGNOSTIC_RESULTS.json,Establish force balance on one coarse mesh
+HERTZ_N08_EQUIL,REJECTED,Nonconvergence at TIME 0.486828125 with physical force scaling,BENCHMARKS/HERTZ_N08_EQUIL/case.err,Diagnose active-set and geometry before N16 and N32
+FLAT_CYCLE,REJECTED,Default TNOP permits tensile traction during opening,FLAT_CYCLE_RESULTS.json,Corrected in separate FLAT_CYCLE_TNOP24 variant
+FLAT_CYCLE_TNOP,REJECTED,"Trial wrote SLTO slot 23, leaving TNOP at default",BENCHMARKS/FLAT_CYCLE_TNOP/solver.out,Use documented slot 24 and verify native printout
+B5,REJECTED,Coarse L2 opening error exceeds frozen 0.20; residual active contacts,CRACK_PRISM_RESULTS.json,Preserve loads and diagnose terminal opening before refinement
+MIXED_RST_LAYOUT,BLOCKED_NODAL_DISPLACEMENT_READER,Rotational pilot changes Python nodal result layout,NATIVE_READONLY/A01/probe.out,Use native POST1 and independent source RST reaction cross-check
+BULK_ENF_SIGN_A01,CORRECTED_DERIVED_CHECK,Original comparison used the wrong native nodal-force direction,LIFTING/ANALYSIS_A01_RAW_ENF_SIGN/PRESCRIBED_DISPLACEMENT_VERIFICATION.json,Known compression direction and independently summed ENF
+CANDIDATE_PRESSURE,PARTIALLY_UNIDENTIFIABLE,24 coordinates invisible to free equilibrium,PRESSURE_IDENTIFIABILITY_REPORT.md,Use revised tests with observable trace
+FINITE_CONTACT_STABILITY,CONDITIONAL,No mesh-uniform pressure-space stability or arbitrary-case basis proof,FINITE_SYSTEM_STABILITY_ANALYSIS.csv,Bound the scope of each formulation
+CLOSED_CRACK_FRACTURE,BLOCKED,No verified face-traction-aware driving-force method,STAGE6D_EXECUTION_PLAN.md,Establish independent closed/open references
+PREFECT_AUTHENTICATION,BLOCKED_SOLVER_DISPATCH,Loopback API read succeeds without authentication,LOCAL_INFRASTRUCTURE_CHECK.json,Keep evidence-only manual flow
+STAGE6D,BLOCKED,Revised methodology pending B2/B5 qualification and explicit approval,SCIENTIFIC_METHODOLOGY_REVISION.md,Retain all capsule case gates

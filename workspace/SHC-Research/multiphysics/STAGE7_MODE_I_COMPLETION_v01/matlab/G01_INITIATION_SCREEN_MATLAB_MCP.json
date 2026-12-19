@@ -1,0 +1,32 @@
+{
+  "call": {
+    "name": "evaluate_matlab_code",
+    "arguments": {
+      "project_path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11",
+      "code": "v11=jsondecode(fileread(fullfile(pwd,'G01_COHESIVE_NATIVE_READBACK.json')));\nprops=jsondecode(fileread(fullfile(pwd,'MATLAB_V11_FRACTURE_SCREEN.json')));\nv12=jsondecode(fileread(fullfile(fileparts(pwd),'WORKBENCH_MULTIPHYSICS_CAMPAIGN_v12','G01_MATCHED_REFINED_MESH','G01_MATCHED_MESH_VERIFICATION.json')));\ns=v11.states;\nu=[s.support_separation_m];\nactual=[s.maximum_gauss_normal_opening_m];\nbound=[s.normal_opening_bernstein_upper_m];\ntraction=[s.native_RST_max_element_nodal_normal_traction_Pa];\ndamage=[s.native_raw_damage_energy_max];\np=[s.conditional_native_absolute_pressure_Pa];\nlaw=props.cohesive_law;\nassert(numel(s)==5 && all(diff(u)>0) && abs(u(end)-50e-9)<1e-14);\nassert(all(actual<=bound) && all(bound<law.delta_peak_m) && all(damage==0));\nassert(strcmp(v12.native_Workbench_solver_status,'NOT_RUN'));\ngw=props.screen.weighted_G_screen_J_m2(end);\nmetrics=struct('matlab_version',version(),'loaded_support_nm',u(2:end)*1e9, ...\n'terminal_native_sample_MPa',traction(end)/1e6,'terminal_sample_normal_opening_pm',actual(end)*1e12, ...\n'terminal_upper_normal_opening_pm',bound(end)*1e12,'nominal_peak_normal_opening_pm',law.delta_peak_m*1e12, ...\n'terminal_virgin_opening_margin_pm',(law.delta_peak_m-bound(end))*1e12, ...\n'loaded_upper_over_virgin_peak',bound(2:end)/law.delta_peak_m, ...\n'loaded_gauss_over_virgin_peak',actual(2:end)/law.delta_peak_m, ...\n'terminal_pressure_absolute_kPa',p(end)/1000, ...\n'max_relative_in_range_gauss_opening_per_load_slope_variation',max(abs((actual(2:end)./u(2:end))/(actual(end)/u(end))-1)), ...\n'max_relative_in_range_upper_opening_per_load_slope_variation',max(abs((bound(2:end)./u(2:end))/(bound(end)/u(end))-1)), ...\n'affine_projection_of_upper_bound_to_virgin_peak_nm',u(end)*law.delta_peak_m/bound(end)*1e9, ...\n'affine_projection_of_sample_to_virgin_peak_nm',u(end)*law.delta_peak_m/actual(end)*1e9, ...\n'archived_50nm_weighted_energy_screen_J_m2',gw,'ratio_archived_weighted_energy_to_comparator_bounds',gw./props.comparator_Gc_corner_bounds_J_m2, ...\n'v12_matched_cohesive_area_um2',v12.cohesive_area_um2,'v12_matched_cohesive_facet_count',v12.cohesive_facets, ...\n'v12_native_status',v12.native_Workbench_solver_status, ...\n'scope','V11 saved-state conditional opening-only screen. Affine projections are counterfactual, not native solver load requests or physical thresholds. V12 matched mesh has no native solution.');\ndisp(jsonencode(metrics));"
+    }
+  },
+  "transport": "local stdio through scripts.mcp_probe.probe and mcp/matlab-probe.json",
+  "process_exit_code": 0,
+  "mcp_protocol": "2025-11-25",
+  "guard_available_RAM_bytes": 20781338624,
+  "input_sha256": {
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_NATIVE_READBACK.json": "1550365ed3daef32490dac81249e01bc6ce24447c9729ea351c2ab022e240976",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/MATLAB_V11_FRACTURE_SCREEN.json": "82104ce12cabfc5738b14f67278cbe40c965238169b63c858f0b69f3e6ae41e6",
+    "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v12/G01_MATCHED_REFINED_MESH/G01_MATCHED_MESH_VERIFICATION.json": "06adf276ec650eb755d717c6c8edc223e3be2de3c6970409d9d4b0d2035b93af"
+  },
+  "response": {
+    "_meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"matlab_version\":\"26.1.0.3346908 (R2026a) Update 5\",\"loaded_support_nm\":[12.5,25,37.5,50],\"terminal_native_sample_MPa\":14.369299,\"terminal_sample_normal_opening_pm\":36.878219817918371,\"terminal_upper_normal_opening_pm\":87.633724154664336,\"nominal_peak_normal_opening_pm\":100.0919117647059,\"terminal_virgin_opening_margin_pm\":12.458187610041561,\"loaded_upper_over_virgin_peak\":[0.2172593108701166,0.4356887701437554,0.655179593484634,0.87553252415312011],\"loaded_gauss_over_virgin_peak\":[0.091436117023991473,0.18335848118450304,0.27572189321922946,0.36844355520564909],\"terminal_pressure_absolute_kPa\":44.978630120099695,\"max_relative_in_range_gauss_opening_per_load_slope_variation\":0.0073256461445679877,\"max_relative_in_range_upper_opening_per_load_slope_variation\":0.0074186629205310606,\"affine_projection_of_upper_bound_to_virgin_peak_nm\":57.108101207734911,\"affine_projection_of_sample_to_virgin_peak_nm\":135.7059970070373,\"archived_50nm_weighted_energy_screen_J_m2\":0.023020510114136774,\"ratio_archived_weighted_energy_to_comparator_bounds\":[0.000353016910653381,0.00024870111619905324],\"v12_matched_cohesive_area_um2\":794.76380923760962,\"v12_matched_cohesive_facet_count\":881,\"v12_native_status\":\"NOT_RUN\",\"scope\":\"V11 saved-state conditional opening-only screen. Affine projections are counterfactual, not native solver load requests or physical thresholds. V12 matched mesh has no native solution.\"}\n",
+        "annotations": null,
+        "_meta": null
+      }
+    ],
+    "structuredContent": null,
+    "isError": false,
+    "resultType": "complete"
+  }
+}

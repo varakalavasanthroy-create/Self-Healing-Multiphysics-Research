@@ -1,0 +1,41 @@
+{
+  "ownership": "explicit",
+  "defaults": {
+    "systemAgent": {
+      "agentId": "main"
+    },
+    "heartbeat": {
+      "agentId": "main"
+    },
+    "maxConcurrent": 112,
+    "subagents": {
+      "maxConcurrent": 8,
+      "archiveAfterMinutes": 60
+    },
+    "compaction": {
+      "mode": "safeguard"
+    }
+  },
+  "entries": {
+    "main": {
+      "workspace": "C:\\Users\\Z3-F9\\.openclaw\\workspace",
+      "model": "ollama/gemma4:e4b",
+      "models": {
+        "ollama/gemma4:e4b": {
+          "agentRuntime": {
+            "id": "openclaw"
+          }
+        }
+      }
+    },
+    "shc-research": {
+      "name": "shc-research",
+      "workspace": "C:\\Users\\Public\\SHC-Research-AI\\workspace",
+      "agentDir": "C:\\Users\\Z3-F9\\.openclaw\\agents\\shc-research\\agent",
+      "model": "shc-omniroute/shc-local",
+      "identity": {
+        "name": "shc-research"
+      }
+    }
+  }
+}

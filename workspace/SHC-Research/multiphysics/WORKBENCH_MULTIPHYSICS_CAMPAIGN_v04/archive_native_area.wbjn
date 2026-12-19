@@ -1,0 +1,10 @@
+import os
+
+here = r"C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04"
+archive = os.path.join(here, "G01_V04_Energy_Check.wbpz")
+if os.path.exists(archive):
+    raise Exception("Refusing to overwrite the Workbench archive")
+if not os.path.exists(os.path.join(here, "G01_NATIVE_AREA_CROSSCHECK.json")):
+    raise Exception("Both native area states have not been checked")
+Save(Overwrite=True)
+Archive(FilePath=archive, IncludeExternalImportedFiles=True, IncludeSkippedFiles=True, IncludeUserFiles=True)

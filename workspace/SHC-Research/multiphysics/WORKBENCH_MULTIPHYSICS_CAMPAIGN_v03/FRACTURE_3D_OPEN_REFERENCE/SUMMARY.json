@@ -1,0 +1,17 @@
+{
+  "global_G_J_m2": {
+    "coarse": 3.2099740937912524,
+    "fine": 3.238686516887091,
+    "fine_smaller_step": 3.2385300911385446,
+    "fine_one_sided_left": 3.1558270936283033,
+    "fine_one_sided_right": 3.3212330886487864,
+    "independent_matlab": 3.2432324159118164
+  },
+  "differences": {
+    "reference_error": 0.0014498883121053519,
+    "mesh_change": 0.008865452999580747,
+    "perturbation_change": 4.8299132296536484e-05
+  },
+  "open_benchmark_checks_pass": true,
+  "scope": "Uniform-thickness extrusion, open frictionless faces by inactive contact, global energy. Three-dimensional arbitrary fronts and active contact unqualified."
+}

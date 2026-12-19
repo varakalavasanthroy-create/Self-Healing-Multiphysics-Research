@@ -1,0 +1,352 @@
+{
+  "mathematical_scope": "Static finite slug at the archived 1.5 ns fixture sampling state.",
+  "comparison": "Independent sharp circle-arc integration and edge-averaged analytic pressures are evaluated on exact native triangles/quads. Crossed fields separate native source and native pressure errors relative to the sharp reference.",
+  "limitation": "Exact sharp equilibrium is a finite-volume reference using analytic interface geometry. This is not a Fluent momentum residual or a native correction, and neither the frozen field nor its cut-cell source represents moving A03 transport.",
+  "pressure_jump_Pa": 1600.0000000000002,
+  "curvature_m_inverse_for_liquid_fraction_gradient": -50000.00000000001,
+  "radius_m": 1.9999999999999998e-05,
+  "A03_time_advanced_s": 0,
+  "A03_accepted_checkpoint_s": 1.5e-08,
+  "A03_accepted_checkpoint_verified_sha256": [
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02/FLUENT_PRESSURE_AMG_PROBE/accepted_step_10.cas.h5",
+      "sha256": "86de8624b97aeab884e5fd2df0e7e7c291bec6738544026ffe805f753f54f127"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02/FLUENT_PRESSURE_AMG_PROBE/accepted_step_10.dat.h5",
+      "sha256": "7cd2707a04b1e844959cdceb96dd22846886555668ea84cf50f12c6a231591fd"
+    }
+  ],
+  "cases": {
+    "V07_triangular": {
+      "cell_count": 14981,
+      "data_source_pins": [
+        {
+          "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/CASE/endpoint.cas.h5",
+          "sha256": "36b1f42d9b604e7a918b94f8dd49cb1706295804544c79149a79b54c5b30c831"
+        },
+        {
+          "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/CASE/endpoint.dat.h5",
+          "sha256": "e53b0a43dd995a5de823bbc1648adc7672b9e0bb98198ae457892b9182528c6f"
+        },
+        {
+          "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/CASE/initial.npz",
+          "sha256": "4e4c692b0f0bc9529681347d5292b84e4658e37105899aca7d035e12d2645496"
+        },
+        {
+          "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/CASE/endpoint.npz",
+          "sha256": "c231d5b461169d574006ded6ee2cda2b4b3e6b821f8447591305d776faa747bc"
+        },
+        {
+          "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/CASE/EXECUTION.json",
+          "sha256": "4333889ef588767d7885888210a98a72064b66d8feecdc20b9e22fb0c2f62e17"
+        }
+      ],
+      "max_endpoint_alpha_difference_from_initialized": 0.0,
+      "exact_static_geom_balance_max_relative_to_peak": 1.399904418966025e-14,
+      "exact_static_geom_integrated_left_right_capillary_force_N_per_depth_m": [
+        [
+          -0.031999999999999994,
+          1.3552527156068805e-19
+        ],
+        [
+          0.032000000000000015,
+          -3.604972223514302e-18
+        ]
+      ],
+      "regions": {
+        "wall": {
+          "native_mask_cell_count": 10,
+          "analytic_cut_cell_count_in_native_mask": 10,
+          "native_body_nontrivial_cell_count": 10,
+          "native_curvature_rms_error_over_expected_magnitude": 7.248931375856597,
+          "native_curvature_opposite_sign_count": 6,
+          "native_force_opposite_sign_count": 6,
+          "native_force_and_curvature_opposite_sign_count": 6,
+          "native_force_angle_rms_deg": 121.43703344690587,
+          "native_force_axis_error_rms_deg": 14.480375257988143,
+          "reference_body_rms_N_m3": 1615403519.7451086,
+          "native_body_rms_N_m3": 1006669919.3697354,
+          "component_error_along_exact_force_rms_N_m3": 2448951867.6290116,
+          "component_error_across_exact_force_rms_N_m3": 345981450.8401324,
+          "body_source_error_rms_N_m3": 2473270792.753812,
+          "native_pressure_operator_error_rms_N_m3": 3645656263.15265,
+          "native_force_sum_rms_N_m3": 1465741697.3447804,
+          "exact_source_with_native_pressure_sum_rms_N_m3": 3645656263.1526475,
+          "native_source_with_exact_pressure_sum_rms_N_m3": 2473270792.7538137,
+          "geometric_pressure_plus_source_sum_rms_N_m3": 1.709767213526223e-05
+        },
+        "interior": {
+          "native_mask_cell_count": 47,
+          "analytic_cut_cell_count_in_native_mask": 47,
+          "native_body_nontrivial_cell_count": 47,
+          "native_curvature_rms_error_over_expected_magnitude": 1.2583913785825682,
+          "native_curvature_opposite_sign_count": 10,
+          "native_force_opposite_sign_count": 10,
+          "native_force_and_curvature_opposite_sign_count": 10,
+          "native_force_angle_rms_deg": 68.33274685952097,
+          "native_force_axis_error_rms_deg": 7.782667764286239,
+          "reference_body_rms_N_m3": 1341121485.8851922,
+          "native_body_rms_N_m3": 1246818267.1576161,
+          "component_error_along_exact_force_rms_N_m3": 1544598073.273456,
+          "component_error_across_exact_force_rms_N_m3": 144171195.43290555,
+          "body_source_error_rms_N_m3": 1551311877.5902627,
+          "native_pressure_operator_error_rms_N_m3": 970258804.1492156,
+          "native_force_sum_rms_N_m3": 1109106611.2301273,
+          "exact_source_with_native_pressure_sum_rms_N_m3": 970258804.1492171,
+          "native_source_with_exact_pressure_sum_rms_N_m3": 1551311877.5902624,
+          "geometric_pressure_plus_source_sum_rms_N_m3": 1.0136575356379724e-05
+        },
+        "left_wall": {
+          "native_mask_cell_count": 5,
+          "analytic_cut_cell_count_in_native_mask": 5,
+          "native_body_nontrivial_cell_count": 5,
+          "native_curvature_rms_error_over_expected_magnitude": 7.159448098016494,
+          "native_curvature_opposite_sign_count": 3,
+          "native_force_opposite_sign_count": 3,
+          "native_force_and_curvature_opposite_sign_count": 3,
+          "native_force_angle_rms_deg": 125.24681047606867,
+          "native_force_axis_error_rms_deg": 12.31342475215524,
+          "reference_body_rms_N_m3": 1515382964.9147704,
+          "native_body_rms_N_m3": 1015820418.5039772,
+          "component_error_along_exact_force_rms_N_m3": 2374955165.9810534,
+          "component_error_across_exact_force_rms_N_m3": 301435122.21844065,
+          "body_source_error_rms_N_m3": 2394008181.549708,
+          "native_pressure_operator_error_rms_N_m3": 3523890527.618724,
+          "native_force_sum_rms_N_m3": 1187433998.6691136,
+          "exact_source_with_native_pressure_sum_rms_N_m3": 3523890527.618722,
+          "native_source_with_exact_pressure_sum_rms_N_m3": 2394008181.5497108,
+          "geometric_pressure_plus_source_sum_rms_N_m3": 1.6400929768209806e-05
+        },
+        "right_wall": {
+          "native_mask_cell_count": 5,
+          "analytic_cut_cell_count_in_native_mask": 5,
+          "native_body_nontrivial_cell_count": 5,
+          "native_curvature_rms_error_over_expected_magnitude": 7.3398716365391135,
+          "native_curvature_opposite_sign_count": 3,
+          "native_force_opposite_sign_count": 3,
+          "native_force_and_curvature_opposite_sign_count": 3,
+          "native_force_angle_rms_deg": 117.38773550686012,
+          "native_force_axis_error_rms_deg": 16.41421171180191,
+          "reference_body_rms_N_m3": 1712236912.798099,
+          "native_body_rms_N_m3": 997166326.0264108,
+          "component_error_along_exact_force_rms_N_m3": 2522830360.3666506,
+          "component_error_across_exact_force_rms_N_m3": 386496821.39510226,
+          "body_source_error_rms_N_m3": 2552264253.5866547,
+          "native_pressure_operator_error_rms_N_m3": 3766847359.42982,
+          "native_force_sum_rms_N_m3": 1705349692.2332702,
+          "exact_source_with_native_pressure_sum_rms_N_m3": 3766847359.429818,
+          "native_source_with_exact_pressure_sum_rms_N_m3": 2552264253.5866556,
+          "geometric_pressure_plus_source_sum_rms_N_m3": 1.778615573466626e-05
+        },
+        "left_interior": {
+          "native_mask_cell_count": 24,
+          "analytic_cut_cell_count_in_native_mask": 24,
+          "native_body_nontrivial_cell_count": 24,
+          "native_curvature_rms_error_over_expected_magnitude": 1.2159609721155369,
+          "native_curvature_opposite_sign_count": 4,
+          "native_force_opposite_sign_count": 4,
+          "native_force_and_curvature_opposite_sign_count": 4,
+          "native_force_angle_rms_deg": 62.47589228194003,
+          "native_force_axis_error_rms_deg": 8.251252617763212,
+          "reference_body_rms_N_m3": 1207036172.900726,
+          "native_body_rms_N_m3": 1106442005.1592667,
+          "component_error_along_exact_force_rms_N_m3": 1419704262.4614346,
+          "component_error_across_exact_force_rms_N_m3": 71873014.22441785,
+          "body_source_error_rms_N_m3": 1421522396.2445576,
+          "native_pressure_operator_error_rms_N_m3": 798042498.521508,
+          "native_force_sum_rms_N_m3": 1130818359.024466,
+          "exact_source_with_native_pressure_sum_rms_N_m3": 798042498.5215088,
+          "native_source_with_exact_pressure_sum_rms_N_m3": 1421522396.2445595,
+          "geometric_pressure_plus_source_sum_rms_N_m3": 9.238915819258678e-06
+        },
+        "right_interior": {
+          "native_mask_cell_count": 23,
+          "analytic_cut_cell_count_in_native_mask": 23,
+          "native_body_nontrivial_cell_count": 23,
+          "native_curvature_rms_error_over_expected_magnitude": 1.3083878118149443,
+          "native_curvature_opposite_sign_count": 6,
+          "native_force_opposite_sign_count": 6,
+          "native_force_and_curvature_opposite_sign_count": 6,
+          "native_force_angle_rms_deg": 74.87205905773492,
+          "native_force_axis_error_rms_deg": 7.168419424337221,
+          "reference_body_rms_N_m3": 1488704563.1258545,
+          "native_body_rms_N_m3": 1399408048.011592,
+          "component_error_along_exact_force_rms_N_m3": 1684730911.8209817,
+          "component_error_across_exact_force_rms_N_m3": 199693910.15102702,
+          "body_source_error_rms_N_m3": 1696524654.4028068,
+          "native_pressure_operator_error_rms_N_m3": 1146140902.8361635,
+          "native_force_sum_rms_N_m3": 1081976080.7870693,
+          "exact_source_with_native_pressure_sum_rms_N_m3": 1146140902.8361657,
+          "native_source_with_exact_pressure_sum_rms_N_m3": 1696524654.4028046,
+          "geometric_pressure_plus_source_sum_rms_N_m3": 1.113596272686458e-05
+        }
+      }
+    },
+    "V11_wall_quadrilateral": {
+      "cell_count": 15029,
+      "data_source_pins": [
+        {
+          "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/WALL_ALIGNED_FIXTURE/NATIVE_01/endpoint.cas.h5",
+          "sha256": "60dde21011a46519c58d060154721853ba8de96526c42503c3698b477e06cbbc"
+        },
+        {
+          "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/WALL_ALIGNED_FIXTURE/NATIVE_01/endpoint.dat.h5",
+          "sha256": "968650466e1c429ba823635c80cf6eb4ce32ebd705bcc199f56c4ad7e2c70f49"
+        },
+        {
+          "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/WALL_ALIGNED_FIXTURE/NATIVE_01/initial.npz",
+          "sha256": "6041d4c477345017389ed6d633023ad050c6d8995592bccc1009a0da6e91a028"
+        },
+        {
+          "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/WALL_ALIGNED_FIXTURE/NATIVE_01/endpoint.npz",
+          "sha256": "ce4d118f79a9627a2438a9ff9c616a45537a8d1f9537786426dcd041d1875fbe"
+        },
+        {
+          "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/WALL_ALIGNED_FIXTURE/NATIVE_01/EXECUTION.json",
+          "sha256": "00a13af6b7aa326cd038753b8e09d2c7938c5bb1420cba3b94d8f4389675c377"
+        }
+      ],
+      "max_endpoint_alpha_difference_from_initialized": 0.0,
+      "exact_static_geom_balance_max_relative_to_peak": 1.3607727260127955e-14,
+      "exact_static_geom_integrated_left_right_capillary_force_N_per_depth_m": [
+        [
+          -0.031999999999999994,
+          0.0
+        ],
+        [
+          0.032000000000000015,
+          -3.144186300207963e-18
+        ]
+      ],
+      "regions": {
+        "wall": {
+          "native_mask_cell_count": 14,
+          "analytic_cut_cell_count_in_native_mask": 14,
+          "native_body_nontrivial_cell_count": 14,
+          "native_curvature_rms_error_over_expected_magnitude": 4.111678065472577,
+          "native_curvature_opposite_sign_count": 5,
+          "native_force_opposite_sign_count": 5,
+          "native_force_and_curvature_opposite_sign_count": 5,
+          "native_force_angle_rms_deg": 94.83928940398216,
+          "native_force_axis_error_rms_deg": 16.462251192973017,
+          "reference_body_rms_N_m3": 1118633430.1740572,
+          "native_body_rms_N_m3": 5661018668.760632,
+          "component_error_along_exact_force_rms_N_m3": 5368751476.213021,
+          "component_error_across_exact_force_rms_N_m3": 1748638326.909276,
+          "body_source_error_rms_N_m3": 5646346465.784362,
+          "native_pressure_operator_error_rms_N_m3": 2152132036.1188903,
+          "native_force_sum_rms_N_m3": 3947801140.5191655,
+          "exact_source_with_native_pressure_sum_rms_N_m3": 2152132036.118893,
+          "native_source_with_exact_pressure_sum_rms_N_m3": 5646346465.78436,
+          "geometric_pressure_plus_source_sum_rms_N_m3": 1.2444035929746793e-05
+        },
+        "interior": {
+          "native_mask_cell_count": 46,
+          "analytic_cut_cell_count_in_native_mask": 46,
+          "native_body_nontrivial_cell_count": 46,
+          "native_curvature_rms_error_over_expected_magnitude": 0.9678372161160136,
+          "native_curvature_opposite_sign_count": 5,
+          "native_force_opposite_sign_count": 5,
+          "native_force_and_curvature_opposite_sign_count": 5,
+          "native_force_angle_rms_deg": 49.91583453045326,
+          "native_force_axis_error_rms_deg": 7.9276193641518065,
+          "reference_body_rms_N_m3": 1327339995.97041,
+          "native_body_rms_N_m3": 1160065597.3012195,
+          "component_error_along_exact_force_rms_N_m3": 1216040431.1823056,
+          "component_error_across_exact_force_rms_N_m3": 157036854.8461346,
+          "body_source_error_rms_N_m3": 1226138207.5647156,
+          "native_pressure_operator_error_rms_N_m3": 1015770599.0482306,
+          "native_force_sum_rms_N_m3": 461479772.73263717,
+          "exact_source_with_native_pressure_sum_rms_N_m3": 1015770599.0482314,
+          "native_source_with_exact_pressure_sum_rms_N_m3": 1226138207.564715,
+          "geometric_pressure_plus_source_sum_rms_N_m3": 1.004725221835483e-05
+        },
+        "left_wall": {
+          "native_mask_cell_count": 7,
+          "analytic_cut_cell_count_in_native_mask": 7,
+          "native_body_nontrivial_cell_count": 7,
+          "native_curvature_rms_error_over_expected_magnitude": 3.717780876281557,
+          "native_curvature_opposite_sign_count": 3,
+          "native_force_opposite_sign_count": 3,
+          "native_force_and_curvature_opposite_sign_count": 3,
+          "native_force_angle_rms_deg": 100.43034658739462,
+          "native_force_axis_error_rms_deg": 18.895648821179858,
+          "reference_body_rms_N_m3": 873011909.398225,
+          "native_body_rms_N_m3": 4818393738.191488,
+          "component_error_along_exact_force_rms_N_m3": 4505781208.560189,
+          "component_error_across_exact_force_rms_N_m3": 1687497774.0223804,
+          "body_source_error_rms_N_m3": 4811414868.491866,
+          "native_pressure_operator_error_rms_N_m3": 1805086915.43941,
+          "native_force_sum_rms_N_m3": 3376904844.852092,
+          "exact_source_with_native_pressure_sum_rms_N_m3": 1805086915.4394119,
+          "native_source_with_exact_pressure_sum_rms_N_m3": 4811414868.491865,
+          "geometric_pressure_plus_source_sum_rms_N_m3": 8.929150586705039e-06
+        },
+        "right_wall": {
+          "native_mask_cell_count": 7,
+          "analytic_cut_cell_count_in_native_mask": 7,
+          "native_body_nontrivial_cell_count": 7,
+          "native_curvature_rms_error_over_expected_magnitude": 4.4570292543806715,
+          "native_curvature_opposite_sign_count": 2,
+          "native_force_opposite_sign_count": 2,
+          "native_force_and_curvature_opposite_sign_count": 2,
+          "native_force_angle_rms_deg": 89.14540580180757,
+          "native_force_axis_error_rms_deg": 13.727612023327206,
+          "reference_body_rms_N_m3": 1311768833.564361,
+          "native_body_rms_N_m3": 6365535933.93994,
+          "component_error_along_exact_force_rms_N_m3": 6082772082.481225,
+          "component_error_across_exact_force_rms_N_m3": 1805359369.9763687,
+          "body_source_error_rms_N_m3": 6345032597.408341,
+          "native_pressure_operator_error_rms_N_m3": 2439146643.604192,
+          "native_force_sum_rms_N_m3": 4426915233.551491,
+          "exact_source_with_native_pressure_sum_rms_N_m3": 2439146643.604196,
+          "native_source_with_exact_pressure_sum_rms_N_m3": 6345032597.408338,
+          "geometric_pressure_plus_source_sum_rms_N_m3": 1.5064480078971096e-05
+        },
+        "left_interior": {
+          "native_mask_cell_count": 24,
+          "analytic_cut_cell_count_in_native_mask": 24,
+          "native_body_nontrivial_cell_count": 24,
+          "native_curvature_rms_error_over_expected_magnitude": 1.038845749870519,
+          "native_curvature_opposite_sign_count": 2,
+          "native_force_opposite_sign_count": 2,
+          "native_force_and_curvature_opposite_sign_count": 2,
+          "native_force_angle_rms_deg": 45.85858424319091,
+          "native_force_axis_error_rms_deg": 8.375310720024904,
+          "reference_body_rms_N_m3": 1214126664.5968554,
+          "native_body_rms_N_m3": 944672600.9238234,
+          "component_error_along_exact_force_rms_N_m3": 949874735.2079122,
+          "component_error_across_exact_force_rms_N_m3": 78196375.39712974,
+          "body_source_error_rms_N_m3": 953087973.7524496,
+          "native_pressure_operator_error_rms_N_m3": 825420483.3783478,
+          "native_force_sum_rms_N_m3": 360739665.90123564,
+          "exact_source_with_native_pressure_sum_rms_N_m3": 825420483.3783479,
+          "native_source_with_exact_pressure_sum_rms_N_m3": 953087973.7524499,
+          "geometric_pressure_plus_source_sum_rms_N_m3": 8.825464536765238e-06
+        },
+        "right_interior": {
+          "native_mask_cell_count": 22,
+          "analytic_cut_cell_count_in_native_mask": 22,
+          "native_body_nontrivial_cell_count": 22,
+          "native_curvature_rms_error_over_expected_magnitude": 0.8705757354027837,
+          "native_curvature_opposite_sign_count": 3,
+          "native_force_opposite_sign_count": 3,
+          "native_force_and_curvature_opposite_sign_count": 3,
+          "native_force_angle_rms_deg": 54.58208780564191,
+          "native_force_axis_error_rms_deg": 7.327232733997074,
+          "reference_body_rms_N_m3": 1457013787.458427,
+          "native_body_rms_N_m3": 1383704068.87594,
+          "component_error_along_exact_force_rms_N_m3": 1483971165.053635,
+          "component_error_across_exact_force_rms_N_m3": 218936174.56317854,
+          "body_source_error_rms_N_m3": 1500034488.6845105,
+          "native_pressure_operator_error_rms_N_m3": 1213087475.3309257,
+          "native_force_sum_rms_N_m3": 562942338.8431976,
+          "exact_source_with_native_pressure_sum_rms_N_m3": 1213087475.330927,
+          "native_source_with_exact_pressure_sum_rms_N_m3": 1500034488.684509,
+          "geometric_pressure_plus_source_sum_rms_N_m3": 1.1396594440058184e-05
+        }
+      }
+    }
+  }
+}

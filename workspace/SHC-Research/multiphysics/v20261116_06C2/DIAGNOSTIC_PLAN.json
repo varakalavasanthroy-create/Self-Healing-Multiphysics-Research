@@ -1,0 +1,10 @@
+{
+  "before_new_norm_and_force_evaluation": true,
+  "thresholds": "Stage6C full patch L1/L2/Linf each<=0.05 unchanged",
+  "regions": "Mutually exclusive END |z|>0.8mm; then FRONT x>-0.1mm; BACK x<-0.9mm; INTERIOR rest. All union is full patch.",
+  "sampling": [
+    81,
+    161
+  ],
+  "additional_area_weighting": "Common uniform cells have equal physical area. Regional L1/L2 use same physical weights and retain full-domain results."
+}

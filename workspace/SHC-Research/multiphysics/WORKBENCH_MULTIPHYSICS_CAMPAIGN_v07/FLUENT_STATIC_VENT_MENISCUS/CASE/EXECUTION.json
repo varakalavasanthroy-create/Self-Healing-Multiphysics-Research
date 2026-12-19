@@ -1,0 +1,309 @@
+{
+  "fixture_qualification": "ONE_STEP_SCREEN_PASS",
+  "A03_accepted_restart_time_s": 1.5e-08,
+  "A03_time_advanced_s": 0.0,
+  "production_checkpoint_unchanged": true,
+  "full_static_or_production_admission": "NOT_ESTABLISHED",
+  "terminal": {
+    "step": 1,
+    "time_s": 1.5e-09,
+    "last_iteration": 37,
+    "iteration_delta": 36,
+    "residuals": [
+      9.4573e-06,
+      3.6468e-07,
+      3.453e-07
+    ],
+    "terminal_converged_marker": true,
+    "passed": true
+  },
+  "terminal_residual_settings": {
+    "equations": {
+      "continuity": {
+        "monitor": true,
+        "check_convergence": true,
+        "absolute_criteria": 1e-05
+      },
+      "x-velocity": {
+        "monitor": true,
+        "check_convergence": true,
+        "absolute_criteria": 1e-05
+      },
+      "y-velocity": {
+        "monitor": true,
+        "check_convergence": true,
+        "absolute_criteria": 1e-05
+      }
+    },
+    "options": {
+      "criterion_type": "absolute",
+      "n_save": 1000000,
+      "normalize": false,
+      "residual_values": {
+        "scale_residuals": true,
+        "compute_local_scale": false
+      },
+      "print": true,
+      "plot": false
+    },
+    "axes": {
+      "x": {
+        "label": "",
+        "log_scale": false,
+        "number_format": {
+          "format_type": "float",
+          "precision": 0
+        },
+        "auto_range": {
+          "min_auto": true,
+          "max_auto": true
+        },
+        "show_major_gridlines": false,
+        "show_minor_gridlines": false
+      },
+      "y": {
+        "label": "",
+        "log_scale": true,
+        "number_format": {
+          "format_type": "exponential",
+          "precision": 0
+        },
+        "auto_range": {
+          "min_auto": true,
+          "max_auto": true
+        },
+        "show_major_gridlines": false,
+        "show_minor_gridlines": false
+      }
+    },
+    "curves": {
+      "continuity": {
+        "line": {
+          "pattern": "----",
+          "weight": 2,
+          "color": "monte carlo green"
+        },
+        "line_in_file": {
+          "pattern": ""
+        },
+        "marker": {
+          "symbol": ""
+        },
+        "marker_in_file": {
+          "symbol": "(*)",
+          "size": 0.3,
+          "color": "monte carlo green"
+        }
+      },
+      "x-velocity": {
+        "line": {
+          "pattern": "----",
+          "weight": 2,
+          "color": "lavender gray"
+        },
+        "line_in_file": {
+          "pattern": ""
+        },
+        "marker": {
+          "symbol": ""
+        },
+        "marker_in_file": {
+          "symbol": "(*)",
+          "size": 0.3,
+          "color": "lavender gray"
+        }
+      },
+      "y-velocity": {
+        "line": {
+          "pattern": "----",
+          "weight": 2,
+          "color": "scarlet red"
+        },
+        "line_in_file": {
+          "pattern": ""
+        },
+        "marker": {
+          "symbol": ""
+        },
+        "marker_in_file": {
+          "symbol": "(*)",
+          "size": 0.3,
+          "color": "scarlet red"
+        }
+      }
+    }
+  },
+  "checks": {
+    "continuity_and_momentum": true,
+    "pressure_jump": true,
+    "earlier_interface_diagnostic_speed_ceiling": true,
+    "global_liquid_inventory": true
+  },
+  "initial": {
+    "native_phase_bulk_pressure_medians_Pa": {
+      "gas_left": 0.0,
+      "gas_right": 0.0,
+      "liquid": -1600.0000000000002
+    },
+    "gas_minus_liquid_pressure_jumps_Pa": [
+      1600.0000000000002,
+      1600.0000000000002
+    ],
+    "absolute_relative_jump_errors": [
+      0.0,
+      0.0
+    ],
+    "expected_curvature_m_inv": 50000.00000000001,
+    "mixed_cell_curvature_abs_rms_relative": 1.0,
+    "mixed_voltage_fraction_cell_count": 57,
+    "contact_line_and_interior_bins": {
+      "left_wall_1p5um": {
+        "samples": 5,
+        "median_signed_curvature_m_inv": 0.0,
+        "relative_abs_curvature_rms": 1.0,
+        "min_max_curvature_m_inv": [
+          0.0,
+          0.0
+        ],
+        "peak_velocity_m_per_s": 0.0
+      },
+      "left_away_1p5um": {
+        "samples": 24,
+        "median_signed_curvature_m_inv": 0.0,
+        "relative_abs_curvature_rms": 1.0,
+        "min_max_curvature_m_inv": [
+          0.0,
+          0.0
+        ],
+        "peak_velocity_m_per_s": 0.0
+      },
+      "right_wall_1p5um": {
+        "samples": 5,
+        "median_signed_curvature_m_inv": 0.0,
+        "relative_abs_curvature_rms": 1.0,
+        "min_max_curvature_m_inv": [
+          0.0,
+          0.0
+        ],
+        "peak_velocity_m_per_s": 0.0
+      },
+      "right_away_1p5um": {
+        "samples": 23,
+        "median_signed_curvature_m_inv": 0.0,
+        "relative_abs_curvature_rms": 1.0,
+        "min_max_curvature_m_inv": [
+          0.0,
+          0.0
+        ],
+        "peak_velocity_m_per_s": 0.0
+      }
+    },
+    "peak_native_velocity_m_per_s": 0.0,
+    "peak_vent_velocity_m_per_s": 0.0,
+    "peak_vent_capillary_number": 0.0,
+    "phase_bulk_cell_counts": [
+      89,
+      60,
+      168
+    ],
+    "liquid_area_per_unit_depth_m2": 5.475311410351366e-10
+  },
+  "endpoint": {
+    "native_phase_bulk_pressure_medians_Pa": {
+      "gas_left": -0.04979658122895321,
+      "gas_right": -0.20366988426555954,
+      "liquid": -1552.7617049996697
+    },
+    "gas_minus_liquid_pressure_jumps_Pa": [
+      1552.7119084184408,
+      1552.5580351154042
+    ],
+    "absolute_relative_jump_errors": [
+      0.029555057238474625,
+      0.029651228052872458
+    ],
+    "expected_curvature_m_inv": 50000.00000000001,
+    "mixed_cell_curvature_abs_rms_relative": 2.848774162777557,
+    "mixed_voltage_fraction_cell_count": 57,
+    "contact_line_and_interior_bins": {
+      "left_wall_1p5um": {
+        "samples": 5,
+        "median_signed_curvature_m_inv": 144642.2870136539,
+        "relative_abs_curvature_rms": 6.389946535454243,
+        "min_max_curvature_m_inv": [
+          -606985.3767134781,
+          160956.0521585018
+        ],
+        "peak_velocity_m_per_s": 0.014306886013958745
+      },
+      "left_away_1p5um": {
+        "samples": 24,
+        "median_signed_curvature_m_inv": -38475.08408279528,
+        "relative_abs_curvature_rms": 0.9871208577819911,
+        "min_max_curvature_m_inv": [
+          -151672.43483892592,
+          209936.19825836932
+        ],
+        "peak_velocity_m_per_s": 0.015408583351375939
+      },
+      "right_wall_1p5um": {
+        "samples": 5,
+        "median_signed_curvature_m_inv": 107819.95660782479,
+        "relative_abs_curvature_rms": 6.501341825848959,
+        "min_max_curvature_m_inv": [
+          -642642.2773990664,
+          167869.19344579248
+        ],
+        "peak_velocity_m_per_s": 0.021843816135251704
+      },
+      "right_away_1p5um": {
+        "samples": 23,
+        "median_signed_curvature_m_inv": -36847.91846604283,
+        "relative_abs_curvature_rms": 1.0151936572096336,
+        "min_max_curvature_m_inv": [
+          -121499.92392673025,
+          220570.7596181288
+        ],
+        "peak_velocity_m_per_s": 0.019517306370891902
+      }
+    },
+    "peak_native_velocity_m_per_s": 0.022047858507460747,
+    "peak_vent_velocity_m_per_s": 0.022047858507460747,
+    "peak_vent_capillary_number": 0.0027559823134325934,
+    "phase_bulk_cell_counts": [
+      89,
+      60,
+      168
+    ],
+    "liquid_area_per_unit_depth_m2": 5.475311410351366e-10
+  },
+  "phase_and_curvature_metadata": {
+    "mixture": [],
+    "phase-1": [
+      "SV_VOF_CURVATURE"
+    ],
+    "phase-2": [
+      "SV_VOF_CURVATURE"
+    ]
+  },
+  "end_native_outlets_kg_s_m": {
+    "gas_vent": {
+      "mixture": 0.0,
+      "liquid": 0.0,
+      "gas": 0.0
+    },
+    "crack_exit": {
+      "mixture": 0.0,
+      "liquid": 0.0,
+      "gas": 0.0
+    }
+  },
+  "native_file_sha256": {
+    "initial.cas.h5": "d7877d139d8af7cb4ca08eab32e70e5d8ccec5a718e4208138f037d37903a685",
+    "initial.dat.h5": "ef088f65197560fd3a4e033938f53b64440cd2e8c3ec0e4dc1c311741fc2f0a1",
+    "initial.npz": "4e4c692b0f0bc9529681347d5292b84e4658e37105899aca7d035e12d2645496",
+    "endpoint.cas.h5": "36b1f42d9b604e7a918b94f8dd49cb1706295804544c79149a79b54c5b30c831",
+    "endpoint.dat.h5": "e53b0a43dd995a5de823bbc1648adc7672b9e0bb98198ae457892b9182528c6f",
+    "endpoint.npz": "c231d5b461169d574006ded6ee2cda2b4b3e6b821f8447591305d776faa747bc"
+  }
+}

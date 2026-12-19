@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "formatter": {
+    "check": "WORKBOOK_FORMAT_AGENT_03",
+    "exit_code": 0,
+    "log": "WORKBOOK_FORMAT_AGENT_03.log"
+  },
+  "checks": [
+    {
+      "check": "WORKBOOK_STYLE_AGENT",
+      "exit_code": 0,
+      "log": "WORKBOOK_STYLE_AGENT.log"
+    },
+    {
+      "check": "WORKBOOK_FORMULAS_AGENT",
+      "exit_code": 0,
+      "log": "WORKBOOK_FORMULAS_AGENT.log"
+    },
+    {
+      "check": "WORKBOOK_SOURCES_AGENT",
+      "exit_code": 0,
+      "log": "WORKBOOK_SOURCES_AGENT.log"
+    },
+    {
+      "check": "WORKBOOK_XML_ORDER_AGENT",
+      "exit_code": 0,
+      "log": "WORKBOOK_XML_ORDER_AGENT.log"
+    }
+  ],
+  "workbook_sha256": "68b1996be7992f5e883852b6f1a0cbc949c8754832f4a43d39f23e8d53e03dae",
+  "native_Excel_application_used": false,
+  "formatter_compatibility": "Process-only Windows writable-flag check for missing os.fchmod; bundled helper unchanged.",
+  "print_name_canonicalization": "A second unmodified formatter pass stabilizes the helper generated Print_Area/Print_Titles ordering."
+}

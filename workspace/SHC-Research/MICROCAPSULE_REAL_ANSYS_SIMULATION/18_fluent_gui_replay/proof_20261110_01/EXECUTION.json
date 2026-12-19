@@ -1,0 +1,23 @@
+{
+  "prefect_flow_id": "54a95902-0c68-410b-b02b-ea9f817c4ebb",
+  "status": "FOUR_ARTIFACT_AND_NATIVE_GUI_TRACEABILITY_VERIFIED",
+  "date_utc": "2026-11-10T08:03:01.537145+00:00",
+  "video_pixel_verification": {
+    "software": "26.1.0.3346908 (R2026a) Update 5",
+    "execution_utc": "10-Nov-2026 08:13:53",
+    "video": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\12_animation_videos\\CFD01_L0_A07\\fluent_capsule_release_straight_NATIVE_DIAGNOSTIC.mp4",
+    "frames": 31,
+    "width": 1920,
+    "height": 1080,
+    "fps": 4,
+    "frame_order": "Sequential decoded frame k compared directly with declared source PNG k; no seeking or interpolation",
+    "maximum_mean_abs_rgb_error": 2.000493827160494,
+    "minimum_psnr_dB": 34.65479250280647,
+    "prespecified_mean_abs_rgb_error_limit": 3,
+    "passed": true,
+    "scope": "Video encoding correspondence only; does not establish discretization accuracy or physical validation"
+  },
+  "historical_baseline_files_unchanged": 355,
+  "numerical_convergence": "NOT_ESTABLISHED",
+  "physical_validation": "NOT_ESTABLISHED"
+}

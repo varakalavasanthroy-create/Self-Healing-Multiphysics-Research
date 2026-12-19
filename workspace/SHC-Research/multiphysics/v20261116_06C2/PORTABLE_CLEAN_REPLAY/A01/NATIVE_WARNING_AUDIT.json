@@ -1,0 +1,78 @@
+[
+  {
+    "case": "compression_s1_fkn1",
+    "native_error_count": 0,
+    "warning_message_count": 199,
+    "aspect_max": 30.65,
+    "wedge_warning": true,
+    "shared_node_warning": true,
+    "initial_open_warning": true,
+    "force_reference_warning": true,
+    "iteration_penetration_warning": false,
+    "CHECK_ESEL_warning": true,
+    "stiffness_warning": false,
+    "converged_substeps": 6,
+    "final_time": 1.0,
+    "minimum_pivots": [
+      "minimum pivot= 0.377925467 at node 454 UZ.                ",
+      "minimum pivot in absolute value= 0.377925467 at node 454  "
+    ]
+  },
+  {
+    "case": "compression_s2_fkn1",
+    "native_error_count": 0,
+    "warning_message_count": 1544,
+    "aspect_max": 61.16,
+    "wedge_warning": true,
+    "shared_node_warning": true,
+    "initial_open_warning": true,
+    "force_reference_warning": true,
+    "iteration_penetration_warning": true,
+    "CHECK_ESEL_warning": true,
+    "stiffness_warning": false,
+    "converged_substeps": 6,
+    "final_time": 1.0,
+    "minimum_pivots": [
+      "minimum pivot= 0.152774659 at node 2552 UZ.               ",
+      "minimum pivot in absolute value= 0.152774659 at node 2552 "
+    ]
+  },
+  {
+    "case": "compression_s3_fkn1",
+    "native_error_count": 0,
+    "warning_message_count": 5192,
+    "aspect_max": 91.7,
+    "wedge_warning": true,
+    "shared_node_warning": true,
+    "initial_open_warning": true,
+    "force_reference_warning": true,
+    "iteration_penetration_warning": true,
+    "CHECK_ESEL_warning": true,
+    "stiffness_warning": false,
+    "converged_substeps": 6,
+    "final_time": 1.0,
+    "minimum_pivots": [
+      "minimum pivot= 9.878005116E-02 at node 5626 UZ.           ",
+      "minimum pivot in absolute value= 9.878005116E-02 at node  "
+    ]
+  },
+  {
+    "case": "AXIAL_EDGE_COSINE_A01",
+    "native_error_count": 0,
+    "warning_message_count": 4616,
+    "aspect_max": 142.4,
+    "wedge_warning": true,
+    "shared_node_warning": true,
+    "initial_open_warning": true,
+    "force_reference_warning": true,
+    "iteration_penetration_warning": true,
+    "CHECK_ESEL_warning": true,
+    "stiffness_warning": false,
+    "converged_substeps": 6,
+    "final_time": 1.0,
+    "minimum_pivots": [
+      "minimum pivot= 9.09280956E-02 at node 19650 UZ.           ",
+      "minimum pivot in absolute value= 9.09280956E-02 at node   "
+    ]
+  }
+]

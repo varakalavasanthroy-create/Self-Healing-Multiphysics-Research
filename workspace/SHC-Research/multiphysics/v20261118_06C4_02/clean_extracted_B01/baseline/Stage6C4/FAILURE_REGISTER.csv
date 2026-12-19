@@ -1,0 +1,17 @@
+id,status,reason,evidence
+HISTORICAL_PRESSURE,REJECTED,Original L1/L2/Linf12.7341532/17.4856842/55.1986318% >5%; preserved,baseline/Stage6C3/SPATIAL_PRESSURE_COMPARISON.csv
+ORIGINAL_LM,REJECTED,204 warnings; prescribed/shared DOFs and zero edge native pressure; no original convergence admission,NATIVE_CONTACT_ATTEMPTS/ORIGINAL_CYLINDER_PURE_LM/ORIGINAL_DIAGNOSTIC_RESULT.json
+NATIVE_FULL_READER,BLOCKED,Isolated compiled reader exits3221225477; native source unchanged; full conditioning unavailable,NATIVE_FULL_READER_PROBE.json
+GENERAL_STABILITY,CONDITIONAL,Finite beta decreases; native operator and mesh-independent stability not established,CONTACT_PRESSURE_SPACE_RANK.csv
+FORCE_EXTRACTION_INITIAL,CORRECTED_WITH_EVIDENCE,Projected variable-length ENF cannot use Gauss fixed slots; initial failure retained; native FSUM and native solid ENF reconcile totals,NATIVE_FSUM_FORCE.csv
+JSON_SERIALIZATION,CORRECTED_SOFTWARE_FAILURE,"NumPy boolean caused partial JSON; validated serialization and explicit bool fixed, fragment preserved",NATIVE_CONTACT_ATTEMPTS/AL_GAUSS/FAILED_JSON_SERIALIZATION.partial
+POWERSHELL_QUOTING,CORRECTED_SOFTWARE_FAILURE,Variable expansion spoiled initial rename command; no source moved; literal paths then moved only own partial file,STAGE6C4_EXECUTION_AUDIT.md
+INTERNAL_LM_NODE_CHECK,CORRECTED_SOFTWARE_FAILURE,Native solver generates internal LM nodes; physical node check separated; no multiplier interpreted as displacement,NATIVE_CONTACT_ATTEMPTS/NORMAL_LM_DUAL/ANALYSIS_V2/RESULTS.json
+MCP_API,CORRECTED_SOFTWARE_FAILURE,"isError attribute absent in installed MCP2.3; inspected serialized is_error field, safe probe repeated",MCP_PLUGIN_SKILL_UTILIZATION.json
+ANALYTIC_TEST_ARITHMETIC,CORRECTED_TEST_FAILURE,Initial expected integral7.75 was arithmetically wrong; exact2+3/2+4/2+5/4=6.75. No scientific threshold changed,TEST_RESULTS.json
+LMUTIL_PREFLIGHT,UNAVAILABLE_QUERY,"lmstat -a: cannot find license file -1,359:2; actual native checkout successful",STAGE6C4_EXECUTION_AUDIT.md
+PREFECT_AUTH,UNQUALIFIED,Loopback health200; API authentication unqualified. Heavy automation remains disabled,TOOLCHAIN_SECURITY_CHECK.json
+ORIGINAL_DAMPING,BLOCKED,Original separate stabilization record unresolved; new inactive fixture does not retrospectively qualify it,CONDITIONING_AND_STABILIZATION_REPORT.md
+CAPSULE_DOWNSTREAM,BLOCKED,No capsule case-specific contact/fracture/breach/connectivity or experimental evidence added,CORRECTED_240_CASE_REGISTRY.csv
+WINDOWS_FILENAME_CASE,CORRECTED_METADATA,"execution.json and EXECUTION.json are same filename on Windows; classify solver/postprocessing by JSON mode. Counts8 solves2 probes, never20 solves.",EXECUTION_COUNTS.json
+PRESEAL_REPORT_TEMPLATE_GUARD,RESOLVED_SOFTWARE_GUARD,"Exact QA text match failed on lower-case wording after two draft corrections; resume applied remaining explicit edits, preserving working drafts. No numerical result changed.",PRESEAL_QA_CORRECTIONS.json

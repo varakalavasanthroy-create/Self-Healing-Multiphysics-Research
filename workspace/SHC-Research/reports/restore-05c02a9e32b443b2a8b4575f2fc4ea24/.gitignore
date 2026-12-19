@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+*.sqlite*
+results/
+logs/
+backups/
+reports/
+*.rst
+*.rth
+*.db
+config/*local*
+docs/environment.json
+.prefect/
+*.exe

@@ -1,0 +1,44 @@
+{
+  "original_gate": "REJECTED",
+  "revised_gate": "PROPOSED_NOT_APPROVED",
+  "stage_6D": "BLOCKED",
+  "original_pressure_full_patch": {
+    "outcome": "REJECTED",
+    "metrics": {
+      "L1": 0.12734153200370377,
+      "L2": 0.174856842450142,
+      "Linf": 0.5519863184106285
+    },
+    "threshold": 0.05,
+    "criteria": {
+      "L1": "REJECTED",
+      "L2": "REJECTED",
+      "Linf": "REJECTED"
+    },
+    "region": "FULL",
+    "source": "Native nearest-Gauss pressure exports, independently replayed full161 grid",
+    "provenance": "RECONSTRUCTED_FROM_NATIVE_EXPORT_NOT_NEW_SOLVER"
+  },
+  "original_prism": {
+    "last_perimeter_force_N": 0.00011857705030544896,
+    "frozen_limit_N": 1e-05,
+    "outcome": "REJECTED"
+  },
+  "manufactured_open_prism": {
+    "status": "PASSED_TERMINAL_OPENING_AND_FORCE_CHECKS",
+    "prescribed_boundary_variant": true,
+    "original_mesh_reused": true,
+    "all_path_convergence_verified": false,
+    "evidence": "PRISM_V02_NUMERICAL_RESULTS.json"
+  },
+  "hertz": {
+    "status": "N08_GRAPHICAL_REPRODUCTION_VERIFIED_IN_SCOPE",
+    "evidence": "HERTZ_V02_NUMERICAL_RESULTS.json",
+    "historical_three_level_evidence": "multiphysics/v20261118_06C6/HERTZ_QUALIFICATION.json"
+  },
+  "contact_compatible_fracture_2d": "VERIFIED_SCOPED_HOMOGENEOUS_2D_HISTORICAL",
+  "contact_compatible_fracture_3d": "NOT_QUALIFIED",
+  "production_capsule_solves": 0,
+  "approved_for_G01": false,
+  "experimental_validation": "NONE"
+}

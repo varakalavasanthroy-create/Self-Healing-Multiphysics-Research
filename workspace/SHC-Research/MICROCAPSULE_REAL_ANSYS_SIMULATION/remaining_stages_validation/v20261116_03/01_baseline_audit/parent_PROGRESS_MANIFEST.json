@@ -1,0 +1,82 @@
+{
+  "execution_id": "remaining_stages_validation_v20261116_02",
+  "utc": "2026-11-16T02:19:46.408596+00:00",
+  "baseline_files_unchanged": 355,
+  "original_filling_criterion_m": 4e-06,
+  "physical_parameter_changes": false,
+  "stages": {
+    "filling": {
+      "status": "FAILED",
+      "value_equivalent_length_m": 1.7554270461569711e-06,
+      "next": "Native phase flux and units readback; controlled spatial study"
+    },
+    "shell_rupture": {
+      "status": "BLOCKED",
+      "reason": "Compatible shell failure, matrix fracture and interface calibration unavailable"
+    },
+    "fracture_fluid_coupling": {
+      "status": "BLOCKED",
+      "reason": "No predicted rupture source; existing fluid openings prescribed"
+    },
+    "curing": {
+      "status": "BLOCKED",
+      "reason": "Approved target formulation/kinetics and explicit original cure criterion unavailable"
+    },
+    "mechanical_recovery": {
+      "status": "BLOCKED",
+      "reason": "Calibrated healed-region/interface properties, matching virgin/damaged/healed tests and recovery criterion unavailable"
+    }
+  },
+  "current_task": "Native saved-state diagnostics and stage calibration audit completed to available evidence",
+  "native_steps_executed": 0,
+  "contact_angle_native": {
+    "value": 1.047197551196598,
+    "unit": "radian",
+    "degrees": 60.0,
+    "verified": true,
+    "source": "02_filling_gate/native_readback_v2/RESULT.json"
+  },
+  "phase_flux": {
+    "status": "EXTRACTED_NATIVE_FACE_DATA",
+    "states": 31,
+    "final_native_inflow_m3_s": -1.557284687043983e-11,
+    "final_inventory_derivative_last_saved_interval_m3_s": -1.5399343156465493e-11,
+    "trapezoid_net_inflow_m3": 2.053649987739378e-15,
+    "inventory_increase_m3": 2.064382206280598e-15,
+    "sparse_sample_closure_difference_m3": -1.0732218541219948e-17,
+    "sparse_sample_closure_difference_relative_to_inventory_change": -0.005198755593110934,
+    "cadence_s": 1e-06,
+    "interpretation": "Instantaneous native face flux, sampled every40steps; trapezoid over these sparse samples is NOT the exact per-step phase-advection balance. Signs/cut metadata must be reviewed. No new steps solved."
+  },
+  "latest_diagnostic": {
+    "peak_equivalent_length_m": 1.7963687543639616e-06,
+    "peak_time_s": 2.50000000000004e-05,
+    "negative_saved_inventory_intervals": 5,
+    "target_crack_inventory_m3": 4.703999999999999e-15,
+    "initial_inventory_m3": 2.8740085751796026e-12,
+    "final_equivalent_length_m": 1.7554270461569711e-06,
+    "final_crack_filling_fraction": 0.008772484954486322,
+    "initial_supply_to_target_volume_ratio": 610.9712107099497,
+    "global_inventory_max_relative_change": 1.2330479487076792e-12,
+    "physical_parameters_changed": false,
+    "phase_flux": {
+      "status": "EXTRACTED_NATIVE_FACE_DATA",
+      "states": 31,
+      "final_native_inflow_m3_s": -1.557284687043983e-11,
+      "final_inventory_derivative_last_saved_interval_m3_s": -1.5399343156465493e-11,
+      "trapezoid_net_inflow_m3": 2.053649987739378e-15,
+      "inventory_increase_m3": 2.064382206280598e-15,
+      "sparse_sample_closure_difference_m3": -1.0732218541219948e-17,
+      "sparse_sample_closure_difference_relative_to_inventory_change": -0.005198755593110934,
+      "cadence_s": 1e-06,
+      "interpretation": "Instantaneous native face flux, sampled every40steps; trapezoid over these sparse samples is NOT the exact per-step phase-advection balance. Signs/cut metadata must be reviewed. No new steps solved."
+    }
+  },
+  "controlled_spatial_study": {
+    "prefect_id": "6647cd39-cd91-42e7-b9b7-9ebbff600969",
+    "status": "WAITING_FOR_APPLICATION_EXIT_OR_RESOURCES",
+    "current_case": "CFD01_L1_A01",
+    "native_progress": null,
+    "state_file": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION\\remaining_stages_validation\\v20261116_02\\07_numerical_verification\\three_grid_native_study\\CAMPAIGN_STATE.json"
+  }
+}

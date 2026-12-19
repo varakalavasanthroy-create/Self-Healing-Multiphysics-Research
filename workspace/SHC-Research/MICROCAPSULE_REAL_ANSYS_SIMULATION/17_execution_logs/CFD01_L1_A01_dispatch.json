@@ -1,0 +1,12 @@
+{
+  "prefect_flow_id": "00051c2c-6ac2-44f4-9aa6-3fd18264514f",
+  "case": "CFD01",
+  "attempt": "A01",
+  "level": 1,
+  "steps": 2000,
+  "dt_s": 5e-09,
+  "cadence": 100,
+  "approval_basis": "User explicitly requests an actual finite-capsule transient and permits a separately labelled prescribed rupture with parameterized data. This independent demonstration does not pass or override the failed slit verification.",
+  "rupture_computed": false,
+  "physical_validation": "NOT_ESTABLISHED"
+}

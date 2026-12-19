@@ -1,0 +1,38 @@
+{
+  "observed_at": "2026-11-22T19:15:29.456513+00:00",
+  "primary_ai": "CODEX SIGN-IN REQUIRED \u2014 no verified primary connection",
+  "fallback_ai": "LOCAL OLLAMA AVAILABLE",
+  "router": "HEALTHY",
+  "last_failure": {
+    "details": {
+      "reason": "timeout"
+    },
+    "simulation": true,
+    "component": "OpenClaw.supported.fallback"
+  },
+  "prefect_state": "HEALTHY",
+  "ansys_state": "IDLE / NOT DETECTED",
+  "matlab_state": "IDLE / NOT DETECTED",
+  "n8n_state": "HEALTHY",
+  "last_notification": {
+    "event": {
+      "kind": "provider_fallback",
+      "route": "SHC_OPENCLAW_CONTROLLED_SIMULATION",
+      "model": "shc-omniroute/shc-local",
+      "primary_model": "shc-simulator-70d02964/SIMULATED-PRIMARY",
+      "failure_category": "timeout",
+      "fallback_succeeded": true,
+      "reset_time": null,
+      "simulation": true,
+      "component": "OpenClaw.supported.fallback",
+      "request_id": "ff47fafa87d85af414d2bdb707fe4c3d4a51dd97b32d6a4becec91eeee2b6d84",
+      "backend_model": "shc-gemma4:16k (via authenticated OmniRoute)",
+      "transition_id": 6
+    },
+    "n8n": "accepted",
+    "gmail": "OAUTH_REQUIRED",
+    "created": "2026-11-07T07:59:05.489164+00:00"
+  },
+  "startup": "LOGIN REQUIRED; unattended reboot has not been tested",
+  "scientific_validation": "TARGET MATERIAL VALIDATION REMAINS OPEN"
+}

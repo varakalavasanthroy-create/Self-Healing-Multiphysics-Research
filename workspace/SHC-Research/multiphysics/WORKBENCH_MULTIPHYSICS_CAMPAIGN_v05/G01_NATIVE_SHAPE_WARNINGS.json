@@ -1,0 +1,94 @@
+{
+  "scope": "Native warning IDs mapped onto the verified SOLID187 ordering and unperturbed baseline.",
+  "area_support_radial_m": 5.25e-06,
+  "receipts": [
+    {
+      "case": "less200",
+      "solver_warning_count": 8,
+      "native_warning_log": "G01_Mode_I_V05_files/dp0/APDL-3/ANSYS/g01less200.err",
+      "sha256": "15c615de24815139f3f7d491beab64bb7aca57a0cca31f4a40b495fe2437e88d",
+      "shape_flagged_elements": [
+        {
+          "native_aspect_ratio": 20.38,
+          "native_angle_deg": 169.7,
+          "element": 175505,
+          "material": 2,
+          "center_m": [
+            -4.769785187344049e-05,
+            -5.406917433449704e-05,
+            5.223405042513337e-05
+          ],
+          "center_distance_from_front_line_m": 7.250222842681685e-05,
+          "independent_corner_quality": 0.0860959896589082,
+          "minimum_x_clearance_from_front_m": 4.647905162573148e-05
+        }
+      ]
+    },
+    {
+      "case": "more200",
+      "solver_warning_count": 8,
+      "native_warning_log": "G01_Mode_I_V05_files/dp0/APDL-4/ANSYS/g01more200.err",
+      "sha256": "b5d4bfc0dcf784dda9aa2231d5b71f00d336dcefaab5c02907ce8dad1c29473f",
+      "shape_flagged_elements": [
+        {
+          "native_aspect_ratio": 20.38,
+          "native_angle_deg": 169.7,
+          "element": 175505,
+          "material": 2,
+          "center_m": [
+            -4.769785187344049e-05,
+            -5.406917433449704e-05,
+            5.223405042513337e-05
+          ],
+          "center_distance_from_front_line_m": 7.250222842681685e-05,
+          "independent_corner_quality": 0.0860959896589082,
+          "minimum_x_clearance_from_front_m": 4.647905162573148e-05
+        }
+      ]
+    },
+    {
+      "case": "less100",
+      "solver_warning_count": 8,
+      "native_warning_log": "G01_Mode_I_V05_files/dp0/APDL-5/ANSYS/g01less100.err",
+      "sha256": "2d48e7a8c3a8469999864eb09e0d25b3f701b165577807824744b457512b135a",
+      "shape_flagged_elements": [
+        {
+          "native_aspect_ratio": 20.38,
+          "native_angle_deg": 169.7,
+          "element": 175505,
+          "material": 2,
+          "center_m": [
+            -4.769785187344049e-05,
+            -5.406917433449704e-05,
+            5.223405042513337e-05
+          ],
+          "center_distance_from_front_line_m": 7.250222842681685e-05,
+          "independent_corner_quality": 0.0860959896589082,
+          "minimum_x_clearance_from_front_m": 4.647905162573148e-05
+        }
+      ]
+    },
+    {
+      "case": "more100",
+      "solver_warning_count": 8,
+      "native_warning_log": "G01_Mode_I_V05_files/dp0/APDL-6/ANSYS/g01more100.err",
+      "sha256": "0bd4a62d1e49acbd7b4a8374ae782e2c28cbe4efaafb43651892a8872f597f64",
+      "shape_flagged_elements": [
+        {
+          "native_aspect_ratio": 20.38,
+          "native_angle_deg": 169.7,
+          "element": 175505,
+          "material": 2,
+          "center_m": [
+            -4.769785187344049e-05,
+            -5.406917433449704e-05,
+            5.223405042513337e-05
+          ],
+          "center_distance_from_front_line_m": 7.250222842681685e-05,
+          "independent_corner_quality": 0.0860959896589082,
+          "minimum_x_clearance_from_front_m": 4.647905162573148e-05
+        }
+      ]
+    }
+  ]
+}

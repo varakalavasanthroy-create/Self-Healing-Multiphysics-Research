@@ -1,0 +1,18 @@
+{
+  "utc": "2026-11-16T07:15:51.357571+00:00",
+  "canonical_unique_ids": 240,
+  "workbook_csv_all_cells_equal": true,
+  "csv_sha256": "1ef952caeff2bfd54f5efad0de23689bd97195d87b52b15f436b87b541bf3f03",
+  "xlsx_sha256": "2c4f610cd84ea0ec524304a81dd3e9d0900c12a530f1c500f42ac0739c50e845",
+  "status_counts": {
+    "BLOCKED_MISSING_RUPTURE": 2,
+    "BLOCKED_INVALID_CONTACT": 2,
+    "BLOCKED_BASELINE_FRACTURE_QUALIFICATION": 236
+  },
+  "capsule_definition_hashes": 7,
+  "solved_capsule_ids": 4,
+  "fracture_admitted": 0,
+  "CFD_admitted": 0,
+  "historical_summary_label": "v20261116_03 preserved because no capsule case status changed",
+  "optimizer_tests": "EXCLUDED: testNormalizedMapAndPhysicalFeasibility; testGridIncumbentAndObjectiveArePreserved"
+}

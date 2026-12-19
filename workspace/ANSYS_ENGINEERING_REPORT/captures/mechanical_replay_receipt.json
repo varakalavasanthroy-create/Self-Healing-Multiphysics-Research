@@ -1,0 +1,48 @@
+{
+  "status": "Sequential desktop replay attempted; see per-view QA",
+  "records": [
+    {
+      "id": "A0315",
+      "case": "INTER204_Mode_I_Verification",
+      "tool": "Mechanical desktop read-only capture",
+      "source": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11\\INTER204_VERIFICATION_02\\INTER204_Mode_I_Verification_files\\dp0\\global\\MECH\\SYS-1.mechdb",
+      "copy": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\ANSYS_ENGINEERING_REPORT\\captures\\MECHANICAL\\INTER204_Mode_I_Verification\\isolated_project_copy_ba70d463f2\\INTER204_Mode_I_Verification_files\\dp0\\global\\MECH\\SYS-1.mechdb",
+      "figures": [
+        "geometry.png",
+        "materials.png",
+        "mesh.png",
+        "mesh_quality.png",
+        "analysis_settings.png",
+        "loads_and_constraints.png",
+        "convergence_history.png",
+        "deformation.png"
+      ],
+      "errors": [
+        "stress: \"IronPython.Runtime.Exceptions.PythonException: Requested saved object missing\r"
+      ],
+      "load_state": "Solved",
+      "pinned_originals_unchanged": true
+    },
+    {
+      "id": "A0309",
+      "case": "G01_Cohesive_V11",
+      "tool": "Mechanical desktop read-only capture",
+      "source": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11\\G01_COHESIVE_WORKBENCH\\G01_Cohesive_V11_files\\dp0\\global\\MECH\\SYS-1.mechdb",
+      "copy": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\ANSYS_ENGINEERING_REPORT\\captures\\MECHANICAL\\G01_Cohesive_V11\\isolated_project_copy_5e57a7e687\\G01_Cohesive_V11_files\\dp0\\global\\MECH\\SYS-1.mechdb",
+      "figures": [
+        "geometry.png",
+        "materials.png",
+        "mesh.png",
+        "mesh_quality.png",
+        "analysis_settings.png",
+        "loads_and_constraints.png",
+        "convergence_history.png",
+        "stress.png",
+        "deformation.png"
+      ],
+      "errors": [],
+      "load_state": "Solved",
+      "pinned_originals_unchanged": true
+    }
+  ]
+}

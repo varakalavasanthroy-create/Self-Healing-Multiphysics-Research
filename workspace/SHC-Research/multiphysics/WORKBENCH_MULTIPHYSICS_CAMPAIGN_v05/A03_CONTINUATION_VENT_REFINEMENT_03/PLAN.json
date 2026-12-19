@@ -1,0 +1,44 @@
+{
+  "accepted_predecessor": {
+    "step": 10,
+    "time_s": 1.5e-08,
+    "last_iteration": 596,
+    "iteration_delta": 34,
+    "residuals": [
+      9.8533e-06,
+      9.1413e-09,
+      6.6683e-09
+    ],
+    "terminal_converged_marker": true,
+    "passed": true
+  },
+  "source_sha256": {
+    "FLUENT_PRESSURE_AMG_PROBE/accepted_step_10.cas.h5": "86de8624b97aeab884e5fd2df0e7e7c291bec6738544026ffe805f753f54f127",
+    "FLUENT_PRESSURE_AMG_PROBE/accepted_step_10.dat.h5": "7cd2707a04b1e844959cdceb96dd22846886555668ea84cf50f12c6a231591fd"
+  },
+  "vent_refinement_box_m": [
+    [
+      -9.155291946400356e-05,
+      -1.2616315371465858e-05
+    ],
+    [
+      -8.453743155223317e-05,
+      1.2747981314323178e-05
+    ]
+  ],
+  "reference_controls": "Original PRESTO! and physical boundary conditions",
+  "native_refinement_approach": "One level hanging-node cell register, no solution initialization or re-patching",
+  "startup_parent_phase_and_field_limit": 0.001,
+  "dt_s": 1.5e-09,
+  "cap_steps": 2,
+  "continuity_and_momentum_limit": 1e-05,
+  "liquid_closure_limit": 0.001,
+  "vent_defect_screen": "Strictly smaller reconstructed 2 \u00b5m vent-band absolute mixture defect than saved failed matched reference",
+  "available_ram_bytes": 16404578304,
+  "adapted_but_unadvanced_artifact_pins": {
+    "A03_CONTINUATION_VENT_REFINEMENT_02/refined_start_15ns.cas.h5": "d4fb864c6dafa86fe8c51e80d612309fa132249389a34e900f2ea4fc5a00247c",
+    "A03_CONTINUATION_VENT_REFINEMENT_02/refined_start_15ns.dat.h5": "ce6c69449466ce75dd9b44e8cf1ece43e062312313fed14040be2a11bd6874d9",
+    "A03_CONTINUATION_VENT_REFINEMENT_02/native.trn": "0fea02ef6f1612a1c2eaa5ff56ceb0173ef4fcedcb333301ec133fabcda70358",
+    "A03_CONTINUATION_VENT_REFINEMENT_02.cas": "3641525b89f6b5f0d24ea0a7322877dc5c86a44463d9b60ee35c04261c550d92"
+  }
+}

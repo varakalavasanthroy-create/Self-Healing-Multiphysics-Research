@@ -1,0 +1,111 @@
+{
+  "case_id": "G05_C04_M3",
+  "capsule": {
+    "id": "G05",
+    "shapes": [
+      "prolate"
+    ],
+    "crack": "straight",
+    "mode": "I",
+    "coefficients": [
+      1,
+      0,
+      0
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261114,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  "capsule_definition_hash": "7623fa3f7955",
+  "crack": {
+    "units": "m",
+    "main": [
+      [
+        -0.00015628191236034133,
+        0.0
+      ],
+      [
+        -0.00013395592488029258,
+        1.4773434000913126e-07
+      ],
+      [
+        -0.00011162993740024381,
+        1.9281846883492477e-06
+      ],
+      [
+        -8.930394992019504e-05,
+        -7.52252362033646e-07
+      ],
+      [
+        -6.697796244014629e-05,
+        -7.392637364551432e-06
+      ],
+      [
+        -4.4651974960097535e-05,
+        -8.03282677850248e-06
+      ],
+      [
+        -2.2325987480048754e-05,
+        -3.5222566782772783e-06
+      ],
+      [
+        0.0,
+        -9.679283587269608e-07
+      ],
+      [
+        2.2325987480048754e-05,
+        -1.1798280364144877e-06
+      ],
+      [
+        4.465197496009751e-05,
+        -2.379728187830521e-06
+      ],
+      [
+        6.697796244014626e-05,
+        -1.7920275011282184e-06
+      ],
+      [
+        8.930394992019502e-05,
+        2.2750720020346728e-06
+      ],
+      [
+        0.00011162993740024382,
+        1.854925384172466e-06
+      ],
+      [
+        0.00013395592488029258,
+        -4.6511305004335415e-06
+      ],
+      [
+        0.00015628191236034133,
+        -3.786961077543382e-06
+      ]
+    ],
+    "branches": [],
+    "seed": 20261114,
+    "interpolation": "polyline approximation; original CAD curved path is a spline",
+    "tip": "OPEN: do not reuse legacy hardcoded mm tip offset",
+    "depth_m": 0.00031256382472068267,
+    "mechanical_aperture_m": null,
+    "prescribed_test_aperture_m": 2e-06,
+    "length_m": 0.000315725740418129,
+    "tortuosity": 1.010116064135931
+  },
+  "loading": {
+    "nominal_components_I_II_III": [
+      0,
+      0,
+      1
+    ],
+    "relative_displacement_m": 1e-08,
+    "source": "legacy boundary_conditions.json magnitude; mixed equal displacement is proposed, not equal K",
+    "local_mode_purity": "NOT_VERIFIED"
+  },
+  "physical_evidence": "CONDITIONAL_TEST_DEFAULTS",
+  "stage1_structural_method": "spherical elasticity only within original kernel domain; complex capsule/fracture fields UNSUPPORTED",
+  "mechanical": "BLOCKED_STAGE1_CASE_VERIFICATION",
+  "fluent": "BLOCKED_NO_VERIFIED_APERTURE"
+}

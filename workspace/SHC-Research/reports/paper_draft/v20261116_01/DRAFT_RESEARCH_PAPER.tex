@@ -1,0 +1,198 @@
+% Compile using XeLaTeX. The delivered PDF was rendered independently with reportlab.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{fontspec,unicode-math,graphicx,amsmath,booktabs,tabularx,hyperref}
+\setmainfont{Times New Roman}\setmathfont{Cambria Math}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\begin{document}
+\begin{center}{\Large\bfseries A Multiphysics Computational Framework for Microcapsule-Based Self-Healing Polymer Composites: Stress Analysis, Mixed-Mode Fracture, and Capillary Transport of Healing Agents}\end{center}
+Vasanth • MTech research draft • 16 November 2026
+
+Professor-review version | Evidence package paper\_draft\_v20261116\_01 | Numerical framework, not experimentally validated healing
+
+\section*{Abstract}
+A traceable computational framework is developed for microcapsule-based self-healing polymers, separating verified elastic subproblems from unresolved fracture activation, liquid delivery and healing chemistry. Executed MATLAB and ANSYS calculations are assembled without treating prescribed rupture geometry as predicted shell failure. Three-dimensional fixed-crack benchmarks cover Modes I, II and III and four mixed-mode combinations. On the finest pure-mode meshes, maximum normalized stress-intensity errors are 0.111\%, 0.172\% and 0.069\%, respectively; corresponding energy-release-rate errors are 0.262\%, 0.322\% and 0.037\%. An intact bonded core–shell benchmark gives a 0.00979\% shell-stress tensor RMS discrepancy, subject to an unresolved negative-pressure/cavitation limitation. A separate transient Fluent demonstration uses a circular liquid cavity, prescribed shell openings and a finite-inventory crack domain. In CFD01\_L0\_A07, 1,200 time steps advance to 30 µs, with 31 saved states. The centroid-defined crack inventory corresponds to 1.755 µm of fully filled slit, or 0.877\% of the crack volume. Independent triangle clipping reduces that inventory by 3.77\%. The same-mesh 5 ns/7.5 ns pair differs by 0.150\% in crack liquid volume at 9 µs, whereas a combined grid/time-step change produces substantially different entry. Global inventory is conserved to approximately 1.23 × 10\textsuperscript{-12} relative to its initial value in the recorded L0 fields, but conservation alone does not establish interface accuracy. These findings support elastic code cross-verification and an executed transport diagnostic, not experimentally validated capsule rupture, curing or mechanical recovery.
+
+Keywords: self-healing polymers; core–shell microcapsules; mixed-mode fracture; MATLAB–ANSYS cross-verification; volume of fluid; finite liquid inventory; scientific provenance.
+
+\begin{center}\includegraphics[width=\linewidth,height=3.55in,keepaspectratio]{RESEARCH_FIGURES/P01_graphical_abstract.png}\\{\small Figure 1. Graphical abstract (schematic). Independently verified elastic subproblems and diagnostic prescribed-opening flow are evidence-linked; crack-triggered rupture, curing and mechanical recovery are open gates. No schematic field is presented as a solver result.}\end{center}
+\clearpage
+\section*{1. Introduction and literature review}
+Microcapsule-assisted healing requires several distinct events: damage must intersect or activate a capsule, the shell or interface must open, liquid must reach accessible crack space, a suitable chemical reaction must occur, and the resulting bond must recover a mechanically relevant property. The original autonomic-healing concept [1] provides a motivation for linking these events; it does not provide universal material constants for every shell, core and matrix formulation. A credible computational study must preserve that distinction at each transition.
+
+Direct observation is especially important for activation. McDonald et al. [2] used time-resolved X-ray tomography to distinguish crack development, capsule discharge and the evolving crack geometry. That study concerns a solvent-based epoxy healing system with urea–formaldehyde shells. Its observations motivate measurements of activation and liquid delivery, but are not a calibration dataset for the present conditional PMMA/DCPD model. The relevant source locations in the retained review are Methods and Figures 3–4 (PDF pp. 4–6).
+
+PMMA shell mechanics also require careful attribution. Peng et al. [3] examined PMMA microcapsules containing n-octadecane by microcompression. The retained extraction reports a fitted modulus of 3.12 ± 0.32 GPa; this is not a measured rupture-strength distribution for PMMA/DCPD capsules. The original PDF is unavailable in the audited subset, so the quantitative extraction remains provisional pending source-page verification. It is used here only to explain the provenance of an inherited verification input, not to certify a target-shell property.
+
+Stajcic et al. [4] investigated coaxially electrospun PMMA-based core–shell fibres. Their preparation uses a catalyst-containing PMMA shell and a DMF/DCPD core mixture. Fibre morphology and solvent-containing chemistry prevent automatic transfer to spherical neat-DCPD capsules. Madbouly [5] studied the formulation dependence of bulk DCPD rheokinetics; such results establish the importance of catalyst concentration and temperature but do not identify the present unapproved capsule formulation. No kinetic constants are imported from those studies into the current CFD runs.
+
+\section*{2. Research gap and contribution}
+The immediate gap is a verified computational chain that retains material specificity while making failures visible. The contribution is therefore a reproducible assembly of elastic benchmarks, finite-inventory analytical transport and native transient CFD diagnostics with source-linked limitations. The title’s mixed-mode scope refers to executed fixed-crack elastic benchmarks; it does not assert mixed-mode crack growth or capsule rupture. The paper reports the limited-entry result rather than modifying the physical parameters to pass an arbitrary advancement screen.
+
+\begin{tabularx}{\linewidth}{X|X|X}
+Source group & Evidence relevance & Transfer limitation\\
+White et al. [1] & Autonomic-healing mechanism & Different formulation; no universal constants\\
+McDonald et al. [2] & Observed activation and discharge & UF/solvent system; not PMMA/DCPD\\
+Peng et al. [3] & PMMA microcompression mechanics & Different core; original PDF review pending\\
+Stajcic et al. [4] & PMMA/DCPD chemistry evidence & Fibres and solvent-containing core\\
+Madbouly [5] & DCPD catalyst/rheology dependence & Bulk formulation; no crack-bond calibration\\
+\end{tabularx}
+\clearpage
+\section*{3. Mathematical modelling}
+\section*{3.1. Geometry, units and physical inventory}
+For a spherical capsule with outer diameter D and shell thickness t, valid geometry requires 0 < 2t < D. The cubic-cell expression below uses diameter, rather than radius. It defines a geometric volume fraction only; it is not a homogenization boundary condition or an assertion of a periodic representative volume element (RVE).
+
+\[R_i=D/2-t,\quad V_c=\frac{4\pi}{3}R_i^3,\quad V_s=\frac{\pi D^3}{6}-V_c\]
+\[L=D\left(\frac{\pi}{6V_f}\right)^{1/3},\qquad \frac{V_c}{V_{cap}}=\left(1-\frac{2t}{D}\right)^3\]
+With the geometry-test inputs D = 180 µm, t = 1.8 µm and Vf = 0.10, L = 312.563825 µm, the core fraction is 0.941192 and the spherical core volume is 2.8740503 × 10\textsuperscript{-12} m\textsuperscript{3}. The CFD section is two-dimensional. A depth w = 4R\textsubscript{i}/3 = 117.6 µm makes its circular inventory equal to the spherical volume, since πR\textsubscript{i}\textsuperscript{2}w = 4πR\textsubscript{i}\textsuperscript{3}/3. This accounting choice does not reproduce three-dimensional curvature or hydraulic resistance.
+
+\section*{3.2. Isotropic fracture and shell elasticity}
+For isotropic small-strain elasticity, the mixed-mode energy relation uses a consistent crack-front basis. E′ = E/(1 − ν\textsuperscript{2}) applies to the plane-strain leading field used in the benchmark; plane stress instead uses E′ = E. Mode III contributes through the shear modulus. These expressions are not a mixed-mode damage-evolution law.
+
+\[\mu_s=\frac{E}{2(1+\nu)},\qquad G=\frac{K_I^2+K_{II}^2}{E^{\prime}}+\frac{K_{III}^2}{2\mu_s}\]
+The intact spherical-shell solution superposes hydrostatic and deviatoric elastic fields with bonded displacement and traction continuity. For its hydrostatic part, u\textsubscript{r} = cr + d/r\textsuperscript{2} gives σ\textsubscript{r}\textsubscript{r} = 3Kbc − 4μsd/r\textsuperscript{3} and σθθ = σφφ = 3Kbc + 2μsd/r\textsuperscript{3}, where Kb is the material bulk modulus. The implemented deviatoric field and pressure–volume closure are compared at matching finite-element sample locations. This is a distributed stress comparison, not a mesh-singular peak-stress rupture test.
+
+\section*{3.3. Evidence gates}
+A Weibull hazard could be written Pf = 1 − exp[−∫V(σeff/σ0)\textsuperscript{m} dV/V0], but σeff, m, σ0 and reference volume require compatible failure observations and a calibrated definition of effective tensile stress. No new Weibull rupture probability is presented here. Likewise, a cohesive or healed-interface model requires independently supported strength and fracture-energy inputs. These gates prevent elastic agreement from being relabelled as capsule activation or healing.
+
+\clearpage
+\section*{4. MATLAB methodology and finite-reservoir transport}
+The retained MATLAB R2026a Update 5 records contain matched analytical/finite-element comparisons, geometric checks and reproducible regression outputs. The historical R2025a results remain historical evidence; the numerical values used in this draft come from the later executed files. The Stage 1 transport increment adds a bounded finite-supply slit kernel and a saturated slit-network solver without changing the original verification baseline.
+
+For a broad rigid slit of aperture h, width w and wetted length x, laminar resistance is 12μx/(wh\textsuperscript{3}). A constant neck resistance Rn gives Q = Δp/[Rn + 12μx/(wh\textsuperscript{3})] and Q = wh dx/dt. Integrating from x(0)=0 yields a stable quadratic relation. The dimensions of both terms on the right are Pa·s.
+
+\[\Delta p\,t=\frac{6\mu}{h^2}x^2+(whR_n)x,\quad 0\le x\le \min\left(L_c,\frac{V_0}{wh}\right)\]
+The MATLAB implementation uses the cancellation-resistant positive root, explicitly handles zero pressure/supply, and stops the flow when the inventory or domain limit is reached. It assumes vented gas, constant driving pressure, Newtonian viscosity and no curing or inertial delay. The network module enforces continuity through a graph Laplacian using saturated conductances wh\textsuperscript{3}/(12μL). It does not predict moving interfaces in branched cracks.
+
+\begin{tabularx}{\linewidth}{X|X|X}
+Executed fixture input & Value (SI) & Interpretation\\
+h; w; Lc & 2 × 10\textsuperscript{-6}; 1 × 10\textsuperscript{-4}; 1 × 10\textsuperscript{-3} m & Separate mathematical benchmark\\
+μ; Δp & 0.004 Pa·s; 16,000 Pa & Assigned test values\\
+Rn; V0 & 1 × 10\textsuperscript{12} Pa·s/m\textsuperscript{3}; 1 × 10\textsuperscript{-14} m\textsuperscript{3} & Finite supply and neck\\
+Supply-limited length & 50 µm & V0/(wh), not a CFD prediction\\
+Computed stop time & 0.000938125 s & Executed MATLAB result\\
+\end{tabularx}
+\begin{tabularx}{\linewidth}{X|X|X|X}
+Time (s) & Front (µm) & Filled (m\textsuperscript{3}) & Remaining (m\textsuperscript{3})\\
+0 & 0 & 0 & 1e-14\\
+1e-06 & 1.61641 & 3.23282e-16 & 9.67672e-15\\
+0.0001 & 16.3133 & 3.26265e-15 & 6.73735e-15\\
+1 & 50 & 1e-14 & 0\\
+1e+06 & 50 & 1e-14 & 0\\
+\end{tabularx}
+Eight new MATLAB tests and five legacy capillary tests passed in the retained execution. The portable suite reports 86 passed tests, with two optimizer tests explicitly excluded. The independent Python checks reported by the Stage 1 audit provide an additional implementation check. These tests verify equations, bounds and software contracts; none is an experiment on the target material.
+
+\clearpage
+\section*{5. ANSYS Structural methodology}
+The fixed-crack verification fixture is a cylinder of radius 1 mm and depth 2 mm with a radial crack and straight axial crack front. It contains no capsule. The material is isotropic with E = 3.4 GPa and ν = 0.35. Exact leading-field displacements are applied to the outer cylindrical boundary and both end faces. Each active stress-intensity component is 0.4213 MPa√m. This deliberately controlled boundary-value problem tests the solver/extraction chain rather than a finite-specimen geometry factor.
+
+Three genuine three-dimensional SOLID185 meshes contain 768, 6,144 and 20,736 elements. Mode III is therefore an antiplane response in a 3D solid, not an ordinary 2D plane-strain substitution. ANSYS interaction-integral/CINT outputs are reduced at the central crack-front node over contours 3–6. The native input, output and result files are retained alongside PyDPF field exports and MATLAB reductions. Four additional solves cover I+II, I+III, II+III and I+II+III at one mesh level each.
+
+\begin{center}\includegraphics[width=\linewidth,height=3.55in,keepaspectratio]{RESEARCH_FIGURES/S03_crack_tip_mesh.png}\\{\small Figure 2. Actual fine3D Mode I model section. 20736 elements total,24 radial by72 angular by12 axial. Linear prisms at the crack front; no quarter-point singularity. Axially elongated elements restrict applicability to this z-invariant benchmark.}\end{center}
+High axial aspect ratios are preserved as solver warnings and restrict use of the meshes outside this z-invariant fixture. No propagation, cohesive-zone softening, matrix–shell separation or capsule-shell rupture was activated in these runs. The stress maps use corrected element-coordinate mapping from the figures\_v2 provenance package; the superseded figure set was excluded. Force equilibrium is evaluated as the norm of the sum of boundary reactions divided by the sum of individual reaction norms.
+
+\clearpage
+\section*{6. Structural results and analytical comparison}
+\begin{tabularx}{\linewidth}{X|X|X}
+Pure mode, finest mesh & Normalized K error (\%) & J error (\%)\\
+I & 0.110702 & 0.262357\\
+II & 0.171807 & 0.322254\\
+III & 0.069394 & 0.036968\\
+\end{tabularx}
+The finest pure-mode results reproduce the imposed singular-field intensities to below 0.18\% in the reported K metric. For opening and sliding, the analytical energy is 45.8090 J/m\textsuperscript{2} per active component; the antiplane expression uses the shear modulus instead. The largest normalized reaction imbalance across the reported comparisons is 5.915 × 10\textsuperscript{-15}. Such near-machine-precision equilibrium is a useful implementation check, but it does not measure physical modelling error.
+
+\begin{center}\includegraphics[width=\linewidth,height=3.55in,keepaspectratio]{RESEARCH_FIGURES/S07_crack_mode_stresses.png}\\{\small Figure 3. Mid-thickness adjacent element layer of three actual SOLID185 solutions. E=3.4GPa, nu=0.35; active K=0.4213MPa sqrt(m); exact leading-field displacements on cylinder and ends. Undeformed coordinates; no capsule. Separate signed color scales; element means, not nodal peaks. Numerical benchmarks only.}\end{center}
+The signed stress fields are extracted from the mid-thickness adjacent element layer on undeformed coordinates. Different stress components require separate colour scales and units. Crack-tip element means are not failure loads. The one-mesh mixed-mode results confirm linear superposition within the imposed benchmark but cannot establish mixed-mode mesh convergence or crack-path prediction. No numerical result in this section demonstrates capsule rupture.
+
+The maximum normalized K discrepancy and the J discrepancy answer different questions. In particular, decreasing J error does not prove that all local stress fields are converged. The inherited five-percent software criterion is retained in the historical audit, but it is not adopted here as an experimentally justified publication threshold.
+
+\clearpage
+\section*{7. Intact spherical core–shell stress analysis}
+The separate bonded capsule-cell benchmark uses outer radius 20.14 µm, inner radius 17.76 µm and shell thickness 2.38 µm. Its diameter is 40.28 µm, distinct from the 180 µm CFD demonstration. Shell E = 3.12 GPa and ν = 0.37, matrix E = 3.4 GPa and ν = 0.35, and liquid-core bulk modulus 1.5 GPa are conditional verification inputs. The PMMA modulus provenance does not make the entire fixture a measured target formulation. The finite cell is axisymmetric and is not a periodic homogenization RVE.
+
+\begin{center}\includegraphics[width=\linewidth,height=3.55in,keepaspectratio]{RESEARCH_FIGURES/S02_S03_S06_intact_shell.png}\\{\small Figure 4. Axisymmetric intact bonded shell, outer radius20.14µm, inner17.76µm; E\_shell3.12GPa and nu0.37 are conditional fixture inputs. Actual hydrostatic plus deviatoric MAPDL element-mean tensors. Matrix3.4GPa/0.35. Core pressure-volume closure; negative gauge pressure and unknown cavitation limit restrict physical applicability. Deformation scale1; geometry is undeformed.}\end{center}
+\begin{tabularx}{\linewidth}{X|X|X|X}
+Mesh level & Displacement L2 error (\%) & Stress RMS error (\%) & Core-pressure error (\%)\\
+0 & 0.033345 & 0.050559 & 0.037552\\
+1 & 0.006335 & 0.017527 & 0.006450\\
+2 & 0.002572 & 0.009794 & 0.001617\\
+\end{tabularx}
+The finest comparison gives a displacement L2 discrepancy of 0.002572\%, a stress-tensor RMS discrepancy of 0.009794\% and a core-pressure discrepancy of 0.001617\%. These are matched-field numerical comparisons. They support the elastic implementation under its prescribed assumptions, but not a calibrated rupture criterion or a thin-shell approximation for arbitrary crack contact.
+
+The analytical core gauge pressure is approximately −7.317 MPa. Initial absolute pressure and a cavitation criterion have not been established. A liquid subjected to that state may violate the assumed intact linear bulk response. Accordingly, excellent mathematical agreement is reported together with an unresolved physical-admissibility gate. This pressure limitation prevents presenting the benchmark as a demonstrated mechanically attainable capsule loading state.
+
+\clearpage
+\section*{8. ANSYS Fluent methodology}
+CFD01 is a separate fixed-wall, finite-inventory demonstration. The 2D fluid domain consists only of the circular core cavity, a prescribed right shell opening, a 200 µm-long crack of nominal aperture 10 µm, and a prescribed 20 µm-wide left gas-access opening. Matrix and shell boundaries are represented geometrically; the entire epoxy rectangle is not a fluid region. Rupture topology was prescribed and was not transferred from a Mechanical failure calculation.
+
+\begin{tabularx}{\linewidth}{X|X|X}
+Property or setting & Recorded value & Evidence status\\
+Outer diameter; shell thickness & 180 µm; 1.8 µm & Geometry demonstration defaults\\
+Crack aperture; effective depth & 10 µm; 117.6 µm & Prescribed; 2D inventory convention\\
+Liquid density; dynamic viscosity & 970 kg/m\textsuperscript{3}; 0.004 Pa·s & Assigned hydrodynamic fixture\\
+Surface tension; intended angle & 0.032 N/m; 60° & Assigned; not target wetting measurements\\
+Phases and walls & Air/liquid VOF; fixed no-slip walls & Native case setup\\
+Boundary liquid supply & No liquid inlet; gas-only backflow & Native report definitions retained\\
+L0; L1 time step & 25 ns; 5 ns & Different meshes; not isolated spatial study\\
+\end{tabularx}
+\begin{center}\includegraphics[width=\linewidth,height=3.55in,keepaspectratio]{RESEARCH_FIGURES/P04_native_geometry_mesh.png}\\{\small Figure 5. CFD01\_L0\_A07 actual triangular fluid mesh and initial phase distribution. Only the circular cavity, prescribed openings and crack are fluid; matrix and shell are fixed boundary context, not fluid-filled solids. Coordinates in micrometres; 16,519 triangular cells. Liquid is initially confined to the capsule core.}\end{center}
+The pressure-based transient laminar calculation uses Fluent 2026 R1 in double precision on CPU. Native setup snapshots retain the surface-tension, wall-adhesion, interface and solution settings. At initialization the core alone contains liquid; the openings and crack contain gas. The initial mesh-integrated liquid volume is 2.874008575 × 10\textsuperscript{-12} m\textsuperscript{3}, approximately 0.00145\% below the analytic sphere-equivalent inventory because of discretized geometry and initialization. Native data, fields and transcripts are retained at multiple physical times.
+
+\clearpage
+\section*{9. Fluent results: limited entry and inventory}
+\begin{center}\includegraphics[width=\linewidth,height=3.55in,keepaspectratio]{RESEARCH_FIGURES/P05_native_VOF_neck.png}\\{\small Figure 6. CFD01\_L0\_A07: six saved Fluent cell-volume-fraction fields at the prescribed opening; x=90 µm is the outer shell radius. Flat cell values; no interpolation. This is a fixed-wall, prescribed-rupture demonstration, not computed fracture.}\end{center}
+The completed L0 run advances 1,200 steps at 25 ns to 30 µs and retains 31 field states, including the initial condition. Liquid enters the prescribed opening, but substantial crack filling is not demonstrated. At 30 µs, the centroid-classified crack liquid volume is 2.0643822 × 10\textsuperscript{-15} m\textsuperscript{3}. Dividing by the defined crack area wh gives 1.755427 µm of fully filled equivalent length; dividing by the complete 200 µm crack volume gives 0.877248\%. The farthest α ≥ 0.5 cell centre lies 3.061635 µm beyond the outer capsule radius. These metrics must not be interchanged.
+
+\begin{center}\includegraphics[width=\linewidth,height=3.55in,keepaspectratio]{RESEARCH_FIGURES/P07_inventory_and_front.png}\\{\small Figure 7. Actual saved CFD01\_L0\_A07 inventory and front metrics, 0–30 µs. Core depletion splits between the crack and other prescribed openings. Volume-equivalent filling and the α≥0.5 cell-front metric are different observables. Global conservation does not establish interface accuracy.}\end{center}
+Core depletion is 4.3157665 × 10\textsuperscript{-15} m\textsuperscript{3}, or approximately 0.1502\% of the initial liquid inventory. Of that amount, 2.2513843 × 10\textsuperscript{-15} m\textsuperscript{3} is assigned to the other openings, including the prescribed gas-access region. Thus loss from the core is not synonymous with useful delivery into the crack. The largest absolute global inventory change is about 1.23 × 10\textsuperscript{-12} of the initial value, consistent with the recorded zero net external liquid supply. The original 4 µm equivalent-entry screen remains failed.
+
+\clearpage
+\section*{10. Quantitative root-cause investigation}
+\begin{center}\includegraphics[width=\linewidth,height=3.55in,keepaspectratio]{RESEARCH_FIGURES/P06_native_pressure_speed_VOF.png}\\{\small Figure 8. CFD01\_L0\_A07, t=30 µs. Actual Fluent element fields in the prescribed opening. Speed is localized and is not a measurement of net liquid flux. Independent field units and colour scales are shown.}\end{center}
+A new reduction independently integrates the actual triangular cells. Clipping every triangle at the crack boundary x = 90 µm, rather than classifying its full area by its centre, gives 1.9865741 × 10\textsuperscript{-15} m\textsuperscript{3} at 30 µs: 3.769\% below the historical crack-inventory estimate. This calculation treats the saved α as cell-constant and does not reconstruct an unresolved subcell interface. Its equivalent length is approximately 1.6893 µm. The correction changes the reported metric but cannot explain the much larger difference between L0 and the refined diagnostic.
+
+Phase-area-weighted pressure diagnostics use explicitly defined regions. At 30 µs the circular-core liquid mean is −1,772.02 Pa and the crack-gas mean is −4.52 Pa. In near-opening slices, the core-liquid mean for 80 ≤ x < 88.2 µm and |y| ≤ 5 µm is −1,728.65 Pa, while the gas mean for 90 ≤ x < 100 µm is −23.25 Pa. These spatial means include different phases and interfacial geometry. They are not an effective pressure drop divided by a measured liquid throughput, nor a pointwise Laplace-jump measurement.
+
+For a fully wetted ideal 10 µm slit, 2γ cosθ/h = 3,200 Pa. A uniform 1.8 µm-long neck of the same aperture would have resistance approximately 7.35 × 10\textsuperscript{11} Pa·s/m\textsuperscript{3}. This is only a scale estimate: entrance curvature, partially wetted cross-section, contact-line pinning and local discretization invalidate treating it as the measured neck resistance. Neither pressure means nor a localized speed maximum establish net liquid delivery.
+
+Native phase-resolved face flux through the rupture neck remains unavailable in the exported cell fields. Two bounded read-only requests were blocked by the existing Windows heavy-solver lock before Fluent launch. The safeguard was preserved. Consequently, no inventory derivative is mislabelled as native face flux, and no conclusive hydraulic/pinning root cause is claimed. The retained wall value is π/3; intended 60° was not changed. A setting-specific state\_with\_units readback remains required before concluding that a units defect exists.
+
+\clearpage
+\section*{11. Numerical verification and remaining tests}
+\begin{center}\includegraphics[width=\linewidth,height=3.55in,keepaspectratio]{RESEARCH_FIGURES/P08_CFD_numerical_sensitivity.png}\\{\small Figure 9. Completed native runs compared at common physical times. Left: grid, time step and partition changed together, so this is not an isolated spatial convergence study. Right: same L1 mesh and two CPUs; only 5 ns versus 7.5 ns time steps. Two time-step levels do not establish an asymptotic order or GCI.}\end{center}
+At 10 µs, the completed L0 and L1 records contain 6.13659 × 10\textsuperscript{-16} and 2.67385 × 10\textsuperscript{-17} m\textsuperscript{3} of crack liquid, respectively. Grid, time step and partition changed in that comparison; it is therefore a combined diagnostic, not controlled spatial convergence. For the same L1 mesh and two CPUs, 5 ns and 7.5 ns give 1.5237004 × 10\textsuperscript{-17} and 1.5259921 × 10\textsuperscript{-17} m\textsuperscript{3} at 9 µs, a relative difference of 0.150410\%. Two time steps do not establish observed order, an asymptotic regime or GCI.
+
+\begin{center}\includegraphics[width=\linewidth,height=3.55in,keepaspectratio]{RESEARCH_FIGURES/P03_structural_mesh_errors.png}\\{\small Figure 10. Actual MATLAB reductions of native ANSYS CINT outputs for three fixed-crack meshes per pure mode; central crack-front node and contours 3–6. Mode II/III K errors are not monotonic; no GCI is claimed. This benchmark contains no capsule.}\end{center}
+The later L1 continuation CFD01\_L1\_A04 was intended to reach 16 µs but stopped at step 2340 for nonlinear nonconvergence. Its last saved state is step 2320 at 11.6 µs. It is a failed continuation, not a completed convergence level. A defensible next study must compare meshes at identical time step, physical end time and solver controls; the temporal sequence must separately fix the mesh. Interface treatment, curvature evaluation and contact-line assumptions should then be varied one at a time, retaining physical properties.
+
+The ideal planar Washburn relation x\textsuperscript{2} = hγcosθ t/(3μ) follows from slit Poiseuille flow, a static wetting angle and constant reservoir pressure [6]. It predicts 20 µm at 30 µs for this assigned fluid. This is a separate ideal reference, not the exact solution of the cavity/neck/vent problem and not evidence that Fluent is necessarily wrong. Surface-force discretization [7], finite inventory, dynamic wetting and gas geometry require independent assessment. Global mass conservation is necessary but insufficient to establish transport accuracy.
+
+\clearpage
+\section*{12. Limitations and conclusions}
+The local audit identifies 39 publication records and text derivatives, but only seven recovered original PDFs in the audited subset. The draft therefore does not claim a complete, original-page review of 39 papers. Paper applicability is formulation-specific; PMMA/n-octadecane capsules, PMMA/DCPD fibres and UF/epoxy solvent capsules are not interchangeable target materials. No measured target wetting law, shell-failure population, catalyst formulation or healed-interface law has been established.
+
+The work demonstrates genuine, reproducible elastic cross-verification for fixed cracks and an intact capsule, plus an executed finite-cavity VOF diagnostic. It does not demonstrate crack growth, shell rupture, coupled Mechanical-to-Fluent geometry transfer, curing or mechanical recovery. The principal transport finding is limited entry with unresolved spatial sensitivity. The 4 µm screen remains failed; its value is a historical screening choice, not a physically guaranteed attainable target. No physical-parameter tuning was used to improve it.
+
+Before predictive claims, the priorities are native neck face-flux readback, units-aware wall-angle verification, controlled spatial/time studies and compatible experimental measurements. Experimental validation is not established. The professor-review value of the present draft is the transparent separation of verified computation, conditional modelling and missing physical evidence.
+
+\section*{Data availability and reproducibility}
+All reported numerical values map to the accompanying RESULT\_EVIDENCE\_LEDGER.csv and comparison workbook. Native cases remain in the existing project; the paper package contains source hashes, reduction scripts, figures and run identifiers. No raw solver evidence was overwritten. Author affiliation, funding and author-contribution declarations require the researcher’s confirmation before submission. This is a review draft, not a submission-ready claim of validated healing.
+
+\section*{References}
+[1] White SR et al. Autonomic healing of polymer composites. Nature 409, 794–797 (2001). doi:10.1038/35057232. Mechanistic background; original full text not newly re-reviewed here.
+
+[2] McDonald SA, Coban SB, Sottos NR, Withers PJ. Tracking capsule activation and crack healing in a microcapsule-based self-healing polymer. Scientific Reports 9, 17773 (2019). doi:10.1038/s41598-019-54242-7.
+
+[3] Peng G, Sun Y, Dou G, Hu Y, Jiang W, Zhang T. Microcompression Method for Determining the Size-Dependent Elastic Properties of PMMA Microcapsules Containing n-Octadecane. Langmuir 36, 5176–5185 (2020). doi:10.1021/acs.langmuir.0c00399. Quantitative extraction provisional; original source-page review pending.
+
+[4] Stajcic I et al. Poly(Methyl Methacrylate)-Based Core-Shell Electrospun Fibers: Structural and Morphological Analysis. Coatings 15, 727 (2025). doi:10.3390/coatings15060727.
+
+[5] Madbouly S, Doll SR, Boomer KD, Swanberg DJ. Influence of Grubbs Catalyst Concentration on the Rheokinetics, Mechanical, and Thermomechanical Properties of Dicyclopentadiene-Based Networks. ACS Omega 10, 63359–63368 (2025). doi:10.1021/acsomega.5c09864.
+
+[6] Washburn EW. The Dynamics of Capillary Flow. Physical Review 17, 273–283 (1921). doi:10.1103/PhysRev.17.273. The planar-slit adaptation is derived in this manuscript.
+
+[7] Brackbill JU, Kothe DB, Zemach C. A continuum method for modeling surface tension. Journal of Computational Physics 100, 335–354 (1992). doi:10.1016/0021-9991(92)90240-Y.
+
+[8] Ansys. PyFluent documentation: Physical quantities and units. https://fluent.docs.pyansys.com/version/stable/user\_guide/units.html. API interpretation checked against installed source; specific wall-angle readback pending.
+
+\end{document}

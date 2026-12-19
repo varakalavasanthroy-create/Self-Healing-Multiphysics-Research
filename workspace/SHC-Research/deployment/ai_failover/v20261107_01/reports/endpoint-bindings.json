@@ -1,0 +1,31 @@
+{
+  "observed": [
+    {
+      "address": "127.0.0.1",
+      "port": 20128,
+      "pid": 34780
+    },
+    {
+      "address": "127.0.0.1",
+      "port": 11434,
+      "pid": 36420
+    },
+    {
+      "address": "127.0.0.1",
+      "port": 5678,
+      "pid": 9972
+    },
+    {
+      "address": "127.0.0.1",
+      "port": 20130,
+      "pid": 36384
+    },
+    {
+      "address": "127.0.0.1",
+      "port": 4200,
+      "pid": 23612
+    }
+  ],
+  "all_expected_loopback": true,
+  "note": "psutil reports NONE for some listening states on this Windows build; bound endpoints identified using empty remote addresses and independent HTTP probes."
+}

@@ -1,0 +1,70 @@
+{
+  "version": "26.1.0.3346908 (R2026a) Update 5",
+  "target": "Original G01 epoxy and PMMA capsule",
+  "nominal_matrix_E_Pa": 3.4E+9,
+  "nominal_matrix_nu": 0.35,
+  "plane_strain_Eprime_Pa": 3.8746438746438742E+9,
+  "tensile_strength_proxy_Pa": [
+    3.5E+7,
+    3.9E+7,
+    4.3E+7
+  ],
+  "cohesive_law": {
+    "sigma_n_Pa": 3.9E+7,
+    "delta_end_m": 4.0036764705882355E-6,
+    "alpha": 2.5E-5,
+    "delta_peak_m": 1.000919117647059E-10,
+    "normal_stiffness_Pa_per_m": 3.8964187327823686E+17,
+    "fracture_energy_J_m2": 78.0716911764706,
+    "analytical_traction_area_J_m2": 78.0716911764706,
+    "C1_to_C5": [
+      3.9E+7,
+      4.0036764705882355E-6,
+      -3.9E+7,
+      4.0036764705882355E-6,
+      2.5E-5
+    ],
+    "tangential_rule": "Numerical placeholder under Mode I dominated BILI. Do not infer shear calibration.",
+    "reference_thickness_m": 1E-6,
+    "compliance_fraction_at_reference_thickness": 0.0099441157133464842
+  },
+  "comparator_KIc_Pa_sqrt_m": [
+    510000,
+    550000,
+    590000
+  ],
+  "comparator_Gc_corner_bounds_J_m2": [
+    65.21078571428572,
+    92.562954545454545
+  ],
+  "screen": {
+    "support_separation_m": [
+      1.25E-8,
+      2.5E-8,
+      3.75E-8,
+      5E-8
+    ],
+    "weighted_KI_screen_Pa_sqrt_m": [
+      2361.0945357095165,
+      4722.1890714190331,
+      7083.2836071285492,
+      9444.3781428380662
+    ],
+    "weighted_G_screen_J_m2": [
+      0.0014387818821335484,
+      0.0057551275285341935,
+      0.012949036939201932,
+      0.023020510114136774
+    ],
+    "critical_support_separation_screen_m": [
+      2.7000189545922996E-6,
+      2.9117851471093429E-6,
+      3.1235513396263858E-6
+    ],
+    "characteristic_length_EprimeGc_over_strength_squared_m": 0.00019888231426692964
+  },
+  "meniscus_fixture_pressure_jump_Pa": 1600.0000000000002,
+  "scope": "Same-project conditional matrix comparator. Critical displacement is a screening estimate. Retain 50 nm upper load and the V10 pressure-volume model, no physical onset inference.",
+  "material_doi": "10.1023/B:JMSC.0000016173.73733.dc",
+  "native_reference": "../WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/G01_PMMA_SHELL_SENSITIVITY.json"
+}

@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-16",
+  "account_connectors": [
+    {
+      "name": "GitHub",
+      "connection_verified": true,
+      "probe": "get_profile",
+      "profile_values_retained": false,
+      "project_files_transmitted": false,
+      "permission": {
+        "app_id": "GitHub",
+        "app_name": "GitHub",
+        "status": "found",
+        "global_permission": "Allow low-risk actions",
+        "global_permission_description": "ChatGPT will automatically approve low-risk actions but may deny actions involving sensitive information. Learn more",
+        "app_permission": "Use my default",
+        "app_permission_description": "GitHub follows your default ChatGPT app permission setting."
+      }
+    },
+    {
+      "name": "Gmail",
+      "connection_verified": true,
+      "probe": "get_profile",
+      "profile_values_retained": false,
+      "project_files_transmitted": false,
+      "permission": {
+        "app_id": "Gmail",
+        "app_name": "Gmail",
+        "status": "found",
+        "global_permission": "Allow low-risk actions",
+        "global_permission_description": "ChatGPT will automatically approve low-risk actions but may deny actions involving sensitive information. Learn more",
+        "app_permission": "Use my default",
+        "app_permission_description": "Gmail follows your default ChatGPT app permission setting."
+      }
+    }
+  ],
+  "local_runtime_probes": [
+    {
+      "name": "node_repl",
+      "status": "TESTED",
+      "read_only": true
+    },
+    {
+      "name": "headroom",
+      "status": "TESTED_DEGRADED",
+      "MCP_stats_responded": true,
+      "proxy_status": "UNREACHABLE_127.0.0.1_8787"
+    }
+  ],
+  "session_tool_family_counts": {
+    "codex_app": 57,
+    "canva": 43,
+    "codex": 3,
+    "github": 89,
+    "gmail": 21,
+    "hotline": 1,
+    "pets": 11,
+    "plugin": 6,
+    "safety": 5,
+    "search": 1,
+    "sider": 20,
+    "sites": 25,
+    "steer": 4,
+    "headroom": 3,
+    "node_repl": 3
+  },
+  "source": "Current-session tool declarations and read-only probes; advertised capabilities alone do not establish installed/connected state"
+}

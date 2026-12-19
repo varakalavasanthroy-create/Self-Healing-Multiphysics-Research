@@ -1,0 +1,324 @@
+{
+  "scope": "Same straight-vent stationary reference. Native CFF face variables and pressure are snapshots.",
+  "start": {
+    "time_s": 0.0,
+    "residual_history": null,
+    "CFF_face_diagnostics": {
+      "interior": {
+        "SV_FLUX": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "SV_VFLUX": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "SV_VFLUX_M1": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "solid_wall": {
+        "SV_FLUX": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "SV_VFLUX": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "SV_VFLUX_M1": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "face_velocity_dot_outward_area": {
+          "signed_kinematic_volume_rate_m2_s": 0.0,
+          "L1_kinematic_volume_rate_m2_s": 0.0
+        }
+      },
+      "gas_vent": {
+        "SV_FLUX": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "SV_VFLUX": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "SV_VFLUX_M1": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "face_velocity_dot_outward_area": {
+          "signed_kinematic_volume_rate_m2_s": 0.0,
+          "L1_kinematic_volume_rate_m2_s": 0.0
+        }
+      },
+      "crack_exit": {
+        "SV_FLUX": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "SV_VFLUX": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "SV_VFLUX_M1": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "face_velocity_dot_outward_area": {
+          "signed_kinematic_volume_rate_m2_s": 0.0,
+          "L1_kinematic_volume_rate_m2_s": 0.0
+        }
+      }
+    },
+    "mixed_curvature_samples": 57,
+    "mixed_wall_curvature_samples": 10,
+    "fraction_squared_curvature_error_within_1p5um_of_wall": 0.17543859649122806,
+    "native_phi_cell_arrays": {
+      "CFF_CAS_SHA256": "d7877d139d8af7cb4ca08eab32e70e5d8ccec5a718e4208138f037d37903a685",
+      "CFF_DAT_SHA256": "ef088f65197560fd3a4e033938f53b64440cd2e8c3ec0e4dc1c311741fc2f0a1",
+      "NPZ_SHA256": "4e4c692b0f0bc9529681347d5292b84e4658e37105899aca7d035e12d2645496"
+    }
+  },
+  "end": {
+    "time_s": 1.5e-09,
+    "residual_history": {
+      "iteration": 37,
+      "continuity_raw_history_column": 9.479209428460348e-12,
+      "saved_global_continuity_scale": 1.00231568998284e-06,
+      "scaled_continuity": 9.457309232206706e-06,
+      "history_initial_five_max_raw": 1.00231568998284e-06
+    },
+    "CFF_face_diagnostics": {
+      "interior": {
+        "SV_FLUX": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "SV_VFLUX": {
+          "nonzero": 22046,
+          "native_order_net": 4.132622587677348e-08,
+          "native_order_L1": 8.608323602768279e-07,
+          "native_min_max": [
+            -1.8542376474341153e-08,
+            2.0618642695737334e-08
+          ]
+        },
+        "SV_VFLUX_M1": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "solid_wall": {
+        "SV_FLUX": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "SV_VFLUX": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "SV_VFLUX_M1": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "face_velocity_dot_outward_area": {
+          "signed_kinematic_volume_rate_m2_s": 0.0,
+          "L1_kinematic_volume_rate_m2_s": 0.0
+        }
+      },
+      "gas_vent": {
+        "SV_FLUX": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "SV_VFLUX": {
+          "nonzero": 15,
+          "native_order_net": 1.9738473886137e-12,
+          "native_order_L1": 1.4958010335437343e-10,
+          "native_min_max": [
+            -1.0067680651552748e-11,
+            2.1375393871457505e-11
+          ]
+        },
+        "SV_VFLUX_M1": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "face_velocity_dot_outward_area": {
+          "signed_kinematic_volume_rate_m2_s": 1.8181942463144029e-12,
+          "L1_kinematic_volume_rate_m2_s": 1.4973575649667276e-10
+        }
+      },
+      "crack_exit": {
+        "SV_FLUX": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "SV_VFLUX": {
+          "nonzero": 8,
+          "native_order_net": -1.9909143986364903e-12,
+          "native_order_L1": 1.9909143986364903e-12,
+          "native_min_max": [
+            -2.5121470852983214e-13,
+            -2.431958068485331e-13
+          ]
+        },
+        "SV_VFLUX_M1": {
+          "nonzero": 0,
+          "native_order_net": 0.0,
+          "native_order_L1": 0.0,
+          "native_min_max": [
+            0.0,
+            0.0
+          ]
+        },
+        "face_velocity_dot_outward_area": {
+          "signed_kinematic_volume_rate_m2_s": -1.9957709998055623e-12,
+          "L1_kinematic_volume_rate_m2_s": 1.9957709998055623e-12
+        }
+      }
+    },
+    "mixed_curvature_samples": 57,
+    "mixed_wall_curvature_samples": 10,
+    "fraction_squared_curvature_error_within_1p5um_of_wall": 0.8982023412973541,
+    "native_phi_cell_arrays": {
+      "CFF_CAS_SHA256": "36b1f42d9b604e7a918b94f8dd49cb1706295804544c79149a79b54c5b30c831",
+      "CFF_DAT_SHA256": "e53b0a43dd995a5de823bbc1648adc7672b9e0bb98198ae457892b9182528c6f",
+      "NPZ_SHA256": "c231d5b461169d574006ded6ee2cda2b4b3e6b821f8447591305d776faa747bc"
+    }
+  },
+  "native_field_changes": {
+    "alpha": {
+      "identical": true,
+      "max_absolute_change": 0.0
+    },
+    "net_mass_flux": {
+      "identical": true,
+      "max_absolute_change": 0.0
+    },
+    "liquid_net_flux": {
+      "identical": true,
+      "max_absolute_change": 0.0
+    },
+    "gas_net_flux": {
+      "identical": true,
+      "max_absolute_change": 0.0
+    },
+    "density": {
+      "identical": true,
+      "max_absolute_change": 0.0
+    },
+    "velocity_m_s": {
+      "identical": false,
+      "max_absolute_change": 0.022012959013776826
+    },
+    "pressure_Pa": {
+      "identical": false,
+      "max_absolute_change": 3156.9673897083194
+    }
+  },
+  "interpretation": "SV_VFLUX is a separate mixture face field, while SV_FLUX is the mass-flux storage exposed by the native phase sampler. Face-speed dot outward area is a reconstructed kinematic volume rate. None supplies a documented time-integrated per-phase VOF flux from the internal advection update."
+}

@@ -1,0 +1,3 @@
+Increment v20261118_06C4_02; 2026-11-18T07:29:50.942840+00:00. Native source/manifests: SOURCE_MANIFEST.json, NATIVE_MATRIX_EXPORTS/*/SOURCE_PINS.json. This increment exports saved matrices; it does not re-solve models. Experimental validation NONE.
+
+This increment runs only2native AUX2 export processes. Their actual decks,logs,checksums and mapping/matrix files are in ../NATIVE_MATRIX_EXPORTS/A01 and A02. They contain NO SOLVE.8prior finite-element solves and2prior POST1 probes are retained under ../baseline/Stage6C4 and are not counted as current executions. No capsule or CFD simulation was launched.

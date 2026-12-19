@@ -1,0 +1,12 @@
+scope,status,observed,admission_evidence
+Original Gate 6A,REJECTED,"Frozen full-patch errors exceed 5% on all three norms",DETERMINISTIC_GATE_READBACK.json
+V09 raw strict gap aggregate,FAILED,"Unloaded gap roundoff -2.66e-29 m and four loaded states certified",MECHANICAL_REFERENCE_GAP_CLASSIFICATION.json
+V09 Mechanical automation metadata,RECOVERED,"Partial metadata JSON. Pinned native preview independently audited before dispatch.",MECHANICAL_V09_PRE_SOLVE_RECEIPT.json
+V09 native solver warnings,RETAINED,"Inactive shape check and sparse pivoting",G01_Mode_I_V09_files/dp0/SYS-1/MECH/solve.out
+Target epoxy and shell calibration,BLOCKED,"Generic modeling assignments and conditional references lack target genealogy and physical calibration",MATERIAL_FRACTURE/MATERIAL_PROPERTY_TRACEABILITY_V09.csv
+Physical cavity phase state,BLOCKED,"Initial gas, pressure, and nuclei unmeasured. Multiple numerical alternatives remain conditional.",MATLAB_VAPOR_EQUILIBRIUM.json
+Pointwise fracture and growth,BLOCKED,"Finite-window interaction agrees but pointwise field and physical fracture law remain unqualified",MECHANICAL_V09_NATIVE_50NM_FRACTURE.json
+V09 Fluent force correction,REJECTED,"Native pressure and continuity pass. Wall force imbalance increases 5.65%.",FLUENT_FORCE_BALANCE/FLUENT_A03_ADMISSION.json
+A03,BLOCKED_BEYOND_15NS,"Accepted checkpoint and case/data file hashes verified",FLUENT_FORCE_BALANCE/A03_ACCEPTED_FORCE_READBACK.json
+Rupture and coupled production,BLOCKED,"No calibrated or predicted breach and connectivity",SCIENTIFIC_ADMISSION_STATUS.json
+Experimental validation,NONE,"No independent target specimen evidence",SCIENTIFIC_ADMISSION_STATUS.json

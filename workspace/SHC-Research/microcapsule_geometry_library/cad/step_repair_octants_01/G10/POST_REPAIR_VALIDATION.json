@@ -1,0 +1,58 @@
+{
+  "case": "G10",
+  "revision": "step_repair_octants_01",
+  "software": "4.15.2",
+  "date_utc": "2026-11-09T13:43:02.770548+00:00",
+  "parameters_unchanged": true,
+  "roundtrips": {
+    "Mechanical": {
+      "pass": true,
+      "body_count": 50,
+      "max_relative_body_volume_error": 5.187850926624549e-09,
+      "max_centroid_shift_mm": 7.875853787924319e-10,
+      "volume_relative_tolerance": 2e-06,
+      "centroid_tolerance_mm": 1e-06
+    },
+    "Fluent": {
+      "pass": true,
+      "body_count": 1,
+      "max_relative_body_volume_error": 3.274971405176075e-10,
+      "max_centroid_shift_mm": 5.638638539966501e-11,
+      "volume_relative_tolerance": 2e-06,
+      "centroid_tolerance_mm": 1e-06
+    }
+  },
+  "files": {
+    "Mechanical": {
+      "path": "cad/step_repair_octants_01/G10/G10_Mechanical.step",
+      "sha256": "0962b8cfac8ddab6feabbaad8830dcbdc68807985ddaa4914050c5f899c8fee2"
+    },
+    "Fluent": {
+      "path": "cad/step_repair_octants_01/G10/G10_Fluent.step",
+      "sha256": "d3c39042eb8c1d348a26ac1063ab83e125ddb77015298ec45a1b640a503ff68a"
+    }
+  },
+  "analytic_region_volume_relative_errors": {
+    "CAPSULE_CORE": 4.1546366347233743e-10,
+    "CAPSULE_SHELL": 9.394748836655253e-07,
+    "MATRIX_EPOXY": 1.0178612297462308e-07
+  },
+  "analytic_reference_pass": true,
+  "core_inventory_relative_error": 4.1546366347233743e-10,
+  "fluid_connected_components": 1,
+  "legacy_numeric_comparison": {
+    "initial_combined_status_preserved": "ROUNDTRIP_PASS",
+    "region_relative_errors": {
+      "MATRIX_EPOXY": 1.0640256846716767e-06,
+      "CAPSULE_SHELL": 9.394748843316592e-07,
+      "CAPSULE_CORE": 4.1546366347233743e-10
+    },
+    "fluid_relative_error": 3.147122717983564e-08,
+    "within_original_2ppm_gate": true
+  },
+  "roundtrip_pass": true,
+  "legacy_equivalence": "NUMERIC_COMPATIBILITY_CHECKS_PASS",
+  "status": "ROUNDTRIP_AND_ANALYTIC_PASS",
+  "ANSYS_import": "NOT_TESTED_FOR_REPAIRED_FILES",
+  "solver_executed": false
+}

@@ -1,0 +1,10 @@
+import os
+
+for key,system in (("PRISM",prism_v2),("HERTZ",hertz_v2)):
+    model=system.GetContainer(ComponentName="Model")
+    model.SendCommand(Language="Python",Command=
+        "stage_path=%r; case_label=%r; execfile(%r)" % (v2,key,os.path.join(v2,"solve_in_mechanical.py")))
+    Save(Overwrite=True)
+project_archive=os.path.join(v2,"Stage6_Workbench_V02.wbpz")
+if not os.path.exists(project_archive):
+    Archive(FilePath=project_archive,IncludeExternalImportedFiles=True,IncludeSkippedFiles=True,IncludeUserFiles=True)

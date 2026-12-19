@@ -1,0 +1,49 @@
+{
+  "transient_formulation": "unsteady-1st-order",
+  "p_v_coupling": "PISO",
+  "attempts": [
+    {
+      "name": "restart_01_failed",
+      "accepted": false,
+      "step": 11,
+      "time_s": 1.65e-08,
+      "last_iteration": 996,
+      "iteration_delta": 400,
+      "residuals": [
+        1.6678e-05,
+        9.9184e-09,
+        9.1975e-09
+      ],
+      "terminal_converged_marker": false,
+      "passed": false
+    }
+  ],
+  "outlet_flux": {
+    "accepted": {
+      "gas_vent": {
+        "mixture": -3.949400477069846e-08,
+        "liquid": 0.0,
+        "gas": -3.949400477069846e-08
+      },
+      "crack_exit": {
+        "mixture": 3.949400364488725e-08,
+        "liquid": 0.0,
+        "gas": 3.949400364488725e-08
+      }
+    },
+    "restart_01_failed": {
+      "gas_vent": {
+        "mixture": -3.949400477069846e-08,
+        "liquid": 0.0,
+        "gas": -3.949400477069846e-08
+      },
+      "crack_exit": {
+        "mixture": 3.949400364488725e-08,
+        "liquid": 0.0,
+        "gas": 3.949400364488725e-08
+      }
+    }
+  },
+  "three_grid_verified": false,
+  "timestep_verified": false
+}

@@ -1,0 +1,624 @@
+{
+  "schema_version": 1,
+  "path_base": "SHC-Research",
+  "files": [
+    {
+      "path": "config/matlab18_target_inputs.template.json",
+      "bytes": 1716,
+      "sha256": "27e8460a1c64291f9066f9c08234bc1b76751e38bb8c115eab47c9d966512142",
+      "scope": "V11 material basis"
+    },
+    {
+      "path": "imports/analytical-9e20085dd0f6/research/PAPER_BY_PAPER_EXTRACTION/F22_B_JMSC.0000016173.73733.dc.pdf.md",
+      "bytes": 31926,
+      "sha256": "00a419664404004fd19573e75cc70a980fe2ace89de535e0e91fa6fb7ceebdf4",
+      "scope": "V11 material basis"
+    },
+    {
+      "path": "models/analytical-v1/engineering_enhancement/framework/formulation/open_formulation.json",
+      "bytes": 827,
+      "sha256": "dd62869f3cba8e9fbf35bedf8280025b136379f224613e9eebbed13d57d38636",
+      "scope": "V11 material basis"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02/FLUENT_PRESSURE_AMG_PROBE/accepted_step_10.cas.h5",
+      "bytes": 930468,
+      "sha256": "86de8624b97aeab884e5fd2df0e7e7c291bec6738544026ffe805f753f54f127",
+      "scope": "Historical Fluent checkpoint and fixture"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v02/FLUENT_PRESSURE_AMG_PROBE/accepted_step_10.dat.h5",
+      "bytes": 1870685,
+      "sha256": "7cd2707a04b1e844959cdceb96dd22846886555668ea84cf50f12c6a231591fd",
+      "scope": "Historical Fluent checkpoint and fixture"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04/A03_CSS_PROBE_01/baseline.npz",
+      "bytes": 823129,
+      "sha256": "e5f69666ce5d8e5503799aed5ed57fc789605c1b2c486defb247abaf13d4e601",
+      "scope": "Historical Fluent checkpoint and fixture"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04/A03_CSS_PROBE_01/native.trn",
+      "bytes": 48808,
+      "sha256": "c481d236731d77919b9c783285d62cad0f87f6d56fdb65ef651b9e0d3b9d6b1f",
+      "scope": "Historical Fluent checkpoint and fixture"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04/A03_CSS_PROBE_01/step_11_failed.cas.h5",
+      "bytes": 931062,
+      "sha256": "f5b28893d218db9d296459e3df588ce140b1ce7b4c03b2d0fe0f555403463e2d",
+      "scope": "Historical Fluent checkpoint and fixture"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04/A03_CSS_PROBE_01/step_11_failed.dat.h5",
+      "bytes": 1886024,
+      "sha256": "76327846715f01a9ca59b5c26b9c7be0b70ba072ad1f29904bfd9ccc33388d49",
+      "scope": "Historical Fluent checkpoint and fixture"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04/A03_CSS_PROBE_01/step_11_failed.npz",
+      "bytes": 822974,
+      "sha256": "ea2d8d68d9f9499874d61ffe105a2f28448a192ffc4fb1a35b41d6dc017dab57",
+      "scope": "Historical Fluent checkpoint and fixture"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v05/G01_ALONG_FRONT_WINDOW_SUMMARY.json",
+      "bytes": 1337,
+      "sha256": "883ed3afc74e21fde4d32a00c39f15329aebc8a0a99c60d33c4111acb9120a5e",
+      "scope": "Stationary Mode I admission"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v05/G01_L1_AREA_PLAN.json",
+      "bytes": 4511,
+      "sha256": "cf1398f0c06521b15e7056f52a2b5bc6b68370a2b98c1eb895c01fdc221f8b9a",
+      "scope": "Stationary Mode I admission"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v05/G01_L1_NATIVE_AREA.json",
+      "bytes": 14311,
+      "sha256": "a921487298b4c687b00b1cf102419821075d025816d27933ed170f77cd4cad32",
+      "scope": "Stationary Mode I admission"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v05/MODE_I_ADMISSION_BASIS.md",
+      "bytes": 4631,
+      "sha256": "7a193b9b770b2f2fb116441b148b14d47704acabbec9d2fdfe46f798f9099dab",
+      "scope": "Stationary Mode I admission"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v05/SCIENTIFIC_ADMISSION_STATUS.json",
+      "bytes": 8535,
+      "sha256": "d664f8eb9b7d3f0eca0f8dd373f5dec802b161cc4394dc769756f464638701b0",
+      "scope": "Stationary Mode I admission"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/CASE/endpoint.cas.h5",
+      "bytes": 930635,
+      "sha256": "36b1f42d9b604e7a918b94f8dd49cb1706295804544c79149a79b54c5b30c831",
+      "scope": "Historical Fluent checkpoint and fixture"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/CASE/endpoint.dat.h5",
+      "bytes": 926441,
+      "sha256": "e53b0a43dd995a5de823bbc1648adc7672b9e0bb98198ae457892b9182528c6f",
+      "scope": "Historical Fluent checkpoint and fixture"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/CASE/endpoint.npz",
+      "bytes": 702452,
+      "sha256": "c231d5b461169d574006ded6ee2cda2b4b3e6b821f8447591305d776faa747bc",
+      "scope": "Historical Fluent checkpoint and fixture"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/CASE/initial.cas.h5",
+      "bytes": 930595,
+      "sha256": "d7877d139d8af7cb4ca08eab32e70e5d8ccec5a718e4208138f037d37903a685",
+      "scope": "Historical Fluent checkpoint and fixture"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/CASE/initial.dat.h5",
+      "bytes": 189780,
+      "sha256": "ef088f65197560fd3a4e033938f53b64440cd2e8c3ec0e4dc1c311741fc2f0a1",
+      "scope": "Historical Fluent checkpoint and fixture"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v07/FLUENT_STATIC_VENT_MENISCUS/CASE/initial.npz",
+      "bytes": 351305,
+      "sha256": "4e4c692b0f0bc9529681347d5292b84e4658e37105899aca7d035e12d2645496",
+      "scope": "Historical Fluent checkpoint and fixture"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/CAVITY_INPUTS.json",
+      "bytes": 2701,
+      "sha256": "1b38cc46b4d0d1582d8ed20e110d0ab58c1e6a8b2e1ab45fc96be0c66ce3c0ff",
+      "scope": "V11 material basis"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/FLUENT_FORCE_BALANCE/MODIFIED_PRESSURE_01/endpoint.cas.h5",
+      "bytes": 930411,
+      "sha256": "832bf5bcf981a40f36ff7d1d2ee54a03b03d25f16fe1ae4b436b0cf15e0cf9c0",
+      "scope": "Historical Fluent checkpoint and fixture"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/FLUENT_FORCE_BALANCE/MODIFIED_PRESSURE_01/endpoint.dat.h5",
+      "bytes": 928511,
+      "sha256": "f19cfb7dbd1979adbc1371d8eb7af082351711dff38b70598a8455c12ca8ba6f",
+      "scope": "Historical Fluent checkpoint and fixture"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/FLUENT_FORCE_BALANCE/MODIFIED_PRESSURE_01/endpoint.npz",
+      "bytes": 702841,
+      "sha256": "a1546ee16468b8e74917199d688ecdcb6dd69ec67fa8a6866c9ef5e62bd9c27e",
+      "scope": "Historical Fluent checkpoint and fixture"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/FLUENT_FORCE_BALANCE/MODIFIED_PRESSURE_01/initial.cas.h5",
+      "bytes": 930371,
+      "sha256": "7c0af7ebaa754a1818026641e2edb70fc2645fd5513a2d9d53afc87a954fe879",
+      "scope": "Historical Fluent checkpoint and fixture"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/FLUENT_FORCE_BALANCE/MODIFIED_PRESSURE_01/initial.dat.h5",
+      "bytes": 189798,
+      "sha256": "cbb34cb6649fd8b1796d0799c0398d63346905fced2550f0fe2915797154a2df",
+      "scope": "Historical Fluent checkpoint and fixture"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/MATERIAL_FRACTURE/MATERIAL_REFERENCE_V09.json",
+      "bytes": 5076,
+      "sha256": "9edc9be10e95b09b8d59e403b7325bb59b069cce400955336a41370ac2387062",
+      "scope": "V11 material basis"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/FLUENT_V10_READ_ONLY_GATE.json",
+      "bytes": 9618,
+      "sha256": "428e3c9296582369eda461d27aa1c9f4077afa75f84470203116b957156153ae",
+      "scope": "Historical V10 evidence"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/FULL_NEWTON_RETRY/G01_L0_native_solids.cdb",
+      "bytes": 36881410,
+      "sha256": "1abb739755752b0f12d95e535e64b4504723fc6502fe6d48fd5306eb3325ae58",
+      "scope": "V11 prospective G01 crack topology input"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/FULL_NEWTON_RETRY/G01_Mode_I_V10_files/dp0/SYS-1/MECH/ds.dat",
+      "bytes": 23343052,
+      "sha256": "33bcd6edb9bf85c1b4933b8bd06c6dbaeff70a8055e502717746d6ec0494e0f1",
+      "scope": "Preserved V10 full-Newton result"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/FULL_NEWTON_RETRY/G01_Mode_I_V10_files/dp0/SYS-1/MECH/file.rst",
+      "bytes": 355598336,
+      "sha256": "a44e4b8f935bdeeac6a9dd79d554e627bf36fcabdaf5e6b2f5bfaf2cb3a3a55e",
+      "scope": "Preserved V10 full-Newton result"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/FULL_NEWTON_RETRY/G01_Mode_I_V10_files/dp0/SYS-1/MECH/solve.out",
+      "bytes": 7104992,
+      "sha256": "8d53873fc0a0120fde251908407fb8ec813eda06f9e3c64e40833f9f359895bc",
+      "scope": "Preserved V10 full-Newton result"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/FULL_NEWTON_RETRY/G01_Mode_I_V10_files/dp0/SYS-1/MECH/v09_hydro_readback.csv",
+      "bytes": 679,
+      "sha256": "54863b3d4d4d7fbac6de5e4e868a2ca7733db7c966b2c1fbd34cce463de564ad",
+      "scope": "Preserved V10 full-Newton result"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/G01_Mode_I_V10_files/dp0/SYS-1/MECH/ds.dat",
+      "bytes": 23342980,
+      "sha256": "7b9f16059b6196f09e9c2081d06dfddb23e37751171dd356ee6984138703b09f",
+      "scope": "Preserved V10 rejected attempt"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/G01_Mode_I_V10_files/dp0/SYS-1/MECH/file.rst",
+      "bytes": 157941760,
+      "sha256": "bc319ac7e1e6cb01e2c52d39acc927d9bcebac976d752f045579aea86cad6da1",
+      "scope": "Preserved V10 rejected attempt"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/G01_Mode_I_V10_files/dp0/SYS-1/MECH/file0.err",
+      "bytes": 1257,
+      "sha256": "95b36f3d13ffa57dcfe35a3c3a5f2ab6e7d327d6d1955876ec630442e9641c75",
+      "scope": "Preserved V10 rejected attempt"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/G01_Mode_I_V10_files/dp0/SYS-1/MECH/solve.out",
+      "bytes": 7102703,
+      "sha256": "3c324a07b59de2148f21d6fbc2d4048e0cdfdd53122084cf960039915a602270",
+      "scope": "Preserved V10 rejected attempt"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/G01_PMMA_MODIFIED_NEWTON_FAILURE.json",
+      "bytes": 2021,
+      "sha256": "1c9fb91c47c21e54e7836554b8528abb9ad780a316a953a18d89a7eef29f4578",
+      "scope": "Historical V10 evidence"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/G01_PMMA_SHELL_SENSITIVITY.json",
+      "bytes": 19679,
+      "sha256": "acfa417ae06944a5bd7e3d19e8808e136ead695f8aa18a8971487069a9a47483",
+      "scope": "V11 material basis"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/MATERIAL_DATA/PMMA_PARAMETER_EVIDENCE.csv",
+      "bytes": 9138,
+      "sha256": "b52711673b3dc3b7c87477a5f00197d0e021effda87190e3ab85fa141d282697",
+      "scope": "V11 material basis"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/MECHANICAL_NATIVE_SOLVE.log",
+      "bytes": 671,
+      "sha256": "f6241384dbf15e7237602655f584247ee60171e4e01e95dda4eb3ea40fb1b252",
+      "scope": "Preserved V10 rejected attempt"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/MODE_I_NUMERICAL_ADMISSION.json",
+      "bytes": 2000,
+      "sha256": "e0431c6a031684e3fa0f6fd85bfdec6af2040cb3adb78bffe09937a5930d9f47",
+      "scope": "Historical V10 evidence"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/SCIENTIFIC_ADMISSION_STATUS.json",
+      "bytes": 3205,
+      "sha256": "d8a85a565db4a1d8ae9b03fcded7f03d6a713fcacb7f8357a7f55d33abb224e9",
+      "scope": "Historical V10 evidence"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/UPDATED_240_CASE_REGISTRY.csv",
+      "bytes": 150230,
+      "sha256": "ce6951fa6debd727936a77cdff116b1b76745c411532f6796a4a3d47aaf7dea3",
+      "scope": "Historical V10 evidence"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_FACETS.csv",
+      "bytes": 24657,
+      "sha256": "a18fb962181e93c3806d5061d20c46f1b493c28f4e269f1cf2a32fdf5e986479",
+      "scope": "V11 prospective G01 crack topology input"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_INTERFACE.inp",
+      "bytes": 208448,
+      "sha256": "82078d9ae23dc246063fdf62fd5bbcb387651d79d3934156af827ba99479f1e4",
+      "scope": "V11 prospective G01 crack topology input"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_TOPOLOGY.json",
+      "bytes": 4876,
+      "sha256": "29ebc2dcaeb76360a425a864ca3e7e59f511719a5539f6358629a7213e168c42",
+      "scope": "V11 Workbench cohesive topology"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_WORKBENCH/G01_Cohesive_V11.wbpj",
+      "bytes": 60094,
+      "sha256": "c5c4ae3b4fe86dd38cce25100d0c993641b4e5b6a15849a25ed19a55965c1f62",
+      "scope": "V11 native engineering evidence"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_WORKBENCH/G01_Cohesive_V11.wbpz",
+      "bytes": 284272919,
+      "sha256": "534b8b94e2e6c363b52f816a9addf42daa8e5f5d1518bf72a83ce34d7bd8e0e5",
+      "scope": "V11 native engineering evidence"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_WORKBENCH/G01_Cohesive_V11_files/dp0/SYS-1/MECH/ds.dat",
+      "bytes": 23552462,
+      "sha256": "b4a9ec75f5245d034b43c39ed2985a1e1678ece6b45c2830c6a59b7503eb36b7",
+      "scope": "Verified G01 native cohesive solve"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_WORKBENCH/G01_Cohesive_V11_files/dp0/SYS-1/MECH/file.gst",
+      "bytes": 7799,
+      "sha256": "8eae57610660d005db32b9af66e0f465b3ad2518754e302eb031efae0b23e4a8",
+      "scope": "V11 native engineering evidence"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_WORKBENCH/G01_Cohesive_V11_files/dp0/SYS-1/MECH/file.rst",
+      "bytes": 356450304,
+      "sha256": "1ca391359288cd61598557e3bb2e5772d76e240d9a94d7e35bddd4eb14e30bf4",
+      "scope": "Verified G01 native cohesive solve"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_WORKBENCH/G01_Cohesive_V11_files/dp0/SYS-1/MECH/file0.err",
+      "bytes": 101142,
+      "sha256": "5ffee38336682abdf6e6d5b3ca359ab9e2bd03547446aff8e7966b11b5319f47",
+      "scope": "V11 native engineering evidence"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_WORKBENCH/G01_Cohesive_V11_files/dp0/SYS-1/MECH/solve.out",
+      "bytes": 8197564,
+      "sha256": "ef26728672afc7eefda3805fcc09c13796b5075efc02d575bab7a4913cb722d7",
+      "scope": "Verified G01 native cohesive solve"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_WORKBENCH/G01_Cohesive_V11_files/dp0/SYS-1/MECH/v09_hydro_readback.csv",
+      "bytes": 679,
+      "sha256": "94859e0a1b7e6dbd2c0ae91f3cff9fdff2698ed5741a29e96e4dd0639d4e8538",
+      "scope": "Verified G01 native cohesive solve"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_WORKBENCH/G01_Cohesive_V11_files/dp0/SYS-1/MECH/v11_matrix_czm_results.csv",
+      "bytes": 137255,
+      "sha256": "4f9e96ab4aa903296edc14d7c04126c1487c6bd03eec23a64a1fd3cae303c86e",
+      "scope": "Verified G01 native cohesive solve"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_WORKBENCH/G01_Cohesive_V11_files/dp0/act.dat",
+      "bytes": 265640,
+      "sha256": "ff5fba93eb692e373ba7fb4b3e63945fc969efcac5639bbfa64c1670b2e3dc7b",
+      "scope": "V11 native engineering evidence"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_WORKBENCH/G01_Cohesive_V11_files/dp0/global/MECH/SYS-1.mechdb",
+      "bytes": 19466584,
+      "sha256": "10fee65b6ef620075254887609f5a81e0816d2cc900217261c65aae1a816bb98",
+      "scope": "V11 native engineering evidence"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_WORKBENCH/G01_MECHANICAL_NATIVE_SOLVE.log",
+      "bytes": 374,
+      "sha256": "483cc530b3c82e48be12d55c4838178d6183cf2954346ea0b84b736b13f2097d",
+      "scope": "Verified G01 native cohesive solve"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_WORKBENCH/G01_V11_MECHANICAL_FINAL_PREVIEW.dat",
+      "bytes": 23552476,
+      "sha256": "d6765bd42d13b7246c158cffac22915f339ba29a55eab42b186ecdb648e77d5d",
+      "scope": "V11 native engineering evidence"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_WORKBENCH/G01_V11_MECHANICAL_PREVIEW.dat",
+      "bytes": 23552476,
+      "sha256": "d6765bd42d13b7246c158cffac22915f339ba29a55eab42b186ecdb648e77d5d",
+      "scope": "Verified G01 native preview"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_WORKBENCH/g01_v11_cz_load.inp",
+      "bytes": 726496,
+      "sha256": "a2f8a2a7b8e60e6954adb861626bdcd758999e24d84e7682c871ca5ebe11dea9",
+      "scope": "V11 Workbench G01 fracture input"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_WORKBENCH/g01_v11_cz_post.inp",
+      "bytes": 1521,
+      "sha256": "bdbd70e8a5f4b69ce8139a8ddc0ec814b0f7ed021fa5f5ad3a0420191a53cd2c",
+      "scope": "V11 Workbench G01 fracture input"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_WORKBENCH/g01_v11_cz_reference.inp",
+      "bytes": 1076408,
+      "sha256": "fd926f72473f2995e783a0d9dd14d82fd718a8be5af7d56d3b9c8a504e113513",
+      "scope": "V11 Workbench G01 fracture input"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/INTER204_VERIFICATION/INTER204_Mode_I_Verification.wbpj",
+      "bytes": 32547,
+      "sha256": "c8b31cb812e1fd2afcd2eb97970dd6ee66ca4dc6bb98279e588cfbfa286f5cad",
+      "scope": "V11 native engineering evidence"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/INTER204_VERIFICATION/INTER204_Mode_I_Verification_files/dp0/act.dat",
+      "bytes": 265640,
+      "sha256": "162ace2238fb3ce83861bb6536b0d5e9bb91736c2e16fc87540f2642e71258c3",
+      "scope": "V11 native engineering evidence"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/INTER204_VERIFICATION/inter204_mode_I.inp",
+      "bytes": 1745,
+      "sha256": "cba0959a2cca187832ee0b14940e48092a06cc31887e7eb0b9fb0d2f6ba7e478",
+      "scope": "V11 Workbench constitutive fixture input"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/INTER204_VERIFICATION/inter204_support.cdb",
+      "bytes": 2615,
+      "sha256": "070fd38b5bb4242a496756173ac2cacf3757e81a7191583d99c908eb35456f5f",
+      "scope": "V11 Workbench constitutive fixture input"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/INTER204_VERIFICATION_02/INTER204_Mode_I_Verification.wbpj",
+      "bytes": 57529,
+      "sha256": "dba7d991adf11509e5b28c38d2f3e952fb49f8a9b5b35b2b3966089b2afccf1c",
+      "scope": "V11 native engineering evidence"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/INTER204_VERIFICATION_02/INTER204_Mode_I_Verification.wbpz",
+      "bytes": 197729,
+      "sha256": "e31aa0429d65c64ed2b8372c515d3c4a1a44cfd92e386444ad6d1bf7bee5bad3",
+      "scope": "V11 native engineering evidence"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/INTER204_VERIFICATION_02/INTER204_Mode_I_Verification_files/dp0/SYS-1/MECH/ds.dat",
+      "bytes": 10999,
+      "sha256": "a93ad8ed2699defc4f74972dc1a3cf2e6e1373db8112b081d119cee813a8e9a6",
+      "scope": "V11 native engineering evidence"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/INTER204_VERIFICATION_02/INTER204_Mode_I_Verification_files/dp0/SYS-1/MECH/file.gst",
+      "bytes": 17952,
+      "sha256": "76ac82bcc4e7a995ceb181e3295e65f7ca4761e7751adca298e8373cdfda9563",
+      "scope": "V11 native engineering evidence"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/INTER204_VERIFICATION_02/INTER204_Mode_I_Verification_files/dp0/SYS-1/MECH/file.rst",
+      "bytes": 524288,
+      "sha256": "6ed265b9afee4ec3fe9cf1264a38749d8c71b142387035e596ac38dcc1708d7d",
+      "scope": "Verified native constitutive solve"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/INTER204_VERIFICATION_02/INTER204_Mode_I_Verification_files/dp0/SYS-1/MECH/file0.err",
+      "bytes": 1332,
+      "sha256": "fe9a5f1bcbaf24afcaaecc6f73b4d7030d5d2f472361f434089c139afcace4af",
+      "scope": "V11 native engineering evidence"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/INTER204_VERIFICATION_02/INTER204_Mode_I_Verification_files/dp0/SYS-1/MECH/solve.out",
+      "bytes": 61351,
+      "sha256": "d936fc5b9ff57ca932ae92675ec5958ed0ecc86583ed62f0c41777a4182b3f7f",
+      "scope": "Verified native constitutive solve"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/INTER204_VERIFICATION_02/INTER204_Mode_I_Verification_files/dp0/act.dat",
+      "bytes": 265640,
+      "sha256": "611802e0d15d81ca4ae41e3ee64d72545a3a35a2ee7df02fa4918dba350c876c",
+      "scope": "V11 native engineering evidence"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/INTER204_VERIFICATION_02/INTER204_Mode_I_Verification_files/dp0/global/MECH/SYS-1.mechdb",
+      "bytes": 6883672,
+      "sha256": "ad4f8c43a655469cbd58a8352593a00812de2fc498e516cda9537f0340bb200c",
+      "scope": "V11 native engineering evidence"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/INTER204_VERIFICATION_02/INTER204_NATIVE_LAW_VERIFICATION.json",
+      "bytes": 1569,
+      "sha256": "425a7656cd65a97670d10380934938a44bb978caae5928b62d6414a5360a45ee",
+      "scope": "G01 constitutive basis"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/INTER204_VERIFICATION_02/MECHANICAL_FINAL_PREVIEW_03.dat",
+      "bytes": 11025,
+      "sha256": "7f0853c6cc4f06a59922a4b2a118dad707864dea037cd29ab6dfe540a21adb72",
+      "scope": "V11 native engineering evidence"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/INTER204_VERIFICATION_02/MECHANICAL_NATIVE_SOLVE_03.log",
+      "bytes": 382,
+      "sha256": "7a93248786ef330134a34d0fc657436bc0e90a35d93b08dc65caad6c56eabe8a",
+      "scope": "Verified native constitutive solve"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/INTER204_VERIFICATION_02/MECHANICAL_PREVIEW.dat",
+      "bytes": 11025,
+      "sha256": "7f0853c6cc4f06a59922a4b2a118dad707864dea037cd29ab6dfe540a21adb72",
+      "scope": "V11 native engineering evidence"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/INTER204_VERIFICATION_02/inter204_mode_I.inp",
+      "bytes": 1745,
+      "sha256": "cba0959a2cca187832ee0b14940e48092a06cc31887e7eb0b9fb0d2f6ba7e478",
+      "scope": "V11 Workbench constitutive fixture input"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/INTER204_VERIFICATION_02/inter204_support.cdb",
+      "bytes": 3315,
+      "sha256": "93a3027797b77b8aa0f9f20f91ea77e1834e9b57edc91fd1bca896dbf82ec7e6",
+      "scope": "V11 Workbench constitutive fixture input"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/MATLAB_V11_FRACTURE_SCREEN.json",
+      "bytes": 2217,
+      "sha256": "82104ce12cabfc5738b14f67278cbe40c965238169b63c858f0b69f3e6ae41e6",
+      "scope": "V11 prospective G01 crack topology input"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/MODE_I_NUMERICAL_ADMISSION.json",
+      "bytes": 2000,
+      "sha256": "e0431c6a031684e3fa0f6fd85bfdec6af2040cb3adb78bffe09937a5930d9f47",
+      "scope": "Byte-identical preservation receipt"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/UPDATED_240_CASE_REGISTRY.csv",
+      "bytes": 150230,
+      "sha256": "ce6951fa6debd727936a77cdff116b1b76745c411532f6796a4a3d47aaf7dea3",
+      "scope": "Byte-identical preservation receipt"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/WALL_ALIGNED_FIXTURE/CFD01_wall_aligned.msh",
+      "bytes": 870516,
+      "sha256": "1927a7bb708180a363e8ed7ed9b52e336813801dd2b0e31e945f8b27b225ea8d",
+      "scope": "V11 fixture mesh and initialization"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/WALL_ALIGNED_FIXTURE/MENISCUS_INITIAL_GEOMETRY.npz",
+      "bytes": 344891,
+      "sha256": "0d04ab2eb9c1f79195601b5718eb9913c9c90262b978fc53a09bb0827b46d67d",
+      "scope": "V11 fixture mesh and initialization"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/WALL_ALIGNED_FIXTURE/NATIVE_01/diagnostic_monitor.out",
+      "bytes": 111,
+      "sha256": "f30b31090141738600b1e0eb467e8890a30869f9ecbaa9ad1f1254df282e232f",
+      "scope": "V11 native engineering evidence"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/WALL_ALIGNED_FIXTURE/NATIVE_01/endpoint.cas.h5",
+      "bytes": 933082,
+      "sha256": "60dde21011a46519c58d060154721853ba8de96526c42503c3698b477e06cbbc",
+      "scope": "V11 Fluent native state"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/WALL_ALIGNED_FIXTURE/NATIVE_01/endpoint.dat.h5",
+      "bytes": 919966,
+      "sha256": "968650466e1c429ba823635c80cf6eb4ce32ebd705bcc199f56c4ad7e2c70f49",
+      "scope": "V11 Fluent native state"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/WALL_ALIGNED_FIXTURE/NATIVE_01/endpoint.npz",
+      "bytes": 702110,
+      "sha256": "ce4d118f79a9627a2438a9ff9c616a45537a8d1f9537786426dcd041d1875fbe",
+      "scope": "V11 Fluent native state"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/WALL_ALIGNED_FIXTURE/NATIVE_01/endpoint_with_contours.cas.h5",
+      "bytes": 936145,
+      "sha256": "690198adfb1b1f3e4885e34936e6cc9807ca15b8da783083269fbba9da94659e",
+      "scope": "V11 native engineering evidence"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/WALL_ALIGNED_FIXTURE/NATIVE_01/endpoint_with_contours.dat.h5",
+      "bytes": 920008,
+      "sha256": "fadd71e9f40edd0ff7aecbcbf5d70228539e1dc297a90d838977d22145646297",
+      "scope": "V11 native engineering evidence"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/WALL_ALIGNED_FIXTURE/NATIVE_01/fluent-20261123-075341-25784.trn",
+      "bytes": 14914,
+      "sha256": "fb18a78e4356829106da886061b9becf50df8ac53d850b17797d6a8236d3e4e5",
+      "scope": "V11 native engineering evidence"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/WALL_ALIGNED_FIXTURE/NATIVE_01/initial.cas.h5",
+      "bytes": 933486,
+      "sha256": "c3c5b444eba596251087c2bd23d6cf9170a4e791d1026234998e6ae1c9fee6f2",
+      "scope": "V11 Fluent native state"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/WALL_ALIGNED_FIXTURE/NATIVE_01/initial.dat.h5",
+      "bytes": 189537,
+      "sha256": "bf869e0e37aecc3a2c75e1b7af32f9f3115db15757217e4c3489c1161bcfeddb",
+      "scope": "V11 Fluent native state"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/WALL_ALIGNED_FIXTURE/NATIVE_01/initial.npz",
+      "bytes": 352413,
+      "sha256": "6041d4c477345017389ed6d633023ad050c6d8995592bccc1009a0da6e91a028",
+      "scope": "V11 Fluent native state"
+    },
+    {
+      "path": "multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/WALL_ALIGNED_FIXTURE/NATIVE_01/native.trn",
+      "bytes": 11030,
+      "sha256": "4bef7225259948f3af01913d5f55b736c79ec8bb79ebec52452329e73a6b26f7",
+      "scope": "V11 native engineering evidence"
+    },
+    {
+      "path": "multiphysics/v20261115_02/meshes/L0/mesh.npz",
+      "bytes": 6090978,
+      "sha256": "27656879376e914286096c4197a1ba0541ee115967957e8cffccc1ebab100896",
+      "scope": "V11 cross-mesh candidate topology source"
+    },
+    {
+      "path": "multiphysics/v20261115_02/meshes/L1/mesh.npz",
+      "bytes": 10227592,
+      "sha256": "959a0d08294352b1a8e1cef12d264a5974c39214c13abd26e0705a4fff5534cb",
+      "scope": "V11 cross-mesh candidate topology source"
+    },
+    {
+      "path": "multiphysics/v20261115_02/meshes/L2/mesh.npz",
+      "bytes": 19839812,
+      "sha256": "f0c7ef8244cb4088853bc4acae7acbdd9b07071a17ba4b55765f465da9d30262",
+      "scope": "V11 cross-mesh candidate topology source"
+    }
+  ]
+}

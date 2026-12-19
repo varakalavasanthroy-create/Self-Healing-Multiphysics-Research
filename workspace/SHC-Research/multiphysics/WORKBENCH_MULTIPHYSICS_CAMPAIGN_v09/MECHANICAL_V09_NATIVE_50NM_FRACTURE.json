@@ -1,0 +1,52 @@
+{
+  "scope": "Two weighted epoxy-only windows on newly solved Workbench terminal displacements. Conditional stationary partial-fill model. Pointwise and propagation remain unqualified.",
+  "windows": [
+    {
+      "level": 0,
+      "radius_um": 3.5,
+      "center_um": 0,
+      "axial_half_width_um": 25,
+      "interaction_KI_Pa_sqrt_m": 9350.628196885376,
+      "interaction_KI_energy_J_m2": 0.022565750687067752,
+      "continuous_q_total_J_J_m2": 0.022325433030765854,
+      "interaction_KI_energy_to_total_J_minus_1": 0.010764299889311157,
+      "V08_discrete_q_total_J_J_m2": null,
+      "lower_quadrature_KI_Pa_sqrt_m": 9330.395849819603,
+      "lower_quadrature_J_J_m2": 0.02227101226358677,
+      "KI_quadrature_relative_change": 0.0021684339433643007,
+      "J_quadrature_relative_change": 0.0024435695394080525,
+      "exact_auxiliary_field_recovery_error": 6.976966049854205e-05,
+      "archived_basis_KI_Pa_sqrt_m": 9350.513380465332,
+      "relative_difference_from_archived_basis_KI": 1.2279156809125169e-05
+    },
+    {
+      "level": 0,
+      "radius_um": 5.25,
+      "center_um": 0,
+      "axial_half_width_um": 25,
+      "interaction_KI_Pa_sqrt_m": 9381.071041643921,
+      "interaction_KI_energy_J_m2": 0.022712924525601422,
+      "continuous_q_total_J_J_m2": 0.022547227786444836,
+      "interaction_KI_energy_to_total_J_minus_1": 0.007348874137697914,
+      "V08_discrete_q_total_J_J_m2": null,
+      "lower_quadrature_KI_Pa_sqrt_m": 9380.181460991475,
+      "lower_quadrature_J_J_m2": 0.022545180439231635,
+      "KI_quadrature_relative_change": 9.483618799333016e-05,
+      "J_quadrature_relative_change": 9.081085949702583e-05,
+      "exact_auxiliary_field_recovery_error": 1.918234226527815e-05,
+      "archived_basis_KI_Pa_sqrt_m": 9380.955535337349,
+      "relative_difference_from_archived_basis_KI": 1.2312850875106918e-05
+    }
+  ],
+  "support": {
+    "support_tets": 1054,
+    "minimum_shell_clearance_m": 7.500780620308355e-07
+  },
+  "native_displacements_sha256": "d50644b1a95e7b1c80b8de7dddd26f169e5200d38c122568fd16c70cebbe9aa2",
+  "independent_auxiliary_recovery": {
+    "exact_mode_I_recovered_intensity_Pa_sqrt_m": 2000.0000000000039,
+    "prescribed_auxiliary_intensity_Pa_sqrt_m": 2000.0,
+    "auxiliary_finite_difference_gradient_verified": true,
+    "auxiliary_crack_face_traction_verified": true
+  }
+}

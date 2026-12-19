@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "checks": [
+    "worker_syntax",
+    "constant_below_threshold",
+    "interior_excursion_with_all_nodal_values_below_threshold_rejected",
+    "orientation_change_sufficient_bound_rejected",
+    "Bernstein_convex_hull_samples"
+  ],
+  "native_solver_launched": false,
+  "native_measurements_added": false
+}

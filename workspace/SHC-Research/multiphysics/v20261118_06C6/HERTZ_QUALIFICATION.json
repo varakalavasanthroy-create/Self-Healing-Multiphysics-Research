@@ -1,0 +1,45 @@
+{
+  "status": "VERIFIED_NUMERICAL_HERTZ_SCOPE",
+  "pass_all": true,
+  "reference": {
+    "a_mm": 0.02,
+    "force_N": 0.041329534662868,
+    "peak_MPa": 49.33349802962454,
+    "stored_energy_N_mm": 6.61272554605888e-06
+  },
+  "criteria": {
+    "finest_radius_relative": 0.08,
+    "finest_force_relative": 0.08,
+    "finest_peak_relative": 0.1,
+    "finest_radial_area_weighted_pressure_L2": 0.12,
+    "middle_fine_force_radius_relative": 0.05,
+    "middle_fine_pressure_L2": 0.06,
+    "pressure_vs_pilot_force_relative": 0.02,
+    "max_native_and_geometric_penetration_nm": 1.5625,
+    "max_tensile_relative_to_peak": 1e-06,
+    "far_extent_per_contact_radius_min": 40.0,
+    "contact_radius_over_R_max": 0.025,
+    "work_relative": 0.04,
+    "rationale": "Hertz is an asymptotic half-space reference. Explicit finite-domain and edge allowances cover a/R=0.02, far support at 50 reference radii, and mesh bracketing. The pressure L2 includes the moving contact edge. Peak is the native sample maximum and edge radius is bracketed, never a fitted curve. Three controlled meshes are required."
+  },
+  "mesh_comparisons": [
+    {
+      "coarser": "HERTZ_AL_N08",
+      "finer": "HERTZ_AL_N16",
+      "pressure_L2_relative_to_fine": 0.013839954853551899,
+      "force_relative_to_fine": 0.0030780588899286254,
+      "radius_relative_to_fine": 4.4209408202045e-05,
+      "integration": "All shared radial cell endpoints, piecewise interpolation through native Gauss points with negative extrapolation clipped, radial 4-point quadrature."
+    },
+    {
+      "coarser": "HERTZ_AL_N16",
+      "finer": "HERTZ_AL_N32",
+      "pressure_L2_relative_to_fine": 0.01050256406975006,
+      "force_relative_to_fine": 0.0009132389683703668,
+      "radius_relative_to_fine": 1.7587817318531762e-05,
+      "integration": "All shared radial cell endpoints, piecewise interpolation through native Gauss points with negative extrapolation clipped, radial 4-point quadrature."
+    }
+  ],
+  "original_failed_case_preserved": true,
+  "scope": "Exact rigid circular target, axisymmetric small-strain elastic half-space approximation. Fixed domain and criteria across three mesh sizes."
+}

@@ -1,0 +1,4466 @@
+[
+  {
+    "equation": 1,
+    "node": 2,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 2,
+    "node": 2,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 3,
+    "node": 7,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 4,
+    "node": 7,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 5,
+    "node": 7,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 6,
+    "node": 6,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 7,
+    "node": 6,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 8,
+    "node": 6,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 9,
+    "node": 26,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 10,
+    "node": 26,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 11,
+    "node": 27,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 12,
+    "node": 27,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 13,
+    "node": 32,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 14,
+    "node": 32,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 15,
+    "node": 32,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 16,
+    "node": 31,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 17,
+    "node": 31,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 18,
+    "node": 31,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 19,
+    "node": 3,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 20,
+    "node": 3,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 21,
+    "node": 8,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 22,
+    "node": 8,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 23,
+    "node": 8,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 24,
+    "node": 28,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 25,
+    "node": 28,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 26,
+    "node": 33,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 27,
+    "node": 33,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 28,
+    "node": 33,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 29,
+    "node": 4,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 30,
+    "node": 4,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 31,
+    "node": 9,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 32,
+    "node": 9,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 33,
+    "node": 9,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 34,
+    "node": 29,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 35,
+    "node": 29,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 36,
+    "node": 34,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 37,
+    "node": 34,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 38,
+    "node": 34,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 39,
+    "node": 5,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 40,
+    "node": 10,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 41,
+    "node": 10,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 42,
+    "node": 10,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 43,
+    "node": 30,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 44,
+    "node": 30,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 45,
+    "node": 35,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 46,
+    "node": 35,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 47,
+    "node": 35,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 48,
+    "node": 51,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 49,
+    "node": 51,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 50,
+    "node": 52,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 51,
+    "node": 52,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 52,
+    "node": 57,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 53,
+    "node": 57,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 54,
+    "node": 57,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 55,
+    "node": 56,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 56,
+    "node": 56,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 57,
+    "node": 56,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 58,
+    "node": 53,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 59,
+    "node": 53,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 60,
+    "node": 58,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 61,
+    "node": 58,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 62,
+    "node": 58,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 63,
+    "node": 54,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 64,
+    "node": 54,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 65,
+    "node": 59,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 66,
+    "node": 59,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 67,
+    "node": 59,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 68,
+    "node": 55,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 69,
+    "node": 55,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 70,
+    "node": 60,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 71,
+    "node": 60,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 72,
+    "node": 60,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 73,
+    "node": 76,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 74,
+    "node": 76,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 75,
+    "node": 77,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 76,
+    "node": 77,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 77,
+    "node": 82,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 78,
+    "node": 82,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 79,
+    "node": 82,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 80,
+    "node": 81,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 81,
+    "node": 81,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 82,
+    "node": 81,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 83,
+    "node": 78,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 84,
+    "node": 78,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 85,
+    "node": 83,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 86,
+    "node": 83,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 87,
+    "node": 83,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 88,
+    "node": 79,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 89,
+    "node": 79,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 90,
+    "node": 84,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 91,
+    "node": 84,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 92,
+    "node": 84,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 93,
+    "node": 80,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 94,
+    "node": 80,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 95,
+    "node": 85,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 96,
+    "node": 85,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 97,
+    "node": 85,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 98,
+    "node": 101,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 99,
+    "node": 101,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 100,
+    "node": 102,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 101,
+    "node": 102,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 102,
+    "node": 107,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 103,
+    "node": 107,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 104,
+    "node": 107,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 105,
+    "node": 106,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 106,
+    "node": 106,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 107,
+    "node": 106,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 108,
+    "node": 103,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 109,
+    "node": 103,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 110,
+    "node": 108,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 111,
+    "node": 108,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 112,
+    "node": 108,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 113,
+    "node": 104,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 114,
+    "node": 104,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 115,
+    "node": 109,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 116,
+    "node": 109,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 117,
+    "node": 109,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 118,
+    "node": 105,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 119,
+    "node": 105,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 120,
+    "node": 110,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 121,
+    "node": 110,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 122,
+    "node": 110,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 123,
+    "node": 12,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 124,
+    "node": 12,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 125,
+    "node": 12,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 126,
+    "node": 11,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 127,
+    "node": 11,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 128,
+    "node": 11,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 129,
+    "node": 37,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 130,
+    "node": 37,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 131,
+    "node": 37,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 132,
+    "node": 36,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 133,
+    "node": 36,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 134,
+    "node": 36,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 135,
+    "node": 13,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 136,
+    "node": 13,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 137,
+    "node": 13,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 138,
+    "node": 38,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 139,
+    "node": 38,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 140,
+    "node": 38,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 141,
+    "node": 14,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 142,
+    "node": 14,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 143,
+    "node": 14,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 144,
+    "node": 39,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 145,
+    "node": 39,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 146,
+    "node": 39,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 147,
+    "node": 15,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 148,
+    "node": 15,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 149,
+    "node": 15,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 150,
+    "node": 40,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 151,
+    "node": 40,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 152,
+    "node": 40,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 153,
+    "node": 62,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 154,
+    "node": 62,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 155,
+    "node": 62,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 156,
+    "node": 61,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 157,
+    "node": 61,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 158,
+    "node": 61,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 159,
+    "node": 63,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 160,
+    "node": 63,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 161,
+    "node": 63,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 162,
+    "node": 64,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 163,
+    "node": 64,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 164,
+    "node": 64,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 165,
+    "node": 65,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 166,
+    "node": 65,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 167,
+    "node": 65,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 168,
+    "node": 87,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 169,
+    "node": 87,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 170,
+    "node": 87,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 171,
+    "node": 86,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 172,
+    "node": 86,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 173,
+    "node": 86,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 174,
+    "node": 88,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 175,
+    "node": 88,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 176,
+    "node": 88,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 177,
+    "node": 89,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 178,
+    "node": 89,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 179,
+    "node": 89,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 180,
+    "node": 90,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 181,
+    "node": 90,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 182,
+    "node": 90,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 183,
+    "node": 112,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 184,
+    "node": 112,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 185,
+    "node": 112,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 186,
+    "node": 111,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 187,
+    "node": 111,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 188,
+    "node": 111,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 189,
+    "node": 113,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 190,
+    "node": 113,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 191,
+    "node": 113,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 192,
+    "node": 114,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 193,
+    "node": 114,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 194,
+    "node": 114,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 195,
+    "node": 115,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 196,
+    "node": 115,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 197,
+    "node": 115,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 198,
+    "node": 17,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 199,
+    "node": 17,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 200,
+    "node": 17,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 201,
+    "node": 16,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 202,
+    "node": 16,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 203,
+    "node": 16,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 204,
+    "node": 42,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 205,
+    "node": 42,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 206,
+    "node": 42,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 207,
+    "node": 41,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 208,
+    "node": 41,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 209,
+    "node": 41,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 210,
+    "node": 18,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 211,
+    "node": 18,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 212,
+    "node": 18,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 213,
+    "node": 43,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 214,
+    "node": 43,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 215,
+    "node": 43,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 216,
+    "node": 19,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 217,
+    "node": 19,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 218,
+    "node": 19,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 219,
+    "node": 44,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 220,
+    "node": 44,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 221,
+    "node": 44,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 222,
+    "node": 20,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 223,
+    "node": 20,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 224,
+    "node": 20,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 225,
+    "node": 45,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 226,
+    "node": 45,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 227,
+    "node": 45,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 228,
+    "node": 67,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 229,
+    "node": 67,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 230,
+    "node": 67,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 231,
+    "node": 66,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 232,
+    "node": 66,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 233,
+    "node": 66,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 234,
+    "node": 68,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 235,
+    "node": 68,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 236,
+    "node": 68,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 237,
+    "node": 69,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 238,
+    "node": 69,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 239,
+    "node": 69,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 240,
+    "node": 70,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 241,
+    "node": 70,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 242,
+    "node": 70,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 243,
+    "node": 92,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 244,
+    "node": 92,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 245,
+    "node": 92,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 246,
+    "node": 91,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 247,
+    "node": 91,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 248,
+    "node": 91,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 249,
+    "node": 93,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 250,
+    "node": 93,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 251,
+    "node": 93,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 252,
+    "node": 94,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 253,
+    "node": 94,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 254,
+    "node": 94,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 255,
+    "node": 95,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 256,
+    "node": 95,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 257,
+    "node": 95,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 258,
+    "node": 117,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 259,
+    "node": 117,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 260,
+    "node": 117,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 261,
+    "node": 116,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 262,
+    "node": 116,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 263,
+    "node": 116,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 264,
+    "node": 118,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 265,
+    "node": 118,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 266,
+    "node": 118,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 267,
+    "node": 119,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 268,
+    "node": 119,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 269,
+    "node": 119,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 270,
+    "node": 120,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 271,
+    "node": 120,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 272,
+    "node": 120,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 273,
+    "node": 22,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 274,
+    "node": 22,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 275,
+    "node": 22,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 276,
+    "node": 21,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 277,
+    "node": 21,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 278,
+    "node": 21,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 279,
+    "node": 47,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 280,
+    "node": 47,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 281,
+    "node": 47,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 282,
+    "node": 46,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 283,
+    "node": 46,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 284,
+    "node": 46,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 285,
+    "node": 23,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 286,
+    "node": 23,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 287,
+    "node": 23,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 288,
+    "node": 48,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 289,
+    "node": 48,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 290,
+    "node": 48,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 291,
+    "node": 24,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 292,
+    "node": 24,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 293,
+    "node": 24,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 294,
+    "node": 49,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 295,
+    "node": 49,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 296,
+    "node": 49,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 297,
+    "node": 25,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 298,
+    "node": 25,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 299,
+    "node": 25,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 300,
+    "node": 50,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 301,
+    "node": 50,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 302,
+    "node": 50,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 303,
+    "node": 72,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 304,
+    "node": 72,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 305,
+    "node": 72,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 306,
+    "node": 71,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 307,
+    "node": 71,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 308,
+    "node": 71,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 309,
+    "node": 73,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 310,
+    "node": 73,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 311,
+    "node": 73,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 312,
+    "node": 74,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 313,
+    "node": 74,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 314,
+    "node": 74,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 315,
+    "node": 75,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 316,
+    "node": 75,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 317,
+    "node": 75,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 318,
+    "node": 97,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 319,
+    "node": 97,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 320,
+    "node": 97,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 321,
+    "node": 96,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 322,
+    "node": 96,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 323,
+    "node": 96,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 324,
+    "node": 98,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 325,
+    "node": 98,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 326,
+    "node": 98,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 327,
+    "node": 99,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 328,
+    "node": 99,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 329,
+    "node": 99,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 330,
+    "node": 100,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 331,
+    "node": 100,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 332,
+    "node": 100,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 333,
+    "node": 122,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 334,
+    "node": 122,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 335,
+    "node": 122,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 336,
+    "node": 121,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 337,
+    "node": 121,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 338,
+    "node": 121,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 339,
+    "node": 123,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 340,
+    "node": 123,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 341,
+    "node": 123,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 342,
+    "node": 124,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 343,
+    "node": 124,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 344,
+    "node": 124,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 345,
+    "node": 125,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 346,
+    "node": 125,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 347,
+    "node": 125,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 348,
+    "node": 251,
+    "DOF": "UZ",
+    "kind": "native_internal_generalized_multiplier"
+  },
+  {
+    "equation": 349,
+    "node": 252,
+    "DOF": "UZ",
+    "kind": "native_internal_generalized_multiplier"
+  },
+  {
+    "equation": 350,
+    "node": 253,
+    "DOF": "UZ",
+    "kind": "native_internal_generalized_multiplier"
+  },
+  {
+    "equation": 351,
+    "node": 254,
+    "DOF": "UZ",
+    "kind": "native_internal_generalized_multiplier"
+  },
+  {
+    "equation": 352,
+    "node": 255,
+    "DOF": "UZ",
+    "kind": "native_internal_generalized_multiplier"
+  },
+  {
+    "equation": 353,
+    "node": 256,
+    "DOF": "UZ",
+    "kind": "native_internal_generalized_multiplier"
+  },
+  {
+    "equation": 354,
+    "node": 257,
+    "DOF": "UZ",
+    "kind": "native_internal_generalized_multiplier"
+  },
+  {
+    "equation": 355,
+    "node": 258,
+    "DOF": "UZ",
+    "kind": "native_internal_generalized_multiplier"
+  },
+  {
+    "equation": 356,
+    "node": 259,
+    "DOF": "UZ",
+    "kind": "native_internal_generalized_multiplier"
+  },
+  {
+    "equation": 357,
+    "node": 260,
+    "DOF": "UZ",
+    "kind": "native_internal_generalized_multiplier"
+  },
+  {
+    "equation": 358,
+    "node": 261,
+    "DOF": "UZ",
+    "kind": "native_internal_generalized_multiplier"
+  },
+  {
+    "equation": 359,
+    "node": 262,
+    "DOF": "UZ",
+    "kind": "native_internal_generalized_multiplier"
+  },
+  {
+    "equation": 360,
+    "node": 263,
+    "DOF": "UZ",
+    "kind": "native_internal_generalized_multiplier"
+  },
+  {
+    "equation": 361,
+    "node": 264,
+    "DOF": "UZ",
+    "kind": "native_internal_generalized_multiplier"
+  },
+  {
+    "equation": 362,
+    "node": 265,
+    "DOF": "UZ",
+    "kind": "native_internal_generalized_multiplier"
+  },
+  {
+    "equation": 363,
+    "node": 266,
+    "DOF": "UZ",
+    "kind": "native_internal_generalized_multiplier"
+  },
+  {
+    "equation": 364,
+    "node": 267,
+    "DOF": "UZ",
+    "kind": "native_internal_generalized_multiplier"
+  },
+  {
+    "equation": 365,
+    "node": 268,
+    "DOF": "UZ",
+    "kind": "native_internal_generalized_multiplier"
+  },
+  {
+    "equation": 366,
+    "node": 269,
+    "DOF": "UZ",
+    "kind": "native_internal_generalized_multiplier"
+  },
+  {
+    "equation": 367,
+    "node": 270,
+    "DOF": "UZ",
+    "kind": "native_internal_generalized_multiplier"
+  },
+  {
+    "equation": 368,
+    "node": 271,
+    "DOF": "UZ",
+    "kind": "native_internal_generalized_multiplier"
+  },
+  {
+    "equation": 369,
+    "node": 272,
+    "DOF": "UZ",
+    "kind": "native_internal_generalized_multiplier"
+  },
+  {
+    "equation": 370,
+    "node": 273,
+    "DOF": "UZ",
+    "kind": "native_internal_generalized_multiplier"
+  },
+  {
+    "equation": 371,
+    "node": 274,
+    "DOF": "UZ",
+    "kind": "native_internal_generalized_multiplier"
+  },
+  {
+    "equation": 372,
+    "node": 275,
+    "DOF": "UZ",
+    "kind": "native_internal_generalized_multiplier"
+  },
+  {
+    "equation": 373,
+    "node": 126,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 374,
+    "node": 126,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 375,
+    "node": 126,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 376,
+    "node": 127,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 377,
+    "node": 127,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 378,
+    "node": 127,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 379,
+    "node": 132,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 380,
+    "node": 132,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 381,
+    "node": 132,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 382,
+    "node": 131,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 383,
+    "node": 131,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 384,
+    "node": 131,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 385,
+    "node": 151,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 386,
+    "node": 151,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 387,
+    "node": 151,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 388,
+    "node": 152,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 389,
+    "node": 152,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 390,
+    "node": 152,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 391,
+    "node": 157,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 392,
+    "node": 157,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 393,
+    "node": 157,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 394,
+    "node": 156,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 395,
+    "node": 156,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 396,
+    "node": 156,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 397,
+    "node": 128,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 398,
+    "node": 128,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 399,
+    "node": 128,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 400,
+    "node": 133,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 401,
+    "node": 133,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 402,
+    "node": 133,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 403,
+    "node": 153,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 404,
+    "node": 153,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 405,
+    "node": 153,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 406,
+    "node": 158,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 407,
+    "node": 158,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 408,
+    "node": 158,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 409,
+    "node": 129,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 410,
+    "node": 129,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 411,
+    "node": 129,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 412,
+    "node": 134,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 413,
+    "node": 134,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 414,
+    "node": 134,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 415,
+    "node": 154,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 416,
+    "node": 154,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 417,
+    "node": 154,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 418,
+    "node": 159,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 419,
+    "node": 159,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 420,
+    "node": 159,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 421,
+    "node": 130,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 422,
+    "node": 130,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 423,
+    "node": 130,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 424,
+    "node": 135,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 425,
+    "node": 135,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 426,
+    "node": 135,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 427,
+    "node": 155,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 428,
+    "node": 155,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 429,
+    "node": 155,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 430,
+    "node": 160,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 431,
+    "node": 160,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 432,
+    "node": 160,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 433,
+    "node": 176,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 434,
+    "node": 176,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 435,
+    "node": 176,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 436,
+    "node": 177,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 437,
+    "node": 177,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 438,
+    "node": 177,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 439,
+    "node": 182,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 440,
+    "node": 182,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 441,
+    "node": 182,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 442,
+    "node": 181,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 443,
+    "node": 181,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 444,
+    "node": 181,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 445,
+    "node": 178,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 446,
+    "node": 178,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 447,
+    "node": 178,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 448,
+    "node": 183,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 449,
+    "node": 183,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 450,
+    "node": 183,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 451,
+    "node": 179,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 452,
+    "node": 179,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 453,
+    "node": 179,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 454,
+    "node": 184,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 455,
+    "node": 184,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 456,
+    "node": 184,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 457,
+    "node": 180,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 458,
+    "node": 180,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 459,
+    "node": 180,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 460,
+    "node": 185,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 461,
+    "node": 185,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 462,
+    "node": 185,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 463,
+    "node": 201,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 464,
+    "node": 201,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 465,
+    "node": 201,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 466,
+    "node": 202,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 467,
+    "node": 202,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 468,
+    "node": 202,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 469,
+    "node": 207,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 470,
+    "node": 207,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 471,
+    "node": 207,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 472,
+    "node": 206,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 473,
+    "node": 206,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 474,
+    "node": 206,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 475,
+    "node": 203,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 476,
+    "node": 203,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 477,
+    "node": 203,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 478,
+    "node": 208,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 479,
+    "node": 208,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 480,
+    "node": 208,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 481,
+    "node": 204,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 482,
+    "node": 204,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 483,
+    "node": 204,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 484,
+    "node": 209,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 485,
+    "node": 209,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 486,
+    "node": 209,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 487,
+    "node": 205,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 488,
+    "node": 205,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 489,
+    "node": 205,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 490,
+    "node": 210,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 491,
+    "node": 210,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 492,
+    "node": 210,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 493,
+    "node": 226,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 494,
+    "node": 226,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 495,
+    "node": 226,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 496,
+    "node": 227,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 497,
+    "node": 227,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 498,
+    "node": 227,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 499,
+    "node": 232,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 500,
+    "node": 232,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 501,
+    "node": 232,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 502,
+    "node": 231,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 503,
+    "node": 231,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 504,
+    "node": 231,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 505,
+    "node": 228,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 506,
+    "node": 228,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 507,
+    "node": 228,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 508,
+    "node": 233,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 509,
+    "node": 233,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 510,
+    "node": 233,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 511,
+    "node": 229,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 512,
+    "node": 229,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 513,
+    "node": 229,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 514,
+    "node": 234,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 515,
+    "node": 234,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 516,
+    "node": 234,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 517,
+    "node": 230,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 518,
+    "node": 230,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 519,
+    "node": 230,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 520,
+    "node": 235,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 521,
+    "node": 235,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 522,
+    "node": 235,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 523,
+    "node": 137,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 524,
+    "node": 137,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 525,
+    "node": 137,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 526,
+    "node": 136,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 527,
+    "node": 136,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 528,
+    "node": 136,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 529,
+    "node": 162,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 530,
+    "node": 162,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 531,
+    "node": 162,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 532,
+    "node": 161,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 533,
+    "node": 161,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 534,
+    "node": 161,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 535,
+    "node": 138,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 536,
+    "node": 138,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 537,
+    "node": 138,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 538,
+    "node": 163,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 539,
+    "node": 163,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 540,
+    "node": 163,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 541,
+    "node": 139,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 542,
+    "node": 139,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 543,
+    "node": 139,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 544,
+    "node": 164,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 545,
+    "node": 164,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 546,
+    "node": 164,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 547,
+    "node": 140,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 548,
+    "node": 140,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 549,
+    "node": 140,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 550,
+    "node": 165,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 551,
+    "node": 165,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 552,
+    "node": 165,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 553,
+    "node": 187,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 554,
+    "node": 187,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 555,
+    "node": 187,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 556,
+    "node": 186,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 557,
+    "node": 186,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 558,
+    "node": 186,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 559,
+    "node": 188,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 560,
+    "node": 188,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 561,
+    "node": 188,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 562,
+    "node": 189,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 563,
+    "node": 189,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 564,
+    "node": 189,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 565,
+    "node": 190,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 566,
+    "node": 190,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 567,
+    "node": 190,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 568,
+    "node": 212,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 569,
+    "node": 212,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 570,
+    "node": 212,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 571,
+    "node": 211,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 572,
+    "node": 211,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 573,
+    "node": 211,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 574,
+    "node": 213,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 575,
+    "node": 213,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 576,
+    "node": 213,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 577,
+    "node": 214,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 578,
+    "node": 214,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 579,
+    "node": 214,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 580,
+    "node": 215,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 581,
+    "node": 215,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 582,
+    "node": 215,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 583,
+    "node": 237,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 584,
+    "node": 237,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 585,
+    "node": 237,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 586,
+    "node": 236,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 587,
+    "node": 236,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 588,
+    "node": 236,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 589,
+    "node": 238,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 590,
+    "node": 238,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 591,
+    "node": 238,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 592,
+    "node": 239,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 593,
+    "node": 239,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 594,
+    "node": 239,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 595,
+    "node": 240,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 596,
+    "node": 240,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 597,
+    "node": 240,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 598,
+    "node": 142,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 599,
+    "node": 142,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 600,
+    "node": 142,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 601,
+    "node": 141,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 602,
+    "node": 141,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 603,
+    "node": 141,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 604,
+    "node": 167,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 605,
+    "node": 167,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 606,
+    "node": 167,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 607,
+    "node": 166,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 608,
+    "node": 166,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 609,
+    "node": 166,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 610,
+    "node": 143,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 611,
+    "node": 143,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 612,
+    "node": 143,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 613,
+    "node": 168,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 614,
+    "node": 168,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 615,
+    "node": 168,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 616,
+    "node": 144,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 617,
+    "node": 144,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 618,
+    "node": 144,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 619,
+    "node": 169,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 620,
+    "node": 169,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 621,
+    "node": 169,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 622,
+    "node": 145,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 623,
+    "node": 145,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 624,
+    "node": 145,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 625,
+    "node": 170,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 626,
+    "node": 170,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 627,
+    "node": 170,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 628,
+    "node": 192,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 629,
+    "node": 192,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 630,
+    "node": 192,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 631,
+    "node": 191,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 632,
+    "node": 191,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 633,
+    "node": 191,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 634,
+    "node": 193,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 635,
+    "node": 193,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 636,
+    "node": 193,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 637,
+    "node": 194,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 638,
+    "node": 194,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 639,
+    "node": 194,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 640,
+    "node": 195,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 641,
+    "node": 195,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 642,
+    "node": 195,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 643,
+    "node": 217,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 644,
+    "node": 217,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 645,
+    "node": 217,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 646,
+    "node": 216,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 647,
+    "node": 216,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 648,
+    "node": 216,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 649,
+    "node": 218,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 650,
+    "node": 218,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 651,
+    "node": 218,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 652,
+    "node": 219,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 653,
+    "node": 219,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 654,
+    "node": 219,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 655,
+    "node": 220,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 656,
+    "node": 220,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 657,
+    "node": 220,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 658,
+    "node": 242,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 659,
+    "node": 242,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 660,
+    "node": 242,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 661,
+    "node": 241,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 662,
+    "node": 241,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 663,
+    "node": 241,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 664,
+    "node": 243,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 665,
+    "node": 243,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 666,
+    "node": 243,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 667,
+    "node": 244,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 668,
+    "node": 244,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 669,
+    "node": 244,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 670,
+    "node": 245,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 671,
+    "node": 245,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 672,
+    "node": 245,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 673,
+    "node": 147,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 674,
+    "node": 147,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 675,
+    "node": 147,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 676,
+    "node": 146,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 677,
+    "node": 172,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 678,
+    "node": 172,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 679,
+    "node": 172,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 680,
+    "node": 171,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 681,
+    "node": 171,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 682,
+    "node": 171,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 683,
+    "node": 148,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 684,
+    "node": 148,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 685,
+    "node": 148,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 686,
+    "node": 173,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 687,
+    "node": 173,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 688,
+    "node": 173,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 689,
+    "node": 149,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 690,
+    "node": 149,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 691,
+    "node": 149,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 692,
+    "node": 174,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 693,
+    "node": 174,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 694,
+    "node": 174,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 695,
+    "node": 150,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 696,
+    "node": 150,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 697,
+    "node": 175,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 698,
+    "node": 175,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 699,
+    "node": 175,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 700,
+    "node": 197,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 701,
+    "node": 197,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 702,
+    "node": 197,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 703,
+    "node": 196,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 704,
+    "node": 196,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 705,
+    "node": 196,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 706,
+    "node": 198,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 707,
+    "node": 198,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 708,
+    "node": 198,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 709,
+    "node": 199,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 710,
+    "node": 199,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 711,
+    "node": 199,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 712,
+    "node": 200,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 713,
+    "node": 200,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 714,
+    "node": 200,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 715,
+    "node": 222,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 716,
+    "node": 222,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 717,
+    "node": 222,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 718,
+    "node": 221,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 719,
+    "node": 221,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 720,
+    "node": 221,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 721,
+    "node": 223,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 722,
+    "node": 223,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 723,
+    "node": 223,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 724,
+    "node": 224,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 725,
+    "node": 224,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 726,
+    "node": 224,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 727,
+    "node": 225,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 728,
+    "node": 225,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 729,
+    "node": 225,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 730,
+    "node": 247,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 731,
+    "node": 247,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 732,
+    "node": 247,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 733,
+    "node": 246,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 734,
+    "node": 246,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 735,
+    "node": 246,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 736,
+    "node": 248,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 737,
+    "node": 248,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 738,
+    "node": 248,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 739,
+    "node": 249,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 740,
+    "node": 249,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 741,
+    "node": 249,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 742,
+    "node": 250,
+    "DOF": "UX",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 743,
+    "node": 250,
+    "DOF": "UY",
+    "kind": "physical_displacement"
+  },
+  {
+    "equation": 744,
+    "node": 250,
+    "DOF": "UZ",
+    "kind": "physical_displacement"
+  }
+]

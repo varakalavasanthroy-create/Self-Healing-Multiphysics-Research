@@ -1,0 +1,16 @@
+id,branch,result,evidence,status
+V04-G01-WB1,Workbench,Distributed property was absent on the setup object. Recovered through native solution settings.,WORKBENCH_SETUP.log,RECOVERED
+V04-G01-NATIVE-W1,Structural,Native sparse pivoting increased the memory requirement.,G01_Mode_I_V04_files/dp0/APDL/ANSYS/g01v04.err,RETAINED_WARNING
+V04-G01-NATIVE-W2,Structural,Native reference force below ANSYS warning threshold. Independent reaction and work checks retained.,MECH_NATIVE_POSTPROCESS_SOLID_NODES.json,RETAINED_WARNING
+V04-G01-POST1,Structural,Native pressure dummy node exposed a displacement that was removed from solid-node postprocessing.,MECH_NATIVE_POSTPROCESS_SOLID_NODES.json,RECOVERED
+V04-G01-J1,Fracture,Recovered crack-face traction-work diagnostic comparable to the candidate J. Independent local qualification pending.,G01_LOCAL_DOMAIN_J.json,CONDITIONAL
+V04-A03-CSS,Fluent,CSS changed the configured method but retained the same shared continuity trace and still exceeded the frozen 1e-5 endpoint limit.,A03_INTERFACE_CORRECTION.json,REJECTED
+V04-A03-ITER,Fluent,CSF iteration extension stalled above the frozen 1e-5 endpoint limit.,A03_ITERATION_PROBE_01/EXECUTION.json,REJECTED
+V04-A03-JSON,Fluent,NumPy scalar serialization interrupted the first script summary after native case data and fields were written. Native evidence reconstructed separately.,A03_CSS_PROBE_01/EXECUTION_ERROR.txt,RECOVERED
+V04-A03-ADAPT,Fluent,Native warning changed the inactive adaptation method to hanging node. The saved cell topology remained unchanged.,A03_CSS_PROBE_01/native.trn,RETAINED_WARNING
+V04-A03-STATIC-01,Fluent,Native settings rejected pressure patch token p. Retried the documented pressure token before any solution advance.,A03_STATIC_INTERFACE_01/EXECUTION_ERROR.txt,RECOVERED
+V04-A03-STATIC-02,Fluent,The independent one-step circular interface converged but pressure-jump error of 9.894% exceeds its frozen 5% diagnostic limit.,A03_STATIC_INTERFACE_02/EXECUTION.json,REJECTED
+V04-MATLAB-01,MATLAB,Pressure scalar parsing needed a format correction.,MATLAB_MCP_01.json,RECOVERED
+V04-MATLAB-02,MATLAB,Initial structure-array construction failed and was corrected.,MATLAB_MCP_02.json,RECOVERED
+V04-PHYSICAL-01,Campaign,Original contact gate rejected and revised application-specific approval pending.,SCIENTIFIC_ADMISSION_STATUS.json,BLOCKED
+V04-PHYSICAL-02,Campaign,Calibration for physical crack growth shell breach and hydraulic release is unqualified.,SCIENTIFIC_ADMISSION_STATUS.json,BLOCKED

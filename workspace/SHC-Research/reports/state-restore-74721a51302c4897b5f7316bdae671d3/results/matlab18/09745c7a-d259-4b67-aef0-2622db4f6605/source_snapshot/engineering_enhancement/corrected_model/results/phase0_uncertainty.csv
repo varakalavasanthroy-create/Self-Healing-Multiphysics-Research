@@ -1,0 +1,13 @@
+name,lower,upper,unit,distribution,tier,note
+shellSigma0,40000000,400000000,Pa,loguniform,F,DG-01 unmeasured
+shellWeibullM,1.5,8,-,uniform,F,DG-02 unmeasured
+shellThickness,1.5e-06,5e-06,m,uniform,B,DG-15 single SEM measurement
+capsuleDiameter,2e-05,8e-05,m,uniform,B,EV-E03 population spread
+shellE,2800000000,3440000000,Pa,uniform,B,Peng 2020 +/- 0.32 GPa
+matrixE,3300000000,4200000000,Pa,uniform,A,Brown 2004 and Zhou 2024 spread
+crackApertureScale,0.00026,0.00048,m^0.5,uniform,C,aperture calibration spread
+fluidViscosity,0.003,0.015,Pa*s,loguniform,F,DG-14 unmeasured
+fluidSurfaceTension,0.03,0.035,N/m,uniform,F,DG-12 unmeasured
+fluidContactAngleDeg,10,30,deg,uniform,F,DG-13 unmeasured
+correlationDt,0,0.9,-,uniform,F,user-supplied sensitivity input
+numberDensity,200000000000,4000000000000,1/m^3,loguniform,E,design variable

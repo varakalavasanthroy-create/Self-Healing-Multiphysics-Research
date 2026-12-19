@@ -1,0 +1,29 @@
+import os
+import traceback
+
+v3 = r"C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\multiphysics\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v03"
+project = os.path.join(v3, "G01_Mode_I_V03.wbpj")
+if os.path.exists(project):
+    raise Exception("Refusing to overwrite a project")
+Save(FilePath=project)
+with open(os.path.join(v3, "Workbench_G01_import.log"), "w") as log:
+    try:
+        original = os.path.join(v3, "G01_NATIVE_REVIEW", "G01_L0_native_solids.cdb")
+        ext = GetTemplate(TemplateName="External Model").CreateSystem()
+        ext.DisplayText = "G01 L0 original 1.5 GPa solid mesh source"
+        setup = ext.GetContainer(ComponentName="Setup")
+        source = setup.AddDataFile(FilePath=original)
+        prop = setup.GetExternalModelData().FilesData[0].GetDataProperty()
+        prop.SetUnitSystem(System="MKS_STANDARD")
+        log.write("Units "+str(prop.UnitSystem)+"\n")
+        ss = GetTemplate(TemplateName="Static Structural", Solver="ANSYS").CreateSystem(Position="Right",RelativeTo=ext)
+        ss.DisplayText = "G01 C01 M1 fixed-crack solid mesh review"
+        ext.GetComponent(Name="Setup").TransferData(TargetComponent=ss.GetComponent(Name="Model"))
+        ext.GetComponent(Name="Setup").Update(AllDependencies=True)
+        ss.GetComponent(Name="Model").Update(AllDependencies=True)
+        Save(Overwrite=True)
+        log.write("Imported the solid mesh and saved the review project. No solve.\n")
+        log.flush()
+        ss.GetContainer(ComponentName="Model").Edit(Interactive=True)
+    except Exception:
+        log.write(traceback.format_exc())

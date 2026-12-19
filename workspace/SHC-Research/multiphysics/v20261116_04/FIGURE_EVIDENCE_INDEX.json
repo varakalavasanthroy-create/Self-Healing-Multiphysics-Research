@@ -1,0 +1,17 @@
+{
+  "figures": [
+    {
+      "path": "FRACTURE_DOMAIN_DIAGNOSTICS/reference_errors.png",
+      "meaning": "Native homogeneous numerical reference errors only",
+      "visually_checked": true
+    },
+    {
+      "path": "FRACTURE_DOMAIN_DIAGNOSTICS/reconstructed_domains.png",
+      "meaning": "Independent radial rings; NOT native activated domains",
+      "visually_checked": true
+    }
+  ],
+  "topology": "FRACTURE_DOMAIN_DIAGNOSTICS/NATIVE_TOPOLOGY_CHECK.json",
+  "native_outputs": "NATIVE_EXECUTIONS.json",
+  "per_front_results": "HOMOGENEOUS_BENCHMARK/*_A02/fracture.csv"
+}

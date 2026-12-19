@@ -1,0 +1,10 @@
+id,status,condition,evidence
+HISTORICAL_6A,REJECTED,Original full-patch pressure norms failed; unchanged,../STAGE7_MODE_I_COMPLETION_v01/STAGE7_ADMISSION.json
+HISTORICAL_SINGLE_TRIANGLE,PRESERVED,Underintegration missed whole-face onset excursions,../STAGE7_MODE_I_COMPLETION_v01/refined/REFINED_COHESIVE_QUADRATURE_DIAGNOSTICS.json
+TARGET_EPOXY,OPEN,"Formulation,cure and matched fracture calibration missing",tool_use/TARGET_MATERIAL_READBACK.json
+TARGET_SHELL_INTERFACE,OPEN,Thin PMMA and curved interface failure calibration missing,tool_use/TARGET_MATERIAL_READBACK.json
+STRUCTURAL_MESH_CONVERGENCE,OPEN,Integration refinement retains same structural trial space,STAGE7_ADMISSION.json
+G01_HALF_STIFFNESS,PREPARED_NOT_EXECUTED,Separate sensitivity remains untested in specimen,G01_COMPOSITE16_HALF_STIFFNESS_PREPARATION.json
+NATIVE_SHAPE_CHECK,WARNING_PRESERVED,Native shape checking inactive; do not silently clear warning,NATIVE_EXECUTION_MANIFEST.json
+GUI_SECURITY_PROMPT,SCOPE_REFUSED,Graphical click unavailable; no security change,tool_use/COORDINATOR_TOOL_OBSERVATIONS.json
+PHYSICAL_PROPAGATION,NOT_ADMITTED,No calibrated target crack-growth or capsule breach evidence,STAGE7_ADMISSION.json

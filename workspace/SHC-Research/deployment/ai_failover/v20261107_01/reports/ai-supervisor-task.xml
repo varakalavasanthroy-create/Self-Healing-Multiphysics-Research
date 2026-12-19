@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-16"?>
+<Task version="1.3" xmlns="http://schemas.microsoft.com/windows/2004/02/mit/task">
+  <RegistrationInfo>
+    <Description>Local Ollama, private OmniRoute and metadata monitor; no solver restart or job submission.</Description>
+    <URI>\SHC-Research-AI-Supervisor</URI>
+  </RegistrationInfo>
+  <Principals>
+    <Principal id="Author">
+      <UserId>S-1-5-21-627035054-1549562132-3777703618-1001</UserId>
+      <LogonType>InteractiveToken</LogonType>
+    </Principal>
+  </Principals>
+  <Settings>
+    <DisallowStartIfOnBatteries>false</DisallowStartIfOnBatteries>
+    <StopIfGoingOnBatteries>false</StopIfGoingOnBatteries>
+    <ExecutionTimeLimit>PT2M</ExecutionTimeLimit>
+    <MultipleInstancesPolicy>IgnoreNew</MultipleInstancesPolicy>
+    <RestartOnFailure>
+      <Count>3</Count>
+      <Interval>PT1M</Interval>
+    </RestartOnFailure>
+    <StartWhenAvailable>true</StartWhenAvailable>
+    <IdleSettings>
+      <Duration>PT10M</Duration>
+      <WaitTimeout>PT1H</WaitTimeout>
+      <StopOnIdleEnd>true</StopOnIdleEnd>
+      <RestartOnIdle>false</RestartOnIdle>
+    </IdleSettings>
+    <UseUnifiedSchedulingEngine>true</UseUnifiedSchedulingEngine>
+  </Settings>
+  <Triggers>
+    <LogonTrigger>
+      <UserId>DESKTOP-GL2ERH7\Admin</UserId>
+    </LogonTrigger>
+    <TimeTrigger>
+      <StartBoundary>2026-11-07T12:47:10+05:30</StartBoundary>
+      <Repetition>
+        <Interval>PT1M</Interval>
+        <StopAtDurationEnd>true</StopAtDurationEnd>
+      </Repetition>
+    </TimeTrigger>
+  </Triggers>
+  <Actions Context="Author">
+    <Exec>
+      <Command>C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Scripts\python.exe</Command>
+      <Arguments>"C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\deployment\ai_failover\v20261107_01\scripts\supervisor.py"</Arguments>
+      <WorkingDirectory>C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research</WorkingDirectory>
+    </Exec>
+  </Actions>
+</Task>

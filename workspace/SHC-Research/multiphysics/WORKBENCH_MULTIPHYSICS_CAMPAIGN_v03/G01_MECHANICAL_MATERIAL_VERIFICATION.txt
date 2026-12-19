@@ -1,0 +1,8 @@
+Material definition: Structural Steel
+Material definition: MAT1 (Setup5, File1)
+Material definition: MAT2 (Setup5, File1)
+Geometry body: Solid Body 1(G01 L0 original 1.5 GPa solid mesh source), material MAT1 (Setup5, File1)
+Geometry body: Solid Body 2(G01 L0 original 1.5 GPa solid mesh source), material MAT2 (Setup5, File1)
+Named scope: G01_SHELL(G01 L0 original 1.5 GPa solid mesh source)
+Named scope: FRONT(G01 L0 original 1.5 GPa solid mesh source)
+Named scope: G01_MATRIX(G01 L0 original 1.5 GPa solid mesh source)

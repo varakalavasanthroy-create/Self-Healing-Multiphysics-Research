@@ -1,0 +1,13 @@
+phase,entryFunction,dependsOn,executedThisSession,status,symbol,elapsedNote,keyOutput
+P0,runPhase0.m,none,YES,GREEN,CLOSED,~0.1 s within run,"18 parameters registered; 6 tier-F (sensitivity-only, NaN by construction); units validated; config CFG-0E7AF770 seed 20260918"
+P1,runPhase1.m,P0,YES,CONDITIONAL,CLOSED WITH CONDITIONALITY,~0.1 s,"Elastic identities verified to machine precision; 5 of 7 fluid properties NOT AVAILABLE (admissible-interval sensitivity only); peak shell stress most sensitive to matrixNu (dlnsigma1/dlnp=-0.923)"
+P2,runPhase2.m,P0-P1,YES,GREEN,CLOSED,~0.1 s,"Capsule/crack/RVE geometry constructed and checked; t/R=0.1182 (thin shell); local taper 0.0130"
+P3,runPhase3.m,P0-P2,YES,CONDITIONAL,CLOSED WITH CONDITIONALITY,~0.1 s,"Mode-I Williams field implemented plane strain/stress; crack-plane deviator sigmaM=0.900*p"
+P4,runPhase4.m,P0-P3,YES,GREEN,CLOSED,~0.1 s,"Exact three-region solution; all four n=2 Navier modes satisfy identically (residual 0.0e+00 numeric)"
+P5,runPhase5.m,P0-P4,YES,CONDITIONAL,CLOSED WITH CONDITIONALITY,~0.5 s,"Encounter estimator matches exact geometric expectation to ~1.4-6.75 percent (MC-seed dependent); outer traction reconstructs as C0+C2*P2 to 4.20e-16"
+P6,runPhase6.m,P0-P5,YES,CONDITIONAL,CLOSED WITH CONDITIONALITY,~0.5 s,"Transport model: mass conserved to 0.0e+00; grid convergence to closed form 1.3e-14; quadrature order 2.002"
+P7,runPhase7.m,P0-P6,YES,CONDITIONAL,CLOSED WITH CONDITIONALITY,~4 s (N=100000),"Population/spatial statistics verified; shell-stress reduction tabulated at 49 points, interpolation error 7.68e-08"
+P8,runPhase8.m,P0-P7,YES,CONDITIONAL,CLOSED WITH CONDITIONALITY,~0.5 s,"End-to-end pipeline reproduces every standalone module to 0.0e+00 relative; mass conserved to 0.0e+00"
+P9,runPhase9.m,P0-P8,YES,CONDITIONAL,CLOSED WITH CONDITIONALITY,~4 s (2 Simulink model builds),"Computational verification GREEN: analytical-to-MATLAB gate, frozen regression gate, transport conservation, time/grid convergence all pass; SIMULINK_STATUS=GREEN (digital twin verified against analytical solution)"
+P10,runPhase10.m,P0-P9,YES,CONDITIONAL,CLOSED WITH CONDITIONALITY,~90 s (parpool 4 workers + Sobol/Morris sweeps),"Morris screening ranks shellSigma0 highest-influence; Sobol first-order indices sum to 0.356 (substantial higher-order/interaction effect); final master GO-gate reassembled with uncertainty evidence"
+MASTER,runAllPhases.m,P0-P10 + test suite (29 tests),YES,COMPLETE,n/a,"total 126.5 s (second, successful attempt)","COMPUTATIONAL STATUS: GREEN. INDEPENDENT NUMERICAL STATUS: NOT EXECUTED. EXPERIMENTAL STATUS: NOT AVAILABLE (reported separately per project convention, never merged)"

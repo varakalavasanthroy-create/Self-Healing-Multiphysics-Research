@@ -1,0 +1,28 @@
+{
+  "currentAudit": "../priority_validation/AUDIT_SUMMARY.json",
+  "earlierReleaseManifestSHA256": "9998c84b26013f3c64cc6748e07bf58221b90758949b13c2fa234310222ebf3d",
+  "earlierReleaseManifestScope": "Historical preceding release, retained unchanged",
+  "sourceChanges": [
+    {
+      "path": "engineering_enhancement/framework/+shm/runConditionalSensitivity.m",
+      "beforeSHA256": "3c4d6bac5ebbf941670bee320c49e6805feef6055008dc7f3ba4b7387d594088",
+      "afterSHA256": "058df1b87b8031d6e6fe21ebebf08ff971932e7b2c3a22445638b1f0bda9e4c6"
+    },
+    {
+      "path": "engineering_enhancement/framework/+shm/+damage/volumetricWeibull.m",
+      "beforeSHA256": "b51a968c2f80c4ad8c313cc9f7e6d6664b6ab1a91cf9c8feb0cf90b30b963a9b",
+      "afterSHA256": "6aeefa547f53dc017fc409562b085b61f9b1d4e7daba849aff9bee8d44133999"
+    },
+    {
+      "path": "engineering_enhancement/framework/+shm/+mechanics/mixedModeFractureCriterion.m",
+      "beforeSHA256": "5167d10ca9ace1551bca794d0cc146f9904a67b90d34f89b5427838f7e8ff71c",
+      "afterSHA256": "e5ab68f41bee302c7be4473ad94d0626b43ea353b576dbd4b4ece241382ba392"
+    }
+  ],
+  "independentTestsPassed": 16,
+  "frameworkRegressionsPassed": 53,
+  "ANSYS_Mechanical": "DEFERRED_BY_USER",
+  "ANSYS_Fluent": "DEFERRED_BY_USER",
+  "targetFormulation": "OPEN_NOT_CONFIRMED",
+  "experimentalValidation": "NOT_PERFORMED"
+}

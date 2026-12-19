@@ -1,0 +1,20 @@
+{
+  "MATLAB MCP": {
+    "operations": ["evaluate_matlab_code:matlab_v06_reference", "evaluate_matlab_code:matlab_fluent_v06_reference"],
+    "receipts": ["MATLAB_V06_MCP_01.json", "MATLAB_FLUENT_V06_MCP_01.json"]
+  },
+  "Mechanical MCP": {"operation": "list_mechanical_instances", "backend": "No supported gRPC port on the active Workbench clients"},
+  "Fluent MCP": {"operation": "session_status", "backend": "Unattached to solver at read-only probe"},
+  "scientific evidence MCP": {"operation": "read_research_evidence", "scope": "Read-only blocker evidence"},
+  "local scientific agents MCP": {"operation": "scientific_agent_profiles", "scope": "Read-only profile enumeration"},
+  "MCP readiness evidence": "MCP_READ_ONLY_RECEIPTS.json (local diagnostic containing process paths)",
+  "ANSYS Workbench": {"operation": "Native graphical Workbench journals using saved G01 and a guarded Mechanical APDL solve",
+    "receipt": "WORKBENCH_SCALING_SOLVE.log"},
+  "ANSYS Native Fluent": {"operation": "Graphical application through loopback PyFluent, native GUI save and pre/post readback",
+    "receipts": ["A03_VOF_EACH_ITERATION_01/EXECUTION.json", "A03_VOF_IMPLICIT_COMPRESSIVE_02/EXECUTION.json"]},
+  "Python scientific workers": {"operations": ["DPF native readback", "projection", "native face registration", "phase mass balance", "portable preservation"]},
+  "Prefect workflow": {"operation": "Reused read-only deterministic evaluate function", "receipt": "DETERMINISTIC_GATE_READBACK.json", "server_and_schedules_started": false},
+  "skills and plugins": ["computer-use for Workbench journals and Fluent case/data preservation", "spreadsheets and artifact-tool for workbook and visual checks"],
+  "automated_heavy_dispatch": false,
+  "other_plugins_or_agents_executed": false
+}

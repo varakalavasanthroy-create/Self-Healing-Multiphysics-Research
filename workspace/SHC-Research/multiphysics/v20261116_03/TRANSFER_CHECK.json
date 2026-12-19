@@ -1,0 +1,44 @@
+{
+  "CFD_admitted": false,
+  "reasons": [
+    "BLOCKED_FRACTURE_GATE",
+    "BLOCKED_MISSING_RUPTURE",
+    "BLOCKED_MISSING_NATIVE_RUPTURE_REGION_MAPPING"
+  ],
+  "topology": {
+    "components": 1,
+    "closed_manifold_boundary": true,
+    "core_to_crack_connected": false,
+    "volume_m3": 1.0412586297061067e-16,
+    "boundary_faces": 6858
+  },
+  "scope": "Independent mesh adjacency/volume screen; full curved-face mapping and upstream acceptance are still required",
+  "native_geometry": {
+    "outer_radius_m": 9.000000000000003e-05,
+    "inner_radius_m": 8.819999999999998e-05,
+    "crack_tip_from_shared_face_nodes_m": -9.6e-05,
+    "shell_leftmost_node_m": -8.999992193796917e-05,
+    "intact_ligament_m": 6.000078062030835e-06,
+    "unshared_crack_face_pairs": 1610
+  },
+  "measured_mesh_sizes": {
+    "L0": {
+      "tetrahedra": 105591,
+      "edge_length_min_m": 1.7999999999999895e-06,
+      "edge_length_median_m": 1.3442692980168474e-05,
+      "edge_length_max_m": 2.663466636212088e-05
+    },
+    "L1": {
+      "tetrahedra": 175663,
+      "edge_length_min_m": 1.3434107744009134e-06,
+      "edge_length_median_m": 1.1395639407977862e-05,
+      "edge_length_max_m": 2.110229751582475e-05
+    },
+    "L2": {
+      "tetrahedra": 337544,
+      "edge_length_min_m": 8.334929708878184e-07,
+      "edge_length_median_m": 9.19852929057665e-06,
+      "edge_length_max_m": 1.7068891523325314e-05
+    }
+  }
+}

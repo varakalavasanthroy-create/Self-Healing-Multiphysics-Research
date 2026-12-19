@@ -1,0 +1,236 @@
+[
+  {
+    "id": "G01",
+    "shapes": [
+      "sphere"
+    ],
+    "crack": "straight",
+    "mode": "I",
+    "coefficients": [
+      1,
+      0,
+      0
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261110,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G02",
+    "shapes": [
+      "sphere"
+    ],
+    "crack": "zigzag",
+    "mode": "I",
+    "coefficients": [
+      1,
+      0,
+      0
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261111,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G03",
+    "shapes": [
+      "sphere"
+    ],
+    "crack": "curved",
+    "mode": "II",
+    "coefficients": [
+      0,
+      1,
+      0
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261112,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G04",
+    "shapes": [
+      "sphere"
+    ],
+    "crack": "random",
+    "mode": "I/II",
+    "coefficients": [
+      1,
+      1,
+      0
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261113,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G05",
+    "shapes": [
+      "prolate"
+    ],
+    "crack": "straight",
+    "mode": "I",
+    "coefficients": [
+      1,
+      0,
+      0
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261114,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G06",
+    "shapes": [
+      "prolate"
+    ],
+    "crack": "zigzag",
+    "mode": "II",
+    "coefficients": [
+      0,
+      1,
+      0
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261115,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G07",
+    "shapes": [
+      "oblate"
+    ],
+    "crack": "curved",
+    "mode": "III",
+    "coefficients": [
+      0,
+      0,
+      1
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261116,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G08",
+    "shapes": [
+      "irregular"
+    ],
+    "crack": "random",
+    "mode": "I/II",
+    "coefficients": [
+      1,
+      1,
+      0
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261117,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G09",
+    "shapes": [
+      "sphere",
+      "sphere",
+      "sphere"
+    ],
+    "crack": "branched",
+    "mode": "I",
+    "coefficients": [
+      1,
+      0,
+      0
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261118,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G10",
+    "shapes": [
+      "prolate",
+      "prolate",
+      "prolate"
+    ],
+    "crack": "random",
+    "mode": "I/II",
+    "coefficients": [
+      1,
+      1,
+      0
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261119,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G11",
+    "shapes": [
+      "sphere",
+      "prolate",
+      "oblate"
+    ],
+    "crack": "network",
+    "mode": "I/II/III",
+    "coefficients": [
+      1,
+      1,
+      1
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261120,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G12",
+    "shapes": [
+      "sphere"
+    ],
+    "crack": "straight",
+    "mode": "CFD",
+    "coefficients": [
+      1,
+      1,
+      1
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261121,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  }
+]

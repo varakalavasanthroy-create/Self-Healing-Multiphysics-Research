@@ -1,0 +1,51 @@
+{
+  "new_native_solves": 1,
+  "new_metadata_only_runs": 1,
+  "native_errors": 0,
+  "exit_code": 0,
+  "max_native_point_penetration_m": 5.2906738018387856e-11,
+  "max_projection_gap_residual_m": 1.7613187996235045e-18,
+  "max_sample_pressure_Pa": 7195316.314697266,
+  "positive_final_jacobians": true,
+  "min_scaled_final_jacobian": 0.9996567825973018,
+  "max_native_aspect_warning": 142.4,
+  "reaction_imbalance": 7.358064037868944e-16,
+  "stiffness_warning": false,
+  "converged_substeps": 6,
+  "final_time": 1.0,
+  "comparisons": [
+    {
+      "comparison": "uniform_fine_vs_axial_edge_cosine",
+      "n": 81,
+      "interpolant": "bilinear",
+      "relative_L1": 0.09215411301730965,
+      "relative_L2": 0.19939513383694543,
+      "relative_Linf": 0.7512619302224721
+    },
+    {
+      "comparison": "uniform_fine_vs_axial_edge_cosine",
+      "n": 81,
+      "interpolant": "mean",
+      "relative_L1": 0.08451787052170492,
+      "relative_L2": 0.16116166582471125,
+      "relative_Linf": 0.3988182641225743
+    },
+    {
+      "comparison": "uniform_fine_vs_axial_edge_cosine",
+      "n": 161,
+      "interpolant": "bilinear",
+      "relative_L1": 0.09060182354512908,
+      "relative_L2": 0.19622557148280267,
+      "relative_Linf": 0.7135762765298456
+    },
+    {
+      "comparison": "uniform_fine_vs_axial_edge_cosine",
+      "n": 161,
+      "interpolant": "mean",
+      "relative_L1": 0.07873347079565202,
+      "relative_L2": 0.1528719492670915,
+      "relative_Linf": 0.3988182641225743
+    }
+  ],
+  "proof": "One axial-mesh diagnostic only, not a new converged series; original failure and thresholds unchanged"
+}

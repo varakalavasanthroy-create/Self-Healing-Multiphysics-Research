@@ -1,0 +1,59 @@
+{
+  "role": "matlab",
+  "observed_at": "2026-11-10T11:29:14.986932+00:00",
+  "model": {
+    "name": "qwen3:4b",
+    "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "weight_bytes": 2497293931,
+    "capabilities": [
+      "completion",
+      "tools",
+      "thinking"
+    ],
+    "context_configured": 4096,
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "4.0B",
+      "quantization_level": "Q4_K_M"
+    }
+  },
+  "backend": "NATIVE_OLLAMA_WITH_HERMES_PROPOSAL_CONTRACT",
+  "prompt_sha256": "731dbb8e106f30e0422380f138a163fd6c1b194d097ecc1b2229caa4bfe905a2",
+  "execution_rights": [],
+  "scientific_approval": false,
+  "automatic_retries": 0,
+  "status": "PROPOSAL_SCHEMA_VERIFIED",
+  "proposal": {
+    "role": "matlab",
+    "decision": "REQUIRES_REVIEW",
+    "evidence_ids": [],
+    "gaps": [
+      "CFD01_EXECUTION_1 shows no mechanical rupture at 30us despite crack filling, but no validation against experimental healing metrics"
+    ],
+    "proposed_next_role": "structural"
+  },
+  "metrics": {
+    "load_duration": 2553845900,
+    "eval_count": 77,
+    "eval_duration": 4166246000,
+    "prompt_eval_count": 979,
+    "prompt_eval_duration": 1395829000,
+    "done_reason": "stop"
+  },
+  "scope": "Schema-verified local proposal; scientific conclusions remain unreviewed",
+  "skill_sources": [
+    {
+      "path": "skills/matlab-design-optimizer/SKILL.md",
+      "sha256": "02082cb13a68f95f62e74a1b7959f3c55181ed8ef633316a76a8ddb6c7b87d09"
+    },
+    {
+      "path": "skills/vendor/matlab-read-documentation/SKILL.md",
+      "sha256": "37fec3c7357eac2265ba03567c87f621e798e28c40402615fd3d924f26c76bb3"
+    }
+  ]
+}

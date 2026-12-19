@@ -1,0 +1,47 @@
+[
+  {
+    "event": "model_fallback_decision",
+    "reason": "billing",
+    "status": 429,
+    "code": "***",
+    "fallbackStepType": "fallback_step",
+    "fallbackStepFromModel": "shc-simulator/SIMULATED-PRIMARY",
+    "fallbackStepToModel": "shc-omniroute/shc-local",
+    "fallbackStepFromFailureReason": "billing",
+    "fallbackStepFromFailureDetail": "429 CONTROLLED SIMULATION ONLY: provider quota exhausted; no real subscription used.; Retry-After: 2 seconds",
+    "fallbackStepChainPosition": 1,
+    "fallbackStepFinalOutcome": "next_fallback"
+  },
+  {
+    "event": "model_fallback_decision",
+    "fallbackStepType": "fallback_step",
+    "fallbackStepFromModel": "shc-simulator/SIMULATED-PRIMARY",
+    "fallbackStepToModel": "shc-omniroute/shc-local",
+    "fallbackStepFromFailureReason": "billing",
+    "fallbackStepFromFailureDetail": "429 CONTROLLED SIMULATION ONLY: provider quota exhausted; no real subscription used.; Retry-After: 2 seconds",
+    "fallbackStepChainPosition": 2,
+    "fallbackStepFinalOutcome": "succeeded"
+  },
+  {
+    "event": "model_fallback_decision",
+    "reason": "auth",
+    "status": 401,
+    "fallbackStepType": "fallback_step",
+    "fallbackStepFromModel": "shc-simulator/SIMULATED-PRIMARY",
+    "fallbackStepToModel": "shc-omniroute/shc-local",
+    "fallbackStepFromFailureReason": "auth",
+    "fallbackStepFromFailureDetail": "Couldn't sign in to shc-simulator. Your saved login looks expired or no longer works. `openclaw configure`.",
+    "fallbackStepChainPosition": 1,
+    "fallbackStepFinalOutcome": "next_fallback"
+  },
+  {
+    "event": "model_fallback_decision",
+    "fallbackStepType": "fallback_step",
+    "fallbackStepFromModel": "shc-simulator/SIMULATED-PRIMARY",
+    "fallbackStepToModel": "shc-omniroute/shc-local",
+    "fallbackStepFromFailureReason": "auth",
+    "fallbackStepFromFailureDetail": "Couldn't sign in to shc-simulator. Your saved login looks expired or no longer works. `openclaw configure`.",
+    "fallbackStepChainPosition": 2,
+    "fallbackStepFinalOutcome": "succeeded"
+  }
+]

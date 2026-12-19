@@ -1,0 +1,110 @@
+{
+  "last_qualified_time_s": 1.5e-08,
+  "screen": 1e-05,
+  "css": {
+    "liquid_closure_relative": -6.688234101804325e-17,
+    "liquid_flux_kg_s_per_m": 0.0,
+    "mixture_defect_L1_kg_s_per_m": 7.516272939567802e-07,
+    "mixture_defect_net_kg_s_per_m": -1.0567158643292336e-12,
+    "fraction_L1_within_2um_of_mixed_alpha": 0.9999965319046231,
+    "max_velocity_m_s": 0.5608352353384595,
+    "regions": {
+      "crack_near_interface": {
+        "region_fraction_of_l1_mass_defect": 1.3758826509168783e-07,
+        "number_of_cells": 420,
+        "max_abs_surface_tension_times_native_curvature_Pa": 232522.98442918423,
+        "near_interface_pressure_min_max_Pa": [
+          -27425.711578018807,
+          9270.193511258773
+        ]
+      },
+      "vent_near_interface": {
+        "region_fraction_of_l1_mass_defect": 0.999996394316358,
+        "number_of_cells": 94,
+        "max_abs_surface_tension_times_native_curvature_Pa": 93123.56980606655,
+        "near_interface_pressure_min_max_Pa": [
+          -2470.9075346500763,
+          700.8649967833445
+        ]
+      }
+    },
+    "native_terminal": {
+      "step": 11,
+      "time_s": 1.65e-08,
+      "last_iteration": 996,
+      "iteration_delta": 400,
+      "residuals": [
+        1.6452e-05,
+        1.154e-08,
+        1.0516e-08
+      ],
+      "terminal_converged_marker": false,
+      "passed": false
+    },
+    "evidence_sha256": {
+      "baseline.npz": "e5f69666ce5d8e5503799aed5ed57fc789605c1b2c486defb247abaf13d4e601",
+      "step_11_failed.npz": "ea2d8d68d9f9499874d61ffe105a2f28448a192ffc4fb1a35b41d6dc017dab57",
+      "native.trn": "c481d236731d77919b9c783285d62cad0f87f6d56fdb65ef651b9e0d3b9d6b1f",
+      "step_11_failed.cas.h5": "f5b28893d218db9d296459e3df588ce140b1ce7b4c03b2d0fe0f555403463e2d",
+      "step_11_failed.dat.h5": "76327846715f01a9ca59b5c26b9c7be0b70ba072ad1f29904bfd9ccc33388d49"
+    }
+  },
+  "baseline_more_iterations": {
+    "liquid_closure_relative": -6.688234101804325e-17,
+    "liquid_flux_kg_s_per_m": 0.0,
+    "mixture_defect_L1_kg_s_per_m": 7.516272939567802e-07,
+    "mixture_defect_net_kg_s_per_m": -1.0567158643292336e-12,
+    "fraction_L1_within_2um_of_mixed_alpha": 0.9999965319046231,
+    "max_velocity_m_s": 0.5608352353395646,
+    "regions": {
+      "crack_near_interface": {
+        "region_fraction_of_l1_mass_defect": 1.3758826509168783e-07,
+        "number_of_cells": 420,
+        "max_abs_surface_tension_times_native_curvature_Pa": 232522.98442918423,
+        "near_interface_pressure_min_max_Pa": [
+          -27425.71157712114,
+          9270.193512029722
+        ]
+      },
+      "vent_near_interface": {
+        "region_fraction_of_l1_mass_defect": 0.999996394316358,
+        "number_of_cells": 94,
+        "max_abs_surface_tension_times_native_curvature_Pa": 93123.56980606655,
+        "near_interface_pressure_min_max_Pa": [
+          -2470.907533966183,
+          700.8649969311978
+        ]
+      }
+    },
+    "native_terminal": {
+      "step": 11,
+      "time_s": 1.65e-08,
+      "last_iteration": 2996,
+      "iteration_delta": 2400,
+      "residuals": [
+        1.6051e-05,
+        1.1268e-08,
+        1.0138e-08
+      ],
+      "terminal_converged_marker": false,
+      "passed": false
+    },
+    "evidence_sha256": {
+      "baseline.npz": "e5f69666ce5d8e5503799aed5ed57fc789605c1b2c486defb247abaf13d4e601",
+      "step_11_failed.npz": "db8a59050e81cee451311951bfd29b4deff0e52c6fba49b8be4dfdcbffed1e50",
+      "native.trn": "c3700dd446e3d62174a9b43af1f9e673df24b5ec5703c4cb72cbdc4c040b8b5d",
+      "step_11_failed.cas.h5": "b958fcbcbfb361b9faeb7da4fc45a67272cba60ed7ca2e5faa5c2a0f3b27765b",
+      "step_11_failed.dat.h5": "17b76193f4ee780633f4a1d8cf634f3fd6acd0c1c386adafdeb7eff501f685dd"
+    }
+  },
+  "max_continuity_difference_for_shared_iterations": 0.0,
+  "bitwise_exported_field_agreement": {
+    "alpha": true,
+    "phase2_SV_VOF_CURVATURE": true,
+    "pressure_Pa": false,
+    "velocity_m_s": false,
+    "net_mass_flux": true
+  },
+  "capillary_scope": "Surface tension times solver-stored curvature is a local pressure scale. It does not reproduce the solver's discrete force or identify a spurious-current amplitude.",
+  "solver_mcp": "PyFluent native settings API and GUI. MCP session_status was separately executed."
+}

@@ -1,0 +1,122 @@
+{
+  "execution": "v20261116_06C",
+  "date": "2026-11-16 Asia/Calcutta",
+  "Gate_6A": "REJECTED",
+  "criteria_sha256": "c04c87376970b54177997c4741074af354b6e9bbffffe1f7be2c41873de4d95e",
+  "criteria": [
+    {
+      "name": "source_integrity",
+      "outcome": "PASS",
+      "evidence": "Stage6B delivered manifest and full native hashes checked before processing; current SOURCE_NATIVE_MANIFEST.json"
+    },
+    {
+      "name": "native_provenance",
+      "outcome": "PASS",
+      "evidence": "Existing six native solves only;zero Stage6C native launches"
+    },
+    {
+      "name": "contact_geometry",
+      "outcome": "PASS",
+      "evidence": "Native element connectivity,target IDs,underlying faces,initial coincidence and+Y normals verified"
+    },
+    {
+      "name": "point_correspondence",
+      "outcome": "CONDITIONAL",
+      "evidence": "Independent bilinear deformed target ray-projection agrees with native penetration; native internal projected coordinates not directly exported; large-ID native*GET caution retained"
+    },
+    {
+      "name": "correct_result_time",
+      "outcome": "PASS",
+      "evidence": "All final-time fields explicitly selected at1.0; all6 saved substeps used for work"
+    },
+    {
+      "name": "penetration",
+      "outcome": "PASS",
+      "evidence": "Fine native point maximum=5.739797873105523e-11m vs1.5625e-9m"
+    },
+    {
+      "name": "pressure_status",
+      "outcome": "PASS",
+      "evidence": "Native sampled pressures nonnegative;status2 closed sliding; no pressure from extrapolated grid used as native evidence"
+    },
+    {
+      "name": "frictionless_complementarity",
+      "outcome": "PASS",
+      "evidence": "Bounded numerical overlap,not idealzero: max normalized pressure-overlap product=0.07345677132945884; raw tangential traction checked"
+    },
+    {
+      "name": "contact_work_energy",
+      "outcome": "PASS",
+      "evidence": "Max native total work-energy relative residual=2.3694665047368326e-07; incremental trapezoidal histories, not final p*g"
+    },
+    {
+      "name": "reaction_equilibrium",
+      "outcome": "PASS",
+      "evidence": "Full-body native reaction balances from Stage6B; native ENF action-reaction checked separately"
+    },
+    {
+      "name": "spatial_pressure_convergence",
+      "outcome": "REJECTED",
+      "evidence": "Full patch161grid L1=0.12734153200370368,L2=0.17485684245014185,Linf=0.5519863184106285; limit0.05 frozen before calculation"
+    },
+    {
+      "name": "mesh_convergence",
+      "outcome": "REJECTED",
+      "evidence": "Scalar maxima converge but full spatial distributions fail; means/81grid also fail"
+    },
+    {
+      "name": "deformed_Jacobians",
+      "outcome": "PASS",
+      "evidence": "All undeformed/deformed supported solid Gauss Jacobians positive; min deformed scaled Jacobian=0.9970489217210152"
+    },
+    {
+      "name": "mesh_quality_overall",
+      "outcome": "CONDITIONAL",
+      "evidence": "Aspect warnings persist; spatial response sensitivity prevents general mesh qualification"
+    },
+    {
+      "name": "contact_enforcement_sensitivity",
+      "outcome": "CONDITIONAL",
+      "evidence": "Prior scalar FKN comparison passes; complete spatial qualification cannot inherit that pass"
+    },
+    {
+      "name": "unit_conversion",
+      "outcome": "PASS",
+      "evidence": {
+        "displacement_relative_L2": 1.9326102719431467e-16,
+        "reaction_relative_L2": 3.1472776615070657e-16,
+        "units": "N->MN; metre unchanged; modulus,pressure,force,energy numeric values divided1e6; recoverSI multiplying1e6; penetration/FTOLN in m unchanged",
+        "conditioning": "Numeric warning threshold changed; no dimensionless matrix condition number computed or improvement asserted"
+      }
+    },
+    {
+      "name": "native_convergence",
+      "outcome": "PASS",
+      "evidence": "Reaudited saved native logs:6 converged substeps,final1.0,errors0; no new native execution"
+    },
+    {
+      "name": "accuracy_critical_warnings",
+      "outcome": "CONDITIONAL",
+      "evidence": "Corrected MN configurations lack huge numeric stiffness/negative pivot warning; highaspect response sensitivity remains unresolved"
+    },
+    {
+      "name": "reproducibility",
+      "outcome": "PASS",
+      "evidence": "Portable manifest,test replay and preserved sources; POSIX runtime untested"
+    },
+    {
+      "name": "separate_stabilization_energy",
+      "outcome": "BLOCKED",
+      "evidence": "NATIVE_DAMPING_RECORDS.csv shows contact SDAMP coefficients; separately identified artificial stabilization energy was not recovered and is not invented."
+    }
+  ],
+  "scope": "Homogeneous frictionless compression benchmark only; failure cannot be promoted by peak/penetration screens",
+  "capsule_contact": "BLOCKED",
+  "heterogeneous_fracture": "BLOCKED",
+  "rupture": "BLOCKED",
+  "hydraulic_connection": "BLOCKED",
+  "production_Fluent": "BLOCKED",
+  "cure": "BLOCKED",
+  "mechanical_recovery": "BLOCKED",
+  "experimental_validation": "NONE"
+}

@@ -1,0 +1,226 @@
+[
+  {
+    "family": "I",
+    "level": 0,
+    "G_reference_N_m": 45.80903322794118,
+    "J_mean_N_m": 46.62491039945181,
+    "max_reference_error": 0.01887969993503824,
+    "domain_spread_max": 0.0014279713974050948,
+    "quadrature_4_vs_3_max": 2.3198219913922458e-06,
+    "field_consistency": {
+      "reconstructed_energy_J": 4.011435243946851e-05,
+      "native_energy_J": 3.9789112634025514e-05,
+      "relative_energy_error": 0.008174090446160465,
+      "annular_mean_stress_error": 0.0018077814321655538,
+      "volume_error": 5.283600423844348e-08,
+      "max_jacobian_condition": 1776.7966069778824,
+      "minimum_scaled_jacobian": 0.9936348299494437
+    }
+  },
+  {
+    "family": "I",
+    "level": 1,
+    "G_reference_N_m": 45.80903322794118,
+    "J_mean_N_m": 46.00806514143239,
+    "max_reference_error": 0.004582745615869577,
+    "domain_spread_max": 0.0002689608017492976,
+    "quadrature_4_vs_3_max": 3.2367556634937955e-08,
+    "field_consistency": {
+      "reconstructed_energy_J": 3.911872215852627e-05,
+      "native_energy_J": 3.901546006090939e-05,
+      "relative_energy_error": 0.002646696910805879,
+      "annular_mean_stress_error": 0.00045801611323330804,
+      "volume_error": 1.3783113861354224e-07,
+      "max_jacobian_condition": 7058.02950316324,
+      "minimum_scaled_jacobian": 0.9984109540971029
+    }
+  },
+  {
+    "family": "I",
+    "level": 2,
+    "G_reference_N_m": 45.80903322794118,
+    "J_mean_N_m": 45.899523045914925,
+    "max_reference_error": 0.002059567352910685,
+    "domain_spread_max": 0.00011342048375025576,
+    "quadrature_4_vs_3_max": 4.711098289256199e-09,
+    "field_consistency": {
+      "reconstructed_energy_J": 3.892566503366606e-05,
+      "native_energy_J": 3.887423372361809e-05,
+      "relative_energy_error": 0.0013230179767305117,
+      "annular_mean_stress_error": 0.000229241868597853,
+      "volume_error": 3.2538361671718974e-08,
+      "max_jacobian_condition": 15860.239136410288,
+      "minimum_scaled_jacobian": 0.9992939428003081
+    },
+    "fine_middle_change": 0.0023591971360629183,
+    "fine_error_less_than_coarse": true
+  },
+  {
+    "family": "II",
+    "level": 0,
+    "G_reference_N_m": 45.80903322794118,
+    "J_mean_N_m": 46.47693590971666,
+    "max_reference_error": 0.01589711536738969,
+    "domain_spread_max": 0.000833681495376619,
+    "quadrature_4_vs_3_max": 1.951107103326244e-06,
+    "field_consistency": {
+      "reconstructed_energy_J": 0.00011101307450813602,
+      "native_energy_J": 0.00011057259689550847,
+      "relative_energy_error": 0.003983605567696058,
+      "annular_mean_stress_error": 0.004331898258499557,
+      "volume_error": 5.283600423844348e-08,
+      "max_jacobian_condition": 1776.7966069778824,
+      "minimum_scaled_jacobian": 0.9936348299494437
+    }
+  },
+  {
+    "family": "II",
+    "level": 1,
+    "G_reference_N_m": 45.80903322794118,
+    "J_mean_N_m": 45.96590749704842,
+    "max_reference_error": 0.003568595424007448,
+    "domain_spread_max": 0.00020472413193506627,
+    "quadrature_4_vs_3_max": 4.4441420210539206e-08,
+    "field_consistency": {
+      "reconstructed_energy_J": 0.00010971961686453134,
+      "native_energy_J": 0.0001095793631975539,
+      "relative_energy_error": 0.0012799277426405187,
+      "annular_mean_stress_error": 0.0010946390008599914,
+      "volume_error": 1.3783113861354224e-07,
+      "max_jacobian_condition": 7058.02950316324,
+      "minimum_scaled_jacobian": 0.9984109540971029
+    }
+  },
+  {
+    "family": "II",
+    "level": 2,
+    "G_reference_N_m": 45.80903322794118,
+    "J_mean_N_m": 45.88146143610892,
+    "max_reference_error": 0.0017013373862666548,
+    "domain_spread_max": 8.994953535205512e-05,
+    "quadrature_4_vs_3_max": 1.0982267983905558e-08,
+    "field_consistency": {
+      "reconstructed_energy_J": 0.00010946210064669975,
+      "native_energy_J": 0.00010939204366877675,
+      "relative_energy_error": 0.0006404211455734998,
+      "annular_mean_stress_error": 0.00054784820239443,
+      "volume_error": 3.2538361671718974e-08,
+      "max_jacobian_condition": 15860.239136410288,
+      "minimum_scaled_jacobian": 0.9992939428003081
+    },
+    "fine_middle_change": 0.00183714551801073,
+    "fine_error_less_than_coarse": true
+  },
+  {
+    "family": "III",
+    "level": 0,
+    "G_reference_N_m": 70.47543573529413,
+    "J_mean_N_m": 71.46723644284404,
+    "max_reference_error": 0.016997364079313293,
+    "domain_spread_max": 0.0010929502393109117,
+    "quadrature_4_vs_3_max": 1.2125761505998867e-06,
+    "field_consistency": {
+      "reconstructed_energy_J": 0.00014158100070188598,
+      "native_energy_J": 0.00014156615361571312,
+      "relative_energy_error": 0.0001048773721235019,
+      "annular_mean_stress_error": 0.0052602892435688435,
+      "volume_error": 5.283600423844348e-08,
+      "max_jacobian_condition": 1776.7966069778824,
+      "minimum_scaled_jacobian": 0.9936348299494437
+    }
+  },
+  {
+    "family": "III",
+    "level": 1,
+    "G_reference_N_m": 70.47543573529413,
+    "J_mean_N_m": 70.70099866231375,
+    "max_reference_error": 0.003376069060311959,
+    "domain_spread_max": 0.00021892265116633478,
+    "quadrature_4_vs_3_max": 1.9964749853329522e-08,
+    "field_consistency": {
+      "reconstructed_energy_J": 0.00014113748270992368,
+      "native_energy_J": 0.00014113381621427834,
+      "relative_energy_error": 2.5978859947928257e-05,
+      "annular_mean_stress_error": 0.0013782347874446862,
+      "volume_error": 1.3783113861354224e-07,
+      "max_jacobian_condition": 7058.02950316324,
+      "minimum_scaled_jacobian": 0.9984109540971029
+    }
+  },
+  {
+    "family": "III",
+    "level": 2,
+    "G_reference_N_m": 70.47543573529413,
+    "J_mean_N_m": 70.58895727070873,
+    "max_reference_error": 0.0019057252119196733,
+    "domain_spread_max": 8.202498167105692e-05,
+    "quadrature_4_vs_3_max": 1.862896947812942e-09,
+    "field_consistency": {
+      "reconstructed_energy_J": 0.00014104177311249883,
+      "native_energy_J": 0.00014104016008786857,
+      "relative_energy_error": 1.1436633574835042e-05,
+      "annular_mean_stress_error": 0.0006944678608664015,
+      "volume_error": 3.2538361671718974e-08,
+      "max_jacobian_condition": 15860.239136410288,
+      "minimum_scaled_jacobian": 0.9992939428003081
+    },
+    "fine_middle_change": 0.0015847214851965052,
+    "fine_error_less_than_coarse": true
+  },
+  {
+    "family": "I_II_III",
+    "level": 0,
+    "G_reference_N_m": 162.09350219117647,
+    "J_mean_N_m": 164.56908275201252,
+    "max_reference_error": 0.020030612101418432,
+    "domain_spread_max": 0.00038276896033390183,
+    "quadrature_4_vs_3_max": 1.1623741364985563e-06,
+    "field_consistency": {
+      "reconstructed_energy_J": 0.0002927084276494905,
+      "native_energy_J": 0.0002919278631452471,
+      "relative_energy_error": 0.0026738266633186125,
+      "annular_mean_stress_error": 0.003977309187479105,
+      "volume_error": 5.283600423844348e-08,
+      "max_jacobian_condition": 1776.7966069778824,
+      "minimum_scaled_jacobian": 0.9936348299494437
+    }
+  },
+  {
+    "family": "I_II_III",
+    "level": 1,
+    "G_reference_N_m": 162.09350219117647,
+    "J_mean_N_m": 162.67497130079457,
+    "max_reference_error": 0.003990617811026498,
+    "domain_spread_max": 6.61034543566939e-05,
+    "quadrature_4_vs_3_max": 5.912959877285573e-08,
+    "field_consistency": {
+      "reconstructed_energy_J": 0.0002899758217329813,
+      "native_energy_J": 0.000289728632196784,
+      "relative_energy_error": 0.0008531760714258763,
+      "annular_mean_stress_error": 0.0010209391849289326,
+      "volume_error": 1.3783113861354224e-07,
+      "max_jacobian_condition": 7058.02950316324,
+      "minimum_scaled_jacobian": 0.9984109540971029
+    }
+  },
+  {
+    "family": "I_II_III",
+    "level": 2,
+    "G_reference_N_m": 162.09350219117647,
+    "J_mean_N_m": 162.36994175273244,
+    "max_reference_error": 0.0019291669222274432,
+    "domain_spread_max": 2.3792791967170577e-05,
+    "quadrature_4_vs_3_max": 5.476463504905382e-09,
+    "field_consistency": {
+      "reconstructed_energy_J": 0.0002894295387928646,
+      "native_energy_J": 0.00028930645203217864,
+      "relative_energy_error": 0.00042545459951326414,
+      "annular_mean_stress_error": 0.0005124882475415125,
+      "volume_error": 3.2538361671718974e-08,
+      "max_jacobian_condition": 15860.239136410288,
+      "minimum_scaled_jacobian": 0.9992939428003081
+    },
+    "fine_middle_change": 0.0018750859190139746,
+    "fine_error_less_than_coarse": true
+  }
+]

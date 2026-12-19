@@ -1,0 +1,23 @@
+{
+  "case_id": "G01_C01_M3",
+  "mesh_level": 0,
+  "native_solve": "SOLVED_NOT_VERIFIED",
+  "shell_max_element_principal_stress_Pa": 144158.2322389269,
+  "max_displacement_m": 5e-09,
+  "strain_energy_solid_plus_core_J": 9.705918325536562e-12,
+  "half_reaction_work_J": 9.70591832519841e-12,
+  "energy_work_relative_error": 3.483968669115711e-11,
+  "reaction_balance_normalized": 7.163168268602754e-16,
+  "pressure_Pa": 0.1731619534067638,
+  "pressure_absolute_reference": "OPEN: negative increments do not establish cavitation without initial absolute pressure and vapor pressure",
+  "independent_MATLAB_linear_vs_MAPDL_quadratic_displacement_relative_L2": 0.01168451746539866,
+  "MATLAB_linear_FE_energy_J": 9.943847335618665e-12,
+  "MATLAB_linear_MAPDL_quadratic_energy_relative_difference": -0.023927258942305518,
+  "COD_max_m": 7.41713194113776e-12,
+  "sliding_max_abs_m": 8.15521557813762e-10,
+  "tearing_max_abs_m": 4.0725743739914905e-09,
+  "contact_status": "FAILED_LINEAR_TRIAL_REQUIRES_CONTACT",
+  "fracture_parameters": "UNAVAILABLE_IN_PRIMARY_HSFLD242_SOLVE; pressure-equivalent reanalysis not yet qualified",
+  "physical_validation": "PENDING_EXPERIMENTAL_EVIDENCE",
+  "status": "SOLVED_AWAITING_MESH_CONVERGENCE"
+}

@@ -1,0 +1,76 @@
+{
+  "artifacts": [
+    {
+      "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-b7a9ac051ee74333b6a24d580a99e3db\\01-index.json",
+      "sha256": "69fb15ad22487f89309004e6fcf389af9898a73104e1609574d5702561b98e02"
+    },
+    {
+      "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-b7a9ac051ee74333b6a24d580a99e3db\\attempt-01.json",
+      "sha256": "763dfe67e438e31e5cf153ba3aed5a91b2254fff7f91d3b5c2bae346e088945c"
+    },
+    {
+      "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-b7a9ac051ee74333b6a24d580a99e3db\\corpus-index.json",
+      "sha256": "8c6af4bd397705ac04a1fa8b4746f592d7b72c509432461ea8cc17e41f258efe"
+    },
+    {
+      "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-b7a9ac051ee74333b6a24d580a99e3db\\02-extraction.json",
+      "sha256": "aa8faa54aca4c1e0525ce886994edf383749ca8b1b693582a1b90edab591720e"
+    },
+    {
+      "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-b7a9ac051ee74333b6a24d580a99e3db\\attempt-02.json",
+      "sha256": "8c6b08559235155403187c9e693af62e3183da9e7b3415f2c289bbdd86964dd7"
+    }
+  ],
+  "attempts": [
+    {
+      "agent": "index",
+      "attempt": 1,
+      "ended_at": "2026-10-12T19:18:25.919864+00:00",
+      "error": null,
+      "inputs": {},
+      "output": {
+        "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-b7a9ac051ee74333b6a24d580a99e3db\\01-index.json",
+        "sha256": "69fb15ad22487f89309004e6fcf389af9898a73104e1609574d5702561b98e02"
+      },
+      "run_id": "run-b7a9ac051ee74333b6a24d580a99e3db",
+      "started_at": "2026-10-12T19:18:24.377760+00:00",
+      "status": "INDEXED"
+    },
+    {
+      "agent": "extraction",
+      "attempt": 2,
+      "ended_at": "2026-10-12T19:18:28.114685+00:00",
+      "error": null,
+      "inputs": {
+        "index": {
+          "coverage": {
+            "complete": true,
+            "duplicate_files": 0,
+            "failed_files": 0,
+            "indexed_unique_documents": 39,
+            "selected_files": 39
+          },
+          "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-b7a9ac051ee74333b6a24d580a99e3db\\corpus-index.json",
+          "sha256": "8c6af4bd397705ac04a1fa8b4746f592d7b72c509432461ea8cc17e41f258efe",
+          "status": "INDEXED"
+        },
+        "query": "Mode I stress intensity crack distance"
+      },
+      "output": {
+        "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-b7a9ac051ee74333b6a24d580a99e3db\\02-extraction.json",
+        "sha256": "aa8faa54aca4c1e0525ce886994edf383749ca8b1b693582a1b90edab591720e"
+      },
+      "run_id": "run-b7a9ac051ee74333b6a24d580a99e3db",
+      "started_at": "2026-10-12T19:18:25.961863+00:00",
+      "status": "DRAFT_READY"
+    }
+  ],
+  "ended_at": "2026-10-12T19:18:28.147008+00:00",
+  "evidence_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-b7a9ac051ee74333b6a24d580a99e3db\\02-extraction.json",
+  "provider_mode": "offline",
+  "reason": "Extracted records are drafts requiring human review",
+  "run_id": "run-b7a9ac051ee74333b6a24d580a99e3db",
+  "scientific_validation": "NOT_EXECUTED",
+  "started_at": "2026-10-12T19:18:24.360752+00:00",
+  "status": "DRAFT_READY"
+}

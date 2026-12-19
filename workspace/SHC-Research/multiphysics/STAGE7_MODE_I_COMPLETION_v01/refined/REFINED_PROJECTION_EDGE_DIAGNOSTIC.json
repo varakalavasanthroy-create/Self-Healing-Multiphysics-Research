@@ -1,0 +1,80 @@
+{
+  "status": "TARGETED_COMMON_PROJECTION_GAP_DIAGNOSTIC",
+  "scope": "These targeted samples cover otherwise uncertified triangles and cluster near edges. Negative values beyond the inversion error and frozen arithmetic guard locate numerical crossing. Positive samples alone are insufficient to certify the complete surface.",
+  "states": [
+    {
+      "saved_set": 2,
+      "support_separation_m": 1.25e-08,
+      "uncertified_ref_faces_examined": 22,
+      "candidate_projected_samples": 68310,
+      "inside_both_deformed_graphs": 66838,
+      "negative_vertical_gap_beyond_error_guard_count": 0,
+      "minimum_common_projection_vertical_gap_m": 1.3725281819524e-11,
+      "roundtrip_plus_arithmetic_error_bound_at_minimum_m": 2e-15,
+      "sample_physical_xz_m_at_minimum": [
+        -9.600016399719513e-05,
+        0.00015231724470715253
+      ],
+      "final_lower_and_upper_face_zero_based_index": [
+        1485,
+        1485
+      ]
+    },
+    {
+      "saved_set": 3,
+      "support_separation_m": 2.5e-08,
+      "uncertified_ref_faces_examined": 22,
+      "candidate_projected_samples": 68310,
+      "inside_both_deformed_graphs": 66587,
+      "negative_vertical_gap_beyond_error_guard_count": 0,
+      "minimum_common_projection_vertical_gap_m": 2.751900390170305e-11,
+      "roundtrip_plus_arithmetic_error_bound_at_minimum_m": 2e-15,
+      "sample_physical_xz_m_at_minimum": [
+        -9.600036481785416e-05,
+        0.00015231447360544408
+      ],
+      "final_lower_and_upper_face_zero_based_index": [
+        1485,
+        1485
+      ]
+    },
+    {
+      "saved_set": 4,
+      "support_separation_m": 3.75e-08,
+      "uncertified_ref_faces_examined": 22,
+      "candidate_projected_samples": 68310,
+      "inside_both_deformed_graphs": 66398,
+      "negative_vertical_gap_beyond_error_guard_count": 0,
+      "minimum_common_projection_vertical_gap_m": 4.137482290208297e-11,
+      "roundtrip_plus_arithmetic_error_bound_at_minimum_m": 2e-15,
+      "sample_physical_xz_m_at_minimum": [
+        -9.600059984046983e-05,
+        0.00015231173010701843
+      ],
+      "final_lower_and_upper_face_zero_based_index": [
+        1485,
+        1485
+      ]
+    },
+    {
+      "saved_set": 5,
+      "support_separation_m": 5e-08,
+      "uncertified_ref_faces_examined": 22,
+      "candidate_projected_samples": 68310,
+      "inside_both_deformed_graphs": 66260,
+      "negative_vertical_gap_beyond_error_guard_count": 0,
+      "minimum_common_projection_vertical_gap_m": 5.528105524385383e-11,
+      "roundtrip_plus_arithmetic_error_bound_at_minimum_m": 2e-15,
+      "sample_physical_xz_m_at_minimum": [
+        -9.600086262914858e-05,
+        0.00015230900901818883
+      ],
+      "final_lower_and_upper_face_zero_based_index": [
+        1485,
+        1485
+      ]
+    }
+  ],
+  "native_rst_sha256": "b615f67c3561d9ce0a263aca2fe5e5ee64cc25ed51c2f8c70f4ec4a6b3d40fe9",
+  "prior_readback_sha256": "98d29381b082cc206ca304fe332e98bc6c8d30af27058b428386027388627f7c"
+}

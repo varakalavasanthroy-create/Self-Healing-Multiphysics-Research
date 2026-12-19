@@ -1,0 +1,8 @@
+system,property,value,unit,recordStatus,tier,lower,upper,usable,note
+DCPD,viscosity,NaN,Pa*s,UNKNOWN,F,0.003,0.015,0,"DG-14 Touazi 2018/2020 measure BINARY MIXTURES, not pure DCPD; paywalled"
+DCPD,surfaceTension,NaN,N/m,UNKNOWN,F,0.03,0.035,0,"DG-12 NO PRIMARY SOURCE; secondary compilation states estimated 30-35 mN/m, uncited"
+DCPD,contactAngle,NaN,deg,UNKNOWN,F,10,30,0,"DG-13 NO PRIMARY SOURCE; secondary states expected below 30 deg, uncited"
+DCPD,meltingPoint,NaN,K,UNKNOWN,F,NaN,NaN,0,"DG-09 grade/isomer-dependent phase behavior; no universal cutoff. Supply composition and phase evidence at operating temperature"
+DCPD,density,1071,kg/m^3,LITERATURE,D,970,1080,1,"The widely cited 1.0710 g/cm3 is a SOLID-PHASE stoichiometric constant from a table footnote, not a liquid measurement"
+TETA,viscosity,NaN,Pa*s,UNKNOWN,F,0.0139,0.0267,0,"VENDOR ONLY and CONFLICTING: 13.9 versus 26.7 mPa*s at 20 C; isomer-content dependent"
+TETA,surfaceTension,NaN,N/m,UNKNOWN,F,0.0222,0.0222,0,"VENDOR ONLY, single temperature, no temperature dependence"

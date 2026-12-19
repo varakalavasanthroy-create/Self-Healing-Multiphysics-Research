@@ -1,0 +1,14 @@
+{
+  "finding": "First native_energy.py invocation refused before native launch",
+  "blocked_processes": [
+    {
+      "name": "fluent.exe",
+      "pid": 27688
+    },
+    {
+      "name": "fluent.exe",
+      "pid": 32160
+    }
+  ],
+  "action": "No process terminated; resumed only when locked resource/process recheck later passed"
+}

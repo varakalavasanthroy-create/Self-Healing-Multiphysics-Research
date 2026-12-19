@@ -1,0 +1,21 @@
+import os
+import traceback
+
+work = r"C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_WORKBENCH"
+with open(os.path.join(work, "WORKBENCH_G01_COHESIVE_DISPATCH.log"), "w") as log:
+    try:
+        if not GetAllSystems():
+            Open(FilePath=os.path.join(work, "G01_Cohesive_V11.wbpj"))
+        structural = next(item for item in GetAllSystems()
+                          if item.DisplayText == "G01 conditional Mode I matrix cohesive plane")
+        model = structural.GetContainer(ComponentName="Model")
+        model.Edit(Interactive=True)
+        model.SendCommand(Language="Python", Command="work=r'"+work+"';execfile(r'"+work+"/solve_g01_cohesive_mechanical.py')")
+        Save(Overwrite=True)
+        archive = os.path.join(work, "G01_Cohesive_V11.wbpz")
+        state = open(os.path.join(work, "G01_MECHANICAL_NATIVE_SOLVE.log")).read()
+        if "Mechanical completion state: Solved" in state and not os.path.exists(archive):
+            Archive(FilePath=archive,IncludeExternalImportedFiles=True,IncludeSkippedFiles=True,IncludeUserFiles=True)
+            log.write("Native solved project saved and archive written.\n")
+    except Exception:
+        log.write(traceback.format_exc())

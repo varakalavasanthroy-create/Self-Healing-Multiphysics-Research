@@ -1,0 +1,29 @@
+{
+  "version": "26.1.0.3346908 (R2026a) Update 5",
+  "utc": "15-Nov-2026 18:30:05",
+  "level": 1,
+  "status": "INDEPENDENT_LINEAR_TET_FE_EXECUTED",
+  "nodes": 33948,
+  "elements": 175663,
+  "force_residual": 7.5346949780448659E-13,
+  "energy_J": [
+    4.3165717488964594E-11,
+    1.0608591841025485E-11,
+    9.8782477259842251E-12,
+    6.3652504428846185E-11
+  ],
+  "half_reaction_work_J": [
+    4.3165717488964704E-11,
+    1.0608591841025461E-11,
+    9.8782477259841459E-12,
+    6.3652504428846275E-11
+  ],
+  "fluid_pressure_Pa": [
+    -34129.587311559888,
+    0.21143084118345851,
+    -0.784042820243589,
+    -34130.159923538762
+  ],
+  "sif": "NOT_CALCULATED_LINEAR_FE_HAS_NO_INDEPENDENT_SIF_EXTRACTOR",
+  "scope": "Conditional fixed-crack linear elasticity, ideal bonded shell, uniform compressible sealed core; not rupture/experimental validation"
+}

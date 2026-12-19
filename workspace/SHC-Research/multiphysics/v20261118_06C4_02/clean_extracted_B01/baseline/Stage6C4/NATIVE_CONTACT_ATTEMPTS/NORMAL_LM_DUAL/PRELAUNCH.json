@@ -1,0 +1,28 @@
+{
+  "utc": "2026-11-18T05:58:54.062500+00:00",
+  "input_sha256": "2ce3cc20caf48f048dae5ce8f0cc83ffb308f1e6534023e8ddb38243faf7faf4",
+  "plan_sha256": "48b5f04190fa41708bf3669f4e88a30abf3426b88134c5d4f46244577481c8bf",
+  "resource": {
+    "available_RAM_bytes": 18989412352,
+    "physical_cores": 20,
+    "heavy_processes": []
+  },
+  "authorization": "User Stage6C4 controlled benchmark only",
+  "followup": false,
+  "command": [
+    "C:\\Program Files\\ANSYS Inc\\v261\\ansys\\bin\\winx64\\ANSYS261.exe",
+    "-b",
+    "-smp",
+    "-np",
+    "2",
+    "-m",
+    "1024",
+    "-j",
+    "patch",
+    "-i",
+    "patch.inp",
+    "-o",
+    "solver.out"
+  ],
+  "cwd": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261118_06C4\\NATIVE_CONTACT_ATTEMPTS\\NORMAL_LM_DUAL"
+}

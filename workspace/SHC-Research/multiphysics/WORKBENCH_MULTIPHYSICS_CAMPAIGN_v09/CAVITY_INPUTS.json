@@ -1,0 +1,66 @@
+{
+  "source_records": [
+    {
+      "path": "v20261115_02/meshes/L0/mesh.npz",
+      "bytes": 6090978,
+      "sha256": "27656879376e914286096c4197a1ba0541ee115967957e8cffccc1ebab100896"
+    },
+    {
+      "path": "v20261115_02/condensed_native/L0_displacement_A01/input.json",
+      "bytes": 845,
+      "sha256": "bc5af39aeede973aa9f15a3e1f690fdc5f5c868f11a303781e054996d41a8322"
+    },
+    {
+      "path": "v20261115_02/condensed_native/L0_displacement_A01/execution.json",
+      "bytes": 644,
+      "sha256": "a4d5864f6e6c9ba911ef5cc1ece2f098d67d1bc6a67317c49f841596f5b7dcdf"
+    },
+    {
+      "path": "v20261115_02/condensed_native/L0_displacement_A01/model.inp",
+      "bytes": 23136312,
+      "sha256": "55e6e217161dc4495b4452046fe146aceff30908cc25c1a92a92a25b53758102"
+    },
+    {
+      "path": "v20261115_02/condensed_native/L0_displacement_A01/model.rst",
+      "bytes": 86507520,
+      "sha256": "42a4c05a4538c1da081089b1d991b005594e71bb5ce023d23f89eb389662de25"
+    },
+    {
+      "path": "v20261115_02/condensed_native/L0_displacement_A01/displacement.csv",
+      "bytes": 13816464,
+      "sha256": "abbde439640c09127eaa48cebddf2c2c18bc98f8379d6d10c7b168f0fb1f7cd2"
+    },
+    {
+      "path": "v20261115_02/condensed_native/L0_pressure_A01/input.json",
+      "bytes": 848,
+      "sha256": "663bdd169706ad1608d92c8e591ed75b6a396f3520909d7dc3a5f7cf138ef3bd"
+    },
+    {
+      "path": "v20261115_02/condensed_native/L0_pressure_A01/execution.json",
+      "bytes": 644,
+      "sha256": "929f43e54cf67cb44a5491430e8819584d78952f35d983231c0e17520f6abefb"
+    },
+    {
+      "path": "v20261115_02/condensed_native/L0_pressure_A01/model.inp",
+      "bytes": 22780698,
+      "sha256": "f43c9617dd3489878575d4b6464a809d61ced3753c142be09d93789a9e5cfc14"
+    },
+    {
+      "path": "v20261115_02/condensed_native/L0_pressure_A01/model.rst",
+      "bytes": 86573056,
+      "sha256": "bcaef8c842d75735c8e6bb8134e0a0dbe5afd149ce0eb4f3ab428cda7f6bcfe7"
+    },
+    {
+      "path": "v20261115_02/condensed_native/L0_pressure_A01/displacement.csv",
+      "bytes": 13816464,
+      "sha256": "0a828db776133ca3f43348f14598f5a14ba80d4c4c8fafb76d6054eefb275b5d"
+    }
+  ],
+  "volume_m3": 2.865411560519375e-12,
+  "reference_uy_separation_m": 1e-08,
+  "free_volume_increment_over_V0_at_ref_load": 4.005377146526878e-05,
+  "structure_volume_compliance_over_V0_per_Pa": 6.759351307497296e-10,
+  "bulk_modulus_Pa": 1500000000.0,
+  "case": "G01_C01_M1",
+  "model_scope": "Original unpropagated L0 fixed-crack mesh and native solid displacement and cavity-pressure basis. Phase fractions, pressure and thermal assumptions are sensitivity parameters."
+}

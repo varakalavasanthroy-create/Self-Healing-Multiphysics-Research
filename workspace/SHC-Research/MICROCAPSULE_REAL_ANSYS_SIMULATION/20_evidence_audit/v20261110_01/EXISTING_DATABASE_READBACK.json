@@ -1,0 +1,167 @@
+{
+  "database": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\evidence_workflow\\v20261108_01\\research.sqlite",
+  "papers": [
+    {
+      "authorized_access": "OPEN_ACCESS",
+      "authors": [
+        "S. A. McDonald",
+        "S. B. Coban",
+        "N. R. Sottos",
+        "P. J. Withers"
+      ],
+      "doi": "10.1038/s41598-019-54242-7",
+      "extracted_text_path": null,
+      "extracted_text_sha256": null,
+      "full_text_format": "BIOC_JSON",
+      "full_text_path": "research/evidence_workflow/v20261108_01/sources/mcdonald2019_bioc.json",
+      "limitations": "Mechanism and measurement-method comparator; not PMMA/DCPD calibration. License: CC BY 4.0",
+      "material_system": "UF shell; EPON862/EPA resin/solvent core; EPON828/DETA matrix",
+      "metadata_verified_url": "https://api.crossref.org/works/10.1038%2Fs41598-019-54242-7",
+      "paper_id": "MCDONALD2019",
+      "publication": "Scientific Reports 9 (2019), 17773",
+      "sha256": "f4988a5fe9f662d4cbd256e74b659bcb4c3dc2b56cd07e4d447bc8b842175fc0",
+      "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6883056/unicode",
+      "target_applicability": "DIFFERENT_SYSTEM",
+      "title": "Tracking capsule activation and crack healing in a microcapsule-based self-healing polymer",
+      "year": 2019
+    },
+    {
+      "authorized_access": "OPEN_ACCESS",
+      "authors": [
+        "Ivana Stajcic",
+        "Vesna Radojevic",
+        "Zorica Lazarevic",
+        "Milica Curcic",
+        "Branka Hadzic",
+        "Aleksandar Kojovic",
+        "Aleksandar Stajcic"
+      ],
+      "doi": "10.3390/coatings15060727",
+      "extracted_text_path": "research/evidence_workflow/v20261108_01/sources/stajcic2025_extracted.txt",
+      "extracted_text_sha256": "bf65f2cbeb34b69df495c4eb164c09eff6baf9552637233e372eebf054853273",
+      "full_text_format": "PDF_WITH_TEXT",
+      "full_text_path": "research/evidence_workflow/v20261108_01/sources/stajcic2025.pdf",
+      "limitations": "PMMA/DCPD chemistry/morphology precedent; fibre/solvent/catalyst placement differ; no target capsule property transfer. License: CC BY 4.0",
+      "material_system": "PMMA shell containing Grubbs G1; DMF:DCPD 90:10 core; electrospun fibres",
+      "metadata_verified_url": "https://api.crossref.org/works/10.3390%2Fcoatings15060727",
+      "paper_id": "STAJCIC2025",
+      "publication": "Coatings 15 (2025), 727",
+      "sha256": "02d6abaf0e48eeb46c1f203b9afd8830366c128076c9989b216fe74d76420293",
+      "source_url": "https://mdpi-res.com/d_attachment/coatings/coatings-15-00727/article_deploy/coatings-15-00727.pdf",
+      "target_applicability": "DIFFERENT_SYSTEM",
+      "title": "Poly(Methyl Methacrylate)-Based Core-Shell Electrospun Fibers: Structural and Morphological Analysis",
+      "year": 2025
+    },
+    {
+      "authorized_access": "OPEN_ACCESS",
+      "authors": [
+        "Samy Madbouly",
+        "Stephanie R. Doll",
+        "Kayle D. Boomer",
+        "David J. Swanberg"
+      ],
+      "doi": "10.1021/acsomega.5c09864",
+      "extracted_text_path": null,
+      "extracted_text_sha256": null,
+      "full_text_format": "XML",
+      "full_text_path": "research/evidence_workflow/v20261108_01/sources/madbouly2025.xml",
+      "limitations": "Rheokinetics method comparator; no approved target formulation and no steady-flow viscosity equivalence. License: CC BY-NC-ND 4.0; retained unmodified",
+      "material_system": "DCPD with second-generation Grubbs catalyst; bulk cure/rheometry",
+      "metadata_verified_url": "https://api.crossref.org/works/10.1021%2Facsomega.5c09864",
+      "paper_id": "MADBOULY2025",
+      "publication": "ACS Omega 10 (2025), 63359-63368",
+      "sha256": "9f750bf8e890ed0aadbfd568c48e77813bc16538fa62a4ea13f3da6a008ad58a",
+      "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12756721/fullTextXML",
+      "target_applicability": "DIFFERENT_SYSTEM",
+      "title": "Influence of Grubbs Catalyst Concentration on the Rheokinetics, Mechanical, and Thermomechanical Properties of Dicyclopentadiene-Based Networks",
+      "year": 2025
+    }
+  ],
+  "facts": [
+    {
+      "composition": "UF shell / EPON862 dissolved in ethyl phenylacetate; EPON828/DETA matrix",
+      "conditions": "Segmented CT capsule population; reported SD61um; study-specific morphology",
+      "confidence": "MODERATE",
+      "equation": null,
+      "evidence_type": "MEASURED",
+      "fact_id": "MCD_D_CAPSULE_MEAN_V1",
+      "location": {
+        "figure_table_equation": null,
+        "page": null,
+        "passage_id": "BioC document0 passages[22], offset19762",
+        "quote": "average microcapsule diameter was 155\u2009\u00b5m",
+        "section": "Methods / Materials"
+      },
+      "paper_id": "MCDONALD2019",
+      "property_name": "Published CT-measured mean capsule diameter",
+      "target_transfer": "NOT_APPROVED",
+      "uncertainty": "Published diameter SD61um; sample count and mean confidence interval not established",
+      "unit": "m",
+      "value": 0.000155
+    },
+    {
+      "composition": "DMF:DCPD core; PMMA shell with first-generation Grubbs catalyst; electrospun fibres",
+      "conditions": "Prepared core mixture90:10 by volume; reported preparation composition, not measured material property",
+      "confidence": "MODERATE",
+      "equation": "90/(90+10)=0.90",
+      "evidence_type": "ASSUMED",
+      "fact_id": "STA_DMF_CORE_FRACTION_V1",
+      "location": {
+        "figure_table_equation": null,
+        "page": "PDF3 (printed3 of11)",
+        "passage_id": null,
+        "quote": "a 90:10 volumetric ratio.",
+        "section": "2.1 Coaxial Electrospinning"
+      },
+      "paper_id": "STAJCIC2025",
+      "property_name": "Published preparation DMF core volume fraction",
+      "target_transfer": "NOT_APPROVED",
+      "uncertainty": "Composition preparation uncertainty is not reported",
+      "unit": "1",
+      "value": 0.9
+    },
+    {
+      "composition": "DCPD / Sigma-Aldrich second-generation Grubbs catalyst0.04wt%",
+      "conditions": "55degC,1rad/s; Gprime/Gdoubleprime crossover; not target conversion gel threshold",
+      "confidence": "MODERATE",
+      "equation": "19.7 min * 60 s/min = 1182 s",
+      "evidence_type": "DERIVED",
+      "fact_id": "MAD_GEL_CROSSOVER_V1",
+      "location": {
+        "figure_table_equation": "XML fig1 caption",
+        "page": null,
+        "passage_id": null,
+        "quote": "at 19.7 min.",
+        "section": "3 Results and Discussion / Real-Time Curing Kinetics of DCPD"
+      },
+      "paper_id": "MADBOULY2025",
+      "property_name": "Published operational rheological crossover time converted to SI",
+      "target_transfer": "NOT_APPROVED",
+      "uncertainty": "Approximately19.7min; digitization not performed and numerical uncertainty not reported",
+      "unit": "s",
+      "value": 1182.0
+    },
+    {
+      "composition": "UF shell / EPON862 in ethyl phenylacetate; EPON828/DETA matrix; not PMMA/DCPD",
+      "conditions": "Second observed crack-growth step; length2.3mm, mouth60um, reported inventory2.32e8um3. Geometric capacity only; no bonded-area or toughness inference.",
+      "confidence": "MODERATE",
+      "equation": "width = 2 V_released / (crack_length * mouth_opening)",
+      "evidence_type": "DERIVED",
+      "fact_id": "MCD2019_TRIANGULAR_SUPPLY_WIDTH_REVIEW20261110",
+      "location": {
+        "figure_table_equation": "Text below Figure4",
+        "page": "PDF5",
+        "passage_id": null,
+        "quote": "For a triangular crack of 2.3",
+        "section": "Results and Discussion"
+      },
+      "paper_id": "MCDONALD2019",
+      "property_name": "Ideal triangular crack width supported by published released inventory",
+      "target_transfer": "NOT_APPROVED",
+      "uncertainty": "Approximate dimensions; source uncertainty not quantified. No confidence interval inferred.",
+      "unit": "m",
+      "value": 0.003362318840579711
+    }
+  ],
+  "mode": "READ_ONLY"
+}

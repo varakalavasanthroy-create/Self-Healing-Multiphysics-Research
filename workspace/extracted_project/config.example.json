@@ -1,0 +1,16 @@
+{
+  "project_root": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\MICROCAPSULE_REAL_ANSYS_SIMULATION",
+  "listen_host": "127.0.0.1",
+  "listen_port": 8765,
+  "ollama_url": "http://127.0.0.1:11434",
+  "ollama_model": "qwen3:4b",
+  "evidence_summary_file": "20_evidence_audit/v20261110_01/EVIDENCE_GAP_REPORT.md",
+  "stages": {
+    "literature": { "mode": "disabled", "command": [], "requires_approval": false },
+    "physics": { "mode": "disabled", "command": [], "requires_approval": true },
+    "matlab": { "mode": "disabled", "command": [], "requires_approval": true },
+    "mechanical": { "mode": "disabled", "command": [], "requires_approval": true },
+    "fluent": { "mode": "disabled", "command": [], "requires_approval": true },
+    "verification": { "mode": "disabled", "command": [], "requires_approval": true }
+  }
+}

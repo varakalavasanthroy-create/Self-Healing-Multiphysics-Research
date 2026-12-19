@@ -1,0 +1,37 @@
+{
+  "study_id": "controlled_three_grid_20261116_02",
+  "prefect_id": "6647cd39-cd91-42e7-b9b7-9ebbff600969",
+  "status": "FAILED_OR_BLOCKED_REQUIRES_REVIEW",
+  "started_utc": "2026-11-16T02:44:10.038849+00:00",
+  "case_results": [],
+  "physical_validation": "NOT_ESTABLISHED",
+  "original_4um_gate": "FAILED_UNCHANGED",
+  "force_terminate_allowed": false,
+  "native_adapter_changes": [
+    "New output root only",
+    "Admit reviewed level3 mesh",
+    "Extend bounded steps5000->6000 solely to reach9us at common1.5ns below finest capillary screen",
+    "Read/assert native angle units without changing its intended value",
+    "Add diagnostic phase face-flux sampling each time step; no evolved field edits"
+  ],
+  "updated_utc": "2026-11-16T03:14:12.639157+00:00",
+  "current_case": "CFD01_L1_A01",
+  "preflight": {
+    "applications": [
+      {
+        "pid": 3888,
+        "name": "MATLAB.exe"
+      },
+      {
+        "pid": 36816,
+        "name": "MATLAB.exe"
+      }
+    ],
+    "ram_available_GiB": 16.181861877441406,
+    "disk_available_GiB": 22.11627197265625,
+    "cpu_percent": 6.3,
+    "license": "Native checkout must succeed at launch; installed product alone is not entitlement"
+  },
+  "reason": "30min resource wait expired; no application terminated and no solver launched",
+  "error_type": "RuntimeError"
+}

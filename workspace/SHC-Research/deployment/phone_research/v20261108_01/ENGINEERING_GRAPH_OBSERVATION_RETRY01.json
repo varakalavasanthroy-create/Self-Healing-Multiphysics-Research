@@ -1,0 +1,11 @@
+{
+  "observed_at": "2026-11-08T06:23:25.814182+00:00",
+  "scope": "One explicit retry after the earlier12GiB admission rejection; original blocked attempt retained; no guard lowered",
+  "result": {
+    "status": "UNREVIEWED_MACHINE_VISION",
+    "model": "shc-gemma4:16k",
+    "source_sha256": "ae679263c2ff0157a6a9b1277a49370d0cc220338249aea33a5c0c790e9c303c",
+    "observation": "Here is a description of the provided image:\n\n**Overall Description:**\nThe image contains three side-by-side line graphs, all sharing a similar structure, comparing \"Analytical disagreement (%)\" against \"Mesh refinement level.\" The title above the graphs is \"Numerical agreement only \u2014 target calibration and physical validation remain open.\"\n\n**Graph 1 (Left):**\n*   **Title:** (No specific title for this individual graph, but it is part of the overall figure.)\n*   **Y-axis:** Labeled \"Analytical disagreement (%)\". The scale is logarithmic, ranging from $10^{-2}$ to $10^0$.\n*   **X-axis:** Labeled \"Mesh refinement level\". The scale ranges from 0 to 2.\n*   **Legend/Features:** A dashed red line labeled \"Acceptance 1%\" is present, indicating a threshold. A blue line plots the data, showing a decreasing trend as the mesh refinement level increases.\n*   **Unclear:** No specific data points or error bars are explicitly labeled beyond the plotted line.\n\n**Graph 2 (Center):**\n*   **Title:** (No specific title for this individual graph.)\n*   **Y-axis:** Labeled \"Analytical disagreement (%)\". The scale is logarithmic, ranging from $10^{-2}$ to $10^0$.\n*   **X-axis:** Labeled \"Mesh refinement level\". The scale ranges from 0 to 2.\n*   **Legend/Features:** A dashed red line labeled \"Acceptance 2%\" is present, indicating a threshold. A blue line plots the data, showing a decreasing trend as the mesh refinement level increases",
+    "limitation": "A small recognition smoke does not qualify numerical graph digitization or engineering interpretation"
+  }
+}

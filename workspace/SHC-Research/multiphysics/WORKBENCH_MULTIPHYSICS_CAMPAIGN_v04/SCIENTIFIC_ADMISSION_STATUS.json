@@ -1,0 +1,149 @@
+{
+  "Gate_6A_original": "REJECTED",
+  "Gate_6A_revised": "PROPOSED_NOT_APPROVED",
+  "G01_Mode_I_saved_opening": {
+    "status": "NUMERICALLY_VERIFIED_IN_SCOPE",
+    "states": [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "evidence": "G01_PHYSICAL_GAP_HISTORY.json",
+    "scope": "Piecewise-linear interpolation certified separately. Unsaved nonlinear states are unobserved."
+  },
+  "G01_Mode_I_local_fracture": {
+    "status": "CONDITIONAL",
+    "evidence": [
+      "G01_LOCAL_DOMAIN_J.json",
+      "G01_VIRTUAL_CRACK_AREA.csv",
+      "G01_NATIVE_AREA_CROSSCHECK.json"
+    ],
+    "reason": "Recovered crack-face stress traction and local resolution uncertainty. No independently frozen heterogeneous convergence."
+  },
+  "G01_opening_application_6D": "PENDING_SCIENTIFIC_APPROVAL",
+  "G01_Mode_II_III_mixed": "BLOCKED_ACTIVE_CONTACT_FRACTURE",
+  "G01_stage_7_propagation": "BLOCKED",
+  "G01_rupture": "BLOCKED",
+  "G01_core_to_crack": "INTACT_LIGAMENT_DISCONNECTED",
+  "G01_production_CFD": "BLOCKED",
+  "independent_A03": {
+    "status": "REJECTED_16P5_NS",
+    "qualified_end_time_s": 1.5e-08,
+    "evidence": "A03_INTERFACE_CORRECTION.json"
+  },
+  "independent_static_capillary": {
+    "status": "PRESSURE_ACCURACY_REJECTED",
+    "evidence": "A03_STATIC_INTERFACE_02/EXECUTION.json"
+  },
+  "counts": {
+    "candidates": 240,
+    "conditional_capsule_structural_identities": 4,
+    "physically_fracture_qualified": 0,
+    "ruptured": 0,
+    "connected": 0,
+    "production_CFD_admitted": 0,
+    "production_Fluent_completed": 0,
+    "experimental_validation": 0
+  },
+  "stages": [
+    [
+      1,
+      "Analytical models",
+      "VERIFIED_IN_SCOPE",
+      "MATLAB independently reproduced G01 cavity pressure from native geometry and displacements.",
+      "MATLAB_V04_RESULTS.json"
+    ],
+    [
+      2,
+      "Initial structural models",
+      "CONDITIONAL",
+      "Actual G01 SOLID187 and HSFLD242 load-path solve. Four saved states and intact ligament.",
+      "MECH_NATIVE_POSTPROCESS_SOLID_NODES.json"
+    ],
+    [
+      3,
+      "Reproducibility",
+      "VERIFIED_IN_SCOPE",
+      "Registry parity, exact native paths and SHA-256, portable evidence package.",
+      "NATIVE_MANIFEST.json"
+    ],
+    [
+      4,
+      "Homogeneous fracture",
+      "OPEN_GLOBAL_REFERENCE_VERIFIED",
+      "Eight native 3D open-reference models with two meshes and multiple advances. Local fracture remains conditional.",
+      "FRACTURE_3D_OPEN_REFERENCE/SUMMARY.json"
+    ],
+    [
+      5,
+      "Independent J integral",
+      "HOMOGENEOUS_ONLY_QUALIFIED",
+      "Epoxy-only local domain integrals transferred to G01 for diagnostics.",
+      "G01_LOCAL_DOMAIN_J.json"
+    ],
+    [
+      6,
+      "Nonlinear contact",
+      "MODE_I_OPENING_VERIFIED_IN_SCOPE",
+      "Saved-state nonpenetration verified. Original gate rejected. Revised method and local fracture approval pending.",
+      "SCIENTIFIC_ADMISSION_STATUS.json"
+    ],
+    [
+      7,
+      "Heterogeneous propagation",
+      "BLOCKED",
+      "Prescribed area check only. Local fracture discretization and propagation data required.",
+      "G01_NATIVE_AREA_PLAN.json"
+    ],
+    [
+      8,
+      "Shell rupture",
+      "BLOCKED",
+      "No demonstrated breach or calibrated shell and interface damage.",
+      "multiphysics/v20261115_02/FRACTURE_ADMISSION.json"
+    ],
+    [
+      9,
+      "Mechanical–Fluent transfer",
+      "BLOCKED",
+      "Matched crack-face fields exist. The G01 core is disconnected across the intact ligament.",
+      "multiphysics/v20261115_02/runs/G01_C01_M1/L0_A03/transfer.json"
+    ],
+    [
+      10,
+      "Fluent transport",
+      "PRESCRIBED_OPENING_ONLY",
+      "Both 16.5 ns trials failed. Separate static pressure jump differs by 9.89%. Last A03 qualified time 15 ns.",
+      "A03_INTERFACE_CORRECTION.json"
+    ],
+    [
+      11,
+      "Filling and wetting",
+      "PRESCRIBED_OPENING_ONLY",
+      "Zero net liquid flux at the two outlets in both diagnostic trials. Ideal slit references retained.",
+      "MATLAB_A03_CONDITIONAL_SLIT.csv"
+    ],
+    [
+      12,
+      "Curing",
+      "BLOCKED",
+      "Mathematical benchmark exists. Target formulation and kinetics calibration required.",
+      "MICROCAPSULE_REAL_ANSYS_SIMULATION/remaining_stages_validation/v20261116_03/05_curing/CURING_EQUATION_VERIFICATION_AND_CALIBRATION.md"
+    ],
+    [
+      13,
+      "Mechanical recovery",
+      "BLOCKED",
+      "Conditional calculations. Matched healed interface and fracture evidence required.",
+      "MICROCAPSULE_REAL_ANSYS_SIMULATION/remaining_stages_validation/v20261116_03/06_mechanical_recovery/CONDITIONAL_RECOVERY_BENCHMARK.md"
+    ],
+    [
+      14,
+      "Optimization and experiments",
+      "BLOCKED",
+      "Historical finite-grid screen. Independent target validation unavailable.",
+      "multiphysics/v20261118_06C6/STAGE6C6_ADMISSION.json"
+    ]
+  ]
+}

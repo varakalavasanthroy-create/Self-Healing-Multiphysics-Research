@@ -1,0 +1,92 @@
+{
+  "test_class": "CONTROLLED PRIMARY QUOTA SIMULATION + REAL OLLAMA FALLBACK",
+  "primary_is_real": false,
+  "fallback_is_real": true,
+  "attempts": [
+    {
+      "mode": "quota",
+      "model": "openai/shc-fixture"
+    },
+    {
+      "mode": "quota",
+      "model": "ollama/gemma4:e4b"
+    },
+    {
+      "mode": "recovered",
+      "model": "openai/shc-fixture"
+    }
+  ],
+  "fallback": {
+    "model": "SHC_SIMULATED_PRIMARY",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "LOCAL_FALLBACK_OK"
+        },
+        "finish_reason": "stop"
+      }
+    ]
+  },
+  "recovery": {
+    "model": "SHC_SIMULATED_PRIMARY",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "SHC_SIMULATED_PRIMARY_RECOVERED"
+        },
+        "finish_reason": "stop"
+      }
+    ]
+  },
+  "logs": [
+    {
+      "level": "info",
+      "args": [
+        "COMBO",
+        "Trying model 1/2: openai/shc-fixture"
+      ]
+    },
+    {
+      "level": "warn",
+      "args": [
+        "COMBO",
+        "Model openai/shc-fixture failed, trying next",
+        {
+          "status": 429
+        }
+      ]
+    },
+    {
+      "level": "info",
+      "args": [
+        "COMBO",
+        "Trying model 2/2: ollama/gemma4:e4b"
+      ]
+    },
+    {
+      "level": "info",
+      "args": [
+        "COMBO",
+        "Model ollama/gemma4:e4b succeeded (8571ms, 0 fallbacks)"
+      ]
+    },
+    {
+      "level": "info",
+      "args": [
+        "COMBO",
+        "Trying model 1/2: openai/shc-fixture"
+      ]
+    },
+    {
+      "level": "info",
+      "args": [
+        "COMBO",
+        "Model openai/shc-fixture succeeded (2ms, 0 fallbacks)"
+      ]
+    }
+  ]
+}

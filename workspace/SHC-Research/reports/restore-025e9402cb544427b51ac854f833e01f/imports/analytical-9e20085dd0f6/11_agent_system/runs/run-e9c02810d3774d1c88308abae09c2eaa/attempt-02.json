@@ -1,0 +1,28 @@
+{
+  "agent": "extraction",
+  "attempt": 2,
+  "ended_at": "2026-10-12T19:19:10.404048+00:00",
+  "error": null,
+  "inputs": {
+    "index": {
+      "coverage": {
+        "complete": true,
+        "duplicate_files": 0,
+        "failed_files": 0,
+        "indexed_unique_documents": 39,
+        "selected_files": 39
+      },
+      "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-e9c02810d3774d1c88308abae09c2eaa\\corpus-index.json",
+      "sha256": "8c6af4bd397705ac04a1fa8b4746f592d7b72c509432461ea8cc17e41f258efe",
+      "status": "INDEXED"
+    },
+    "query": "qxzzunmatchabletokenxy"
+  },
+  "output": {
+    "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-e9c02810d3774d1c88308abae09c2eaa\\02-extraction.json",
+    "sha256": "c87770b574e68ac9335854b03fbf0e72f4ec358b3e373abafcdbf90c1d8fbadc"
+  },
+  "run_id": "run-e9c02810d3774d1c88308abae09c2eaa",
+  "started_at": "2026-10-12T19:19:07.966411+00:00",
+  "status": "NO_EVIDENCE"
+}

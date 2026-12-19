@@ -1,0 +1,16 @@
+{
+  "prefect_id": "d722b4e3-4cc9-4fa5-b762-8990cb729dbb",
+  "status": "STOPPED_REQUIRES_REVIEW",
+  "created_utc": "2026-11-15T18:13:36.924565+00:00",
+  "parent": "CFD01_L1_A01",
+  "candidate": "CFD01_L1_A04",
+  "additional_steps": 1200,
+  "expected_end_time_s": 1.6e-05,
+  "dt_s": 5e-09,
+  "automatic_retries": 0,
+  "may_stop_other_processes": false,
+  "may_change_physics": false,
+  "scientific_validation": "NOT_ESTABLISHED",
+  "waiting_for": [],
+  "reason": "Native continuation failed; preserve diagnostic"
+}

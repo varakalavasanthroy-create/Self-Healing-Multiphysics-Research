@@ -1,0 +1,79 @@
+{
+  "status": "MANUFACTURED_BLIND_SLIT_VOLUME_AND_PRESSURE_WORK_VERIFIED",
+  "geometry": {
+    "stop_x_um": -89.1,
+    "absolute_z_max_um": 8.0,
+    "maximum_prescribed_opening_m": 2e-08,
+    "analytical_accessible_slit_volume_m3": 1.1283393008645603e-19
+  },
+  "reference_eos": {
+    "absolute_pressure_Pa": 101325,
+    "isothermal_gas_initial_volume_fraction": 0.0001,
+    "liquid_bulk_modulus_Pa": 1500000000,
+    "reference_control_volume_m3": 2.86541156051938e-12
+  },
+  "reference_evidence_sha256": {
+    "multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11\\MATERIAL_FRACTURE_TRACEABILITY.json": "5caa3f9a7f0b4f20e9cf912bc17eb0bdbb46521e3a78d0bcdac8c8c9a305b0dd",
+    "multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11\\G01_COHESIVE_WORKBENCH\\g01_v11_cz_reference.inp": "fd926f72473f2995e783a0d9dd14d82fd718a8be5af7d56d3b9c8a504e113513",
+    "multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11\\read_g01_cohesive_native.py": "3bbc7a967d19d8b7f64f7c44e32a1d936a4ad5318d2cc59dfa0e30166a0314f6",
+    "multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10\\FULL_NEWTON_RETRY\\MECHANICAL_V10_PLAN.json": "83125127633063a436a4c17fa785af5d406f8a1b27499af3972370422071ab00"
+  },
+  "results": [
+    {
+      "mesh": "coarse",
+      "source_mesh_sha256": "1439ad287b53d76180c10f8418887cb6d2fc78f9ddc0b65264e22a6dacc0c325",
+      "reachable_open_faces": 239,
+      "mesh_faces_with_nonzero_manufactured_opening": 239,
+      "cavity_entrance_faces": 37,
+      "reaches_outer_PMMA_epoxy_edge": false,
+      "accessible_geometric_area_um2": 16.340441624592888,
+      "gap_weighted_area_um2": 5.643903571184129,
+      "accessible_slit_volume_m3": 1.128780714236826e-19,
+      "relative_slit_volume_error_vs_analytic_circular_boundary": 0.0003912062372792846,
+      "conditional_absolute_pressure_Pa": 101301.17947594894,
+      "pressure_increment_Pa": -23.820524051057873,
+      "absolute_fluid_expansion_work_J": 1.1436026116702448e-14,
+      "positive_gauge_reference_potential_J": 1.3444703030870844e-18,
+      "absolute_work_relative_difference_two_integrations": 7.860379014346108e-14,
+      "gauge_potential_relative_difference_two_integrations": 8.326672684688674e-14
+    },
+    {
+      "mesh": "medium",
+      "source_mesh_sha256": "8ffb18a5a0abc084f4b4fd2b6624bce46d64b7ba968dfc9873d4432fa62486eb",
+      "reachable_open_faces": 835,
+      "mesh_faces_with_nonzero_manufactured_opening": 835,
+      "cavity_entrance_faces": 72,
+      "reaches_outer_PMMA_epoxy_edge": false,
+      "accessible_geometric_area_um2": 16.338158450668747,
+      "gap_weighted_area_um2": 5.642248243230593,
+      "accessible_slit_volume_m3": 1.1284496486461185e-19,
+      "relative_slit_volume_error_vs_analytic_circular_boundary": 9.779663038744779e-05,
+      "conditional_absolute_pressure_Pa": 101301.18646140618,
+      "pressure_increment_Pa": -23.81353859382216,
+      "absolute_fluid_expansion_work_J": 1.1432672383101331e-14,
+      "positive_gauge_reference_potential_J": 1.343681803131957e-18,
+      "absolute_work_relative_difference_two_integrations": 2.0394796962364126e-13,
+      "gauge_potential_relative_difference_two_integrations": 5.135891711915974e-13
+    },
+    {
+      "mesh": "fine",
+      "source_mesh_sha256": "edc10eb3d347f213936a98a671ec59d4466df736d67248a1c00e95959b4905ab",
+      "reachable_open_faces": 1826,
+      "mesh_faces_with_nonzero_manufactured_opening": 1826,
+      "cavity_entrance_faces": 107,
+      "reaches_outer_PMMA_epoxy_edge": false,
+      "accessible_geometric_area_um2": 16.337732098768992,
+      "gap_weighted_area_um2": 5.641941730859523,
+      "accessible_slit_volume_m3": 1.1283883461719046e-19,
+      "relative_slit_volume_error_vs_analytic_circular_boundary": 4.346680764077959e-05,
+      "conditional_absolute_pressure_Pa": 101301.18775488349,
+      "pressure_increment_Pa": -23.812245116510894,
+      "absolute_fluid_expansion_work_J": 1.1432051381763792e-14,
+      "positive_gauge_reference_potential_J": 1.3435358242138928e-18,
+      "absolute_work_relative_difference_two_integrations": 1.0369483049998962e-13,
+      "gauge_potential_relative_difference_two_integrations": 4.674038933671909e-14
+    }
+  ],
+  "native_or_physical_admission": "NONE",
+  "scope": "Manufactured finite blind slit filled by assumption and connected only to the cavity. Fixed reservoir wall and closed mass, uniform pressure, isothermal phase-volume law. No evidence that any actual PMMA seam opens, fills or retains uniform pressure. No pressure-loading performance or native cavity implementation was tested."
+}

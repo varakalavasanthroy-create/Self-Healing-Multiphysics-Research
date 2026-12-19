@@ -1,0 +1,444 @@
+{
+  "case": "G10",
+  "method": "Exact affine spherical octants for spheroids; same semiaxes and inner axes-minus-t shell law",
+  "software": "4.15.2",
+  "source_revision": "v6",
+  "revision": "step_repair_octants_01",
+  "tolerances": {
+    "relative_volume": 2e-06,
+    "centroid_mm": 1e-06
+  },
+  "checks": {
+    "Mechanical": {
+      "per_body_roundtrip_pass": true,
+      "before_solids": 50,
+      "after_solids": 50,
+      "body_comparisons": [
+        {
+          "before_tag": 39,
+          "after_tag": 39,
+          "before_mm3": 2.2817482646481275e-05,
+          "after_mm3": 2.2817482646470515e-05,
+          "relative_volume_error": 4.716227408607665e-13,
+          "centroid_shift_mm": 6.917897866514579e-14
+        },
+        {
+          "before_tag": 48,
+          "after_tag": 48,
+          "before_mm3": 2.281748264649087e-05,
+          "after_mm3": 2.2817482646455336e-05,
+          "relative_volume_error": 1.557309836641707e-12,
+          "centroid_shift_mm": 1.4623433376148132e-13
+        },
+        {
+          "before_tag": 46,
+          "after_tag": 46,
+          "before_mm3": 2.2817482646491738e-05,
+          "after_mm3": 2.281748264659574e-05,
+          "relative_volume_error": 4.557909605296118e-12,
+          "centroid_shift_mm": 1.135325870573626e-13
+        },
+        {
+          "before_tag": 29,
+          "after_tag": 29,
+          "before_mm3": 2.2817482646496454e-05,
+          "after_mm3": 2.281748264651998e-05,
+          "relative_volume_error": 1.0311751452718454e-12,
+          "centroid_shift_mm": 8.728998908525901e-15
+        },
+        {
+          "before_tag": 38,
+          "after_tag": 38,
+          "before_mm3": 2.2817482646502417e-05,
+          "after_mm3": 2.2817482646525673e-05,
+          "relative_volume_error": 1.0191847366058937e-12,
+          "centroid_shift_mm": 9.421367362565888e-15
+        },
+        {
+          "before_tag": 47,
+          "after_tag": 47,
+          "before_mm3": 2.2817482646509275e-05,
+          "after_mm3": 2.281748264647187e-05,
+          "relative_volume_error": 1.6393553181615061e-12,
+          "centroid_shift_mm": 1.4508852560791224e-13
+        },
+        {
+          "before_tag": 45,
+          "after_tag": 45,
+          "before_mm3": 2.2817482646512744e-05,
+          "after_mm3": 2.2817482646617126e-05,
+          "relative_volume_error": 4.574562950665495e-12,
+          "centroid_shift_mm": 1.1183623078029657e-13
+        },
+        {
+          "before_tag": 32,
+          "after_tag": 32,
+          "before_mm3": 2.2817482646515536e-05,
+          "after_mm3": 2.2817482646504423e-05,
+          "relative_volume_error": 4.870548409030562e-13,
+          "centroid_shift_mm": 7.188191666860285e-14
+        },
+        {
+          "before_tag": 30,
+          "after_tag": 30,
+          "before_mm3": 2.2817482646518274e-05,
+          "after_mm3": 2.2817482646603627e-05,
+          "relative_volume_error": 3.7407854591720024e-12,
+          "centroid_shift_mm": 1.1930687041911356e-13
+        },
+        {
+          "before_tag": 44,
+          "after_tag": 44,
+          "before_mm3": 2.281748264652101e-05,
+          "after_mm3": 2.2817482646481682e-05,
+          "relative_volume_error": 1.7236212457305555e-12,
+          "centroid_shift_mm": 1.4874556498078926e-13
+        },
+        {
+          "before_tag": 31,
+          "after_tag": 31,
+          "before_mm3": 2.2817482646523017e-05,
+          "after_mm3": 2.2817482646575384e-05,
+          "relative_volume_error": 2.2950530365051236e-12,
+          "centroid_shift_mm": 1.342938541523955e-13
+        },
+        {
+          "before_tag": 37,
+          "after_tag": 37,
+          "before_mm3": 2.2817482646527218e-05,
+          "after_mm3": 2.2817482646614388e-05,
+          "relative_volume_error": 3.820277427735164e-12,
+          "centroid_shift_mm": 1.2022611762425415e-13
+        },
+        {
+          "before_tag": 42,
+          "after_tag": 42,
+          "before_mm3": 2.2817482646536732e-05,
+          "after_mm3": 2.2817482646638105e-05,
+          "relative_volume_error": 4.4426684553400264e-12,
+          "centroid_shift_mm": 1.116859378423121e-13
+        },
+        {
+          "before_tag": 40,
+          "after_tag": 40,
+          "before_mm3": 2.2817482646536976e-05,
+          "after_mm3": 2.2817482646590725e-05,
+          "relative_volume_error": 2.355671213649657e-12,
+          "centroid_shift_mm": 1.3251674891936529e-13
+        },
+        {
+          "before_tag": 43,
+          "after_tag": 43,
+          "before_mm3": 2.281748264653936e-05,
+          "after_mm3": 2.2817482646498433e-05,
+          "relative_volume_error": 1.7937873408868654e-12,
+          "centroid_shift_mm": 1.475019955903891e-13
+        },
+        {
+          "before_tag": 26,
+          "after_tag": 26,
+          "before_mm3": 2.2817482646539605e-05,
+          "after_mm3": 2.281748264662298e-05,
+          "relative_volume_error": 3.653966018646315e-12,
+          "centroid_shift_mm": 1.232508956142318e-13
+        },
+        {
+          "before_tag": 25,
+          "after_tag": 25,
+          "before_mm3": 2.281748264654847e-05,
+          "after_mm3": 2.2817482646567984e-05,
+          "relative_volume_error": 8.553158181712206e-13,
+          "centroid_shift_mm": 7.827816619923066e-15
+        },
+        {
+          "before_tag": 33,
+          "after_tag": 33,
+          "before_mm3": 2.2817482646548496e-05,
+          "after_mm3": 2.2817482646633795e-05,
+          "relative_volume_error": 3.738342968517827e-12,
+          "centroid_shift_mm": 1.2360926591871843e-13
+        },
+        {
+          "before_tag": 27,
+          "after_tag": 27,
+          "before_mm3": 2.2817482646553564e-05,
+          "after_mm3": 2.2817482646603492e-05,
+          "relative_volume_error": 2.1880275369312585e-12,
+          "centroid_shift_mm": 1.3708438405084402e-13
+        },
+        {
+          "before_tag": 34,
+          "after_tag": 34,
+          "before_mm3": 2.2817482646554567e-05,
+          "after_mm3": 2.281748264657373e-05,
+          "relative_volume_error": 8.397726958264684e-13,
+          "centroid_shift_mm": 8.001146460706066e-15
+        },
+        {
+          "before_tag": 41,
+          "after_tag": 41,
+          "before_mm3": 2.281748264655774e-05,
+          "after_mm3": 2.281748264665949e-05,
+          "relative_volume_error": 4.459321800709404e-12,
+          "centroid_shift_mm": 1.0896462961441323e-13
+        },
+        {
+          "before_tag": 28,
+          "after_tag": 28,
+          "before_mm3": 2.281748264657674e-05,
+          "after_mm3": 2.281748264656118e-05,
+          "relative_volume_error": 6.818989817247711e-13,
+          "centroid_shift_mm": 6.792934939656142e-14
+        },
+        {
+          "before_tag": 35,
+          "after_tag": 35,
+          "before_mm3": 2.2817551068490002e-05,
+          "after_mm3": 2.2817551068475583e-05,
+          "relative_volume_error": 6.319389456166391e-13,
+          "centroid_shift_mm": 6.623834901704141e-14
+        },
+        {
+          "before_tag": 36,
+          "after_tag": 36,
+          "before_mm3": 2.281755106851513e-05,
+          "after_mm3": 2.281755106856709e-05,
+          "relative_volume_error": 2.277289468111121e-12,
+          "centroid_shift_mm": 1.3607534003038386e-13
+        },
+        {
+          "before_tag": 8,
+          "after_tag": 8,
+          "before_mm3": 0.00035888604064834167,
+          "after_mm3": 0.0003588860406476654,
+          "relative_volume_error": 1.884381539696278e-12,
+          "centroid_shift_mm": 5.190764055329387e-14
+        },
+        {
+          "before_tag": 16,
+          "after_tag": 16,
+          "before_mm3": 0.0003588860406483417,
+          "after_mm3": 0.00035888604064901475,
+          "relative_volume_error": 1.8753887331968144e-12,
+          "centroid_shift_mm": 1.1695816737539992e-13
+        },
+        {
+          "before_tag": 21,
+          "after_tag": 21,
+          "before_mm3": 0.0003588860406483417,
+          "after_mm3": 0.000358886040650085,
+          "relative_volume_error": 4.857447777339985e-12,
+          "centroid_shift_mm": 1.3453533277626405e-13
+        },
+        {
+          "before_tag": 6,
+          "after_tag": 6,
+          "before_mm3": 0.0003588860406483418,
+          "after_mm3": 0.0003588860406497454,
+          "relative_volume_error": 3.9110936711495015e-12,
+          "centroid_shift_mm": 1.0492450702456597e-13
+        },
+        {
+          "before_tag": 22,
+          "after_tag": 22,
+          "before_mm3": 0.0003588860406483418,
+          "after_mm3": 0.00035888604065008485,
+          "relative_volume_error": 4.857003688130135e-12,
+          "centroid_shift_mm": 1.3461863705160836e-13
+        },
+        {
+          "before_tag": 23,
+          "after_tag": 23,
+          "before_mm3": 0.0003588860406483418,
+          "after_mm3": 0.0003588860406471072,
+          "relative_volume_error": 3.4400260418010475e-12,
+          "centroid_shift_mm": 1.731007751692886e-13
+        },
+        {
+          "before_tag": 15,
+          "after_tag": 15,
+          "before_mm3": 0.00035888604064834184,
+          "after_mm3": 0.00035888604064766546,
+          "relative_volume_error": 1.8847146066036657e-12,
+          "centroid_shift_mm": 5.190681129429398e-14
+        },
+        {
+          "before_tag": 24,
+          "after_tag": 24,
+          "before_mm3": 0.00035888604064834184,
+          "after_mm3": 0.00035888604064710725,
+          "relative_volume_error": 3.4400260418010475e-12,
+          "centroid_shift_mm": 1.730730465586896e-13
+        },
+        {
+          "before_tag": 5,
+          "after_tag": 5,
+          "before_mm3": 0.0003588860406483419,
+          "after_mm3": 0.000358886040648396,
+          "relative_volume_error": 1.5076828674409626e-13,
+          "centroid_shift_mm": 5.049441246614115e-15
+        },
+        {
+          "before_tag": 7,
+          "after_tag": 7,
+          "before_mm3": 0.0003588860406483419,
+          "after_mm3": 0.0003588860406490148,
+          "relative_volume_error": 1.8749446439869644e-12,
+          "centroid_shift_mm": 1.1692067442769485e-13
+        },
+        {
+          "before_tag": 14,
+          "after_tag": 14,
+          "before_mm3": 0.0003588860406483419,
+          "after_mm3": 0.000358886040648396,
+          "relative_volume_error": 1.5076828674409626e-13,
+          "centroid_shift_mm": 5.068096095927726e-15
+        },
+        {
+          "before_tag": 13,
+          "after_tag": 13,
+          "before_mm3": 0.00035888604064834194,
+          "after_mm3": 0.0003588860406497454,
+          "relative_volume_error": 3.910649581939651e-12,
+          "centroid_shift_mm": 1.0495257255845783e-13
+        },
+        {
+          "before_tag": 4,
+          "after_tag": 4,
+          "before_mm3": 0.00035888604064834417,
+          "after_mm3": 0.00035888604064766535,
+          "relative_volume_error": 1.891486967053879e-12,
+          "centroid_shift_mm": 5.1891817416172514e-14
+        },
+        {
+          "before_tag": 12,
+          "after_tag": 12,
+          "before_mm3": 0.00035888604064834417,
+          "after_mm3": 0.0003588860406490148,
+          "relative_volume_error": 1.8687273950490635e-12,
+          "centroid_shift_mm": 1.1690427199951149e-13
+        },
+        {
+          "before_tag": 17,
+          "after_tag": 17,
+          "before_mm3": 0.0003588860406483442,
+          "after_mm3": 0.00035888604065008507,
+          "relative_volume_error": 4.850786439192234e-12,
+          "centroid_shift_mm": 1.3464824288138254e-13
+        },
+        {
+          "before_tag": 18,
+          "after_tag": 18,
+          "before_mm3": 0.0003588860406483442,
+          "after_mm3": 0.00035888604065008496,
+          "relative_volume_error": 4.850342349982384e-12,
+          "centroid_shift_mm": 1.346483401445819e-13
+        },
+        {
+          "before_tag": 2,
+          "after_tag": 2,
+          "before_mm3": 0.0003588860406483443,
+          "after_mm3": 0.00035888604064974534,
+          "relative_volume_error": 3.9039882437919005e-12,
+          "centroid_shift_mm": 1.0484434022062199e-13
+        },
+        {
+          "before_tag": 3,
+          "after_tag": 3,
+          "before_mm3": 0.0003588860406483443,
+          "after_mm3": 0.00035888604064901485,
+          "relative_volume_error": 1.8685053504441385e-12,
+          "centroid_shift_mm": 1.1687331267296656e-13
+        },
+        {
+          "before_tag": 10,
+          "after_tag": 10,
+          "before_mm3": 0.0003588860406483443,
+          "after_mm3": 0.0003588860406483959,
+          "relative_volume_error": 1.438849039914203e-13,
+          "centroid_shift_mm": 5.0910159072462416e-15
+        },
+        {
+          "before_tag": 11,
+          "after_tag": 11,
+          "before_mm3": 0.0003588860406483443,
+          "after_mm3": 0.00035888604064766535,
+          "relative_volume_error": 1.8917090116588042e-12,
+          "centroid_shift_mm": 5.1878161721947646e-14
+        },
+        {
+          "before_tag": 19,
+          "after_tag": 19,
+          "before_mm3": 0.0003588860406483443,
+          "after_mm3": 0.0003588860406471072,
+          "relative_volume_error": 3.447020446856186e-12,
+          "centroid_shift_mm": 1.7306063032517427e-13
+        },
+        {
+          "before_tag": 20,
+          "after_tag": 20,
+          "before_mm3": 0.00035888604064834433,
+          "after_mm3": 0.0003588860406471073,
+          "relative_volume_error": 3.446798402251261e-12,
+          "centroid_shift_mm": 1.730468380832875e-13
+        },
+        {
+          "before_tag": 1,
+          "after_tag": 1,
+          "before_mm3": 0.0003588860406483444,
+          "after_mm3": 0.0003588860406483959,
+          "relative_volume_error": 1.4344081478157023e-13,
+          "centroid_shift_mm": 5.088215719155129e-15
+        },
+        {
+          "before_tag": 9,
+          "after_tag": 9,
+          "before_mm3": 0.0003588860406483444,
+          "after_mm3": 0.0003588860406497454,
+          "relative_volume_error": 3.9037661991869754e-12,
+          "centroid_shift_mm": 1.0492758724275413e-13
+        },
+        {
+          "before_tag": 49,
+          "after_tag": 49,
+          "before_mm3": 0.03864777634475708,
+          "after_mm3": 0.03864777614425818,
+          "relative_volume_error": 5.187850926624549e-09,
+          "centroid_shift_mm": 7.875853787924319e-10
+        },
+        {
+          "before_tag": 50,
+          "after_tag": 50,
+          "before_mm3": 0.043800172902055526,
+          "after_mm3": 0.04380017293718282,
+          "relative_volume_error": 8.0198980789703e-10,
+          "centroid_shift_mm": 1.3069393561772886e-10
+        }
+      ]
+    },
+    "Fluent": {
+      "per_body_roundtrip_pass": true,
+      "before_solids": 1,
+      "after_solids": 1,
+      "body_comparisons": [
+        {
+          "before_tag": 1,
+          "after_tag": 1,
+          "before_mm3": 0.00863843402611213,
+          "after_mm3": 0.008638434028941192,
+          "relative_volume_error": 3.274971405176075e-10,
+          "centroid_shift_mm": 5.638638539966501e-11
+        }
+      ]
+    }
+  },
+  "solver_executed": false,
+  "source_region_volume_errors": {
+    "MATRIX_EPOXY": 1.0640256846716767e-06,
+    "CAPSULE_SHELL": 9.394748843316592e-07,
+    "CAPSULE_CORE": 4.1546366347233743e-10
+  },
+  "source_side_relative_error": 1.3848788782411248e-10,
+  "status": "ROUNDTRIP_PASS",
+  "fluid_source_volume_error": 3.147122717983564e-08
+}

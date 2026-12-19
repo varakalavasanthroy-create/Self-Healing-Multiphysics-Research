@@ -1,0 +1,51 @@
+{
+  "outcome": "PASS",
+  "platform": "Windows",
+  "POSIX": "NOT_TESTED",
+  "utc": "2026-11-16T14:14:59.987056+00:00",
+  "manifest_files": 101,
+  "zip_entries": 102,
+  "commands": [
+    {
+      "command": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+        "-B",
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_06C2\\offline_verify.py",
+        "--live-root",
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research"
+      ],
+      "cwd": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_06C2\\PORTABLE_CLEAN_REPLAY\\A01",
+      "exit_code": 0,
+      "output": "{\"package_hashes_checked\": 101, \"original_norm_rows\": 16, \"max_norm_reproduction_error\": 6.661338147750939e-16, \"live_source_hashes_checked\": 180, \"Gate_6A\": \"REJECTED\", \"solver_launched\": false}\n"
+    },
+    {
+      "command": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+        "-B",
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_06C2\\PORTABLE_CLEAN_REPLAY\\A01\\offline_verify.py"
+      ],
+      "cwd": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_06C2\\PORTABLE_CLEAN_REPLAY\\A01",
+      "exit_code": 0,
+      "output": "{\"package_hashes_checked\": 101, \"original_norm_rows\": 16, \"max_norm_reproduction_error\": 6.661338147750939e-16, \"live_source_hashes_checked\": 0, \"Gate_6A\": \"REJECTED\", \"solver_launched\": false}\n"
+    },
+    {
+      "command": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_06C2\\PORTABLE_CLEAN_REPLAY\\A01",
+        "-p",
+        "test_independent.py",
+        "-v"
+      ],
+      "cwd": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_06C2\\PORTABLE_CLEAN_REPLAY\\A01",
+      "exit_code": 0,
+      "output": "test_25_frozen_failure_still_rejected (test_independent.ActualDataChecks.test_25_frozen_failure_still_rejected) ... ok\ntest_26_force_restore_actual_native (test_independent.ActualDataChecks.test_26_force_restore_actual_native) ... ok\ntest_27_exact_native_target_ids (test_independent.ActualDataChecks.test_27_exact_native_target_ids) ... ok\ntest_28_one_mesh_cannot_qualify (test_independent.ActualDataChecks.test_28_one_mesh_cannot_qualify) ... ok\ntest_29_registry_unchanged_240 (test_independent.ActualDataChecks.test_29_registry_unchanged_240) ... ok\ntest_30_native_energy_absent_not_zero (test_independent.ActualDataChecks.test_30_native_energy_absent_not_zero) ... ok\ntest_01_incorrect_pressure_locations (test_independent.SyntheticAdverse.test_01_incorrect_pressure_locations) ... ok\ntest_02_wrong_result_time (test_independent.SyntheticAdverse.test_02_wrong_result_time) ... ok\ntest_03_target_misassociation (test_independent.SyntheticAdverse.test_03_target_misassociation) ... ok\ntest_04_invalid_normals (test_independent.SyntheticAdverse.test_04_invalid_normals) ... ok\ntest_05_wrong_area_weights (test_independent.SyntheticAdverse.test_05_wrong_area_weights) ... ok\ntest_06_incorrect_quadrature (test_independent.SyntheticAdverse.test_06_incorrect_quadrature) ... ok\ntest_07_nonconservative_mapping (test_independent.SyntheticAdverse.test_07_nonconservative_mapping) ... ok\ntest_08_false_peak_convergence (test_independent.SyntheticAdverse.test_08_false_peak_convergence) ... ok\ntest_09_contact_edge_masking (test_independent.SyntheticAdverse.test_09_contact_edge_masking) ... ok\ntest_10_incorrect_common_registration (test_independent.SyntheticAdverse.test_10_incorrect_common_registration) ... ok\ntest_11_unmatched_contact_status (test_independent.SyntheticAdverse.test_11_unmatched_contact_status) ... ok\ntest_12_target_precision_loss (test_independent.SyntheticAdverse.test_12_target_precision_loss) ... ok\ntest_13_force_sign (test_independent.SyntheticAdverse.test_13_force_sign) ... ok\ntest_14_incorrect_vector_projection (test_independent.SyntheticAdverse.test_14_incorrect_vector_projection) ... ok\ntest_15_corrupt_pressure (test_independent.SyntheticAdverse.test_15_corrupt_pressure) ... ok\ntest_16_false_area_convergence (test_independent.SyntheticAdverse.test_16_false_area_convergence) ... ok\ntest_17_invalid_refinement (test_independent.SyntheticAdverse.test_17_invalid_refinement) ... ok\ntest_18_missing_energy (test_independent.SyntheticAdverse.test_18_missing_energy) ... ok\ntest_19_unsupported_native_convergence (test_independent.SyntheticAdverse.test_19_unsupported_native_convergence) ... ok\ntest_20_no_gate_promotion (test_independent.SyntheticAdverse.test_20_no_gate_promotion) ... ok\ntest_21_analytic_quad_constant_and_linear (test_independent.SyntheticAdverse.test_21_analytic_quad_constant_and_linear) ... ok\ntest_22_rigid_rotation_force (test_independent.SyntheticAdverse.test_22_rigid_rotation_force) ... ok\ntest_23_shared_DOF_cancellation (test_independent.SyntheticAdverse.test_23_shared_DOF_cancellation) ... ok\ntest_24_portable_path_safety (test_independent.SyntheticAdverse.test_24_portable_path_safety) ... ok\n\n----------------------------------------------------------------------\nRan 30 tests in 0.064s\n\nOK\n"
+    }
+  ],
+  "solver_launched": false,
+  "scope": "Portable integrity, norm replay, gate consistency and software/actual-data checks; not physical qualification"
+}

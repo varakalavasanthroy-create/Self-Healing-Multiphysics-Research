@@ -1,0 +1,34 @@
+{
+  "execution_id": "phone_research_20261108_01",
+  "observed_at": "2026-11-08T06:40:12.902678+00:00",
+  "frozen_source_files": 355,
+  "frozen_source_changes": [],
+  "services": {
+    "ollama": "HEALTHY",
+    "prefect_server": "HEALTHY",
+    "n8n": "HEALTHY",
+    "grafana": "HEALTHY",
+    "openclaw": "HEALTHY"
+  },
+  "worker": "READY_VERIFIED",
+  "phone_health_job": "b98b8859-3580-44c9-826f-bf2af7709460",
+  "phone_health_job_state": "COMPLETED",
+  "confirmed_job_notification_message_ids": [
+    26,
+    27,
+    28
+  ],
+  "native_phone_references": [],
+  "external_heartbeat": "DISABLED_PENDING_IT_APPROVAL",
+  "unattended_gmail": "UNVERIFIED",
+  "unattended_cold_reboot": "NOT_TESTED",
+  "remaining_checks": [
+    "Native phone PDF/image upload and scientific-review delivery",
+    "Native /job response content",
+    "External heartbeat provider/IT authorization and missed/recovery Gmail delivery",
+    "Local n8n Gmail OAuth consent",
+    "Unattended cold-reboot design/acceptance"
+  ],
+  "documentation": "PHONE_RESEARCH_OPERATIONS.md; MONITORING_ACCEPTANCE_REPORT.md; RECOVERY_AND_ROLLBACK.md; SECURITY_AND_IT_APPROVAL.md",
+  "scope": "Verified metadata/elastic benchmark and proposal-only reference handling; no new physical validation or fracture/Fluent/ROMP claim"
+}

@@ -1,0 +1,44 @@
+{
+  "outcome": "PASS",
+  "platform": "Windows",
+  "POSIX": "NOT_TESTED",
+  "results": [
+    {
+      "command": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+        "-B",
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_06C3\\verify.py",
+        "--live-root",
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research"
+      ],
+      "returncode": 0,
+      "output": "{\"integrity\": \"PASS\", \"delivered_files\": 107, \"live_sources_checked\": 28, \"native_conditions_reused\": 4, \"new_native_runs\": 0, \"original_pressure_norms\": {\"L1\": 0.12734153200370377, \"L2\": 0.17485684245014196, \"Linf\": 0.5519863184106284}, \"max_pressure_operator_area_L2_relative\": 8.956700709533744e-05, \"max_transfer_force_relative_error\": 8.881784197001252e-16, \"candidate_count\": 240, \"historical_conditional_capsule_ids\": 4, \"Gate6A\": \"REJECTED\", \"capsule_production\": \"BLOCKED\", \"experimental_validation\": \"NONE\", \"network_calls\": 0}\n"
+    },
+    {
+      "command": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+        "-B",
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_06C3\\clean_extracted\\A01\\verify.py"
+      ],
+      "returncode": 0,
+      "output": "{\"integrity\": \"PASS\", \"delivered_files\": 107, \"live_sources_checked\": 0, \"native_conditions_reused\": 4, \"new_native_runs\": 0, \"original_pressure_norms\": {\"L1\": 0.12734153200370377, \"L2\": 0.17485684245014196, \"Linf\": 0.5519863184106284}, \"max_pressure_operator_area_L2_relative\": 8.956700709533744e-05, \"max_transfer_force_relative_error\": 8.881784197001252e-16, \"candidate_count\": 240, \"historical_conditional_capsule_ids\": 4, \"Gate6A\": \"REJECTED\", \"capsule_production\": \"BLOCKED\", \"experimental_validation\": \"NONE\", \"network_calls\": 0}\n"
+    },
+    {
+      "command": [
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_06C3\\clean_extracted\\A01",
+        "-p",
+        "test_diagnostics.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "output": "test_21_wrong_saved_time (test_diagnostics.AdverseAndAdmissionTests.test_21_wrong_saved_time) ... ok\ntest_22_wrong_surface_orientation (test_diagnostics.AdverseAndAdmissionTests.test_22_wrong_surface_orientation) ... ok\ntest_23_corrupted_pressure (test_diagnostics.AdverseAndAdmissionTests.test_23_corrupted_pressure) ... ok\ntest_24_open_point_pressure_not_applicable (test_diagnostics.AdverseAndAdmissionTests.test_24_open_point_pressure_not_applicable) ... ok\ntest_25_changed_common_support (test_diagnostics.AdverseAndAdmissionTests.test_25_changed_common_support) ... ok\ntest_26_fixed_grid_false_pass_demo_not_admission (test_diagnostics.AdverseAndAdmissionTests.test_26_fixed_grid_false_pass_demo_not_admission) ... ok\ntest_27_original_thresholds_and_rejection_unchanged (test_diagnostics.AdverseAndAdmissionTests.test_27_original_thresholds_and_rejection_unchanged) ... ok\ntest_28_registry_preserved (test_diagnostics.AdverseAndAdmissionTests.test_28_registry_preserved) ... ok\ntest_29_SQLite_and_native_MCP_boundaries (test_diagnostics.AdverseAndAdmissionTests.test_29_SQLite_and_native_MCP_boundaries) ... ok\ntest_30_reduced_condition_is_not_full_system (test_diagnostics.AdverseAndAdmissionTests.test_30_reduced_condition_is_not_full_system) ... ok\ntest_01_constant_absolute_quad (test_diagnostics.AnalyticalTests.test_01_constant_absolute_quad) ... ok\ntest_02_diagonal_zero_crossing (test_diagnostics.AnalyticalTests.test_02_diagonal_zero_crossing) ... ok\ntest_03_bilinear_saddle (test_diagnostics.AnalyticalTests.test_03_bilinear_saddle) ... ok\ntest_04_zero_and_tiny_integrand (test_diagnostics.AnalyticalTests.test_04_zero_and_tiny_integrand) ... ok\ntest_05_refined_difficult_integral (test_diagnostics.AnalyticalTests.test_05_refined_difficult_integral) ... ok\ntest_06_independent_uniform_1D_projection (test_diagnostics.AnalyticalTests.test_06_independent_uniform_1D_projection) ... ok\ntest_07_nonuniform_mass_equation (test_diagnostics.AnalyticalTests.test_07_nonuniform_mass_equation) ... ok\ntest_08_native_point_interpolation (test_diagnostics.NativeEvidenceTests.test_08_native_point_interpolation) ... ok\ntest_09_frozen_failure_reproduced (test_diagnostics.NativeEvidenceTests.test_09_frozen_failure_reproduced) ... ok\ntest_10_all_native_status_closed (test_diagnostics.NativeEvidenceTests.test_10_all_native_status_closed) ... ok\ntest_11_conservative_transfer (test_diagnostics.NativeEvidenceTests.test_11_conservative_transfer) ... ok\ntest_12_identical_field_zero_norm (test_diagnostics.NativeEvidenceTests.test_12_identical_field_zero_norm) ... ok\ntest_13_full_area_partition (test_diagnostics.NativeEvidenceTests.test_13_full_area_partition) ... ok\ntest_14_interpolation_does_not_rescue_failure (test_diagnostics.NativeEvidenceTests.test_14_interpolation_does_not_rescue_failure) ... ok\ntest_15_actual_operator_prediction (test_diagnostics.NativeEvidenceTests.test_15_actual_operator_prediction) ... ok\ntest_16_actual_fine_rank (test_diagnostics.NativeEvidenceTests.test_16_actual_fine_rank) ... ok\ntest_17_weak_force_not_total_force (test_diagnostics.NativeEvidenceTests.test_17_weak_force_not_total_force) ... ok\ntest_18_exact_uniform_reference_from_unchanged_material (test_diagnostics.NativeEvidenceTests.test_18_exact_uniform_reference_from_unchanged_material) ... ok\ntest_19_true_native_body_stress_reference (test_diagnostics.NativeEvidenceTests.test_19_true_native_body_stress_reference) ... ok\ntest_20_reconstructed_gap_and_multiplier (test_diagnostics.NativeEvidenceTests.test_20_reconstructed_gap_and_multiplier) ... ok\n\n----------------------------------------------------------------------\nRan 30 tests in 0.267s\n\nOK\n"
+    }
+  ],
+  "solver_launches": 0
+}

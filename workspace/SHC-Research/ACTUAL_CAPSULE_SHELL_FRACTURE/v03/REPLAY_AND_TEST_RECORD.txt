@@ -1,0 +1,37 @@
+test_input_diff (__main__.CavityVolumeTests.test_input_diff) ... ok
+test_open_faces_rejected (__main__.CavityVolumeTests.test_open_faces_rejected) ... ok
+test_positive_closed_volume_and_stroke (__main__.CavityVolumeTests.test_positive_closed_volume_and_stroke) ... ok
+test_translation_and_winding (__main__.CavityVolumeTests.test_translation_and_winding) ... ok
+System.Management.Automation.RemoteException
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+System.Management.Automation.RemoteException
+OK
+{
+  "status": "FIXED_TOPOLOGY_GEOMETRY_PRESSURE_WORK_PASS_MASS_DRIFT_PRECISION_OPEN",
+  "metrics": {
+    "zero_flow_abs_max_kg_s": 1.72731855513323e-19,
+    "relative_native_mass_drift": 0.0,
+    "reference_native_volume_relative_error": 2.661944331627808e-08,
+    "delta_volume_relative_error_vs_exact_max_abs_delta": 7.874913550383365e-15,
+    "pressure_max_absolute_EOS_error_Pa": 0.3823149222112079,
+    "reaction_relative_max_error_vs_peak_gauge_force": 0.00010063211927921286,
+    "work_branch_relative_error_vs_gauge_potential": 0.00018256443130975215,
+    "closed_cycle_work_relative_to_peak_gauge_potential": 4.040190654349749e-05,
+    "max_native_solver_errors": 0
+  },
+  "precision": {
+    "geometry_initial_volume_m3": 2.8002400000000006e-12,
+    "raw_TVOL_relative_increment_error": 0.00591852890783305,
+    "raw_TVOL_original_limit": 0.0001,
+    "raw_TVOL_float32_matches_geometry": 40,
+    "reference_mass_kg_from_density_and_initial_volume": 2.7159615127488e-09,
+    "initial_native_TMAS_kg": 2.71596145573483e-09,
+    "native_mass_float32_ULP_kg": 2.220446049250313e-16,
+    "native_mass_float32_ULP_relative": 8.175543303686354e-08,
+    "pressure_geometry_EOS_mass_equivalent_residual": 6.560955843239117e-10,
+    "mass_precision_note": "Zero drift of native TMAS at reporting resolution. The independent EOS residual tests pressure-volume consistency at fixed nominal mass, not high-precision measurement of the native TMAS state.",
+    "mass_precision_resolves_frozen_tolerance": false,
+    "raw_TVOL_unchanged_criterion_passes": false
+  }
+}

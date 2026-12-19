@@ -1,0 +1,8 @@
+import os
+
+prism_v2.GetContainer(ComponentName="Model").SendCommand(Language="Python",Command=
+    "stage_path=%r; case_label='PRISM'; execfile(%r)" % (v2,os.path.join(v2,"solve_in_mechanical.py")))
+Save(Overwrite=True)
+path=os.path.join(v2,"Stage6_Workbench_V02_Final.wbpz")
+if not os.path.exists(path):
+    Archive(FilePath=path,IncludeExternalImportedFiles=True,IncludeSkippedFiles=True,IncludeUserFiles=True)

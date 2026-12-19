@@ -1,0 +1,13 @@
+
+import os
+import traceback
+here = r"C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v08"
+with open(os.path.join(here,"MECHANICAL_NATIVE_INSPECTION.log"),"w") as out:
+    try:
+        structural = next(s for s in GetAllSystems() if s.DisplayText == "G01 V08 Mechanical coupling verification")
+        model = structural.GetContainer(ComponentName="Model")
+        model.Edit(Interactive=True)
+        model.SendCommand(Language="Python",Command="v08=r'"+here+"';execfile(r'"+here+"/probe_v08_mechanical.py')")
+        out.write("Completed native Mechanical readback and attempted solver deck export.\n")
+    except Exception:
+        out.write(traceback.format_exc())

@@ -1,0 +1,8 @@
+{
+  "recorded_before_native_correction": true,
+  "criteria_sha256": "d1fa7f7cc8d9e5eb0abcbe885ad2ff6855ac6bfdf0694870938b722c342623ce",
+  "absolute_max_m": 1.5625e-09,
+  "first_change": "Only FTOLN .001 factor -> absolute -5e-10 m. FKN=1 preserved. Tighter than scientific limit; not threshold relaxation.",
+  "conditional_next": "If penetration passes but stiffness warning remains, test force-unit conversion in separate attempt without changing physical model. Do not run sensitivity until conditioning is acceptable.",
+  "mesh_study": "Keep dimensions/material/load; 3 resolutions with frozen penetration scale1e-4*h and absolute cap1.5625nm; no coarsening for easier tolerance. Not yet executed."
+}

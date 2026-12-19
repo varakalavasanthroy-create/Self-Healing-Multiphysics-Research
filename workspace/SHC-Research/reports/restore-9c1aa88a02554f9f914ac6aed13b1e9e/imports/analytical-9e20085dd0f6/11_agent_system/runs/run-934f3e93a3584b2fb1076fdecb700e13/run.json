@@ -1,0 +1,135 @@
+{
+  "artifacts": [
+    {
+      "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-934f3e93a3584b2fb1076fdecb700e13\\01-index.json",
+      "sha256": "966f98791a265f84dcfdd2a0aff40a1f20d416832b266c948f7d07a4ef98268f"
+    },
+    {
+      "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-934f3e93a3584b2fb1076fdecb700e13\\attempt-01.json",
+      "sha256": "d5d7b76635e48c4af4c27d4e4bbf5160cbac356c3f4197a072d932a9b6f725b3"
+    },
+    {
+      "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-934f3e93a3584b2fb1076fdecb700e13\\corpus-index.json",
+      "sha256": "8c6af4bd397705ac04a1fa8b4746f592d7b72c509432461ea8cc17e41f258efe"
+    },
+    {
+      "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-934f3e93a3584b2fb1076fdecb700e13\\02-research.json",
+      "sha256": "d5db239a0f6b083e6b32560c94df580f076ec89e6d580c5ad8f1328d7a4694d3"
+    },
+    {
+      "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-934f3e93a3584b2fb1076fdecb700e13\\attempt-02.json",
+      "sha256": "4988d8d8f1eef4fbe159a671e2886764eeb8d52ff1f0d3870dedd6ef4d90d346"
+    },
+    {
+      "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-934f3e93a3584b2fb1076fdecb700e13\\03-extraction.json",
+      "sha256": "f43b90cdc5b9fa615cfcfd6ce4b0ec321164d976102e1932515f6fd88e34dc68"
+    },
+    {
+      "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-934f3e93a3584b2fb1076fdecb700e13\\attempt-03.json",
+      "sha256": "f1da73e0b673ad864f3717f207db049882945dff84320fa6332cf001e63b68b3"
+    },
+    {
+      "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-934f3e93a3584b2fb1076fdecb700e13\\04-matlab-implementation.json",
+      "sha256": "a5d72a0348ca8a80d05250b41365ca0c3ab6a51ecbee3b9197677b180822afe2"
+    },
+    {
+      "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-934f3e93a3584b2fb1076fdecb700e13\\attempt-04.json",
+      "sha256": "5a7424ed89c2576fe466592263eee884fa7d33d1004a4f58acca76741ed1cedf"
+    }
+  ],
+  "attempts": [
+    {
+      "agent": "index",
+      "attempt": 1,
+      "ended_at": "2026-10-12T19:18:36.436907+00:00",
+      "error": null,
+      "inputs": {},
+      "output": {
+        "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-934f3e93a3584b2fb1076fdecb700e13\\01-index.json",
+        "sha256": "966f98791a265f84dcfdd2a0aff40a1f20d416832b266c948f7d07a4ef98268f"
+      },
+      "run_id": "run-934f3e93a3584b2fb1076fdecb700e13",
+      "started_at": "2026-10-12T19:18:34.958809+00:00",
+      "status": "INDEXED"
+    },
+    {
+      "agent": "research",
+      "attempt": 2,
+      "ended_at": "2026-10-12T19:18:38.692672+00:00",
+      "error": null,
+      "inputs": {
+        "index": {
+          "coverage": {
+            "complete": true,
+            "duplicate_files": 0,
+            "failed_files": 0,
+            "indexed_unique_documents": 39,
+            "selected_files": 39
+          },
+          "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-934f3e93a3584b2fb1076fdecb700e13\\corpus-index.json",
+          "sha256": "8c6af4bd397705ac04a1fa8b4746f592d7b72c509432461ea8cc17e41f258efe",
+          "status": "INDEXED"
+        },
+        "query": "microcapsule shell rupture stress"
+      },
+      "output": {
+        "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-934f3e93a3584b2fb1076fdecb700e13\\02-research.json",
+        "sha256": "d5db239a0f6b083e6b32560c94df580f076ec89e6d580c5ad8f1328d7a4694d3"
+      },
+      "run_id": "run-934f3e93a3584b2fb1076fdecb700e13",
+      "started_at": "2026-10-12T19:18:36.491903+00:00",
+      "status": "RESEARCH_READY"
+    },
+    {
+      "agent": "extraction",
+      "attempt": 3,
+      "ended_at": "2026-10-12T19:18:41.941426+00:00",
+      "error": null,
+      "inputs": {
+        "query": "microcapsule shell rupture stress",
+        "research_sha256": "d5db239a0f6b083e6b32560c94df580f076ec89e6d580c5ad8f1328d7a4694d3"
+      },
+      "output": {
+        "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-934f3e93a3584b2fb1076fdecb700e13\\03-extraction.json",
+        "sha256": "f43b90cdc5b9fa615cfcfd6ce4b0ec321164d976102e1932515f6fd88e34dc68"
+      },
+      "run_id": "run-934f3e93a3584b2fb1076fdecb700e13",
+      "started_at": "2026-10-12T19:18:38.731841+00:00",
+      "status": "DRAFT_READY"
+    },
+    {
+      "agent": "matlab-implementation",
+      "attempt": 4,
+      "ended_at": "2026-10-12T19:18:42.017255+00:00",
+      "error": {
+        "class": "ContractError",
+        "message": "Missing source evidence records: SOURCE-crackPlaneStressField"
+      },
+      "inputs": {
+        "evidence": {
+          "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-934f3e93a3584b2fb1076fdecb700e13\\03-extraction.json",
+          "sha256": "f43b90cdc5b9fa615cfcfd6ce4b0ec321164d976102e1932515f6fd88e34dc68"
+        },
+        "spec": {
+          "path": "11_agent_system\\examples\\matlab_spec_source.json",
+          "sha256": "26397c89650f4c6be7ca26cf931ff080aabaa38c7386807b1a8ac98e0a173a33"
+        }
+      },
+      "output": {
+        "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-934f3e93a3584b2fb1076fdecb700e13\\04-matlab-implementation.json",
+        "sha256": "a5d72a0348ca8a80d05250b41365ca0c3ab6a51ecbee3b9197677b180822afe2"
+      },
+      "run_id": "run-934f3e93a3584b2fb1076fdecb700e13",
+      "started_at": "2026-10-12T19:18:41.995012+00:00",
+      "status": "FAILED"
+    }
+  ],
+  "ended_at": "2026-10-12T19:18:42.048990+00:00",
+  "implementation_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-934f3e93a3584b2fb1076fdecb700e13\\04-matlab-implementation.json",
+  "provider_mode": "offline",
+  "reason": "MATLAB staging failed",
+  "run_id": "run-934f3e93a3584b2fb1076fdecb700e13",
+  "scientific_validation": "NOT_EXECUTED",
+  "started_at": "2026-10-12T19:18:34.947523+00:00",
+  "status": "FAILED"
+}

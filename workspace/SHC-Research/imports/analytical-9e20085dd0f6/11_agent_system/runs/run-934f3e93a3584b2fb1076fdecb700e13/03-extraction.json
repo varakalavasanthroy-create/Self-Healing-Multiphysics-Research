@@ -1,0 +1,93 @@
+{
+  "agent": "RAG_EXTRACTION",
+  "assumptions": [
+    {
+      "Doc_ID": "D25",
+      "applicability": "NEEDS_REVIEW",
+      "confidence": "CONSERVATIVE_EXPLICIT_TEXT",
+      "evidence_id": "EVID-1f056d95719837a7c046d775",
+      "evidence_kind": "SOURCE_TEXT_CANDIDATE",
+      "kind": "ASSUMPTION",
+      "line_end": 230,
+      "line_start": 230,
+      "material": null,
+      "material_mentions": [
+        "polymer"
+      ],
+      "page": null,
+      "passage_id": "PASS-8327773a9cf4d0307498c1bb",
+      "quote": "The localized stress field surrounding an embedded, fluid-filled microcapsule within an elastic polymer matrix must be resolved utilizing the **Eshelby Equivalent Inclusion Method**<sup>24</sup> . This approach treats the microcapsule as an inhomogeneity and applies transformation strains to equate its stress field to that of a uniform, homogeneous matrix, accounting for jump conditions across the interface. ",
+      "record_id": "EVID-1f056d95719837a7c046d775",
+      "review_status": "NEEDS_REVIEW",
+      "source_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\research\\PAPER_BY_PAPER_EXTRACTION\\F25_DCPD and TETA Fluid Mechanics and Kinetics Literature Search.pdf.md",
+      "source_sha256": "21fa26652151dc1951ba13b49834c443a956941a867952b85f4ce313a1214e43",
+      "statement": "The localized stress field surrounding an embedded, fluid-filled microcapsule within an elastic polymer matrix must be resolved utilizing the **Eshelby Equivalent Inclusion Method**<sup>24</sup> . This approach treats the microcapsule as an inhomogeneity and applies transformation strains to equate its stress field to that of a uniform, homogeneous matrix, accounting for jump conditions across the interface. ",
+      "unresolved_fields": [
+        "material_applicability",
+        "original_source_review",
+        "material_system",
+        "domain_of_validity"
+      ]
+    }
+  ],
+  "coverage": {
+    "complete": true,
+    "duplicate_files": 0,
+    "failed_files": 0,
+    "indexed_unique_documents": 39,
+    "selected_files": 39
+  },
+  "diagnostics": [],
+  "equations": [],
+  "limitations": [
+    "Candidates require human review of original article, units and applicability.",
+    "Markdown references cite extracted text lines; original PDF pages are unknown unless a PDF was indexed.",
+    "Offline scalar extraction accepts explicit symbol=value expressions; prose tables and damaged OCR remain unextracted."
+  ],
+  "mode": "DETERMINISTIC_LOCAL_RAG",
+  "parameters": [],
+  "query": "microcapsule shell rupture stress",
+  "records": [
+    {
+      "Doc_ID": "D25",
+      "applicability": "NEEDS_REVIEW",
+      "confidence": "CONSERVATIVE_EXPLICIT_TEXT",
+      "evidence_id": "EVID-1f056d95719837a7c046d775",
+      "evidence_kind": "SOURCE_TEXT_CANDIDATE",
+      "kind": "ASSUMPTION",
+      "line_end": 230,
+      "line_start": 230,
+      "material": null,
+      "material_mentions": [
+        "polymer"
+      ],
+      "page": null,
+      "passage_id": "PASS-8327773a9cf4d0307498c1bb",
+      "quote": "The localized stress field surrounding an embedded, fluid-filled microcapsule within an elastic polymer matrix must be resolved utilizing the **Eshelby Equivalent Inclusion Method**<sup>24</sup> . This approach treats the microcapsule as an inhomogeneity and applies transformation strains to equate its stress field to that of a uniform, homogeneous matrix, accounting for jump conditions across the interface. ",
+      "record_id": "EVID-1f056d95719837a7c046d775",
+      "review_status": "NEEDS_REVIEW",
+      "source_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\research\\PAPER_BY_PAPER_EXTRACTION\\F25_DCPD and TETA Fluid Mechanics and Kinetics Literature Search.pdf.md",
+      "source_sha256": "21fa26652151dc1951ba13b49834c443a956941a867952b85f4ce313a1214e43",
+      "statement": "The localized stress field surrounding an embedded, fluid-filled microcapsule within an elastic polymer matrix must be resolved utilizing the **Eshelby Equivalent Inclusion Method**<sup>24</sup> . This approach treats the microcapsule as an inhomogeneity and applies transformation strains to equate its stress field to that of a uniform, homogeneous matrix, accounting for jump conditions across the interface. ",
+      "unresolved_fields": [
+        "material_applicability",
+        "original_source_review",
+        "material_system",
+        "domain_of_validity"
+      ]
+    }
+  ],
+  "rejected_candidates": [],
+  "requested_material": null,
+  "retrieved_passage_ids": [
+    "PASS-8327773a9cf4d0307498c1bb",
+    "PASS-9d955b165b9d661225182a3c",
+    "PASS-210f0b7f993142c46ad8dea6",
+    "PASS-1f4ce0844e0f993ee684071c",
+    "PASS-ab39e620015d21b410218468",
+    "PASS-1d46e162d24b08c6b7e17991",
+    "PASS-a9ad6e026f6becc2455d984c",
+    "PASS-5f202a7bfe672ce00deccc77"
+  ],
+  "status": "DRAFT_READY"
+}

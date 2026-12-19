@@ -1,0 +1,17 @@
+# Structural models and executed verification
+## Intact capsule
+The reviewed generator uses a quadrant meridian of a sphere: inner radius17.76um, outer20.14um; PLANE183 quadratic axisymmetric elements, Y as symmetry axis. X is radial and Z is hoop. In analytical Cartesian coordinates the query points are [X,0,Y], and the axial/hoop stress components are explicitly permuted. Shared shell/matrix nodes enforce perfect bonding. No solid shear-bearing fluid elements are used.
+
+Remote Mode-I ahead-tip tensor diag(p,p,2nu*p), p=KI/sqrt(2*pi*r), is split into hydrostatic and deviatoric parts. Prescribed far-field displacements are applied at the finite outer radius; symmetry imposes UX=0 at X=0 and UY=0 at Y=0. Three linear hydrostatic solves obtain cavity response/compliance and close pfluid=-Kc*DeltaV/V. A deviatoric solve is superposed. This does not insert a crack, debond an interface or create a rupture hole.
+
+Three shell/radial/angular meshes and outer radii20b,40b,80b are checked. Generator v3 fixes every node/element inside20b and adds outer rings. The earlier fixed-cell domain study is retained as confounded evidence. Compare shell nodal displacement against the same physical points; compare element-mean stress against analytical isoparametric-centre stress, explicitly retaining the averaging difference. Do not compare a mesh-dependent extrapolated peak with an analytical boundary maximum as if they were the same metric.
+
+## Capsule-free 3D crack
+SOLID185 enhanced-strain elastic cylinder, crack x<0,y=0 with duplicated faces. Prescribed leading-field displacement on outer radius and both z ends gives a manufactured plane-strain/anti-plane problem. Three meshes for pure I/II/III, middle mesh for four mixed families, plus Mode-I radius/depth checks are executed. CINT SIFS and J are extracted for six contours along the front; central-front contours3-6 are the predeclared comparison region. Contours1-2 remain in raw outputs. Relative errors for absent modes are normalized by the nonzero reference K; never divide by a zero component or discard its sign.
+
+Large axial aspect-ratio warnings arise in the z-invariant fixture and remain documented. The selected displacement/K/J metrics can be assessed against exact fields; this mesh is not qualified for a real capsule-containing spatial crack model. No arbitrary cohesive strengths, shell failure strain, plasticity or contact law is introduced.
+
+## Reproduction
+Use ansys/run_benchmark.py with the explicit reviewed kind, mesh, domain and generator-version arguments. It acquires the existing Prefect global single-solver slot, checks RAM/disk and runs MAPDL2026R1 in batch with two cores and requested1024MB. There is no gRPC listener. Inputs, manifests, output logs, result files and exported tables are archived per unique case. Read ansys/*log and raw_solver/*/execution.json before accepting a run. No automatic retry or background solver schedule is enabled. The route is Mechanical APDL; a Workbench GUI capsule simulation is not claimed.
+
+Execution: `engineering_05ae65d5-83d9-479b-ac56-a64f2f11a249`. Created UTC: 2026-11-06T14:45:54.400077+00:00. Software: Python 3.12; current MATLAB and solver versions recorded by actual runs. Inputs: Preserved analytical-v1 and formal connected_consistent; conditional SI verification fixtures. Actual run timestamps/versions are in the linked execution JSON.

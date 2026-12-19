@@ -1,0 +1,28 @@
+{
+  "utc": "2026-11-16T02:55:31.420836+00:00",
+  "prefect": {
+    "id": "6647cd39-cd91-42e7-b9b7-9ebbff600969",
+    "state_name": "Running",
+    "state_type": "RUNNING",
+    "start_time": "2026-11-16T02:44:10.001853Z",
+    "end_time": null
+  },
+  "processes": [
+    {
+      "pid": 3888,
+      "name": "MATLAB.exe",
+      "rss_GiB": 1.0942420959472656,
+      "cpu_seconds_over2s": 0.03125
+    },
+    {
+      "pid": 36816,
+      "name": "MATLAB.exe",
+      "rss_GiB": 0.286407470703125,
+      "cpu_seconds_over2s": 0.03125
+    }
+  ],
+  "ram_GiB": 16.40969467163086,
+  "disk_GiB": 22.15188980102539,
+  "new_native_job_submitted": false,
+  "reason": "Existing campaign remains authoritative; no overlap or duplicate submission"
+}

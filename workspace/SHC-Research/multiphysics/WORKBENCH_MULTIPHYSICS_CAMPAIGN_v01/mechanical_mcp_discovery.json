@@ -1,0 +1,305 @@
+{
+  "protocol": "2025-11-25",
+  "tools": [
+    "get_guidelines_for",
+    "check_mechanical_status",
+    "check_mechanical_installed",
+    "launch_mechanical",
+    "connect_to_mechanical",
+    "list_mechanical_instances"
+  ],
+  "schemas": [
+    {
+      "name": "get_guidelines_for",
+      "title": "Get Guidelines For",
+      "description": "Get Mechanical workflow guidance, scripting examples, and execution notes.\n\nTopics:\nworkflow, geometry, materials, meshing, analysis_setup, boundary_conditions,\nsolution, postprocessing, named_selections, general. Bundled text with official\nreference links; no network requests. Use describe_api for version-matched help.",
+      "inputSchema": {
+        "properties": {
+          "content": {
+            "enum": [
+              "workflow",
+              "geometry",
+              "materials",
+              "meshing",
+              "analysis_setup",
+              "boundary_conditions",
+              "solution",
+              "postprocessing",
+              "named_selections",
+              "general"
+            ],
+            "type": "string",
+            "description": "Topic from the list above."
+          }
+        },
+        "required": [
+          "content"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "execution": null,
+      "outputSchema": {
+        "properties": {
+          "result": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "result"
+        ],
+        "type": "object",
+        "x-fastmcp-wrap-result": true
+      },
+      "icons": null,
+      "annotations": null,
+      "_meta": {
+        "fastmcp": {
+          "tags": []
+        }
+      }
+    },
+    {
+      "name": "check_mechanical_status",
+      "title": "Check Mechanical Status",
+      "description": "Check Mechanical status and non-sensitive MCP session diagnostics.\n\nThis tool retrieves comprehensive information from the connected Mechanical\ninstance including version, project directory, and connection status.\nOwnership, transport, pending operations, and persistent Python diagnostics\nare included even when Mechanical is disconnected. Replaces the former\n``get_session_diagnostics`` tool.",
+      "inputSchema": {
+        "properties": {},
+        "type": "object",
+        "additionalProperties": false
+      },
+      "execution": null,
+      "outputSchema": {
+        "properties": {
+          "result": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "result"
+        ],
+        "type": "object",
+        "x-fastmcp-wrap-result": true
+      },
+      "icons": null,
+      "annotations": null,
+      "_meta": {
+        "fastmcp": {
+          "tags": []
+        }
+      }
+    },
+    {
+      "name": "check_mechanical_installed",
+      "title": "Check Mechanical Installed",
+      "description": "Check if Mechanical is installed on the system.\n\nThis tool checks whether Ansys Mechanical is properly installed and\navailable on the system by inspecting standard installation paths.\n\n.. note::\n\n   When PyMechanical-MCP runs inside a Docker container, the host\n   filesystem is not accessible.  In this case, the tool probes the\n   configured gRPC endpoint instead and reports whether a Mechanical\n   server is reachable.",
+      "inputSchema": {
+        "properties": {},
+        "type": "object",
+        "additionalProperties": false
+      },
+      "execution": null,
+      "outputSchema": {
+        "properties": {
+          "result": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "result"
+        ],
+        "type": "object",
+        "x-fastmcp-wrap-result": true
+      },
+      "icons": null,
+      "annotations": null,
+      "_meta": {
+        "fastmcp": {
+          "tags": [
+            "aali"
+          ]
+        }
+      }
+    },
+    {
+      "name": "launch_mechanical",
+      "title": "Launch Mechanical",
+      "description": "Launch a new Mechanical instance.\n\nThis tool starts a new Mechanical instance using PyMechanical's ``launch_mechanical``\nfunction. The launched instance will be automatically connected and stored in\nthe context for subsequent operations. Once connected, additional tools become\navailable to interact with it (including ``run_python_script``, ``screenshot``,\nand ``save_project``).\n\nIt always starts a new process; use ``connect_to_mechanical`` to attach to a\nrunning instance. Launching is refused when the server's environment sets\n``PYMECHANICAL_START_INSTANCE=false``. If the request is cancelled, the launch\ncontinues and is recorded when it finishes; a launch that does not finish within\nthe start timeout plus a grace period is stopped.",
+      "inputSchema": {
+        "properties": {
+          "exec_file": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "path to the Mechanical executable. If ``None``, the executable matching\n``version`` is used, or PyMechanical's default installation when\n``version`` is also ``None``."
+          },
+          "port": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "gRPC port for Mechanical to listen on. If ``None``, ``10000`` is used."
+          },
+          "batch": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Whether to launch Mechanical in batch mode. When omitted, PyMechanical-MCP\ntries to ask the client to choose between GUI and batch mode and falls back\nto GUI mode if elicitation is unavailable."
+          },
+          "version": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "Mechanical release to run, such as ``\"261\"``, ``\"26.1\"``, or ``\"2026 R1\"``.\nThe launch fails with the list of installed releases when the requested\nrelease is not installed. If ``None``, PyMechanical's default installation\n(the saved path or the newest installed release) is used."
+          },
+          "transport_mode": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "gRPC transport mode for the launched instance. Options are ``auto``,\n``insecure``, ``mtls``, and ``wnua``. When ``None`` or ``auto``,\nPyMechanical applies the platform default."
+          }
+        },
+        "type": "object",
+        "additionalProperties": false
+      },
+      "execution": null,
+      "outputSchema": {
+        "properties": {
+          "result": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "result"
+        ],
+        "type": "object",
+        "x-fastmcp-wrap-result": true
+      },
+      "icons": null,
+      "annotations": null,
+      "_meta": {
+        "fastmcp": {
+          "tags": [
+            "aali",
+            "locked_connection"
+          ]
+        }
+      }
+    },
+    {
+      "name": "connect_to_mechanical",
+      "title": "Connect To Mechanical",
+      "description": "Connect to an existing Mechanical instance.\n\nThis tool establishes a connection to a running Mechanical instance using the\nprovided port and IP address. The connection is stored for subsequent\noperations and can be closed using the ``disconnect_from_mechanical`` tool. Once\nconnected, additional tools become available to interact with it\n(including ``run_python_script``, ``screenshot``, and ``save_project``).",
+      "inputSchema": {
+        "properties": {
+          "port": {
+            "default": 10000,
+            "type": "integer",
+            "description": "gRPC port where Mechanical is listening."
+          },
+          "ip": {
+            "default": "127.0.0.1",
+            "type": "string",
+            "description": "IP address where Mechanical is running."
+          },
+          "transport_mode": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "default": null,
+            "description": "gRPC transport mode. Options are ``\"auto\"``, ``\"insecure\"``, ``\"mtls\"``,\nand ``\"wnua\"``. When ``None`` or ``\"auto\"``, the mode is determined automatically.\nOn Windows, it defers to PyMechanical's default ( ``\"wnua\"``). On Linux/Docker,\nit uses ``\"mtls\"`` if certificates are found. Otherwise it uses ``\"insecure\"``."
+          }
+        },
+        "type": "object",
+        "additionalProperties": false
+      },
+      "execution": null,
+      "outputSchema": {
+        "properties": {
+          "result": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "result"
+        ],
+        "type": "object",
+        "x-fastmcp-wrap-result": true
+      },
+      "icons": null,
+      "annotations": null,
+      "_meta": {
+        "fastmcp": {
+          "tags": [
+            "aali",
+            "locked_connection"
+          ]
+        }
+      }
+    },
+    {
+      "name": "list_mechanical_instances",
+      "title": "List Mechanical Instances",
+      "description": "List all Mechanical instances running on the local machine.\n\nThis tool discovers Mechanical instances running on the machine by\nscanning for active gRPC servers and their associated metadata.\n\n.. note::\n\n   When the MCP server runs inside a Docker container, host process\n   scanning is not available.  In this case, the tool probes the\n   configured gRPC endpoint and reports its reachability.",
+      "inputSchema": {
+        "properties": {},
+        "type": "object",
+        "additionalProperties": false
+      },
+      "execution": null,
+      "outputSchema": {
+        "properties": {
+          "result": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "result"
+        ],
+        "type": "object",
+        "x-fastmcp-wrap-result": true
+      },
+      "icons": null,
+      "annotations": null,
+      "_meta": {
+        "fastmcp": {
+          "tags": []
+        }
+      }
+    }
+  ]
+}

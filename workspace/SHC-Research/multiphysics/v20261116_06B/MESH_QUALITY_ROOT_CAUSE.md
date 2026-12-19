@@ -1,0 +1,5 @@
+Execution v20261116_06B;2026-11-16 Asia/Calcutta. Python3.12; MAPDL2026R1 Academic Research. Native fields and hashes are indexed; all materials remain conditional benchmark inputs.
+
+Original native aspect maximum245.2 and positive Jacobians are quantified in MESH_QUALITY_SUMMARY.json and NATIVE_MESH_QUALITY.csv. Worst prisms lie near the front. They are not removed. Three new meshes preserve cylinder radius1mm,depth2mm,material/affine strain and crack connectivity, replacing quadratic radial spacing with uniform spacing. This addresses very small circumferential tip dimensions relative to axial length. Mesh declarations precede those solves in MESH_STUDY_PLAN.json. The immutable dimensional penetration cap1.5625nm remains; no coarsening was used to relax it. Shared nodes occur only on the intact crack front, not the separated face interiors.
+
+Only scalar pressure-max mesh sensitivity has been quantified; full spatial distributions and final-deformation mesh checks remain unresolved, so full contact admission is CONDITIONAL.

@@ -1,0 +1,25 @@
+{
+  "utc": "2026-11-18T06:12:31.634140+00:00",
+  "name": "ORIGINAL_CYLINDER_PURE_LM",
+  "input_sha256": "09c4172a703e096c9098901b06cf63a4b192c07e5a7afc8dfdb9119685bb4026",
+  "source": "multiphysics\\v20261116_06C3\\native_input_decks\\compression_s1_fkn1\\crack.inp",
+  "source_sha256": "ea8c1c300f14baa0d96f2902c3e2038e84dcb7c7638b6bfd6ebfe28c875c6f9e",
+  "maximum_solves": 1,
+  "changes": [
+    "KEYOPT2 0->4",
+    "KEYOPT4 0->1",
+    "Explicit sparse solver",
+    "Jobname/output only"
+  ],
+  "unchanged": [
+    "All nodes/elements",
+    "SOLID185 enhanced strain",
+    "E3.4GPa nu.35",
+    "All prescribed affine displacement DOFs",
+    "FKN1 FTOLN0.5nm",
+    "Frictionless unilateral behavior",
+    "Default baseline damping settings"
+  ],
+  "hypothesis": "Original constrained/shared contact nodes can cause automatic penalty fallback or an unidentifiable multiplier component. This diagnostic tests native handling without releasing physical BCs.",
+  "acceptance": "No coarse diagnostic can overturn original three-mesh rejection. Any native fallback/overconstraint blocks adoption. No further original refinement planned."
+}

@@ -1,0 +1,12 @@
+{
+  "native_source_sha256": "e4f7ec55943091b3882f7e14b64d419c07584b40d9599563a6b449499bdd6158",
+  "native_result_time": 1.0,
+  "bulk_top_element_on_node_resultant_Y_N": 0.04143620654940605,
+  "surface_contact_element_on_node_resultant_Y_N": -0.00016911225975491107,
+  "free_surface_summed_residual_Y_N": 0.04126709699630737,
+  "free_surface_vector_norm_Y_N": 0.017104055732488632,
+  "bottom_reaction_N": 0.04143621140064952,
+  "pilot_reaction_N": -0.00016911226143286151,
+  "old_default_absolute_force_check_N": 50,
+  "interpretation": "Reference-geometry and same-RST ENF checks identify a real free-surface equilibrium residual. They independently separate solid nodal internal forces, contact nodal forces and pilot reaction. The old default force convergence floor was dimensionally far above the reference Hertz load."
+}

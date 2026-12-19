@@ -1,0 +1,99 @@
+{
+  "status": "FIXED_TOPOLOGY_GEOMETRY_PRESSURE_WORK_PASS_MASS_DRIFT_PRECISION_OPEN",
+  "checks_at_available_reporting_precision": {
+    "zero_flow_abs_max_kg_s": true,
+    "relative_native_mass_drift": true,
+    "reference_native_volume_relative_error": true,
+    "delta_volume_relative_error_vs_exact_max_abs_delta": true,
+    "pressure_max_absolute_EOS_error_Pa": true,
+    "reaction_relative_max_error_vs_peak_gauge_force": true,
+    "work_branch_relative_error_vs_gauge_potential": true,
+    "closed_cycle_work_relative_to_peak_gauge_potential": true,
+    "max_native_solver_errors": true,
+    "native_has_project_archive": true,
+    "pressure_and_reaction_signs": true,
+    "observed_native_density_assignment": true,
+    "unchanged_positive_aperture": true
+  },
+  "frozen_v02_limits_unchanged": {
+    "zero_flow_abs_max_kg_s": 1e-18,
+    "relative_native_mass_drift": 1e-08,
+    "reference_native_volume_relative_error": 1e-06,
+    "delta_volume_relative_error_vs_exact_max_abs_delta": 0.0001,
+    "pressure_max_absolute_EOS_error_Pa": 10.0,
+    "reaction_relative_max_error_vs_peak_gauge_force": 0.01,
+    "work_branch_relative_error_vs_gauge_potential": 0.015,
+    "closed_cycle_work_relative_to_peak_gauge_potential": 0.01,
+    "max_native_solver_errors": 0
+  },
+  "metrics": {
+    "zero_flow_abs_max_kg_s": 1.72731855513323e-19,
+    "relative_native_mass_drift": 0.0,
+    "reference_native_volume_relative_error": 2.661944331627808e-08,
+    "delta_volume_relative_error_vs_exact_max_abs_delta": 7.874913550383365e-15,
+    "pressure_max_absolute_EOS_error_Pa": 0.3823149222112079,
+    "reaction_relative_max_error_vs_peak_gauge_force": 0.00010063211927921286,
+    "work_branch_relative_error_vs_gauge_potential": 0.00018256443130975215,
+    "closed_cycle_work_relative_to_peak_gauge_potential": 4.040190654349749e-05,
+    "max_native_solver_errors": 0
+  },
+  "precision": {
+    "geometry_initial_volume_m3": 2.8002400000000006e-12,
+    "raw_TVOL_relative_increment_error": 0.00591852890783305,
+    "raw_TVOL_original_limit": 0.0001,
+    "raw_TVOL_float32_matches_geometry": 40,
+    "reference_mass_kg_from_density_and_initial_volume": 2.7159615127488e-09,
+    "initial_native_TMAS_kg": 2.71596145573483e-09,
+    "native_mass_float32_ULP_kg": 2.220446049250313e-16,
+    "native_mass_float32_ULP_relative": 8.175543303686354e-08,
+    "pressure_geometry_EOS_mass_equivalent_residual": 6.560955843239117e-10,
+    "mass_precision_note": "Zero drift of native TMAS at reporting resolution. The independent EOS residual tests pressure-volume consistency at fixed nominal mass, not high-precision measurement of the native TMAS state.",
+    "mass_precision_resolves_frozen_tolerance": false,
+    "raw_TVOL_unchanged_criterion_passes": false
+  },
+  "saved_states": 40,
+  "orientation_and_geometry": {
+    "closed": true,
+    "nodes": 20,
+    "faces": 18
+  },
+  "v02_preserved": true,
+  "physical_G01_gate_promoted": false,
+  "native_evidence": [
+    {
+      "path": "FROZEN_NATIVE_ACCEPTANCE.json",
+      "bytes": 4888,
+      "sha256": "e355cea7b3ca7d6e455eb1cde5b74f7248c44a128a8fef7d6bfadd4afc9c8d8d"
+    },
+    {
+      "path": "Sealed_Blind_Slit_files/dp0/SYS-1/MECH/sealed_slit_native.csv",
+      "bytes": 7736,
+      "sha256": "0b0195a03dec93e6c33f91562e4c81cddade6c055bc665f36fc73c1050ceee36"
+    },
+    {
+      "path": "Sealed_Blind_Slit_files/dp0/SYS-1/MECH/sealed_slit_native_geometry.csv",
+      "bytes": 75222,
+      "sha256": "dd74946b63642156181cfd83d85a5539dcb7944fd388a489a53e44090d5d51fe"
+    },
+    {
+      "path": "Sealed_Blind_Slit_files/dp0/SYS-1/MECH/file.rst",
+      "bytes": 720896,
+      "sha256": "af61aeb3c48e179ff0657305b65410df2a4bee91a58d3316ebbb3cd7519828b7"
+    },
+    {
+      "path": "Sealed_Blind_Slit_files/dp0/SYS-1/MECH/solve.out",
+      "bytes": 98926,
+      "sha256": "9d13d4eda6ebc85db0bd21bc8c234f102587dbcf3375c325c8f60e7b2d708fcf"
+    },
+    {
+      "path": "Sealed_Blind_Slit.wbpz",
+      "bytes": 232896,
+      "sha256": "9a018e60379f227f59002d201cd6793f9852db850bc678b42842b580137b2a08"
+    },
+    {
+      "path": "MECHANICAL_NATIVE_SOLVE.log",
+      "bytes": 331,
+      "sha256": "301389cfcd272eb21b00d1e418b6bbc9cd3915a448e62251406b0bc885c17564"
+    }
+  ]
+}

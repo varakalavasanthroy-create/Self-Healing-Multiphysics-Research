@@ -1,0 +1,35 @@
+[
+  {
+    "n": 2,
+    "H1_L2_pressure_beta": 0.478764265737531,
+    "H1_spectral_Hminus_half_beta": 1.4206190400917604,
+    "spectral_Hminus_half_max_beta": 2.2027737269087884,
+    "surface_Laplacian_min_eigenvalue": 0.0,
+    "surface_Laplacian_max_eigenvalue": 95.99999999999997,
+    "pressure_norm": "Independent Neumann spectral (I+Laplacian)^(-1/2) on unit flat patch",
+    "native_operator": false,
+    "proof_of_mesh_independent_bound": false
+  },
+  {
+    "n": 3,
+    "H1_L2_pressure_beta": 0.3892536067232199,
+    "H1_spectral_Hminus_half_beta": 1.427110533730044,
+    "spectral_Hminus_half_max_beta": 2.2609684026888126,
+    "surface_Laplacian_min_eigenvalue": 0.0,
+    "surface_Laplacian_max_eigenvalue": 216.00000000000006,
+    "pressure_norm": "Independent Neumann spectral (I+Laplacian)^(-1/2) on unit flat patch",
+    "native_operator": false,
+    "proof_of_mesh_independent_bound": false
+  },
+  {
+    "n": 4,
+    "H1_L2_pressure_beta": 0.3359562843813812,
+    "H1_spectral_Hminus_half_beta": 1.4296252560127132,
+    "spectral_Hminus_half_max_beta": 2.2907598439141634,
+    "surface_Laplacian_min_eigenvalue": 0.0,
+    "surface_Laplacian_max_eigenvalue": 383.9999999999997,
+    "pressure_norm": "Independent Neumann spectral (I+Laplacian)^(-1/2) on unit flat patch",
+    "native_operator": false,
+    "proof_of_mesh_independent_bound": false
+  }
+]

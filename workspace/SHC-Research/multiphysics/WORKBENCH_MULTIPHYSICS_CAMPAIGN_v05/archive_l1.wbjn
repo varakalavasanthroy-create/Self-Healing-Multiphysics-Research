@@ -1,0 +1,10 @@
+import os
+
+here = r"C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v05"
+archive = os.path.join(here, "G01_Mode_I_V05.wbpz")
+if os.path.exists(archive):
+    raise RuntimeError("The V05 archive already exists")
+if "Completed four native L1 terminal equilibria" not in open(os.path.join(here,"WORKBENCH_L1_SOLVE.log")).read():
+    raise RuntimeError("The four-case native execution is incomplete")
+Save(Overwrite=True)
+Archive(FilePath=archive,IncludeExternalImportedFiles=True,IncludeSkippedFiles=True,IncludeUserFiles=True)

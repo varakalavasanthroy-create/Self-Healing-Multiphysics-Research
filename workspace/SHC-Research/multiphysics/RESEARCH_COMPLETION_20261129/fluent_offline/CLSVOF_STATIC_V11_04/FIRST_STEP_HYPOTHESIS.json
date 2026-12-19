@@ -1,0 +1,11 @@
+{
+  "hypothesis": "With the documented ordinary VOF setup, Fluent constructs a nondegenerate level set during its first native timestep.",
+  "source": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v252/en/flu_ug/flu_ug_sec_mphase_using_steps_vof.html",
+  "initial_level_set_manually_patched": false,
+  "independent_reference_sha256": "2e8d12363832749fc290365cc52544a931951f27b2a673342295a5e53ad7ea12",
+  "pass_requires_post_step_native_level_set": true,
+  "max_physical_steps": 1,
+  "max_iterations": 400,
+  "only_static_fixture": true,
+  "A03_advancement_allowed": false
+}

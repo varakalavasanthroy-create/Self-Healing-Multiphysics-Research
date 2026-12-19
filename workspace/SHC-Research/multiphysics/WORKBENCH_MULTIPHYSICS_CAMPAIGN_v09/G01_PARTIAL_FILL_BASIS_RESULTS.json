@@ -1,0 +1,910 @@
+{
+  "scope": "Conditional stationary G01. Two existing native SOLID187 response bases in the same geometry at each mesh level. Pressure from nonlinear isothermal closed gas-liquid volume balance. No newly solved Mechanical results, phase transition, degradation law or growth.",
+  "case": "G01_C01_M1",
+  "temperature_C": 22.0,
+  "initial_pressure_Pa": 101325.0,
+  "gas_fraction_at_reference": 0.0001,
+  "gas_polytropic_exponent": 1.0,
+  "liquid_bulk_Pa": 1500000000.0,
+  "zero_gauge_reference": true,
+  "cavity_volume_evidence": {
+    "v08_rst_record": {
+      "path": "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v08/G01_Mode_I_V08_files/dp0/SYS-1/MECH/file.rst",
+      "bytes": 289800192,
+      "sha256": "9cce27d4723af2981c1c3b9e24ba905a67c46439a5a99bef2f07f518376ce45a"
+    },
+    "v08_rst_outputs": [
+      {
+        "time": 0.25,
+        "native_density_kg_m3": 969.9951782226562,
+        "native_total_volume_m3": 2.865425778597608e-12,
+        "native_original_volume_m3": 2.865411467128931e-12,
+        "native_mass_kg": 2.7794491153088074e-09,
+        "native_mass_flow_kg_s": -4.027340570451229e-17,
+        "fluid_elements_with_identical_total_values": 3702
+      },
+      {
+        "time": 0.5,
+        "native_density_kg_m3": 969.9903564453125,
+        "native_total_volume_m3": 2.8654400900662846e-12,
+        "native_original_volume_m3": 2.865411467128931e-12,
+        "native_mass_kg": 2.7794491153088074e-09,
+        "native_mass_flow_kg_s": 4.023845897799315e-17,
+        "fluid_elements_with_identical_total_values": 3702
+      },
+      {
+        "time": 0.75,
+        "native_density_kg_m3": 969.9855346679688,
+        "native_total_volume_m3": 2.865454184694527e-12,
+        "native_original_volume_m3": 2.865411467128931e-12,
+        "native_mass_kg": 2.7794491153088074e-09,
+        "native_mass_flow_kg_s": -2.812414082680294e-23,
+        "fluid_elements_with_identical_total_values": 3702
+      },
+      {
+        "time": 1.0,
+        "native_density_kg_m3": 969.980712890625,
+        "native_total_volume_m3": 2.8654684961632038e-12,
+        "native_original_volume_m3": 2.865411467128931e-12,
+        "native_mass_kg": 2.7794491153088074e-09,
+        "native_mass_flow_kg_s": -1.7867101231145398e-21,
+        "fluid_elements_with_identical_total_values": 3702
+      }
+    ],
+    "native_initial_volume_relative_difference_from_L0_geometry": -3.259233172236975e-08,
+    "scope": "Element NMISC items are read from native RST EMN records. HDSP omitted."
+  },
+  "source_records": [
+    {
+      "path": "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/MATLAB_V09_CAVITY_RESULTS.json",
+      "bytes": 1824,
+      "sha256": "da6ecf228289626c9d5ef9700b0bd996e00b69e8859effb09559377ddd92d49c"
+    },
+    {
+      "path": "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v08/g01_l2_local_fracture.py",
+      "bytes": 14999,
+      "sha256": "b051e077a94583eb1dd11d794708e96db13184af29b20e37ea5cdda6b4c1c85c"
+    },
+    {
+      "path": "WORKBENCH_MULTIPHYSICS_CAMPAIGN_v09/g01_partial_fill_basis_v09.py",
+      "bytes": 11063,
+      "sha256": "55465d57446966269a568c3da3467bcf72ff3dabe119d79bacb73489fe146101"
+    }
+  ],
+  "terminal_load_m": 5.0000000000000004e-08,
+  "terminal_L1_L2_relative_mesh_difference": {
+    "G": 0.003786730555814799,
+    "absolute_pressure": 0.00011492895763465238,
+    "max_gap": 0.0013155232259118854
+  },
+  "mesh": [
+    {
+      "level": 0,
+      "mesh_nodes": 155241,
+      "solid_elements": 105591,
+      "reference_absolute_pressure_Pa": 101325.0,
+      "gas_fraction_at_reference": 0.0001,
+      "initial_volume_m3": 2.865411560519375e-12,
+      "free_volume_strain_per_reference_load": 4.005377146526878e-05,
+      "normalized_shell_and_matrix_volume_compliance_per_Pa": 6.759351307497296e-10,
+      "source_records": [
+        {
+          "path": "v20261115_02/meshes/L0/mesh.npz",
+          "bytes": 6090978,
+          "sha256": "27656879376e914286096c4197a1ba0541ee115967957e8cffccc1ebab100896"
+        },
+        {
+          "path": "v20261115_02/condensed_results/L0_A01/solution.npz",
+          "bytes": 8308209,
+          "sha256": "48ce6ae9be98d0172069db826b71cc60e5835c8ea3db5c63ceb8090acc0b5a6d"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L0_displacement_A01/input.json",
+          "bytes": 845,
+          "sha256": "bc5af39aeede973aa9f15a3e1f690fdc5f5c868f11a303781e054996d41a8322"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L0_displacement_A01/execution.json",
+          "bytes": 644,
+          "sha256": "a4d5864f6e6c9ba911ef5cc1ece2f098d67d1bc6a67317c49f841596f5b7dcdf"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L0_displacement_A01/model.inp",
+          "bytes": 23136312,
+          "sha256": "55e6e217161dc4495b4452046fe146aceff30908cc25c1a92a92a25b53758102"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L0_displacement_A01/model.rst",
+          "bytes": 86507520,
+          "sha256": "42a4c05a4538c1da081089b1d991b005594e71bb5ce023d23f89eb389662de25"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L0_displacement_A01/displacement.csv",
+          "bytes": 13816464,
+          "sha256": "abbde439640c09127eaa48cebddf2c2c18bc98f8379d6d10c7b168f0fb1f7cd2"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L0_pressure_A01/input.json",
+          "bytes": 848,
+          "sha256": "663bdd169706ad1608d92c8e591ed75b6a396f3520909d7dc3a5f7cf138ef3bd"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L0_pressure_A01/execution.json",
+          "bytes": 644,
+          "sha256": "929f43e54cf67cb44a5491430e8819584d78952f35d983231c0e17520f6abefb"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L0_pressure_A01/model.inp",
+          "bytes": 22780698,
+          "sha256": "f43c9617dd3489878575d4b6464a809d61ced3753c142be09d93789a9e5cfc14"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L0_pressure_A01/model.rst",
+          "bytes": 86573056,
+          "sha256": "bcaef8c842d75735c8e6bb8134e0a0dbe5afd149ce0eb4f3ab428cda7f6bcfe7"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L0_pressure_A01/displacement.csv",
+          "bytes": 13816464,
+          "sha256": "0a828db776133ca3f43348f14598f5a14ba80d4c4c8fafb76d6054eefb275b5d"
+        }
+      ],
+      "states": [
+        {
+          "level": 0,
+          "separation_m": 0.0,
+          "pressure_absolute_Pa": 101325.0,
+          "pressure_increment_Pa": 0.0,
+          "cavity_volume_m3": 2.865411560519375e-12,
+          "cavity_volume_increase_m3": 0.0,
+          "relative_volume_residual": 0.0,
+          "matrix_max_element_mean_stress_principal_Pa": 0.0,
+          "shell_max_element_mean_stress_principal_Pa": 0.0,
+          "solid_strain_energy_J": 0.0,
+          "cavity_stored_energy_J": 0.0,
+          "maximum_common_projected_signed_gap_m": 0.0,
+          "minimum_sampled_common_projected_signed_gap_m": 0.0,
+          "continuum_gap_certificate": true,
+          "minimum_reference_sampling_offset_from_front_m": 3e-08,
+          "central_window_G_J_m2": 0.0
+        },
+        {
+          "level": 0,
+          "separation_m": 1.2500000000000001e-08,
+          "pressure_absolute_Pa": 81805.27242995505,
+          "pressure_increment_Pa": -19519.727570044954,
+          "cavity_volume_m3": 2.8655172172545406e-12,
+          "cavity_volume_increase_m3": 1.0565673516579499e-16,
+          "relative_volume_residual": 3.6930636500287495e-19,
+          "matrix_max_element_mean_stress_principal_Pa": 1236435.0914740143,
+          "shell_max_element_mean_stress_principal_Pa": 438713.63031158224,
+          "solid_strain_energy_J": 6.384847363927494e-11,
+          "cavity_stored_energy_J": 1.0787226624076207e-12,
+          "maximum_common_projected_signed_gap_m": 1.0812945304281725e-08,
+          "minimum_sampled_common_projected_signed_gap_m": 3.2574067802249524e-11,
+          "continuum_gap_certificate": true,
+          "minimum_reference_sampling_offset_from_front_m": 3e-08,
+          "central_window_G_J_m2": 0.0013656466158598532
+        },
+        {
+          "level": 0,
+          "separation_m": 2.5000000000000002e-08,
+          "pressure_absolute_Pa": 66222.25173826235,
+          "pressure_increment_Pa": -35102.74826173765,
+          "cavity_volume_m3": 2.865630498730893e-12,
+          "cavity_volume_increase_m3": 2.1893821151806742e-16,
+          "relative_volume_residual": 1.5246593050577406e-19,
+          "matrix_max_element_mean_stress_principal_Pa": 2479171.971924716,
+          "shell_max_element_mean_stress_principal_Pa": 879034.0193898976,
+          "solid_strain_energy_J": 2.55111237001133e-10,
+          "cavity_stored_energy_J": 4.218349865618432e-12,
+          "maximum_common_projected_signed_gap_m": 2.1721623700680937e-08,
+          "minimum_sampled_common_projected_signed_gap_m": 6.49464124165693e-11,
+          "continuum_gap_certificate": true,
+          "minimum_reference_sampling_offset_from_front_m": 3e-08,
+          "central_window_G_J_m2": 0.005491908834833465
+        },
+        {
+          "level": 0,
+          "separation_m": 3.7500000000000005e-08,
+          "pressure_absolute_Pa": 54202.56970366985,
+          "pressure_increment_Pa": -47122.43029633015,
+          "cavity_volume_m3": 2.8657506817967868e-12,
+          "cavity_volume_increase_m3": 3.391212774119852e-16,
+          "relative_volume_residual": 2.778268066994105e-19,
+          "matrix_max_element_mean_stress_principal_Pa": 3727613.68941392,
+          "shell_max_element_mean_stress_principal_Pa": 1320808.782352071,
+          "solid_strain_energy_J": 5.734657822485968e-10,
+          "cavity_stored_energy_J": 9.19834444555876e-12,
+          "maximum_common_projected_signed_gap_m": 3.271691346329057e-08,
+          "minimum_sampled_common_projected_signed_gap_m": 9.552175175314698e-11,
+          "continuum_gap_certificate": true,
+          "minimum_reference_sampling_offset_from_front_m": 3e-08,
+          "central_window_G_J_m2": 0.01241875889496427
+        },
+        {
+          "level": 0,
+          "separation_m": 5.0000000000000004e-08,
+          "pressure_absolute_Pa": 45081.55092378732,
+          "pressure_increment_Pa": -56243.44907621268,
+          "cavity_volume_m3": 2.8658764790874095e-12,
+          "cavity_volume_increase_m3": 4.649185680340509e-16,
+          "relative_volume_residual": 6.776263578034403e-21,
+          "matrix_max_element_mean_stress_principal_Pa": 4980696.684272019,
+          "shell_max_element_mean_stress_principal_Pa": 1763766.636039759,
+          "solid_strain_energy_J": 1.0187352226436615e-09,
+          "cavity_stored_energy_J": 1.5730239692724442e-11,
+          "maximum_common_projected_signed_gap_m": 4.378260135315652e-08,
+          "minimum_sampled_common_projected_signed_gap_m": 1.2424913140657618e-10,
+          "continuum_gap_certificate": true,
+          "minimum_reference_sampling_offset_from_front_m": 3e-08,
+          "central_window_G_J_m2": 0.022176398624822947
+        }
+      ],
+      "terminal_opening_fit": [
+        {
+          "r_min_um": 0.5,
+          "r_max_um": 5.0,
+          "fit": "sqrt_r",
+          "apparent_GI_J_m2": 0.015550470726201509,
+          "apparent_GII_J_m2": 4.096238408548974e-07,
+          "apparent_GIII_J_m2": 4.147171870108925e-09,
+          "apparent_total_G_J_m2": 0.015550884497214234,
+          "opening_fit_RMS_fraction": 0.14887762659955592,
+          "signed_difference_fraction_of_energy_derivative": -0.2987642060236284
+        },
+        {
+          "r_min_um": 0.5,
+          "r_max_um": 5.0,
+          "fit": "sqrt_r_and_r3over2",
+          "apparent_GI_J_m2": 0.010018340009833392,
+          "apparent_GII_J_m2": 2.1291681133253353e-06,
+          "apparent_GIII_J_m2": 1.9413098546289924e-08,
+          "apparent_total_G_J_m2": 0.010020488591045264,
+          "opening_fit_RMS_fraction": 0.08752083083802938,
+          "signed_difference_fraction_of_energy_derivative": -0.5481462630352918
+        },
+        {
+          "r_min_um": 1.0,
+          "r_max_um": 5.0,
+          "fit": "sqrt_r",
+          "apparent_GI_J_m2": 0.01747588427326259,
+          "apparent_GII_J_m2": 3.405114436643268e-07,
+          "apparent_GIII_J_m2": 4.433992606279703e-09,
+          "apparent_total_G_J_m2": 0.01747622921869886,
+          "opening_fit_RMS_fraction": 0.06973735104126308,
+          "signed_difference_fraction_of_energy_derivative": -0.21194466629324538
+        },
+        {
+          "r_min_um": 1.0,
+          "r_max_um": 5.0,
+          "fit": "sqrt_r_and_r3over2",
+          "apparent_GI_J_m2": 0.013645519206883863,
+          "apparent_GII_J_m2": 2.2483418154062183e-06,
+          "apparent_GIII_J_m2": 2.787464029897675e-08,
+          "apparent_total_G_J_m2": 0.013647795423339567,
+          "opening_fit_RMS_fraction": 0.04313506875456675,
+          "signed_difference_fraction_of_energy_derivative": -0.384580172180751
+        },
+        {
+          "r_min_um": 2.0,
+          "r_max_um": 5.0,
+          "fit": "sqrt_r",
+          "apparent_GI_J_m2": 0.01870816812176408,
+          "apparent_GII_J_m2": 3.0740830112811437e-07,
+          "apparent_GIII_J_m2": 5.204088332393937e-09,
+          "apparent_total_G_J_m2": 0.01870848073415354,
+          "opening_fit_RMS_fraction": 0.009579607035207311,
+          "signed_difference_fraction_of_energy_derivative": -0.15637876777646054
+        },
+        {
+          "r_min_um": 2.0,
+          "r_max_um": 5.0,
+          "fit": "sqrt_r_and_r3over2",
+          "apparent_GI_J_m2": 0.01767006954535296,
+          "apparent_GII_J_m2": 2.320857466538011e-06,
+          "apparent_GIII_J_m2": 6.162221105449629e-08,
+          "apparent_total_G_J_m2": 0.017672452025030556,
+          "opening_fit_RMS_fraction": 0.0029381904508146935,
+          "signed_difference_fraction_of_energy_derivative": -0.2030963943239612
+        },
+        {
+          "r_min_um": 2.0,
+          "r_max_um": 4.0,
+          "fit": "sqrt_r",
+          "apparent_GI_J_m2": 0.018588482461725273,
+          "apparent_GII_J_m2": 4.6702324965449806e-07,
+          "apparent_GIII_J_m2": 8.641883221084754e-09,
+          "apparent_total_G_J_m2": 0.018588958126858148,
+          "opening_fit_RMS_fraction": 0.008934187233901108,
+          "signed_difference_fraction_of_energy_derivative": -0.16176839885756877
+        },
+        {
+          "r_min_um": 2.0,
+          "r_max_um": 4.0,
+          "fit": "sqrt_r_and_r3over2",
+          "apparent_GI_J_m2": 0.01743350443633243,
+          "apparent_GII_J_m2": 2.235816868361511e-06,
+          "apparent_GIII_J_m2": 7.263351002653763e-08,
+          "apparent_total_G_J_m2": 0.017435812886710818,
+          "opening_fit_RMS_fraction": 0.0020002725659385074,
+          "signed_difference_fraction_of_energy_derivative": -0.21376715932612245
+        },
+        {
+          "r_min_um": 3.0,
+          "r_max_um": 5.0,
+          "fit": "sqrt_r",
+          "apparent_GI_J_m2": 0.018894571520312486,
+          "apparent_GII_J_m2": 2.615361732783644e-07,
+          "apparent_GIII_J_m2": 5.223686528002561e-09,
+          "apparent_total_G_J_m2": 0.018894838280172292,
+          "opening_fit_RMS_fraction": 0.004327049206654043,
+          "signed_difference_fraction_of_energy_derivative": -0.1479753498377987
+        },
+        {
+          "r_min_um": 3.0,
+          "r_max_um": 5.0,
+          "fit": "sqrt_r_and_r3over2",
+          "apparent_GI_J_m2": 0.01812284511179873,
+          "apparent_GII_J_m2": 3.873982886718913e-06,
+          "apparent_GIII_J_m2": 1.1234870077794457e-07,
+          "apparent_total_G_J_m2": 0.018126831443386223,
+          "opening_fit_RMS_fraction": 0.0007792518750672474,
+          "signed_difference_fraction_of_energy_derivative": -0.18260707024376255
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "mesh_nodes": 254589,
+      "solid_elements": 175663,
+      "reference_absolute_pressure_Pa": 101325.0,
+      "gas_fraction_at_reference": 0.0001,
+      "initial_volume_m3": 2.8674139042372263e-12,
+      "free_volume_strain_per_reference_load": 4.007014714307124e-05,
+      "normalized_shell_and_matrix_volume_compliance_per_Pa": 6.761048797778126e-10,
+      "source_records": [
+        {
+          "path": "v20261115_02/meshes/L1/mesh.npz",
+          "bytes": 10227592,
+          "sha256": "959a0d08294352b1a8e1cef12d264a5974c39214c13abd26e0705a4fff5534cb"
+        },
+        {
+          "path": "v20261115_02/condensed_results/L1_A01/solution.npz",
+          "bytes": 13783282,
+          "sha256": "f5f2111170f47fdb973a190f14c72ac779cd40af5e9648860669901957bddd96"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L1_displacement_A01/input.json",
+          "bytes": 845,
+          "sha256": "b93adf94d061d604c4d6908b3f9e9b40eb346522011356d809d5ff1080423022"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L1_displacement_A01/execution.json",
+          "bytes": 644,
+          "sha256": "40be5c304c2850f9348781da86114c4e7d63303e93c552769371f8510b77e3d8"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L1_displacement_A01/model.inp",
+          "bytes": 38425897,
+          "sha256": "c24730d49272cd1e0ae52f9388a56611e21140541ec798448fe6a4f59cb06737"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L1_displacement_A01/model.rst",
+          "bytes": 143261696,
+          "sha256": "2b53f6699eb931a6463727340260c1d413f8d3f3a4295c091ac2de4d0943d5b8"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L1_displacement_A01/displacement.csv",
+          "bytes": 22658436,
+          "sha256": "71c6b7cbc2f37d88c360ef5c28718fbcd1efd4619f8c67ee01e4b0e37c96768a"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L1_pressure_A01/input.json",
+          "bytes": 848,
+          "sha256": "732263a9a5d269baec807b03527d35ed9dee5d55c800794eeae6df1bb6d779af"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L1_pressure_A01/execution.json",
+          "bytes": 644,
+          "sha256": "bb2f4c62758b441352222f098405b15ec7c35b2a0d32c07b7b046231bb4815fc"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L1_pressure_A01/model.inp",
+          "bytes": 37927738,
+          "sha256": "30d1e2580bd45da43e5c9ebf157098dff03eb08175ae491c8d4dd6582fdf6053"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L1_pressure_A01/model.rst",
+          "bytes": 143327232,
+          "sha256": "e4ccd580b6cb1db4c308d834a243bf58ca8caefc9b13132786f9f168ef60e300"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L1_pressure_A01/displacement.csv",
+          "bytes": 22658436,
+          "sha256": "4063786872f99a00fd302194b13fa488c08b66c8ed099a12197ab246f99f0dd9"
+        }
+      ],
+      "states": [
+        {
+          "level": 1,
+          "separation_m": 0.0,
+          "pressure_absolute_Pa": 101325.0,
+          "pressure_increment_Pa": 0.0,
+          "cavity_volume_m3": 2.8674139042372263e-12,
+          "cavity_volume_increase_m3": 0.0,
+          "relative_volume_residual": 0.0,
+          "matrix_max_element_mean_stress_principal_Pa": 0.0,
+          "shell_max_element_mean_stress_principal_Pa": 0.0,
+          "solid_strain_energy_J": 0.0,
+          "cavity_stored_energy_J": 0.0,
+          "maximum_common_projected_signed_gap_m": 0.0,
+          "minimum_sampled_common_projected_signed_gap_m": 0.0,
+          "continuum_gap_certificate": true,
+          "minimum_reference_sampling_offset_from_front_m": 3e-08,
+          "central_window_G_J_m2": 0.0
+        },
+        {
+          "level": 1,
+          "separation_m": 1.2500000000000001e-08,
+          "pressure_absolute_Pa": 81799.26731765187,
+          "pressure_increment_Pa": -19525.732682348127,
+          "cavity_volume_m3": 2.867519672356917e-12,
+          "cavity_volume_increase_m3": 1.057681196906719e-16,
+          "relative_volume_residual": 3.5914196963582334e-19,
+          "matrix_max_element_mean_stress_principal_Pa": 1419024.4460621113,
+          "shell_max_element_mean_stress_principal_Pa": 445610.1765761238,
+          "solid_strain_energy_J": 6.377959523141416e-11,
+          "cavity_stored_energy_J": 1.0802095855457025e-12,
+          "maximum_common_projected_signed_gap_m": 1.0830974846048302e-08,
+          "minimum_sampled_common_projected_signed_gap_m": 3.8293483648794117e-11,
+          "continuum_gap_certificate": true,
+          "minimum_reference_sampling_offset_from_front_m": 3e-08,
+          "central_window_G_J_m2": 0.0013916285350576072
+        },
+        {
+          "level": 1,
+          "separation_m": 2.5000000000000002e-08,
+          "pressure_absolute_Pa": 66212.67739192309,
+          "pressure_increment_Pa": -35112.32260807691,
+          "cavity_volume_m3": 2.8676330771844735e-12,
+          "cavity_volume_increase_m3": 2.191729472471579e-16,
+          "relative_volume_residual": 1.4907779871675686e-19,
+          "matrix_max_element_mean_stress_principal_Pa": 2845340.417924674,
+          "shell_max_element_mean_stress_principal_Pa": 892886.2567513007,
+          "solid_strain_energy_J": 2.548351973341824e-10,
+          "cavity_stored_energy_J": 4.22416740550741e-12,
+          "maximum_common_projected_signed_gap_m": 2.1757974774119478e-08,
+          "minimum_sampled_common_projected_signed_gap_m": 7.62922330924301e-11,
+          "continuum_gap_certificate": true,
+          "minimum_reference_sampling_offset_from_front_m": 3e-08,
+          "central_window_G_J_m2": 0.005596375453480099
+        },
+        {
+          "level": 1,
+          "separation_m": 3.7500000000000005e-08,
+          "pressure_absolute_Pa": 54191.424795175226,
+          "pressure_increment_Pa": -47133.575204824774,
+          "cavity_volume_m3": 2.8677533940335803e-12,
+          "cavity_volume_increase_m3": 3.394897963542101e-16,
+          "relative_volume_residual": 2.913793338554793e-19,
+          "matrix_max_element_mean_stress_principal_Pa": 4278256.644537278,
+          "shell_max_element_mean_stress_principal_Pa": 1341670.15940064,
+          "solid_strain_energy_J": 5.728437372177585e-10,
+          "cavity_stored_energy_J": 9.210971526928382e-12,
+          "maximum_common_projected_signed_gap_m": 3.2771845525809014e-08,
+          "minimum_sampled_common_projected_signed_gap_m": 1.1384686560421047e-10,
+          "continuum_gap_certificate": true,
+          "minimum_reference_sampling_offset_from_front_m": 3e-08,
+          "central_window_G_J_m2": 0.012654945220805576
+        },
+        {
+          "level": 1,
+          "separation_m": 5.0000000000000004e-08,
+          "pressure_absolute_Pa": 45070.12350460178,
+          "pressure_increment_Pa": -56254.87649539822,
+          "cavity_volume_m3": 2.8678793329386318e-12,
+          "cavity_volume_increase_m3": 4.654287014055728e-16,
+          "relative_volume_residual": 2.710505431213761e-20,
+          "matrix_max_element_mean_stress_principal_Pa": 5716541.863813448,
+          "shell_max_element_mean_stress_principal_Pa": 1791680.488970234,
+          "solid_strain_energy_J": 1.0176280791044325e-09,
+          "cavity_stored_energy_J": 1.5751652066130186e-11,
+          "maximum_common_projected_signed_gap_m": 4.385631745735465e-08,
+          "minimum_sampled_common_projected_signed_gap_m": 1.5082585611236845e-10,
+          "continuum_gap_certificate": true,
+          "minimum_reference_sampling_offset_from_front_m": 3e-08,
+          "central_window_G_J_m2": 0.022598087641684236
+        }
+      ],
+      "terminal_opening_fit": [
+        {
+          "r_min_um": 0.5,
+          "r_max_um": 5.0,
+          "fit": "sqrt_r",
+          "apparent_GI_J_m2": 0.0174898243201645,
+          "apparent_GII_J_m2": 9.688485001862854e-08,
+          "apparent_GIII_J_m2": 8.399822012805695e-10,
+          "apparent_total_G_J_m2": 0.01748992204499672,
+          "opening_fit_RMS_fraction": 0.10289241547309096,
+          "signed_difference_fraction_of_energy_derivative": -0.22604415372144315
+        },
+        {
+          "r_min_um": 0.5,
+          "r_max_um": 5.0,
+          "fit": "sqrt_r_and_r3over2",
+          "apparent_GI_J_m2": 0.01340949764779773,
+          "apparent_GII_J_m2": 8.291690449198277e-07,
+          "apparent_GIII_J_m2": 3.392406334418627e-08,
+          "apparent_total_G_J_m2": 0.013410360740905994,
+          "opening_fit_RMS_fraction": 0.06908417639866327,
+          "signed_difference_fraction_of_energy_derivative": -0.40657099160154775
+        },
+        {
+          "r_min_um": 1.0,
+          "r_max_um": 5.0,
+          "fit": "sqrt_r",
+          "apparent_GI_J_m2": 0.0190707591217851,
+          "apparent_GII_J_m2": 5.503152441309313e-08,
+          "apparent_GIII_J_m2": 7.366191298016596e-10,
+          "apparent_total_G_J_m2": 0.019070814889928643,
+          "opening_fit_RMS_fraction": 0.03188217648942843,
+          "signed_difference_fraction_of_energy_derivative": -0.156087223294471
+        },
+        {
+          "r_min_um": 1.0,
+          "r_max_um": 5.0,
+          "fit": "sqrt_r_and_r3over2",
+          "apparent_GI_J_m2": 0.017153988048002985,
+          "apparent_GII_J_m2": 6.879549501362982e-07,
+          "apparent_GIII_J_m2": 1.925569660869899e-08,
+          "apparent_total_G_J_m2": 0.01715469525864973,
+          "opening_fit_RMS_fraction": 0.020621938311928188,
+          "signed_difference_fraction_of_energy_derivative": -0.24087845260824947
+        },
+        {
+          "r_min_um": 2.0,
+          "r_max_um": 5.0,
+          "fit": "sqrt_r",
+          "apparent_GI_J_m2": 0.019678772425343632,
+          "apparent_GII_J_m2": 3.9684434797459496e-08,
+          "apparent_GIII_J_m2": 4.30871392170417e-09,
+          "apparent_total_G_J_m2": 0.01967881641849235,
+          "opening_fit_RMS_fraction": 0.00442612799077454,
+          "signed_difference_fraction_of_energy_derivative": -0.12918222415453529
+        },
+        {
+          "r_min_um": 2.0,
+          "r_max_um": 5.0,
+          "fit": "sqrt_r_and_r3over2",
+          "apparent_GI_J_m2": 0.019306538122104443,
+          "apparent_GII_J_m2": 5.007291940839972e-07,
+          "apparent_GIII_J_m2": 2.434050762867742e-08,
+          "apparent_total_G_J_m2": 0.019307063191806157,
+          "opening_fit_RMS_fraction": 0.0031618178702156412,
+          "signed_difference_fraction_of_energy_derivative": -0.1456328739874202
+        },
+        {
+          "r_min_um": 2.0,
+          "r_max_um": 4.0,
+          "fit": "sqrt_r",
+          "apparent_GI_J_m2": 0.01966300576013634,
+          "apparent_GII_J_m2": 5.679351360086345e-08,
+          "apparent_GIII_J_m2": 5.709481881273856e-09,
+          "apparent_total_G_J_m2": 0.01966306826313182,
+          "opening_fit_RMS_fraction": 0.005011256950917052,
+          "signed_difference_fraction_of_energy_derivative": -0.12987910415651738
+        },
+        {
+          "r_min_um": 2.0,
+          "r_max_um": 4.0,
+          "fit": "sqrt_r_and_r3over2",
+          "apparent_GI_J_m2": 0.019009358768040475,
+          "apparent_GII_J_m2": 9.281556773181188e-07,
+          "apparent_GIII_J_m2": 3.230279164226204e-08,
+          "apparent_total_G_J_m2": 0.019010319226509437,
+          "opening_fit_RMS_fraction": 0.002009649820771467,
+          "signed_difference_fraction_of_energy_derivative": -0.1587642490843708
+        },
+        {
+          "r_min_um": 3.0,
+          "r_max_um": 5.0,
+          "fit": "sqrt_r",
+          "apparent_GI_J_m2": 0.01977608198592787,
+          "apparent_GII_J_m2": 2.4835533759046085e-08,
+          "apparent_GIII_J_m2": 4.666083615988052e-09,
+          "apparent_total_G_J_m2": 0.019776111487545246,
+          "opening_fit_RMS_fraction": 0.0012309040651938435,
+          "signed_difference_fraction_of_energy_derivative": -0.12487676828607375
+        },
+        {
+          "r_min_um": 3.0,
+          "r_max_um": 5.0,
+          "fit": "sqrt_r_and_r3over2",
+          "apparent_GI_J_m2": 0.01987395970861591,
+          "apparent_GII_J_m2": 1.762488524371957e-07,
+          "apparent_GIII_J_m2": 5.25380127770878e-08,
+          "apparent_total_G_J_m2": 0.019874188495481122,
+          "opening_fit_RMS_fraction": 0.000915691980246173,
+          "signed_difference_fraction_of_energy_derivative": -0.12053671042405523
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "mesh_nodes": 481094,
+      "solid_elements": 337544,
+      "reference_absolute_pressure_Pa": 101325.0,
+      "gas_fraction_at_reference": 0.0001,
+      "initial_volume_m3": 2.8691894872187892e-12,
+      "free_volume_strain_per_reference_load": 4.007823697393259e-05,
+      "normalized_shell_and_matrix_volume_compliance_per_Pa": 6.762409109506623e-10,
+      "source_records": [
+        {
+          "path": "v20261115_02/meshes/L2/mesh.npz",
+          "bytes": 19839812,
+          "sha256": "f0c7ef8244cb4088853bc4acae7acbdd9b07071a17ba4b55765f465da9d30262"
+        },
+        {
+          "path": "v20261115_02/condensed_results/L2_A01/solution.npz",
+          "bytes": 26386292,
+          "sha256": "c64b3d29616c7a9fb9beb92c1fda18d65cff3f71e1c22d5310a0408598c143d4"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L2_displacement_A01/input.json",
+          "bytes": 845,
+          "sha256": "2f3723aa1f15543de8ab612fa92d01eb2d8c45d79c61cadc0d65414941e479db"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L2_displacement_A01/execution.json",
+          "bytes": 644,
+          "sha256": "0add798ed186a0b17297e33c8b31f0d321891bfa25b262b497fb16a19463efd3"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L2_displacement_A01/model.inp",
+          "bytes": 73303833,
+          "sha256": "d10cf0af37b495222ec18769be227c074906774306490a55e9f13c96b6d4d0a2"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L2_displacement_A01/model.rst",
+          "bytes": 274006016,
+          "sha256": "4fa31bbbf5d36634f1865d8a5de6c3d9fd850497714a533f435ee167f98b3210"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L2_displacement_A01/displacement.csv",
+          "bytes": 42817381,
+          "sha256": "d25b0c1c27f0db4f6f5e887808b7044b8a9b4654541462c052935a5e60494015"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L2_pressure_A01/input.json",
+          "bytes": 848,
+          "sha256": "251bfa52be51c5761cf1df029e232896b7517bd2843ee9dbdc419c9148a6fe4d"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L2_pressure_A01/execution.json",
+          "bytes": 644,
+          "sha256": "0ad5c9bf27e43d544ca9a8aa371cbe7615cdab3582cc7ed32106e53aef999087"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L2_pressure_A01/model.inp",
+          "bytes": 72511236,
+          "sha256": "d0dc1a3d19fa8acb9cbda882e77dc7b644f80d76db5153f3dc8753e5f050053c"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L2_pressure_A01/model.rst",
+          "bytes": 274071552,
+          "sha256": "0131db765c68c2cca1a64e45952d10b58a19e00849799677c1ce3194ec7f97e1"
+        },
+        {
+          "path": "v20261115_02/condensed_native/L2_pressure_A01/displacement.csv",
+          "bytes": 42817381,
+          "sha256": "7203b30acf141046d5f0e3ba6b90576d58ba0be60c63dad39e40403fbf2d900f"
+        }
+      ],
+      "states": [
+        {
+          "level": 2,
+          "separation_m": 0.0,
+          "pressure_absolute_Pa": 101325.0,
+          "pressure_increment_Pa": 0.0,
+          "cavity_volume_m3": 2.8691894872187892e-12,
+          "cavity_volume_increase_m3": 0.0,
+          "relative_volume_residual": 0.0,
+          "matrix_max_element_mean_stress_principal_Pa": 0.0,
+          "shell_max_element_mean_stress_principal_Pa": 0.0,
+          "solid_strain_energy_J": 0.0,
+          "cavity_stored_energy_J": 0.0,
+          "maximum_common_projected_signed_gap_m": 0.0,
+          "minimum_sampled_common_projected_signed_gap_m": 0.0,
+          "continuum_gap_certificate": true,
+          "minimum_reference_sampling_offset_from_front_m": 3e-08,
+          "central_window_G_J_m2": 0.0
+        },
+        {
+          "level": 2,
+          "separation_m": 1.2500000000000001e-08,
+          "pressure_absolute_Pa": 81796.65772350687,
+          "pressure_increment_Pa": -19528.34227649313,
+          "cavity_volume_m3": 2.869295337162956e-12,
+          "cavity_volume_increase_m3": 1.0584994416629083e-16,
+          "relative_volume_residual": 3.9302328752599536e-19,
+          "matrix_max_element_mean_stress_principal_Pa": 1791151.3764326465,
+          "shell_max_element_mean_stress_principal_Pa": 448502.69991676137,
+          "solid_strain_energy_J": 6.372496849746018e-11,
+          "cavity_stored_energy_J": 1.0811973560255289e-12,
+          "maximum_common_projected_signed_gap_m": 1.0845126636976827e-08,
+          "minimum_sampled_common_projected_signed_gap_m": 4.866280727106483e-11,
+          "continuum_gap_certificate": true,
+          "minimum_reference_sampling_offset_from_front_m": 3e-08,
+          "central_window_G_J_m2": 0.0013969160891998437
+        },
+        {
+          "level": 2,
+          "separation_m": 2.5000000000000002e-08,
+          "pressure_absolute_Pa": 66208.4498559979,
+          "pressure_increment_Pa": -35116.5501440021,
+          "cavity_volume_m3": 2.869408832005362e-12,
+          "cavity_volume_increase_m3": 2.1934478657275845e-16,
+          "relative_volume_residual": 1.3213713977167085e-19,
+          "matrix_max_element_mean_stress_principal_Pa": 3591610.065476941,
+          "shell_max_element_mean_stress_principal_Pa": 898620.6814045715,
+          "solid_strain_energy_J": 2.546163505741662e-10,
+          "cavity_stored_energy_J": 4.228051507321874e-12,
+          "maximum_common_projected_signed_gap_m": 2.1786475662548556e-08,
+          "minimum_sampled_common_projected_signed_gap_m": 9.690851506921295e-11,
+          "continuum_gap_certificate": true,
+          "minimum_reference_sampling_offset_from_front_m": 3e-08,
+          "central_window_G_J_m2": 0.005617613479675452
+        },
+        {
+          "level": 2,
+          "separation_m": 3.7500000000000005e-08,
+          "pressure_absolute_Pa": 54186.43358069796,
+          "pressure_increment_Pa": -47138.56641930204,
+          "cavity_volume_m3": 2.8695292461984804e-12,
+          "cavity_volume_increase_m3": 3.397589796910313e-16,
+          "relative_volume_residual": 2.574980159653073e-19,
+          "matrix_max_element_mean_stress_principal_Pa": 5400493.37873429,
+          "shell_max_element_mean_stress_principal_Pa": 1350200.6460788182,
+          "solid_strain_energy_J": 5.723507010551864e-10,
+          "cavity_stored_energy_J": 9.219454443583967e-12,
+          "maximum_common_projected_signed_gap_m": 3.281487266312277e-08,
+          "minimum_sampled_common_projected_signed_gap_m": 1.4454673836274532e-10,
+          "continuum_gap_certificate": true,
+          "minimum_reference_sampling_offset_from_front_m": 3e-08,
+          "central_window_G_J_m2": 0.01270291569794839
+        },
+        {
+          "level": 2,
+          "separation_m": 5.0000000000000004e-08,
+          "pressure_absolute_Pa": 45064.94364228693,
+          "pressure_increment_Pa": -56260.05635771307,
+          "cavity_volume_m3": 2.869655288176437e-12,
+          "cavity_volume_increase_m3": 4.658009576477875e-16,
+          "relative_volume_residual": 2.0328790734103208e-20,
+          "matrix_max_element_mean_stress_principal_Pa": 7216229.274921866,
+          "shell_max_element_mean_stress_principal_Pa": 1802969.70151535,
+          "solid_strain_energy_J": 1.0167506999934912e-09,
+          "cavity_stored_energy_J": 1.5766134356582642e-11,
+          "maximum_common_projected_signed_gap_m": 4.391401146157277e-08,
+          "minimum_sampled_common_projected_signed_gap_m": 1.9140981217183934e-10,
+          "continuum_gap_certificate": true,
+          "minimum_reference_sampling_offset_from_front_m": 3e-08,
+          "central_window_G_J_m2": 0.022683660510659984
+        }
+      ],
+      "terminal_opening_fit": [
+        {
+          "r_min_um": 0.5,
+          "r_max_um": 5.0,
+          "fit": "sqrt_r",
+          "apparent_GI_J_m2": 0.01919593716326775,
+          "apparent_GII_J_m2": 8.537069078555521e-08,
+          "apparent_GIII_J_m2": 6.310561268580631e-09,
+          "apparent_total_G_J_m2": 0.0191960288445198,
+          "opening_fit_RMS_fraction": 0.05960352407650426,
+          "signed_difference_fraction_of_energy_derivative": -0.15375083155124813
+        },
+        {
+          "r_min_um": 0.5,
+          "r_max_um": 5.0,
+          "fit": "sqrt_r_and_r3over2",
+          "apparent_GI_J_m2": 0.01685230511672188,
+          "apparent_GII_J_m2": 7.918524535626119e-07,
+          "apparent_GIII_J_m2": 4.816792721366877e-08,
+          "apparent_total_G_J_m2": 0.016853145137102656,
+          "opening_fit_RMS_fraction": 0.045241783651356095,
+          "signed_difference_fraction_of_energy_derivative": -0.2570359122954309
+        },
+        {
+          "r_min_um": 1.0,
+          "r_max_um": 5.0,
+          "fit": "sqrt_r",
+          "apparent_GI_J_m2": 0.020221232860738767,
+          "apparent_GII_J_m2": 2.3019147066734854e-08,
+          "apparent_GIII_J_m2": 2.3013307312131585e-09,
+          "apparent_total_G_J_m2": 0.020221258181216565,
+          "opening_fit_RMS_fraction": 0.010015556106977014,
+          "signed_difference_fraction_of_energy_derivative": -0.10855401086108807
+        },
+        {
+          "r_min_um": 1.0,
+          "r_max_um": 5.0,
+          "fit": "sqrt_r_and_r3over2",
+          "apparent_GI_J_m2": 0.019731598252992477,
+          "apparent_GII_J_m2": 3.2031367992164045e-07,
+          "apparent_GIII_J_m2": 2.3940509038646333e-08,
+          "apparent_total_G_J_m2": 0.019731942507181435,
+          "opening_fit_RMS_fraction": 0.00818867394166821,
+          "signed_difference_fraction_of_energy_derivative": -0.13012529446433108
+        },
+        {
+          "r_min_um": 2.0,
+          "r_max_um": 5.0,
+          "fit": "sqrt_r",
+          "apparent_GI_J_m2": 0.020415461086459308,
+          "apparent_GII_J_m2": 4.350108354514633e-09,
+          "apparent_GIII_J_m2": 8.811460306812585e-10,
+          "apparent_total_G_J_m2": 0.020415466317713692,
+          "opening_fit_RMS_fraction": 0.0032260747185120634,
+          "signed_difference_fraction_of_energy_derivative": -0.09999242370429473
+        },
+        {
+          "r_min_um": 2.0,
+          "r_max_um": 5.0,
+          "fit": "sqrt_r_and_r3over2",
+          "apparent_GI_J_m2": 0.020623593628988007,
+          "apparent_GII_J_m2": 5.9152913862297416e-08,
+          "apparent_GIII_J_m2": 1.495401959177865e-08,
+          "apparent_total_G_J_m2": 0.02062366773592146,
+          "opening_fit_RMS_fraction": 0.0027212039580798305,
+          "signed_difference_fraction_of_energy_derivative": -0.09081394838238066
+        },
+        {
+          "r_min_um": 2.0,
+          "r_max_um": 4.0,
+          "fit": "sqrt_r",
+          "apparent_GI_J_m2": 0.02047833620467304,
+          "apparent_GII_J_m2": 6.452910930629048e-09,
+          "apparent_GIII_J_m2": 1.6063053719648932e-09,
+          "apparent_total_G_J_m2": 0.020478344263889343,
+          "opening_fit_RMS_fraction": 0.00205019065740876,
+          "signed_difference_fraction_of_energy_derivative": -0.09722047487592544
+        },
+        {
+          "r_min_um": 2.0,
+          "r_max_um": 4.0,
+          "fit": "sqrt_r_and_r3over2",
+          "apparent_GI_J_m2": 0.020357781882836264,
+          "apparent_GII_J_m2": 1.1683174736241418e-07,
+          "apparent_GIII_J_m2": 2.1501720838456983e-08,
+          "apparent_total_G_J_m2": 0.020357920216304465,
+          "opening_fit_RMS_fraction": 0.0018005974618882767,
+          "signed_difference_fraction_of_energy_derivative": -0.10252932031241424
+        },
+        {
+          "r_min_um": 3.0,
+          "r_max_um": 5.0,
+          "fit": "sqrt_r",
+          "apparent_GI_J_m2": 0.020425296502251982,
+          "apparent_GII_J_m2": 2.6092123845265567e-09,
+          "apparent_GIII_J_m2": 3.0355285430458006e-10,
+          "apparent_total_G_J_m2": 0.02042529941501722,
+          "opening_fit_RMS_fraction": 0.003629676088590027,
+          "signed_difference_fraction_of_energy_derivative": -0.09955893558632078
+        },
+        {
+          "r_min_um": 3.0,
+          "r_max_um": 5.0,
+          "fit": "sqrt_r_and_r3over2",
+          "apparent_GI_J_m2": 0.021142676909536275,
+          "apparent_GII_J_m2": 4.022627306413736e-08,
+          "apparent_GIII_J_m2": 1.4251913161804525e-08,
+          "apparent_total_G_J_m2": 0.0211427313877225,
+          "opening_fit_RMS_fraction": 0.000711662700265913,
+          "signed_difference_fraction_of_energy_derivative": -0.06793123720985583
+        }
+      ]
+    }
+  ]
+}

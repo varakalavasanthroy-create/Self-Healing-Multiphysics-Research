@@ -1,0 +1,35 @@
+{
+  "study_id": "controlled_three_grid_20261116_02",
+  "prefect_id": "b8ee1c77-4f92-4d1c-9f33-215452a5a51a",
+  "status": "WAITING_FOR_APPLICATION_EXIT_OR_RESOURCES",
+  "started_utc": "2026-11-16T02:35:09.291963+00:00",
+  "case_results": [],
+  "physical_validation": "NOT_ESTABLISHED",
+  "original_4um_gate": "FAILED_UNCHANGED",
+  "force_terminate_allowed": false,
+  "native_adapter_changes": [
+    "New output root only",
+    "Admit reviewed level3 mesh",
+    "Extend bounded steps5000->6000 solely to reach9us at common1.5ns below finest capillary screen",
+    "Read/assert native angle units without changing its intended value",
+    "Add diagnostic phase face-flux sampling each time step; no evolved field edits"
+  ],
+  "updated_utc": "2026-11-16T02:43:55.902995+00:00",
+  "current_case": "CFD01_L1_A01",
+  "preflight": {
+    "applications": [
+      {
+        "pid": 3888,
+        "name": "MATLAB.exe"
+      },
+      {
+        "pid": 36816,
+        "name": "MATLAB.exe"
+      }
+    ],
+    "ram_available_GiB": 16.315536499023438,
+    "disk_available_GiB": 22.150146484375,
+    "cpu_percent": 10.3,
+    "license": "Native checkout must succeed at launch; installed product alone is not entitlement"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "call": {
+    "name": "evaluate_matlab_code",
+    "arguments": {
+      "project_path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v01",
+      "code": "\nt = readtable('PRISM_MECHANICAL_CONTACT_PAIRS.csv');\nprism_L2 = sqrt(sum(t.area_m2.*(t.opening_nm-t.reference_open_nm).^2) / sum(t.area_m2.*t.reference_open_nm.^2));\ndelta_from_archived_L2 = sqrt(sum(t.area_m2.*(t.opening_nm-t.old_native_open_nm).^2) / sum(t.area_m2.*t.old_native_open_nm.^2));\nE = 3400; nu = 0.35; R = 1; a = 0.02; Es = E/(1-nu^2);\nF = 4*Es*a^3/(3*R); pmax = 3*F/(2*pi*a^2);\nfprintf('MATLAB_VERSION=%s\\n',version); fprintf('PRISM_L2=%.16g\\nH3_DELTA_L2=%.16g\\nHERTZ_FORCE_N=%.16g\\nHERTZ_PMAX_MPa=%.16g\\n',prism_L2,delta_from_archived_L2,F,pmax);\nfprintf('OPTIMIZATION_LICENSE=%d\\nGLOBAL_OPTIMIZATION_LICENSE=%d\\n',license('test','Optimization_Toolbox'),license('test','GADS_Toolbox'));\n"
+    }
+  },
+  "result": {
+    "_meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "MATLAB_VERSION=26.1.0.3346908 (R2026a) Update 5\nPRISM_L2=0.02152042881870906\nH3_DELTA_L2=7.613014712295745e-09\nHERTZ_FORCE_N=0.041329534662868\nHERTZ_PMAX_MPa=49.33349802962454\nOPTIMIZATION_LICENSE=1\nGLOBAL_OPTIMIZATION_LICENSE=1\n",
+        "annotations": null,
+        "_meta": null
+      }
+    ],
+    "structuredContent": null,
+    "isError": false,
+    "resultType": "complete"
+  },
+  "protocol": "2025-11-25"
+}

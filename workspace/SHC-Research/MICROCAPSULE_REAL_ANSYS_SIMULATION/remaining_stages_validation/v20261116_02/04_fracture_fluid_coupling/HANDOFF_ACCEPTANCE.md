@@ -1,0 +1,4 @@
+# Sequential handoff — BLOCKED
+The existing CFD opening is PRESCRIBED_PRE_RUPTURED, not an output of crack-triggered shell failure. No fully coupled or one-way executed chain is claimed.
+
+An admissible future transfer must record immutable structural run/results SHA256, material/formulation IDs, verified fracture law and mesh, physical load/time, coordinate frame, length units, deformed surfaces, aperture extraction method, new opening topology, liquid inventory and mapping uncertainty. Acceptance requires connected positive-volume void geometry, no solid/fluid overlap, original liquid inventory preserved and surface/volume mapping error assessed. A2D depth convention cannot be silently imported as3D cavity geometry. Flow cases may remain independent prescribed-opening demonstrations until that gate passes.

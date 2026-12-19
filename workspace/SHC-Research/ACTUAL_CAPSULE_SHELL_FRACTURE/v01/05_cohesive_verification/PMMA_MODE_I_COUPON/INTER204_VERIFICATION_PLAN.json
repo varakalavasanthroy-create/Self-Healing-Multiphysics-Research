@@ -1,0 +1,98 @@
+{
+  "scope": "Kinematic pure Mode I coupon for the conditional bulk PMMA law only.",
+  "label": "Conditional bulk PMMA INTER204 pure Mode I coupon",
+  "matrix_E_Pa": 2450000000.0,
+  "matrix_nu": 0.4,
+  "conditional_KIc_Pa_sqrt_m": 1620000.0,
+  "conditional_normal_traction_Pa": 53500000.0,
+  "normal_energy_J_per_m2": 899.7942857142857,
+  "initial_to_final_opening_ratio": 1e-05,
+  "peak_opening_m": 3.363716955941255e-10,
+  "final_opening_m": 3.363716955941255e-05,
+  "interface_area_m2": 8.000000000000001e-10,
+  "tangential_placeholders": "Same initial stiffness and complete opening scale in a negative-C3 Mode I Card. No tangential jump imposed.",
+  "native_load_knots_time_s_and_opening_m": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.2,
+      1.6818584779706276e-10
+    ],
+    [
+      0.3,
+      3.363716955941255e-10
+    ],
+    [
+      0.4,
+      8.409292389853137e-06
+    ],
+    [
+      0.55,
+      1.6818584779706274e-05
+    ],
+    [
+      0.65,
+      8.409292389853137e-06
+    ],
+    [
+      0.75,
+      1.6818584779706274e-05
+    ],
+    [
+      0.9,
+      3.363716955941255e-05
+    ],
+    [
+      1.0,
+      3.700088651535381e-05
+    ]
+  ],
+  "native_substeps": 40,
+  "frozen_verification": {
+    "max_normal_reaction_error_over_peak": 0.005,
+    "max_force_balance_error_over_peak": 5e-05,
+    "max_relative_total_energy_error": 0.005,
+    "max_tangential_reaction_over_peak": 5e-05,
+    "max_opening_error_m": 1e-11,
+    "expected_complete_substeps": 40
+  },
+  "hashes": {
+    "inter204_support.cdb": "3b0027d358c4deea0eae092bd6989cac12bd05eac1ad3fb612dd0e49a2fc58b9",
+    "inter204_mode_I.inp": "7ae78d3f531847c4c85db4a68cf629f7b922357cbe898cb5dfc41c2191254235"
+  },
+  "first_attempt_cdb_sha256": "070fd38b5bb4242a496756173ac2cacf3757e81a7191583d99c908eb35456f5f",
+  "first_attempt_blocked_file_rejection": "../INTER204_VERIFICATION/WORKBENCH_CONFIGURATION.log",
+  "physics_class": "CONDITIONAL_BULK_PMMA_CONSTITUTIVE_VERIFICATION",
+  "plane_stress_Gc_comparator_J_per_m2": 1071.1836734693877,
+  "initial_normal_stiffness_Pa_per_m": 1.5905024323019862e+17,
+  "offline_discrete_work_per_area_J_per_m2": 899.7942857142857,
+  "cohesive_input_parameters": [
+    53500000.0,
+    3.363716955941255e-05,
+    -53500000.0,
+    3.363716955941255e-05,
+    1e-05
+  ],
+  "bulk_pmma_source": {
+    "publication": "Talebi et al., Polymers 2023, 15(11), 2454",
+    "doi": "10.3390/polym15112454",
+    "url": "https://www.mdpi.com/2073-4360/15/11/2454",
+    "experimental_temperature": "Room temperature. Exact value not reported.",
+    "loading_rate": "Not identified in the paper.",
+    "property_uncertainty": {
+      "E_standard_deviation_Pa": 50000000.0,
+      "nu_standard_deviation": 0.003,
+      "UTS_standard_deviation_Pa": 610000.0,
+      "KI_uncertainty": null
+    },
+    "source_scope": "Table 4 bulk tensile averages from three specimens. Section 3.2 used average measured fracture load of four 8 mm thick sharpened samples and a contour integral simulation to infer the Mode I toughness.",
+    "parameter_limits": "Bulk tensile strength sets a conditional numerical peak. Plane-strain LEFM is a stated conversion. Initial stiffness is numerical. No qualification for the thin manufactured PMMA shell or epoxy-PMMA interface follows."
+  },
+  "ansys_exact_bilinear_law_reference": "https://ansyshelp.ansys.com/public/Views/Secured/corp/v261/en/ans_mat/cozonemats.html",
+  "source_file_sha256": {
+    "multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11\\INTER204_VERIFICATION_02\\inter204_support.cdb": "93a3027797b77b8aa0f9f20f91ea77e1834e9b57edc91fd1bca896dbf82ec7e6",
+    "multiphysics\\WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11\\INTER204_VERIFICATION_02\\inter204_mode_I.inp": "cba0959a2cca187832ee0b14940e48092a06cc31887e7eb0b9fb0d2f6ba7e478"
+  }
+}

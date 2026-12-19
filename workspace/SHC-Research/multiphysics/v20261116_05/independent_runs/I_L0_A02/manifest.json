@@ -1,0 +1,55 @@
+{
+  "source": [
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_04\\HOMOGENEOUS_BENCHMARK\\I_L0_A02\\crack.inp",
+      "relative_to_workspace": "multiphysics/v20261116_04/HOMOGENEOUS_BENCHMARK/I_L0_A02/crack.inp",
+      "sha256": "88efa378f917723ad68cea29bc24b87842e7c1135698939ad0ad5a819aa5b87c",
+      "bytes": 264406
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_04\\HOMOGENEOUS_BENCHMARK\\I_L0_A02\\crack.rst",
+      "relative_to_workspace": "multiphysics/v20261116_04/HOMOGENEOUS_BENCHMARK/I_L0_A02/crack.rst",
+      "sha256": "7d9f20c511b0a5d96d89e03d642df7a437d8c8f43a5f81f54cffabf88109a09b",
+      "bytes": 1114112
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_04\\HOMOGENEOUS_BENCHMARK\\I_L0_A02\\solver.out",
+      "relative_to_workspace": "multiphysics/v20261116_04/HOMOGENEOUS_BENCHMARK/I_L0_A02/solver.out",
+      "sha256": "e44948a71366d742af4769b396bbe61f1e8ca064f6f0a36de6935d7edba92e62",
+      "bytes": 475505
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_04\\HOMOGENEOUS_BENCHMARK\\I_L0_A02\\crack.err",
+      "relative_to_workspace": "multiphysics/v20261116_04/HOMOGENEOUS_BENCHMARK/I_L0_A02/crack.err",
+      "sha256": "6cc9de395c2759d8764ef7ed2d18f12a1a97078c62eebc7dacf9fdb622f84f58",
+      "bytes": 138120
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_04\\HOMOGENEOUS_BENCHMARK\\I_L0_A02\\stress.csv",
+      "relative_to_workspace": "multiphysics/v20261116_04/HOMOGENEOUS_BENCHMARK/I_L0_A02/stress.csv",
+      "sha256": "3128fdc3fda32f70ffeb8d611b52d7601b2da71187cb83bb8a14bd0c27f784cf",
+      "bytes": 95292
+    },
+    {
+      "path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\v20261116_04\\HOMOGENEOUS_BENCHMARK\\I_L0_A02\\fracture.csv",
+      "relative_to_workspace": "multiphysics/v20261116_04/HOMOGENEOUS_BENCHMARK/I_L0_A02/fracture.csv",
+      "sha256": "58b60d4f4c527102ee6f0e08bc21a2b9393701fa8433dc41458098bc43284f46",
+      "bytes": 2011
+    }
+  ],
+  "export_sha256": "a2fb08e629242f843e1fd180ffb775612fc53b0d76b487a8c0aa24092764ecff",
+  "provenance": "DIRECT_NATIVE_RST_GEOMETRY_DISPLACEMENTS_AND_STORED_ELEMENT_RECORDS",
+  "reconstructed_fields": "Ordinary isoparametric nodal gradient; not inaccessible enhanced strain",
+  "E_Pa": 3400000000.0,
+  "nu": 0.35,
+  "stress_order": "xx,yy,zz,xy,yz,xz; tensors use physical shear; EEL raw stored engineering shear not silently reinterpreted",
+  "ENG_schema": "0=volume_m3,1=SENE_J; independently checked against native postprocessing and half reaction work in this stage",
+  "gauss_point_status": "No raw native Gauss-point stress coordinates retrieved: ENS/EEL are stored element-node outputs, not claimed Gauss data",
+  "native_energy_J": 3.978910899604671e-05,
+  "half_reaction_work_J": 3.9789113370536843e-05,
+  "half_work_error": 1.0994189736379667e-07,
+  "keyopt_2": 2,
+  "element_family": "SOLID185",
+  "native_field_unit_flag": "User Defined; deck SI",
+  "warnings": 490
+}

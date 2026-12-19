@@ -1,0 +1,142 @@
+{
+  "pressure_outlet": {
+    "crack_exit": {
+      "name": "crack_exit",
+      "phase": {
+        "mixture": {
+          "momentum": {
+            "pressure_spec": "Gauge Pressure",
+            "gauge_pressure": {
+              "option": "value",
+              "value": 0
+            },
+            "pressure_profile_multiplier": 1.0,
+            "backflow_dir_spec_method": "From Neighboring Cell",
+            "backflow_pressure_spec": "Total Pressure"
+          },
+          "multiphase": {}
+        },
+        "phase-1": {
+          "momentum": {},
+          "multiphase": {}
+        },
+        "phase-2": {
+          "momentum": {},
+          "multiphase": {
+            "volume_frac_spec_method": "Backflow Volume Fraction",
+            "backflow_volume_fraction": {
+              "option": "value",
+              "value": 0
+            }
+          }
+        }
+      }
+    },
+    "gas_vent": {
+      "name": "gas_vent",
+      "phase": {
+        "mixture": {
+          "momentum": {
+            "pressure_spec": "Gauge Pressure",
+            "gauge_pressure": {
+              "option": "value",
+              "value": 0
+            },
+            "pressure_profile_multiplier": 1.0,
+            "backflow_dir_spec_method": "From Neighboring Cell",
+            "backflow_pressure_spec": "Total Pressure"
+          },
+          "multiphase": {}
+        },
+        "phase-1": {
+          "momentum": {},
+          "multiphase": {}
+        },
+        "phase-2": {
+          "momentum": {},
+          "multiphase": {
+            "volume_frac_spec_method": "Backflow Volume Fraction",
+            "backflow_volume_fraction": {
+              "option": "value",
+              "value": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "wall": {
+    "solid_wall": {
+      "name": "solid_wall",
+      "phase": {
+        "mixture": {
+          "momentum": {
+            "wall_motion": "Stationary Wall",
+            "shear_condition": "No Slip"
+          },
+          "multiphase": {
+            "contact_angles": {
+              "phase-2-phase-1": {
+                "option": "value",
+                "value": 1.047197551196598
+              }
+            }
+          }
+        },
+        "phase-1": {
+          "momentum": {},
+          "multiphase": {}
+        },
+        "phase-2": {
+          "momentum": {},
+          "multiphase": {}
+        }
+      }
+    }
+  },
+  "non_reflecting_bc": {
+    "general_nrbc": {
+      "sigma": 0.15,
+      "sigma2": 5.0
+    },
+    "turbo_specific_nrbc": {
+      "enable": false
+    }
+  },
+  "perforated_wall": {
+    "setup_method": "None",
+    "model_setup": {
+      "ninjections": 1,
+      "urf": 1,
+      "injection": [
+        {
+          "injection_thread": false,
+          "coupled": true,
+          "extraction_thread": false,
+          "uniform": "Uniform",
+          "static": "Dynamic",
+          "formulation": "Incompressible",
+          "dynamic_setup": {
+            "method": ""
+          }
+        }
+      ]
+    }
+  },
+  "settings": {
+    "mass_flow": true,
+    "pressure_outlet": {
+      "blending_factor": 0.0,
+      "bin_count": 65,
+      "average_pressure": false
+    },
+    "target_mass_flow_rate_settings": {
+      "under_relaxation_factor": 0.05,
+      "verbosity": false
+    },
+    "advanced": {
+      "delay_model_change_update": false,
+      "batch_thread_update": false
+    }
+  }
+}

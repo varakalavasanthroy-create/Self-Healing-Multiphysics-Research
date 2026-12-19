@@ -1,0 +1,43 @@
+{
+  "prefect_id": "b42ad1f0-8a9e-4d30-9485-40ce6c02f8da",
+  "status": "GENERATED_REQUIRES_MESH_REVIEW",
+  "case_id": "CFD03",
+  "cells": 13619,
+  "minSICN": 0.7726988663000691,
+  "min_edge_m": 8.046045469722318e-07,
+  "connected_components": 1,
+  "STEP_roundtrip_passed": true,
+  "curve_definition": {
+    "type": "quadratic_Bezier_piecewise_linear_CAD_approximation_40_segments",
+    "control_points_mm": [
+      [
+        0.115,
+        0
+      ],
+      [
+        0.2,
+        0
+      ],
+      [
+        0.29,
+        0.04
+      ]
+    ],
+    "straight_neck_mm": [
+      [
+        0.085,
+        0
+      ],
+      [
+        0.115,
+        0
+      ]
+    ],
+    "aperture_definition": "vertical gap10um, not normal offset",
+    "reason": "Replace segmented path causing25.7nm sliver edge; geometric demonstration revision, not a fit to flow outputs"
+  },
+  "capillary_screening_dt_s": 2.835761204630541e-08,
+  "old_L0_preserved": true,
+  "solver_run_executed": false,
+  "rupture_computed": false
+}

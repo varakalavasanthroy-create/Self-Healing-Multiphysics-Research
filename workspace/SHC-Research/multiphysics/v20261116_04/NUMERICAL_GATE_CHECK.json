@@ -1,0 +1,27 @@
+{
+  "utc": "2026-11-16T07:15:51.357571+00:00",
+  "reference_and_mesh_change_screen": "PASS",
+  "per_family_mesh_changes": [
+    {
+      "family": "I_II_III",
+      "finest_middle_K_change": 0.0006719970950698123,
+      "finest_middle_J_change": 0.0021487281665080182
+    },
+    {
+      "family": "I",
+      "finest_middle_K_change": 0.0011639331112016805,
+      "finest_middle_J_change": 0.0025453634490356647
+    },
+    {
+      "family": "II",
+      "finest_middle_K_change": 0.0010942139310462806,
+      "finest_middle_J_change": 0.0019757758434445494
+    },
+    {
+      "family": "III",
+      "finest_middle_K_change": 0.0010306306653493863,
+      "finest_middle_J_change": 0.0020029271130286297
+    }
+  ],
+  "definition": "Unchanged prospective criteria; native domain membership remains separately BLOCKED"
+}

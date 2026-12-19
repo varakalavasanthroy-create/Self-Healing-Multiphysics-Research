@@ -1,0 +1,47 @@
+{
+  "sealed_files_checked": 68,
+  "full_native_files_checked": 42,
+  "six_regressions_exit": 0,
+  "zip_crc": "PASS",
+  "excluded_native_files": [
+    {
+      "path": "HOMOGENEOUS_CONTACT_BENCHMARK\\compression_s1_fkn1\\crack.db",
+      "bytes": 3080192,
+      "sha256": "c4e2dc591aeba421f783ce7f1ffa9b985a91b84ebf24be5b66a07d160a70c99a",
+      "provenance": "NATIVE_CONTACT_ATTEMPT_INPUT_OUTPUT"
+    },
+    {
+      "path": "HOMOGENEOUS_CONTACT_BENCHMARK\\compression_s1_fkn1\\crack.esav",
+      "bytes": 7733248,
+      "sha256": "daf80fe8d5b5f05bdcff111cd44107562289194826b958a87e68f3c59e1184e9",
+      "provenance": "NATIVE_CONTACT_ATTEMPT_INPUT_OUTPUT"
+    },
+    {
+      "path": "HOMOGENEOUS_CONTACT_BENCHMARK\\compression_s1_fkn1\\crack.full",
+      "bytes": 655360,
+      "sha256": "2b41b025574297a4d41999bf0f677cee3afcf44adbf23d0d6b1dcb11b49ff0cb",
+      "provenance": "NATIVE_CONTACT_ATTEMPT_INPUT_OUTPUT"
+    },
+    {
+      "path": "HOMOGENEOUS_CONTACT_BENCHMARK\\opening_s1_fkn1\\crack.db",
+      "bytes": 3080192,
+      "sha256": "9a3097ece152266ce2f8f860256f8cedac47757fa87798ad517962e980f8f558",
+      "provenance": "NATIVE_CONTACT_ATTEMPT_INPUT_OUTPUT"
+    },
+    {
+      "path": "HOMOGENEOUS_CONTACT_BENCHMARK\\opening_s1_fkn1\\crack.esav",
+      "bytes": 7733248,
+      "sha256": "1cf3d64e586ca662986988fafd1b8c66e7ce9a71e8f1f758fe32d166a86f6d2b",
+      "provenance": "NATIVE_CONTACT_ATTEMPT_INPUT_OUTPUT"
+    },
+    {
+      "path": "HOMOGENEOUS_CONTACT_BENCHMARK\\opening_s1_fkn1\\crack.full",
+      "bytes": 655360,
+      "sha256": "85ef4b5dcda5facf5c5b536371e40379992996f952619082207f679eafcbe8f7",
+      "provenance": "NATIVE_CONTACT_ATTEMPT_INPUT_OUTPUT"
+    }
+  ],
+  "zip_scope": "Field extraction/input replay; NOT complete native workspace archive. DB needed only for saved-database replay; ESAV/FULL for applicable native restart tasks; all optional for RST field postprocessing.",
+  "solver_executable_exists": true,
+  "POSIX_execution": "UNTESTED; portable modules do not import msvcrt"
+}

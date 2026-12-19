@@ -1,0 +1,170 @@
+{
+  "mechanical": {
+    "responded": true,
+    "protocol": "2025-11-25",
+    "tools": [
+      {
+        "name": "get_guidelines_for",
+        "description": "Get Mechanical workflow guidance, scripting examples, and execution notes.\n\nTopics:\nworkflow, geometry, materials, meshing, analysis_setup, boundary_conditions,\nsolution, postprocessing, named_selections, general. Bundled text with official\nreference links; no network requests. Use describe_api for version-matched help."
+      },
+      {
+        "name": "check_mechanical_status",
+        "description": "Check Mechanical status and non-sensitive MCP session diagnostics.\n\nThis tool retrieves comprehensive information from the connected Mechanical\ninstance including version, project directory, and connection status.\nOwnership, transport, pending operations, and persistent Python diagnostics\nare included even when Mechanical is disconnected. Replaces the former\n``get_session_diagnostics`` tool."
+      },
+      {
+        "name": "check_mechanical_installed",
+        "description": "Check if Mechanical is installed on the system.\n\nThis tool checks whether Ansys Mechanical is properly installed and\navailable on the system by inspecting standard installation paths.\n\n.. note::\n\n   When PyMechanical-MCP runs inside a Docker container, the host\n   filesystem is not accessible.  In this case, the tool probes the\n   configured gRPC endpoint instead and reports whether a Mechanical\n   server is reachable."
+      },
+      {
+        "name": "launch_mechanical",
+        "description": "Launch a new Mechanical instance.\n\nThis tool starts a new Mechanical instance using PyMechanical's ``launch_mechanical``\nfunction. The launched instance will be automatically connected and stored in\nthe context for subsequent operations. Once connected, additional tools become\navailable to interact with it (including ``run_python_script``, ``screenshot``,\nand ``save_project``).\n\nIt always starts a new process; use ``connect_to_mechanical`` to attach to a\nrunning instance. Launching is refused when the server's environment sets\n``PYMECHANICAL_START_INSTANCE=false``. If the request is cancelled, the launch\ncontinues and is recorded when it finishes; a launch that does not finish within\nthe start timeout plus a grace period is stopped."
+      },
+      {
+        "name": "connect_to_mechanical",
+        "description": "Connect to an existing Mechanical instance.\n\nThis tool establishes a connection to a running Mechanical instance using the\nprovided port and IP address. The connection is stored for subsequent\noperations and can be closed using the ``disconnect_from_mechanical`` tool. Once\nconnected, additional tools become available to interact with it\n(including ``run_python_script``, ``screenshot``, and ``save_project``)."
+      },
+      {
+        "name": "list_mechanical_instances",
+        "description": "List all Mechanical instances running on the local machine.\n\nThis tool discovers Mechanical instances running on the machine by\nscanning for active gRPC servers and their associated metadata.\n\n.. note::\n\n   When the MCP server runs inside a Docker container, host process\n   scanning is not available.  In this case, the tool probes the\n   configured gRPC endpoint and reports its reachability."
+      }
+    ]
+  },
+  "fluent": {
+    "responded": true,
+    "protocol": "2025-11-25",
+    "tools": [
+      {
+        "name": "session_status",
+        "description": "Report whether the solve leaf has an active backend. Safe to call before `connect`. Returns the connected endpoint, backend kind, and the list of tools available in the current state."
+      },
+      {
+        "name": "connect",
+        "description": "Connect the solve leaf to a backend. Available backend kinds: ['pyfluent']. Pass `backend_kind` to choose, or omit it to auto-select. Backend-specific options (url/token/ip/port/...) go in `connect_kwargs` as a dict and are forwarded to the backend."
+      },
+      {
+        "name": "disconnect",
+        "description": "Disconnect the solve leaf's active backend."
+      },
+      {
+        "name": "list_named_objects",
+        "description": "Return a mapping of named-object collection paths to the names of the objects currently defined. Cached briefly to keep follow-up tool calls fast. Supports pagination: pass `limit` (>=1) and optional `offset` to slice the names of each collection; the response then includes a `_pagination` envelope with the original totals so the caller can request more if needed."
+      },
+      {
+        "name": "find_named_object",
+        "description": "Resolve a symbolic name (e.g. 'inlet-1') across every named-object collection. Returns a list of {collection_path, name, exact} matches sorted with exact matches first. Use this BEFORE generating code so you know which collection (wall, velocity_inlet, fluid_zone, ...) the user actually meant; if multiple matches exist, ask a follow-up question."
+      },
+      {
+        "name": "select_named_objects",
+        "description": "Expand a glob pattern over a single named-object collection and return the matching names. Use this instead of hand-curating a long list when the user asks for 'all walls', 'all inlets', 'every fluid zone', etc. \u2014 it makes the selection reproducible and survives mesh re-numbering. Arguments: `collection` is the dotted path of the named-object family (e.g. 'setup.boundary_conditions.wall'); `pattern` is a Unix-shell-style glob (default `*`); `include_shadows` defaults to `true` for thermal wall families and is silently ignored for non-wall collections; `exclude` is an optional list of glob patterns to subtract from the result."
+      },
+      {
+        "name": "find_api",
+        "description": "Retrieve candidate Fluent settings APIs for a query from the bundled Fluent API catalog. Returns ranked hits as {path, kind, score, ...}. Use this to locate the dotted settings path that implements a property (e.g. query 'temperature wall' returns wall.thermal.temperature variants). Optional filters: `kinds` (Parameter, Command, Object, Group) and `under` (path prefix to scope the search)."
+      },
+      {
+        "name": "get_state",
+        "description": "Return the current state of the requested settings paths. If `paths` is omitted, returns the global Fluids state summary. FAST PATH: pass `key` together with a single collection path in `paths` (e.g. paths=['setup.boundary_conditions.wall'], key='outer-wall') to fetch JUST that one named-object slice without dumping every sibling \u2014 saves substantial prompt tokens on big cases."
+      },
+      {
+        "name": "get_targeted_context",
+        "description": "Fetch active-status, state, named-objects, child-names, and allowed values for a focused set of paths in a single call. Use this for fast disambiguation before generating code."
+      },
+      {
+        "name": "get_help",
+        "description": "Return docstring + child names + allowed values for a specific Fluent settings path. Use this to confirm semantics of an ambiguous parameter (e.g. 'turbulent_intensity' vs 'intensity') before emitting code."
+      },
+      {
+        "name": "solver_status",
+        "description": "Return solver readiness summary: initialized, iterations, residuals, solver_mode (steady|transient). Use this before deciding whether to emit run_calculation.iterate(...)."
+      },
+      {
+        "name": "run_code",
+        "description": "Execute Python code against the connected PyFluent solver session. The code runs with `solver` (and `session` alias) pre-injected in scope \u2014 use `solver.settings.<path>` to read or mutate the model. Returns stdout, stderr, and any `__return__` value. Prefer `get_state` / `get_targeted_context` for read-only queries."
+      },
+      {
+        "name": "validate_code",
+        "description": "Dry-run / validate the generated code without applying side effects. Returns parse / type / semantic feedback for callers."
+      },
+      {
+        "name": "screenshot",
+        "description": "Capture a PNG screenshot of the current model view. Returns `{format: 'png', data: <base64>}`."
+      },
+      {
+        "name": "summarize_setup",
+        "description": "Return the full solver setup summary \u2014 models, materials, boundary conditions, solver settings, discretization schemes, and limits \u2014 in a single call. Equivalent to Fluent's Report > Summary. Use this FIRST when the user asks 'show me my setup' or 'what is configured?'. Read-only."
+      },
+      {
+        "name": "simulation_report",
+        "description": "Generate or export a rich simulation report from the connected solver session. Actions:\n  \u2022 generate \u2014 create a named simulation report.\n  \u2022 export_html \u2014 export an existing report as HTML.\n  \u2022 export_pdf \u2014 export as PDF.\n  \u2022 export_pptx \u2014 export as PowerPoint.\n  \u2022 list \u2014 list previously generated reports.\nReturns the output path or report list."
+      },
+      {
+        "name": "mesh_quality",
+        "description": "Return live mesh quality metrics (skewness, orthogonal quality, aspect-ratio histograms) for the connected Fluent solver. When ``include_check`` is true the response also embeds the output of Fluent's ``mesh.check()`` command. Use this tool whenever the user asks 'show mesh quality', 'skewness', 'orthogonal quality', 'aspect ratio', or 'check mesh' \u2014 never route those intents through ``query_reports``."
+      },
+      {
+        "name": "list_fields",
+        "description": "Enumerate the scalar / vector fields available in the loaded Fluent case (pressure, temperature, velocity-magnitude, wall-shear, \u2026). Optional ``scope`` filters to cell/node/face domains (default 'any'). Returns a flat list ready to use in a report-definition, contour, vector, or one-shot integral. Requires a live session."
+      },
+      {
+        "name": "compare_files",
+        "description": "Open two Fluent case/mesh files in two SEPARATE ephemeral PyFluent sessions and summarize the differences between them. Both sessions are launched headless (no_gui) and the cases are read with lightweight_setup=True for speed; the live workspace session, if any, is NOT touched. Returns a structured diff of global model state and per-family named-object name lists. Use for questions like 'what changed between these two cases?', 'compare A.cas.h5 and B.cas.h5'. The response includes a pre-rendered markdown table in the 'summary' field grouped by hierarchy. Reply with that 'summary' string verbatim \u2014 its column headers ARE the actual file names and a '\u2014' cell means 'not present in that file'. Do NOT re-label files as 'File A' / 'File B', do NOT add a 'Change' column back, and do NOT paraphrase the table into bullet lists."
+      },
+      {
+        "name": "probe_path",
+        "description": "Batch pre-flight probe for one or more Fluent settings paths. Returns ``{path: {exists, is_active, is_user_creatable, kind}}`` in a single round-trip. Use BEFORE writing to a path to verify (a) the path is a real schema node, (b) it is ACTIVE in the current solver mode (paths gated by other model toggles return ``is_active=false``), and (c) you may ``.create()`` under a NamedObject collection (``is_user_creatable``). Inactive paths are silently ignored by Fluent or raise ``InactiveObjectError`` at apply \u2014 this tool catches both cases up front. Requires a live session."
+      },
+      {
+        "name": "get_active_status",
+        "description": "Batch active-status probe for one or more Fluent settings paths. Returns ``{path: bool}``. Inactive paths cannot be written \u2014 Fluent either silently ignores the write or raises ``InactiveObjectError`` at apply. Use this tool to gate URF / discretization / model-sub-knob writes whose activity depends on a sibling model toggle (e.g. ``setup.models.viscous.k_omega_model`` is inactive unless ``viscous.model='k-omega'``, ``solution.controls.p_v_controls.explicit_*`` is inactive under SIMPLE / SIMPLEC / PISO). Requires a live session."
+      },
+      {
+        "name": "get_allowed_values",
+        "description": "Batch allowed-values probe for one or more Fluent enum / menu-style settings paths. Returns ``{path: [allowed_values]}``; paths with no allowed-values constraint return an empty list. Use BEFORE writing to an enum field (``viscous.model``, ``wall.thermal.thermal_condition``, ``spatial_discretization.discretization_scheme['mom']``, ...) so the chosen value is guaranteed to be accepted by Fluent. Requires a live session."
+      },
+      {
+        "name": "describe_named_object_template",
+        "description": "Describe the field shape of a fresh child under a NamedObject collection (boundary conditions, cell-zone conditions, report definitions, materials, surfaces, expressions, ...). Returns ``{child_class, fields, is_active, is_user_creatable, create_command}`` where ``fields`` carries per-field ``{type_hint, is_active, is_read_only, is_user_creatable, allowed_values, min, max, default, units}``. Use BEFORE proposing ``set_named`` / ``multi_edit`` to learn which fields are required, which are read-only (computed by Fluent), and which carry an allowed-values constraint. Requires a live session."
+      },
+      {
+        "name": "describe_path",
+        "description": "Batch unified descriptor for one or more Fluent settings paths. Composes the ``probe_path`` + ``get_allowed_values`` (+ ``describe_named_object_template`` / ``get_command_arguments`` when the path is a NamedObject collection or a Command) probes into a single ``PathDescriptor`` per path \u2014 one round-trip on the wire, one shape on the wire, ready to feed the recipe / validator grounder without stitching four different envelopes together. Every field defaults to ``null`` (meaning 'unknown / unavailable'); an empty ``allowed_values`` list carries 'the backend explicitly reports no allowed values', which is different from ``null`` (probe skipped or failed). Requires a live session."
+      }
+    ]
+  },
+  "matlab": {
+    "responded": true,
+    "protocol": "2025-11-25",
+    "tools": [
+      {
+        "name": "check_matlab_code",
+        "description": "Perform static code analysis on a MATLAB script (`script_path`) using MATLAB's built-in Code Analyzer function in an existing MATLAB session. Returns warnings about coding style, potential errors, deprecated functions, performance issues, and best practice violations. It also includes information about where each issue occurs and how it can be fixed in MATLAB. This is a non-destructive, read-only operation that helps identify code quality issues without executing the script."
+      },
+      {
+        "name": "detect_matlab_toolboxes",
+        "description": "Returns information about installed MATLAB and toolboxes, including version numbers."
+      },
+      {
+        "name": "evaluate_matlab_code",
+        "description": "Evaluate a string of MATLAB code (`code`) in an existing MATLAB session. Optionally specify a project folder (`project_path`) to set as the current working folder before execution. Returns the command window output from code execution. WARNING: Do not use `restoredefaultpath` as it will remove the MCP server functions from the path and break this tool's ability to communicate with MATLAB."
+      },
+      {
+        "name": "run_matlab_file",
+        "description": "Execute a MATLAB script file (`script_path`) in an existing MATLAB session and capture its command window output. The script runs with the working folder automatically set to the script's location. The script must exist and be a valid MATLAB source file (.m) or P-code file (.p). If a MATLAB source file (.m) and a P-code file (.p) have the same name and are in the same folder, MATLAB runs the .p file. Returns the command window output or a success message if no output is generated."
+      },
+      {
+        "name": "run_matlab_test_file",
+        "description": "Execute a MATLAB test script (`script_path`) using MATLAB's built-in runtests function and return comprehensive test results. Designed specifically for MATLAB unit test files that follow MATLAB's testing framework conventions."
+      }
+    ]
+  },
+  "research-evidence": {
+    "responded": true,
+    "protocol": "2025-11-25",
+    "tools": [
+      {
+        "name": "read_research_evidence",
+        "description": "Read bounded text evidence from docs, reports or materials."
+      }
+    ]
+  }
+}

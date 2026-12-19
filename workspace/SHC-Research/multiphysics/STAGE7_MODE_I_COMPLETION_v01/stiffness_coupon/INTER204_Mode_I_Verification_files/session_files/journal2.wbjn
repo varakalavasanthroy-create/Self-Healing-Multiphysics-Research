@@ -1,0 +1,9 @@
+# encoding: utf-8
+# 2026 R1
+SetScriptVersion(Version="26.1.174")
+system1 = GetSystem(Name="SYS 1")
+model1 = system1.GetContainer(ComponentName="Model")
+model1.SendCommand(
+    Command="v11=r'C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/STAGE7_MODE_I_COMPLETION_v01/stiffness_coupon';execfile(r'C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/STAGE7_MODE_I_COMPLETION_v01/stiffness_coupon/solve_coupon_mechanical.py')",
+    Language="Python")
+Save(Overwrite=True)

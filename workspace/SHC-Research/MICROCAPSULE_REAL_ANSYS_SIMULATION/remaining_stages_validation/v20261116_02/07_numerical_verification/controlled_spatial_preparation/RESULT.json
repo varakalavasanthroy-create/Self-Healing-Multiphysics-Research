@@ -1,0 +1,101 @@
+{
+  "status": "PROVISIONAL_MESH_PREPARATION_NOT_SOLVED",
+  "prefect_id": "6176c318-847e-46f4-9376-31a4753cb01e",
+  "utc": "2026-11-16T02:23:56.168395+00:00",
+  "source_original_sha256": "5043a0782b19b8e5fdfa10462800774efb45918c3a8ceeafbd197966b9b0b8a8",
+  "derived_source_sha256": "590eb1e90163641533c48c350e7e19e42c725e7d45b625a32e84a53b745de04d",
+  "mesh": {
+    "case_id": "CFD01",
+    "capsule_shape": "Circular section of spherical capsule",
+    "D_m": 0.00018,
+    "t_m": 1.8e-06,
+    "Ro_m": 8.999999999999999e-05,
+    "Ri_m": 8.82e-05,
+    "aperture_m": 1e-05,
+    "crack_paths_m": [
+      [
+        8.5e-05,
+        0.0
+      ],
+      [
+        0.00029,
+        0.0
+      ]
+    ],
+    "paths_mm": [
+      [
+        [
+          0.085,
+          0
+        ],
+        [
+          0.29,
+          0
+        ]
+      ]
+    ],
+    "seed": null,
+    "CAD_units": "mm",
+    "solver_units": "m",
+    "matrix_bounds_m": [
+      -0.00015,
+      0.00029,
+      -0.00014,
+      0.00014
+    ],
+    "rupture_origin": "PRESCRIBED_PRE_RUPTURED",
+    "rupture_computed": false,
+    "coupling": "NONE",
+    "initialization": "Liquid only in circular core; gas in opening, vent and crack",
+    "gas_replacement": "Additional prescribed 20um-wide gas access opening at left, pressure-outlet with gas-only backflow",
+    "input_evidence": "User-authorized geometry defaults; uncalibrated demonstration, not a paper-validated target formulation",
+    "spherical_core_volume_m3": 2.8740503003785955e-12,
+    "equivalent_depth_m": 0.0001176,
+    "mechanical_fracture_status": "BLOCKED_UNCALIBRATED",
+    "mesh_size_policy": "Boundary distance field; wall2um/1.5^level, interior up to3x; point-size extension disabled. Original CFD01_L0 is an earlier uniform-size mesh.",
+    "neck_nominal_cell_m": 3.333333333333333e-07,
+    "refinement_purpose": "Resolve prescribed opening and inspect limited-release/pinning; not a verified mesh convergence study",
+    "mesh_level": 2,
+    "cells": 33449,
+    "nodes": 17363,
+    "connected_components": 1,
+    "fluid_area_m2": 2.7697079140070452e-08,
+    "CAD_fluid_area_m2": 2.7697462484106545e-08,
+    "mesh_area_relative_error": 1.3840402755760373e-05,
+    "min_cell_area_m2": 2.7874678245257022e-14,
+    "min_edge_m": 2.3610837051000402e-07,
+    "minSICN": 0.6686698306454514,
+    "meanSICN": 0.985842664283949,
+    "STEP_roundtrip_passed": true,
+    "nominal_wall_cell_m": 8.88888888888889e-07,
+    "boundary_face_counts": {
+      "interior": 49536,
+      "solid_wall": 1240,
+      "gas_vent": 23,
+      "crack_exit": 12
+    }
+  },
+  "physical_keys_exactly_preserved": [
+    "D_m",
+    "t_m",
+    "Ro_m",
+    "Ri_m",
+    "aperture_m",
+    "crack_paths_m",
+    "matrix_bounds_m",
+    "spherical_core_volume_m3",
+    "equivalent_depth_m",
+    "gas_replacement",
+    "initialization",
+    "rupture_origin"
+  ],
+  "capillary_dt_screen_s": 4.507783077757794e-09,
+  "proposed_dt_s": 2.5e-09,
+  "proposed_common_end_s": 9e-06,
+  "proposed_steps": 3600,
+  "cpu_count": 2,
+  "native_steps_executed": 0,
+  "required_reference": "Fresh original L1 at2.5ns; existing5ns L1 is NOT a matched spatial reference",
+  "baseline_files_unchanged": 355,
+  "source_change_reason": "Extend the existing focused-neck sizing to level2, refining all wall/interior/neck target sizes by1.5 with identical physical CAD and field-region extents. Output rooted only in this new workstream."
+}

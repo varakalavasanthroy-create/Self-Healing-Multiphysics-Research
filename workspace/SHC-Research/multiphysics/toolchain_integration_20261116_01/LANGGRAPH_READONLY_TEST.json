@@ -1,0 +1,51 @@
+{
+  "status": "TESTED",
+  "environment": ".venv-coordinator",
+  "LLM_or_solver_calls": 0,
+  "result": {
+    "contact": "REJECTED",
+    "downstream": {
+      "7": {
+        "outcome": "BLOCKED",
+        "reason": "Required Gate6A=REJECTED",
+        "process_launch": false
+      },
+      "8": {
+        "outcome": "BLOCKED",
+        "reason": "Required Gate6A=REJECTED",
+        "process_launch": false
+      },
+      "9": {
+        "outcome": "BLOCKED",
+        "reason": "Required Gate6A=REJECTED",
+        "process_launch": false
+      },
+      "10": {
+        "outcome": "BLOCKED",
+        "reason": "Required Gate6A=REJECTED",
+        "process_launch": false
+      },
+      "11": {
+        "outcome": "BLOCKED",
+        "reason": "Required Gate6A=REJECTED",
+        "process_launch": false
+      },
+      "12": {
+        "outcome": "BLOCKED",
+        "reason": "Required Gate6A=REJECTED",
+        "process_launch": false
+      },
+      "13": {
+        "outcome": "BLOCKED",
+        "reason": "Required Gate6A=REJECTED",
+        "process_launch": false
+      },
+      "14": {
+        "outcome": "BLOCKED",
+        "reason": "Required Gate6A=REJECTED",
+        "process_launch": false
+      }
+    },
+    "inference_calls": 0
+  }
+}

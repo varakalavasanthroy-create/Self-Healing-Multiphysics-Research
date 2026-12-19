@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "deck": "G01_V11_MECHANICAL_PREVIEW.dat",
+  "mechanical_deck_sha256": "71ba528c9b7ac7656395410c7f5e380d6680662daded56b4acd0ef806d6d8f54",
+  "verified_constitutive": true,
+  "fixture_path_absolute": "C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/INTER204_VERIFICATION_02/INTER204_NATIVE_LAW_VERIFICATION.json",
+  "fixture_verification_sha256": "425a7656cd65a97670d10380934938a44bb978caae5928b62d6414a5360a45ee",
+  "exact_ordered_solid_mesh_equal_to_original": true,
+  "same_physical_materials_supports_and_PV_dataset": true,
+  "native_CE_row_rank": 675801,
+  "all_slave_pivots_unique_and_uncoupled": true,
+  "no_slave_prescribed_displacement": true,
+  "cohesive_element_count": 56384,
+  "explicit_native_CECHECK_before_SOLU": true,
+  "native_CE_coupon_result_sha256": "b76f79db620ec35f4c0617fa054e7fde761d342f14d029d8704d70e1923827e7",
+  "independent_gram_and_force_mapping": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\multiphysics\\STAGE7_MODE_I_COMPLETION_v02\\verification\\COMPOSITE_TRACE_ALGEBRA.json",
+  "numerical_cohesive_initial_stiffness_factor": 1.0
+}

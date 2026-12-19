@@ -1,0 +1,30 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {Workbook,SpreadsheetFile} from '@oai/artifact-tool';
+const base=path.dirname(fileURLToPath(import.meta.url));
+const rows=JSON.parse(await fs.readFile(path.join(base,'MATRIX_DATA.json'),'utf8'));
+const wb=Workbook.create();const sheet=wb.worksheets.add('Stage capabilities');sheet.showGridLines=false;
+await fs.writeFile(path.join(base,'WORKBOOK_FONT_API.log'),wb.help('range.format.font',{include:'index,notes,examples',maxChars:2000}).ndjson);
+const headers=['Stage ID','Research stage','MCP capabilities and state','Plugins and connection scope','Reviewed skills','Deterministic workers','Scientific inputs','Expected outputs','Verification tests','Scientific admission gate','Actual evidence and limitations','Scoped scientific status','Missing capabilities / limitations','Pinned evidence source'];
+const keys=Object.keys(rows[0]);
+sheet.getRange('A2').values=[['14-stage tool capability matrix']];sheet.getRange('A2').format.font={name:'Arial',size:14,bold:true};
+sheet.getRange('A3').values=[['Gate 6A: REJECTED. 240 candidates; four conditional capsule IDs; zero production CFD admissions.']];
+sheet.getRange('A4').values=[['Static source-bound export. Implementation, numerical verification and experimental validation remain separate.']];
+sheet.getRange('A6:N6').values=[headers];sheet.getRange('A7:N20').values=rows.map(r=>keys.map(k=>r[k]));
+sheet.getRange('A6:N20').format.font={name:'Arial',size:10,color:'#202938'};
+sheet.getRange('A6:N20').format.wrapText=true;sheet.getRange('A6:N20').format.verticalAlignment='top';
+sheet.getRange('A6:N6').format.fill='#243B53';sheet.getRange('A6:N6').format.font={name:'Arial',size:10,bold:true,color:'#FFFFFF'};sheet.getRange('A6:N6').format.horizontalAlignment='center';sheet.getRange('A6:N6').format.verticalAlignment='center';
+sheet.getRange('A6:N6').format.rowHeight=34;sheet.getRange('A7:N20').format.rowHeight=56;
+const widths=[8,34,42,38,43,40,44,44,46,46,43,20,46,52];
+for(let i=0;i<widths.length;i++)sheet.getRangeByIndexes(0,i,20,1).format.columnWidth=widths[i];
+sheet.getRange('A7:A20').format.horizontalAlignment='right';
+for(const [text,color] of [['REJECTED','#FCE4D6'],['BLOCKED','#FFF2CC'],['CONDITIONAL','#E8EDF2']])sheet.getRange('L7:L20').conditionalFormats.add('containsText',{text,format:{fill:color,font:{bold:true,color:'#843C0C'}}});
+sheet.freezePanes.freezeRows(6);sheet.freezePanes.freezeColumns(2);
+await wb.recalculate();
+await fs.writeFile(path.join(base,'WORKBOOK_INSPECTION.log'),(await wb.inspect({kind:'region',sheetId:'Stage capabilities',range:'K6:N12',maxChars:2500,tableMaxRows:7,tableMaxCols:4})).ndjson);
+for(const [range,file] of [['A1:F20','MATRIX_PREVIEW_TOOLS.png'],['G6:N20','MATRIX_PREVIEW_SCIENCE.png']]){
+ const p=await wb.render({sheetName:'Stage capabilities',range,scale:1,format:'png'});await fs.writeFile(path.join(base,file),new Uint8Array(await p.arrayBuffer()));
+}
+const out=await SpreadsheetFile.exportXlsx(wb);await out.save(path.join(base,'FOURTEEN_STAGE_TOOL_CAPABILITY_MATRIX.xlsx'));
+console.log('Exported14 rows x14 fields with rendered tools/scientific scope views.');

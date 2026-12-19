@@ -1,0 +1,31 @@
+{
+  "status": "PASS_NATIVE_ELEMENT_CONSTITUTIVE_FIXTURE",
+  "checks": {
+    "normal_force_curve": true,
+    "both_side_equilibrium": true,
+    "work_over_full_separation": true,
+    "tangential_force": true,
+    "opening_input": true,
+    "uniform_translation": true,
+    "unload_reduces_reaction": true,
+    "zero_traction_tail": true
+  },
+  "native_saved_sets": 40,
+  "peak_native_reaction_N": 0.031200000000000006,
+  "peak_native_traction_Pa": 39000000.0,
+  "max_relative_normal_reaction_error_over_peak": 2.800480311502205e-12,
+  "max_relative_residual_force_error_over_peak": 1.1120022281902607e-16,
+  "max_relative_tangential_force_over_peak": 1.419461004763315e-16,
+  "max_opening_error_m": 1.6940658945086007e-21,
+  "relative_total_energy_error": 2.0379253840019373e-12,
+  "observed_fracture_work_J_m2": 78.07169117631149,
+  "prescribed_conditional_fracture_work_J_m2": 78.0716911764706,
+  "native_reaction_inferred_damage_at_half_opening": 0.9999499974998751,
+  "scope": "Native pure Mode I complete softening and unload verification. Damage inferred from reactions.",
+  "G01_crack_propagation_or_Pmma_failure_inference": false,
+  "native_hashes": {
+    "MECHANICAL_NATIVE_SOLVE.log": "a0bf9147bac7da43de0bad77f2bd07a3d7c43b7ca997d54b77d57260385cce5e",
+    "INTER204_Mode_I_Verification_files/dp0/SYS-1/MECH/file.rst": "5db83db779568aabaf6ca4336ed3564421d933b4a2e61ce81d63ee7871f0144e",
+    "INTER204_Mode_I_Verification_files/dp0/SYS-1/MECH/solve.out": "9381c2dc7d7ab3be62dd813e40f0d2b2efb540fc74a6d073d1c9106bc549e2fc"
+  }
+}

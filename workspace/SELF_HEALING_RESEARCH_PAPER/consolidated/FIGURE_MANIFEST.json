@@ -1,0 +1,62 @@
+[
+  {
+    "figure": 1,
+    "source_figure_id": "P01_graphical_abstract",
+    "sha256": "693e3e6abe40bb792ac0398b27f72252a6d7c4bc3e16fbf836ffb116c166429c",
+    "caption": "Graphical abstract (schematic). Independently verified elastic subproblems and diagnostic prescribed-opening flow are evidence-linked; crack-triggered rupture, curing and mechanical recovery are open gates. No schematic field is presented as a solver result."
+  },
+  {
+    "figure": 2,
+    "source_figure_id": "S03_crack_tip_mesh",
+    "sha256": "e781820abfc6388fe1c5ef96487144cf2dfa77e509fb946d5ad1aa317b99df20",
+    "caption": "Actual fine3D Mode I model section. 20736 elements total,24 radial by72 angular by12 axial. Linear prisms at the crack front; no quarter-point singularity. Axially elongated elements restrict applicability to this z-invariant benchmark."
+  },
+  {
+    "figure": 3,
+    "source_figure_id": "S07_crack_mode_stresses",
+    "sha256": "697930d5d380e242ccdfdf580f9954b8b635c5f477a521372c291dc8629cbf02",
+    "caption": "Mid-thickness adjacent element layer of three actual SOLID185 solutions. E=3.4GPa, nu=0.35; active K=0.4213MPa sqrt(m); exact leading-field displacements on cylinder and ends. Undeformed coordinates; no capsule. Separate signed color scales; element means, not nodal peaks. Numerical benchmarks only."
+  },
+  {
+    "figure": 4,
+    "source_figure_id": "S02_S03_S06_intact_shell",
+    "sha256": "f11c6a99b844225f423f75bea5df030691616e952fcf4194a0064d7e5ce1e2e8",
+    "caption": "Axisymmetric intact bonded shell, outer radius20.14\u00b5m, inner17.76\u00b5m; E_shell3.12GPa and nu0.37 are conditional fixture inputs. Actual hydrostatic plus deviatoric MAPDL element-mean tensors. Matrix3.4GPa/0.35. Core pressure-volume closure; negative gauge pressure and unknown cavitation limit restrict physical applicability. Deformation scale1; geometry is undeformed."
+  },
+  {
+    "figure": 5,
+    "source_figure_id": "P04_native_geometry_mesh",
+    "sha256": "67c19d53497e900522d139e3c824c97f942639d8d007418bd895132bea813b02",
+    "caption": "CFD01_L0_A07 actual triangular fluid mesh and initial phase distribution. Only the circular cavity, prescribed openings and crack are fluid; matrix and shell are fixed boundary context, not fluid-filled solids. Coordinates in micrometres; 16,519 triangular cells. Liquid is initially confined to the capsule core."
+  },
+  {
+    "figure": 6,
+    "source_figure_id": "P05_native_VOF_neck",
+    "sha256": "fd8616e7d964772683070b426b7388cd0a7a6322684d950aa35b183c3becc3d4",
+    "caption": "CFD01_L0_A07: six saved Fluent cell-volume-fraction fields at the prescribed opening; x=90 \u00b5m is the outer shell radius. Flat cell values; no interpolation. This is a fixed-wall, prescribed-rupture demonstration, not computed fracture."
+  },
+  {
+    "figure": 7,
+    "source_figure_id": "P07_inventory_and_front",
+    "sha256": "52561624ffb5465dc7955e481f2a36fd3c0258a53c47eca973b2bab4485133f1",
+    "caption": "Actual saved CFD01_L0_A07 inventory and front metrics, 0\u201330 \u00b5s. Core depletion splits between the crack and other prescribed openings. Volume-equivalent filling and the \u03b1\u22650.5 cell-front metric are different observables. Global conservation does not establish interface accuracy."
+  },
+  {
+    "figure": 8,
+    "source_figure_id": "P06_native_pressure_speed_VOF",
+    "sha256": "be7578e1892325c4108849c5856851f890ca2d90c3f44f4ef3e5687e2cbc640e",
+    "caption": "CFD01_L0_A07, t=30 \u00b5s. Actual Fluent element fields in the prescribed opening. Speed is localized and is not a measurement of net liquid flux. Independent field units and colour scales are shown."
+  },
+  {
+    "figure": 9,
+    "source_figure_id": "P08_CFD_numerical_sensitivity",
+    "sha256": "24d5910aac27c284f33d0d71d34532540da8b010c8bb2b60084292a6c07d96af",
+    "caption": "Completed native runs compared at common physical times. Left: grid, time step and partition changed together, so this is not an isolated spatial convergence study. Right: same L1 mesh and two CPUs; only 5 ns versus 7.5 ns time steps. Two time-step levels do not establish an asymptotic order or GCI."
+  },
+  {
+    "figure": 10,
+    "source_figure_id": "P03_structural_mesh_errors",
+    "sha256": "cc7069c3147ede8cdfc7b08430c116f066a6fb69acf3a7966c9af36f2c3cd7b2",
+    "caption": "Actual MATLAB reductions of native ANSYS CINT outputs for three fixed-crack meshes per pure mode; central crack-front node and contours 3\u20136. Mode II/III K errors are not monotonic; no GCI is claimed. This benchmark contains no capsule."
+  }
+]

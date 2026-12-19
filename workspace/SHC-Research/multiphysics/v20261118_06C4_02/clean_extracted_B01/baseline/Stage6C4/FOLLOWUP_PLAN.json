@@ -1,0 +1,43 @@
+{
+  "utc": "2026-11-18T06:06:06.468022+00:00",
+  "permitted_names": [
+    "PURE_LM_N8",
+    "PURE_LM_N12",
+    "PURE_LM_ROTATED"
+  ],
+  "configuration": {
+    "k2": 4,
+    "k4": 1,
+    "material_E_Pa": 3400000000.0,
+    "nu": 0.35,
+    "top_force_N": 1.0,
+    "automatic_contact_stabilization": false
+  },
+  "meshes": [
+    4,
+    8,
+    12
+  ],
+  "rotation": "90deg proper rotation about Y, same physics",
+  "limits": {
+    "pressure_L1": 0.01,
+    "pressure_L2": 0.01,
+    "pressure_Linf": 0.01,
+    "force_relative": 0.001,
+    "support_equilibrium_relative": 1e-06,
+    "displacement_relative": 0.005,
+    "penetration_m": 1.5625e-09,
+    "min_scaled_Jacobian": 0.9,
+    "complementarity_work_fraction": 0.003,
+    "no_errors": true,
+    "no_penalty_fallback": true
+  },
+  "mesh_pair_limits": {
+    "L1": 0.05,
+    "L2": 0.05,
+    "Linf": 0.05
+  },
+  "original_benchmark_dispatch": false,
+  "maximum_new_followup_solves": 3,
+  "reason": "Coarse contact space is compatible and native/reference checks pass; qualify constant-affine scope only, not a nonuniform pressure inf-sup theorem."
+}

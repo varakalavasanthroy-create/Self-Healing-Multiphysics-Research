@@ -1,0 +1,30 @@
+{
+  "execution_id": "CFD01_L0_A07",
+  "software": "Fluent2026R1",
+  "status": "TRACEABILITY_PASSED",
+  "purpose": "DIAGNOSTIC_NATIVE_RESULT_ONLY",
+  "user_transient_and_conservation_gates": {
+    "native_completed_steps": true,
+    "physical_end_time": true,
+    "ten_nonidentical_nonzero_states": true,
+    "multiple_nonzero_data_files": true,
+    "nonidentical_native_images": true,
+    "capsule_depletion_above_noise": true,
+    "crack_volume_increase": true,
+    "conservation": true,
+    "no_native_fatal": true,
+    "native_convergence_announcements": true,
+    "initial_liquid_confined_to_core": true
+  },
+  "original_acceptance_file": "14_numerical_verification/CFD01_L0_A07_acceptance.json",
+  "original_acceptance_sha256": "ef96d41d108df697c3905538c1b3eaa0d825b576f9b6d0c2f216d5d917ee533a",
+  "original_release_acceptance": "FAILED",
+  "original_resolution_screen_passed": false,
+  "numerical_prediction_accepted": false,
+  "mesh_time_verification": "NOT_ESTABLISHED",
+  "physical_validation": "NOT_ESTABLISHED",
+  "scope": "Original2-wall-cell volume-equivalent-length screen remains failed where recorded. It is not silently changed or used as a claim of accuracy. This gate permits only inspection of actual fields satisfying the requested transient/traceability/conservation requirements. It does not authorize dependent cases.",
+  "physical_end_time_s": 3.000000000000052e-05,
+  "saved_states": 31,
+  "unique_nonzero_states": 30
+}

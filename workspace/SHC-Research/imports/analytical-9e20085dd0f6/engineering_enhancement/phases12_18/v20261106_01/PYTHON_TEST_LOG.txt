@@ -1,0 +1,19 @@
+test_batch_bootstrap_reproducible (test_evidence_pipeline.EvidenceTests.test_batch_bootstrap_reproducible) ... ok
+test_correlated_sobol_rejected (test_evidence_pipeline.EvidenceTests.test_correlated_sobol_rejected) ... ok
+test_empty_stage_requirements_cannot_claim_measured (test_evidence_pipeline.EvidenceTests.test_empty_stage_requirements_cannot_claim_measured) ... ok
+test_failed_bootstrap_does_not_hide_failures (test_evidence_pipeline.EvidenceTests.test_failed_bootstrap_does_not_hide_failures) ... ok
+test_formulation_and_temperature_domain (test_evidence_pipeline.EvidenceTests.test_formulation_and_temperature_domain) ... ok
+test_global_indices_known_linear_model (test_evidence_pipeline.EvidenceTests.test_global_indices_known_linear_model) ... ok
+test_heldout_leakage_rejected (test_evidence_pipeline.EvidenceTests.test_heldout_leakage_rejected) ... ok
+test_measured_provenance_does_not_validate_model (test_evidence_pipeline.EvidenceTests.test_measured_provenance_does_not_validate_model) ... ok
+test_missing_inputs_not_identifiable (test_evidence_pipeline.EvidenceTests.test_missing_inputs_not_identifiable) ... ok
+test_no_observations_not_validated (test_evidence_pipeline.EvidenceTests.test_no_observations_not_validated) ... ok
+test_optimization_blocked_without_target_evidence (test_evidence_pipeline.EvidenceTests.test_optimization_blocked_without_target_evidence) ... ok
+test_synthetic_dominates_mixed_inputs (test_evidence_pipeline.EvidenceTests.test_synthetic_dominates_mixed_inputs) ... ok
+test_synthetic_pareto_never_recommends_manufacture (test_evidence_pipeline.EvidenceTests.test_synthetic_pareto_never_recommends_manufacture) ... ok
+test_validation_metrics_and_zero_denominator (test_evidence_pipeline.EvidenceTests.test_validation_metrics_and_zero_denominator) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.084s
+
+OK

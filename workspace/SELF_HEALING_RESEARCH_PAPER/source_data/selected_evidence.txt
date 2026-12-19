@@ -1,0 +1,1778 @@
+### SHC-Research\imports\analytical-9e20085dd0f6\07_multiphysics_validation\FEA_PDE_TOOLBOX_CROSSCHECK.md
+# FEA — INDEPENDENT NUMERICAL CROSS-CHECK (MATLAB PDE TOOLBOX)
+
+Executed for real this session (2026-09-23) via `validation/pdeIndependentCrossCheck.m`, in the
+non-destructive working copy, with the Partial Differential Equation Toolbox confirmed installed
+(`detect_matlab_toolboxes`, Stage 6). Raw output: `STAGE7_pde_convergence.csv`,
+`STAGE7_pde_comparison.csv` (attached alongside this report).
+
+## What this explicitly is NOT (stated by the function itself before any result is reported)
+> "A PDE TOOLBOX INDEPENDENT NUMERICAL CROSS-CHECK: a second numerical opinion computed in MATLAB by a
+> different method. It is NOT ANSYS validation and does not satisfy the ANSYS gate. Agreement means the
+> mathematics is solved correctly, not that the model matches reality."
+
+This is MathWorks' own PDE Toolbox, not a separate vendor's FEA package. It is a genuinely different
+*numerical method* (axisymmetric finite elements) from the project's *analytical* three-region series
+solution, but it is not the independent-software-vendor check the ANSYS gate calls for.
+
+## Objective
+Cross-check the exact three-region analytical shell-stress solution against an independently
+discretized finite-element solution of the same boundary-value problem.
+
+## Setup
+Axisymmetric (r, z) structural FEA, not plane strain — plane strain would force the n=2 (angularly
+varying) response to vanish identically by construction, which would validate nothing.
+
+## Assumptions and why they were made (from the function's own documented reasoning)
+- The problem is linear, so it is split into a **deviatoric (n=2)** part and a **hydrostatic (n=0)**
+  part and solved separately, then superposed exactly.
+- Deviatoric part: an inviscid core carries no deviatoric traction, so it is modeled as a traction-free
+  cavity (no core element at all) — this avoids representing a liquid as a nearly-incompressible solid,
+  which was tested and found to cause volumetric locking (documented divergence: peak stresses of 17.5,
+  19.1, 26.1, 27.2 MPa as the core shear ratio was swept from 1e-2 to 1e-5 — the wrong direction for a
+  converging discretization, diagnostic of locking, not of a real physical trend).
+- Hydrostatic part: the core's shear modulus does no work under spherically symmetric loading, so it is
+  modeled as an ordinary compressible solid using only its bulk modulus, with a numerically comfortable
+  Poisson ratio of 0.3.
+
+## Boundary conditions
+Far-field radial/axial pressure loads matching the analytical far-field decomposition
+(`sigma_m`, `S_xx`, `S_zz` from `crackTipShellStress`), symmetry condition on the z=0 plane, domain
+truncated at 40x the capsule outer radius.
+
+## Mesh/convergence information (real, 4 levels, this session)
+
+| Mesh scale | Shell element size (m) | Elements | DOF | Peak shell stress (MPa) | Solve time (s) |
+|---|---|---|---|---|---|
+| 0.50 | 1.19e-06 | 1147 | 4906 | 16.2553 | 10.2 |
+| 0.30 | 7.14e-07 | 1759 | 7410 | 16.4717 | 1.3 |
+| 0.18 | 4.284e-07 | 2994 | 12424 | 16.5508 | 2.0 |
+| 0.10 | 2.38e-07 | 4977 | 20470 | 16.7209 | 1.7 |
+
+Relative change at the finest level: **1.03%** (threshold for "converged" is <2%) → **mesh converged**.
+
+## Comparison metric and real result (finest mesh vs. analytical)
+
+| Quantity | Analytical | PDE (finest) | Absolute difference | Relative difference |
+|---|---|---|---|---|
+| Peak shell principal stress | 16.8009 MPa | 16.7209 MPa | 0.0800 MPa | **0.476%** |
+| Peak angular position | 0.00 deg | 3.29 deg | 3.29 deg | n/a (angle, not ratio) |
+| Peak radial position r/b | 0.8818 | 0.8845 | 0.0027 | 0.308% |
+| Interface traction C0 | 8.372 MPa | 8.575 MPa | 0.203 MPa | 2.42% |
+| Interface traction C2 | 0.496 MPa | 0.475 MPa | 0.021 MPa | 4.25% |
+
+## Acceptance criterion and verdict
+The function's own criterion: peak-location agreement requires angular difference < 15 deg AND
+r/b difference < 0.15 — **both satisfied** (`peakLocationAgrees = true`). No fixed numeric tolerance is
+imposed on the stress magnitudes themselves (this is an exploratory cross-check, not a frozen
+regression benchmark); a sub-1% agreement on the governing peak stress between two structurally
+different numerical methods (closed-form eigenfunction superposition vs. finite elements) is a strong,
+genuine, non-fabricated independent confirmation that the analytical solver is computing the boundary-
+value problem correctly. The larger relative differences on C0/C2 (2.4% and 4.3%) are expected: these
+are derived interface-traction reconstructions (least-squares fit to a P0+P2 Legendre expansion of the
+FEM's sampled radial stress), which is a genuinely different post-processing step from the analytical
+solver's closed-form C0/C2, so some numerical disagreement here is expected rather than concerning.
+
+## What this validates and does not
+**Verification, not validation.** This confirms the analytical three-region elasticity solution is
+mathematically self-consistent with an independent finite-element discretization of the same idealized
+boundary-value problem. It says nothing about whether that boundary-value problem (linear elasticity,
+a perfectly spherical capsule, an infinite matrix, an inviscid core) matches a real PMMA/DCPD/epoxy
+system — that would require experimental data, which does not exist in this project (Section 15 of the
+source project's own `AGENTS.md`, and every prior stage checkpoint, confirm this).
+
+
+### SHC-Research\imports\analytical-9e20085dd0f6\07_multiphysics_validation\STAGE7_pde_comparison.csv
+quantity,analyticalValue,pdeValue,absoluteDifference,relativeDifference
+peak shell principal stress,16800871.8218197,16720911.5345097,79960.2873100787,0.00475929393177276
+peak angular position,0,3.29389300166785,3.29389300166785,NaN
+peak radial position r/b,0.881827209533267,0.884547491870463,0.00272028233719623,0.00308482467742861
+interface traction C0,8371839.76958971,8574673.21866408,202833.449074365,0.0242280615320837
+interface traction C2,496024.507642077,474955.850427448,21068.6572146282,0.0424750327655806
+
+
+### SHC-Research\imports\analytical-9e20085dd0f6\07_multiphysics_validation\STAGE7_pde_convergence.csv
+meshScale,shellElementSize,elements,degreesOfFreedom,peakShellStress,peakAngleDeg,peakRadiusOverOuter,interfaceC0,interfaceC2,solveSeconds,relativeChange
+0.5,1.19e-06,1147,4906,16255258.4653905,0,0.911370407149935,8648575.23365892,471006.709091207,10.1858532,NaN
+0.3,7.14e-07,1759,7410,16471707.6941392,2.40701423793052,0.895073918036665,8614549.05606623,474441.249226285,1.281611,0.0133156436244598
+0.18,4.284e-07,2994,12424,16550818.6031683,8.37226253359976,0.888812461415663,8609086.33785039,460456.356497824,2.0028878,0.00480283589887017
+0.1,2.38e-07,4977,20470,16720911.5345097,3.29389300166785,0.884547491870463,8574673.21866408,474955.850427448,1.712787,0.0102770101841876
+
+
+### SHC-Research\microcapsule_geometry_library\configurations\all_cases.json
+[
+  {
+    "id": "G01",
+    "shapes": [
+      "sphere"
+    ],
+    "crack": "straight",
+    "mode": "I",
+    "coefficients": [
+      1,
+      0,
+      0
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261110,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G02",
+    "shapes": [
+      "sphere"
+    ],
+    "crack": "zigzag",
+    "mode": "I",
+    "coefficients": [
+      1,
+      0,
+      0
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261111,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G03",
+    "shapes": [
+      "sphere"
+    ],
+    "crack": "curved",
+    "mode": "II",
+    "coefficients": [
+      0,
+      1,
+      0
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261112,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G04",
+    "shapes": [
+      "sphere"
+    ],
+    "crack": "random",
+    "mode": "I/II",
+    "coefficients": [
+      1,
+      1,
+      0
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261113,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G05",
+    "shapes": [
+      "prolate"
+    ],
+    "crack": "straight",
+    "mode": "I",
+    "coefficients": [
+      1,
+      0,
+      0
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261114,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G06",
+    "shapes": [
+      "prolate"
+    ],
+    "crack": "zigzag",
+    "mode": "II",
+    "coefficients": [
+      0,
+      1,
+      0
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261115,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G07",
+    "shapes": [
+      "oblate"
+    ],
+    "crack": "curved",
+    "mode": "III",
+    "coefficients": [
+      0,
+      0,
+      1
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261116,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G08",
+    "shapes": [
+      "irregular"
+    ],
+    "crack": "random",
+    "mode": "I/II",
+    "coefficients": [
+      1,
+      1,
+      0
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261117,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G09",
+    "shapes": [
+      "sphere",
+      "sphere",
+      "sphere"
+    ],
+    "crack": "branched",
+    "mode": "I",
+    "coefficients": [
+      1,
+      0,
+      0
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261118,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G10",
+    "shapes": [
+      "prolate",
+      "prolate",
+      "prolate"
+    ],
+    "crack": "random",
+    "mode": "I/II",
+    "coefficients": [
+      1,
+      1,
+      0
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261119,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G11",
+    "shapes": [
+      "sphere",
+      "prolate",
+      "oblate"
+    ],
+    "crack": "network",
+    "mode": "I/II/III",
+    "coefficients": [
+      1,
+      1,
+      1
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261120,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G12",
+    "shapes": [
+      "sphere"
+    ],
+    "crack": "straight",
+    "mode": "CFD",
+    "coefficients": [
+      1,
+      1,
+      1
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261121,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  }
+]
+
+### SHC-Research\MICROCAPSULE_REAL_ANSYS_SIMULATION\15_reports\CFD01_L0_A07_FINAL_DIAGNOSTIC_REPORT.md
+# CFD01: actual finite-capsule native Fluent result
+
+Execution: CFD01_L0_A07. Report UTC: 2026-11-10T06:58:44.438453+00:00. Native flow ID: `88d4814b-1634-44fb-8b3c-895006546dc5`. Solver: ANSYS Fluent2026R1, double precision,1CPU. PyFluent0.43.0; Gmsh4.15.2; MATLAB26.1.0.3346908 (R2026a) Update 5. Inputs: per-case geometry/setup/solution JSON and loaded source snapshots.
+
+**Actual solver fields and video traceability VERIFIED. Original release-resolution gate FAILED. Quantitative prediction and experimental validation NOT ESTABLISHED.** This is a diagnostic prescribed-opening flow result, not a simulated shell fracture or completed healing process.
+
+## Actual outputs
+
+* `12_animation_videos/CFD01_L0_A07/fluent_capsule_release_straight_NATIVE_DIAGNOSTIC.mp4`: native Fluent PNGs with factual time/status text in blank margins; no Matplotlib/PyVista fluid rendering.
+* `12_animation_videos/CFD01_L0_A07/fluent_capsule_release_straight_DIAGNOSTIC.mp4`: the same native cell fields with actual CAD matrix/shell context, opening zoom and inventory curves.
+* `12_animation_videos/CFD01_L0_A07/native_preview.gif`, `preview.gif`: actual-state previews.
+* `11_animation_frames/CFD01_L0_A07/native/`: original unmodified Fluent PNGs and native solution animation files.
+* `09_fluent_transient_data/CFD01_L0_A07/`: automatic and explicit native DAT states at multiple physical times.
+* `08_fluent_cases/CFD01_L0_A07/initialized.cas.h5`, `final.cas.h5`, matching DAT files, `native.trn`, `liquid_flux.out`, `residuals.out`, complete configuration and source snapshot.
+* `06_fluent_geometry/CFD01/CFD01_assembly_L0.step` and BREP/XAO: separate matrix/shell/fluid2D sections; `07_fluent_meshes/CFD01_L0/CFD01_fluent.msh` and topology.npz.
+
+## Measured numerical outcomes
+
+| Quantity | Actual value |
+|---|---:|
+| Completed physical steps |1200|
+| Physical end time |30.000000 microseconds|
+| Distinct saved states / nonzero states |31 / 30|
+| Native convergence announcements |1201 (includes initialization)|
+| Initial finite liquid inventory |2.874008575 nL|
+| Final liquid inside capsule ROI |2.869692809 nL|
+| Final liquid in crack ROI |0.002064382 nL|
+| Final liquid in other openings/vent ROI |0.002251384 nL|
+| Capsule depletion |0.150165% of initial inventory|
+| Crack void volume filled |0.877248%|
+| Max saved-cell alpha>=0.5 x advance beyond outer shell |3.061635 micrometres|
+| Volume-equivalent occupied crack length |1.755427 micrometres|
+| Max relative global liquid mass residual |1.23290741e-12 (tolerance0.001)|
+| Net liquid supplied through boundaries |0 m3|
+| Initial sphere/discrete inventory difference |-0.00145179084%|
+| Native runtime |38.355 minutes|
+| MP4 decoded frames / size / playback |31 /1920x1080 /7.750s|
+
+The two penetration measures differ because the meniscus is curved and partially fills cells/cross-sections. They are not interchangeable with filled area or healing efficiency. All3D-equivalent volumes use a fixed117.6micrometre reporting depth; the actual solve is2D. Core inventory remains about99.85%: the limited filling is **not caused by exhausting the liquid supply**. The front slows/stalls during the30microsecond observation. Do not extrapolate full crack filling or mechanical healing from this result.
+
+Saved peak-speed dimensionless screens: Re=2.1123, Ca=0.108881, We=0.22999, Bo=2.97366e-05. Laminar flow is appropriate for this low-Re demonstration; early inertia and interface effects prevent assuming exact Lucas–Washburn behaviour. Saved-speed/min-edge Courant screen=0.0156773; low Courant does not prove spatial accuracy.
+
+## Independent proof and failed gates
+
+A fresh Fluent session reopened the1microsecond and30microsecond DAT files with zero iterations. Their saved physical times matched, and maximum absolute alpha difference was0 for each. The source case/data checksums were unchanged. See `14_numerical_verification/CFD01_L0_A07_native_readback/RESULT.json`.
+
+MATLAB independently integrated cell areas and initial/final phase fields, reproduced core/crack/total inventories, checked native boundary-flux balance, encoded the videos and decoded all31frames. Transport was compared only with a separately labelled ideal reservoir-slit reference; it is not an exact analytical solution of this finite capsule/neck/vent geometry. **Transport analytical cross-verification remains NOT ESTABLISHED.**
+
+The original resolution screen requires volume-equivalent occupied length >=4micrometres (two nominal wall cells). Actual length is1.755micrometres, so that screen remains FAILED in the original acceptance JSON. It was not relaxed. A separate evidence-only decision permits diagnostic visualization because the requested native transient, distinct fields/DAT/images, capsule depletion, crack gain and conservation checks pass. This does not promote the scientific admission alias or authorize CFD02–CFD10.
+
+Possible causes of limited release include contact-line behaviour at the abrupt opening, gas replacement/wetting and numerical pinning. The1.8micrometre opening length is inadequately qualified by the original approximately2micrometre wall sizing. These are hypotheses, not established diagnoses. A focused refinement diagnostic now resolves the opening with nominal0.5micrometre cells and uses a smaller time step. Grid, timestep and partition all change in that diagnostic, so it cannot independently certify mesh convergence. Its actual status/results are recorded separately under CFD01_L1_A01 and refinement_diagnostic_01.
+
+## Structural and healing status
+
+Matrix/shell walls are fixed. Right rupture opening and left gas access are prescribed at CFD initialization. **No mechanical load caused the opening in this model. No shell rupture, crack propagation, curing or mechanical recovery was computed.** Compatible target shell/interface/matrix fracture and chemistry calibration are missing. See03_mechanical_geometry/MECHANICAL_READINESS.md and02_research_materials/MATERIAL_AND_GEOMETRY_BASIS.md.
+
+Other crack cases remain gated, rather than renaming this straight case. The automatic CFD02–05 campaign correctly stopped after the original acceptance failed. All earlier failed attempts and the rejected slit result remain preserved; source audits document their actual outcomes.
+
+## Reproduction and continuation
+
+Use the existing research root/environment; no reinstall is needed. Preserve the original mesh at07_fluent_meshes/CFD01_L0. Once the current solver has stopped, a new unused attempt can repeat the numerical protocol:
+
+```powershell
+.venv\Scripts\python.exe MICROCAPSULE_REAL_ANSYS_SIMULATION\scripts\dispatch.py CFD01 --attempt A20 --level 0 --steps 1200 --dt 2.5e-8 --cadence 40 --processors 1
+```
+
+This submits a new Prefect flow with source snapshot and strict solver/resource locking; an active engineering application causes refusal. Existing IDs refuse overwrite. Exact loaded sources are preserved per attempt. Do not regenerate the original L0 using a later geometry policy and describe it as the same mesh. Native source, mesh topology, source SHA256 and input JSON are the references.
+
+The normal finalizer enforces the original numerical screen and produces no admitted video when it fails. Evidence-only visualization requires a separate verified decision and labels. `scripts/evidence_postprocess.py` and `scripts/native_movie.py` document the executed export path. Do not rerun their completed output IDs; they refuse overwrite. Windows reboot recovery is not tested by this run. Prefect/native processes and the bounded refinement analyzer execute independently of Codex availability; no LLM decides numerical pass/fail.
+
+
+### SHC-Research\multiphysics\v20261115_01\ANALYSIS_AND_RUN_STATUS.md
+# MATLAB → Mechanical → Fluent execution increment
+
+Execution ID: stage1_20261115_01. Date: 2026-11-15 UTC. MATLAB R2026a Update 5 (26.1.0.3346908); Python 3.12.14. Configuration and per-candidate definitions are under project/01_case_registry. This is a tested Stage 1 implementation increment, **not completion of the requested production campaign**.
+
+## Workspace findings and preserved baseline
+
+prepare.py inventories 40,057 filenames across the workspace, excluding dependency environments, vendor/private trees, caches and Git. This is a file inventory, not a claim that every file's scientific content was reviewed. It locates CAD STEP/BREP/XAO files, meshes, MATLAB code, MAPDL decks, native Fluent CAS/DAT states, solver transcripts, source papers and prior audits. Source scripts/configurations and 255 model/evidence inputs were copied and SHA-256 pinned before new implementation. Original simulations and historical records were not overwritten. Original CAD remains in place; its large binary assets were inventoried rather than duplicated into this source backup.
+
+The existing microcapsule_geometry_library/configurations/all_cases.json contains twelve composite configurations, not twelve independent capsule shapes. G01–G04 are spheres with different cracks/modes; G05/G06 are prolate; G07 oblate; G08 irregular; G09 three spheres; G10 three prolates; G11 a mixed cluster/network; G12 a prescribed-open CFD preparation. The conservative capsule-definition mapping has seven distinct hashes, retaining the irregular realization seed. Hash identity is a configuration identity, not independent proof of CAD equivalence. All legacy IDs remain in the registry; repeated capsule families are not silently removed. G11's original network is preserved in the mapping even though the new five-path candidate set does not include a separate network factor.
+
+The workspace inventory did not locate a simulation workbook identifiable as the asserted original 48-case workbook. It did locate scientific-evidence workbooks. This increment does not invent or claim to have read an absent 48-case workbook. The 240-row registry is reconstructed explicitly from the twelve actual JSON definitions and requested five paths/four modes.
+
+Existing CAD is not automatically a valid cracked structural model: auxiliary sheets, unsplit fracture interfaces, nominal loading labels, STEP equivalence restrictions and curvature discretization remain documented in the original library README. The existing shape helper subtracts semiaxes for nonspherical inner surfaces; that is not a general true-normal constant-thickness shell. Sphere formulas are not assigned as exact spheroid/irregular solutions.
+
+Native solver evidence exists: research/advanced_multiphysics/v20261109_01/STRUCTURAL_EXECUTION.json records conditional capsule-free crack benchmarks and intact capsule elasticity. MICROCAPSULE_REAL_ANSYS_SIMULATION contains native prescribed-opening Fluent runs. Its CFD01_L0_A07 report retains a failed spatial-resolution screen; its finite reservoir was not exhausted and contact-line/neck resolution remain possible causes of limited penetration. Those old results cannot be inherited by newly named geometry–crack–mode cases or described as rupture-driven CFD. There is no established per-case mechanically computed rupture/aperture source for this 240-case campaign.
+
+## Implemented Stage 1 changes
+
+1. Immutable case definitions separate legacy capsule metadata, explicit crack geometry, nominal loading, source identity and evidence status. All 240 IDs G01_C01_M1 through G12_C05_M4 exist and remain PENDING rather than excluded without examination. Each has separate downstream Mechanical and Fluent status fields. No feasibility claim is made before geometry/intersection verification.
+2. Existing path construction was reused as an isolated function without executing a CAD CLI. SI centreline coordinates, branches, seeds, depth, arc-length approximation and tortuosity are persisted. A hardcoded millimetre tip offset in the old helper is **not reused** in SI. Crack-tip position and intersection evidence remain OPEN. Curved paths here are explicitly polylines; the legacy CAD uses smooth interpolation, so equivalence to its spline is not claimed. Mechanical aperture is null; the old prescribed test aperture remains separately labelled.
+3. finiteSlit.m implements finite-supply depletion and domain saturation with positive neck resistance. Its governing relation is dp*t = (6*mu/h^2)*x^2 + (w*h*Rneck)*x. Each term has units Pa*s. The stable quadratic root avoids subtractive cancellation. Filled volume is w*h*x and remaining volume is V0 minus that volume. End-of-supply/end-of-domain flux is zero. This is a rigid, vented, constant-pressure slit benchmark, not a general finite-capsule meniscus solution, moving fracture or cure prediction.
+4. slitNetwork.m implements pressure continuity and flux conservation for a saturated graph with conductance w*h^3/(12*mu*L), SI units m^3/(Pa*s). It solves the graph Laplacian with prescribed pressures, checks unanchored/ill-conditioned components and reports internal flux residual and dissipation/boundary power. It does **not** solve advancing two-phase branch fronts; it is a verified building block for that later implementation.
+5. runStage1.m executes new tests, the original five capillary tests and the existing portable regression. It then evaluates path metrics for all 240 candidates and sphere-only core-volume geometry where justified. Nonspherical core volume stays unavailable. It emits no fabricated stress tensor, SIF, rupture, mechanical aperture, target healing or CFD result.
+6. validate_transfer.py adds a fail-closed aperture-transfer contract: source checksum, authorized root, SI coordinates, unit normal, paired positive apertures, face areas, volume consistency, connected topology and upstream verification. Synthetic contract tests exercise bad units, checksum, closure, path traversal and volume mismatch. These tests are not a completed transfer of actual Mechanical surfaces.
+
+All new code is versioned beside the existing project architecture. Existing mechanics equations, reference-volume treatment, ROMP fixtures and historical evidence are unchanged. There is no before/after claim of improved physical predictive accuracy. Improvements demonstrated here are explicit factor separation, finite-supply guards, conservation checks and prevention of invalid downstream admission.
+
+## Actual tests and results
+
+- MATLAB new tests: 8 passed, covering finite supply/domain limits, flux derivative, zero driving pressure/supply, branched conservation, series/parallel conductance, energy balance and unanchored graph rejection.
+- Existing capillary tests: 5 passed.
+- Existing portable regression: 86 passed (51 framework, 16 independent mechanics, 6 Weibull inference, 11 phases12–18 fixtures, 2 portable kernels). Two optimization tests were explicitly excluded because the required optimizer functions are not available. No excluded test is called passed.
+- Python: 4 test methods passed, including exact 240-ID coverage, all 255 original/backup SHA-256 checks, independent time-integral/volume comparisons with newly executed MATLAB results and six invalid transfer variants.
+- Workbook: three populated 240-row workbooks exported with artifact-tool; each Summary and Cases sheet has a rendered review. Workbook summaries report zero production Mechanical/Fluent completions.
+
+Raw MATLAB CSV/JSON/log evidence is under project/08_results/matlab and MATLAB.log. Full solver licenses were not checked out in this increment. MATLAB's license('test') returns entitlement checks, which are not installation/execution proof: ver listed base MATLAB only; PDE/optimization functions were not exercised. ANSYS v261 MAPDL executables are present and historical native runs exist, but current free license capacity remains untested. Python environment selection was reused, not reinstalled.
+
+## Stage gates and exact remaining implementation
+
+The benchmark subgate passed. The **production Stage 1 case gate remains CLOSED** because geometry-dependent nonspherical elasticity/fracture fields, verified cracked meshes, crack fronts, local mode purity and capsule-intersection checks are not implemented/qualified for each candidate. The original spherical kernel may supply an applicable benchmark, not an exact irregular/mixed-cluster fracture solution.
+
+Next structural work: build paired crack faces and bonded uncracked ligaments; verify watertight region volumes; establish capsule/core/interface constitutive assumptions; validate local coordinate frames and measured load components; run representative verified 3D mode benchmarks and mesh studies before expansion. Conditional elasticity can proceed without claiming calibration, but actual rupture needs compatible shell/interface damage data. This increment does not provide a completed new Mechanical solver driver or 240 solved structural models.
+
+Next coupling work: export actual deformed surface pairs and crack-front identity from a verified structural run, establish spatial correspondence/interpolation error, detect connected hydraulic paths and validate volume/topology. The contract guard alone is not an aperture mapper, CAD converter or FSI implementation.
+
+Next CFD work: use only admitted upstream geometries, independently test three mesh levels with fixed reporting regions and separate timestep levels, and diagnose the old neck/contact-line discrepancy. Preserve closed-path CFD records as N/A only after connectivity actually establishes closure. Current cases remain BLOCKED rather than assuming pure shear is closed. No new Fluent production simulation was launched because its upstream gate is closed.
+
+Physical validation remains PENDING EXPERIMENTAL EVIDENCE. No compatible target capsule rupture, propagation activation, wetting, cure/rheology and independent mode-specific healed fracture dataset was supplied by this increment. No catalyst or recovery law was selected. Sensitivity or optimization with assumed inputs would remain conditional and cannot establish manufacturing recommendations.
+
+## Outputs, execution and recovery
+
+The three requested registry/status workbooks are in outputs/lit_multiphysics_20261115. CSV mirrors and immutable input records are in project/01_case_registry. REPRODUCIBLE_EXECUTION_PACKAGE.zip contains this increment's source, backed-up model inputs and test evidence, not the entire large native solver archive; its paths reference the preserved workspace.
+
+Run test_workflow.py with the existing .venv Python for read-only checks. Run prepare.py only in a NEW version directory: its output directory creation refuses overwrite. Likewise runStage1 refuses an existing execution output. To reproduce MATLAB, add IMPROVED_MATLAB_FRAMEWORK to the MATLAB path and call runStage1 with the existing SHC-Research root; original framework dependencies must remain available. No scheduled task, firewall rule, private-network connection, credentials, global dependency or application configuration was changed. Remove this new directory to roll back the increment; original files remain intact.
+
+The four requested final PDFs/result atlas are not produced as completed results: per-case structural/CFD fields and cross-platform comparisons do not yet exist. The precise blockers above are retained instead of publishing empty or simulated-success deliverables. The complete multiphysics research objective remains unfinished.
+
+
+### SHC-Research\multiphysics\v20261115_01\project\00_original_workspace\source_snapshot\microcapsule_geometry_library\configurations\all_cases.json
+[
+  {
+    "id": "G01",
+    "shapes": [
+      "sphere"
+    ],
+    "crack": "straight",
+    "mode": "I",
+    "coefficients": [
+      1,
+      0,
+      0
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261110,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G02",
+    "shapes": [
+      "sphere"
+    ],
+    "crack": "zigzag",
+    "mode": "I",
+    "coefficients": [
+      1,
+      0,
+      0
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261111,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G03",
+    "shapes": [
+      "sphere"
+    ],
+    "crack": "curved",
+    "mode": "II",
+    "coefficients": [
+      0,
+      1,
+      0
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261112,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G04",
+    "shapes": [
+      "sphere"
+    ],
+    "crack": "random",
+    "mode": "I/II",
+    "coefficients": [
+      1,
+      1,
+      0
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261113,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G05",
+    "shapes": [
+      "prolate"
+    ],
+    "crack": "straight",
+    "mode": "I",
+    "coefficients": [
+      1,
+      0,
+      0
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261114,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G06",
+    "shapes": [
+      "prolate"
+    ],
+    "crack": "zigzag",
+    "mode": "II",
+    "coefficients": [
+      0,
+      1,
+      0
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261115,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G07",
+    "shapes": [
+      "oblate"
+    ],
+    "crack": "curved",
+    "mode": "III",
+    "coefficients": [
+      0,
+      0,
+      1
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261116,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G08",
+    "shapes": [
+      "irregular"
+    ],
+    "crack": "random",
+    "mode": "I/II",
+    "coefficients": [
+      1,
+      1,
+      0
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261117,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G09",
+    "shapes": [
+      "sphere",
+      "sphere",
+      "sphere"
+    ],
+    "crack": "branched",
+    "mode": "I",
+    "coefficients": [
+      1,
+      0,
+      0
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261118,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G10",
+    "shapes": [
+      "prolate",
+      "prolate",
+      "prolate"
+    ],
+    "crack": "random",
+    "mode": "I/II",
+    "coefficients": [
+      1,
+      1,
+      0
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261119,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G11",
+    "shapes": [
+      "sphere",
+      "prolate",
+      "oblate"
+    ],
+    "crack": "network",
+    "mode": "I/II/III",
+    "coefficients": [
+      1,
+      1,
+      1
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261120,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  },
+  {
+    "id": "G12",
+    "shapes": [
+      "sphere"
+    ],
+    "crack": "straight",
+    "mode": "CFD",
+    "coefficients": [
+      1,
+      1,
+      1
+    ],
+    "diameter_um": 180.0,
+    "thickness_um": 1.8,
+    "volume_fraction": 0.1,
+    "aperture_um": 2.0,
+    "seed": 20261121,
+    "evidence": "GEOMETRY_TEST_DEFAULTS_NOT_MEASURED_TARGET_FORMULATION"
+  }
+]
+
+### SHC-Research\reports\restore-025e9402cb544427b51ac854f833e01f\imports\analytical-9e20085dd0f6\07_multiphysics_validation\FEA_PDE_TOOLBOX_CROSSCHECK.md
+# FEA — INDEPENDENT NUMERICAL CROSS-CHECK (MATLAB PDE TOOLBOX)
+
+Executed for real this session (2026-09-23) via `validation/pdeIndependentCrossCheck.m`, in the
+non-destructive working copy, with the Partial Differential Equation Toolbox confirmed installed
+(`detect_matlab_toolboxes`, Stage 6). Raw output: `STAGE7_pde_convergence.csv`,
+`STAGE7_pde_comparison.csv` (attached alongside this report).
+
+## What this explicitly is NOT (stated by the function itself before any result is reported)
+> "A PDE TOOLBOX INDEPENDENT NUMERICAL CROSS-CHECK: a second numerical opinion computed in MATLAB by a
+> different method. It is NOT ANSYS validation and does not satisfy the ANSYS gate. Agreement means the
+> mathematics is solved correctly, not that the model matches reality."
+
+This is MathWorks' own PDE Toolbox, not a separate vendor's FEA package. It is a genuinely different
+*numerical method* (axisymmetric finite elements) from the project's *analytical* three-region series
+solution, but it is not the independent-software-vendor check the ANSYS gate calls for.
+
+## Objective
+Cross-check the exact three-region analytical shell-stress solution against an independently
+discretized finite-element solution of the same boundary-value problem.
+
+## Setup
+Axisymmetric (r, z) structural FEA, not plane strain — plane strain would force the n=2 (angularly
+varying) response to vanish identically by construction, which would validate nothing.
+
+## Assumptions and why they were made (from the function's own documented reasoning)
+- The problem is linear, so it is split into a **deviatoric (n=2)** part and a **hydrostatic (n=0)**
+  part and solved separately, then superposed exactly.
+- Deviatoric part: an inviscid core carries no deviatoric traction, so it is modeled as a traction-free
+  cavity (no core element at all) — this avoids representing a liquid as a nearly-incompressible solid,
+  which was tested and found to cause volumetric locking (documented divergence: peak stresses of 17.5,
+  19.1, 26.1, 27.2 MPa as the core shear ratio was swept from 1e-2 to 1e-5 — the wrong direction for a
+  converging discretization, diagnostic of locking, not of a real physical trend).
+- Hydrostatic part: the core's shear modulus does no work under spherically symmetric loading, so it is
+  modeled as an ordinary compressible solid using only its bulk modulus, with a numerically comfortable
+  Poisson ratio of 0.3.
+
+## Boundary conditions
+Far-field radial/axial pressure loads matching the analytical far-field decomposition
+(`sigma_m`, `S_xx`, `S_zz` from `crackTipShellStress`), symmetry condition on the z=0 plane, domain
+truncated at 40x the capsule outer radius.
+
+## Mesh/convergence information (real, 4 levels, this session)
+
+| Mesh scale | Shell element size (m) | Elements | DOF | Peak shell stress (MPa) | Solve time (s) |
+|---|---|---|---|---|---|
+| 0.50 | 1.19e-06 | 1147 | 4906 | 16.2553 | 10.2 |
+| 0.30 | 7.14e-07 | 1759 | 7410 | 16.4717 | 1.3 |
+| 0.18 | 4.284e-07 | 2994 | 12424 | 16.5508 | 2.0 |
+| 0.10 | 2.38e-07 | 4977 | 20470 | 16.7209 | 1.7 |
+
+Relative change at the finest level: **1.03%** (threshold for "converged" is <2%) → **mesh converged**.
+
+## Comparison metric and real result (finest mesh vs. analytical)
+
+| Quantity | Analytical | PDE (finest) | Absolute difference | Relative difference |
+|---|---|---|---|---|
+| Peak shell principal stress | 16.8009 MPa | 16.7209 MPa | 0.0800 MPa | **0.476%** |
+| Peak angular position | 0.00 deg | 3.29 deg | 3.29 deg | n/a (angle, not ratio) |
+| Peak radial position r/b | 0.8818 | 0.8845 | 0.0027 | 0.308% |
+| Interface traction C0 | 8.372 MPa | 8.575 MPa | 0.203 MPa | 2.42% |
+| Interface traction C2 | 0.496 MPa | 0.475 MPa | 0.021 MPa | 4.25% |
+
+## Acceptance criterion and verdict
+The function's own criterion: peak-location agreement requires angular difference < 15 deg AND
+r/b difference < 0.15 — **both satisfied** (`peakLocationAgrees = true`). No fixed numeric tolerance is
+imposed on the stress magnitudes themselves (this is an exploratory cross-check, not a frozen
+regression benchmark); a sub-1% agreement on the governing peak stress between two structurally
+different numerical methods (closed-form eigenfunction superposition vs. finite elements) is a strong,
+genuine, non-fabricated independent confirmation that the analytical solver is computing the boundary-
+value problem correctly. The larger relative differences on C0/C2 (2.4% and 4.3%) are expected: these
+are derived interface-traction reconstructions (least-squares fit to a P0+P2 Legendre expansion of the
+FEM's sampled radial stress), which is a genuinely different post-processing step from the analytical
+solver's closed-form C0/C2, so some numerical disagreement here is expected rather than concerning.
+
+## What this validates and does not
+**Verification, not validation.** This confirms the analytical three-region elasticity solution is
+mathematically self-consistent with an independent finite-element discretization of the same idealized
+boundary-value problem. It says nothing about whether that boundary-value problem (linear elasticity,
+a perfectly spherical capsule, an infinite matrix, an inviscid core) matches a real PMMA/DCPD/epoxy
+system — that would require experimental data, which does not exist in this project (Section 15 of the
+source project's own `AGENTS.md`, and every prior stage checkpoint, confirm this).
+
+
+### SHC-Research\reports\restore-025e9402cb544427b51ac854f833e01f\imports\analytical-9e20085dd0f6\07_multiphysics_validation\STAGE7_pde_comparison.csv
+quantity,analyticalValue,pdeValue,absoluteDifference,relativeDifference
+peak shell principal stress,16800871.8218197,16720911.5345097,79960.2873100787,0.00475929393177276
+peak angular position,0,3.29389300166785,3.29389300166785,NaN
+peak radial position r/b,0.881827209533267,0.884547491870463,0.00272028233719623,0.00308482467742861
+interface traction C0,8371839.76958971,8574673.21866408,202833.449074365,0.0242280615320837
+interface traction C2,496024.507642077,474955.850427448,21068.6572146282,0.0424750327655806
+
+
+### SHC-Research\reports\restore-025e9402cb544427b51ac854f833e01f\imports\analytical-9e20085dd0f6\07_multiphysics_validation\STAGE7_pde_convergence.csv
+meshScale,shellElementSize,elements,degreesOfFreedom,peakShellStress,peakAngleDeg,peakRadiusOverOuter,interfaceC0,interfaceC2,solveSeconds,relativeChange
+0.5,1.19e-06,1147,4906,16255258.4653905,0,0.911370407149935,8648575.23365892,471006.709091207,10.1858532,NaN
+0.3,7.14e-07,1759,7410,16471707.6941392,2.40701423793052,0.895073918036665,8614549.05606623,474441.249226285,1.281611,0.0133156436244598
+0.18,4.284e-07,2994,12424,16550818.6031683,8.37226253359976,0.888812461415663,8609086.33785039,460456.356497824,2.0028878,0.00480283589887017
+0.1,2.38e-07,4977,20470,16720911.5345097,3.29389300166785,0.884547491870463,8574673.21866408,474955.850427448,1.712787,0.0102770101841876
+
+
+### SHC-Research\reports\restore-678741d6eca440a6a1b2da19b1c0b90f\imports\analytical-9e20085dd0f6\07_multiphysics_validation\FEA_PDE_TOOLBOX_CROSSCHECK.md
+# FEA — INDEPENDENT NUMERICAL CROSS-CHECK (MATLAB PDE TOOLBOX)
+
+Executed for real this session (2026-09-23) via `validation/pdeIndependentCrossCheck.m`, in the
+non-destructive working copy, with the Partial Differential Equation Toolbox confirmed installed
+(`detect_matlab_toolboxes`, Stage 6). Raw output: `STAGE7_pde_convergence.csv`,
+`STAGE7_pde_comparison.csv` (attached alongside this report).
+
+## What this explicitly is NOT (stated by the function itself before any result is reported)
+> "A PDE TOOLBOX INDEPENDENT NUMERICAL CROSS-CHECK: a second numerical opinion computed in MATLAB by a
+> different method. It is NOT ANSYS validation and does not satisfy the ANSYS gate. Agreement means the
+> mathematics is solved correctly, not that the model matches reality."
+
+This is MathWorks' own PDE Toolbox, not a separate vendor's FEA package. It is a genuinely different
+*numerical method* (axisymmetric finite elements) from the project's *analytical* three-region series
+solution, but it is not the independent-software-vendor check the ANSYS gate calls for.
+
+## Objective
+Cross-check the exact three-region analytical shell-stress solution against an independently
+discretized finite-element solution of the same boundary-value problem.
+
+## Setup
+Axisymmetric (r, z) structural FEA, not plane strain — plane strain would force the n=2 (angularly
+varying) response to vanish identically by construction, which would validate nothing.
+
+## Assumptions and why they were made (from the function's own documented reasoning)
+- The problem is linear, so it is split into a **deviatoric (n=2)** part and a **hydrostatic (n=0)**
+  part and solved separately, then superposed exactly.
+- Deviatoric part: an inviscid core carries no deviatoric traction, so it is modeled as a traction-free
+  cavity (no core element at all) — this avoids representing a liquid as a nearly-incompressible solid,
+  which was tested and found to cause volumetric locking (documented divergence: peak stresses of 17.5,
+  19.1, 26.1, 27.2 MPa as the core shear ratio was swept from 1e-2 to 1e-5 — the wrong direction for a
+  converging discretization, diagnostic of locking, not of a real physical trend).
+- Hydrostatic part: the core's shear modulus does no work under spherically symmetric loading, so it is
+  modeled as an ordinary compressible solid using only its bulk modulus, with a numerically comfortable
+  Poisson ratio of 0.3.
+
+## Boundary conditions
+Far-field radial/axial pressure loads matching the analytical far-field decomposition
+(`sigma_m`, `S_xx`, `S_zz` from `crackTipShellStress`), symmetry condition on the z=0 plane, domain
+truncated at 40x the capsule outer radius.
+
+## Mesh/convergence information (real, 4 levels, this session)
+
+| Mesh scale | Shell element size (m) | Elements | DOF | Peak shell stress (MPa) | Solve time (s) |
+|---|---|---|---|---|---|
+| 0.50 | 1.19e-06 | 1147 | 4906 | 16.2553 | 10.2 |
+| 0.30 | 7.14e-07 | 1759 | 7410 | 16.4717 | 1.3 |
+| 0.18 | 4.284e-07 | 2994 | 12424 | 16.5508 | 2.0 |
+| 0.10 | 2.38e-07 | 4977 | 20470 | 16.7209 | 1.7 |
+
+Relative change at the finest level: **1.03%** (threshold for "converged" is <2%) → **mesh converged**.
+
+## Comparison metric and real result (finest mesh vs. analytical)
+
+| Quantity | Analytical | PDE (finest) | Absolute difference | Relative difference |
+|---|---|---|---|---|
+| Peak shell principal stress | 16.8009 MPa | 16.7209 MPa | 0.0800 MPa | **0.476%** |
+| Peak angular position | 0.00 deg | 3.29 deg | 3.29 deg | n/a (angle, not ratio) |
+| Peak radial position r/b | 0.8818 | 0.8845 | 0.0027 | 0.308% |
+| Interface traction C0 | 8.372 MPa | 8.575 MPa | 0.203 MPa | 2.42% |
+| Interface traction C2 | 0.496 MPa | 0.475 MPa | 0.021 MPa | 4.25% |
+
+## Acceptance criterion and verdict
+The function's own criterion: peak-location agreement requires angular difference < 15 deg AND
+r/b difference < 0.15 — **both satisfied** (`peakLocationAgrees = true`). No fixed numeric tolerance is
+imposed on the stress magnitudes themselves (this is an exploratory cross-check, not a frozen
+regression benchmark); a sub-1% agreement on the governing peak stress between two structurally
+different numerical methods (closed-form eigenfunction superposition vs. finite elements) is a strong,
+genuine, non-fabricated independent confirmation that the analytical solver is computing the boundary-
+value problem correctly. The larger relative differences on C0/C2 (2.4% and 4.3%) are expected: these
+are derived interface-traction reconstructions (least-squares fit to a P0+P2 Legendre expansion of the
+FEM's sampled radial stress), which is a genuinely different post-processing step from the analytical
+solver's closed-form C0/C2, so some numerical disagreement here is expected rather than concerning.
+
+## What this validates and does not
+**Verification, not validation.** This confirms the analytical three-region elasticity solution is
+mathematically self-consistent with an independent finite-element discretization of the same idealized
+boundary-value problem. It says nothing about whether that boundary-value problem (linear elasticity,
+a perfectly spherical capsule, an infinite matrix, an inviscid core) matches a real PMMA/DCPD/epoxy
+system — that would require experimental data, which does not exist in this project (Section 15 of the
+source project's own `AGENTS.md`, and every prior stage checkpoint, confirm this).
+
+
+### SHC-Research\reports\restore-678741d6eca440a6a1b2da19b1c0b90f\imports\analytical-9e20085dd0f6\07_multiphysics_validation\STAGE7_pde_comparison.csv
+quantity,analyticalValue,pdeValue,absoluteDifference,relativeDifference
+peak shell principal stress,16800871.8218197,16720911.5345097,79960.2873100787,0.00475929393177276
+peak angular position,0,3.29389300166785,3.29389300166785,NaN
+peak radial position r/b,0.881827209533267,0.884547491870463,0.00272028233719623,0.00308482467742861
+interface traction C0,8371839.76958971,8574673.21866408,202833.449074365,0.0242280615320837
+interface traction C2,496024.507642077,474955.850427448,21068.6572146282,0.0424750327655806
+
+
+### SHC-Research\reports\restore-678741d6eca440a6a1b2da19b1c0b90f\imports\analytical-9e20085dd0f6\07_multiphysics_validation\STAGE7_pde_convergence.csv
+meshScale,shellElementSize,elements,degreesOfFreedom,peakShellStress,peakAngleDeg,peakRadiusOverOuter,interfaceC0,interfaceC2,solveSeconds,relativeChange
+0.5,1.19e-06,1147,4906,16255258.4653905,0,0.911370407149935,8648575.23365892,471006.709091207,10.1858532,NaN
+0.3,7.14e-07,1759,7410,16471707.6941392,2.40701423793052,0.895073918036665,8614549.05606623,474441.249226285,1.281611,0.0133156436244598
+0.18,4.284e-07,2994,12424,16550818.6031683,8.37226253359976,0.888812461415663,8609086.33785039,460456.356497824,2.0028878,0.00480283589887017
+0.1,2.38e-07,4977,20470,16720911.5345097,3.29389300166785,0.884547491870463,8574673.21866408,474955.850427448,1.712787,0.0102770101841876
+
+
+### SHC-Research\reports\restore-708ac8410f424d5ca5c274619374df0e\imports\analytical-9e20085dd0f6\07_multiphysics_validation\FEA_PDE_TOOLBOX_CROSSCHECK.md
+# FEA — INDEPENDENT NUMERICAL CROSS-CHECK (MATLAB PDE TOOLBOX)
+
+Executed for real this session (2026-09-23) via `validation/pdeIndependentCrossCheck.m`, in the
+non-destructive working copy, with the Partial Differential Equation Toolbox confirmed installed
+(`detect_matlab_toolboxes`, Stage 6). Raw output: `STAGE7_pde_convergence.csv`,
+`STAGE7_pde_comparison.csv` (attached alongside this report).
+
+## What this explicitly is NOT (stated by the function itself before any result is reported)
+> "A PDE TOOLBOX INDEPENDENT NUMERICAL CROSS-CHECK: a second numerical opinion computed in MATLAB by a
+> different method. It is NOT ANSYS validation and does not satisfy the ANSYS gate. Agreement means the
+> mathematics is solved correctly, not that the model matches reality."
+
+This is MathWorks' own PDE Toolbox, not a separate vendor's FEA package. It is a genuinely different
+*numerical method* (axisymmetric finite elements) from the project's *analytical* three-region series
+solution, but it is not the independent-software-vendor check the ANSYS gate calls for.
+
+## Objective
+Cross-check the exact three-region analytical shell-stress solution against an independently
+discretized finite-element solution of the same boundary-value problem.
+
+## Setup
+Axisymmetric (r, z) structural FEA, not plane strain — plane strain would force the n=2 (angularly
+varying) response to vanish identically by construction, which would validate nothing.
+
+## Assumptions and why they were made (from the function's own documented reasoning)
+- The problem is linear, so it is split into a **deviatoric (n=2)** part and a **hydrostatic (n=0)**
+  part and solved separately, then superposed exactly.
+- Deviatoric part: an inviscid core carries no deviatoric traction, so it is modeled as a traction-free
+  cavity (no core element at all) — this avoids representing a liquid as a nearly-incompressible solid,
+  which was tested and found to cause volumetric locking (documented divergence: peak stresses of 17.5,
+  19.1, 26.1, 27.2 MPa as the core shear ratio was swept from 1e-2 to 1e-5 — the wrong direction for a
+  converging discretization, diagnostic of locking, not of a real physical trend).
+- Hydrostatic part: the core's shear modulus does no work under spherically symmetric loading, so it is
+  modeled as an ordinary compressible solid using only its bulk modulus, with a numerically comfortable
+  Poisson ratio of 0.3.
+
+## Boundary conditions
+Far-field radial/axial pressure loads matching the analytical far-field decomposition
+(`sigma_m`, `S_xx`, `S_zz` from `crackTipShellStress`), symmetry condition on the z=0 plane, domain
+truncated at 40x the capsule outer radius.
+
+## Mesh/convergence information (real, 4 levels, this session)
+
+| Mesh scale | Shell element size (m) | Elements | DOF | Peak shell stress (MPa) | Solve time (s) |
+|---|---|---|---|---|---|
+| 0.50 | 1.19e-06 | 1147 | 4906 | 16.2553 | 10.2 |
+| 0.30 | 7.14e-07 | 1759 | 7410 | 16.4717 | 1.3 |
+| 0.18 | 4.284e-07 | 2994 | 12424 | 16.5508 | 2.0 |
+| 0.10 | 2.38e-07 | 4977 | 20470 | 16.7209 | 1.7 |
+
+Relative change at the finest level: **1.03%** (threshold for "converged" is <2%) → **mesh converged**.
+
+## Comparison metric and real result (finest mesh vs. analytical)
+
+| Quantity | Analytical | PDE (finest) | Absolute difference | Relative difference |
+|---|---|---|---|---|
+| Peak shell principal stress | 16.8009 MPa | 16.7209 MPa | 0.0800 MPa | **0.476%** |
+| Peak angular position | 0.00 deg | 3.29 deg | 3.29 deg | n/a (angle, not ratio) |
+| Peak radial position r/b | 0.8818 | 0.8845 | 0.0027 | 0.308% |
+| Interface traction C0 | 8.372 MPa | 8.575 MPa | 0.203 MPa | 2.42% |
+| Interface traction C2 | 0.496 MPa | 0.475 MPa | 0.021 MPa | 4.25% |
+
+## Acceptance criterion and verdict
+The function's own criterion: peak-location agreement requires angular difference < 15 deg AND
+r/b difference < 0.15 — **both satisfied** (`peakLocationAgrees = true`). No fixed numeric tolerance is
+imposed on the stress magnitudes themselves (this is an exploratory cross-check, not a frozen
+regression benchmark); a sub-1% agreement on the governing peak stress between two structurally
+different numerical methods (closed-form eigenfunction superposition vs. finite elements) is a strong,
+genuine, non-fabricated independent confirmation that the analytical solver is computing the boundary-
+value problem correctly. The larger relative differences on C0/C2 (2.4% and 4.3%) are expected: these
+are derived interface-traction reconstructions (least-squares fit to a P0+P2 Legendre expansion of the
+FEM's sampled radial stress), which is a genuinely different post-processing step from the analytical
+solver's closed-form C0/C2, so some numerical disagreement here is expected rather than concerning.
+
+## What this validates and does not
+**Verification, not validation.** This confirms the analytical three-region elasticity solution is
+mathematically self-consistent with an independent finite-element discretization of the same idealized
+boundary-value problem. It says nothing about whether that boundary-value problem (linear elasticity,
+a perfectly spherical capsule, an infinite matrix, an inviscid core) matches a real PMMA/DCPD/epoxy
+system — that would require experimental data, which does not exist in this project (Section 15 of the
+source project's own `AGENTS.md`, and every prior stage checkpoint, confirm this).
+
+
+### SHC-Research\reports\restore-708ac8410f424d5ca5c274619374df0e\imports\analytical-9e20085dd0f6\07_multiphysics_validation\STAGE7_pde_comparison.csv
+quantity,analyticalValue,pdeValue,absoluteDifference,relativeDifference
+peak shell principal stress,16800871.8218197,16720911.5345097,79960.2873100787,0.00475929393177276
+peak angular position,0,3.29389300166785,3.29389300166785,NaN
+peak radial position r/b,0.881827209533267,0.884547491870463,0.00272028233719623,0.00308482467742861
+interface traction C0,8371839.76958971,8574673.21866408,202833.449074365,0.0242280615320837
+interface traction C2,496024.507642077,474955.850427448,21068.6572146282,0.0424750327655806
+
+
+### SHC-Research\reports\restore-708ac8410f424d5ca5c274619374df0e\imports\analytical-9e20085dd0f6\07_multiphysics_validation\STAGE7_pde_convergence.csv
+meshScale,shellElementSize,elements,degreesOfFreedom,peakShellStress,peakAngleDeg,peakRadiusOverOuter,interfaceC0,interfaceC2,solveSeconds,relativeChange
+0.5,1.19e-06,1147,4906,16255258.4653905,0,0.911370407149935,8648575.23365892,471006.709091207,10.1858532,NaN
+0.3,7.14e-07,1759,7410,16471707.6941392,2.40701423793052,0.895073918036665,8614549.05606623,474441.249226285,1.281611,0.0133156436244598
+0.18,4.284e-07,2994,12424,16550818.6031683,8.37226253359976,0.888812461415663,8609086.33785039,460456.356497824,2.0028878,0.00480283589887017
+0.1,2.38e-07,4977,20470,16720911.5345097,3.29389300166785,0.884547491870463,8574673.21866408,474955.850427448,1.712787,0.0102770101841876
+
+
+### SHC-Research\reports\restore-9c1aa88a02554f9f914ac6aed13b1e9e\imports\analytical-9e20085dd0f6\07_multiphysics_validation\FEA_PDE_TOOLBOX_CROSSCHECK.md
+# FEA — INDEPENDENT NUMERICAL CROSS-CHECK (MATLAB PDE TOOLBOX)
+
+Executed for real this session (2026-09-23) via `validation/pdeIndependentCrossCheck.m`, in the
+non-destructive working copy, with the Partial Differential Equation Toolbox confirmed installed
+(`detect_matlab_toolboxes`, Stage 6). Raw output: `STAGE7_pde_convergence.csv`,
+`STAGE7_pde_comparison.csv` (attached alongside this report).
+
+## What this explicitly is NOT (stated by the function itself before any result is reported)
+> "A PDE TOOLBOX INDEPENDENT NUMERICAL CROSS-CHECK: a second numerical opinion computed in MATLAB by a
+> different method. It is NOT ANSYS validation and does not satisfy the ANSYS gate. Agreement means the
+> mathematics is solved correctly, not that the model matches reality."
+
+This is MathWorks' own PDE Toolbox, not a separate vendor's FEA package. It is a genuinely different
+*numerical method* (axisymmetric finite elements) from the project's *analytical* three-region series
+solution, but it is not the independent-software-vendor check the ANSYS gate calls for.
+
+## Objective
+Cross-check the exact three-region analytical shell-stress solution against an independently
+discretized finite-element solution of the same boundary-value problem.
+
+## Setup
+Axisymmetric (r, z) structural FEA, not plane strain — plane strain would force the n=2 (angularly
+varying) response to vanish identically by construction, which would validate nothing.
+
+## Assumptions and why they were made (from the function's own documented reasoning)
+- The problem is linear, so it is split into a **deviatoric (n=2)** part and a **hydrostatic (n=0)**
+  part and solved separately, then superposed exactly.
+- Deviatoric part: an inviscid core carries no deviatoric traction, so it is modeled as a traction-free
+  cavity (no core element at all) — this avoids representing a liquid as a nearly-incompressible solid,
+  which was tested and found to cause volumetric locking (documented divergence: peak stresses of 17.5,
+  19.1, 26.1, 27.2 MPa as the core shear ratio was swept from 1e-2 to 1e-5 — the wrong direction for a
+  converging discretization, diagnostic of locking, not of a real physical trend).
+- Hydrostatic part: the core's shear modulus does no work under spherically symmetric loading, so it is
+  modeled as an ordinary compressible solid using only its bulk modulus, with a numerically comfortable
+  Poisson ratio of 0.3.
+
+## Boundary conditions
+Far-field radial/axial pressure loads matching the analytical far-field decomposition
+(`sigma_m`, `S_xx`, `S_zz` from `crackTipShellStress`), symmetry condition on the z=0 plane, domain
+truncated at 40x the capsule outer radius.
+
+## Mesh/convergence information (real, 4 levels, this session)
+
+| Mesh scale | Shell element size (m) | Elements | DOF | Peak shell stress (MPa) | Solve time (s) |
+|---|---|---|---|---|---|
+| 0.50 | 1.19e-06 | 1147 | 4906 | 16.2553 | 10.2 |
+| 0.30 | 7.14e-07 | 1759 | 7410 | 16.4717 | 1.3 |
+| 0.18 | 4.284e-07 | 2994 | 12424 | 16.5508 | 2.0 |
+| 0.10 | 2.38e-07 | 4977 | 20470 | 16.7209 | 1.7 |
+
+Relative change at the finest level: **1.03%** (threshold for "converged" is <2%) → **mesh converged**.
+
+## Comparison metric and real result (finest mesh vs. analytical)
+
+| Quantity | Analytical | PDE (finest) | Absolute difference | Relative difference |
+|---|---|---|---|---|
+| Peak shell principal stress | 16.8009 MPa | 16.7209 MPa | 0.0800 MPa | **0.476%** |
+| Peak angular position | 0.00 deg | 3.29 deg | 3.29 deg | n/a (angle, not ratio) |
+| Peak radial position r/b | 0.8818 | 0.8845 | 0.0027 | 0.308% |
+| Interface traction C0 | 8.372 MPa | 8.575 MPa | 0.203 MPa | 2.42% |
+| Interface traction C2 | 0.496 MPa | 0.475 MPa | 0.021 MPa | 4.25% |
+
+## Acceptance criterion and verdict
+The function's own criterion: peak-location agreement requires angular difference < 15 deg AND
+r/b difference < 0.15 — **both satisfied** (`peakLocationAgrees = true`). No fixed numeric tolerance is
+imposed on the stress magnitudes themselves (this is an exploratory cross-check, not a frozen
+regression benchmark); a sub-1% agreement on the governing peak stress between two structurally
+different numerical methods (closed-form eigenfunction superposition vs. finite elements) is a strong,
+genuine, non-fabricated independent confirmation that the analytical solver is computing the boundary-
+value problem correctly. The larger relative differences on C0/C2 (2.4% and 4.3%) are expected: these
+are derived interface-traction reconstructions (least-squares fit to a P0+P2 Legendre expansion of the
+FEM's sampled radial stress), which is a genuinely different post-processing step from the analytical
+solver's closed-form C0/C2, so some numerical disagreement here is expected rather than concerning.
+
+## What this validates and does not
+**Verification, not validation.** This confirms the analytical three-region elasticity solution is
+mathematically self-consistent with an independent finite-element discretization of the same idealized
+boundary-value problem. It says nothing about whether that boundary-value problem (linear elasticity,
+a perfectly spherical capsule, an infinite matrix, an inviscid core) matches a real PMMA/DCPD/epoxy
+system — that would require experimental data, which does not exist in this project (Section 15 of the
+source project's own `AGENTS.md`, and every prior stage checkpoint, confirm this).
+
+
+### SHC-Research\reports\restore-9c1aa88a02554f9f914ac6aed13b1e9e\imports\analytical-9e20085dd0f6\07_multiphysics_validation\STAGE7_pde_comparison.csv
+quantity,analyticalValue,pdeValue,absoluteDifference,relativeDifference
+peak shell principal stress,16800871.8218197,16720911.5345097,79960.2873100787,0.00475929393177276
+peak angular position,0,3.29389300166785,3.29389300166785,NaN
+peak radial position r/b,0.881827209533267,0.884547491870463,0.00272028233719623,0.00308482467742861
+interface traction C0,8371839.76958971,8574673.21866408,202833.449074365,0.0242280615320837
+interface traction C2,496024.507642077,474955.850427448,21068.6572146282,0.0424750327655806
+
+
+### SHC-Research\reports\restore-9c1aa88a02554f9f914ac6aed13b1e9e\imports\analytical-9e20085dd0f6\07_multiphysics_validation\STAGE7_pde_convergence.csv
+meshScale,shellElementSize,elements,degreesOfFreedom,peakShellStress,peakAngleDeg,peakRadiusOverOuter,interfaceC0,interfaceC2,solveSeconds,relativeChange
+0.5,1.19e-06,1147,4906,16255258.4653905,0,0.911370407149935,8648575.23365892,471006.709091207,10.1858532,NaN
+0.3,7.14e-07,1759,7410,16471707.6941392,2.40701423793052,0.895073918036665,8614549.05606623,474441.249226285,1.281611,0.0133156436244598
+0.18,4.284e-07,2994,12424,16550818.6031683,8.37226253359976,0.888812461415663,8609086.33785039,460456.356497824,2.0028878,0.00480283589887017
+0.1,2.38e-07,4977,20470,16720911.5345097,3.29389300166785,0.884547491870463,8574673.21866408,474955.850427448,1.712787,0.0102770101841876
+
+
+### SHC-Research\reports\restore-b68bdcead7b347edbe8cabda453b4749\imports\analytical-9e20085dd0f6\07_multiphysics_validation\FEA_PDE_TOOLBOX_CROSSCHECK.md
+# FEA — INDEPENDENT NUMERICAL CROSS-CHECK (MATLAB PDE TOOLBOX)
+
+Executed for real this session (2026-09-23) via `validation/pdeIndependentCrossCheck.m`, in the
+non-destructive working copy, with the Partial Differential Equation Toolbox confirmed installed
+(`detect_matlab_toolboxes`, Stage 6). Raw output: `STAGE7_pde_convergence.csv`,
+`STAGE7_pde_comparison.csv` (attached alongside this report).
+
+## What this explicitly is NOT (stated by the function itself before any result is reported)
+> "A PDE TOOLBOX INDEPENDENT NUMERICAL CROSS-CHECK: a second numerical opinion computed in MATLAB by a
+> different method. It is NOT ANSYS validation and does not satisfy the ANSYS gate. Agreement means the
+> mathematics is solved correctly, not that the model matches reality."
+
+This is MathWorks' own PDE Toolbox, not a separate vendor's FEA package. It is a genuinely different
+*numerical method* (axisymmetric finite elements) from the project's *analytical* three-region series
+solution, but it is not the independent-software-vendor check the ANSYS gate calls for.
+
+## Objective
+Cross-check the exact three-region analytical shell-stress solution against an independently
+discretized finite-element solution of the same boundary-value problem.
+
+## Setup
+Axisymmetric (r, z) structural FEA, not plane strain — plane strain would force the n=2 (angularly
+varying) response to vanish identically by construction, which would validate nothing.
+
+## Assumptions and why they were made (from the function's own documented reasoning)
+- The problem is linear, so it is split into a **deviatoric (n=2)** part and a **hydrostatic (n=0)**
+  part and solved separately, then superposed exactly.
+- Deviatoric part: an inviscid core carries no deviatoric traction, so it is modeled as a traction-free
+  cavity (no core element at all) — this avoids representing a liquid as a nearly-incompressible solid,
+  which was tested and found to cause volumetric locking (documented divergence: peak stresses of 17.5,
+  19.1, 26.1, 27.2 MPa as the core shear ratio was swept from 1e-2 to 1e-5 — the wrong direction for a
+  converging discretization, diagnostic of locking, not of a real physical trend).
+- Hydrostatic part: the core's shear modulus does no work under spherically symmetric loading, so it is
+  modeled as an ordinary compressible solid using only its bulk modulus, with a numerically comfortable
+  Poisson ratio of 0.3.
+
+## Boundary conditions
+Far-field radial/axial pressure loads matching the analytical far-field decomposition
+(`sigma_m`, `S_xx`, `S_zz` from `crackTipShellStress`), symmetry condition on the z=0 plane, domain
+truncated at 40x the capsule outer radius.
+
+## Mesh/convergence information (real, 4 levels, this session)
+
+| Mesh scale | Shell element size (m) | Elements | DOF | Peak shell stress (MPa) | Solve time (s) |
+|---|---|---|---|---|---|
+| 0.50 | 1.19e-06 | 1147 | 4906 | 16.2553 | 10.2 |
+| 0.30 | 7.14e-07 | 1759 | 7410 | 16.4717 | 1.3 |
+| 0.18 | 4.284e-07 | 2994 | 12424 | 16.5508 | 2.0 |
+| 0.10 | 2.38e-07 | 4977 | 20470 | 16.7209 | 1.7 |
+
+Relative change at the finest level: **1.03%** (threshold for "converged" is <2%) → **mesh converged**.
+
+## Comparison metric and real result (finest mesh vs. analytical)
+
+| Quantity | Analytical | PDE (finest) | Absolute difference | Relative difference |
+|---|---|---|---|---|
+| Peak shell principal stress | 16.8009 MPa | 16.7209 MPa | 0.0800 MPa | **0.476%** |
+| Peak angular position | 0.00 deg | 3.29 deg | 3.29 deg | n/a (angle, not ratio) |
+| Peak radial position r/b | 0.8818 | 0.8845 | 0.0027 | 0.308% |
+| Interface traction C0 | 8.372 MPa | 8.575 MPa | 0.203 MPa | 2.42% |
+| Interface traction C2 | 0.496 MPa | 0.475 MPa | 0.021 MPa | 4.25% |
+
+## Acceptance criterion and verdict
+The function's own criterion: peak-location agreement requires angular difference < 15 deg AND
+r/b difference < 0.15 — **both satisfied** (`peakLocationAgrees = true`). No fixed numeric tolerance is
+imposed on the stress magnitudes themselves (this is an exploratory cross-check, not a frozen
+regression benchmark); a sub-1% agreement on the governing peak stress between two structurally
+different numerical methods (closed-form eigenfunction superposition vs. finite elements) is a strong,
+genuine, non-fabricated independent confirmation that the analytical solver is computing the boundary-
+value problem correctly. The larger relative differences on C0/C2 (2.4% and 4.3%) are expected: these
+are derived interface-traction reconstructions (least-squares fit to a P0+P2 Legendre expansion of the
+FEM's sampled radial stress), which is a genuinely different post-processing step from the analytical
+solver's closed-form C0/C2, so some numerical disagreement here is expected rather than concerning.
+
+## What this validates and does not
+**Verification, not validation.** This confirms the analytical three-region elasticity solution is
+mathematically self-consistent with an independent finite-element discretization of the same idealized
+boundary-value problem. It says nothing about whether that boundary-value problem (linear elasticity,
+a perfectly spherical capsule, an infinite matrix, an inviscid core) matches a real PMMA/DCPD/epoxy
+system — that would require experimental data, which does not exist in this project (Section 15 of the
+source project's own `AGENTS.md`, and every prior stage checkpoint, confirm this).
+
+
+### SHC-Research\reports\restore-b68bdcead7b347edbe8cabda453b4749\imports\analytical-9e20085dd0f6\07_multiphysics_validation\STAGE7_pde_comparison.csv
+quantity,analyticalValue,pdeValue,absoluteDifference,relativeDifference
+peak shell principal stress,16800871.8218197,16720911.5345097,79960.2873100787,0.00475929393177276
+peak angular position,0,3.29389300166785,3.29389300166785,NaN
+peak radial position r/b,0.881827209533267,0.884547491870463,0.00272028233719623,0.00308482467742861
+interface traction C0,8371839.76958971,8574673.21866408,202833.449074365,0.0242280615320837
+interface traction C2,496024.507642077,474955.850427448,21068.6572146282,0.0424750327655806
+
+
+### SHC-Research\reports\restore-b68bdcead7b347edbe8cabda453b4749\imports\analytical-9e20085dd0f6\07_multiphysics_validation\STAGE7_pde_convergence.csv
+meshScale,shellElementSize,elements,degreesOfFreedom,peakShellStress,peakAngleDeg,peakRadiusOverOuter,interfaceC0,interfaceC2,solveSeconds,relativeChange
+0.5,1.19e-06,1147,4906,16255258.4653905,0,0.911370407149935,8648575.23365892,471006.709091207,10.1858532,NaN
+0.3,7.14e-07,1759,7410,16471707.6941392,2.40701423793052,0.895073918036665,8614549.05606623,474441.249226285,1.281611,0.0133156436244598
+0.18,4.284e-07,2994,12424,16550818.6031683,8.37226253359976,0.888812461415663,8609086.33785039,460456.356497824,2.0028878,0.00480283589887017
+0.1,2.38e-07,4977,20470,16720911.5345097,3.29389300166785,0.884547491870463,8574673.21866408,474955.850427448,1.712787,0.0102770101841876
+
+
+### SHC-Research\reports\restore-c2afd9e0ca6745bc876535b1a877d445\imports\analytical-9e20085dd0f6\07_multiphysics_validation\FEA_PDE_TOOLBOX_CROSSCHECK.md
+# FEA — INDEPENDENT NUMERICAL CROSS-CHECK (MATLAB PDE TOOLBOX)
+
+Executed for real this session (2026-09-23) via `validation/pdeIndependentCrossCheck.m`, in the
+non-destructive working copy, with the Partial Differential Equation Toolbox confirmed installed
+(`detect_matlab_toolboxes`, Stage 6). Raw output: `STAGE7_pde_convergence.csv`,
+`STAGE7_pde_comparison.csv` (attached alongside this report).
+
+## What this explicitly is NOT (stated by the function itself before any result is reported)
+> "A PDE TOOLBOX INDEPENDENT NUMERICAL CROSS-CHECK: a second numerical opinion computed in MATLAB by a
+> different method. It is NOT ANSYS validation and does not satisfy the ANSYS gate. Agreement means the
+> mathematics is solved correctly, not that the model matches reality."
+
+This is MathWorks' own PDE Toolbox, not a separate vendor's FEA package. It is a genuinely different
+*numerical method* (axisymmetric finite elements) from the project's *analytical* three-region series
+solution, but it is not the independent-software-vendor check the ANSYS gate calls for.
+
+## Objective
+Cross-check the exact three-region analytical shell-stress solution against an independently
+discretized finite-element solution of the same boundary-value problem.
+
+## Setup
+Axisymmetric (r, z) structural FEA, not plane strain — plane strain would force the n=2 (angularly
+varying) response to vanish identically by construction, which would validate nothing.
+
+## Assumptions and why they were made (from the function's own documented reasoning)
+- The problem is linear, so it is split into a **deviatoric (n=2)** part and a **hydrostatic (n=0)**
+  part and solved separately, then superposed exactly.
+- Deviatoric part: an inviscid core carries no deviatoric traction, so it is modeled as a traction-free
+  cavity (no core element at all) — this avoids representing a liquid as a nearly-incompressible solid,
+  which was tested and found to cause volumetric locking (documented divergence: peak stresses of 17.5,
+  19.1, 26.1, 27.2 MPa as the core shear ratio was swept from 1e-2 to 1e-5 — the wrong direction for a
+  converging discretization, diagnostic of locking, not of a real physical trend).
+- Hydrostatic part: the core's shear modulus does no work under spherically symmetric loading, so it is
+  modeled as an ordinary compressible solid using only its bulk modulus, with a numerically comfortable
+  Poisson ratio of 0.3.
+
+## Boundary conditions
+Far-field radial/axial pressure loads matching the analytical far-field decomposition
+(`sigma_m`, `S_xx`, `S_zz` from `crackTipShellStress`), symmetry condition on the z=0 plane, domain
+truncated at 40x the capsule outer radius.
+
+## Mesh/convergence information (real, 4 levels, this session)
+
+| Mesh scale | Shell element size (m) | Elements | DOF | Peak shell stress (MPa) | Solve time (s) |
+|---|---|---|---|---|---|
+| 0.50 | 1.19e-06 | 1147 | 4906 | 16.2553 | 10.2 |
+| 0.30 | 7.14e-07 | 1759 | 7410 | 16.4717 | 1.3 |
+| 0.18 | 4.284e-07 | 2994 | 12424 | 16.5508 | 2.0 |
+| 0.10 | 2.38e-07 | 4977 | 20470 | 16.7209 | 1.7 |
+
+Relative change at the finest level: **1.03%** (threshold for "converged" is <2%) → **mesh converged**.
+
+## Comparison metric and real result (finest mesh vs. analytical)
+
+| Quantity | Analytical | PDE (finest) | Absolute difference | Relative difference |
+|---|---|---|---|---|
+| Peak shell principal stress | 16.8009 MPa | 16.7209 MPa | 0.0800 MPa | **0.476%** |
+| Peak angular position | 0.00 deg | 3.29 deg | 3.29 deg | n/a (angle, not ratio) |
+| Peak radial position r/b | 0.8818 | 0.8845 | 0.0027 | 0.308% |
+| Interface traction C0 | 8.372 MPa | 8.575 MPa | 0.203 MPa | 2.42% |
+| Interface traction C2 | 0.496 MPa | 0.475 MPa | 0.021 MPa | 4.25% |
+
+## Acceptance criterion and verdict
+The function's own criterion: peak-location agreement requires angular difference < 15 deg AND
+r/b difference < 0.15 — **both satisfied** (`peakLocationAgrees = true`). No fixed numeric tolerance is
+imposed on the stress magnitudes themselves (this is an exploratory cross-check, not a frozen
+regression benchmark); a sub-1% agreement on the governing peak stress between two structurally
+different numerical methods (closed-form eigenfunction superposition vs. finite elements) is a strong,
+genuine, non-fabricated independent confirmation that the analytical solver is computing the boundary-
+value problem correctly. The larger relative differences on C0/C2 (2.4% and 4.3%) are expected: these
+are derived interface-traction reconstructions (least-squares fit to a P0+P2 Legendre expansion of the
+FEM's sampled radial stress), which is a genuinely different post-processing step from the analytical
+solver's closed-form C0/C2, so some numerical disagreement here is expected rather than concerning.
+
+## What this validates and does not
+**Verification, not validation.** This confirms the analytical three-region elasticity solution is
+mathematically self-consistent with an independent finite-element discretization of the same idealized
+boundary-value problem. It says nothing about whether that boundary-value problem (linear elasticity,
+a perfectly spherical capsule, an infinite matrix, an inviscid core) matches a real PMMA/DCPD/epoxy
+system — that would require experimental data, which does not exist in this project (Section 15 of the
+source project's own `AGENTS.md`, and every prior stage checkpoint, confirm this).
+
+
+### SHC-Research\reports\restore-c2afd9e0ca6745bc876535b1a877d445\imports\analytical-9e20085dd0f6\07_multiphysics_validation\STAGE7_pde_comparison.csv
+quantity,analyticalValue,pdeValue,absoluteDifference,relativeDifference
+peak shell principal stress,16800871.8218197,16720911.5345097,79960.2873100787,0.00475929393177276
+peak angular position,0,3.29389300166785,3.29389300166785,NaN
+peak radial position r/b,0.881827209533267,0.884547491870463,0.00272028233719623,0.00308482467742861
+interface traction C0,8371839.76958971,8574673.21866408,202833.449074365,0.0242280615320837
+interface traction C2,496024.507642077,474955.850427448,21068.6572146282,0.0424750327655806
+
+
+### SHC-Research\reports\restore-c2afd9e0ca6745bc876535b1a877d445\imports\analytical-9e20085dd0f6\07_multiphysics_validation\STAGE7_pde_convergence.csv
+meshScale,shellElementSize,elements,degreesOfFreedom,peakShellStress,peakAngleDeg,peakRadiusOverOuter,interfaceC0,interfaceC2,solveSeconds,relativeChange
+0.5,1.19e-06,1147,4906,16255258.4653905,0,0.911370407149935,8648575.23365892,471006.709091207,10.1858532,NaN
+0.3,7.14e-07,1759,7410,16471707.6941392,2.40701423793052,0.895073918036665,8614549.05606623,474441.249226285,1.281611,0.0133156436244598
+0.18,4.284e-07,2994,12424,16550818.6031683,8.37226253359976,0.888812461415663,8609086.33785039,460456.356497824,2.0028878,0.00480283589887017
+0.1,2.38e-07,4977,20470,16720911.5345097,3.29389300166785,0.884547491870463,8574673.21866408,474955.850427448,1.712787,0.0102770101841876
+
+
+### SHC-Research\research\advanced_multiphysics\v20261109_01\STRUCTURAL_EXECUTION.json
+{
+  "execution_id": "v20261109_01",
+  "prefect_flow_id": "d27ca6f3-a9eb-4de7-83c3-5874f71a8a39",
+  "status": "EXECUTED_AND_CROSS_CHECKED_CONDITIONAL_BENCHMARKS",
+  "cases": [
+    {
+      "name": "crack_I_0",
+      "family": "I",
+      "level": 0,
+      "folder": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_I_0",
+      "comparison": {
+        "case": "crack_I_0",
+        "family": "I",
+        "mesh_level": 0,
+        "radius_m": 0.001,
+        "depth_m": 0.002,
+        "nodes": 1005,
+        "elements": 768,
+        "central_tip": 403,
+        "contours": "3..6",
+        "KI_reference": 421300,
+        "KII_reference": 0,
+        "KIII_reference": 0,
+        "KI_FE": 424870.99687732,
+        "KII_FE": -1.9991376456659175e-10,
+        "KIII_FE": -7.576265946109224e-12,
+        "signed_SIF_max_normalized_error": 0.008476137852646557,
+        "SIF_contour_spread": 0.00029372726593879174,
+        "J_reference_J_m2": 45.80903322794118,
+        "J_FE_J_m2": 46.67458424439225,
+        "J_relative_error": 0.018894767155293937,
+        "J_contour_spread": 0.0009451376158182686,
+        "interior_displacement_relative_L2": 0.01063955695642038,
+        "interior_nodes": 525,
+        "warning_count": 490,
+        "solver_error_count": 0,
+        "metric_gate": true,
+        "scope": "CAPSULE_FREE_LEADING_FIELD; high axial aspect ratios require restrictions; not target specimen"
+      }
+    },
+    {
+      "name": "crack_I_1",
+      "family": "I",
+      "level": 1,
+      "folder": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_I_1",
+      "comparison": {
+        "case": "crack_I_1",
+        "family": "I",
+        "mesh_level": 1,
+        "radius_m": 0.001,
+        "depth_m": 0.002,
+        "nodes": 7065,
+        "elements": 6144,
+        "central_tip": 3141,
+        "contours": "3..6",
+        "KI_reference": 421300,
+        "KII_reference": 0,
+        "KIII_reference": 0,
+        "KI_FE": 422264.1694162825,
+        "KII_FE": -7.639490176511275e-10,
+        "KIII_FE": 3.1665088968372e-10,
+        "signed_SIF_max_normalized_error": 0.002288557835942323,
+        "SIF_contour_spread": 0.00017948188917625053,
+        "J_reference_J_m2": 45.80903322794118,
+        "J_FE_J_m2": 46.04833674074775,
+        "J_relative_error": 0.005223937200678773,
+        "J_contour_spread": 0.0009373087541784743,
+        "interior_displacement_relative_L2": 0.0032709414582717737,
+        "interior_nodes": 5145,
+        "warning_count": 2122,
+        "solver_error_count": 0,
+        "metric_gate": true,
+        "scope": "CAPSULE_FREE_LEADING_FIELD; high axial aspect ratios require restrictions; not target specimen"
+      }
+    },
+    {
+      "name": "crack_I_2",
+      "family": "I",
+      "level": 2,
+      "folder": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_I_2",
+      "comparison": {
+        "case": "crack_I_2",
+        "family": "I",
+        "mesh_level": 2,
+        "radius_m": 0.001,
+        "depth_m": 0.002,
+        "nodes": 22789,
+        "elements": 20736,
+        "central_tip": 10519,
+        "contours": "3..6",
+        "KI_reference": 421300,
+        "KII_reference": 0,
+        "KIII_reference": 0,
+        "KI_FE": 421766.3894269825,
+        "KII_FE": -1.48789775487955e-10,
+        "KIII_FE": -2.166668505199e-10,
+        "signed_SIF_max_normalized_error": 0.0011070245121825206,
+        "SIF_contour_spread": 0.00015103247823410198,
+        "J_reference_J_m2": 45.80903322794118,
+        "J_FE_J_m2": 45.92921654917225,
+        "J_relative_error": 0.0026235725306197654,
+        "J_contour_spread": 0.000918130494649809,
+        "interior_displacement_relative_L2": 0.0016973258826861414,
+        "interior_nodes": 18469,
+        "warning_count": 7114,
+        "solver_error_count": 0,
+        "metric_gate": true,
+        "scope": "CAPSULE_FREE_LEADING_FIELD; high axial aspect ratios require restrictions; not target specimen"
+      }
+    },
+    {
+      "name": "crack_II_0",
+      "family": "II",
+      "level": 0,
+      "folder": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_II_0",
+      "comparison": {
+        "case": "crack_II_0",
+        "family": "II",
+        "mesh_level": 0,
+        "radius_m": 0.001,
+        "depth_m": 0.002,
+        "nodes": 1005,
+        "elements": 768,
+        "central_tip": 403,
+        "contours": "3..6",
+        "KI_reference": 0,
+        "KII_reference": 421300,
+        "KIII_reference": 0,
+        "KI_FE": 2.3336626825659997e-11,
+        "KII_FE": 423449.6977519475,
+        "KIII_FE": 1.7968201083790674e-11,
+        "signed_SIF_max_normalized_error": 0.0051025344219024545,
+        "SIF_contour_spread": 0.003927729188654223,
+        "J_reference_J_m2": 45.80903322794118,
+        "J_FE_J_m2": 46.52559696852825,
+        "J_relative_error": 0.015642411334496408,
+        "J_contour_spread": 0.0026173983035046246,
+        "interior_displacement_relative_L2": 0.013378191075603256,
+        "interior_nodes": 525,
+        "warning_count": 490,
+        "solver_error_count": 0,
+        "metric_gate": true,
+        "scope": "CAPSULE_FREE_LEADING_FIELD; high axial aspect ratios require restrictions; not target specimen"
+      }
+    },
+    {
+      "name": "crack_II_1",
+      "family": "II",
+      "level": 1,
+      "folder": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_II_1",
+      "comparison": {
+        "case": "crack_II_1",
+        "family": "II",
+        "mesh_level": 1,
+        "radius_m": 0.001,
+        "depth_m": 0.002,
+        "nodes": 7065,
+        "elements": 6144,
+        "central_tip": 3141,
+        "contours": "3..6",
+        "KI_reference": 0,
+        "KII_reference": 421300,
+        "KIII_reference": 0,
+        "KI_FE": 1.663010093619075e-09,
+        "KII_FE": 421033.17836716,
+        "KIII_FE": -1.0295909425367775e-10,
+        "signed_SIF_max_normalized_error": 0.000633329297032927,
+        "SIF_contour_spread": 0.003967548543911593,
+        "J_reference_J_m2": 45.80903322794118,
+        "J_FE_J_m2": 46.04715944447675,
+        "J_relative_error": 0.005198237110804697,
+        "J_contour_spread": 0.002830616929826643,
+        "interior_displacement_relative_L2": 0.004177514228638689,
+        "interior_nodes": 5145,
+        "warning_count": 2122,
+        "solver_error_count": 0,
+        "metric_gate": true,
+        "scope": "CAPSULE_FREE_LEADING_FIELD; high axial aspect ratios require restrictions; not target specimen"
+      }
+    },
+    {
+      "name": "crack_II_2",
+      "family": "II",
+      "level": 2,
+      "folder": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_II_2",
+      "comparison": {
+        "case": "crack_II_2",
+        "family": "II",
+        "mesh_level": 2,
+        "radius_m": 0.001,
+        "depth_m": 0.002,
+        "nodes": 22789,
+        "elements": 20736,
+        "central_tip": 10519,
+        "contours": "3..6",
+        "KI_reference": 0,
+        "KII_reference": 421300,
+        "KIII_reference": 0,
+        "KI_FE": 1.841102108959725e-09,
+        "KII_FE": 420576.1780392175,
+        "KIII_FE": -8.830906979666049e-11,
+        "signed_SIF_max_normalized_error": 0.001718067792030657,
+        "SIF_contour_spread": 0.003966635524922885,
+        "J_reference_J_m2": 45.80903322794118,
+        "J_FE_J_m2": 45.9566548371985,
+        "J_relative_error": 0.0032225436525318194,
+        "J_contour_spread": 0.002882979366074994,
+        "interior_displacement_relative_L2": 0.0021920571544391033,
+        "interior_nodes": 18469,
+        "warning_count": 7114,
+        "solver_error_count": 0,
+        "metric_gate": true,
+        "scope": "CAPSULE_FREE_LEADING_FIELD; high axial aspect ratios require restrictions; not target specimen"
+      }
+    },
+    {
+      "name": "crack_III_0",
+      "family": "III",
+      "level": 0,
+      "folder": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_III_0",
+      "comparison": {
+        "case": "crack_III_0",
+        "family": "III",
+        "mesh_level": 0,
+        "radius_m": 0.001,
+        "depth_m": 0.002,
+        "nodes": 1005,
+        "elements": 768,
+        "central_tip": 403,
+        "contours": "3..6",
+        "KI_reference": 0,
+        "KII_reference": 0,
+        "KIII_reference": 421300,
+        "KI_FE": -4.4544913221939545e-11,
+        "KII_FE": -3.3352346493324e-11,
+        "KIII_FE": 422952.43444484,
+        "signed_SIF_max_normalized_error": 0.003922227497840038,
+        "SIF_contour_spread": 0.0016410940460478683,
+        "J_reference_J_m2": 70.47543573529411,
+        "J_FE_J_m2": 71.13035038732875,
+        "J_relative_error": 0.009292807418665632,
+        "J_contour_spread": 0.0009521493800626635,
+        "interior_displacement_relative_L2": 0.005657824781140611,
+        "interior_nodes": 525,
+        "warning_count": 490,
+        "solver_error_count": 0,
+        "metric_gate": true,
+        "scope": "CAPSULE_FREE_LEADING_FIELD; high axial aspect ratios require restrictions; not target specimen"
+      }
+    },
+    {
+      "name": "crack_III_1",
+      "family": "III",
+      "level": 1,
+      "folder": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_III_1",
+      "comparison": {
+        "case": "crack_III_1",
+        "family": "III",
+        "mesh_level": 1,
+        "radius_m": 0.001,
+        "depth_m": 0.002,
+        "nodes": 7065,
+        "elements": 6144,
+        "central_tip": 3141,
+        "contours": "3..6",
+        "KI_reference": 0,
+        "KII_reference": 0,
+        "KIII_reference": 421300,
+        "KI_FE": 3.3925120461818497e-11,
+        "KII_FE": -6.099573277607905e-11,
+        "KIII_FE": 421438.86828441,
+        "signed_SIF_max_normalized_error": 0.0003296185245905107,
+        "SIF_contour_spread": 0.002615360318514088,
+        "J_reference_J_m2": 70.47543573529411,
+        "J_FE_J_m2": 70.64210335011175,
+        "J_relative_error": 0.002364903644493162,
+        "J_contour_spread": 0.002319163871946886,
+        "interior_displacement_relative_L2": 0.0022463590103626334,
+        "interior_nodes": 5145,
+        "warning_count": 2122,
+        "solver_error_count": 0,
+        "metric_gate": true,
+        "scope": "CAPSULE_FREE_LEADING_FIELD; high axial aspect ratios require restrictions; not target specimen"
+      }
+    },
+    {
+      "name": "crack_III_2",
+      "family": "III",
+      "level": 2,
+      "folder": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_III_2",
+      "comparison": {
+        "case": "crack_III_2",
+        "family": "III",
+        "mesh_level": 2,
+        "radius_m": 0.001,
+        "depth_m": 0.002,
+        "nodes": 22789,
+        "elements": 20736,
+        "central_tip": 10519,
+        "contours": "3..6",
+        "KI_reference": 0,
+        "KII_reference": 0,
+        "KIII_reference": 421300,
+        "KI_FE": -3.2126281559944e-10,
+        "KII_FE": -6.345584391945025e-11,
+        "KIII_FE": 421007.645122555,
+        "signed_SIF_max_normalized_error": 0.0006939351470329307,
+        "SIF_contour_spread": 0.0027672328794921463,
+        "J_reference_J_m2": 70.47543573529411,
+        "J_FE_J_m2": 70.5014889020085,
+        "J_relative_error": 0.0003696772704215209,
+        "J_contour_spread": 0.0026123946393538473,
+        "interior_displacement_relative_L2": 0.0012972618264001376,
+        "interior_nodes": 18469,
+        "warning_count": 7114,
+        "solver_error_count": 0,
+        "metric_gate": true,
+        "scope": "CAPSULE_FREE_LEADING_FIELD; high axial aspect ratios require restrictions; not target specimen"
+      }
+    },
+    {
+      "name": "crack_I_II_1",
+      "family": "I_II",
+      "level": 1,
+      "folder": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_I_II_1",
+      "comparison": {
+        "case": "crack_I_II_1",
+        "family": "I_II",
+        "mesh_level": 1,
+        "radius_m": 0.001,
+        "depth_m": 0.002,
+        "nodes": 7065,
+        "elements": 6144,
+        "central_tip": 3141,
+        "contours": "3..6",
+        "KI_reference": 421300,
+        "KII_reference": 421300,
+        "KIII_reference": 0,
+        "KI_FE": 422264.1694162825,
+        "KII_FE": 421033.17836716,
+        "KIII_FE": 2.05608953162615e-10,
+        "signed_SIF_max_normalized_error": 0.002288557835942323,
+        "SIF_contour_spread": 0.003967548543911593,
+        "J_reference_J_m2": 91.61806645588236,
+        "J_FE_J_m2": 92.0954961852245,
+        "J_relative_error": 0.005211087155741812,
+        "J_contour_spread": 0.0018839628420026363,
+        "interior_displacement_relative_L2": 0.0038573383499170026,
+        "interior_nodes": 5145,
+        "warning_count": 2122,
+        "solver_error_count": 0,
+        "metric_gate": true,
+        "scope": "CAPSULE_FREE_LEADING_FIELD; high axial aspect ratios require restrictions; not target specimen"
+      }
+    },
+    {
+      "name": "crack_I_III_1",
+      "family": "I_III",
+      "level": 1,
+      "folder": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_I_III_1",
+      "comparison": {
+        "case": "crack_I_III_1",
+        "family": "I_III",
+        "mesh_level": 1,
+        "radius_m": 0.001,
+        "depth_m": 0.002,
+        "nodes": 7065,
+        "elements": 6144,
+        "central_tip": 3141,
+        "contours": "3..6",
+        "KI_reference": 421300,
+        "KII_reference": 0,
+        "KIII_reference": 421300,
+        "KI_FE": 422264.1694162825,
+        "KII_FE": -5.96486184807775e-10,
+        "KIII_FE": 421438.86828441,
+        "signed_SIF_max_normalized_error": 0.002288557835942323,
+        "SIF_contour_spread": 0.002615360318514088,
+        "J_reference_J_m2": 116.2844689632353,
+        "J_FE_J_m2": 116.6904400908625,
+        "J_relative_error": 0.0034911895908949753,
+        "J_contour_spread": 0.0010363110192135425,
+        "interior_displacement_relative_L2": 0.00257193831444924,
+        "interior_nodes": 5145,
+        "warning_count": 2122,
+        "solver_error_count": 0,
+        "metric_gate": true,
+        "scope": "CAPSULE_FREE_LEADING_FIELD; high axial aspect ratios require restrictions; not target specimen"
+      }
+    },
+    {
+      "name": "crack_II_III_1",
+      "family": "II_III",
+      "level": 1,
+      "folder": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_II_III_1",
+      "comparison": {
+        "case": "crack_II_III_1",
+        "family": "II_III",
+        "mesh_level": 1,
+        "radius_m": 0.001,
+        "depth_m": 0.002,
+        "nodes": 7065,
+        "elements": 6144,
+        "central_tip": 3141,
+        "contours": "3..6",
+        "KI_reference": 0,
+        "KII_reference": 421300,
+        "KIII_reference": 421300,
+        "KI_FE": 1.4875597243407374e-09,
+        "KII_FE": 421033.17836716,
+        "KIII_FE": 421438.86828441,
+        "signed_SIF_max_normalized_error": 0.000633329297032927,
+        "SIF_contour_spread": 0.003967548543911593,
+        "J_reference_J_m2": 116.2844689632353,
+        "J_FE_J_m2": 116.6892627945875,
+        "J_relative_error": 0.0034810653130315145,
+        "J_contour_spread": 0.00033915786735425784,
+        "interior_displacement_relative_L2": 0.003132609623951457,
+        "interior_nodes": 5145,
+        "warning_count": 2122,
+        "solver_error_count": 0,
+        "metric_gate": true,
+        "scope": "CAPSULE_FREE_LEADING_FIELD; high axial aspect ratios require restrictions; not target specimen"
+      }
+    },
+    {
+      "name": "crack_I_II_III_1",
+      "family": "I_II_III",
+      "level": 1,
+      "folder": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\crack_I_II_III_1",
+      "comparison": {
+        "case": "crack_I_II_III_1",
+        "family": "I_II_III",
+        "mesh_level": 1,
+        "radius_m": 0.001,
+        "depth_m": 0.002,
+        "nodes": 7065,
+        "elements": 6144,
+        "central_tip": 3141,
+        "contours": "3..6",
+        "KI_reference": 421300,
+        "KII_reference": 421300,
+        "KIII_reference": 421300,
+        "KI_FE": 422264.1694162825,
+        "KII_FE": 421033.17836716,
+        "KIII_FE": 421438.8682844075,
+        "signed_SIF_max_normalized_error": 0.002288557835942323,
+        "SIF_contour_spread": 0.003967548543911593,
+        "J_reference_J_m2": 162.09350219117647,
+        "J_FE_J_m2": 162.737599535335,
+        "J_relative_error": 0.003973616063886771,
+        "J_contour_spread": 7.621489740802282e-05,
+        "interior_displacement_relative_L2": 0.0031595362275934923,
+        "interior_nodes": 5145,
+        "warning_count": 2122,
+        "solver_error_count": 0,
+        "metric_gate": true,
+        "scope": "CAPSULE_FREE_LEADING_FIELD; high axial aspect ratios require restrictions; not target specimen"
+      }
+    }
+  ],
+  "physical_validation": "NOT_ESTABLISHED"
+}

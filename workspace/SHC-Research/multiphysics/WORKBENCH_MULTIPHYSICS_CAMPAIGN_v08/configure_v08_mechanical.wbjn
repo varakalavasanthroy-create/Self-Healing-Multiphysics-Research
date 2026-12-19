@@ -1,0 +1,36 @@
+import hashlib
+import json
+import os
+from traceback import format_exc
+
+base=r"C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v08"
+project=os.path.join(base,"G01_Mode_I_V08.wbpj")
+assert not GetAllSystems() and not os.path.exists(project)
+receipt=json.load(open(os.path.join(base,"G01_ARCHIVE_INPUT_RECEIPT.json")))
+mesh=os.path.join(base,"G01_L0_native_solids.cdb")
+with open(mesh,"rb") as stream:
+    assert hashlib.sha256(stream.read()).hexdigest()==receipt["verified_cdb_sha256"]
+Save(FilePath=project)
+with open(os.path.join(base,"WORKBENCH_MECHANICAL_SETUP.log"),"w") as log:
+    try:
+        source=GetTemplate(TemplateName="External Model").CreateSystem()
+        source.DisplayText="G01 V07 archive solid connectivity"
+        intake=source.GetContainer(ComponentName="Setup")
+        intake.AddDataFile(FilePath=mesh)
+        props=intake.GetExternalModelData().FilesData[0].GetDataProperty()
+        props.SetUnitSystem(System="MKS_STANDARD")
+        structural=GetTemplate(TemplateName="Static Structural",Solver="ANSYS").CreateSystem(Position="Right",RelativeTo=source)
+        structural.DisplayText="G01 V08 Mechanical coupling verification"
+        setup=source.GetComponent(Name="Setup")
+        setup.TransferData(TargetComponent=structural.GetComponent(Name="Model"))
+        setup.TransferData(TargetComponent=structural.GetComponent(Name="Engineering Data"))
+        setup.Update(AllDependencies=True)
+        structural.GetComponent(Name="Engineering Data").Update(AllDependencies=True)
+        structural.GetComponent(Name="Model").Update(AllDependencies=True)
+        Save(Overwrite=True)
+        model=structural.GetContainer(ComponentName="Model")
+        model.Edit(Interactive=True)
+        log.write("Imported archived SOLID187 geometry and material definitions. Opened Mechanical. No solve.\n")
+        log.flush()
+    except Exception:
+        log.write(format_exc())

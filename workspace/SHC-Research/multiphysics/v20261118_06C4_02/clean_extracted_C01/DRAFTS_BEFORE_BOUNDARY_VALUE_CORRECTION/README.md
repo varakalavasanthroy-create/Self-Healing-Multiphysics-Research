@@ -1,0 +1,1 @@
+Unsealed draft reports/code before native near-zero pressure precision correction. These are not current admission decisions. Native matrix/export/FE files were not moved or modified. Canonical root reports retain5exact-zero and19tiny-nonzero boundary values and Gate6A REJECTED.

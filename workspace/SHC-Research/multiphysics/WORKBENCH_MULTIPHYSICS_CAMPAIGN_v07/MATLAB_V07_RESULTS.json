@@ -1,0 +1,96 @@
+{
+  "matlab_version": "26.1.0.3346908 (R2026a) Update 5",
+  "scope": "Conditional extrapolation of the existing elastic G01 coarse reference for a fixed-crack native diagnostic. The predicted opening and material stresses come from the unperturbed mesh and provide scale and strength screening. The cavity pressure is incremental and requires initial absolute pressure and cavitation data for physical interpretation.",
+  "relative_support_displacement_m": [
+    1.5000000000000002E-8,
+    3.0000000000000004E-8
+  ],
+  "selected_for_conditional_fixed_crack_native_diagnostic": true,
+  "screens": {
+    "matrix_stress_below_diagnostic_screen": true,
+    "small_fractional_cavity_change": true,
+    "above_illustrative_pressure_floor": true,
+    "ordinary_geometry_within_kinematic_scale": true
+  },
+  "conditional_stress_screen_Pa": 8.75E+6,
+  "nominal_unperturbed_predicted_opening_m": [
+    1.2480092925917441E-8,
+    2.4960185851834882E-8
+  ],
+  "nominal_unperturbed_predicted_matrix_principal_Pa": [
+    1.4496265467496642E+6,
+    2.8992530934993285E+6
+  ],
+  "nominal_unperturbed_predicted_shell_principal_Pa": [
+    517761.97836236178,
+    1.0355239567247236E+6
+  ],
+  "nominal_unperturbed_predicted_pressure_increment_Pa": [
+    -44731.092683196286,
+    -89462.185366392572
+  ],
+  "illustrative_absolute_pressure_Pa": [
+    56593.907316803714,
+    11862.814633607428
+  ],
+  "illustrative_pressure_scope": "Atmospheric example for conservative diagnostic planning. Target pressure and cavitation remain unknown.",
+  "nominal_unperturbed_predicted_total_energy_J": [
+    9.5259341349950924E-11,
+    3.8103736539980369E-10
+  ],
+  "coarse_paired_predicted_G_J_m2": [
+    0.0018714809894723628,
+    0.0074859239578894511
+  ],
+  "literature_conditional_Gc_J_m2": [
+    [
+      69.162954545454539,
+      67.12875,
+      65.21078571428572
+    ],
+    [
+      80.437500000000014,
+      78.0716911764706,
+      75.841071428571439
+    ],
+    [
+      92.562954545454545,
+      89.840514705882356,
+      87.27364285714286
+    ]
+  ],
+  "formal_load_equality_separation_m": [
+    [
+      2.8557962883761888E-6,
+      2.8134858561996497E-6,
+      2.7730019346920572E-6
+    ],
+    [
+      3.0797803109939297E-6,
+      3.0341514135486422E-6,
+      2.9904922825110418E-6
+    ],
+    [
+      3.3037643336116697E-6,
+      3.2548169708976339E-6,
+      3.2079826303300268E-6
+    ]
+  ],
+  "cavity_fractional_volume_change_magnitude": [
+    2.9820728455464192E-5,
+    5.9641456910928384E-5
+  ],
+  "planar_meniscus_width_m": [
+    2E-5,
+    1E-5
+  ],
+  "planar_meniscus_radius_m": [
+    2.0000000000000015E-5,
+    1.0000000000000008E-5
+  ],
+  "planar_gas_minus_liquid_pressure_jump_Pa": [
+    1599.9999999999989,
+    3199.9999999999977
+  ],
+  "meniscus_scope": "Planar liquid wetting between parallel walls. Compare with finite slug in the actual vent geometry separately."
+}

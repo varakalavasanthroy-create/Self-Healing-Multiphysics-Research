@@ -1,0 +1,16 @@
+{
+  "observed_utc": "2026-11-10T07:13:29.014706+00:00",
+  "completed_case": "CFD01_L0_A07",
+  "solver_status": "EXECUTED_1200_CONVERGED_STEPS_30us",
+  "native_data_traceability": "VERIFIED_TWO_NONZERO_DAT_STATES_REOPENED_EXACT_ALPHA_MATCH",
+  "diagnostic_movies": "EXECUTED_TWO_MP4_AND_TWO_GIF_31_ACTUAL_STATES",
+  "original_resolution_gate": "FAILED_PRESERVED",
+  "dependent_CFD02_to_CFD10": "NOT_EXECUTED",
+  "mechanical_rupture": "BLOCKED_CALIBRATION_PRESCRIBED_OPENINGS_ONLY",
+  "curing_recovery": "NOT_EXECUTED",
+  "extension_adapters": "PROPOSED_UNTESTED_NOT_LAUNCHED; extending observation time is not assumed to cure front pinning",
+  "fine_diagnostic": "CFD01_L1_A01: actual separate native job; source execution file is authoritative",
+  "mesh_time_verification": "NOT_ESTABLISHED; fine diagnostic changes both grid and dt",
+  "dashboard": "FULL_APP_TEST_PASSED_PHONE_NOT_TESTED",
+  "archive": "412 members; local CRC and HDD copy SHA256 verified"
+}

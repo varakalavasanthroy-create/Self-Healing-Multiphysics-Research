@@ -1,0 +1,12 @@
+gridBestValue: -0.0007198
+gridBestDiameter_um: 76.3636
+gridBestThickness_um: 6
+gridBestNumberDensity: 200000000000
+refinedValue: -0.00053849
+refinedDiameter_um: 41.5997
+refinedThickness_um: 5.3279
+refinedNumberDensity: 215573101653.84
+exitFlag: 2
+paretoSize: 21
+methodNote: Grid search for the global picture, fmincon for refinement, gamultiobj for the coverage-versus-volume-fraction trade-off. Bayesian optimisation and Gaussian process regression are not used: evaluations here are cheap, so they would add machinery without adding information.
+validityNote: This optimisation runs on a VERIFIED model, not a VALIDATED one. The optimal design is the optimum OF THIS MODEL. Because sigma0 and m are unmeasured, the absolute rupture probability is not predictive and these designs should be read as a RANKING, not as performance guarantees.

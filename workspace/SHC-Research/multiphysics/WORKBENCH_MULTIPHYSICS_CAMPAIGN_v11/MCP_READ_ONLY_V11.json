@@ -1,0 +1,23 @@
+{
+  "mechanical": {
+    "tool": "list_mechanical_instances",
+    "protocol": "2025-11-25",
+    "responded": true
+  },
+  "fluent": {
+    "tool": "session_status",
+    "protocol": "2025-11-25",
+    "responded": true,
+    "backend_connected": false
+  },
+  "shc_evidence": {
+    "tool": "read_research_evidence",
+    "protocol": "2025-11-25",
+    "responded": true
+  },
+  "shc_local_scientific_agents": {
+    "tool": "scientific_agent_profiles",
+    "protocol": "2025-11-25",
+    "responded": true
+  }
+}

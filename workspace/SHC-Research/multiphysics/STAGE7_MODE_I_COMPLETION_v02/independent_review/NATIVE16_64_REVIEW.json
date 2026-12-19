@@ -1,0 +1,81 @@
+{
+  "status": "INDEPENDENT_ARITHMETIC_REVIEW_COMPLETE",
+  "new_solver_or_native_extraction_executed": false,
+  "review_scope": "Independent arithmetic on existing parsed native result records, bound to their file hashes.",
+  "native_readback_checks": {
+    "16": {
+      "all_native_states_completed": true,
+      "whole_parent_field_below_onset": true,
+      "native_no_damage_at_saved_states": true,
+      "native_gauss_virgin_at_saved_states": true,
+      "pressure_floor": true,
+      "independent_EOS": true,
+      "native_mass_drift": true,
+      "virgin_work_balance": true,
+      "loaded_adaptive_gap_certificate": true,
+      "native_shear_screen": true
+    },
+    "64": {
+      "all_native_states_completed": true,
+      "whole_parent_field_below_onset": true,
+      "native_no_damage_at_saved_states": true,
+      "native_gauss_virgin_at_saved_states": true,
+      "pressure_floor": true,
+      "independent_EOS": true,
+      "native_mass_drift": true,
+      "virgin_work_balance": true,
+      "loaded_adaptive_gap_certificate": true,
+      "native_shear_screen": true
+    }
+  },
+  "maximum_loaded_state_difference_percent": {
+    "max_exact_parent_face_opening_m": 0.09999040781072911,
+    "max_native_gauss_opening_m": 6.901160226566653,
+    "native_max_normal_traction_Pa": 6.901164422879506,
+    "native_paired_secant_cohesive_energy_J": 0.05671150176533857,
+    "native_solid_energy_J": 5.642693526313829e-06,
+    "reconstructed_cavity_potential_J": 6.22649016463801e-06,
+    "cavity_absolute_pressure_Pa_conditional": 2.23710990680224e-06
+  },
+  "terminal64": {
+    "whole_parent_normal_opening_pm": 94.53711374267758,
+    "native_sampled_normal_opening_pm": 88.20123797992352,
+    "native_sampled_normal_traction_MPa": 34.366896,
+    "conditional_onset_pm": 100.0919117647059,
+    "normal_opening_margin_to_onset_pm": 5.554798022028324,
+    "work_energy_difference_percent": 0.0137088201617339,
+    "conditional_absolute_cavity_pressure_Pa": 44950.7867683297,
+    "native_minus_independent_EOS_pressure_Pa": 38.72654511375731,
+    "native_force_balance_N": 0.0
+  },
+  "all_saved_native_SEND_DAMAGE_records_zero": true,
+  "all_saved_whole_parent_normal_fields_below_conditional_onset": true,
+  "interpretation": {
+    "native_sampling": "Sampled opening and traction maxima change by more than5%. Their positions differ between rules; this is not a matched-point traction error or a reason to erase the observed sampling difference.",
+    "matched_metrics": "Parent-polynomial peak opening and virgin recoverable cohesive energy are within5% across all four loaded states.",
+    "dissipation": "SEND:DAMAGE is a native damage-energy output, not a dimensionless damage fraction. Zero output supports only the observed saved-state no-damage regime. Paired elastic energy cannot substitute for a nonzero dissipated-work convergence test.",
+    "spatial_convergence": "Peak and integrated-energy comparisons do not by themselves establish common-location full-field L1,L2 or Linfinity convergence, structural mesh convergence or local propagating-front accuracy.",
+    "stiffness": "The separate G01 half-stiffness specimen comparison remains unexecuted. Frozen acceptance explicitly keeps it separate from the coupon result.",
+    "physical": "Target epoxy fracture calibration, thin PMMA shell and curved epoxy-PMMA interface calibration remain open. No target physical growth, shell rupture or hydraulic release admission follows.",
+    "scope": "Numerical integration sensitivity in one retained structural trial space, unchanged conditional law and cavity, 0 to50nm at five saved states."
+  },
+  "gate_6A_original": "REJECTED",
+  "physical_stage7_qualified": false,
+  "source_hashes": {
+    "composite16": {
+      "path": "C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/STAGE7_MODE_I_COMPLETION_v02/G01_COMPOSITE16_NATIVE_READBACK.json",
+      "bytes": 2055837,
+      "sha256": "7c98d75666209b765768fd53463fefe5f5c91c3829b978b23e263f36724c7085"
+    },
+    "composite64": {
+      "path": "C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/STAGE7_MODE_I_COMPLETION_v02/G01_COMPOSITE64_NATIVE_READBACK.json",
+      "bytes": 8694484,
+      "sha256": "e82854623399cb0b280c3968d419f199b34d9a4ffe948f1ac0be18a6ea7358df"
+    },
+    "frozen_acceptance": {
+      "path": "C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/STAGE7_MODE_I_COMPLETION_v02/verification/COMPOSITE_INTEGRATION_ACCEPTANCE.md",
+      "bytes": 7140,
+      "sha256": "8b6d88ccdac5f9a41c2ac6ca77a169e9c2a24bc957817bd71102b7c367a1c246"
+    }
+  }
+}

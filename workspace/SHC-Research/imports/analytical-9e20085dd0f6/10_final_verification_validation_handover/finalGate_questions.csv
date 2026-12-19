@@ -1,0 +1,9 @@
+question,answer
+Does the analytical model work?,"YES - verified against the Navier equations and five independent limiting cases."
+Does MATLAB reproduce the analytical model?,"YES - every frozen regression benchmark is reproduced without tuning."
+Does Simulink reproduce the MATLAB dynamic response?,"YES - max error 4.07e-08."
+Does ANSYS independently reproduce the mechanical response?,"NOT ANSWERED - no ANSYS solution exists in this environment."
+Does CFD independently reproduce the transport response?,"NOT ANSWERED - no CFD solution exists in this environment."
+Do experimental results agree within uncertainty?,"NOT ANSWERED - no experimental data exist."
+Is the model sufficiently validated for engineering design?,"PARTIALLY - verified, not validated. Adequate for design exploration and for ranking designs; not adequate for an absolute rupture or healing prediction."
+Is the Phase 10 optimisation based on a validated model?,"NO - the optimisation runs on a VERIFIED model, not a VALIDATED one, and the Phase 10 results are labelled accordingly."

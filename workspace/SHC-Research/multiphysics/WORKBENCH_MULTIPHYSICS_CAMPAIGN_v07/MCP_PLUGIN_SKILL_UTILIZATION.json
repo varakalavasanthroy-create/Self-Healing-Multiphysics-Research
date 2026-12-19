@@ -1,0 +1,12 @@
+{
+  "MATLAB MCP": {"operation":"evaluate_matlab_code:matlab_v07_reference", "receipt":"MATLAB_V07_MCP_01.json"},
+  "Mechanical MCP": {"operation":"list_mechanical_instances","scope":"Read-only session discovery; no supported gRPC connection"},
+  "Fluent MCP": {"operation":"session_status","scope":"Read-only; no attached backend in the readiness probe"},
+  "scientific evidence MCP": {"operation":"read_research_evidence","scope":"Read-only blocker evidence"},
+  "local scientific agents MCP": {"operation":"scientific_agent_profiles","scope":"Read-only profile enumeration"},
+  "native Workbench": {"operation":"Graphical Workbench configured and solved two guarded Mechanical APDL systems","receipt":"WORKBENCH_SCALING_SOLVE.log"},
+  "Python and DPF": {"operation":"Native mesh and solution verification, phase geometry and HDF5 residual analysis, conditional rank analysis"},
+  "workflow": {"operation":"Reused the deterministic read-only evaluator from the Prefect workflow","receipt":"DETERMINISTIC_GATE_READBACK.json","server_or_schedule_started":false},
+  "skills": ["computer-use for open Workbench system preparation and control","spreadsheets for the local comparison workbook"],
+  "heavy_dispatch_bypassed_guards":false
+}

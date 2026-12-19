@@ -1,0 +1,33 @@
+{
+  "classification": "Independent stationary wetting-slug fixture on the unchanged full A03 native geometry.",
+  "physical_distinction": "Finite liquid volume only in the straight vent, with gas on both sides at original 0 Pa outlets. Production checkpoint remains unchanged.",
+  "fields": {
+    "planar_dimension": 2,
+    "wall_contact_angle_rad": 1.0471975511965976,
+    "surface_tension_N_m": 0.032,
+    "vent_height_m": 2e-05,
+    "historical_crack_height_m": 1e-05,
+    "arc_radius_m": 1.9999999999999998e-05,
+    "uniform_liquid_gauge_Pa": -1600.0000000000002,
+    "gas_minus_liquid_Pa": 1600.0000000000002,
+    "straight_crack_gas_minus_liquid_Pa": 3200.0000000000005,
+    "fluid_wall_contact_x_m": [
+      -0.000133,
+      -0.000102
+    ],
+    "meniscus_centreline_x_m": [
+      -0.0001303205080756888,
+      -0.00010467949192431123
+    ]
+  },
+  "mesh_cells": 33449,
+  "mixed_initial_cells": 94,
+  "geometric_liquid_area_per_unit_depth_m2": 5.475311410351368e-10,
+  "initialized_liquid_area_per_unit_depth_m2": 5.475311410351366e-10,
+  "mesh_sha256": "342a02df0d38ac79d3bcdbad1bd817d3fd4bc96285ef65f17afbddc1620514b6",
+  "v06_boundary_receipt_sha256": "0a2fa27ad4b6c94229c354469dee75240b4df4a10dd2ab6af5cdf03a40ca113c",
+  "fluent_mesh_sha256": "86b315c5239588a61dcb6b72d5b5751ad20bb05a8bb1bb25a3985d045520690a",
+  "exact_planar_vent_wall_geometry_match": true,
+  "total_mesh_area_difference_relative_to_L1": 1.725432371668667e-05,
+  "parent_reference_sha256": "49b50d5e2d64681ebbf8617cb0d5148af98c7096a0f00462ed0a82635c70ef0d"
+}

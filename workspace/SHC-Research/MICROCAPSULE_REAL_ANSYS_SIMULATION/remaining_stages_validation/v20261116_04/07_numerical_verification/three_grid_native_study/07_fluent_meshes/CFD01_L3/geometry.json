@@ -1,0 +1,71 @@
+{
+  "case_id": "CFD01",
+  "capsule_shape": "Circular section of spherical capsule",
+  "D_m": 0.00018,
+  "t_m": 1.8e-06,
+  "Ro_m": 8.999999999999999e-05,
+  "Ri_m": 8.82e-05,
+  "aperture_m": 1e-05,
+  "crack_paths_m": [
+    [
+      8.5e-05,
+      0.0
+    ],
+    [
+      0.00029,
+      0.0
+    ]
+  ],
+  "paths_mm": [
+    [
+      [
+        0.085,
+        0
+      ],
+      [
+        0.29,
+        0
+      ]
+    ]
+  ],
+  "seed": null,
+  "CAD_units": "mm",
+  "solver_units": "m",
+  "matrix_bounds_m": [
+    -0.00015,
+    0.00029,
+    -0.00014,
+    0.00014
+  ],
+  "rupture_origin": "PRESCRIBED_PRE_RUPTURED",
+  "rupture_computed": false,
+  "coupling": "NONE",
+  "initialization": "Liquid only in circular core; gas in opening, vent and crack",
+  "gas_replacement": "Additional prescribed 20um-wide gas access opening at left, pressure-outlet with gas-only backflow",
+  "input_evidence": "User-authorized geometry defaults; uncalibrated demonstration, not a paper-validated target formulation",
+  "spherical_core_volume_m3": 2.8740503003785955e-12,
+  "equivalent_depth_m": 0.0001176,
+  "mechanical_fracture_status": "BLOCKED_UNCALIBRATED",
+  "mesh_size_policy": "Boundary distance field; wall2um/1.5^level, interior up to3x; point-size extension disabled. Original CFD01_L0 is an earlier uniform-size mesh.",
+  "neck_nominal_cell_m": 2.2222222222222222e-07,
+  "refinement_purpose": "Resolve prescribed opening and inspect limited-release/pinning; not a verified mesh convergence study",
+  "mesh_level": 3,
+  "cells": 75273,
+  "nodes": 38591,
+  "connected_components": 1,
+  "fluid_area_m2": 2.76972915691134e-08,
+  "CAD_fluid_area_m2": 2.7697462484106545e-08,
+  "mesh_area_relative_error": 6.1707816462197584e-06,
+  "min_cell_area_m2": 1.1166582760935068e-14,
+  "min_edge_m": 1.314940578788924e-07,
+  "minSICN": 0.6943140458627298,
+  "meanSICN": 0.9881215845201545,
+  "STEP_roundtrip_passed": true,
+  "nominal_wall_cell_m": 5.925925925925926e-07,
+  "boundary_face_counts": {
+    "interior": 111956,
+    "solid_wall": 1856,
+    "gas_vent": 34,
+    "crack_exit": 17
+  }
+}

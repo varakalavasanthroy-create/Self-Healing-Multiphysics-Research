@@ -1,0 +1,445 @@
+[
+  {
+    "Path": "ppt/Literature_Review_Analytical_Modeling_Approaches.pptx",
+    "slides": [
+      {
+        "slide": "ppt/slides/slide1.xml",
+        "paragraphs": [
+          "Literature Review: Analytical Modeling Approaches",
+          "Mechanics-Based Modeling and Design of Microcapsule-Based Self-Healing Polymer Composites",
+          "Study",
+          "Key finding",
+          "Relevance / limitation to this research",
+          "Lv et al., 2022",
+          "(geometric-probability /",
+          "Buffon-needle model)",
+          "Works out the exact capsule dosage needed to reach a target self-healing probability, and checks it against Monte Carlo simulation across five crack-pattern families.",
+          "Assumes a capsule ruptures as soon as a crack line crosses it. The model predicts geometric encounter, not mechanical failure, and never asks what stress the shell is actually carrying at contact.",
+          "Lv et al., 2023",
+          "(binomial-distribution model,",
+          "cell-discretized matrix)",
+          "Confirms, through an independent derivation, that hitting probability scales with the capsule-to-cell size ratio and with dosage; the integral-geometry and binomial routes land on the same numbers.",
+          "Same gap as above – still encounter, not rupture. Capsules are treated as points or discs, with no stress-based trigger for failure.",
+          "Tan et al., 2019",
+          "(damage continuum",
+          "mechanics)",
+          "Gives a mechanics-based, measurable healing-efficiency number – 23.8% at 10 wt% microcapsule loading – in place of the idealised fracture-toughness ratio most healing-efficiency studies rely on.",
+          "Tracks damage and healing only as bulk stiffness/energy recovery of the whole laminate. There is no capsule geometry, no rupture event, and no crack-tip stress field anywhere in the formulation.",
+          "Lv et al. (2022) and Lv et al. (2023) are really answering the same question – does a crack line actually reach a capsule – from two different directions, integral geometry and binomial statistics, and the two agree with each other and with Monte Carlo simulation. But both stop at contact: once the crack line crosses the capsule, rupture is assumed rather than derived, and neither model asks what stress the shell is carrying at that moment. Tan et al. (2019) works at the opposite scale – it reads healing off a damage variable fitted to whole-laminate load-unload cycles, with no capsule geometry or local stress state anywhere in the formulation. Between geometric encounter and bulk healing outcome, this literature has not yet met in the middle.",
+          "Literature synthesis –  across these three studies, capsule encounter can be predicted exactly and healing recovery can be measured as a continuum quantity, but no analytical model yet derives capsule rupture from the local stress state a crack imposes on the shell – the mechanics-based link this research is built to supply."
+        ]
+      }
+    ],
+    "media": [],
+    "charts": [],
+    "notes": {
+      "ppt/notesSlides/notesSlide1.xml": "This slide narrows from the foundational feasibility studies (previous slide) to the analytical-modeling literature specifically -- the papers that try to predict, rather than just observe, some part of the self-healing process.\nLv et al. (2022) and Lv et al. (2023) are grouped first because they are the same research group solving the same problem -- geometric encounter between a crack and an embedded capsule -- by two independent mathematical routes (integral geometry / Buffon's needle vs. a binomial-distribution cell model). The fact that both routes agree with each other and with Monte Carlo simulation is a genuinely strong result, worth stating plainly. But it is still only an encounter probability: the moment a crack line geometrically touches the capsule, both models assume it ruptures. Neither computes the stress in the shell wall.\nTan et al. (2019) is included as the analytical counterpoint on the healing-efficiency side, using classical continuum damage mechanics (a Ladeveze/Casari-style damage variable d against a thermodynamic force Y_d) fitted to real cyclic loading data on glass/epoxy microcapsule laminates. Their reported 23.8% healing efficiency at 10 wt% microcapsule loading is a genuine measured number, not a toy example -- worth quoting directly if asked. But this model works at the scale of the whole laminate; there is no capsule inside it at all, geometrically speaking.\nWhat to say: briefly state each paper's method and finding from the table, then spend the real time on the critical-comparison paragraph -- that these three papers span geometric encounter prediction and bulk healing-efficiency measurement, but nothing in the published analytical literature connects the two through the actual mechanics of what the crack-tip stress field does to a capsule shell at a given standoff distance. That gap is exactly what this project's three-region elasticity and Weibull rupture framework is built to close.\nLikely question: 'Why not more capsule-rupture-specific papers here?' -- because none of the analytical (closed-form) papers found in the literature search model rupture from a crack-tip stress field directly; the numerical/FEA papers that come closer (XFEM, cohesive zone) are reserved for the next literature slide on simulation approaches."
+    }
+  },
+  {
+    "Path": "ppt/Literature_Review_Foundational_Studies.pptx",
+    "slides": [
+      {
+        "slide": "ppt/slides/slide1.xml",
+        "paragraphs": [
+          "Literature Review: Foundational Studies",
+          "Mechanics-Based Modeling and Design of Microcapsule-Based Self-Healing Polymer Composites",
+          "Study",
+          "Key contribution",
+          "Relevance to this research",
+          "White et al., 2001",
+          "(Nature)",
+          "First experimental demonstration of autonomic healing: a propagating crack ruptured embedded microcapsules, releasing an agent that polymerised in situ and recovered fracture toughness.",
+          "Establishes that capsule-triggered healing is physically achievable and that the stiffness contrast between capsule and matrix affects whether a crack is drawn toward or deflected from the capsule.",
+          "Rule, Sottos & White, 2007",
+          "Showed that capsule size governs the volume of healing agent released on rupture and alters the fracture behaviour of the host polymer.",
+          "Identifies capsule size as a design variable with real mechanical consequences, not simply a parameter to maximise for agent supply.",
+          "Kosarli et al., 2019",
+          "Quantified the trade-off between healing efficiency and the reduction in virgin fracture toughness as capsule size changes.",
+          "Frames capsule design as a balance between healing capability and loss of the composite’s own mechanical properties – directly relevant to the design objective in this work.",
+          "Zhu, Rong & Zhang, 2015",
+          "(review)",
+          "Reviews the general design-to-preparation pathway for microencapsulated healing systems: agent selection, shell chemistry, matrix compatibility, dispersion.",
+          "Supplies the broader material-design vocabulary. This is a general healing-system framework, not a capsule-rupture mechanics model – unlike the three studies above.",
+          "White (2001) shows healing is achievable but treats capsule rupture as an outcome, not a predicted event. Rule et al. (2007) and Kosarli et al. (2019) move toward a design question – how capsule size trades healing capacity against toughness loss – using controlled experiments rather than a mechanics-based rupture criterion. Zhu et al. (2015), as a review, maps the wider design space without resolving when or why a capsule ruptures under crack-induced loading.",
+          "Literature synthesis –  across these four studies, microcapsule healing is established as feasible and capsule size is established as a genuine design trade-off, but no mechanics-based criterion yet links crack-induced loading to capsule rupture – the direction this research pursues."
+        ]
+      }
+    ],
+    "media": [],
+    "charts": [],
+    "notes": {
+      "ppt/notesSlides/notesSlide1.xml": "This slide opens the literature review with feasibility before narrowing to the design question that motivates this research. White et al. (2001) is presented first because every later paper assumes its result -- that a ruptured capsule can actually heal a crack -- and because its stiffness-contrast observation foreshadows why crack-capsule mechanics matters, not just crack-capsule geometry.\nRule, Sottos & White (2007) and Kosarli et al. (2019) are grouped together because both study capsule size, but from different angles: the first shows a mechanical effect on the host polymer, the second quantifies the healing-efficiency-versus-toughness trade-off directly. Read together, they are the empirical basis for treating capsule size as a design variable rather than a knob to maximise.\nZhu, Rong & Zhang (2015) is included last and marked explicitly as a review, not a capsule-rupture study -- it is here to supply vocabulary and scope (shell, agent, matrix, preparation), not a finding to be compared on equal footing with the other three experimental papers.\nWhat to say: state each paper's contribution briefly from the table, then spend most of the spoken time on the critical-comparison paragraph -- that is the actual literature-review argument, not the table itself. Close on the synthesis line, which is the bridge into the next slide (modeling approaches) and, later, the research gap.\nLikely question: 'Why these four and not more?' -- These are the seminal/foundational papers establishing feasibility and the capsule-design trade-off; papers offering probabilistic, micromechanical, or damage-healing models are deliberately held for the next literature slide, which is organised by modeling approach rather than chronology."
+    }
+  },
+  {
+    "Path": "ppt/MidTerm_Review_Vasanth_Roy.pptx",
+    "slides": [
+      {
+        "slide": "ppt/slides/slide1.xml",
+        "paragraphs": [
+          "",
+          "",
+          "M.TECH THESIS — MID-TERM REVIEW",
+          "Mechanics-Based Modeling and Design of Microcapsule-Based Self-Healing Polymer Composites",
+          "Mid-Term Review — September 2026",
+          "Varakala Vasanth Roy",
+          "M.Tech in Machine Design, National Institute of Technology Warangal",
+          "Supervisor: Prof. Satish Ben",
+          ""
+        ]
+      },
+      {
+        "slide": "ppt/slides/slide2.xml",
+        "paragraphs": [
+          "Domain & Motivation",
+          "Mechanics-Based Modeling and Design of Microcapsule-Based Self-Healing Polymer Composites",
+          "•  Polymer composites accumulate matrix microcracking under service loading — often the first, and least visible, mode of damage.",
+          "•  Conventional repair (external patching, resin injection) needs a crack to be visible and accessible; internal or early-stage microcracks are neither.",
+          "•  Extrinsic self-healing embeds healing-agent-filled microcapsules in the matrix: a propagating crack ruptures a capsule, releases the agent into the crack plane, and the agent cures in situ (White et al., 2001).",
+          "•  This is the only repair route that can act on a crack before it is externally visible — but it is entirely passive. Its success depends on whether crack–capsule mechanics actually deliver enough agent to matter.",
+          "•  This research asks whether that mechanics chain — crack field, shell stress, rupture, release, transport — can be modeled predictively enough to guide capsule design."
+        ]
+      },
+      {
+        "slide": "ppt/slides/slide3.xml",
+        "paragraphs": [
+          "Working Principle: The Healing Chain",
+          "Mechanics-Based Modeling and Design of Microcapsule-Based Self-Healing Polymer Composites",
+          "1. Intact",
+          "composite",
+          "→",
+          "2. Crack",
+          "initiates &",
+          "propagates",
+          "→",
+          "3. Crack",
+          "encounters",
+          "capsule",
+          "→",
+          "4. Shell",
+          "ruptures under",
+          "crack-tip stress",
+          "→",
+          "5. Agent",
+          "releases, flows",
+          "into crack",
+          "→",
+          "6. Agent cures;",
+          "properties",
+          "partially recover",
+          "This research targets stages 3–4 (encounter and rupture) most directly: an analytical crack field is used to compute the stress the shell actually carries, and a Weibull brittle-fracture criterion decides whether it ruptures. Stages 5–6 (transport and recovery) are modeled at a coarser, less-validated level — see Slide 11."
+        ]
+      },
+      {
+        "slide": "ppt/slides/slide4.xml",
+        "paragraphs": [
+          "Literature Review: Foundational Studies",
+          "Mechanics-Based Modeling and Design of Microcapsule-Based Self-Healing Polymer Composites",
+          "Study",
+          "Key contribution",
+          "Relevance to this research",
+          "White et al., 2001",
+          "(Nature)",
+          "First experimental demonstration of autonomic healing: a propagating crack ruptured embedded microcapsules, releasing an agent that polymerised in situ and recovered fracture toughness.",
+          "Establishes that capsule-triggered healing is physically achievable, and that stiffness contrast between capsule and matrix affects whether a crack is drawn toward or deflected from the capsule.",
+          "Rule, Sottos & White, 2007",
+          "Capsule size governs the volume of healing agent released on rupture and alters the host polymer's fracture behaviour.",
+          "Identifies capsule size as a design variable with real mechanical consequences, not simply a parameter to maximise for agent supply.",
+          "Kosarli et al., 2019",
+          "Quantifies the trade-off between healing efficiency and the reduction in virgin fracture toughness as capsule size changes.",
+          "Frames capsule design as a balance between healing capability and loss of the composite's own mechanical properties — directly relevant to this research's design objective.",
+          "Zhu, Rong & Zhang, 2015",
+          "(review)",
+          "Reviews the general design-to-preparation pathway for microencapsulated healing systems: agent selection, shell chemistry, matrix compatibility, dispersion.",
+          "Supplies broader material-design vocabulary. A general framework, not a capsule-rupture mechanics model.",
+          "White (2001) shows healing is achievable but treats capsule rupture as an outcome, not a predicted event. Rule et al. (2007) and Kosarli et al. (2019) move toward a design question — how capsule size trades healing capacity against toughness loss — using controlled experiments rather than a mechanics-based rupture criterion. Zhu et al. (2015) maps the wider design space without resolving when or why a capsule ruptures under crack-induced loading.",
+          "Literature synthesis — across these four studies, microcapsule healing is established as feasible and capsule size as a genuine design trade-off, but no mechanics-based criterion yet links crack-induced loading to capsule rupture — the direction this research pursues."
+        ]
+      },
+      {
+        "slide": "ppt/slides/slide5.xml",
+        "paragraphs": [
+          "Literature Review: Analytical Modeling Approaches",
+          "Mechanics-Based Modeling and Design of Microcapsule-Based Self-Healing Polymer Composites",
+          "Study",
+          "Key finding",
+          "Relevance / limitation to this research",
+          "Lv et al., 2022",
+          "(geometric-probability /",
+          "Buffon-needle model)",
+          "Derives the exact capsule dosage needed for a target self-healing probability, checked against Monte Carlo simulation across five crack-pattern families.",
+          "Assumes rupture the instant a crack line crosses the capsule — gives geometric encounter, not mechanical failure; never asks what stress the shell carries at contact.",
+          "Lv et al., 2023",
+          "(binomial-distribution model,",
+          "cell-discretized matrix)",
+          "Confirms, via an independent derivation, that hitting probability scales with capsule-to-cell size ratio and dosage; the integral-geometry and binomial routes converge on the same numbers.",
+          "Same limitation as above — still encounter, not rupture. Capsules are points/discs with no stress-based failure trigger.",
+          "Tan et al., 2019",
+          "(damage continuum",
+          "mechanics)",
+          "Gives a mechanics-based, measurable healing-efficiency number — 23.8% at 10 wt% microcapsule loading — in place of an idealised fracture-toughness ratio.",
+          "Tracks healing only as bulk stiffness/energy recovery of the whole laminate. No capsule geometry, rupture event, or crack-tip stress field anywhere in the formulation.",
+          "Lv et al. (2022) and Lv et al. (2023) answer the same question — does a crack line reach a capsule — through two independent routes that agree with each other and with Monte Carlo simulation. But both stop at contact: rupture is assumed, not derived, and neither asks what stress the shell carries at that moment. Tan et al. (2019) works the opposite way — healing read off a damage variable fitted to whole-laminate load-unload cycles, with no capsule geometry or local stress state anywhere. Between geometric encounter and bulk healing outcome, this literature has not yet met in the middle.",
+          "Literature synthesis — capsule encounter can be predicted exactly and healing recovery measured as a continuum quantity, but no analytical model yet derives capsule rupture from the local stress state a crack imposes on the shell — the mechanics-based link this research develops."
+        ]
+      },
+      {
+        "slide": "ppt/slides/slide6.xml",
+        "paragraphs": [
+          "Literature Review: Recent Research (2023–2025)",
+          "Mechanics-Based Modeling and Design of Microcapsule-Based Self-Healing Polymer Composites",
+          "The corpus's two most recent (2023–2025) self-healing mechanics papers move in directions adjacent to, not directly onto, this research's target problem:",
+          "Study",
+          "What it does",
+          "Why it doesn't close this research's gap",
+          "Hanna & Elamin, 2023",
+          "(Computation)",
+          "Numerical / FEM route",
+          "Models healed-crack fracture in self-healing concrete using XFEM and a cohesive-surface technique — full finite-element resolution of crack growth and healed-interface behaviour.",
+          "Cementitious matrix, not a polymer composite. Demonstrates the full-FEM alternative to an analytical crack field, but for a different material system.",
+          "Das & Kumari, 2025",
+          "(arXiv, IIT Jodhpur)",
+          "Intrinsic-healing route",
+          "Geometry-based damage-healing constitutive theory for elastomers that heal by chain rebonding/diffusion — continuous, material-intrinsic healing, no discrete rupture event.",
+          "No capsules and no extrinsic rupture mechanism — a genuinely 2025 result, but for intrinsic (not capsule-based) self-healing.",
+          "Neither paper targets analytical prediction of capsule rupture in an extrinsic, capsule-based polymer composite. This is stated as an honest gap in the reviewed literature, not a claim that no such work exists anywhere — only within the 39-paper corpus assembled for this research."
+        ]
+      },
+      {
+        "slide": "ppt/slides/slide7.xml",
+        "paragraphs": [
+          "Chosen Research Path",
+          "Mechanics-Based Modeling and Design of Microcapsule-Based Self-Healing Polymer Composites",
+          "•  Not a full crack-growth finite-element model (as in Hanna & Elamin, 2023): an exact closed-form 3-region (core–shell–matrix) elasticity solution is used instead, checked against an independent axisymmetric FEA cross-check (0.476% relative difference in peak shell stress) rather than built as a standalone FE crack model.",
+          "•  Not intrinsic healing (as in Das & Kumari, 2025): capsule rupture is modeled explicitly through a Weibull brittle-fracture criterion on the PMMA shell, driven by the actual crack-tip stress field — extrinsic, capsule-based healing, matching White (2001)'s original mechanism.",
+          "•  Path taken: Williams asymptotic crack field → exact 3-region elasticity → Weibull rupture → aperture-dependent release → capillary transport → Monte Carlo population-level healing coverage.",
+          "•  Deliberately analytical-first: every stage is checked against a known limiting case or an independent numerical benchmark before being used further — see Methodology and Validation, Slides 11 and 13."
+        ]
+      },
+      {
+        "slide": "ppt/slides/slide8.xml",
+        "paragraphs": [
+          "Research Gap: Linking Capsule Rupture to Recovered Properties",
+          "Mechanics-Based Modeling and Design of Microcapsule-Based Self-Healing Polymer Composites",
+          "Established literature",
+          "Crack–capsule intersection probability can be predicted (Lv, 2022); tomography shows capsules rupturing and releasing healing agent progressively (McDonald, 2019).",
+          "Unresolved gap",
+          "Some models assume rupture at contact (Lv, 2022); others prescribe healed extent directly (Ponnusami, 2018). Rupture and recovery remain insufficiently linked — recovery predictions then depend on assumed rupture and filling, limiting guidance for capsule design.",
+          "Proposed study",
+          "This research proposes mechanics-based modeling and design that links crack-driven capsule rupture directly to recovered properties, rather than assuming either endpoint.",
+          "Why it matters: without linking rupture mechanics to recovered properties, capsule size, shell thickness, and distribution cannot be chosen on mechanical grounds for a target recovery.",
+          "Sources: Lv Z, Yao J, Cui G, Chen H (2022) Appl. Math. Model. 101:406–419; McDonald SA, Coban SB, Sottos NR, Withers PJ (2019) Sci. Rep. 9:17773; Ponnusami SA, Krishnasamy J, Turteltaub S, van der Zwaag S (2018) Int. J. Solids Struct. 134:249–263."
+        ]
+      },
+      {
+        "slide": "ppt/slides/slide9.xml",
+        "paragraphs": [
+          "Problem Statement: Predicting Healing Performance from Capsule Mechanics",
+          "Mechanics-Based Modeling and Design of Microcapsule-Based Self-Healing Polymer Composites",
+          "Healing in capsule-based polymers depends on a chain of events: crack–capsule interaction, capsule activation, healing-agent delivery into the crack, and recovery of mechanical properties. Several have been studied individually; the difficulty is predicting them together, consistently, from capsule mechanics.",
+          "CAPSULE RUPTURE",
+          "Predicting capsule rupture under crack-tip stress, as size and shell thickness vary.",
+          "CRACK FILLING",
+          "Connecting healing-agent transport to how completely the crack is filled.",
+          "PROPERTY RECOVERY",
+          "Relating the degree of healing to recovered mechanical properties.",
+          "Without a consistent prediction, capsule size, shell thickness, and distribution are hard to choose on mechanical grounds for a target recovery. The objectives that follow define how this problem is approached.",
+          "Basis: Keller & Sottos (2006); McDonald et al. (2019); Ponnusami et al. (2018); Hanna & Elamin (2023)."
+        ]
+      },
+      {
+        "slide": "ppt/slides/slide10.xml",
+        "paragraphs": [
+          "Research Objectives",
+          "Mechanics-Based Modeling and Design of Microcapsule-Based Self-Healing Polymer Composites",
+          "OVERALL AIM",
+          "Develop a mechanics-based framework to model and evaluate microcapsule-mediated self-healing, from crack-induced capsule rupture to recovered mechanical properties, and to inform capsule design.",
+          "SPECIFIC OBJECTIVES",
+          "1.",
+          "Construct an analytical micromechanics model of capsule–crack interaction, predicting shell stress and rupture across capsule size and shell thickness.",
+          "2.",
+          "Verify the analytical crack-tip and shell-stress prediction using an independent axisymmetric finite-element (PDE Toolbox) cross-check of the three-region elasticity solution. [Revised from an earlier plan to build a standalone crack-tip FEM — the analytical route was chosen instead; see Slide 7.]",
+          "3.",
+          "Formulate a healing constitutive model linking capsule rupture and healing-agent delivery to crack filling and recovered properties.",
+          "4.",
+          "Evaluate model predictions against analytical benchmarks, independent numerical comparisons, and — where available — experimental data.",
+          "5.",
+          "Quantify how selected capsule parameters, such as size and shell thickness, affect predicted healing performance, to identify design-relevant trends."
+        ]
+      },
+      {
+        "slide": "ppt/slides/slide11.xml",
+        "paragraphs": [
+          "Methodology: Computational Framework (MATLAB Phase 0–10)",
+          "Mechanics-Based Modeling and Design of Microcapsule-Based Self-Healing Polymer Composites",
+          "Phase",
+          "What it computes",
+          "Status",
+          "Ph.0–1",
+          "Evidence base, material properties (epoxy/PMMA/core)",
+          "GREEN / CONDITIONAL (fluid props. unmeasured)",
+          "Ph.2–3",
+          "Capsule/crack geometry; Williams Mode-I crack field",
+          "GREEN",
+          "Ph.4",
+          "Exact 3-region (core–shell–matrix) elasticity — core physics",
+          "GREEN (frozen regression benchmarks)",
+          "Ph.5",
+          "Encounter geometry + Weibull rupture (max. principal stress)",
+          "CONDITIONAL (σ₀, m unmeasured — DG-01/02)",
+          "Ph.6–7",
+          "Capillary transport; capsule population Monte Carlo",
+          "CONDITIONAL (fluid props. unmeasured)",
+          "Ph.8–9",
+          "Digital-twin cross-check; Simulink twin; PDE-Toolbox FEA check",
+          "VERIFIED (RMSE 1.54×10⁻⁸; 0.476% FEA diff.)",
+          "Ph.10",
+          "Global sensitivity (Sobol/Morris); design-space exploration",
+          "CONDITIONAL (\"ranking, not guarantee\")",
+          "“Phase 0–10” here is the MATLAB codebase's own internal numbering, distinct from this review's stages. Status labels are taken directly from the codebase's own self-reported gates (AGENTS.md) — GREEN means the phase's own test suite passes; CONDITIONAL means the physics is verified but at least one input parameter is not experimentally measured. 29/29 verification tests pass; validation against physical experiment has not been performed (see Slide 13)."
+        ]
+      },
+      {
+        "slide": "ppt/slides/slide12.xml",
+        "paragraphs": [
+          "Key Computational Results",
+          "Mechanics-Based Modeling and Design of Microcapsule-Based Self-Healing Polymer Composites",
+          "Williams Mode-I crack field (σ₁ crack-tip benchmark = 16.8009 MPa, frozen)",
+          "Weibull rupture probability band over the unmeasured σ₀, m space",
+          "Crack–capsule encounter probability: Monte Carlo vs. exact geometric expectation",
+          "Transport-model grid convergence (verification, not physical validation)"
+        ]
+      },
+      {
+        "slide": "ppt/slides/slide13.xml",
+        "paragraphs": [
+          "Validation Status, Sensitivity & Design Exploration",
+          "Mechanics-Based Modeling and Design of Microcapsule-Based Self-Healing Polymer Composites",
+          "Verification GREEN; independent-numerical GREEN (PDE Toolbox); ANSYS/CFD NOT EXECUTED; experimental NOT AVAILABLE",
+          "Sobol total-order: shellWeibullM dominant (0.862) — the decisive missing experiment",
+          "Design exploration (grid search, 1620 points)",
+          "D = 76.36 µm, t = 6.00 µm, n = 2.00×10¹¹ m⁻³",
+          "Objective 3 scope note",
+          "healingCoverage.m delivers volume-filling coverage (an upper bound); a mechanical property-recovery link is not yet modeled — remains future work, not claimed as met.",
+          "Framing",
+          "A ranking over a verified-not-validated model, not a guaranteed optimum (codebase's own caveat)."
+        ]
+      },
+      {
+        "slide": "ppt/slides/slide14.xml",
+        "paragraphs": [
+          "Limitations, Conclusion & References",
+          "Mechanics-Based Modeling and Design of Microcapsule-Based Self-Healing Polymer Composites",
+          "OPEN LIMITATIONS",
+          "•  6 data gaps unmeasured: shell strength σ₀, Weibull modulus m, DCPD surface tension, contact angle, viscosity, shell-thickness statistics (N=1 SEM).",
+          "•  0 of the project's 10 internal governance stages carry a granted approval; all have real evidence, none is formally signed off.",
+          "•  fmincon-refined design optimum is numerically worse than the grid-search starting point — flagged, unresolved.",
+          "•  Fluid transport properties show exactly zero Morris sensitivity — flagged as a genuine, unresolved anomaly.",
+          "CONCLUSION",
+          "The framework demonstrates a verified, internally consistent analytical chain from the crack-tip field through shell rupture to population-level healing coverage. Validation against ANSYS/CFD and physical experiment remains explicitly open, not claimed.",
+          "Next steps: complete Tier-1 deep extraction of the remaining 29/39 papers; pursue ANSYS/CFD execution when available; pursue an experimental campaign to close σ₀ and m.",
+          "White SR et al. (2001) Nature 409:794–797. · Rule EK, Sottos NR, White SR (2007) Polymer 48:3520–3529. · Kosarli M et al. (2019). · Zhu DY, Rong MZ, Zhang MQ (2015) Prog. Polym. Sci. 49–50:175–220. · Lv Z, Yao J, Cui G, Chen H (2022) Appl. Math. Model. 101:406–419. · Lv Z et al. (2023) Sci. Eng. Compos. Mater. · Tan PS et al. (2019) Compos. Struct. · McDonald SA, Coban SB, Sottos NR, Withers PJ (2019) Sci. Rep. 9:17773. · Ponnusami SA, Krishnasamy J, Turteltaub S, van der Zwaag S (2018) Int. J. Solids Struct. 134:249–263. · Keller MW, Sottos NR (2006) Exp. Mech. 46:725–733. · Hanna J, Elamin A (2023) Computation 11:142. · Das S, Kumari N (2025) arXiv:2503.18771."
+        ]
+      }
+    ],
+    "media": [
+      "ppt/media/image1.png",
+      "ppt/media/image2.png",
+      "ppt/media/image3.png",
+      "ppt/media/image4.png",
+      "ppt/media/image5.png",
+      "ppt/media/image6.png"
+    ],
+    "charts": [],
+    "notes": {}
+  },
+  {
+    "Path": "ppt/Slide4_Research_Gaps.pptx",
+    "slides": [
+      {
+        "slide": "ppt/slides/slide1.xml",
+        "paragraphs": [
+          "The Knowledge Gap: Linking Capsule Rupture to Recovered Properties",
+          "ESTABLISHED LITERATURE",
+          "UNRESOLVED RESEARCH GAP",
+          "Modeling integration gap",
+          "PROPOSED STUDY",
+          "Crack–capsule intersection probability can be predicted (Lv 2022); tomography shows capsules rupturing and releasing healing agent progressively (McDonald 2019).",
+          "However,",
+          "Some models assume rupture at contact (Lv 2022), others prescribe healed extent (Ponnusami 2018), leaving rupture and recovery insufficiently linked.",
+          "Why it matters",
+          "Recovery predictions then depend on assumed rupture and filling, limiting guidance for capsule design.",
+          "This research proposes mechanics-based modeling and design linking rupture to recovered properties.",
+          "Sources: Lv Z, Yao J, Cui G, Chen H (2022) Appl. Math. Model. 101:406–419; McDonald SA, Coban SB, Sottos NR, Withers PJ (2019) Sci. Rep. 9:17773; Ponnusami SA, Krishnasamy J, Turteltaub S, van der Zwaag S (2018) Int. J. Solids Struct. 134:249–263."
+        ]
+      }
+    ],
+    "media": [
+      "ppt/media/"
+    ],
+    "charts": [],
+    "notes": {
+      "ppt/notesSlides/notesSlide1.xml": "FRAMING (about 15 seconds)\nWhile the literature establishes that cracks growing near capsules make them rupture and release healing agent progressively, the models I reviewed do not fully link that rupture to recovered properties. This matters because recovery predictions then depend on assumed rupture and filling. Therefore, my study proposes mechanics-based modeling and design that connects them.\n\nLIKELY VIVA QUESTION: Why has this research gap not already been fully addressed?\nThe papers I reviewed do not give a reason, so I can only say what they show. The pieces sit in separate frameworks. Lv et al. (2022, 2023) compute intersection probability and check it by Monte Carlo simulation; the 2023 paper says experimental verification is difficult and costly. McDonald et al. (2019) image rupture and release, but in a single sample. Ponnusami et al. (2018) state that healing kinetics are not modeled and healing results enter as input. Hanna and Elamin (2023) list capsules that may be sound or fractured as future work. So the authors themselves treat the coupling as a next step. Why it has not been done yet is uncertain from this evidence. I have also not confirmed that no other study closes it: Gilabert et al. (2017), cited by Ponnusami et al., is not in my set and should be checked before the viva.\n\nTRACEABILITY (where each slide claim comes from)\n- Intersection probability predictable: Lv et al. (2022), geometric probability of a capsule hitting crack networks, verified by Monte Carlo; 2-D, needle-like capsules, linear cracks.\n- Rupture assumed at contact: Lv et al. (2022), stated assumptions (\"only two results for the embedded capsules, broken or not\"; released agent \"fully flows into damages\"). Lv et al. (2023) likewise links higher intersection probability to more rupture without computing shell stress.\n- Rupture and progressive release observed: McDonald et al. (2019), time-lapse synchrotron X-ray CT; 150 um capsules within about 400 um of the crack plane ruptured and kept releasing as the crack widened; one sample.\n- Healed extent prescribed: Ponnusami et al. (2018), Summary and outlook: healing kinetics are not modeled explicitly, results of the healing process are input parameters, filling efficiency governs recovered load capacity. Hanna and Elamin (2023) also vary healed crack length as a scenario input (self-healing concrete).\n\nSCOPE CAVEATS (say these if pressed)\n- The evidence spans different systems: UF capsules with epoxy resin and solvent (McDonald), 2-D geometric abstraction (Lv), cohesive-zone framework demonstrated on embedded healing particles (Ponnusami), concrete (Hanna and Elamin). None of it uses PMMA-shell DCPD or TETA capsules.\n- The gap is bounded to the reviewed papers. \"Some models\" and \"others\" are deliberate; the slide does not claim that no study has coupled these steps.\n- Not claimed anywhere on this slide: experimental validation or completed optimization of the proposed framework.\n1"
+    }
+  },
+  {
+    "Path": "ppt/Slide5_Problem_Statement.pptx",
+    "slides": [
+      {
+        "slide": "ppt/slides/slide1.xml",
+        "paragraphs": [
+          "Problem Statement: Predicting Healing Performance from Capsule Mechanics",
+          "Healing in capsule-based polymers depends on a chain of events: crack–capsule interaction, capsule activation, healing-agent delivery into the crack, and recovery of mechanical properties. Several have been studied individually; the difficulty is predicting them together, consistently, from capsule mechanics.",
+          "CAPSULE RUPTURE",
+          "Predicting capsule rupture under crack-tip stress, as size and shell thickness vary.",
+          "CRACK FILLING",
+          "Connecting healing-agent transport to how completely the crack is filled.",
+          "PROPERTY RECOVERY",
+          "Relating the degree of healing to recovered mechanical properties.",
+          "Without a consistent prediction, capsule size, shell thickness, and distribution are hard to choose on mechanical grounds for a target recovery.",
+          "The research objectives that follow define how this problem is approached.",
+          "Basis: Keller & Sottos (2006); McDonald et al. (2019); Ponnusami et al. (2018); Hanna & Elamin (2023)."
+        ]
+      }
+    ],
+    "media": [
+      "ppt/media/"
+    ],
+    "charts": [],
+    "notes": {
+      "ppt/notesSlides/notesSlide1.xml": "TALK TRACK (about 45 seconds)\nThe practical question is: for a given capsule size, shell thickness and distribution, how much performance comes back after a crack forms? That depends on a chain. The crack ruptures capsules, the healing agent is released, reaches the crack and fills it, and only then do properties recover. Each step feeds the next, so an assumed value anywhere carries into the final prediction. Several steps have been studied individually. The difficulty is joining them, and I see three hard points: rupture under crack-tip stress, how completely the crack fills, and how the degree of healing maps to recovered properties. Without a consistent prediction, choosing the capsule design for a target recovery is hard to justify mechanically. The objectives show how I approach that.\n\nTRACEABILITY (where each slide claim comes from)\n- Chain of steps: Ponnusami et al. (2018) name two critical aspects, a crack that breaks the particle and recovery of properties after healing activates. McDonald et al. (2019) image rupture, progressive release and some unfilled crack regions.\n- Rupture: Keller and Sottos (2006) found UF/DCPD capsule failure strength depends on diameter, measured by single-capsule compression rather than under a crack tip, and note that a thick shell will not rupture readily. Lv et al. (2022) treat each capsule as broken or not.\n- Filling: McDonald et al. (2019) saw release continue as the crack widened, with some regions unfilled. Ponnusami et al. (2018) show recovery falls as the filling ratio Vh/Vc falls. Hanna and Elamin (2023) note capillary force may be insufficient to draw agent from a fractured capsule (concrete).\n- Recovery: in Ponnusami et al. (2018) the healing outcome enters as input, and recovery depends on filling and on the fracture properties of the healing material. They also write that recovery of load-carrying capability \"has not received adequate attention in the literature yet\" (a 2018 statement).\n\nSCOPE CAVEATS (say these if pressed)\n- \"Several have been studied individually\" is deliberate. The slide does not claim that no study links these steps.\n- The evidence spans different systems: UF/DCPD capsules, UF/epoxy-resin capsules, a 2-D geometric model, a cohesive-zone unit cell, and concrete. None uses PMMA-shell DCPD or TETA capsules.\n- Consistency between analytical and numerical predictions is a method requirement of this work, not a literature-supported problem, so it is left off the slide.\n- Nothing here claims the framework is validated or that any design is optimized.\n1"
+    }
+  },
+  {
+    "Path": "ppt/Slide6_Research_Objectives.pptx",
+    "slides": [
+      {
+        "slide": "ppt/slides/slide1.xml",
+        "paragraphs": [
+          "Research Objectives",
+          "OVERALL AIM",
+          "Develop a mechanics-based framework to model and evaluate microcapsule-mediated self-healing, from crack-induced capsule rupture to recovered mechanical properties, and to inform capsule design.",
+          "SPECIFIC OBJECTIVES",
+          "1.",
+          "Construct an analytical micromechanics model of capsule–crack interaction, predicting shell stress and rupture across capsule size and shell thickness.",
+          "2.",
+          "Establish a baseline fracture FEM to resolve crack-tip fields, then extend it to capsule–crack interaction.",
+          "3.",
+          "Formulate a healing constitutive model linking capsule rupture and healing-agent delivery to crack filling and recovered properties.",
+          "4.",
+          "Evaluate model predictions against analytical benchmarks, independent numerical comparisons and, where available, experimental data.",
+          "5.",
+          "Quantify how selected capsule parameters, such as size and shell thickness, affect predicted healing performance, to identify design-relevant trends."
+        ]
+      }
+    ],
+    "media": [
+      "ppt/media/"
+    ],
+    "charts": [],
+    "notes": {
+      "ppt/notesSlides/notesSlide1.xml": "TALK TRACK (about 60 seconds)\nMy overall aim is a mechanics-based framework that follows the healing chain from crack-induced capsule rupture to recovered properties, and that can inform capsule design. My first objective establishes the analytical foundation: how a crack loads a capsule shell, and how size and shell thickness change that. I then build a baseline fracture FEM, so crack-tip fields and capsule–crack interaction are computed rather than assumed. The third objective brings in the healing mechanism, linking rupture and healing-agent delivery to crack filling and recovered properties. Next, I evaluate the predictions against benchmarks, numerical comparisons and, where I can, experiments. Finally, I use the model to see how capsule parameters affect predicted healing. Objectives 1 to 3 answer the three challenges on the previous slide; 4 and 5 test the result and turn it into design trends.\n\nHOW EACH OBJECTIVE IS ASSESSED\n1. Shell stress and rupture likelihood as a function of capsule size and shell thickness, checked against published analytical solutions.\n2. Crack-tip fields from the baseline FEM, checked against known fracture-mechanics solutions before any capsule is added.\n3. A healing model whose output is recovered load capacity or fracture properties for a given rupture and filling state (the cohesive-zone form in Ponnusami et al. (2018) is the reference point).\n4. Differences between analytical, numerical and, if data exist, experimental results, reported with their limits.\n5. Trends in predicted healing performance over a stated parameter range. These are model predictions, not optimized designs.\n\nSTATUS (all five objectives are stated as planned research; say this plainly if asked)\n- Objective 1: an analytical MATLAB model has been implemented and internally tested. It has not been validated against experiment or an independent commercial solver.\n- Objective 2: a single-capsule axisymmetric FE cross-check exists in MATLAB. The baseline fracture FEM with crack-tip fields is still to be built; no ANSYS solution has been run in this project yet.\n- Objectives 3 to 5: planned. Delivery is to be represented with analytical relations rather than resolved CFD. No experimental data exist yet, so objective 4 rests on analytical and numerical comparison until data can be generated.\n\nSCOPE CHOICES (likely viva questions)\n- Why no optimization algorithm or CFD objective? They are outside the stated scope of this M.Tech work. Objective 5 identifies trends from the model; it does not claim an optimum.\n- Why \"where available\" for experiments? Experimental validation depends on data and facilities. Until then the slide claims no experimentally validated result.\n1"
+    }
+  }
+]

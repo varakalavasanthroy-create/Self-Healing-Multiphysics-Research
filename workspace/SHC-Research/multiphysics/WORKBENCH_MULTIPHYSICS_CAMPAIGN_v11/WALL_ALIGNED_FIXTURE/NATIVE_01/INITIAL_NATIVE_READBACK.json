@@ -1,0 +1,75 @@
+{
+  "initial": {
+    "native_phase_bulk_pressure_medians_Pa": {
+      "gas_left": 0.0,
+      "gas_right": 0.0,
+      "liquid": -1600.0000000000002
+    },
+    "gas_minus_liquid_pressure_jumps_Pa": [
+      1600.0000000000002,
+      1600.0000000000002
+    ],
+    "absolute_relative_jump_errors": [
+      0.0,
+      0.0
+    ],
+    "expected_curvature_m_inv": 50000.00000000001,
+    "mixed_cell_curvature_abs_rms_relative": 1.0,
+    "mixed_voltage_fraction_cell_count": 60,
+    "contact_line_and_interior_bins": {
+      "left_wall_1p5um": {
+        "samples": 7,
+        "median_signed_curvature_m_inv": 0.0,
+        "relative_abs_curvature_rms": 1.0,
+        "min_max_curvature_m_inv": [
+          0.0,
+          0.0
+        ],
+        "peak_velocity_m_per_s": 0.0
+      },
+      "left_away_1p5um": {
+        "samples": 24,
+        "median_signed_curvature_m_inv": 0.0,
+        "relative_abs_curvature_rms": 1.0,
+        "min_max_curvature_m_inv": [
+          0.0,
+          0.0
+        ],
+        "peak_velocity_m_per_s": 0.0
+      },
+      "right_wall_1p5um": {
+        "samples": 7,
+        "median_signed_curvature_m_inv": 0.0,
+        "relative_abs_curvature_rms": 1.0,
+        "min_max_curvature_m_inv": [
+          0.0,
+          0.0
+        ],
+        "peak_velocity_m_per_s": 0.0
+      },
+      "right_away_1p5um": {
+        "samples": 22,
+        "median_signed_curvature_m_inv": 0.0,
+        "relative_abs_curvature_rms": 1.0,
+        "min_max_curvature_m_inv": [
+          0.0,
+          0.0
+        ],
+        "peak_velocity_m_per_s": 0.0
+      }
+    },
+    "peak_native_velocity_m_per_s": 0.0,
+    "peak_vent_velocity_m_per_s": 0.0,
+    "peak_vent_capillary_number": 0.0,
+    "phase_bulk_cell_counts": [
+      89,
+      60,
+      168
+    ],
+    "liquid_area_per_unit_depth_m2": 5.475311410351367e-10
+  },
+  "native_cell_registration_max_m": 5.421672566532815e-20,
+  "compiled_fv_controls_match_V07": true,
+  "BC_and_baseline_controls_match": true,
+  "native_version": "Ansys Fluent 2026 R1"
+}

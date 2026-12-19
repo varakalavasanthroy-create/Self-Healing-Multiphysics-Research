@@ -1,0 +1,140 @@
+{
+  "agent": "MATLAB_IMPLEMENTATION",
+  "claim": "Staged implementation; execution verification and physical validation are separate.",
+  "created_at": "2026-10-29T15:18:56.866387+00:00",
+  "evidence_ids": [
+    "FIXTURE-vetted-modeIStress"
+  ],
+  "evidence_sha256": "52d3580af3ea63a19bff98626c8dea7ceab2b47b0c7c8a88f7189807e6587d90",
+  "files": [
+    {
+      "path": "agent_runner.m",
+      "sha256": "d0145c02a2fae86c8142908ea99462a3d59fec14fd5ffdd57413a94f80336108"
+    },
+    {
+      "path": "evidence.json",
+      "sha256": "52d3580af3ea63a19bff98626c8dea7ceab2b47b0c7c8a88f7189807e6587d90"
+    },
+    {
+      "path": "modeIStress.m",
+      "sha256": "1e11a61c911248acc4c6b82858764b78a627685be03c42d74d9c90e884157134"
+    },
+    {
+      "path": "spec.json",
+      "sha256": "1b46566dc4c39f049bb605efa5ddcbc19128eee52b08bf4ad95050be1da457b5"
+    }
+  ],
+  "function_specification": {
+    "benchmarks": [
+      {
+        "args": [
+          1,
+          1
+        ],
+        "atol": 1e-12,
+        "expected": {
+          "p": 0.3989422804014327
+        },
+        "name": "unit distance hand calculation",
+        "reference": "Independent fixture hand calculation 1/sqrt(2*pi); software arithmetic only",
+        "rtol": 1e-12
+      },
+      {
+        "args": [
+          1,
+          4
+        ],
+        "atol": 1e-12,
+        "expected": {
+          "p": 0.19947114020071635
+        },
+        "name": "fourfold distance halves stress",
+        "reference": "Independent fixture hand calculation 1/sqrt(8*pi); software arithmetic only",
+        "rtol": 1e-12
+      },
+      {
+        "args": [
+          1,
+          [
+            1,
+            4
+          ]
+        ],
+        "atol": 1e-12,
+        "expected": {
+          "p": [
+            0.3989422804014327,
+            0.19947114020071635
+          ]
+        },
+        "name": "distance vector",
+        "reference": "Independent scalar closed-form values assembled as a row vector",
+        "rtol": 1e-12
+      }
+    ],
+    "evidence_ids": [
+      "FIXTURE-vetted-modeIStress"
+    ],
+    "fixture_kind": "SOFTWARE_VERIFICATION_FIXTURE",
+    "function_name": "modeIStress",
+    "inputs": [
+      "stressIntensity",
+      "distance"
+    ],
+    "mode": "source",
+    "negative_tests": [
+      {
+        "args": [
+          1,
+          0
+        ],
+        "error_id": "shm:InvalidDistance",
+        "name": "zero distance guard"
+      },
+      {
+        "args": [
+          1,
+          -1
+        ],
+        "error_id": "shm:InvalidDistance",
+        "name": "negative distance guard"
+      },
+      {
+        "args": [
+          0,
+          1
+        ],
+        "error_id": "shm:InvalidStressIntensity",
+        "name": "zero intensity guard"
+      }
+    ],
+    "outputs": [
+      "p"
+    ],
+    "source_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\templates\\modeIStress.m"
+  },
+  "mode": "source",
+  "preflight_issues": [],
+  "review_status": "NEEDS_REVIEW",
+  "schema_version": 1,
+  "source_evidence": [
+    {
+      "Doc_ID": "SOFTWARE_VERIFICATION_FIXTURE",
+      "evidence_id": "FIXTURE-vetted-modeIStress",
+      "location": {
+        "line_end": 10,
+        "line_start": 10
+      },
+      "material": null,
+      "quote": "p = stressIntensity ./ sqrt(2*pi*distance);",
+      "record_sha256": "439cbaf9a5e027737c02a4470f633ba08bd3629e36f28202a9e5769fb986152a",
+      "source_path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\templates\\modeIStress.m",
+      "source_sha256": "1e11a61c911248acc4c6b82858764b78a627685be03c42d74d9c90e884157134"
+    }
+  ],
+  "source_origin": {
+    "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\templates\\modeIStress.m",
+    "sha256": "1e11a61c911248acc4c6b82858764b78a627685be03c42d74d9c90e884157134"
+  },
+  "status": "NEEDS_REVIEW"
+}

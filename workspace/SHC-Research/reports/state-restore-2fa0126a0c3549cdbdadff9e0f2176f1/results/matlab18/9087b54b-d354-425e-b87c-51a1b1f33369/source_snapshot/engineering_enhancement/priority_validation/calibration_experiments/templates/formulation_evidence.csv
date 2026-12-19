@@ -1,0 +1,10 @@
+evidence_id,requirement,status,proposed_method,required_deliverable,raw_data_path,raw_sha256,reviewer,review_date_utc
+F01,Matrix and PMMA identity and manufacture,OPEN,Supplier CoA plus batch/cure/shell processing records,"Grades, lots, shell synthesis, matrix cure temperature-time, aging and solvent history",,,,
+F02,DCPD identity and endo/exo ratio,OPEN,Supplier lot CoA and quantitative NMR or calibrated GC with reference assignments,"Raw spectra/chromatograms, response factors/integration windows, fraction basis and uncertainty",,,,
+F03,"Purity, impurities, solvent and inhibitor",OPEN,Supplier CoA plus calibrated GC/qNMR; water assay if relevant,Feedstock assay and extracted core composition mass balance; inhibitor identity/concentration; detection limits,,,,
+F04,Catalyst identity and lot,OPEN,Supplier datasheet/CoA plus identity verification appropriate to selected complex,"Exact chemical identity, generation only if applicable, counterions/ligands, lot and storage",,,,
+F05,Total catalyst loading and basis,OPEN,Weighing/dilution chain and independently calibrated elemental or chemical assay,"Mass fraction with matrix/core/whole-composite basis, dispersion sampling, uncertainty",,,,
+F06,Catalyst activity and surviving active concentration,OPEN,Chemistry-specific functional ROMP assay and relevant spectroscopy; total Ru alone insufficient,"Fresh versus post-matrix-cure and post-storage activity, induction/dissolution, active mol/m3 phase basis",,,,
+F07,Catalyst location and trace to crack,OPEN,Sectioned spatial mapping plus phase extraction/activity controls,Matrix/shell/core/separate phase map registered to capsule and crack; detection limits; activity accessible after rupture,,,,
+F08,"Containment, compatibility and shelf stability",OPEN,Leakage/mass balance and chemical/functional assays after manufacture/storage/cure,"Core retention, PMMA condition, catalyst survival, temperature/time and exposure records",,,,
+F09,Selected formulation and rationale,OPEN,Research lead documented decision after candidate screening,Exact frozen formulation ID; evidence reviewed; intended environmental/use envelope; no literature default,,,,

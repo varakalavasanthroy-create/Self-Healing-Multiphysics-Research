@@ -1,0 +1,26 @@
+{
+  "agent": "matlab-implementation",
+  "attempt": 4,
+  "ended_at": "2026-10-12T19:18:42.017255+00:00",
+  "error": {
+    "class": "ContractError",
+    "message": "Missing source evidence records: SOURCE-crackPlaneStressField"
+  },
+  "inputs": {
+    "evidence": {
+      "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-934f3e93a3584b2fb1076fdecb700e13\\03-extraction.json",
+      "sha256": "f43b90cdc5b9fa615cfcfd6ce4b0ec321164d976102e1932515f6fd88e34dc68"
+    },
+    "spec": {
+      "path": "11_agent_system\\examples\\matlab_spec_source.json",
+      "sha256": "26397c89650f4c6be7ca26cf931ff080aabaa38c7386807b1a8ac98e0a173a33"
+    }
+  },
+  "output": {
+    "path": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\11_agent_system\\runs\\run-934f3e93a3584b2fb1076fdecb700e13\\04-matlab-implementation.json",
+    "sha256": "a5d72a0348ca8a80d05250b41365ca0c3ab6a51ecbee3b9197677b180822afe2"
+  },
+  "run_id": "run-934f3e93a3584b2fb1076fdecb700e13",
+  "started_at": "2026-10-12T19:18:41.995012+00:00",
+  "status": "FAILED"
+}

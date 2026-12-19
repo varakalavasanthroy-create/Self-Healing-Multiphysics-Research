@@ -1,0 +1,166 @@
+{
+  "case": "PRISM_H3_OPEN",
+  "native_rst_sha256": "a54275ab4097ae8a0713507d51220bf49a707013b488fba2d012a837a05e3c4f",
+  "native_saved_sets": 1,
+  "solids": 15552,
+  "distinct_pairs": 342,
+  "shared_front_pairs": 19,
+  "phases": [
+    {
+      "time": 3.0,
+      "contact_force_N": 0.00011857705030544896,
+      "closed_count": 11,
+      "max_native_pene_nm": 5.169878828456423e-16,
+      "elastic_energy_J": 2.423245519064897e-05,
+      "support_and_applied_residual_relative": 1.6614272098347225e-14,
+      "min_native_contact_force_N": 0.0,
+      "stage": 3,
+      "projected_samples_share": 0.9832112332112332,
+      "geom_min_gap_nm": -1.0339757656912846e-14,
+      "geom_max_gap_nm": 491.2261467172249,
+      "min_projected_deformed_scaled_Jacobian": 0.9999819031799715,
+      "opening_L2": 0.02152042610575515,
+      "peak_opening_nm": 491.2261677486577,
+      "positive_reference_gap_contact_force_N": 0.0,
+      "zero_reference_gap_contact_force_N": 0.00011857705030544896,
+      "terminal_active_points": [
+        {
+          "lower": 453,
+          "upper": 9148,
+          "x_mm": -0.5555555555555555,
+          "z_mm": 0.0,
+          "reference_gap_nm": 0.0,
+          "native_matched_gap_nm": 1.2515581476349922e-05,
+          "native_force_N": 1.2078433739293182e-05,
+          "native_status": 2,
+          "native_pene_nm": 0.0
+        },
+        {
+          "lower": 454,
+          "upper": 9149,
+          "x_mm": -0.5,
+          "z_mm": 0.0,
+          "reference_gap_nm": 0.0,
+          "native_matched_gap_nm": 1.3119432197403847e-05,
+          "native_force_N": 1.992231553338275e-05,
+          "native_status": 2,
+          "native_pene_nm": -1.0339757656912846e-16
+        },
+        {
+          "lower": 455,
+          "upper": 9150,
+          "x_mm": -0.4444444444444446,
+          "z_mm": 0.0,
+          "reference_gap_nm": 0.0,
+          "native_matched_gap_nm": 1.3239213106331874e-05,
+          "native_force_N": 1.658983540819836e-05,
+          "native_status": 2,
+          "native_pene_nm": 5.169878828456423e-16
+        },
+        {
+          "lower": 456,
+          "upper": 9151,
+          "x_mm": -0.38888888888888884,
+          "z_mm": 0.0,
+          "reference_gap_nm": 0.0,
+          "native_matched_gap_nm": 1.258456470790716e-05,
+          "native_force_N": 3.521112871759935e-06,
+          "native_status": 2,
+          "native_pene_nm": -1.0339757656912846e-16
+        },
+        {
+          "lower": 4293,
+          "upper": 12836,
+          "x_mm": -1.0,
+          "z_mm": 0.4444444444444446,
+          "reference_gap_nm": 0.0,
+          "native_matched_gap_nm": -5.68689938286831e-06,
+          "native_force_N": 2.69193283115865e-06,
+          "native_status": 2,
+          "native_pene_nm": 0.0
+        },
+        {
+          "lower": 4774,
+          "upper": 13298,
+          "x_mm": -1.0,
+          "z_mm": 0.5,
+          "reference_gap_nm": 0.0,
+          "native_matched_gap_nm": -5.501471147228956e-06,
+          "native_force_N": 8.969787586299294e-06,
+          "native_status": 2,
+          "native_pene_nm": 0.0
+        },
+        {
+          "lower": 5255,
+          "upper": 13760,
+          "x_mm": -1.0,
+          "z_mm": 0.5555555555555555,
+          "reference_gap_nm": 0.0,
+          "native_matched_gap_nm": -5.586045197878807e-06,
+          "native_force_N": 2.6919347827225604e-06,
+          "native_status": 2,
+          "native_pene_nm": 0.0
+        },
+        {
+          "lower": 9111,
+          "upper": 17464,
+          "x_mm": -0.5555555555555555,
+          "z_mm": 1.0,
+          "reference_gap_nm": 0.0,
+          "native_matched_gap_nm": 1.2515559679623794e-05,
+          "native_force_N": 1.2078433739293182e-05,
+          "native_status": 2,
+          "native_pene_nm": 2.760886950528706e-16
+        },
+        {
+          "lower": 9112,
+          "upper": 17465,
+          "x_mm": -0.5,
+          "z_mm": 1.0,
+          "reference_gap_nm": 0.0,
+          "native_matched_gap_nm": 1.3119408487202166e-05,
+          "native_force_N": 1.992231553338275e-05,
+          "native_status": 2,
+          "native_pene_nm": 6.636529023443328e-17
+        },
+        {
+          "lower": 9113,
+          "upper": 17466,
+          "x_mm": -0.4444444444444446,
+          "z_mm": 1.0,
+          "reference_gap_nm": 0.0,
+          "native_matched_gap_nm": 1.3239189525273766e-05,
+          "native_force_N": 1.658983540819836e-05,
+          "native_status": 2,
+          "native_pene_nm": -7.651950780643815e-18
+        },
+        {
+          "lower": 9114,
+          "upper": 17467,
+          "x_mm": -0.38888888888888884,
+          "z_mm": 1.0,
+          "reference_gap_nm": 0.0,
+          "native_matched_gap_nm": 1.2584542431106083e-05,
+          "native_force_N": 3.521112871759935e-06,
+          "native_status": 2,
+          "native_pene_nm": 1.669229675447661e-17
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "original_20pct_opening_error": true,
+    "refined_10pct_opening_error": true,
+    "force_equilibrium": true,
+    "nonpenetration_and_sampled_closed_gap": true,
+    "tensile_contact": true,
+    "mesh_deformed_sampled_quality": true,
+    "terminal_active_in_exact_open_interior_force": true,
+    "terminal_total_remaining_force_screen": false
+  },
+  "max_native_and_geometric_penetration_nm": 1.0339757656912846e-14,
+  "max_equilibrium_residual_relative": 1.6614272098347225e-14,
+  "absolute_signed_penetration_work_relative": null,
+  "geometry_scope": "Signed vertical clearance on matched XZ support. Sampled at both sides' nodes and four Gauss points per face in the stored physical checkpoints; all saved native penetration checked.",
+  "approved": false
+}

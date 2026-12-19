@@ -1,0 +1,16 @@
+{
+  "model": "mlx-community/gemma-2-9b-it-4bit",
+  "model_revision": "ff12eb39da2cd9b3b0f4b4f9ffb274603f05bb29",
+  "weights_sha256": "48a7ecf7042ed2be8de55f9db624ef25848874a516e4080d29b0db35f4ec2a2c",
+  "runtime": "MLX-LM 0.32.2 with MLX CPU support on Windows",
+  "loaded_local_base_and_adapter": true,
+  "full_cli": {
+    "status": "stopped without caption output",
+    "elapsed_seconds": 741
+  },
+  "single_candidate": {
+    "status": "stopped without caption output",
+    "elapsed_seconds": 262
+  },
+  "successful_replacement": "Repository direct candidate generator with local Ollama inference in kevin_local_backend.json"
+}

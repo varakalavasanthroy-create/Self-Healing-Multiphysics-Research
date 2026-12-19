@@ -1,0 +1,58 @@
+{
+  "case": "G06",
+  "revision": "step_repair_octants_01",
+  "software": "4.15.2",
+  "date_utc": "2026-11-09T13:43:02.344050+00:00",
+  "parameters_unchanged": true,
+  "roundtrips": {
+    "Mechanical": {
+      "pass": true,
+      "body_count": 18,
+      "max_relative_body_volume_error": 2.0095392017083213e-10,
+      "max_centroid_shift_mm": 2.3613474197250437e-11,
+      "volume_relative_tolerance": 2e-06,
+      "centroid_tolerance_mm": 1e-06
+    },
+    "Fluent": {
+      "pass": true,
+      "body_count": 1,
+      "max_relative_body_volume_error": 3.5993430458347575e-13,
+      "max_centroid_shift_mm": 3.507274540920968e-14,
+      "volume_relative_tolerance": 2e-06,
+      "centroid_tolerance_mm": 1e-06
+    }
+  },
+  "files": {
+    "Mechanical": {
+      "path": "cad/step_repair_octants_01/G06/G06_Mechanical.step",
+      "sha256": "48b2cfb7264468d2c58857806a973f865ff5ae013d20aeb03599edfd939e84f9"
+    },
+    "Fluent": {
+      "path": "cad/step_repair_octants_01/G06/G06_Fluent.step",
+      "sha256": "4b89c9d7a1790662a06018ad8a8a3be211f5cb8bc7a9a6a95a9ea161c62919c0"
+    }
+  },
+  "analytic_region_volume_relative_errors": {
+    "CAPSULE_CORE": 4.1546366347233743e-10,
+    "CAPSULE_SHELL": 6.895862505462702e-07,
+    "MATRIX_EPOXY": 2.9128521816801367e-10
+  },
+  "analytic_reference_pass": true,
+  "core_inventory_relative_error": 4.1546366347233743e-10,
+  "fluid_connected_components": 1,
+  "legacy_numeric_comparison": {
+    "initial_combined_status_preserved": "FAILED_CHECKS",
+    "region_relative_errors": {
+      "MATRIX_EPOXY": 4.194843061133824e-06,
+      "CAPSULE_SHELL": 6.895862505462702e-07,
+      "CAPSULE_CORE": 4.1546366347233743e-10
+    },
+    "fluid_relative_error": 4.018064281297029e-08,
+    "within_original_2ppm_gate": false
+  },
+  "roundtrip_pass": true,
+  "legacy_equivalence": "NEEDS_REVIEW",
+  "status": "ROUNDTRIP_AND_ANALYTIC_PASS_LEGACY_EQUIVALENCE_NEEDS_REVIEW",
+  "ANSYS_import": "NOT_TESTED_FOR_REPAIRED_FILES",
+  "solver_executed": false
+}

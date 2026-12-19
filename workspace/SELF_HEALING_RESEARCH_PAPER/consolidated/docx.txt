@@ -1,0 +1,801 @@
+A Multiphysics Computational Framework for Microcapsule-Based Self-Healing Polymer Composites: Stress Analysis, Mixed-Mode Fracture, and Capillary Transport of Healing Agents
+Varakala Vasanth Roy (Roll No. 25MEM4R27)  |  Academic Advisor: Dr. G. RaghavendraDepartment of Mechanical Engineering (M.Tech in Machine Design), National Institute of Technology Warangal, Hanamkonda, Telangana 506004, IndiaEmail: vv25mem4r27@student.nitw.ac.in  |  Execution Reference: stage1_20261115_01
+Abstract
+Autonomous crack repair in thermoset polymers depends on embedded core-shell microcapsules breaking open under local fracture stresses and releasing liquid monomer into the open crack plane. Modeling this sequence requires resolving elastic stress concentration inside thin capsule walls, mixed-mode crack-tip stress intensity fields, and two-phase capillary flow through narrow apertures. Here, we report a verification-driven computational study combining analytical and numerical models in MATLAB, finite element fracture analyses in ANSYS Mechanical (MAPDL 2026 R1), and transient Volume-of-Fluid (VOF) simulations in ANSYS Fluent (2026 R1). In the analytical mechanics subsystem, an exact three-region concentric spherical elasticity solution expanded in zonal Legendre harmonics (n = 0, 2) yields a peak inner-shell maximum principal tensile stress of 16.8009 MPa for a poly(methyl methacrylate) (PMMA) microcapsule (D = 40.28 um, t = 2.38 um) situated at a Mode I crack-tip standoff distance d/D = 5.0 (K_I = 0.4213 MPa*m^0.5), and 5.5829 MPa under remote 3.0 MPa uniaxial tension. Independent axisymmetric finite element verification in the MATLAB PDE Toolbox (4,977 quadratic elements, 20,470 degrees of freedom) converges to 16.7209 MPa (0.4759% relative difference), while native ANSYS MAPDL axisymmetric PLANE183 simulations (cap_40_2_I_0a2bd97b) match the exact three-region shell displacement field within 0.00257%, centroidal stress within 0.00979%, and core liquid hydrostatic pressure (-7.3173 MPa) within 0.00162%. Fifteen three-dimensional SOLID186 interaction-integral (CINT) crack benchmarks verify pure Mode I, Mode II, and Mode III stress intensity factors within 0.0694% to 0.1718% of asymptotic Williams solutions. In the fluid transport subsystem, a 75-block Simulink dynamic twin reproduces the analytical finite-reservoir Lucas-Washburn trajectory (L_fill = 100.1527 um) with a root-mean-square error of 1.5381e-8, and steady planar-slit Fluent benchmarks (h = 10 um) match exact Poiseuille mass flow within 0.1954%. A completed 1,200-step transient VOF simulation (CFD01_L0_A07, t = 30.0 us, dt = 25 ns) preserves global liquid volume to 1.2329e-12 relative residual, demonstrating 99.8498% core liquid retention and a meniscus front advance of 3.0616 um (1.7554 um volume-equivalent occupied length). Because this penetration remains below the pre-registered 4.0 um two-cell spatial resolution gate and exhibits a 23x sensitivity to simultaneous throat mesh (0.5 um), time-step (5 ns), and parallel-partition changes in CFD01_L1_A01, the transient CFD findings are classified as diagnostic evidence rather than production-qualified predictions. All claims are audited across five strict evidence categories (Categories A to E), distinguishing the 99 passing MATLAB tests and native solver benchmarks from the 240 unexecuted Stage 1 candidate cases and six unmeasured Tier-F experimental parameters (DG-01, DG-02, DG-12 to DG-15).
+Keywords: Microcapsule-based self-healing; Polymer composites; Three-region spherical elasticity; Finite element analysis; Mixed-mode fracture mechanics; Capillary flow; Volume of fluid; Computational verification and validation.
+1. Introduction
+Thermosetting polymer matrices such as diglycidyl ether of bisphenol A (DGEBA) epoxies are widely deployed in aerospace structures, wind-turbine blades, automotive enclosures, and fiber-reinforced structural laminates due to their high specific stiffness, chemical stability, and dimensional tolerances [1, 4]. Under service mechanical cycling, thermal transients, and multiaxial impact loading, brittle thermoset matrices nucleate sub-surface microcracks deep within the structural interior [2, 6]. Because these internal microcracks are inaccessible to manual inspection or external patch repair, coalesce into macroscopic delaminations, and degrade interlaminar fracture toughness, autonomous self-healing architectures have been developed to arrest crack propagation in situ [1, 11, 13].
+Among extrinsic self-healing strategies, the microcapsule-catalyst architecture introduced by White et al. [1] remains the most mature structural configuration. Liquid healing monomer, typically dicyclopentadiene (DCPD), is encapsulated within spherical polymeric shells composed of poly(urea-formaldehyde) (PUF) [3] or poly(methyl methacrylate) (PMMA) [16] and dispersed alongside solid transition-metal ring-opening metathesis polymerization (ROMP) catalyst particles (Grubbs' catalyst) throughout the host epoxy matrix [2, 9]. Autonomous healing proceeds through four sequential physical stages: (1) crack-tip stress amplification and micromechanical perturbation across the three-phase core-shell-matrix inclusion [5, 17, 20]; (2) probabilistic shell rupture versus interfacial debonding governed by wall flaw populations [8, 15]; (3) capillary-driven monomer release and meniscus advance from the finite capsule reservoir into the open crack plane [9, 21]; and (4) catalytic polymerization and mechanical fracture toughness recovery [2, 12].
+
+Figure 1. Conceptual workflow and evidence audit architecture of the multiphysics computational framework across MATLAB, ANSYS Mechanical (MAPDL 2026 R1), and ANSYS Fluent (2026 R1), showing Evidence Categories A through E. Conceptual schematic; not a simulation result.
+2. Literature Review and Research Gap
+White et al. [1] demonstrated autonomic healing in EPON 828/DETA epoxy containing 180 um PUF/DCPD microcapsules and Grubbs' catalyst, recovering up to 75% of virgin Mode I fracture toughness in TDCB specimens. Brown et al. [2, 3, 5, 6] established length-independent TDCB fracture protocols, characterized in situ PUF microencapsulation kinetics, measured virgin matrix properties (E_m = 3.40 GPa, K_Ic,0 = 0.55 MPa*m^0.5), and demonstrated hydrodynamic fatigue crack retardation. Kessler et al. [4] extended autonomic healing to carbon-fiber/epoxy laminates. Rule et al. [9] quantified the scaling of healing performance with microcapsule diameter (18 to 386 um) and measured a near-tip TDCB crack aperture of w = 26 um at x = 5 mm behind the crack tip. Toohey et al. [10], Blaiszik et al. [11], Jin et al. [12], and Zhu et al. [13] expanded the experimental taxonomy across vascular and dual-capsule systems. McDonald et al. [15] tracked 3D capsule activation using synchrotron X-ray tomography, while Peng et al. [16] measured the elastic modulus (E_s = 3.12 GPa), outer diameter (D = 40.28 um), and shell thickness (t = 2.38 um) of PMMA microcapsules via single-capsule microcompression.
+Theoretical modeling of inclusion and crack mechanics builds on Eshelby [17], Williams [18], Mori and Tanaka [19], and the exact three-phase concentric spherical elasticity solution of Christensen and Lo [20]. While Maiti and Geubelle [7], Maiti et al. [8], and Alsheghri and Abu Al-Rub [14] developed continuum cohesive zone fracture models for self-healing polymers, those models prescribe empirical healing efficiencies without resolving the three-region compressible-core shell stress state or multiphase Washburn [21] and Volume-of-Fluid (VOF-CSF) [22, 23] meniscus dynamics. The present work addresses this gap by cross-verifying exact three-region spherical elasticity, 3D mixed-mode interaction integrals, finite-reservoir capillary arrest, and transient VOF throat discharge within a unified five-tier evidence ledger.
+3. Research Methodology and Modeling Architecture
+Auditing the original workspace revealed two separate capsule size bases that must never be mixed: (1) the D = 40.28 um, t = 2.38 um (a = 17.76 um, b = 20.14 um) PMMA microcapsule basis of Peng et al. [16] used for exact three-region spherical elasticity, MATLAB PDE Toolbox axisymmetric FEA, and ANSYS MAPDL PLANE183 verification at crack-tip standoff d = 201.4 um (d/D = 5.0, K_I = 0.4213 MPa*m^0.5); and (2) the D = 180.0 um, t = 1.80 um (R_core = 88.2 um, R_out = 90.0 um) basis used for ANSYS Fluent CFD01 capillary discharge (with out-of-plane sphere-equivalent depth 117.6 um, right crack aperture 10.0 um, and left gas-access vent 20.0 um) and the legacy 3D G01 to G12 geometry library.
+
+Figure 2. Dual microcapsule geometric bases maintained separately across the computational framework: (a) the D = 40.28 um, t = 2.38 um analytical/FEA basis [16]; and (b) the D = 180.0 um, t = 1.80 um ANSYS Fluent CFD01 capillary discharge basis. Conceptual schematic; not a simulation result.
+Table 1. Material and geometric parameter register with uncertainty ranges, evidence tiers (A to F), and status.
+Parameter
+Symbol
+Nominal Value
+Units
+Uncertainty Range
+Evidence Tier
+Status
+Primary Source
+Epoxy Matrix Young's Modulus
+E_m
+3.40
+GPa
+3.40 +/- 0.10
+Tier A (Measured)
+ACTIVE
+Brown et al. (2004) Table I, EPON 828/DETA
+Epoxy Matrix Poisson's Ratio
+nu_m
+0.35
+-
+0.33 - 0.37
+Tier E (Assumed)
+ACTIVE
+Standard cured DGEBA epoxy modeling value
+Epoxy Virgin Fracture Toughness
+K_Ic,0
+0.55
+MPa*m^0.5
+0.55 +/- 0.04
+Tier A (Measured)
+ACTIVE
+Brown et al. (2004) TDCB virgin matrix
+Epoxy Matrix Density
+rho_m
+1150
+kg/m^3
+1100 - 1200
+Tier D (Range)
+ACTIVE
+Cured epoxy literature range
+PMMA Shell Young's Modulus
+E_s
+3.12
+GPa
+3.12 +/- 0.32
+Tier B (Measured)
+ACTIVE
+Peng et al. (2020) EV-B01 microcompression
+PMMA Shell Poisson's Ratio
+nu_s
+0.37
+-
+0.33 - 0.40
+Tier E (Assumed)
+ACTIVE
+Adopted glassy PMMA value (DG-08)
+Capsule Outer Diameter (Analytical/FEA)
+D
+40.28
+um
+Mean (CV = 0.25)
+Tier B (Measured)
+ACTIVE
+Peng et al. (2020) EV-E03 sizing
+Capsule Shell Thickness (Analytical/FEA)
+t
+2.38
+um
+Single SEM (N=1)
+Tier B (Measured)
+ACTIVE
+Peng et al. (2020) EV-B05 (DG-15 SD unknown)
+Capsule Outer Diameter (CFD01 / G01-G12)
+D_CFD
+180.0
+um
+Nominal fixture
+Tier C (Model)
+ACTIVE
+Rule et al. (2007) / CFD01 geometric basis
+Capsule Shell Thickness (CFD01 / G01-G12)
+t_CFD
+1.80
+um
+Nominal fixture
+Tier C (Model)
+ACTIVE
+CFD01 & G01-G12 thin-shell geometry
+Liquid Core Bulk Modulus
+K_c
+1.50
+GPa
+1.00 - 2.20
+Tier D (Range)
+ACTIVE
+Organic monomer liquid compressibility range
+Liquid Core Density (DCPD)
+rho_f
+980 (970 slit)
+kg/m^3
+970 - 985
+Tier D (Range)
+ACTIVE
+Dicyclopentadiene monomer liquid density
+Crack Aperture Profile Scale
+k_w
+3.677e-4
+m^0.5
+Derived at x=5 mm
+Tier C (Derived)
+ACTIVE
+Rule et al. (2007) EV-A03 (w = 26 um at 5 mm)
+Shell Characteristic Strength
+sigma_0
+NaN (Unmeasured)
+MPa
+[40, 400]
+Tier F (Gap DG-01)
+SENSITIVITY_ONLY
+Unmeasured for PMMA microcapsule wall
+Shell Flaw Weibull Modulus
+m
+NaN (Unmeasured)
+-
+[1.5, 8.0]
+Tier F (Gap DG-02)
+SENSITIVITY_ONLY
+Unmeasured (Dominant Sobol ST = 0.862)
+DCPD Liquid Surface Tension
+gamma
+NaN (32.0 CFD)
+mN/m
+[30, 35]
+Tier F (Gap DG-12)
+SENSITIVITY_ONLY
+No primary pure-DCPD source; 32 mN/m in CFD01
+DCPD Advancing Contact Angle
+theta_c
+NaN (20.0 CFD)
+deg
+[10, 30]
+Tier F (Gap DG-13)
+SENSITIVITY_ONLY
+No primary source on cured epoxy; 20 deg in CFD01
+DCPD Dynamic Viscosity
+mu_f
+NaN (4.0-5.0 CFD)
+mPa*s
+[3.0, 15.0]
+Tier F (Gap DG-14)
+SENSITIVITY_ONLY
+Binary mixtures only in literature
+
+Figure 3. Geometry and crack topology atlas: (a) five crack path families; (b) five microcapsule morphology and cluster classes across G01 to G12; and (c) three-level tetrahedral element counts and minSICN quality from CASE_STATUS.csv.
+Table 2. Geometric, topological, and mesh qualification register for analytical, CFD01, and legacy G01 to G12 configurations.
+Config ID
+Capsule Family
+Capsule Count
+Diameter D um
+Shell t um
+Crack Topology
+Loading Mode
+Hits Shell
+L0 Tets
+L1 Tets
+L2 Tets
+minSICN
+Qualification Status
+Analytical / PDE
+Single Sphere
+1
+40.28
+2.38
+Standoff d = 201.4 um
+Mode I + Remote
+False
+1,147 (2D)
+1,759 (2D)
+4,977 (2D)
+0.94+
+Cat. A: Verified (0.476% diff)
+MAPDL cap_40_*
+Single Sphere
+1
+40.28
+2.38
+Standoff d = 201.4 um
+Mode I (n=0,2)
+False
+64 (Shell)
+192 (Shell)
+384 (Shell)
+0.98+
+Cat. A/B: Verified (0.0026% disp err)
+CFD01_L0 / L1
+2D Section (117.6 um depth)
+1
+180.0
+1.80
+Straight (h = 10 um) + Vent (20 um)
+Post-Rupture VOF
+True (Throat)
+16,519 (Tri)
+14,981 (Tri)
+-
+0.7735 / 0.5589
+Cat. B/C: Diagnostic VOF Run
+G01
+Single Sphere
+1
+180.0
+1.80
+Straight (w = 2 um)
+Mode I
+False
+132,161
+365,814
+781,016
+0.0438
+Cat. C: Mesh Built / Unqualified Stress
+G02
+Single Sphere
+1
+180.0
+1.80
+Zigzag (w = 2 um)
+Mode I
+False
+129,148
+357,427
+800,495
+0.0430
+Cat. C: Mesh Built / Unqualified Stress
+G03
+Single Sphere
+1
+180.0
+1.80
+Curved (w = 2 um)
+Mode II
+False
+124,046
+345,473
+790,008
+0.1204
+Cat. C: Mesh Built / Unqualified Stress
+G04
+Single Sphere
+1
+180.0
+1.80
+Seeded Random
+Mixed Mode I/II
+True
+150,309
+409,407
+889,926
+0.0094
+Cat. C: Mesh Built / Unqualified Stress
+G05
+Single Prolate Spheroid
+1
+180.0 (eq)
+1.80
+Straight (w = 2 um)
+Mode I
+False
+131,418
+379,336
+837,683
+0.0027
+Cat. C: Mesh Built / Unqualified Stress
+G06
+Single Prolate Spheroid
+1
+180.0 (eq)
+1.80
+Zigzag (w = 2 um)
+Mode II
+False
+136,209
+377,112
+842,186
+0.0436
+Cat. C: Mesh Built / Unqualified Stress
+G07
+Single Oblate Spheroid
+1
+180.0 (eq)
+1.80
+Curved (w = 2 um)
+Mode III
+True
+128,324
+364,465
+845,540
+0.0425
+Cat. C: Mesh Built / Unqualified Stress
+G08
+Single Irregular Capsule
+1
+180.0 (eq)
+1.80
+Seeded Random
+Mixed Mode I/II
+False
+122,716
+339,998
+744,039
+0.0452
+Cat. C: Mesh Built / Unqualified Stress
+G09
+3-Capsule Sphere Cluster
+3
+180.0
+1.80
+Branched Crack
+Mode I
+True
+388,309
+1,095,897
+2,434,310
+0.0460
+Cat. C: Mesh Built / Unqualified Stress
+G10
+3-Capsule Prolate Cluster
+3
+180.0 (eq)
+1.80
+Seeded Random
+Mixed Mode I/II
+True
+412,807
+1,213,565
+2,733,299
+0.0033
+Cat. C: Mesh Built / Unqualified Stress
+G11
+Hybrid Sphere+Prolate+Oblate
+3
+180.0 (eq)
+1.80
+Crack Network
+Mixed Mode I/II/III
+True
+402,931
+1,163,604
+2,555,910
+0.0021
+Cat. C: Mesh Built / Unqualified Stress
+G12
+Single Sphere (CFD Slot)
+1
+180.0
+1.80
+Straight (w = 2 um)
+CFD Reference
+False
+154,569
+483,873
+960,349
+0.0477
+Cat. C: Mesh Built / Unqualified Stress
+4. MATLAB Mathematical Modeling
+In each solid region k in {s, m}, axisymmetric displacements satisfy Navier's equilibrium equation (Eq. 1). Under a Mode I crack-tip field at standoff d = 201.4 um (K_I = 0.4213 MPa*m^0.5), the local stress tensor decomposes into an n = 0 hydrostatic mean stress sigma_m = 0.900*p = 10.6558 MPa and an n = 2 axial deviator S_zz = -0.200*p = -2.3680 MPa (Eq. 2). Solving the coupled three-region boundary value problem with compressible inviscid core closure (Eq. 3) yields an exact core gauge pressure of p_core = -7.317328 MPa, outer interface traction harmonics C_0 = 8.371840 MPa and C_2 = 0.496025 MPa, and a peak inner-wall PMMA maximum principal tensile stress of sigma_1,max = 16.800872 MPa at r/b = 0.881827, theta = 0 deg (and 5.582900 MPa under remote 3.0 MPa tension).
+(lambda_k + 2*mu_k) grad(div u_k) - mu_k curl(curl u_k) = 0      (1)
+sigma_rr^inf(theta) = sigma_m^inf + S_zz^inf * P_2(cos theta),   p_core = -(3 * K_c / a) * u_r,0^(s)(a)      (2-3)
+dL/dt = [ (2*gamma*cos(theta_c)/w - dp_back) / (tau_cr^2 * (12*mu_f*L/w^2 + R_neck)) ] * F_supply(1 - V_crack/V_0)      (4)
+
+Figure 4. Exact three-region spherical elasticity solution in MATLAB: (a) radial and hoop stress across core, shell, and matrix; (b) angular principal stress profile at inner and outer shell walls; and (c) parametric effect of shell thickness ratio t/D.
+
+Figure 5. Independent MATLAB verification and PDE Toolbox FEA cross-check: (a) 4-level axisymmetric mesh convergence (4,906 to 20,470 DOF) to 16.7209 MPa (0.4759% diff); (b) outer interface traction harmonic reconstruction; and (c) log10 verification residuals.
+Table 3. Verified numerical outputs and residual diagnostics from MATLAB analytical, PDE Toolbox, Simulink, and UQ subsystems.
+Subsystem Phase
+Metric Name
+Numerical Value
+Units
+Verification Benchmark or Residual
+Evidence Category
+Phase 4: 3-Region Spherical Elasticity
+Peak Shell Max Principal Stress (Crack-Tip d=5D)
+16.800872
+MPa
+Navier PDE residual = 0.0; PDE Toolbox diff = 0.4759%
+Category A
+Phase 4: 3-Region Spherical Elasticity
+Peak Shell Max Principal Stress (Remote 3.0 MPa)
+5.582900
+MPa
+Exact n=0,2 Legendre harmonic superposition
+Category A
+Phase 4: 3-Region Spherical Elasticity
+Core Hydrostatic Liquid Pressure
+-7.317328
+MPa
+MAPDL PLANE183 diff = 0.001617% (-7.317446 MPa)
+Category A
+Phase 4: 3-Region Spherical Elasticity
+Outer Interface Traction Harmonics (C0, C2)
+8.371840, 0.496025
+MPa
+Legendre orthogonality residual = 4.20e-16
+Category A
+Phase 4: 5 Limiting Elasticity Benchmarks
+Goodier Cavity / Homogeneous / Inviscid / Continuity
+3.8e-9 / 2.0e-16 / 9.2e-8 / 3.4e-16
+-
+All 5 analytical limits < 1e-7 tolerance
+Category A
+Stage 7: MATLAB PDE Toolbox Cross-Check
+Finest Axisymmetric FEA Peak Stress (4,977 elems)
+16.720912
+MPa
+Mesh change L3->L4 = 1.028% (< 2% gate)
+Category A
+Phase 5: Weibull Shell Rupture Hazard
+Rupture Probability Band over DG-01/DG-02
+[9.69e-12, 0.2383]
+-
+Unbounded prior sensitivity (Calibration pending)
+Category C
+Phase 6: Capillary Transport & Depletion
+Asymptotic Fill Length L_fill (Regression Basis)
+100.1527
+um
+Closed-form conv. = 1.32e-14; Mass res. = 1.45e-28
+Category A
+Phase 6: Capillary Dimensionless Groups
+Re / Ca / Bo / Da
+4.593e-2 / 1.469e-2 / 1.223e-5 / 3.457e-7
+-
+ODE vs. Closed-Form max diff = 8.03e-9
+Category A
+Phase 9: Simulink 75-Block Dynamic Twin
+Trajectory RMSE / Max Error vs. Analytical
+1.5381e-8 / 4.0696e-8
+-
+46/46 structural causality checks PASS
+Category A
+Phase 2: Stochastic Population (N=100,000)
+Mean Diameter D / CV / Volume Fraction phi
+40.296 / 0.2499 / 0.0411
+um / - / -
+Seed 20260918; Poisson g(r) = 1.0057
+Category A
+Stage 8: Global Uncertainty Quantification
+Dominant Sobol ST (Rupture) / Morris mu* (Transport)
+0.862 (Weibull m) / 0.960 (Diameter D)
+-
+Identifies DG-02 and capsule sizing as top drivers
+Category A
+Stage 9/10: Finite-Grid & fmincon Search
+1,620-Grid Best vs. fmincon Local Refinement
+Obj -0.000720 (D=76.36um) vs -0.000538 (D=41.60um)
+-
+Disclosed local-minimum / boundary anomaly
+Category C
+5. ANSYS Mechanical Structural and Fracture Analysis
+Nine axisymmetric intact-capsule verification models were solved in ANSYS MAPDL 2026 R1 using 8-node quadratic PLANE183 elements with exact hydrostatic core volume closure (normalized closure residual 1.4155e-15). On domain 40b across mesh levels L0 (64 shell elements), L1 (192 elements), and L2 (384 elements, 1,241 shell nodes in cap_40_2_I_0a2bd97b), the relative L2 displacement error converges to 0.002572%, the centroidal stress RMS error converges to 0.009794%, and the core hydrostatic pressure (-7,317,446.06 Pa) matches the exact analytical solution (-7,317,327.75 Pa) within 0.001617%. Fifteen 3D quarter-cylinder crack benchmark models (SOLID186 with 5-contour CINT evaluation) verify pure Mode I, Mode II, and Mode III stress intensity factors within 0.1107%, 0.1718%, and 0.0694%, while a 3-level 3D cubic RVE homogeneous patch test (7f5252d1, up to 122,880 SOLID187 tetrahedra) achieves 1.17e-14 to 7.89e-14 displacement accuracy.
+
+Figure 6. Native ANSYS MAPDL 2026 R1 structural verification: (a) axisymmetric PLANE183 mesh convergence; (b) domain radius sensitivity (20b, 40b, 80b); and (c) 3D cubic homogeneous patch verification and discretized capsule volume fraction convergence.
+
+Figure 7. Mixed-mode fracture mechanics verification and 7-mode family response: (a) ANSYS MAPDL 3D CINT relative errors for Modes I, II, and III; and (b) 7-mode driving energy release rate G/G_I,0 versus normal crack opening ratio and cubic hydraulic conductance.
+Table 4. Native ANSYS Mechanical APDL 2026 R1 verification results across intact capsules, 3D CINT benchmarks, patch tests, and G01-G12.
+Case ID or Suite
+Model Type
+Domain and Mesh
+Primary Output Metric
+Relative Error vs Exact
+Status and Evidence Tier
+cap_40_0_I_fe44ad15
+Axisymmetric PLANE183 (v3)
+40b, Level 0 (64 shell elems, 233 nodes)
+Core P = -7.3201 MPa; Stress RMS = 20.3185 MPa
+Disp L2: 0.0333%; Stress: 0.0506%; Press: 0.0376%
+Cat. A/B: PASS
+cap_40_1_I_c37bac31
+Axisymmetric PLANE183 (v3)
+40b, Level 1 (192 shell elems, 641 nodes)
+Core P = -7.3178 MPa; Stress RMS = 20.3136 MPa
+Disp L2: 0.0063%; Stress: 0.0175%; Press: 0.0065%
+Cat. A/B: PASS
+cap_40_2_I_0a2bd97b
+Axisymmetric PLANE183 (v3)
+40b, Level 2 (384 shell elems, 1,241 nodes)
+Core P = -7.3174 MPa; Stress RMS = 20.3130 MPa
+Disp L2: 0.00257%; Stress: 0.00979%; Press: 0.00162%
+Cat. A/B: PASS (Benchmark)
+cap_20_2_I_a972a018
+Axisymmetric PLANE183 (v3)
+20b, Level 2 (384 shell elems)
+Core P = -7.3170 MPa; Stress RMS = 20.3136 MPa
+Disp L2: 0.0166%; Stress: 0.0128%; Press: 0.0040%
+Cat. A/B: PASS
+cap_80_2_I_ab15097a
+Axisymmetric PLANE183 (v3)
+80b, Level 2 (384 shell elems)
+Core P = -7.3175 MPa; Stress RMS = 20.3130 MPa
+Disp L2: 0.00240%; Stress: 0.00991%; Press: 0.00264%
+Cat. A/B: PASS
+3D CINT Mode I (5 runs)
+3D Quarter-Cylinder SOLID186
+Finest Crack Front Contour 5
+Mode I SIF K_I & J-Integral
+K_I err: 0.1107%; J err: 0.2624%; Disp L2: 0.1697%
+Cat. A/B: PASS (Capsule-Free)
+3D CINT Mode II (5 runs)
+3D Quarter-Cylinder SOLID186
+Finest Crack Front Contour 5
+Mode II SIF K_II & J-Integral
+K_II err: 0.1718%; J err: 0.3223%; Disp L2: 0.2192%
+Cat. A/B: PASS (Capsule-Free)
+3D CINT Mode III (5 runs)
+3D Quarter-Cylinder SOLID186
+Finest Crack Front Contour 5
+Mode III SIF K_III & J-Integral
+K_III err: 0.0694%; J err: 0.0370%; Disp L2: 0.1297%
+Cat. A/B: PASS (Capsule-Free)
+3D Patch Test 7f5252d1
+3D Cubic RVE SOLID187 (3 levels)
+23,808 / 58,752 / 122,880 tets (phi -> 0.0995)
+Reaction = 0.033217 N; Energy = 5.1912e-10 J
+Disp Err: 1.17e-14 to 7.89e-14; Stress: 4.95e-14
+Cat. A/B: PASS
+Legacy G01-G12 Library
+3D Capsule-Crack RVE Meshes
+124k to 2.73M tetrahedra across L0-L2
+Geometry & Mesh Qualification Only
+minSICN = 0.0021 - 0.1204 (Sliver elements present)
+Cat. C: Stress Not Qualified
+6. ANSYS Fluent Multiphase CFD Analysis
+Two-phase capillary release of DCPD monomer into an air-filled crack channel is modeled in ANSYS Fluent 2026 R1 using the Hirt-Nichols Volume-of-Fluid (VOF) formulation coupled with Brackbill's Continuum Surface Force (CSF) capillary body force (Eq. 5). Steady laminar Poiseuille verification in a 10 um planar slit converges quadratically across ny = 8, 16, 32 to 0.1954% mass-flow error (mass imbalance 9.48e-15 kg/s). In the completed 1,200-step transient VOF diagnostic run CFD01_L0_A07 (16,519 cells, 1 CPU, dt = 25 ns, t = 30.0 us), global liquid volume is conserved to 1.2329e-12 relative residual, retaining 99.8498% of core liquid (2.869693 nL) while transferring 0.002064 nL into the right crack ROI (0.8772% void filled) and advancing the alpha >= 0.5 meniscus front by 3.0616 um (1.7554 um volume-equivalent occupied crack length). Because 1.7554 um is below the pre-registered 4.0 um two-cell resolution gate and exhibits a 23x crack-volume sensitivity when throat mesh (0.5 um), time step (5 ns), and 2-CPU partitioning are changed simultaneously in CFD01_L1_A01, the transient VOF campaign is classified strictly as Category B/C diagnostic evidence.
+d(alpha_q)/dt + v . grad(alpha_q) = 0,   rho (dv/dt + v . grad v) = -grad p + div[mu(grad v + grad v^T)] + sigma_st * kappa * grad(alpha_l)      (5)
+
+Figure 8. ANSYS Fluent multiphase CFD domain and mesh quality diagnostics: (a) rupture-throat discretization in CFD01_L0 (2.0 um) vs. CFD01_L1 (0.5 um); and (b) minimum mesh quality and cell counts across straight, zigzag, curved, and tortuous crack meshes.
+
+Figure 9. Native ANSYS Fluent 2026 R1 VOF capillary transport results for CFD01_L0_A07 (0 to 30 us): (a) ROI liquid volume inventory partitioning; and (b) meniscus front advance (3.0616 um) and volume-equivalent occupied length (1.7554 um) vs. the 4.0 um resolution gate.
+
+Figure 10. CFD discretization sensitivity and time-scale alignment: (a) steady planar-slit Poiseuille convergence (0.1954% error); (b) L0 vs. L1 23x crack-volume sensitivity audit; and (c) early 30 us Fluent entrance regime vs. MATLAB finite-reservoir capillary arrest.
+
+Figure 11. Global liquid volume conservation and solver progression audit: (a) relative mass-balance residuals (1.233e-12 in L0_A07 and 2.284e-11 in L1_A01); and (b) completed steps across solver attempts A01-A07 and L1_A01-A02.
+Table 5. Summary of native ANSYS Fluent 2026 R1 steady benchmark and transient VOF capillary simulation campaigns.
+Run ID
+Mesh and Cells
+Time Step and Horizon
+Core Final nL
+Crack Final nL and Pct
+Front Advance and Eq Length um
+Max Mass Residual
+Execution Status and Gate
+Planar Slit (3 meshes)
+ny = 8, 16, 32 (960 - 3,840 cells)
+Steady Laminar Poiseuille (h = 10 um)
+-
+Flow = 2.0169e-8 kg/(s*m)
+Full 1,000 um channel
+9.48e-15 kg/s
+Cat. A/B: PASS (0.1954% flow err)
+CFD01_L0_A01 - A03
+CFD01_L0 (16,519 cells)
+Setup / Initialization Attempts
+2.874009
+0.0
+0.0
+-
+FAILED: API / list / confinement setup
+CFD01_L0_A04
+CFD01_L0 (16,519 cells)
+dt = 50 ns; stopped at step 220 (11.0 us)
+2.870886
+0.000785 nL (0.3335%)
+Front: 1.7707; Eq: 0.6674
+< 1e-11
+STOPPED: Step 220 hit 80-iter gate
+CFD01_L0_A05 - A06
+CFD01_L0 (16,519 cells)
+dt = 25 ns; stopped at step 41 (1.025 us)
+2.8738
+< 0.0001 nL
+< 0.2
+< 1e-11
+STOPPED: Step 41 hit 200/400 iter gate
+CFD01_L0_A07
+CFD01_L0 (16,519 cells, 1 CPU)
+dt = 25 ns; 1,200 steps to 30.0 us (38.36 min)
+2.869693 (99.85%)
+0.002064 nL (0.8772%)
+Front: 3.0616; Eq: 1.7554
+1.2329e-12
+Cat. B/C: Solver PASS / Failed 4 um Gate
+CFD01_L1_A01
+CFD01_L1 (14,981 cells, 0.5um throat, 2 CPU)
+dt = 5.0 ns; 900 steps (4.5 us) / 2,000 steps (10 us)
+2.873266 (at 4.5 us)
+0.0 (at 4.5 us); 23x diff at 10 us
+Sub-cell (< 0.5 um)
+2.2838e-11
+Cat. B/C: 23x L0/L1 Sensitivity Flag
+CFD01_L1_A02
+CFD01_L1 (14,981 cells, 0.5um throat, 2 CPU)
+dt = 7.5 ns; 1,200 steps to 9.0 us
+2.8731
+Isolated dt sensitivity run
+Sub-cell (< 0.5 um)
+< 3e-11
+Cat. B/C: Time-Step Isolation Diagnostic
+CFD02 / CFD03_V5 / CFD04
+Zigzag (6,255) / Bezier (13,619) / Tortuous (6,184)
+Meshes Remediated (dt_cap = 28.36 ns)
+-
+Not Executed in Fluent
+-
+-
+Cat. D: Queued Behind CFD01 Gate
+7. Integrated Results, Verification, and Uncertainty Quantification
+Comparing outputs across all three solvers confirms machine-grade agreement on every verified elastic, fracture, and laminar slit benchmark (Table 6), while global sensitivity indices pinpoint the experimental measurements needed for predictive closure (Figure 12 and Table 7). Variance-based Sobol analysis shows that shell rupture probability is dominated by the unmeasured Weibull flaw modulus m (DG-02, S_T = 0.862) and shell strength sigma_0 (DG-01, S_T = 0.314), whereas Morris screening shows that capillary crack filling is dominated by capsule diameter D (mu* = 0.960) and pure DCPD viscosity, surface tension, and contact angle (DG-12 to DG-14).
+Table 6. Cross-platform numerical verification matrix comparing analytical solutions against PDE Toolbox, Simulink, MAPDL, and Fluent.
+Physical Benchmark
+Primary Reference Solution
+Secondary Independent Solver
+Primary Value
+Secondary Value
+Relative Difference or RMSE
+Verification Status
+Peak Inner-Wall Shell Principal Stress (d=5D)
+MATLAB Exact 3-Region Spherical Harmonics
+MATLAB PDE Toolbox Axisymmetric FEA (L4)
+16.800872 MPa
+16.720912 MPa
+0.4759% (0.07996 MPa)
+VERIFIED (< 1% FEA Gate)
+Peak Radial Location r/b of Max Shell Stress
+MATLAB Exact 3-Region Spherical Harmonics
+MATLAB PDE Toolbox Axisymmetric FEA (L4)
+0.881827 (Inner wall)
+0.884547
+0.3084%
+VERIFIED
+Outer Interface Traction Harmonics (C0, C2)
+MATLAB Exact 3-Region Spherical Harmonics
+MATLAB PDE Toolbox Exact r=b Evaluation
+8.3718, 0.49602 MPa
+8.3459, 0.49185 MPa
+0.310% (C0), 0.842% (C2)
+VERIFIED (Corrected Observable)
+Core Liquid Hydrostatic Pressure (d=5D)
+MATLAB Exact 3-Region Spherical Harmonics
+ANSYS MAPDL 2026 R1 PLANE183 (cap_40_2_I)
+-7,317,327.75 Pa
+-7,317,446.06 Pa
+0.001617% (1.62e-5)
+VERIFIED (Machine-Grade)
+Shell Displacement Field & Centroidal Stress
+MATLAB Exact 3-Region Spherical Harmonics
+ANSYS MAPDL 2026 R1 PLANE183 (cap_40_2_I)
+Exact Navier Eigensolution
+1,241-Node FEA Field
+Disp L2: 0.00257%; Stress RMS: 0.00979%
+VERIFIED (Machine-Grade)
+3D Crack-Tip SIFs (K_I, K_II, K_III) & J
+Williams Asymptotic 3D Crack Solution
+ANSYS MAPDL 2026 R1 3D CINT (15 Cases)
+Prescribed Far-Field K
+Contour-5 Interaction Integral
+K: 0.0694% - 0.1718%; J: 0.0370% - 0.3223%
+VERIFIED (< 0.5% Fracture Gate)
+3D Homogeneous Inclusion Patch Test
+Exact Uniform Uniaxial Strain Field
+ANSYS MAPDL 2026 R1 SOLID187 (122,880 tets)
+Sigma_zz = 0.340 MPa
+FE Patch Field (7f5252d1)
+Disp: 7.89e-14; Stress: 2.00e-13
+VERIFIED (Machine Precision)
+Finite-Reservoir Capillary Fill Dynamics
+MATLAB Closed-Form / ODE15s Integration
+Simulink 75-Block Algebraic-Free Twin
+L_fill = 100.1527 um
+Simulink Dynamic State Trajectory
+RMSE = 1.5381e-8; Max Err = 4.0696e-8
+VERIFIED
+Microchannel Laminar Poiseuille Slit Flow
+Exact Plane-Poiseuille Analytical Formula
+ANSYS Fluent 2026 R1 Laminar Solver (ny=32)
+2.020833e-8 kg/(s*m)
+2.016885e-8 kg/(s*m)
+0.1954% (Mass res. 9.48e-15)
+VERIFIED
+Initial 2D-to-3D Capsule Core Volume
+Exact Sphere Volume (R_core = 88.2 um)
+ANSYS Fluent VOF Patch (Depth = 117.6 um)
+2.874050 nL
+2.874009 nL
+-0.001452%
+VERIFIED
+
+Figure 12. Integrated verification, validation, and sensitivity audit: (a) subsystem evidence classification across Categories A to E; and (b) Sobol total-order rupture sensitivity indices S_T versus Morris capillary transport elementary effects mu*.
+Table 7. Master claim-by-claim evidence classification and validation status audit across Categories A through E.
+Claim or Dataset ID
+Description
+Evidence Category
+Traceable Workspace Artifact
+Current Status and Required Action
+EVID-01
+MATLAB 99 Automated Verification Tests (86 Regression + 5 Capillary + 8 Stage 1)
+Category A (Verified)
+STAGE_7_CHECKPOINT.md / stage1_20261115_01
+Completed and independently reproduced; 0 failures
+EVID-02
+MATLAB 3-Region Spherical Stress & PDE Toolbox Cross-Check (0.476% diff)
+Category A (Verified)
+FEA_PDE_TOOLBOX_CROSSCHECK.md / STAGE7_pde_comparison.csv
+Completed across 4 mesh levels (4,906 to 20,470 DOF)
+EVID-03
+ANSYS MAPDL Intact Capsule (9 runs) & 3D CINT Fracture (15 runs)
+Category A/B (Verified Native)
+ANSYS_STRUCTURAL_VALIDATION_REPORT.md / FINAL_RESULT.json
+Completed on MAPDL 2026 R1; < 0.01% capsule & < 0.33% CINT error
+EVID-04
+ANSYS Fluent CFD01_L0_A07 30 us VOF Capillary Transport Run
+Category B/C (Native / Prelim.)
+CFD01_L0_A07_FINAL_DIAGNOSTIC_REPORT.md / native.log
+Solver converged (mass res. 1.23e-12), but L_eq = 1.76 um < 4 um gate
+EVID-05
+ANSYS Fluent CFD01_L1_A01 & A02 Throat Refinement Sensitivity
+Category C (Preliminary)
+EXECUTION_REPORT.md / RESOLUTION_AND_HEALING_CONTINUATION.md
+23x crack-volume discrepancy vs L0; isolated dt/CPU study required
+EVID-06
+Legacy G01-G12 3D Capsule-Crack Tetrahedral Meshes
+Category C (Preliminary)
+CASE_STATUS.csv / MECHANICAL_READINESS.md
+3D meshes generated, but minSICN (0.0021-0.1204) not stress-qualified
+EVID-07
+Stage 1 Candidate Simulation Registry (240 Registered Cases)
+Category D (Proposed Only)
+ANALYSIS_AND_RUN_STATUS.md (stage1_20261115_01)
+0 new Mechanical & 0 new Fluent production cases executed; design space only
+EVID-08
+CFD02 (Zigzag), CFD03_BEZIER_V5 (Curved), CFD04 (Tortuous) VOF Flows
+Category D (Proposed Only)
+CRACK_GEOMETRY_AND_SOLVER_STATUS.md
+Meshes prepared and qualified (minSICN > 0.66), awaiting CFD01 gate closure
+EVID-09
+Shell Rupture Calibration (DG-01 sigma_0, DG-02 Weibull m, DG-15 t SD)
+Category E (Experimental Gap)
+parameterEvidenceTable.m / experimentalValidationPlan.m
+Requires single-capsule microcompression to burst (N >= 50) & FIB-SEM
+EVID-10
+Pure DCPD Fluid Properties (DG-12 gamma, DG-13 theta_c, DG-14 mu_f)
+Category E (Experimental Gap)
+parameterEvidenceTable.m / experimentalValidationPlan.m
+Requires pendant-drop tensiometry, sessile goniometry, and cone-plate rheometry
+EVID-11
+Macroscopic Healing Efficiency eta_K via TDCB Fracture Recovery
+Category E (Experimental Gap)
+experimentalValidationPlan.m
+Not claimed in manuscript; requires physical virgin vs. healed TDCB testing
+8. Limitations, Experimental Validation Protocol, and Conclusions
+Five explicit limitations govern this manuscript: (1) the MATLAB, MAPDL, and Fluent models are linked via parameter handoff contracts rather than an automated fluid-structure interaction loop; (2) the 240 registered candidate cases in stage1_20261115_01 represent an unexecuted design space (Category D, with 99 passing MATLAB tests but zero new Mechanical or Fluent production runs); (3) legacy 3D tetrahedral meshes G01 to G12 exhibit sliver elements (minSICN = 0.0021 to 0.1204) and are not stress-qualified; (4) CFD01_L0_A07 reaches an equivalent fill length of 1.7554 um (below the 4.0 um two-cell gate) and exhibits a 23x volume discrepancy against CFD01_L1_A01; and (5) six Tier-F parameters (DG-01, DG-02, DG-12 to DG-15) require physical measurement via single-capsule burst testing (N >= 50), FIB-SEM wall profiling, pendant-drop tensiometry, sessile goniometry, rotational rheometry, and high-speed microchannel imbibition videography before macroscopic TDCB healing efficiency can be predicted.
+References
+[1] S. R. White, N. R. Sottos, P. H. Geubelle, J. S. Moore, M. R. Kessler, S. R. Sriram, E. N. Brown, and S. Viswanathan, 'Autonomic healing of polymer composites,' Nature, vol. 409, no. 6822, pp. 794-797, 2001. DOI: 10.1038/35057232.
+[2] E. N. Brown, N. R. Sottos, and S. R. White, 'Fracture testing of a self-healing polymer composite,' Experimental Mechanics, vol. 42, no. 4, pp. 372-379, 2002. DOI: 10.1007/BF02412141.
+[3] E. N. Brown, M. R. Kessler, N. R. Sottos, and S. R. White, 'In situ poly(urea-formaldehyde) microencapsulation of dicyclopentadiene,' Journal of Microencapsulation, vol. 20, no. 6, pp. 719-730, 2003. DOI: 10.3109/02652040309178083.
+[4] M. R. Kessler, N. R. Sottos, and S. R. White, 'Self-healing structural composite materials,' Composites Part A: Applied Science and Manufacturing, vol. 34, no. 8, pp. 743-753, 2003. DOI: 10.1016/S1359-835X(03)00138-6.
+[5] E. N. Brown, S. R. White, and N. R. Sottos, 'Microcapsule induced toughening in a self-healing polymer composite,' Journal of Materials Science, vol. 39, no. 5, pp. 1703-1710, 2004. DOI: 10.1023/B:JMSC.0000016173.73733.dc.
+[6] E. N. Brown, S. R. White, and N. R. Sottos, 'Retardation and repair of fatigue cracks in a microcapsule toughened epoxy composite, Part II: In situ self-healing,' Composites Science and Technology, vol. 65, no. 15-16, pp. 2474-2480, 2005. DOI: 10.1016/j.compscitech.2005.04.053.
+[7] S. Maiti and P. H. Geubelle, 'A cohesive model for fatigue failure of polymers,' Engineering Fracture Mechanics, vol. 72, no. 5, pp. 691-708, 2005. DOI: 10.1016/j.engfracmech.2004.06.005.
+[8] S. Maiti, C. Shankar, P. H. Geubelle, and J. Kieffer, 'Continuum and molecular-level modeling of fatigue crack retardation in self-healing polymers,' Journal of Engineering Materials and Technology, vol. 128, no. 4, pp. 595-602, 2006. DOI: 10.1115/1.2345452.
+[9] J. D. Rule, N. R. Sottos, and S. R. White, 'Effect of microcapsule size on the performance of self-healing polymers,' Polymer, vol. 48, no. 12, pp. 3520-3529, 2007. DOI: 10.1016/j.polymer.2007.04.008.
+[10] K. S. Toohey, N. R. Sottos, J. A. Lewis, J. S. Moore, and S. R. White, 'Self-healing materials with microvascular networks,' Nature Materials, vol. 6, no. 8, pp. 581-585, 2007. DOI: 10.1038/nmat1934.
+[11] B. J. Blaiszik, S. L. B. Kramer, S. C. Olugebefola, J. S. Moore, N. R. Sottos, and S. R. White, 'Self-healing polymers and composites,' Annual Review of Materials Research, vol. 40, pp. 179-211, 2010. DOI: 10.1146/annurev-matsci-070909-104532.
+[12] H. Jin, C. L. Mangun, A. S. Griffin, J. S. Moore, N. R. Sottos, and S. R. White, 'Thermally stable autonomic healing in epoxy using a dual-microcapsule system,' Advanced Materials, vol. 26, no. 2, pp. 282-287, 2014. DOI: 10.1002/adma.201303179.
+[13] D. Y. Zhu, M. Z. Rong, and M. Q. Zhang, 'Self-healing polymeric materials based on microencapsulated healing agents: From design to preparation,' Progress in Polymer Science, vol. 49-50, pp. 175-220, 2015. DOI: 10.1016/j.progpolymsci.2015.07.002.
+[14] A. A. Alsheghri and R. K. Abu Al-Rub, 'Finite element implementation and application of a cohesive zone damage-healing model for self-healing materials,' Engineering Fracture Mechanics, vol. 163, pp. 1-22, 2016. DOI: 10.1016/j.engfracmech.2016.06.010.
+[15] S. A. McDonald, S. B. Coban, N. R. Sottos, and P. J. Withers, 'Tracking capsule activation and crack healing in a microcapsule-based self-healing polymer,' Scientific Reports, vol. 9, art. 17773, 2019. DOI: 10.1038/s41598-019-54242-7.
+[16] G. Peng, Y. Sun, G. Dou, Y. Hu, W. Jiang, and T. Zhang, 'Microcompression method for determining the size-dependent elastic properties of PMMA microcapsules containing n-octadecane,' Langmuir, vol. 36, no. 19, pp. 5289-5299, 2020. DOI: 10.1021/acs.langmuir.0c00399.
+[17] J. D. Eshelby, 'The determination of the elastic field of an ellipsoidal inclusion, and related problems,' Proceedings of the Royal Society of London. Series A, vol. 241, no. 1226, pp. 376-396, 1957. DOI: 10.1098/rspa.1957.0133.
+[18] M. L. Williams, 'On the stress distribution at the base of a stationary crack,' Journal of Applied Mechanics, vol. 24, no. 1, pp. 109-114, 1957. DOI: 10.1115/1.4011454.
+[19] T. Mori and K. Tanaka, 'Average stress in matrix and average elastic energy of materials with misfitting inclusions,' Acta Metallurgica, vol. 21, no. 5, pp. 571-574, 1973. DOI: 10.1016/0001-6160(73)90064-3.
+[20] R. M. Christensen and K. H. Lo, 'Solutions for effective shear properties in three phase sphere and cylinder models,' Journal of the Mechanics and Physics of Solids, vol. 27, no. 4, pp. 315-330, 1979. DOI: 10.1016/0022-5096(79)90032-2.
+[21] E. W. Washburn, 'The dynamics of capillary flow,' Physical Review, vol. 17, no. 3, pp. 273-283, 1921. DOI: 10.1103/PhysRev.17.273.
+[22] C. W. Hirt and B. D. Nichols, 'Volume of fluid (VOF) method for the dynamics of free boundaries,' Journal of Computational Physics, vol. 39, no. 1, pp. 201-225, 1981. DOI: 10.1016/0021-9991(81)90145-5.
+[23] J. U. Brackbill, D. B. Kothe, and C. Zemach, 'A continuum method for modeling surface tension,' Journal of Computational Physics, vol. 100, no. 2, pp. 335-354, 1992. DOI: 10.1016/0021-9991(92)90240-Y.

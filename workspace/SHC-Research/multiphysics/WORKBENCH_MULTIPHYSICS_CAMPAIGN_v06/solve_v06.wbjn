@@ -1,0 +1,79 @@
+import hashlib
+import json
+import os
+import re
+import traceback
+import clr
+
+clr.AddReference("System.Management")
+from System.Diagnostics import Process
+from System.IO import DriveInfo, FileAccess, FileMode, FileShare, FileStream
+from System.Management import ManagementObjectSearcher
+
+here = r"C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v06"
+root = os.path.dirname(os.path.dirname(here))
+project = os.path.join(here,"G01_Mode_I_V06.wbpj")
+receipt_path = os.path.join(here,"WORKBENCH_SCALING_SOLVE.log")
+
+
+def sha(path):
+    with open(path,"rb") as stream:
+        return hashlib.sha256(stream.read()).hexdigest()
+
+
+def preflight(log):
+    names = [p.ProcessName for p in Process.GetProcesses()
+             if re.match(r"^(ansys([0-9]|$)|mapdl|matlab|fluent|cortex|cx2610|fl2610)",p.ProcessName,re.I)]
+    query = ManagementObjectSearcher("SELECT FreePhysicalMemory FROM Win32_OperatingSystem").Get()
+    free = int(next(iter(query))["FreePhysicalMemory"])*1024
+    disk = DriveInfo(os.path.splitdrive(root)[0]).AvailableFreeSpace
+    log.write("Guard acquired. Active=%s free_RAM_bytes=%s free_disk_bytes=%s\n" % (names,free,disk))
+    log.flush()
+    if names or free < 12*2**30 or disk < 20*2**30:
+        raise RuntimeError("Shared solver resource guard stopped execution")
+
+
+if not os.path.isfile(project) or os.path.exists(receipt_path):
+    raise RuntimeError("Missing V06 project or ongoing/native attempt already recorded")
+plan = json.load(open(os.path.join(here,"G01_SCALING_PLAN.json")))
+assert len(plan["cases"]) == 2
+
+with open(receipt_path,"w") as log:
+    lock = FileStream(os.path.join(root,"logs","heavy-solver.lock"),FileMode.OpenOrCreate,
+                      FileAccess.ReadWrite,FileShare.ReadWrite)
+    locked = False
+    try:
+        lock.Lock(0,1)
+        locked = True
+        for variant in plan["cases"]:
+            preflight(log)
+            staged = [os.path.join(folder,variant["deck"])
+                      for folder, _, files in os.walk(os.path.splitext(project)[0]+"_files")
+                      if variant["deck"] in files]
+            assert len(staged)==1 and sha(staged[0])==variant["sha256"]
+            native = os.path.dirname(staged[0])
+            if os.path.exists(os.path.join(native,variant["job"]+".rst")):
+                raise RuntimeError("Refusing to rerun a native result")
+            system = next(s for s in GetAllSystems()
+                          if s.DisplayText=="G01 V06 load scaling "+variant["label"])
+            session = system.GetContainer(ComponentName="Setup")
+            settings = session.GetSolutionSettings()
+            assert session.GetMapdlSetup().JobName==variant["job"] and settings.Cores==2 and not settings.Distributed
+            log.write("Running "+variant["label"]+" "+staged[0]+" SHA256 "+variant["sha256"]+"\n")
+            log.flush()
+            system.GetComponent(Name="Setup").Update(AllDependencies=True)
+            Save(Overwrite=True)
+            out = open(os.path.join(native,"workbench_main.out")).read()
+            if "*** ERROR ***" in out or "RUN COMPLETED" not in out or "SOLUTION CONVERGED AFTER" not in out:
+                raise RuntimeError("Native solve did not reach terminal equilibrium for "+variant["label"])
+            if not os.path.isfile(os.path.join(native,"scaled_energy.csv")):
+                raise RuntimeError("Missing native exported terminal energy")
+            log.write("Completed "+variant["label"]+" "+native+"\n")
+            log.flush()
+        log.write("Completed two native V06 terminal equilibria. Scientific readback is separate.\n")
+    except Exception:
+        log.write(traceback.format_exc())
+    finally:
+        if locked:
+            lock.Unlock(0,1)
+        lock.Close()

@@ -1,0 +1,20 @@
+{
+  "observed_at": "2026-11-08T05:49:26.773600+00:00",
+  "model": {
+    "name": "shc-gemma4:16k",
+    "digest": "1a4649a9a8c70b3fa0b171ff458c26ac8d8d890e05068dcb004698f21959cb8e",
+    "capabilities": [
+      "completion",
+      "vision",
+      "audio",
+      "tools",
+      "thinking"
+    ]
+  },
+  "passed": false,
+  "test": "Controlled color/letter image; not engineering-domain validation",
+  "image_sha256": "ed3930da87ad0e1c2eaab4a26ce30ef4f381721266fa7f76f1484beada66b590",
+  "observed": null,
+  "actual_response": "```json\n{\n  \"color\": \"red\",\n  \"label\": \"A\"\n}\n```",
+  "scope": "Vision transport/recognition smoke only; graph digitization and stress accuracy unvalidated"
+}

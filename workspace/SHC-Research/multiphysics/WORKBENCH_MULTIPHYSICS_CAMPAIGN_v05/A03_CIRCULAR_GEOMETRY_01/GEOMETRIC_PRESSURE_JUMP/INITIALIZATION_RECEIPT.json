@@ -1,0 +1,47 @@
+{
+  "api": "solution_variable_data.set_data",
+  "native_zone_cell_count": 14981,
+  "max_centroid_match_m": 1.0842021724855044e-19,
+  "exposed_phase_vof_variables": {
+    "phase-2": [
+      "SV_VOF",
+      "SV_VOF_CURVATURE",
+      "SV_VOF_M1",
+      "SV_VOF_SMOOTHED_GRAD"
+    ],
+    "phase-1": [
+      "SV_VOF",
+      "SV_VOF_CURVATURE",
+      "SV_VOF_M1",
+      "SV_VOF_SMOOTHED_GRAD"
+    ]
+  },
+  "maximum_readback_error": {
+    "phase-2:SV_VOF": 0.0,
+    "phase-2:SV_VOF_M1": 0.0,
+    "phase-1:SV_VOF": 0.0,
+    "phase-1:SV_VOF_M1": 0.0,
+    "mixture:SV_P": 0.0
+  },
+  "outlet_flux": {
+    "gas_vent": {
+      "mixture": 0.0,
+      "liquid": 0.0,
+      "gas": 0.0
+    },
+    "crack_exit": {
+      "mixture": 0.0,
+      "liquid": 0.0,
+      "gas": 0.0
+    }
+  },
+  "initial_curvature": {
+    "mixture": [],
+    "phase-1": [
+      "SV_VOF_CURVATURE"
+    ],
+    "phase-2": [
+      "SV_VOF_CURVATURE"
+    ]
+  }
+}

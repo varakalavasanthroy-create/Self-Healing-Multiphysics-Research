@@ -1,0 +1,36 @@
+{
+  "execution_utc": "2026-11-15T18:21:28.253203+00:00",
+  "source_case": "CFD01_L0_A07",
+  "input_sha256": {
+    "execution.json": "831eafb020071d826c32609f6b1a9624a1078e469afeac14b5ad812887bc918e",
+    "setup.json": "f25bc324ba400cc6da94f529bf4ade6aee39a10075dea7ec9daedfddfb4d7648",
+    "history.json": "a49f8f585ff09c0aa3c27290c79954ea47df9538257b65f4ece187dc925a8b5d"
+  },
+  "source_fields_hash_verified": 31,
+  "rho_kg_m3": 970.0,
+  "mu_Pa_s": 0.004,
+  "gamma_N_m": 0.032,
+  "contact_angle_setting_SI_rad": 1.0471975511965976,
+  "aperture_m": 1e-05,
+  "ideal_C_m2_s": 1.3333333333333335e-05,
+  "ideal_inertial_time_s": 2.0208333333333336e-06,
+  "final_diagnostic": {
+    "physical_time_s": 3.000000000000052e-05,
+    "step": 1200,
+    "actual_crack_filling_fraction": 0.008772484954486322,
+    "actual_equivalent_crack_length_m": 1.7554270461569711e-06,
+    "actual_cell_front_alpha05_m": 3.0616354152900223e-06,
+    "actual_core_liquid_mean_gauge_pressure_Pa": -1772.4118138269412,
+    "actual_crack_gas_mean_gauge_pressure_Pa": -4.0730253051119485,
+    "actual_interface_peak_speed_m_s": 0.6506724529822995,
+    "actual_opening_peak_speed_m_s": 0.27195687974489696,
+    "ideal_infinite_slit_Lucas_Washburn_length_m": 2.0000000000000174e-05,
+    "ideal_infinite_slit_inertial_length_m": 1.931464639014541e-05
+  },
+  "status": "EXECUTED_READ_ONLY_DIAGNOSTIC_NOT_VALIDATION",
+  "original_resolution_gate": "FAILED",
+  "root_cause": "NOT_IDENTIFIED",
+  "mesh_time_convergence": "NOT_ESTABLISHED",
+  "target_material_properties_approved": false,
+  "baseline_unchanged": 355
+}

@@ -1,0 +1,42 @@
+{
+  "responses": [
+    {
+      "accepted": true,
+      "transition": null
+    },
+    {
+      "accepted": true,
+      "transition": {
+        "kind": "provider_fallback",
+        "route": "SHC_CONTROLLED_SIMULATION_NOTIFICATION",
+        "model": "ollama/gemma4:e4b",
+        "primary_model": "openai/shc-fixture",
+        "failure_category": "quota_exhausted",
+        "fallback_succeeded": true,
+        "reset_time": null,
+        "simulation": true,
+        "component": "OmniRoute.native.combo",
+        "request_id": "f5f8007f-8ccd-4f10-887a-3ed7f9a47746",
+        "transition_id": 1
+      }
+    },
+    {
+      "accepted": true,
+      "transition": {
+        "kind": "provider_recovery",
+        "route": "SHC_CONTROLLED_SIMULATION_NOTIFICATION",
+        "model": "openai/shc-fixture",
+        "primary_model": "openai/shc-fixture",
+        "failure_category": "recovered_after_verified_success",
+        "fallback_succeeded": false,
+        "reset_time": null,
+        "simulation": true,
+        "component": "OmniRoute.native.combo",
+        "request_id": "b0e7d544-c4ef-4975-ab18-b9f3ff7fc667",
+        "transition_id": 2
+      }
+    }
+  ],
+  "replay_dedup_passed": true,
+  "gmail": "OAUTH_REQUIRED; no Gmail delivery claimed"
+}

@@ -1,0 +1,67 @@
+import hashlib
+import json
+import os
+import re
+import traceback
+import clr
+
+clr.AddReference("System.Management")
+from System.Diagnostics import Process
+from System.IO import DriveInfo, FileAccess, FileMode, FileShare, FileStream
+from System.Management import ManagementObjectSearcher
+
+v04=r"C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v04"
+root=os.path.dirname(os.path.dirname(v04))
+head=os.path.join(v04,"WORKBENCH_SOLVE.log")
+if os.path.exists(head):
+    raise RuntimeError("Native solve attempt already recorded")
+
+with open(head,"w") as receipt:
+    lock=FileStream(os.path.join(root,"logs","heavy-solver.lock"),FileMode.OpenOrCreate,FileAccess.ReadWrite,FileShare.ReadWrite)
+    locked=False
+    try:
+        lock.Lock(0,1)
+        locked=True
+        workers=[p.ProcessName for p in Process.GetProcesses()
+                 if re.match(r"^(ansys([0-9]|$)|mapdl|matlab|fluent|cortex|cx2610|fl2610)",p.ProcessName,re.I)]
+        memory=ManagementObjectSearcher("SELECT FreePhysicalMemory FROM Win32_OperatingSystem").Get()
+        ram=int(next(iter(memory))["FreePhysicalMemory"])*1024
+        disk=DriveInfo(os.path.splitdrive(root)[0]).AvailableFreeSpace
+        receipt.write("Locked, active=%s, free RAM=%d, free disk=%d\n" % (workers,ram,disk))
+        if workers or ram<12*2**30 or disk<20*2**30:
+            raise RuntimeError("Native resource guard stopped execution")
+        setup_log=open(os.path.join(v04,"WORKBENCH_COUPLED_READY.log")).read()
+        cell=re.search(r"Component=(\w+)",setup_log).group(1)
+        if "Registered full" not in setup_log:
+            raise RuntimeError("The coupled Workbench input is unverified")
+        source=os.path.join(v04,"coupled_g01_mode_i.inp")
+        plan=json.load(open(os.path.join(v04,"MECHANICAL_SOLVE_PLAN.json")))
+        with open(source,"rb") as stream:
+            digest=hashlib.sha256(stream.read()).hexdigest()
+        if digest!=plan["staged_deck_sha256"]:
+            raise RuntimeError("The qualified staged deck changed")
+        identical=[]
+        for folder,_,files in os.walk(os.path.join(v04,"G01_Mode_I_V04_files","dp0")):
+            if os.path.basename(source) in files:
+                with open(os.path.join(folder,os.path.basename(source)),"rb") as stream:
+                    if hashlib.sha256(stream.read()).hexdigest()==digest:
+                        identical.append(os.path.join(folder,os.path.basename(source)))
+        if len(identical)!=1:
+            raise RuntimeError("Expected exactly one matching Workbench input, saw %s"%identical)
+        system=next(s for s in GetAllSystems() if "coupled 1.5 GPa load path" in s.DisplayText)
+        session=system.GetContainer(ComponentName=cell)
+        settings=session.GetMapdlSetup()
+        execution=session.GetSolutionSettings()
+        if execution.Cores!=2 or execution.Distributed or settings.JobName!="g01v04":
+            raise RuntimeError("Native settings differ from guarded plan")
+        receipt.write("Updating only the coupled APDL component. Deck %s.\n"%identical[0])
+        receipt.flush()
+        system.GetComponent(Name=cell).Update(AllDependencies=True)
+        Save(Overwrite=True)
+        receipt.write("Coupled APDL update returned. Inspect native convergence and saved results.\n")
+    except Exception:
+        receipt.write(traceback.format_exc())
+    finally:
+        if locked:
+            lock.Unlock(0,1)
+        lock.Close()

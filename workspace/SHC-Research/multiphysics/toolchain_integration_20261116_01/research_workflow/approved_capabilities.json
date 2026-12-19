@@ -1,0 +1,21 @@
+{
+  "existing_MCP_read_operations": {
+    "shc_evidence": [
+      "read_research_evidence (existing docs/reports/materials restrictions)"
+    ],
+    "shc_local_scientific_agents": [
+      "scientific_agent_profiles"
+    ],
+    "shc_scientific_database": [
+      "initialize/list_tools ONLY; no query calls"
+    ]
+  },
+  "account_plugins": {
+    "GitHub": "CONNECTED_PROFILE_VERIFIED; no repository upload/push",
+    "Gmail": "CONNECTED_PROFILE_VERIFIED; no mailbox read/send"
+  },
+  "solver_MCP_enabled": false,
+  "arbitrary_shell_tool_exposed": false,
+  "external_project_upload": false,
+  "automatic_schedules": false
+}

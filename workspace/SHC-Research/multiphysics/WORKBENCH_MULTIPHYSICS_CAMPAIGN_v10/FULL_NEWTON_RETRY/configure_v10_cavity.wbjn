@@ -1,0 +1,43 @@
+
+import hashlib
+import json
+import os
+import traceback
+
+here=r"C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/FULL_NEWTON_RETRY"
+project=os.path.join(here,"G01_Mode_I_V10.wbpj")
+assert not GetAllSystems() and not os.path.exists(project)
+plan=json.load(open(os.path.join(here,"MECHANICAL_V10_PLAN.json")))
+mesh=os.path.join(here,"G01_L0_native_solids.cdb")
+with open(mesh,"rb") as f:
+    assert hashlib.sha256(f.read()).hexdigest()==plan["required_original_cdb_sha256"]
+
+with open(os.path.join(here,"WORKBENCH_V10_CONFIGURATION.log"),"w") as log:
+    try:
+        Save(FilePath=project)
+        source=GetTemplate(TemplateName="External Model").CreateSystem()
+        source.DisplayText="Exact archived G01 solid mesh"
+        intake=source.GetContainer(ComponentName="Setup")
+        intake.AddDataFile(FilePath=mesh)
+        props=intake.GetExternalModelData().FilesData[0].GetDataProperty()
+        props.SetUnitSystem(System="MKS_STANDARD")
+        structural=GetTemplate(TemplateName="Static Structural",Solver="ANSYS").CreateSystem(Position="Right",RelativeTo=source)
+        structural.DisplayText="G01 V10 PMMA shell elasticity sensitivity"
+        setup=source.GetComponent(Name="Setup")
+        setup.TransferData(TargetComponent=structural.GetComponent(Name="Model"))
+        setup.TransferData(TargetComponent=structural.GetComponent(Name="Engineering Data"))
+        setup.Update(AllDependencies=True)
+        structural.GetComponent(Name="Engineering Data").Update(AllDependencies=True)
+        eng=structural.GetContainer(ComponentName="Engineering Data")
+        mat=eng.CreateMaterial(Name="PMMA - G01 shell modulus sensitivity")
+        elastic=mat.CreateProperty(Name="Elasticity",Behavior="Isotropic",Qualifiers={"Definition":"","Behavior":"Isotropic"})
+        elastic.SetData(Variables=["Young's Modulus","Poisson's Ratio"],Values=[["2386 [MPa]"],["0.37"]])
+        structural.GetComponent(Name="Model").Update(AllDependencies=True)
+        Save(Overwrite=True)
+        model=structural.GetContainer(ComponentName="Model")
+        model.Edit(Interactive=True)
+        model.SendCommand(Language="Python",Command="v10=r'"+here+"';execfile(r'"+here+"/configure_v10_cavity.py')")
+        Save(Overwrite=True)
+        log.write("Configured actual Mechanical project and exported native preview.\n")
+    except Exception:
+        log.write(traceback.format_exc())

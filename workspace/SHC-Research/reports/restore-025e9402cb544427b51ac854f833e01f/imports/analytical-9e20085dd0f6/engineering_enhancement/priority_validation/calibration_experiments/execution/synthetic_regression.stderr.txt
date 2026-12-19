@@ -1,0 +1,28 @@
+test_calibration_dependency_cycle_rejected (test_validate_measurements.ImportChecks.test_calibration_dependency_cycle_rejected) ... ok
+test_calibration_expiry_during_run_rejected (test_validate_measurements.ImportChecks.test_calibration_expiry_during_run_rejected) ... ok
+test_corrupt_raw_data_rejected (test_validate_measurements.ImportChecks.test_corrupt_raw_data_rejected) ... ok
+test_cure_requires_method_specific_observables (test_validate_measurements.ImportChecks.test_cure_requires_method_specific_observables) ... ok
+test_emitted_json_schemas_match_empty_templates (test_validate_measurements.ImportChecks.test_emitted_json_schemas_match_empty_templates) ... ok
+test_empty_delivered_contracts (test_validate_measurements.ImportChecks.test_empty_delivered_contracts) ... ok
+test_expired_calibration_rejected (test_validate_measurements.ImportChecks.test_expired_calibration_rejected) ... ok
+test_held_out_batch_leakage_rejected (test_validate_measurements.ImportChecks.test_held_out_batch_leakage_rejected) ... ok
+test_incomplete_synchronized_mass_ledger_rejected (test_validate_measurements.ImportChecks.test_incomplete_synchronized_mass_ledger_rejected) ... ok
+test_inconsistent_composition_rejected (test_validate_measurements.ImportChecks.test_inconsistent_composition_rejected) ... ok
+test_json_roundtrip_and_provenance (test_validate_measurements.ImportChecks.test_json_roundtrip_and_provenance) ... ok
+test_literature_metadata_without_active_assay_rejected (test_validate_measurements.ImportChecks.test_literature_metadata_without_active_assay_rejected) ... ok
+test_missing_calibration_rejected (test_validate_measurements.ImportChecks.test_missing_calibration_rejected) ... ok
+test_missing_censoring_threshold_rejected (test_validate_measurements.ImportChecks.test_missing_censoring_threshold_rejected) ... ok
+test_mode_III_not_substituted_with_mode_I_critical_energy (test_validate_measurements.ImportChecks.test_mode_III_not_substituted_with_mode_I_critical_energy) ... ok
+test_no_auto_validated_label_allowed (test_validate_measurements.ImportChecks.test_no_auto_validated_label_allowed) ... ok
+test_nonfinite_csv_rejected (test_validate_measurements.ImportChecks.test_nonfinite_csv_rejected) ... ok
+test_postacquisition_split_rejected (test_validate_measurements.ImportChecks.test_postacquisition_split_rejected) ... ok
+test_release_mass_ledger_diagnostic_is_not_validation (test_validate_measurements.ImportChecks.test_release_mass_ledger_diagnostic_is_not_validation) ... ok
+test_structural_acceptance_never_approves_science (test_validate_measurements.ImportChecks.test_structural_acceptance_never_approves_science) ... ok
+test_template_cannot_be_imported_as_data (test_validate_measurements.ImportChecks.test_template_cannot_be_imported_as_data) ... ok
+test_unfinalized_formulation_rejected (test_validate_measurements.ImportChecks.test_unfinalized_formulation_rejected) ... ok
+test_wrong_unit_rejected (test_validate_measurements.ImportChecks.test_wrong_unit_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 1.269s
+
+OK

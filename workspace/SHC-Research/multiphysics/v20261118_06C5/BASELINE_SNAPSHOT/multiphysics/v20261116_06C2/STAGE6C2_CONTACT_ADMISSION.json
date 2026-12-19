@@ -1,0 +1,137 @@
+{
+  "execution": "v20261116_06C2",
+  "date": "2026-11-16 Asia/Calcutta",
+  "Gate_6A": "REJECTED",
+  "criteria_sha256": "c04c87376970b54177997c4741074af354b6e9bbffffe1f7be2c41873de4d95e",
+  "historical_rejection_sha256": "03464dddd1abc495856dd5ea8016db6b41bedfa7d8202bed550d269009123761",
+  "criteria": [
+    {
+      "criterion": "historical_source_integrity",
+      "outcome": "PASS",
+      "evidence": "180 historical files rechecked; SOURCE_ARTIFACT_MANIFEST.json"
+    },
+    {
+      "criterion": "original_full_patch_L1",
+      "outcome": "REJECTED",
+      "value": 0.12734153200370377,
+      "limit": 0.05,
+      "evidence": "ORIGINAL_NORMS_REPRODUCED.csv"
+    },
+    {
+      "criterion": "original_full_patch_L2",
+      "outcome": "REJECTED",
+      "value": 0.174856842450142,
+      "limit": 0.05,
+      "evidence": "ORIGINAL_NORMS_REPRODUCED.csv"
+    },
+    {
+      "criterion": "original_full_patch_Linf",
+      "outcome": "REJECTED",
+      "value": 0.5519863184106284,
+      "limit": 0.05,
+      "evidence": "ORIGINAL_NORMS_REPRODUCED.csv"
+    },
+    {
+      "criterion": "graded_full_patch_pressure_sensitivity",
+      "outcome": "REJECTED",
+      "values": {
+        "relative_L1": 0.09060182354512908,
+        "relative_L2": 0.19622557148280267,
+        "relative_Linf": 0.7135762765298456
+      },
+      "limit": 0.05,
+      "evidence": "TARGETED_REFINEMENT_COMPARISON.csv; diagnostic comparison, not a new 3-level sequence"
+    },
+    {
+      "criterion": "force_definition_reconciliation",
+      "outcome": "PASS",
+      "max_relative_error": 3.989522046055072e-09,
+      "limit": 0.05,
+      "evidence": "NATIVE_FORCE_RECONCILIATION.csv; shared-DOF restoration is DERIVED, nodal ENF accounting is native"
+    },
+    {
+      "criterion": "target_integer_identifiers",
+      "outcome": "PASS",
+      "evidence": "1152 exact native *GET identifiers agree; NATIVE_TARGET_ID_VERIFICATION.json"
+    },
+    {
+      "criterion": "original_point_correspondence",
+      "outcome": "CONDITIONAL",
+      "evidence": "Projection agreement retained, but exact native internal projected coordinates still not exported"
+    },
+    {
+      "criterion": "penetration_screen",
+      "outcome": "PASS",
+      "value_m": 5.2906738018387856e-11,
+      "limit_m": 1.5625e-09,
+      "evidence": "TARGETED_NATIVE_POINT_EXPORT.csv; historical fine FKN1=0.057397978731nm; all six historical variants max0.114776202431nm; BASELINE_CLAIMS_RECHECK.json"
+    },
+    {
+      "criterion": "graded_native_convergence",
+      "outcome": "PASS",
+      "evidence": "Native exit0/errors0/six converged substeps/final1.0; TARGETED_NATIVE_REFINEMENT/AXIAL_EDGE_COSINE_A01/solver.out"
+    },
+    {
+      "criterion": "graded_positive_deformed_Jacobians",
+      "outcome": "PASS",
+      "value": 0.9996567825973018,
+      "evidence": "TARGETED_DEFORMED_QUALITY.csv; does not clear aspect warnings"
+    },
+    {
+      "criterion": "complete_mesh_convergence",
+      "outcome": "REJECTED",
+      "evidence": "Original spatial failure persists; one graded mesh cannot establish convergence"
+    },
+    {
+      "criterion": "overall_mesh_quality",
+      "outcome": "CONDITIONAL",
+      "evidence": "Aspect warning maximum142.4; SOLID185 wedges remain; no general mesh-quality qualification"
+    },
+    {
+      "criterion": "frictionless_complementarity",
+      "outcome": "CONDITIONAL",
+      "evidence": "Original Stage6C bounded-overlap/zero tangential screens preserved; no complete new mesh enforcement series"
+    },
+    {
+      "criterion": "contact_work_energy",
+      "outcome": "CONDITIONAL",
+      "evidence": "Historical max work-energy residual2.3694665e-7 preserved; new graded energy record audited but full new work history not independently requalified"
+    },
+    {
+      "criterion": "separate_stabilization_energy",
+      "outcome": "BLOCKED",
+      "evidence": "ENG length11 lacks DENE; sampled SDAMP0 does not establish unsaved-iteration dissipation0; NATIVE_ENERGY_SCHEMA_AUDIT.csv"
+    },
+    {
+      "criterion": "dimensionless_conditioning",
+      "outcome": "BLOCKED",
+      "evidence": "Native pivots are dimensionful; no dimensionless condition estimate calculated"
+    },
+    {
+      "criterion": "spatial_enforcement_sensitivity",
+      "outcome": "CONDITIONAL",
+      "evidence": "Historical scalar sensitivity cannot clear full-field dependence"
+    },
+    {
+      "criterion": "regression_tests",
+      "outcome": "PASS",
+      "evidence": "30 methods:24 synthetic/analytic +6 actual-data checks; INDEPENDENT_TEST_RESULTS.json"
+    }
+  ],
+  "new_native_homogeneous_solves": 1,
+  "new_MAPDL_metadata_only_runs": 1,
+  "new_capsule_solves": 0,
+  "source_registry_sha256": "ce6951fa6debd727936a77cdff116b1b76745c411532f6796a4a3d47aaf7dea3",
+  "registry_bytes_unchanged": true,
+  "capsule_gates": {
+    "contact": "BLOCKED",
+    "fracture": "BLOCKED",
+    "rupture": "BLOCKED",
+    "hydraulic_connection": "BLOCKED",
+    "Fluent": "BLOCKED",
+    "cure": "BLOCKED",
+    "recovery": "BLOCKED"
+  },
+  "experimental_validation": "NONE",
+  "threshold_changes": false
+}

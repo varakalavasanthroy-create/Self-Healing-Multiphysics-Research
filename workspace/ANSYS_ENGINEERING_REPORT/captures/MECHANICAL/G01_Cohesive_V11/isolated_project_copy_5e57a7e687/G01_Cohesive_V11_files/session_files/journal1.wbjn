@@ -1,0 +1,42 @@
+# encoding: utf-8
+# 2026 R1
+SetScriptVersion(Version="26.1.174")
+Save()
+template1 = GetTemplate(TemplateName="External Model")
+system1 = template1.CreateSystem()
+system1.DisplayText = "V10 verified G01 solid mesh and crack"
+setup1 = system1.GetContainer(ComponentName="Setup")
+externalModelFileData1 = setup1.AddDataFile(FilePath="C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v10/FULL_NEWTON_RETRY/G01_L0_native_solids.cdb")
+externalModelFileDataProperty1 = externalModelFileData1.GetDataProperty()
+externalModelFileDataProperty1.SetUnitSystem(System="MKS_STANDARD")
+template2 = GetTemplate(
+    TemplateName="Static Structural",
+    Solver="ANSYS")
+system2 = template2.CreateSystem(
+    Position="Right",
+    RelativeTo=system1)
+system2.DisplayText = "G01 conditional Mode I matrix cohesive plane"
+setupComponent1 = system1.GetComponent(Name="Setup")
+modelComponent1 = system2.GetComponent(Name="Model")
+setupComponent1.TransferData(TargetComponent=modelComponent1)
+engineeringDataComponent1 = system2.GetComponent(Name="Engineering Data")
+setupComponent1.TransferData(TargetComponent=engineeringDataComponent1)
+setupComponent1.Update(AllDependencies=True)
+engineeringDataComponent1.Update(AllDependencies=True)
+engineeringData1 = system2.GetContainer(ComponentName="Engineering Data")
+matl1 = engineeringData1.CreateMaterial(Name="PMMA - V10 fixed-crack match")
+matlProp1 = matl1.CreateProperty(
+    Name="Elasticity",
+    Behavior="Isotropic",
+    Qualifiers={"Definition": "", "Behavior": "Isotropic"})
+matlProp1.SetData(
+    Variables=["Young's Modulus", "Poisson's Ratio"],
+    Values=[["2386 [MPa]"], ["0.37"]])
+modelComponent1.Update(AllDependencies=True)
+Save(Overwrite=True)
+model1 = system2.GetContainer(ComponentName="Model")
+model1.Edit()
+model1.SendCommand(
+    Command="work=r'C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_WORKBENCH';execfile(r'C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_WORKBENCH/configure_g01_cohesive_mechanical.py')",
+    Language="Python")
+Save(Overwrite=True)

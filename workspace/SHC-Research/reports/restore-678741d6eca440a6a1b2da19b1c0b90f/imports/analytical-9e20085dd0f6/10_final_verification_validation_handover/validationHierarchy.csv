@@ -1,0 +1,7 @@
+level,status,evidence,note
+Physical law,GREEN,"Navier equations of linear elasticity and lubrication theory",A higher level is never claimed on the strength of a lower one
+Analytical model,GREEN,"Four n = 2 modes derived symbolically; five limiting cases verified",A higher level is never claimed on the strength of a lower one
+MATLAB,GREEN,"All frozen regression benchmarks reproduced; conservation and convergence verified",A higher level is never claimed on the strength of a lower one
+Simulink,GREEN,"Simulink twin executes automatically and matches MATLAB reference to < 1e-3",A higher level is never claimed on the strength of a lower one
+ANSYS / CFD,NOT EXECUTED,"Independent decks and case specifications exported; neither solver available here",A higher level is never claimed on the strength of a lower one
+Experiment,NOT AVAILABLE,"No experimental data exist; DG-01, DG-02, DG-12, DG-13, DG-14 and DG-15 remain open",A higher level is never claimed on the strength of a lower one

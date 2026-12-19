@@ -1,0 +1,86 @@
+{
+  "started_utc": "2026-10-30T18:38:50.052395+00:00",
+  "completed_utc": "2026-10-30T18:38:51.919537+00:00",
+  "python_executable": "C:\\Users\\vasan\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+  "python_version": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "origin": "ACTUAL_SOFTWARE_EXECUTION_ON_SYNTHETIC_FIXTURES_AND_EMPTY_CONTRACTS",
+  "material_observations_generated": 0,
+  "target_formulation_status": "OPEN",
+  "scientific_validation_status": "NOT_VALIDATED",
+  "MATLAB_run": false,
+  "ANSYS_Mechanical_run": false,
+  "ANSYS_Fluent_run": false,
+  "checks": [
+    {
+      "name": "synthetic_regression",
+      "command": [
+        "C:\\Users\\vasan\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\engineering_enhancement\\priority_validation\\calibration_experiments\\tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "elapsed_seconds": 1.4433523000043351,
+      "stdout_path": "execution\\synthetic_regression.stdout.txt",
+      "stderr_path": "execution\\synthetic_regression.stderr.txt"
+    },
+    {
+      "name": "empty_csv_contracts",
+      "command": [
+        "C:\\Users\\vasan\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\engineering_enhancement\\priority_validation\\calibration_experiments\\validate_measurements.py",
+        "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\engineering_enhancement\\priority_validation\\calibration_experiments\\templates",
+        "--check-templates"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "elapsed_seconds": 0.11715469999762718,
+      "stdout_path": "execution\\empty_csv_contracts.stdout.txt",
+      "stderr_path": "execution\\empty_csv_contracts.stderr.txt"
+    },
+    {
+      "name": "empty_json_contracts",
+      "command": [
+        "C:\\Users\\vasan\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\engineering_enhancement\\priority_validation\\calibration_experiments\\validate_measurements.py",
+        "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\engineering_enhancement\\priority_validation\\calibration_experiments\\templates\\measurement_package.json",
+        "--check-templates"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "passed": true,
+      "elapsed_seconds": 0.14426990000356454,
+      "stdout_path": "execution\\empty_json_contracts.stdout.txt",
+      "stderr_path": "execution\\empty_json_contracts.stderr.txt"
+    },
+    {
+      "name": "reject_open_as_real_data",
+      "command": [
+        "C:\\Users\\vasan\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+        "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\engineering_enhancement\\priority_validation\\calibration_experiments\\validate_measurements.py",
+        "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\claude_code project\\engineering_enhancement\\priority_validation\\calibration_experiments\\templates",
+        "--stage",
+        "rupture"
+      ],
+      "exit_code": 1,
+      "expected_exit_code": 1,
+      "passed": true,
+      "elapsed_seconds": 0.16099899999971967,
+      "stdout_path": "execution\\reject_open_as_real_data.stdout.txt",
+      "stderr_path": "execution\\reject_open_as_real_data.stderr.txt"
+    }
+  ],
+  "software_checks_passed": true,
+  "source_sha256": {
+    "build_templates.py": "1bd467bc42094abc046f27ca2cb410c1fbc066ed91539bd1343ad8c100cb68aa",
+    "validate_measurements.py": "6d7aa48f0f474b2c69d710b1b87a3deae3204caf10ef47c018a0e1b821399890",
+    "run_checks.py": "0576ddead82391b2aa389492a1ba1da68ea42257130ca9b705f4f3f4fc008f41",
+    "tests\\test_validate_measurements.py": "d263dbdabf32bb3e52dfbfb7c619427bae41ecfac6257d736130c16392659b9c"
+  }
+}

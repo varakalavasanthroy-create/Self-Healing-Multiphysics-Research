@@ -1,0 +1,96 @@
+{
+  "branch": {
+    "command": [
+      "git",
+      "--no-optional-locks",
+      "-c",
+      "core.fsmonitor=false",
+      "-C",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research",
+      "branch",
+      "--show-current"
+    ],
+    "returncode": 0,
+    "stdout": "main\n",
+    "stderr": ""
+  },
+  "status": {
+    "command": [
+      "git",
+      "--no-optional-locks",
+      "-c",
+      "core.fsmonitor=false",
+      "-C",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research",
+      "status",
+      "--porcelain=v1",
+      "--untracked-files=no"
+    ],
+    "returncode": 0,
+    "stdout": "A  matlab/.gitattributes\nA  matlab/.gitignore\nA  matlab/matlab.prj\nA  matlab/resources/project/BEcJxfdAQ3MUQ8d9D9dOOpnkCGc/DxHQoJVSZKJFNkxnVSycgIHn8wId.xml\nA  matlab/resources/project/BEcJxfdAQ3MUQ8d9D9dOOpnkCGc/DxHQoJVSZKJFNkxnVSycgIHn8wIp.xml\nA  matlab/resources/project/BEcJxfdAQ3MUQ8d9D9dOOpnkCGc/k3eZzS7s73iVQToePZjQ4XfNGU0d.xml\nA  matlab/resources/project/BEcJxfdAQ3MUQ8d9D9dOOpnkCGc/k3eZzS7s73iVQToePZjQ4XfNGU0p.xml\nA  matlab/resources/project/BEcJxfdAQ3MUQ8d9D9dOOpnkCGc/w-PhIfmZYo9kFMvaqE1JZNYEJf8d.xml\nA  matlab/resources/project/BEcJxfdAQ3MUQ8d9D9dOOpnkCGc/w-PhIfmZYo9kFMvaqE1JZNYEJf8p.xml\nA  matlab/resources/project/MGMUbkGS48DT884kUmU9ImVamEQ/xetxTpZZXfMsc-voQIBvm7Imf1Ed.xml\nA  matlab/resources/project/MGMUbkGS48DT884kUmU9ImVamEQ/xetxTpZZXfMsc-voQIBvm7Imf1Ep.xml\nA  matlab/resources/project/NjSPEMsIuLUyIpr2u1Js5bVPsOs/2kj09UetkV_lru3gvSPXnY6-nM4d.xml\nA  matlab/resources/project/NjSPEMsIuLUyIpr2u1Js5bVPsOs/2kj09UetkV_lru3gvSPXnY6-nM4p.xml\nA  matlab/resources/project/NjSPEMsIuLUyIpr2u1Js5bVPsOs/KKyDJtbdIBOlaeHmIZd5VX6vqx8d.xml\nA  matlab/resources/project/NjSPEMsIuLUyIpr2u1Js5bVPsOs/KKyDJtbdIBOlaeHmIZd5VX6vqx8p.xml\nA  matlab/resources/project/NjSPEMsIuLUyIpr2u1Js5bVPsOs/QWNDYJD5mGW1bWYvPx9DtKnxzw4d.xml\nA  matlab/resources/project/NjSPEMsIuLUyIpr2u1Js5bVPsOs/QWNDYJD5mGW1bWYvPx9DtKnxzw4p.xml\nA  matlab/resources/project/NjSPEMsIuLUyIpr2u1Js5bVPsOs/R1RggVhA72agIvELiuhWPRS8F0Id.xml\nA  matlab/resources/project/NjSPEMsIuLUyIpr2u1Js5bVPsOs/R1RggVhA72agIvELiuhWPRS8F0Ip.xml\nA  matlab/resources/project/NjSPEMsIuLUyIpr2u1Js5bVPsOs/aEHSZBIY-yve10yGis12Zr5DLZod.xml\nA  matlab/resources/project/NjSPEMsIuLUyIpr2u1Js5bVPsOs/aEHSZBIY-yve10yGis12Zr5DLZop.xml\nA  matlab/resources/project/NjSPEMsIuLUyIpr2u1Js5bVPsOs/j4xwF_j8iFTVayUMfxLgMnTbencd.xml\nA  matlab/resources/project/NjSPEMsIuLUyIpr2u1Js5bVPsOs/j4xwF_j8iFTVayUMfxLgMnTbencp.xml\nA  matlab/resources/project/NjSPEMsIuLUyIpr2u1Js5bVPsOs/r8LR4nLmg9ai3oHrW1r_-KocQzkd.xml\nA  matlab/resources/project/NjSPEMsIuLUyIpr2u1Js5bVPsOs/r8LR4nLmg9ai3oHrW1r_-KocQzkp.xml\nA  matlab/resources/project/Project.xml\nA  matlab/resources/project/amwE3LmoG--0pRWluRol6WgE4ZY/lmBC8LfYX7EpuYL-T1EededA118d.xml\nA  matlab/resources/project/amwE3LmoG--0pRWluRol6WgE4ZY/lmBC8LfYX7EpuYL-T1EededA118p.xml\nA  matlab/resources/project/fjRQtWiSIy7hIlj-Kmk87M7s21k/BEcJxfdAQ3MUQ8d9D9dOOpnkCGcd.xml\nA  matlab/resources/project/fjRQtWiSIy7hIlj-Kmk87M7s21k/BEcJxfdAQ3MUQ8d9D9dOOpnkCGcp.xml\nA  matlab/resources/project/fjRQtWiSIy7hIlj-Kmk87M7s21k/NjSPEMsIuLUyIpr2u1Js5bVPsOsd.xml\nA  matlab/resources/project/fjRQtWiSIy7hIlj-Kmk87M7s21k/NjSPEMsIuLUyIpr2u1Js5bVPsOsp.xml\nA  matlab/resources/project/qaw0eS1zuuY1ar9TdPn1GMfrjbQ/MDnWniV77enVhZz9_UXTaL0JBX8d.xml\nA  matlab/resources/project/qaw0eS1zuuY1ar9TdPn1GMfrjbQ/MDnWniV77enVhZz9_UXTaL0JBX8p.xml\nA  matlab/resources/project/qaw0eS1zuuY1ar9TdPn1GMfrjbQ/TMK4UzWHdRLhy_w-CHt9y11Q8XAd.xml\nA  matlab/resources/project/qaw0eS1zuuY1ar9TdPn1GMfrjbQ/TMK4UzWHdRLhy_w-CHt9y11Q8XAp.xml\nA  matlab/resources/project/qaw0eS1zuuY1ar9TdPn1GMfrjbQ/qD-kr16wmwlzR-nIg1IG_vvRrWkd.xml\nA  matlab/resources/project/qaw0eS1zuuY1ar9TdPn1GMfrjbQ/qD-kr16wmwlzR-nIg1IG_vvRrWkp.xml\nA  matlab/resources/project/root/GiiBklLgTxteCEmomM8RCvWT0nQd.xml\nA  matlab/resources/project/root/GiiBklLgTxteCEmomM8RCvWT0nQp.xml\nAM matlab/resources/project/root/MGMUbkGS48DT884kUmU9ImVamEQd.xml\nA  matlab/resources/project/root/MGMUbkGS48DT884kUmU9ImVamEQp.xml\nA  matlab/resources/project/root/amwE3LmoG--0pRWluRol6WgE4ZYd.xml\nA  matlab/resources/project/root/amwE3LmoG--0pRWluRol6WgE4ZYp.xml\nA  matlab/resources/project/root/fjRQtWiSIy7hIlj-Kmk87M7s21kp.xml\nA  matlab/resources/project/root/qaw0eS1zuuY1ar9TdPn1GMfrjbQp.xml\nA  matlab/resources/project/rootp.xml\nA  matlab/toolbox.ignore\n",
+    "stderr": ""
+  },
+  "HEAD": {
+    "command": [
+      "git",
+      "--no-optional-locks",
+      "-c",
+      "core.fsmonitor=false",
+      "-C",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research",
+      "rev-parse",
+      "--verify",
+      "HEAD"
+    ],
+    "returncode": 128,
+    "stdout": "",
+    "stderr": "fatal: Needed a single revision\n"
+  },
+  "remotes": {
+    "command": [
+      "git",
+      "--no-optional-locks",
+      "-c",
+      "core.fsmonitor=false",
+      "-C",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research",
+      "config",
+      "--get-regexp",
+      "^remote\\..*\\.url$"
+    ],
+    "returncode": 0,
+    "stdout": "[Remote URLs withheld; no remote changed]",
+    "stderr": "",
+    "remote_count": 1
+  },
+  "tracked": {
+    "command": [
+      "git",
+      "--no-optional-locks",
+      "-c",
+      "core.fsmonitor=false",
+      "-C",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research",
+      "ls-files"
+    ],
+    "returncode": 0,
+    "stdout": "matlab/.gitattributes\nmatlab/.gitignore\nmatlab/matlab.prj\nmatlab/resources/project/BEcJxfdAQ3MUQ8d9D9dOOpnkCGc/DxHQoJVSZKJFNkxnVSycgIHn8wId.xml\nmatlab/resources/project/BEcJxfdAQ3MUQ8d9D9dOOpnkCGc/DxHQoJVSZKJFNkxnVSycgIHn8wIp.xml\nmatlab/resources/project/BEcJxfdAQ3MUQ8d9D9dOOpnkCGc/k3eZzS7s73iVQToePZjQ4XfNGU0d.xml\nmatlab/resources/project/BEcJxfdAQ3MUQ8d9D9dOOpnkCGc/k3eZzS7s73iVQToePZjQ4XfNGU0p.xml\nmatlab/resources/project/BEcJxfdAQ3MUQ8d9D9dOOpnkCGc/w-PhIfmZYo9kFMvaqE1JZNYEJf8d.xml\nmatlab/resources/project/BEcJxfdAQ3MUQ8d9D9dOOpnkCGc/w-PhIfmZYo9kFMvaqE1JZNYEJf8p.xml\nmatlab/resources/project/MGMUbkGS48DT884kUmU9ImVamEQ/xetxTpZZXfMsc-voQIBvm7Imf1Ed.xml\nmatlab/resources/project/MGMUbkGS48DT884kUmU9ImVamEQ/xetxTpZZXfMsc-voQIBvm7Imf1Ep.xml\nmatlab/resources/project/NjSPEMsIuLUyIpr2u1Js5bVPsOs/2kj09UetkV_lru3gvSPXnY6-nM4d.xml\nmatlab/resources/project/NjSPEMsIuLUyIpr2u1Js5bVPsOs/2kj09UetkV_lru3gvSPXnY6-nM4p.xml\nmatlab/resources/project/NjSPEMsIuLUyIpr2u1Js5bVPsOs/KKyDJtbdIBOlaeHmIZd5VX6vqx8d.xml\nmatlab/resources/project/NjSPEMsIuLUyIpr2u1Js5bVPsOs/KKyDJtbdIBOlaeHmIZd5VX6vqx8p.xml\nmatlab/resources/project/NjSPEMsIuLUyIpr2u1Js5bVPsOs/QWNDYJD5mGW1bWYvPx9DtKnxzw4d.xml\nmatlab/resources/project/NjSPEMsIuLUyIpr2u1Js5bVPsOs/QWNDYJD5mGW1bWYvPx9DtKnxzw4p.xml\nmatlab/resources/project/NjSPEMsIuLUyIpr2u1Js5bVPsOs/R1RggVhA72agIvELiuhWPRS8F0Id.xml\nmatlab/resources/project/NjSPEMsIuLUyIpr2u1Js5bVPsOs/R1RggVhA72agIvELiuhWPRS8F0Ip.xml\nmatlab/resources/project/NjSPEMsIuLUyIpr2u1Js5bVPsOs/aEHSZBIY-yve10yGis12Zr5DLZod.xml\nmatlab/resources/project/NjSPEMsIuLUyIpr2u1Js5bVPsOs/aEHSZBIY-yve10yGis12Zr5DLZop.xml\nmatlab/resources/project/NjSPEMsIuLUyIpr2u1Js5bVPsOs/j4xwF_j8iFTVayUMfxLgMnTbencd.xml\nmatlab/resources/project/NjSPEMsIuLUyIpr2u1Js5bVPsOs/j4xwF_j8iFTVayUMfxLgMnTbencp.xml\nmatlab/resources/project/NjSPEMsIuLUyIpr2u1Js5bVPsOs/r8LR4nLmg9ai3oHrW1r_-KocQzkd.xml\nmatlab/resources/project/NjSPEMsIuLUyIpr2u1Js5bVPsOs/r8LR4nLmg9ai3oHrW1r_-KocQzkp.xml\nmatlab/resources/project/Project.xml\nmatlab/resources/project/amwE3LmoG--0pRWluRol6WgE4ZY/lmBC8LfYX7EpuYL-T1EededA118d.xml\nmatlab/resources/project/amwE3LmoG--0pRWluRol6WgE4ZY/lmBC8LfYX7EpuYL-T1EededA118p.xml\nmatlab/resources/project/fjRQtWiSIy7hIlj-Kmk87M7s21k/BEcJxfdAQ3MUQ8d9D9dOOpnkCGcd.xml\nmatlab/resources/project/fjRQtWiSIy7hIlj-Kmk87M7s21k/BEcJxfdAQ3MUQ8d9D9dOOpnkCGcp.xml\nmatlab/resources/project/fjRQtWiSIy7hIlj-Kmk87M7s21k/NjSPEMsIuLUyIpr2u1Js5bVPsOsd.xml\nmatlab/resources/project/fjRQtWiSIy7hIlj-Kmk87M7s21k/NjSPEMsIuLUyIpr2u1Js5bVPsOsp.xml\nmatlab/resources/project/qaw0eS1zuuY1ar9TdPn1GMfrjbQ/MDnWniV77enVhZz9_UXTaL0JBX8d.xml\nmatlab/resources/project/qaw0eS1zuuY1ar9TdPn1GMfrjbQ/MDnWniV77enVhZz9_UXTaL0JBX8p.xml\nmatlab/resources/project/qaw0eS1zuuY1ar9TdPn1GMfrjbQ/TMK4UzWHdRLhy_w-CHt9y11Q8XAd.xml\nmatlab/resources/project/qaw0eS1zuuY1ar9TdPn1GMfrjbQ/TMK4UzWHdRLhy_w-CHt9y11Q8XAp.xml\nmatlab/resources/project/qaw0eS1zuuY1ar9TdPn1GMfrjbQ/qD-kr16wmwlzR-nIg1IG_vvRrWkd.xml\nmatlab/resources/project/qaw0eS1zuuY1ar9TdPn1GMfrjbQ/qD-kr16wmwlzR-nIg1IG_vvRrWkp.xml\nmatlab/resources/project/root/GiiBklLgTxteCEmomM8RCvWT0nQd.xml\nmatlab/resources/project/root/GiiBklLgTxteCEmomM8RCvWT0nQp.xml\nmatlab/resources/project/root/MGMUbkGS48DT884kUmU9ImVamEQd.xml\nmatlab/resources/project/root/MGMUbkGS48DT884kUmU9ImVamEQp.xml\nmatlab/resources/project/root/amwE3LmoG--0pRWluRol6WgE4ZYd.xml\nmatlab/resources/project/root/amwE3LmoG--0pRWluRol6WgE4ZYp.xml\nmatlab/resources/project/root/fjRQtWiSIy7hIlj-Kmk87M7s21kp.xml\nmatlab/resources/project/root/qaw0eS1zuuY1ar9TdPn1GMfrjbQp.xml\nmatlab/resources/project/rootp.xml\nmatlab/toolbox.ignore\n",
+    "stderr": ""
+  },
+  "attributes": {
+    "command": [
+      "git",
+      "--no-optional-locks",
+      "-c",
+      "core.fsmonitor=false",
+      "-C",
+      "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research",
+      "ls-files",
+      ".gitattributes",
+      "*/.gitattributes"
+    ],
+    "returncode": 0,
+    "stdout": "matlab/.gitattributes\n",
+    "stderr": ""
+  }
+}

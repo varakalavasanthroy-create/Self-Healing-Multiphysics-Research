@@ -1,0 +1,94 @@
+{
+  "mechanical": {
+    "tool": "list_mechanical_instances",
+    "protocol": "2025-11-25",
+    "response": {
+      "_meta": {
+        "fastmcp": {
+          "wrap_result": true
+        }
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "Name                      Status    gRPC port      PID  Command line                                                                                                                                                                                                                                                                                                       Working directory\n------------------------  --------  -----------  -----  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  ------------------------------------------------\npython.exe                running   N/A          14880  C:\\Users\\Admin\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\ansys-mechanical-mcp.exe                                                                                                                             C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\nAnsysWBU.exe              running   N/A          16508  C:\\PROGRAM FILES\\ANSYS INC\\V261\\AISOL\\BIN\\WINX64\\ANSYSWBU.EXE -DSAPPLET -NOSPLASH -NOTABCTRL -PORT 56435 -FEATUREFLAGS MECHANICAL.EXTERNALMODELVARIABLETHICKNESSES;MECHANICAL.MOTION.MAXWELLMOTION;MECHANICAL.LSDYNAENHANCED;MECHANICAL.MODALACOUSTICS;MECHANICAL.HARMONICACOUSTICS; -MODELCON MODEL 1 -CAP 10115  C:\\Program Files\\ANSYS Inc\\v261\\aisol\\bin\\winx64\nAnsysWBU.exe              running   N/A          32924  C:\\PROGRAM FILES\\ANSYS INC\\V261\\AISOL\\BIN\\WINX64\\ANSYSWBU.EXE -DSAPPLET -NOSPLASH -NOTABCTRL -PORT 59319 -FEATUREFLAGS MECHANICAL.EXTERNALMODELVARIABLETHICKNESSES;MECHANICAL.MOTION.MAXWELLMOTION;MECHANICAL.LSDYNAENHANCED;MECHANICAL.MODALACOUSTICS;MECHANICAL.HARMONICACOUSTICS; -MODELCON MODEL -CAP 10115    C:\\Program Files\\ANSYS Inc\\v261\\aisol\\bin\\winx64\nansys-mechanical-mcp.exe  running   N/A          38656  C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\ansys-mechanical-mcp.exe                                                                                                                                                                                                                       C:\\Users\\Admin\\AppData\\Local\\Temp\npython.exe                running   N/A          39908  C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\ansys-mechanical-mcp.exe                                                                                                                                        C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27",
+          "annotations": null,
+          "_meta": null
+        }
+      ],
+      "structuredContent": {
+        "result": "Name                      Status    gRPC port      PID  Command line                                                                                                                                                                                                                                                                                                       Working directory\n------------------------  --------  -----------  -----  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  ------------------------------------------------\npython.exe                running   N/A          14880  C:\\Users\\Admin\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\ansys-mechanical-mcp.exe                                                                                                                             C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\nAnsysWBU.exe              running   N/A          16508  C:\\PROGRAM FILES\\ANSYS INC\\V261\\AISOL\\BIN\\WINX64\\ANSYSWBU.EXE -DSAPPLET -NOSPLASH -NOTABCTRL -PORT 56435 -FEATUREFLAGS MECHANICAL.EXTERNALMODELVARIABLETHICKNESSES;MECHANICAL.MOTION.MAXWELLMOTION;MECHANICAL.LSDYNAENHANCED;MECHANICAL.MODALACOUSTICS;MECHANICAL.HARMONICACOUSTICS; -MODELCON MODEL 1 -CAP 10115  C:\\Program Files\\ANSYS Inc\\v261\\aisol\\bin\\winx64\nAnsysWBU.exe              running   N/A          32924  C:\\PROGRAM FILES\\ANSYS INC\\V261\\AISOL\\BIN\\WINX64\\ANSYSWBU.EXE -DSAPPLET -NOSPLASH -NOTABCTRL -PORT 59319 -FEATUREFLAGS MECHANICAL.EXTERNALMODELVARIABLETHICKNESSES;MECHANICAL.MOTION.MAXWELLMOTION;MECHANICAL.LSDYNAENHANCED;MECHANICAL.MODALACOUSTICS;MECHANICAL.HARMONICACOUSTICS; -MODELCON MODEL -CAP 10115    C:\\Program Files\\ANSYS Inc\\v261\\aisol\\bin\\winx64\nansys-mechanical-mcp.exe  running   N/A          38656  C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\ansys-mechanical-mcp.exe                                                                                                                                                                                                                       C:\\Users\\Admin\\AppData\\Local\\Temp\npython.exe                running   N/A          39908  C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\python.exe C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv\\Scripts\\ansys-mechanical-mcp.exe                                                                                                                                        C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27"
+      },
+      "isError": false,
+      "resultType": "complete"
+    }
+  },
+  "fluent": {
+    "tool": "session_status",
+    "protocol": "2025-11-25",
+    "response": {
+      "_meta": null,
+      "content": [
+        {
+          "type": "text",
+          "text": "{\"leaf\":\"solve\",\"connected\":false,\"backend\":\"Solve (PyFluent)\",\"backend_kind\":\"pyfluent\",\"endpoint\":null,\"capabilities\":[],\"notes\":[]}",
+          "annotations": null,
+          "_meta": null
+        }
+      ],
+      "structuredContent": {
+        "leaf": "solve",
+        "connected": false,
+        "backend": "Solve (PyFluent)",
+        "backend_kind": "pyfluent",
+        "endpoint": null,
+        "capabilities": [],
+        "notes": []
+      },
+      "isError": false,
+      "resultType": "complete"
+    }
+  },
+  "shc_evidence": {
+    "tool": "read_research_evidence",
+    "protocol": "2025-11-25",
+    "response": {
+      "_meta": {
+        "fastmcp": {
+          "wrap_result": true
+        }
+      },
+      "content": [
+        {
+          "type": "text",
+          "text": "# Blockers and deferred acceptance criteria\n\n- Production CAD/mesh/composite pipeline: requires chosen material system, geometry scale, measured properties, experimental sources, model selection and approval of baseline. The elastic bar verifies infrastructure only.\n- Fracture/rupture: no calibrated interface, strength or fracture-energy data supplied. Generic stress cannot justify rupture.\n- Healing fluid and curing: no wetting/viscosity/kinetics evidence supplied. Fluent and geometry/meshing license entitlements remain unproven even where module folders exist.\n- Gmail/phone notification: no recipient or securely provisioned OAuth credentials; no messages sent. n8n not installed or connected.\n- Hermes: existing launcher reports no committed dependency environment. Repair would modify an existing installation and is not performed automatically under the preserve-config requirement.\n- OpenClaw/A2A: existing processes found, but authenticated protocol/version and policy are unverified. Incoming requests disabled.\n- Long-running deployment: local Prefect is running for tests, but reboot/logon startup and worker supervision are not installed. No 24/7 availability claim.\n- Recovery: source backup/restore is tested where evidence exists. Running-solver interruption, Prefect DB crash recovery, cancellation and reboot recovery are not yet verified. Do not automatically resubmit interrupted solves.\n- Standalone runtime: .venv references a Codex-bundled Python base. For maintainability, migrate to an independently managed compatible interpreter before production.\n- GitHub/Zotero integrations and scientific online metadata access are deferred. No library data changed.\n- Grafana is health-tested only. Live solver/queue dashboards and datasource configuration are deferred until the status exporter is implemented.\n",
+          "annotations": null,
+          "_meta": null
+        }
+      ],
+      "structuredContent": {
+        "result": "# Blockers and deferred acceptance criteria\n\n- Production CAD/mesh/composite pipeline: requires chosen material system, geometry scale, measured properties, experimental sources, model selection and approval of baseline. The elastic bar verifies infrastructure only.\n- Fracture/rupture: no calibrated interface, strength or fracture-energy data supplied. Generic stress cannot justify rupture.\n- Healing fluid and curing: no wetting/viscosity/kinetics evidence supplied. Fluent and geometry/meshing license entitlements remain unproven even where module folders exist.\n- Gmail/phone notification: no recipient or securely provisioned OAuth credentials; no messages sent. n8n not installed or connected.\n- Hermes: existing launcher reports no committed dependency environment. Repair would modify an existing installation and is not performed automatically under the preserve-config requirement.\n- OpenClaw/A2A: existing processes found, but authenticated protocol/version and policy are unverified. Incoming requests disabled.\n- Long-running deployment: local Prefect is running for tests, but reboot/logon startup and worker supervision are not installed. No 24/7 availability claim.\n- Recovery: source backup/restore is tested where evidence exists. Running-solver interruption, Prefect DB crash recovery, cancellation and reboot recovery are not yet verified. Do not automatically resubmit interrupted solves.\n- Standalone runtime: .venv references a Codex-bundled Python base. For maintainability, migrate to an independently managed compatible interpreter before production.\n- GitHub/Zotero integrations and scientific online metadata access are deferred. No library data changed.\n- Grafana is health-tested only. Live solver/queue dashboards and datasource configuration are deferred until the status exporter is implemented.\n"
+      },
+      "isError": false,
+      "resultType": "complete"
+    }
+  },
+  "shc_local_scientific_agents": {
+    "tool": "scientific_agent_profiles",
+    "protocol": "2025-11-25",
+    "response": {
+      "_meta": null,
+      "content": [
+        {
+          "type": "text",
+          "text": "{\n  \"version\": 1,\n  \"execution_id\": \"local_scientific_agents_20261109_01\",\n  \"scheduler\": \"Prefect only\",\n  \"profiles\": {\n    \"science\": {\n      \"reasoning_role\": \"physics\",\n      \"skills\": [\n        {\n          \"name\": \"literature-review-agent\",\n          \"path\": \"skills/literature-review-agent/SKILL.md\",\n          \"sha256\": \"1e3f93470384d486ea89c8680ab4149b2a30a9df8c4b92fdaa37933f66a33208\"\n        },\n        {\n          \"name\": \"material-property-verifier\",\n          \"path\": \"skills/material-property-verifier/SKILL.md\",\n          \"sha256\": \"21f263765cf21121ac61991149c7b6eebf817ec03a0e187c528c80a879e956e1\"\n        },\n        {\n          \"name\": \"vendor/scientific-critical-thinking\",\n          \"path\": \"skills/vendor/scientific-critical-thinking/SKILL.md\",\n          \"sha256\": \"563af70571b7dcd6a96bf2e303bedfdcba623b4e9f082d58f04aacbc961fdae4\"\n        }\n      ],\n      \"question\": \"Assess source applicability and parameter identifiability. Separate numerical verification from experimental validation. Never adopt an unsupported target law.\",\n      \"model\": \"qwen3:4b\",\n      \"model_endpoint\": \"http://127.0.0.1:11434\",\n      \"context_length\": 4096,\n      \"tools\": \"READ_ONLY_MCP_CONTEXT_PREFETCH_BY_DETERMINISTIC_HOST\",\n      \"may_submit_jobs\": false,\n      \"may_execute_code\": false,\n      \"may_approve_material_laws\": false,\n      \"may_delegate\": false,\n      \"cloud_fallback\": false\n    },\n    \"matlab\": {\n      \"reasoning_role\": \"matlab\",\n      \"skills\": [\n        {\n          \"name\": \"matlab-design-optimizer\",\n          \"path\": \"skills/matlab-design-optimizer/SKILL.md\",\n          \"sha256\": \"02082cb13a68f95f62e74a1b7959f3c55181ed8ef633316a76a8ddb6c7b87d09\"\n        },\n        {\n          \"name\": \"vendor/matlab-read-documentation\",\n          \"path\": \"skills/vendor/matlab-read-documentation/SKILL.md\",\n          \"sha256\": \"37fec3c7357eac2265ba03567c87f621e798e28c40402615fd3d924f26c76bb3\"\n        }\n      ],\n      \"question\": \"Review SI units, corrected capsule RVE/core geometry, invalid parameter rejection and independent regression checks. Prefer installed-release help. Uncalibrated recovery cannot be optimized.\",\n      \"model\": \"qwen3:4b\",\n      \"model_endpoint\": \"http://127.0.0.1:11434\",\n      \"context_length\": 4096,\n      \"tools\": \"READ_ONLY_MCP_CONTEXT_PREFETCH_BY_DETERMINISTIC_HOST\",\n      \"may_submit_jobs\": false,\n      \"may_execute_code\": false,\n      \"may_approve_material_laws\": false,\n      \"may_delegate\": false,\n      \"cloud_fallback\": false\n    },\n    \"structural\": {\n      \"reasoning_role\": \"structural\",\n      \"skills\": [\n        {\n          \"name\": \"microcapsule-geometry-generator\",\n          \"path\": \"skills/microcapsule-geometry-generator/SKILL.md\",\n          \"sha256\": \"79e9dc868eb77d5a19ce71402ea2d828a5940a41631443ee029164b9237cd33f\"\n        },\n        {\n          \"name\": \"microcapsule-mesh-validator\",\n          \"path\": \"skills/microcapsule-mesh-validator/SKILL.md\",\n          \"sha256\": \"ebbb87ec922d181caa3433eb4c1176398f0196f0eed759deca5fc532385e4631\"\n        },\n        {\n          \"name\": \"composite-fracture-analysis\",\n          \"path\": \"skills/composite-fracture-analysis/SKILL.md\",\n          \"sha256\": \"a999abd8eb478d4fc68bf32c5d48928aa5b416c84d714725d7818cabcdad155d\"\n        },\n        {\n          \"name\": \"ansys-result-extractor\",\n          \"path\": \"skills/ansys-result-extractor/SKILL.md\",\n          \"sha256\": \"11fd0ac27c20d4f9e78f047a92d22f61f9a6cff42a109ff12a857df0440f0156\"\n        }\n      ],\n      \"question\": \"Start with the approved homogeneous elastic verification limit, correct volume fraction and three deterministic meshes. Local shell rupture/debonding needs calibrated laws; stress contours alone do not prove rupture.\",\n      \"model\": \"qwen3:4b\",\n      \"model_endpoint\": \"http://127.0.0.1:11434\",\n      \"context_length\": 4096,\n      \"tools\": \"READ_ONLY_MCP_CONTEXT_PREFETCH_BY_DETERMINISTIC_HOST\",\n      \"may_submit_jobs\": false,\n      \"may_execute_code\": false,\n      \"may_approve_material_laws\": false,\n      \"may_delegate\": false,\n      \"cloud_fallback\": false\n    },\n    \"fluent\": {\n      \"reasoning_role\": \"cfd\",\n      \"skills\": [\n        {\n          \"name\": \"healing-agent-flow\",\n          \"path\": \"skills/healing-agent-flow/SKILL.md\",\n          \"sha256\": \"04f8cad2d9cbc046f6c1ffac1b31c2011c174215dde5fb2b6649c7945a471f54\"\n        },\n        {\n          \"name\": \"microcapsule-mesh-validator\",\n          \"path\": \"skills/microcapsule-mesh-validator/SKILL.md\",\n          \"sha256\": \"ebbb87ec922d181caa3433eb4c1176398f0196f0eed759deca5fc532385e4631\"\n        }\n      ],\n      \"question\": \"Review independent pressure-driven slit verification and separate synthetic VOF smoke. Require phase-flux conservation and mesh/time checks before capillary accuracy. Finite capsule/ROMP handoff is not approved.\",\n      \"model\": \"qwen3:4b\",\n      \"model_endpoint\": \"http://127.0.0.1:11434\",\n      \"context_length\": 4096,\n      \"tools\": \"READ_ONLY_MCP_CONTEXT_PREFETCH_BY_DETERMINISTIC_HOST\",\n      \"may_submit_jobs\": false,\n      \"may_execute_code\": false,\n      \"may_approve_material_laws\": false,\n      \"may_delegate\": false,\n      \"cloud_fallback\": false\n    }\n  },\n  \"native_mcp_policy\": {\n    \"matlab\": [\n      \"detect_matlab_toolboxes\",\n      \"check_matlab_code\"\n    ],\n    \"mechanical\": [\n      \"check_mechanical_installed\",\n      \"get_guidelines_for\"\n    ],\n    \"fluent\": [\n      \"find_api\",\n      \"validate_code\"\n    ]\n  },\n  \"numerical_execution\": \"Existing signed fixed verification chain, deterministic MATLAB/PyAnsys batch APIs; no model-generated solver inputs\"\n}",
+          "annotations": null,
+          "_meta": null
+        }
+      ],
+      "structuredContent": null,
+      "isError": false,
+      "resultType": "complete"
+    }
+  }
+}

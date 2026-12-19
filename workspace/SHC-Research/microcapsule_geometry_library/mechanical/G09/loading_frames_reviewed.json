@@ -1,0 +1,237 @@
+{
+  "classification": "PROPOSED_LOADING_NOT_SOLVED",
+  "mode": "I",
+  "local_basis": {
+    "tangent": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "normal": [
+      -0.0,
+      1.0,
+      0.0
+    ],
+    "front": [
+      0,
+      0,
+      1
+    ]
+  },
+  "support": "Fix LOAD_MINUS translations; impose selected relative displacement on LOAD_PLUS",
+  "coefficients_I_II_III": [
+    1,
+    0,
+    0
+  ],
+  "displacement_m": 1e-08,
+  "warning": "Nominal mode in3D. Curvature and inclusions can mix local modes; verify extracted SIFs. All uncracked partition ligament faces must be bonded. Crack face pairs require explicit contact/cohesive selection.",
+  "basis_location": "Initial crack tip, final polyline chord; smooth spline tangent is approximate and requires solver-side review",
+  "segment_frames": [
+    {
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "front": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "front": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "front": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "front": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "front": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "front": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "front": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "front": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "front": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "front": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "front": [
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "tangent": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "normal": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "front": [
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "pure_mode_verified": false
+}
