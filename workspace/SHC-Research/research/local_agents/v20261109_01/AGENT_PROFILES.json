@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "execution_id": "local_scientific_agents_20261109_01",
+  "scheduler": "Prefect only",
+  "profiles": {
+    "science": {
+      "reasoning_role": "physics",
+      "skills": [
+        {
+          "name": "literature-review-agent",
+          "path": "skills/literature-review-agent/SKILL.md",
+          "sha256": "1e3f93470384d486ea89c8680ab4149b2a30a9df8c4b92fdaa37933f66a33208"
+        },
+        {
+          "name": "material-property-verifier",
+          "path": "skills/material-property-verifier/SKILL.md",
+          "sha256": "21f263765cf21121ac61991149c7b6eebf817ec03a0e187c528c80a879e956e1"
+        },
+        {
+          "name": "vendor/scientific-critical-thinking",
+          "path": "skills/vendor/scientific-critical-thinking/SKILL.md",
+          "sha256": "563af70571b7dcd6a96bf2e303bedfdcba623b4e9f082d58f04aacbc961fdae4"
+        }
+      ],
+      "question": "Assess source applicability and parameter identifiability. Separate numerical verification from experimental validation. Never adopt an unsupported target law.",
+      "model": "qwen3:4b",
+      "model_endpoint": "http://127.0.0.1:11434",
+      "context_length": 4096,
+      "tools": "READ_ONLY_MCP_CONTEXT_PREFETCH_BY_DETERMINISTIC_HOST",
+      "may_submit_jobs": false,
+      "may_execute_code": false,
+      "may_approve_material_laws": false,
+      "may_delegate": false,
+      "cloud_fallback": false
+    },
+    "matlab": {
+      "reasoning_role": "matlab",
+      "skills": [
+        {
+          "name": "matlab-design-optimizer",
+          "path": "skills/matlab-design-optimizer/SKILL.md",
+          "sha256": "02082cb13a68f95f62e74a1b7959f3c55181ed8ef633316a76a8ddb6c7b87d09"
+        },
+        {
+          "name": "vendor/matlab-read-documentation",
+          "path": "skills/vendor/matlab-read-documentation/SKILL.md",
+          "sha256": "37fec3c7357eac2265ba03567c87f621e798e28c40402615fd3d924f26c76bb3"
+        }
+      ],
+      "question": "Review SI units, corrected capsule RVE/core geometry, invalid parameter rejection and independent regression checks. Prefer installed-release help. Uncalibrated recovery cannot be optimized.",
+      "model": "qwen3:4b",
+      "model_endpoint": "http://127.0.0.1:11434",
+      "context_length": 4096,
+      "tools": "READ_ONLY_MCP_CONTEXT_PREFETCH_BY_DETERMINISTIC_HOST",
+      "may_submit_jobs": false,
+      "may_execute_code": false,
+      "may_approve_material_laws": false,
+      "may_delegate": false,
+      "cloud_fallback": false
+    },
+    "structural": {
+      "reasoning_role": "structural",
+      "skills": [
+        {
+          "name": "microcapsule-geometry-generator",
+          "path": "skills/microcapsule-geometry-generator/SKILL.md",
+          "sha256": "79e9dc868eb77d5a19ce71402ea2d828a5940a41631443ee029164b9237cd33f"
+        },
+        {
+          "name": "microcapsule-mesh-validator",
+          "path": "skills/microcapsule-mesh-validator/SKILL.md",
+          "sha256": "ebbb87ec922d181caa3433eb4c1176398f0196f0eed759deca5fc532385e4631"
+        },
+        {
+          "name": "composite-fracture-analysis",
+          "path": "skills/composite-fracture-analysis/SKILL.md",
+          "sha256": "a999abd8eb478d4fc68bf32c5d48928aa5b416c84d714725d7818cabcdad155d"
+        },
+        {
+          "name": "ansys-result-extractor",
+          "path": "skills/ansys-result-extractor/SKILL.md",
+          "sha256": "11fd0ac27c20d4f9e78f047a92d22f61f9a6cff42a109ff12a857df0440f0156"
+        }
+      ],
+      "question": "Start with the approved homogeneous elastic verification limit, correct volume fraction and three deterministic meshes. Local shell rupture/debonding needs calibrated laws; stress contours alone do not prove rupture.",
+      "model": "qwen3:4b",
+      "model_endpoint": "http://127.0.0.1:11434",
+      "context_length": 4096,
+      "tools": "READ_ONLY_MCP_CONTEXT_PREFETCH_BY_DETERMINISTIC_HOST",
+      "may_submit_jobs": false,
+      "may_execute_code": false,
+      "may_approve_material_laws": false,
+      "may_delegate": false,
+      "cloud_fallback": false
+    },
+    "fluent": {
+      "reasoning_role": "cfd",
+      "skills": [
+        {
+          "name": "healing-agent-flow",
+          "path": "skills/healing-agent-flow/SKILL.md",
+          "sha256": "04f8cad2d9cbc046f6c1ffac1b31c2011c174215dde5fb2b6649c7945a471f54"
+        },
+        {
+          "name": "microcapsule-mesh-validator",
+          "path": "skills/microcapsule-mesh-validator/SKILL.md",
+          "sha256": "ebbb87ec922d181caa3433eb4c1176398f0196f0eed759deca5fc532385e4631"
+        }
+      ],
+      "question": "Review independent pressure-driven slit verification and separate synthetic VOF smoke. Require phase-flux conservation and mesh/time checks before capillary accuracy. Finite capsule/ROMP handoff is not approved.",
+      "model": "qwen3:4b",
+      "model_endpoint": "http://127.0.0.1:11434",
+      "context_length": 4096,
+      "tools": "READ_ONLY_MCP_CONTEXT_PREFETCH_BY_DETERMINISTIC_HOST",
+      "may_submit_jobs": false,
+      "may_execute_code": false,
+      "may_approve_material_laws": false,
+      "may_delegate": false,
+      "cloud_fallback": false
+    }
+  },
+  "native_mcp_policy": {
+    "matlab": [
+      "detect_matlab_toolboxes",
+      "check_matlab_code"
+    ],
+    "mechanical": [
+      "check_mechanical_installed",
+      "get_guidelines_for"
+    ],
+    "fluent": [
+      "find_api",
+      "validate_code"
+    ]
+  },
+  "numerical_execution": "Existing signed fixed verification chain, deterministic MATLAB/PyAnsys batch APIs; no model-generated solver inputs"
+}

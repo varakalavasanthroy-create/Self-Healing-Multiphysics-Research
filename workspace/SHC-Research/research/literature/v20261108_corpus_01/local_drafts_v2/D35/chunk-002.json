@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "d73c774986f892fb4cb0d3f05160dd5feab05c4b520484e108a3193e3e2eb82c",
+    "chunk_sha256": "7fa4cce7e83061708ec1130825f93252550ea2a90074c8a42c207f04fea46312",
+    "start": 12000,
+    "end": 18000,
+    "index": 2
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:28:05.671463+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:28:18.1434865Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This paper presents an improved Cohesive Zone Damage-Healing Model (CZDHM) for fracture mechanics, comparing it to Alsheghri and Abu Al-Rub's work. It details the model's framework\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The CZDHM framework is characterized by two constitutive laws; the first is a volumetric law that relates stress and strain in the bulk material whereas the second is a traction-se\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12372203600,
+    "load_duration": 3051210200,
+    "prompt_eval_count": 1475,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2204489000,
+    "eval_count": 119,
+    "eval_duration": 7101296000
+  },
+  "draft": {
+    "summary": "This paper presents an improved Cohesive Zone Damage-Healing Model (CZDHM) for fracture mechanics, comparing it to Alsheghri and Abu Al-Rub's work. It details the model's framework",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The CZDHM framework is characterized by two constitutive laws; the first is a volumetric law that relates stress and strain in the bulk material whereas the second is a traction-se",
+        "topic": "chemistry",
+        "start_character": 12821,
+        "end_character": 13001,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:28:18.169772+00:00"
+}

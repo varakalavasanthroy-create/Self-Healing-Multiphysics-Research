@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "aefc7b0a95ccf44f82004aaeadf7cc29084a209af24a7d0884f487cff23b008e",
+    "chunk_sha256": "d6ee45cc6a4f1715cbd6656bb951aa0bf7cae6e7827cbfea8dd9318df5b354f9",
+    "start": 66000,
+    "end": 72000,
+    "index": 11
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:32:51.532505+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:33:04.126793Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 48 references related to self-healing materials, damage mechanics, and fracture modeling in composites and cementitious materials, focusing on experimental and理论\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Feasibility study of a passive smart self-healing cementitious composite\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12492037600,
+    "load_duration": 3083253200,
+    "prompt_eval_count": 2505,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3862957000,
+    "eval_count": 84,
+    "eval_duration": 5534617000
+  },
+  "draft": {
+    "summary": "This excerpt lists 48 references related to self-healing materials, damage mechanics, and fracture modeling in composites and cementitious materials, focusing on experimental and理论",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Feasibility study of a passive smart self-healing cementitious composite",
+        "topic": "chemistry",
+        "start_character": 66073,
+        "end_character": 66145,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:33:04.156820+00:00"
+}

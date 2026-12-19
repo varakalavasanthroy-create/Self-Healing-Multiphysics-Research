@@ -1,0 +1,417 @@
+{
+  "request_id": "7f5252d1-d0d7-442f-b6b4-9277ac3211c8",
+  "input_sha": "4a2e302994564acccc1f5e111b7a6217f017afda0baeb26ed952d0b53f0f11ac",
+  "problem": "Audit the PMMA-shell/DCPD-core epoxy research evidence. Check the corrected cubic geometry and homogeneous elastic verification fixture. Identify missing experimental rupture, wetting, catalyst, fracture recovery and structural-to-fluid handoff evidence. Propose only; never execute, approve material laws, or treat numerical agreement as experimental validation.",
+  "evidence": [
+    {
+      "evidence_id": "MCD_D_CAPSULE_MEAN_V1",
+      "paper_id": "MCDONALD2019",
+      "source_location": "10.1038/s41598-019-54242-7; {'section': 'Methods / Materials', 'page': None, 'figure_table_equation': None, 'passage_id': 'BioC document0 passages[22], offset19762', 'quote': 'average microcapsule diameter was 155\\u2009\u00b5m'}; SHA256 f4988a5fe9f662d4cbd256e74b659bcb4c3dc2b56cd07e4d447bc8b842175fc0",
+      "fact": "UNAPPROVED TARGET TRANSFER. average microcapsule diameter was 155\u2009\u00b5m"
+    },
+    {
+      "evidence_id": "STA_DMF_CORE_FRACTION_V1",
+      "paper_id": "STAJCIC2025",
+      "source_location": "10.3390/coatings15060727; {'section': '2.1 Coaxial Electrospinning', 'page': 'PDF3 (printed3 of11)', 'figure_table_equation': None, 'passage_id': None, 'quote': 'a 90:10 volumetric ratio.'}; SHA256 02d6abaf0e48eeb46c1f203b9afd8830366c128076c9989b216fe74d76420293",
+      "fact": "UNAPPROVED TARGET TRANSFER. a 90:10 volumetric ratio."
+    },
+    {
+      "evidence_id": "MAD_GEL_CROSSOVER_V1",
+      "paper_id": "MADBOULY2025",
+      "source_location": "10.1021/acsomega.5c09864; {'section': '3 Results and Discussion / Real-Time Curing Kinetics of DCPD', 'page': None, 'figure_table_equation': 'XML fig1 caption', 'passage_id': None, 'quote': 'at 19.7 min.'}; SHA256 9f750bf8e890ed0aadbfd568c48e77813bc16538fa62a4ea13f3da6a008ad58a",
+      "fact": "UNAPPROVED TARGET TRANSFER. at 19.7 min."
+    }
+  ],
+  "bundle_sha256": "cf49e9b09bb990d804584b83f7a0ab77ab83dca28fd88a282583784cdaa6df92",
+  "specification_sha256": "d0b00f6ae807d3cb66f601fbd1cbf1ef881abdf1c186ff2beaa78e6b89e457b1",
+  "numeric_manifest_sha256": "d5b90e67df83e7cc738ec70c4b7de2e1ff7e8a880700b0c8f691769e2df3638f",
+  "backend": "qualified_local",
+  "proposals": [
+    {
+      "role": "discovery",
+      "observed_at": "2026-11-08T17:10:16.626075+00:00",
+      "model": {
+        "name": "qwen3:4b",
+        "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+        "weight_bytes": 2497293931,
+        "capabilities": [
+          "completion",
+          "tools",
+          "thinking"
+        ],
+        "context_configured": 4096,
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "4.0B",
+          "quantization_level": "Q4_K_M"
+        }
+      },
+      "backend": "NATIVE_OLLAMA_WITH_HERMES_PROPOSAL_CONTRACT",
+      "prompt_sha256": "e95172b85a5de75f16e650757ba533419127175a19d61a984c28e9e3ce0c355b",
+      "execution_rights": [],
+      "scientific_approval": false,
+      "automatic_retries": 0,
+      "status": "PROPOSAL_SCHEMA_VERIFIED",
+      "proposal": {
+        "role": "discovery",
+        "decision": "REQUIRES_REVIEW",
+        "evidence_ids": [
+          "MCD_D_CAPSULE_MEAN_V1",
+          "STA_DMF_CORE_FRACTION_V1",
+          "MAD_GEL_CROSSOVER_V1"
+        ],
+        "gaps": [
+          "Missing experimental rupture evidence for PMMA-shell/DCPD-core epoxy systems",
+          "No wetting properties data for the composite material interface",
+          "Catalyst selection and fracture recovery mechanisms not documented"
+        ],
+        "proposed_next_role": "paper_analysis"
+      },
+      "metrics": {
+        "load_duration": 3280540700,
+        "eval_count": 129,
+        "eval_duration": 6947529000,
+        "prompt_eval_count": 946,
+        "prompt_eval_duration": 1355409000,
+        "done_reason": "stop"
+      },
+      "scope": "Schema-verified local proposal; scientific conclusions remain unreviewed"
+    },
+    {
+      "role": "paper_analysis",
+      "observed_at": "2026-11-08T17:10:28.356180+00:00",
+      "model": {
+        "name": "qwen3:4b",
+        "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+        "weight_bytes": 2497293931,
+        "capabilities": [
+          "completion",
+          "tools",
+          "thinking"
+        ],
+        "context_configured": 4096,
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "4.0B",
+          "quantization_level": "Q4_K_M"
+        }
+      },
+      "backend": "NATIVE_OLLAMA_WITH_HERMES_PROPOSAL_CONTRACT",
+      "prompt_sha256": "78169d4704480293c41db559a5eee008059af2f5a898ff4562d911c856d5302a",
+      "execution_rights": [],
+      "scientific_approval": false,
+      "automatic_retries": 0,
+      "status": "PROPOSAL_SCHEMA_VERIFIED",
+      "proposal": {
+        "role": "paper_analysis",
+        "decision": "REQUIRES_REVIEW",
+        "evidence_ids": [],
+        "gaps": [
+          "Missing experimental rupture evidence for PMMA-shell/DCPD-core epoxy systems",
+          "No wetting behavior data for the interface between PMMA and DCPD",
+          "Catalyst composition and fracture recovery mechanisms not documented"
+        ],
+        "proposed_next_role": "physics"
+      },
+      "metrics": {
+        "load_duration": 2496620100,
+        "eval_count": 94,
+        "eval_duration": 5155718000,
+        "prompt_eval_count": 950,
+        "prompt_eval_duration": 1365254000,
+        "done_reason": "stop"
+      },
+      "scope": "Schema-verified local proposal; scientific conclusions remain unreviewed"
+    },
+    {
+      "role": "physics",
+      "observed_at": "2026-11-08T17:10:37.505146+00:00",
+      "model": {
+        "name": "qwen3:4b",
+        "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+        "weight_bytes": 2497293931,
+        "capabilities": [
+          "completion",
+          "tools",
+          "thinking"
+        ],
+        "context_configured": 4096,
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "4.0B",
+          "quantization_level": "Q4_K_M"
+        }
+      },
+      "backend": "NATIVE_OLLAMA_WITH_HERMES_PROPOSAL_CONTRACT",
+      "prompt_sha256": "df0480b16ddc2e054742ca42621b7bdd17a97924d333ddee78aa468448a5b92a",
+      "execution_rights": [],
+      "scientific_approval": false,
+      "automatic_retries": 0,
+      "status": "PROPOSAL_SCHEMA_VERIFIED",
+      "proposal": {
+        "role": "physics",
+        "decision": "REQUIRES_REVIEW",
+        "evidence_ids": [],
+        "gaps": [
+          "Missing experimental rupture evidence for PMMA-shell/DCPD-core epoxy systems",
+          "No wetting properties data for the interface between PMMA and DCPD",
+          "Catalyst composition and fracture recovery mechanisms not documented"
+        ],
+        "proposed_next_role": "matlab"
+      },
+      "metrics": {
+        "load_duration": 2534719300,
+        "eval_count": 94,
+        "eval_duration": 5077240000,
+        "prompt_eval_count": 945,
+        "prompt_eval_duration": 1356721000,
+        "done_reason": "stop"
+      },
+      "scope": "Schema-verified local proposal; scientific conclusions remain unreviewed"
+    },
+    {
+      "role": "matlab",
+      "observed_at": "2026-11-08T17:10:46.604655+00:00",
+      "model": {
+        "name": "qwen3:4b",
+        "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+        "weight_bytes": 2497293931,
+        "capabilities": [
+          "completion",
+          "tools",
+          "thinking"
+        ],
+        "context_configured": 4096,
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "4.0B",
+          "quantization_level": "Q4_K_M"
+        }
+      },
+      "backend": "NATIVE_OLLAMA_WITH_HERMES_PROPOSAL_CONTRACT",
+      "prompt_sha256": "8629886274a50e7263cfb4223c7a90197f7c562af2919661c66859f8287ee7ea",
+      "execution_rights": [],
+      "scientific_approval": false,
+      "automatic_retries": 0,
+      "status": "PROPOSAL_SCHEMA_VERIFIED",
+      "proposal": {
+        "role": "matlab",
+        "decision": "REQUIRES_REVIEW",
+        "evidence_ids": [],
+        "gaps": [
+          "Missing experimental rupture evidence for PMMA-shell/DCPD-core epoxy under cyclic loading"
+        ],
+        "proposed_next_role": "structural"
+      },
+      "metrics": {
+        "load_duration": 2564156800,
+        "eval_count": 65,
+        "eval_duration": 3502527000,
+        "prompt_eval_count": 948,
+        "prompt_eval_duration": 1399633000,
+        "done_reason": "stop"
+      },
+      "scope": "Schema-verified local proposal; scientific conclusions remain unreviewed"
+    },
+    {
+      "role": "structural",
+      "observed_at": "2026-11-08T17:10:54.232914+00:00",
+      "model": {
+        "name": "qwen3:4b",
+        "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+        "weight_bytes": 2497293931,
+        "capabilities": [
+          "completion",
+          "tools",
+          "thinking"
+        ],
+        "context_configured": 4096,
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "4.0B",
+          "quantization_level": "Q4_K_M"
+        }
+      },
+      "backend": "NATIVE_OLLAMA_WITH_HERMES_PROPOSAL_CONTRACT",
+      "prompt_sha256": "a67e4e483a61aebc46e321d53c94c9d8712084e7872dc668f41fc0d32112fb74",
+      "execution_rights": [],
+      "scientific_approval": false,
+      "automatic_retries": 0,
+      "status": "PROPOSAL_SCHEMA_VERIFIED",
+      "proposal": {
+        "role": "structural",
+        "decision": "REQUIRES_REVIEW",
+        "evidence_ids": [
+          "MCD_D_CAPSULE_MEAN_V1",
+          "STA_DMF_CORE_FRACTION_V1",
+          "MAD_GEL_CROSSOVER_V1"
+        ],
+        "gaps": [
+          "Missing experimental rupture evidence for PMMA-shell/DCPD-core epoxy",
+          "No wetting behavior data for the composite interface",
+          "Insufficient fracture recovery evidence post-rupture"
+        ],
+        "proposed_next_role": "cfd"
+      },
+      "metrics": {
+        "load_duration": 2526200100,
+        "eval_count": 125,
+        "eval_duration": 6826864000,
+        "prompt_eval_count": 944,
+        "prompt_eval_duration": 1364694000,
+        "done_reason": "stop"
+      },
+      "scope": "Schema-verified local proposal; scientific conclusions remain unreviewed"
+    },
+    {
+      "role": "cfd",
+      "observed_at": "2026-11-08T17:11:05.138342+00:00",
+      "model": {
+        "name": "qwen3:4b",
+        "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+        "weight_bytes": 2497293931,
+        "capabilities": [
+          "completion",
+          "tools",
+          "thinking"
+        ],
+        "context_configured": 4096,
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "4.0B",
+          "quantization_level": "Q4_K_M"
+        }
+      },
+      "backend": "NATIVE_OLLAMA_WITH_HERMES_PROPOSAL_CONTRACT",
+      "prompt_sha256": "1a1e2ec818474b9ecd8a8383dd9d8230e15aa5a180aa3e2a437b34f2ed4b7211",
+      "execution_rights": [],
+      "scientific_approval": false,
+      "automatic_retries": 0,
+      "status": "PROPOSAL_SCHEMA_VERIFIED",
+      "proposal": {
+        "role": "cfd",
+        "decision": "REQUIRES_REVIEW",
+        "evidence_ids": [],
+        "gaps": [
+          "Missing experimental rupture evidence for PMMA-shell/DCPD-core epoxy"
+        ],
+        "proposed_next_role": "independent_validation"
+      },
+      "metrics": {
+        "load_duration": 2789902000,
+        "eval_count": 64,
+        "eval_duration": 3519061000,
+        "prompt_eval_count": 957,
+        "prompt_eval_duration": 1363597000,
+        "done_reason": "stop"
+      },
+      "scope": "Schema-verified local proposal; scientific conclusions remain unreviewed"
+    },
+    {
+      "role": "independent_validation",
+      "observed_at": "2026-11-08T17:11:12.984231+00:00",
+      "model": {
+        "name": "qwen3:4b",
+        "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+        "weight_bytes": 2497293931,
+        "capabilities": [
+          "completion",
+          "tools",
+          "thinking"
+        ],
+        "context_configured": 4096,
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "4.0B",
+          "quantization_level": "Q4_K_M"
+        }
+      },
+      "backend": "NATIVE_OLLAMA_WITH_HERMES_PROPOSAL_CONTRACT",
+      "prompt_sha256": "ed1ea71634b33c88535288b7d7d1d6c8b02bde5a0dbf623f29d548e7d4ea4c7b",
+      "execution_rights": [],
+      "scientific_approval": false,
+      "automatic_retries": 0,
+      "status": "PROPOSAL_SCHEMA_VERIFIED",
+      "proposal": {
+        "role": "independent_validation",
+        "decision": "REQUIRES_REVIEW",
+        "evidence_ids": [],
+        "gaps": [
+          "Missing experimental rupture evidence for PMMA-shell/DCPD-core epoxy systems",
+          "No wetting properties data for the interface between PMMA and DCPD",
+          "Catalyst composition and fracture recovery mechanisms not documented"
+        ],
+        "proposed_next_role": null
+      },
+      "metrics": {
+        "load_duration": 2549192200,
+        "eval_count": 94,
+        "eval_duration": 5197759000,
+        "prompt_eval_count": 944,
+        "prompt_eval_duration": 1381773000,
+        "done_reason": "stop"
+      },
+      "scope": "Schema-verified local proposal; scientific conclusions remain unreviewed"
+    }
+  ],
+  "stages": {
+    "discovery": "WORKING",
+    "paper_analysis": "WORKING",
+    "physics": "WORKING",
+    "matlab": "WORKING",
+    "structural": "WORKING",
+    "cfd": "WORKING",
+    "independent_validation": "WORKING"
+  },
+  "steps": 7,
+  "status": "WORKING",
+  "decision_id": "85016f7e-1953-4e5b-8950-18412410f189",
+  "intent": {
+    "allowed": true,
+    "template_id": "cubic_homogeneous_patch_v1",
+    "numeric_manifest_sha256": "d5b90e67df83e7cc738ec70c4b7de2e1ff7e8a880700b0c8f691769e2df3638f",
+    "authorization_scope": "Synthetic homogeneous elastic verification only",
+    "scheduler": "Prefect only",
+    "submitted_by_graph": false
+  },
+  "observed_at": "2026-11-08T17:15:47.820715+00:00",
+  "checkpoint_backend": "Local SQLite WAL; synchronous durability",
+  "scientific_validation": "UNVERIFIED",
+  "provider_failover_owner": "Existing OpenClaw routing; no new provider retry loop",
+  "standalone_codex_transfer": "UNSUPPORTED"
+}

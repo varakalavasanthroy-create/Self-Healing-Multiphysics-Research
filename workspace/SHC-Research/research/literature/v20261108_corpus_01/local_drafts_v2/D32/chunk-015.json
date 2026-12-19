@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "149becd50ae19b07edc4c5ff7423984708ac49f1766b6258310d9a140770e17a",
+    "chunk_sha256": "72aed1ad1f2b7645e0e12b021705611681963c4df930840600d79fefd473137b",
+    "start": 90000,
+    "end": 95899,
+    "index": 15
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:21:50.074078+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:22:02.3725984Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 17 research references on self-healing materials, focusing on microcapsule-based systems for composites, coatings, and aerospace applications, with studies on ep\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Capsule-based healing systems in composite materials: a review\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12190846300,
+    "load_duration": 2574610400,
+    "prompt_eval_count": 2677,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 4104343000,
+    "eval_count": 85,
+    "eval_duration": 5495861000
+  },
+  "draft": {
+    "summary": "This excerpt lists 17 research references on self-healing materials, focusing on microcapsule-based systems for composites, coatings, and aerospace applications, with studies on ep",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Capsule-based healing systems in composite materials: a review",
+        "topic": "chemistry",
+        "start_character": 90225,
+        "end_character": 90287,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:22:02.397658+00:00"
+}

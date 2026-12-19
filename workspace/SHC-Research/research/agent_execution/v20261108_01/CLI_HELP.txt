@@ -1,0 +1,12 @@
+usage: submit_all_agents.py [-h] [--request-id REQUEST_ID]
+                            --approve-verification-only
+
+Local roles -> MATLAB -> structural meshes -> separate Fluent slit. Numerical
+verification only.
+
+options:
+  -h, --help            show this help message and exit
+  --request-id REQUEST_ID
+                        Reuse the same UUID to reconcile/retry submission
+                        without another numerical execution
+  --approve-verification-only

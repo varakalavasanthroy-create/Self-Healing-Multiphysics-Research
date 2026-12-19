@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "39934c41968010d2d518cc7671e2d13f9bb4cecae23f489233452682b2a1978f",
+    "chunk_sha256": "0a93e9d541bd271db9f71a057597ea622d18bb32da5d736dbd16f744fabfddc5",
+    "start": 30000,
+    "end": 36000,
+    "index": 5
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:50:45.432822+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:50:59.0965767Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"RDF shows strong Ca-O-N bonding below 3.5Å in tobermorite-urea-formaldehyde resin, enhancing tensile strength to 2.19 GPa and failure strain to 0.44 via crack mitigation.\",\n  \"excerpts\": [\n    {\n      \"quote\": \"RDF of tobermorite 14Å-urea-formaldehyde resin exhibits sharp peaks below 3.5 Å\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 13522386700,
+    "load_duration": 2840014800,
+    "prompt_eval_count": 2182,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3376409000,
+    "eval_count": 116,
+    "eval_duration": 7291416000
+  },
+  "draft": {
+    "summary": "RDF shows strong Ca-O-N bonding below 3.5Å in tobermorite-urea-formaldehyde resin, enhancing tensile strength to 2.19 GPa and failure strain to 0.44 via crack mitigation.",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "RDF of tobermorite 14Å-urea-formaldehyde resin exhibits sharp peaks below 3.5 Å",
+        "topic": "material",
+        "start_character": 30126,
+        "end_character": 30205,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:50:59.126199+00:00"
+}

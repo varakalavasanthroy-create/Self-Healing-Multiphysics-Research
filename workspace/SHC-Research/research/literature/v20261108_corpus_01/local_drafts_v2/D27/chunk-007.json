@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "d3c0b84005d89b042c04e7bbb74a9ed57f23bac7e5373b97d3e11d22c0f9351a",
+    "chunk_sha256": "c0a8b2f427a7bbbb83480fc6f4a8ecd486b604b7806572e40331466e846b89dc",
+    "start": 42000,
+    "end": 48000,
+    "index": 7
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:12:35.543066+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:12:49.277259Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 40 research references focusing on microcapsules with applications in self-healing materials, thermal energy storage, and mechanical property analysis, including\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Thermally Stable Isocyanate Microcapsules Having Good SelfHealing and Self-Lubricating Performances. Chem. Eng. J. 2018, 346, 289−297.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 13626871300,
+    "load_duration": 2803346100,
+    "prompt_eval_count": 2475,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3657421000,
+    "eval_count": 116,
+    "eval_duration": 7153821000
+  },
+  "draft": {
+    "summary": "This excerpt lists 40 research references focusing on microcapsules with applications in self-healing materials, thermal energy storage, and mechanical property analysis, including",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Thermally Stable Isocyanate Microcapsules Having Good SelfHealing and Self-Lubricating Performances. Chem. Eng. J. 2018, 346, 289−297.",
+        "topic": "material",
+        "start_character": 42000,
+        "end_character": 42134,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:12:49.298585+00:00"
+}

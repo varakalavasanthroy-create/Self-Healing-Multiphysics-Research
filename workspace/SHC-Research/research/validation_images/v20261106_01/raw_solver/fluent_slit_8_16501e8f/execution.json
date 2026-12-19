@@ -1,0 +1,54 @@
+{
+  "execution_id": "validation_images_ca69b96f-d907-4871-9311-aca67d485ba4",
+  "created_utc": "2026-11-06T16:06:07.102780+00:00",
+  "input_configuration": "Preserved analytical-v1 / engineering-v20261106_01; actual solver graphics and explicitly separated literature comparator formulations",
+  "target": "PMMA-shell/DCPD-core/epoxy",
+  "target_physical_validation": "NOT_ESTABLISHED",
+  "user_authorization": "User requested real ANSYS images and use of web/published data and formulations; no approval of invented target measurements",
+  "software": "Existing MATLAB R2026a, ANSYS2026R1, Python3.12; exact executed versions in run records",
+  "status": "FAILED",
+  "kind": "STEADY_SINGLE_PHASE_SLIT_VERIFICATION",
+  "mapping": {
+    "aperture_m": 5.0320468234447e-06,
+    "source_r_m": 0.00021006944444444442,
+    "source_tip_distance_requested_m": 0.0002014,
+    "upper_node": 11322,
+    "lower_node": 11250,
+    "source_result": "research/engineering/v20261106_01/raw_solver/cra_20_2_I_fab845d6/displacement.csv",
+    "source_sha256": "9a7a5885e699c40c21fe751959c6c81e69c9d780f342bd9ac8e5320029ac0bb0",
+    "mapping": "Single mid-front face-pair gap reduced to a constant slit; no capsule or rupture-neck geometry is inferred"
+  },
+  "mesh": {
+    "nx": 240,
+    "ny": 8,
+    "nodes": 2169,
+    "cells": 1920,
+    "faces": 4088,
+    "length_m": 0.00050320468234447,
+    "aperture_m": 5.0320468234447e-06,
+    "cell_area_m2": 1.3188278767364532e-12,
+    "boundary_faces": {
+      "interior": 3592,
+      "bottom": 240,
+      "top": 240,
+      "inlet": 8,
+      "outlet": 8
+    },
+    "orientation": "Cell boundary counterclockwise; c0 left of directed face",
+    "total_area_m2": 2.53214952333399e-09
+  },
+  "viscosity_Pa_s": 0.004,
+  "density_kg_m3": 970,
+  "pressure_drop_Pa": 1,
+  "operating_pressure_Pa": 101325,
+  "provenance": "mu=.004: Shell94 at20C; mu=.001: ACS2025 stated20C comparator; rho970 stated25C numerical scale. Mixed reference temperatures are not a calibrated common-temperature fluid.",
+  "physical_scope": "Incompressible Newtonian mathematical transport check; no free surface, ROMP, finite release or capsule activation",
+  "fluent_version": "Ansys Fluent 2026 R1",
+  "cell_zones": [
+    "fluid"
+  ],
+  "export_arguments": {},
+  "error_type": "RuntimeError",
+  "error": "Value is not allowed\nError Object: (, is_not_in (comma space))",
+  "finished_utc": "2026-11-06T18:09:56.882393+00:00"
+}

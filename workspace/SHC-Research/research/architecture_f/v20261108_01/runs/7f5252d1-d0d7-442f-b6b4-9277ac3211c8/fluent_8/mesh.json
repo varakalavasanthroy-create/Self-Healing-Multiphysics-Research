@@ -1,0 +1,17 @@
+{
+  "nx": 120,
+  "ny": 8,
+  "h_m": 1e-05,
+  "L_m": 0.001,
+  "cells": 960,
+  "nodes": 1089,
+  "faces": 2048,
+  "normal_convention": "Fluent2D(-dy,dx), outward fromc0; independently positive and closed",
+  "boundary_face_counts": {
+    "interior": 1792,
+    "bottom": 120,
+    "top": 120,
+    "inlet": 8,
+    "outlet": 8
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "39934c41968010d2d518cc7671e2d13f9bb4cecae23f489233452682b2a1978f",
+    "chunk_sha256": "078098f96cc724230bcc25b29f8dc9941dcf2d4dc432da4ceee35795b160238d",
+    "start": 0,
+    "end": 6000,
+    "index": 0
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:49:39.553582+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:49:54.2046217Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This study investigates urea-formaldehyde resin/epoxy resin microcapsules for self-healing cement mortar, showing 116.83% tensile strength increase and 110% failure strain boost.\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The incorporation of microcapsules enhanced the tensile strength of the modified cement mortar by 116.83% and increased the failure strain by 110%, indicating improved adhesion and\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12843926800,
+    "load_duration": 2770358000,
+    "prompt_eval_count": 1632,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2511150000,
+    "eval_count": 124,
+    "eval_duration": 7544852000
+  },
+  "draft": {
+    "summary": "This study investigates urea-formaldehyde resin/epoxy resin microcapsules for self-healing cement mortar, showing 116.83% tensile strength increase and 110% failure strain boost.",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The incorporation of microcapsules enhanced the tensile strength of the modified cement mortar by 116.83% and increased the failure strain by 110%, indicating improved adhesion and",
+        "topic": "mechanics",
+        "start_character": 2722,
+        "end_character": 2902,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:49:54.230897+00:00"
+}

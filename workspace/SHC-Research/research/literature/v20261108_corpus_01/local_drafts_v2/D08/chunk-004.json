@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "a3d4e0aba177930358e521bc0a336224704f19c321cad9c4b6414f09f0a4617c",
+    "chunk_sha256": "79574bb2acd9ee6ac137c6faf20f135175ed2bec255d71517e52f1f4f06a2d66",
+    "start": 24000,
+    "end": 30000,
+    "index": 4
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:43:43.975034+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:43:54.5621853Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"The model replaces broken fibres with voids and two undamaged fibres to handle damage, using Mori-Tanaka scheme for three-phase systems. Microcracks and interfacial decohesion are \",\n  \"excerpts\": [\n    {\n      \"quote\": \"This void has the same orientation and shape as the broken fibre.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10460575300,
+    "load_duration": 2786295300,
+    "prompt_eval_count": 1514,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2270846000,
+    "eval_count": 88,
+    "eval_duration": 5388528000
+  },
+  "draft": {
+    "summary": "The model replaces broken fibres with voids and two undamaged fibres to handle damage, using Mori-Tanaka scheme for three-phase systems. Microcracks and interfacial decohesion are ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "This void has the same orientation and shape as the broken fibre.",
+        "topic": "material",
+        "start_character": 24162,
+        "end_character": 24227,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:43:54.591987+00:00"
+}

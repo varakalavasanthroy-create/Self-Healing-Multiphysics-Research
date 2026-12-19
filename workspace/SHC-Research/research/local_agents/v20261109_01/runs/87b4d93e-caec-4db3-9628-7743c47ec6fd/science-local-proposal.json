@@ -1,0 +1,58 @@
+{
+  "role": "physics",
+  "observed_at": "2026-11-09T03:54:19.753125+00:00",
+  "model": {
+    "name": "qwen3:4b",
+    "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "weight_bytes": 2497293931,
+    "capabilities": [
+      "completion",
+      "tools",
+      "thinking"
+    ],
+    "context_configured": 4096,
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "4.0B",
+      "quantization_level": "Q4_K_M"
+    }
+  },
+  "backend": "NATIVE_OLLAMA_WITH_HERMES_PROPOSAL_CONTRACT",
+  "prompt_sha256": "f46a2f71031a3c100ca27b7136f3bd1bfa29e651e5f83dfcb6f0a2524a667cf8",
+  "execution_rights": [],
+  "scientific_approval": false,
+  "automatic_retries": 0,
+  "status": "PROPOSAL_SCHEMA_VERIFIED",
+  "proposal": {
+    "role": "physics",
+    "decision": "REQUIRES_REVIEW",
+    "evidence_ids": [],
+    "gaps": [
+      "Missing population definition for microcapsule diameter evidence",
+      "Volumetric ratio lacks comparator group specification",
+      "Time point 19.7 min not linked to experimental conditions"
+    ],
+    "proposed_next_role": "matlab"
+  },
+  "metrics": {
+    "load_duration": 2537185900,
+    "eval_count": 85,
+    "eval_duration": 4647070000,
+    "prompt_eval_count": 1137,
+    "prompt_eval_duration": 1664761000,
+    "done_reason": "stop"
+  },
+  "scope": "Schema-verified local proposal; scientific conclusions remain unreviewed",
+  "profile_role": "science",
+  "skill_sha256": {
+    "literature-review-agent": "1e3f93470384d486ea89c8680ab4149b2a30a9df8c4b92fdaa37933f66a33208",
+    "material-property-verifier": "21f263765cf21121ac61991149c7b6eebf817ec03a0e187c528c80a879e956e1",
+    "vendor/scientific-critical-thinking": "563af70571b7dcd6a96bf2e303bedfdcba623b4e9f082d58f04aacbc961fdae4"
+  },
+  "mcp_context_sha256": "d0aed83543fb0833f464a05ded7c8f4e6ea0477a913501d5c876f101f817b73b"
+}

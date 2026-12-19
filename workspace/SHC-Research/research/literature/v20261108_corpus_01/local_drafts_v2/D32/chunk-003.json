@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "149becd50ae19b07edc4c5ff7423984708ac49f1766b6258310d9a140770e17a",
+    "chunk_sha256": "02a0c9d9f7cf8b66e87fad170725bcaf20fe9bffe9818c4d8b803c55503495b2",
+    "start": 18000,
+    "end": 24000,
+    "index": 3
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:19:30.480644+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:19:40.7274734Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt discusses self-healing composite systems using microcapsules and catalysts, focusing on factors affecting healing efficiency and fracture toughness. It covers dual/mic\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Healing E fi cency (%)\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10131791400,
+    "load_duration": 2813671800,
+    "prompt_eval_count": 1789,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2646885000,
+    "eval_count": 76,
+    "eval_duration": 4659783000
+  },
+  "draft": {
+    "summary": "This excerpt discusses self-healing composite systems using microcapsules and catalysts, focusing on factors affecting healing efficiency and fracture toughness. It covers dual/mic",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Healing E fi cency (%)",
+        "topic": "mechanics",
+        "start_character": 18152,
+        "end_character": 18174,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:19:40.751717+00:00"
+}

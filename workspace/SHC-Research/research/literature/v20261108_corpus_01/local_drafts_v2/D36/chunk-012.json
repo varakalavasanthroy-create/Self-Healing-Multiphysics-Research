@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "f281abd9d7ebd0758f94860ee4ab7deabdbfa4957b06c9c9f5810b8c811c76f2",
+    "chunk_sha256": "323bdf83448d52df600848fc1d5115231df7d944022ffe137a5eb72576d6f1b3",
+    "start": 72000,
+    "end": 76845,
+    "index": 12
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:33:25.770182+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:33:37.2993359Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 68 references from 1993 to 2018, covering micromechanics modeling, electrical conductivity in carbon nanotube composites, fracture mechanics, and extended finite\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Double-inclusion model and overall moduli of multi-phase composites\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11426182500,
+    "load_duration": 2781516900,
+    "prompt_eval_count": 1829,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2761426000,
+    "eval_count": 95,
+    "eval_duration": 5871725000
+  },
+  "draft": {
+    "summary": "This excerpt lists 68 references from 1993 to 2018, covering micromechanics modeling, electrical conductivity in carbon nanotube composites, fracture mechanics, and extended finite",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "Double-inclusion model and overall moduli of multi-phase composites",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:33:37.327241+00:00"
+}

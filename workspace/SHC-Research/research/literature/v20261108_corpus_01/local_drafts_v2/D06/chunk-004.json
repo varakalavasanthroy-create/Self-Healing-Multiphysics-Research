@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "ea3396bb635bd8fd9dc7c4793f1d52d1b46e5001b91860a32ee5bbb7d53f3e46",
+    "chunk_sha256": "d03fc9b0dcaa385e87ba2794e71a90ce0a34a900e8270495c0bd5c266e3f982d",
+    "start": 24000,
+    "end": 30000,
+    "index": 4
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:39:40.027672+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:39:51.591734Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes damage and healing evolution laws in microforce balances for materials, including rate-dependent damage models, diffusion-based healing, rebonding mechanisms\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The healing variable _h_ measures the ratio of the damaged area retrieved by chain diffusion, while _D_ measures the damaged area at any instant.\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11461365900,
+    "load_duration": 3046723900,
+    "prompt_eval_count": 1602,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2505879000,
+    "eval_count": 95,
+    "eval_duration": 5898334000
+  },
+  "draft": {
+    "summary": "This excerpt describes damage and healing evolution laws in microforce balances for materials, including rate-dependent damage models, diffusion-based healing, rebonding mechanisms",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The healing variable _h_ measures the ratio of the damaged area retrieved by chain diffusion, while _D_ measures the damaged area at any instant.",
+        "topic": "mechanics",
+        "start_character": 24586,
+        "end_character": 24731,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:39:51.618630+00:00"
+}

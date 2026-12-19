@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "8fc4932b1c49b04fa3c51d7a3bb11e9d1a56e02aa9a294f64273463969ca5805",
+    "chunk_sha256": "2a75dcd8e318fd380ec14d301c29a13929584f6de401733cde265c131827a9a4",
+    "start": 0,
+    "end": 6000,
+    "index": 0
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:44:24.852880+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:44:37.7699648Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This study investigates 3D-printed vascular-based self-healing concrete with four printing parameter sets. It finds that horizontally-printed vascular networks yield higher flexure\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The magnitude of the strength drop is shown to depend strongly on the printing parameters: the specimens with horizontally-printed vascular networks have higher flexural strength\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10848733900,
+    "load_duration": 2741594800,
+    "prompt_eval_count": 1420,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2152773000,
+    "eval_count": 99,
+    "eval_duration": 5941616000
+  },
+  "draft": {
+    "summary": "This study investigates 3D-printed vascular-based self-healing concrete with four printing parameter sets. It finds that horizontally-printed vascular networks yield higher flexure",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The magnitude of the strength drop is shown to depend strongly on the printing parameters: the specimens with horizontally-printed vascular networks have higher flexural strength",
+        "topic": "mechanics",
+        "start_character": 1926,
+        "end_character": 2104,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:44:37.796286+00:00"
+}

@@ -1,0 +1,33 @@
+{
+  "execution_id": "local_scientific_agents_20261109_01",
+  "observed_at": "2026-11-09T03:41:33.729130+00:00",
+  "prefect_run_id": "7b1d5131-afa4-4ac9-b7a9-0108d2c59df0",
+  "scope": "Two-tool catalog; one scientific_role_context call per explicit role request. Not a general tool-agent qualification; no numerical job submission.",
+  "source_sha256": "bec41a4131166926b9d44c86183e81aff49db55c4d055fa46907c1bd05d8bc34",
+  "status": "FAILED",
+  "cloud_requests": false,
+  "model": {
+    "name": "qwen3:4b",
+    "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "weight_bytes": 2497293931,
+    "capabilities": [
+      "completion",
+      "tools",
+      "thinking"
+    ],
+    "context_configured": 4096,
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "4.0B",
+      "quantization_level": "Q4_K_M"
+    }
+  },
+  "error_type": "ExceptionGroup",
+  "reason": "unhandled errors in a TaskGroup (1 sub-exception)",
+  "finished_at": "2026-11-09T03:41:52.364757+00:00"
+}

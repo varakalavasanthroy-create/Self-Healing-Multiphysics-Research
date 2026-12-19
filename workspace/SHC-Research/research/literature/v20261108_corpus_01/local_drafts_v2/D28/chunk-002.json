@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "19d11f5b100a904998cfec176832cea4062b43dcc1dec1acd90e6ac822558806",
+    "chunk_sha256": "071ca7125d577379ea964060ffcf0e6087b67c2df5992fa91166985241407150",
+    "start": 12000,
+    "end": 18000,
+    "index": 2
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:13:22.107080+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:13:36.5537005Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"DSC analysis shows epoxy composite with 20 vol% mallow fibers has lower activation energy (44.54 kJ/mol) and reduced mean time to 50% cure compared to plain epoxy at same temps, as\",\n  \"excerpts\": [\n    {\n      \"quote\": \"-50<br>Rate 10 °C/min [3.2] DSC Peak: 95.9 °C, -53.73 mW\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 14349973000,
+    "load_duration": 2803047800,
+    "prompt_eval_count": 2507,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3736956000,
+    "eval_count": 123,
+    "eval_duration": 7794908000
+  },
+  "draft": {
+    "summary": "DSC analysis shows epoxy composite with 20 vol% mallow fibers has lower activation energy (44.54 kJ/mol) and reduced mean time to 50% cure compared to plain epoxy at same temps, as",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "-50<br>Rate 10 °C/min [3.2] DSC Peak: 95.9 °C, -53.73 mW",
+        "topic": "chemistry",
+        "start_character": 12028,
+        "end_character": 12084,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:13:36.581186+00:00"
+}

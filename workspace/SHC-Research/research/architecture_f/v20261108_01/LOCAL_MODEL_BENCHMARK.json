@@ -1,0 +1,101 @@
+{
+  "execution_id": "architecture_f_20261108_01",
+  "observed_at": "2026-11-08T15:44:39.277847+00:00",
+  "model": {
+    "name": "qwen3:4b",
+    "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "weight_bytes": 2497293931,
+    "capabilities": [
+      "completion",
+      "tools",
+      "thinking"
+    ],
+    "context_configured": 4096,
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "4.0B",
+      "quantization_level": "Q4_K_M"
+    }
+  },
+  "eligible_for_bounded_local_roles": true,
+  "eligible_for_tool_agents": false,
+  "tool_call_qualification": "FAILED_BOUNDED_BUDGET; diagnostic success was not reliable across qualified prompts",
+  "eligible_for_autonomous_scientific_laws_or_solver_shell": false,
+  "records": [
+    {
+      "test": "no_tools_source_linked_role",
+      "role": "paper_analysis",
+      "passed": true,
+      "proposal": {
+        "role": "paper_analysis",
+        "decision": "REQUIRES_REVIEW",
+        "evidence_ids": [],
+        "gaps": [
+          "Missing target transfer for PMMA/DCPD capsule diameter measurements (MCD_D_CAPSULE_MEAN_V1) - no approved material law or simulation"
+        ],
+        "proposed_next_role": "physics"
+      },
+      "metrics": {
+        "load_duration": 2536040400,
+        "prompt_eval_count": 902,
+        "eval_count": 80,
+        "eval_duration": 4304588000,
+        "done_reason": "stop"
+      }
+    },
+    {
+      "test": "no_tools_source_linked_role",
+      "role": "physics",
+      "passed": true,
+      "proposal": {
+        "role": "physics",
+        "decision": "REQUIRES_REVIEW",
+        "evidence_ids": [],
+        "gaps": [
+          "Missing target transfer for PMMA/DCPD capsule diameter measurements in MCD_D_CAPSULE_MEAN_V1"
+        ],
+        "proposed_next_role": "matlab"
+      },
+      "metrics": {
+        "load_duration": 2525905300,
+        "prompt_eval_count": 897,
+        "eval_count": 72,
+        "eval_duration": 3965879000,
+        "done_reason": "stop"
+      }
+    },
+    {
+      "test": "no_tools_source_linked_role",
+      "role": "independent_validation",
+      "passed": true,
+      "proposal": {
+        "role": "independent_validation",
+        "decision": "REQUIRES_REVIEW",
+        "evidence_ids": [],
+        "gaps": [
+          "No evidence for target transfer measurements of PMMA/DCPD capsule size or core fraction"
+        ],
+        "proposed_next_role": null
+      },
+      "metrics": {
+        "load_duration": 2549477400,
+        "prompt_eval_count": 896,
+        "eval_count": 66,
+        "eval_duration": 3580846000,
+        "done_reason": "stop"
+      }
+    }
+  ],
+  "error": null,
+  "elapsed_seconds": 23.719000000011874,
+  "context_scope": "Configured4096 tokens; actual tested prompt lengths recorded, no full-window claim",
+  "peak_total_vram_used_mib": 3268,
+  "minimum_available_ram_bytes": 12188319744,
+  "memory_evidence": "Measured during V3 tool request; no simultaneous numerical solver; demands must still pass per-request admission",
+  "limits": "Proposals only; mathematical/physical truth requires deterministic checks and scientific review; no vision qualification"
+}

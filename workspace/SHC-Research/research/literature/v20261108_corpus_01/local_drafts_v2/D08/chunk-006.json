@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "a3d4e0aba177930358e521bc0a336224704f19c321cad9c4b6414f09f0a4617c",
+    "chunk_sha256": "c777dd05a5f5f201a0f1c37290c45efa3fd930435d139244c40995f81e59f705",
+    "start": 36000,
+    "end": 42000,
+    "index": 6
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:44:05.328168+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:44:16.4366166Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes a micromechanical model for predicting random discontinuous fiber composite behavior using probabilistic failure criteria, tracking microcrack and void evol\\n\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Increase in total microcracks density and total event for class 1 material.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10995933800,
+    "load_duration": 2826370800,
+    "prompt_eval_count": 1899,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2881797000,
+    "eval_count": 82,
+    "eval_duration": 5268210000
+  },
+  "draft": {
+    "summary": "This excerpt describes a micromechanical model for predicting random discontinuous fiber composite behavior using probabilistic failure criteria, tracking microcrack and void evol\n",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Increase in total microcracks density and total event for class 1 material.",
+        "topic": "material",
+        "start_character": 36199,
+        "end_character": 36274,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:44:16.463194+00:00"
+}

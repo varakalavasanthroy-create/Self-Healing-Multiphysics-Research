@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "d73c774986f892fb4cb0d3f05160dd5feab05c4b520484e108a3193e3e2eb82c",
+    "chunk_sha256": "15d9278c3fe9925f1253d29f472a17c6ce348f51c1cf8c8e1451ba5bd9c03147",
+    "start": 60000,
+    "end": 66000,
+    "index": 10
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:29:40.936162+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:29:53.3291492Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"CZDHM model shows that 1% instantaneous healing (hi=0.01) improves predictions between 3000-6000s, while higher healing rates (10-30%) cause deviations from experimental trends at短\",\n  \"excerpts\": [\n    {\n      \"quote\": \"CZDHM with hi = 0.01\",\n      \"topic\": \"transport\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12280770900,
+    "load_duration": 2800043300,
+    "prompt_eval_count": 2040,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3034032000,
+    "eval_count": 103,
+    "eval_duration": 6433850000
+  },
+  "draft": {
+    "summary": "CZDHM model shows that 1% instantaneous healing (hi=0.01) improves predictions between 3000-6000s, while higher healing rates (10-30%) cause deviations from experimental trends at短",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "CZDHM with hi = 0.01",
+        "topic": "transport",
+        "start_character": 63000,
+        "end_character": 63020,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:29:53.357568+00:00"
+}

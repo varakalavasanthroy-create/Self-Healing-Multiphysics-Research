@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "4caf8ec70174b82f847e2864138bbdf3bcfa8a465c6b70001b77ddaa98e1d641",
+    "chunk_sha256": "600dd172821dee226463065072b1d1efe91aa1cb135d0b0e7622b762c4d862a8",
+    "start": 36000,
+    "end": 42000,
+    "index": 6
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:16:50.236056+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:17:03.2685679Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 41 research references related to polymer curing kinetics, rheological behavior, and thermal analysis methods, focusing on epoxy resins, thermosets, and composit\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Out-time effects on cure kinetics and viscosity for an out-of-autoclave (OOA) prepreg: Modelling and monitoring\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12922717400,
+    "load_duration": 2815257600,
+    "prompt_eval_count": 2390,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3632852000,
+    "eval_count": 100,
+    "eval_duration": 6458691000
+  },
+  "draft": {
+    "summary": "This excerpt lists 41 research references related to polymer curing kinetics, rheological behavior, and thermal analysis methods, focusing on epoxy resins, thermosets, and composit",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Out-time effects on cure kinetics and viscosity for an out-of-autoclave (OOA) prepreg: Modelling and monitoring",
+        "topic": "chemistry",
+        "start_character": 36213,
+        "end_character": 36324,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:17:03.290092+00:00"
+}

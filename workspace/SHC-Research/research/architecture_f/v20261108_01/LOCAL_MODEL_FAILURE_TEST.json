@@ -1,0 +1,11 @@
+{
+  "observed_at": "2026-11-08T16:07:41.663711+00:00",
+  "test": "CONTROLLED_LOCAL_MISSING_MODEL",
+  "http_status": 404,
+  "actual_response": {
+    "error": "model 'shc-controlled-missing-model:does-not-exist' not found"
+  },
+  "failure_category": "LOCAL_MODEL_MISSING_NOT_CODEX_QUOTA",
+  "real_quota_exhausted": false,
+  "prefect_healthy_after_failure": true
+}

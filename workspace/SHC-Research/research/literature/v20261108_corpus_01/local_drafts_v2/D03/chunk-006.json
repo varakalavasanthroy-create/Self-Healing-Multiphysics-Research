@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "67977f12d3cffdae775c2ec3de623de703991ab272716ca615cc530ba328b249",
+    "chunk_sha256": "906534a79642135b46109e0efce9b6b6e4bcad56f33411d953313420f650d7ba",
+    "start": 36000,
+    "end": 42000,
+    "index": 6
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:34:26.211439+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:34:38.6394886Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes self-healing efficiency tests on composite laminates with varying microcapsule concentrations (0-20 wt%). The highest efficiency (23.8%) was observed at 10% \",\n  \"excerpts\": [\n    {\n      \"quote\": \"This yielded an average self-healing efficiency of 23.8%\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12305775100,
+    "load_duration": 2846796500,
+    "prompt_eval_count": 2136,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3348747000,
+    "eval_count": 93,
+    "eval_duration": 6093566000
+  },
+  "draft": {
+    "summary": "This excerpt describes self-healing efficiency tests on composite laminates with varying microcapsule concentrations (0-20 wt%). The highest efficiency (23.8%) was observed at 10% ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "This yielded an average self-healing efficiency of 23.8%",
+        "topic": "mechanics",
+        "start_character": 36156,
+        "end_character": 36212,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:34:38.666047+00:00"
+}

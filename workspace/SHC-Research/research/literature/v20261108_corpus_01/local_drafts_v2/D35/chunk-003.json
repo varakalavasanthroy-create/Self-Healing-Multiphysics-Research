@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "d73c774986f892fb4cb0d3f05160dd5feab05c4b520484e108a3193e3e2eb82c",
+    "chunk_sha256": "7a23fe952c49143a909de7a0b93ac6eda041ea7e2b82639577678158bc6960ae",
+    "start": 18000,
+    "end": 24000,
+    "index": 3
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:28:18.169772+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:28:31.0337247Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes a cohesive damage-healing model where variables h (healing fraction) and D (effective damage) track bond healing/damage states (0-1 range). It defines D as 0\",\n  \"excerpts\": [\n    {\n      \"quote\": \"D ¼ 0 indicates no damage and occurs when D ¼ 0 or h ¼ 1 whereas D ¼ 1 indicates complete damage and occurs when D ¼ 1 and h ¼ 0\",\n      \"topic\": \"validation\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12765200500,
+    "load_duration": 2790775500,
+    "prompt_eval_count": 1551,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2394150000,
+    "eval_count": 125,
+    "eval_duration": 7568614000
+  },
+  "draft": {
+    "summary": "This excerpt describes a cohesive damage-healing model where variables h (healing fraction) and D (effective damage) track bond healing/damage states (0-1 range). It defines D as 0",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "D ¼ 0 indicates no damage and occurs when D ¼ 0 or h ¼ 1 whereas D ¼ 1 indicates complete damage and occurs when D ¼ 1 and h ¼ 0",
+        "topic": "validation",
+        "start_character": 18377,
+        "end_character": 18505,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:28:31.059824+00:00"
+}

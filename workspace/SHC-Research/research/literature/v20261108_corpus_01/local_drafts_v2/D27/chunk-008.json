@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "d3c0b84005d89b042c04e7bbb74a9ed57f23bac7e5373b97d3e11d22c0f9351a",
+    "chunk_sha256": "6556fe68791c9d982290309594ce2fe4943e5aca57bc37ee29cd22f47e4521ab",
+    "start": 48000,
+    "end": 49276,
+    "index": 8
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:12:49.305366+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:12:58.0080331Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 10 references from a research document, including journal articles on finite element analysis, mechanical properties of nanosilica/epoxy, dynamic elastic modulus\", \"excerpts\": [\n    {\n      \"quote\": \"Finite Element Analysis of Fluid-Filled Cell Response to External Loading\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 8600738900,
+    "load_duration": 2805143700,
+    "prompt_eval_count": 709,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 1129528000,
+    "eval_count": 83,
+    "eval_duration": 4659609000
+  },
+  "draft": {
+    "summary": "This excerpt lists 10 references from a research document, including journal articles on finite element analysis, mechanical properties of nanosilica/epoxy, dynamic elastic modulus",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Finite Element Analysis of Fluid-Filled Cell Response to External Loading",
+        "topic": "mechanics",
+        "start_character": 48066,
+        "end_character": 48139,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:12:58.042430+00:00"
+}

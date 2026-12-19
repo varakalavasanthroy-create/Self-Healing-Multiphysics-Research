@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "28d810ddb13930edc39ec9904db9d7cb5930c52fd0f5312d294c6fd395fefe11",
+    "chunk_sha256": "129f6139154033d32ad42e1dee6cfe19193908210273b05d37b2d1758d7b1fed",
+    "start": 42000,
+    "end": 48000,
+    "index": 7
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:23:20.166951+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:23:32.0183232Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Microcapsule production via inter-facial polymerisation uses organic solvents/water; healing agents dissolve in dispersion phase, forming oil-in-water or water-in-oil emulsions. Em\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Organic solvents and water are frequently used as the solvents for liquid phase when creating microcapsules via inter-facial polymerisation technique.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11753219800,
+    "load_duration": 2843778000,
+    "prompt_eval_count": 1818,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2709379000,
+    "eval_count": 102,
+    "eval_duration": 6188501000
+  },
+  "draft": {
+    "summary": "Microcapsule production via inter-facial polymerisation uses organic solvents/water; healing agents dissolve in dispersion phase, forming oil-in-water or water-in-oil emulsions. Em",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Organic solvents and water are frequently used as the solvents for liquid phase when creating microcapsules via inter-facial polymerisation technique.",
+        "topic": "material",
+        "start_character": 42028,
+        "end_character": 42178,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:23:32.041504+00:00"
+}

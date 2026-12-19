@@ -1,0 +1,652 @@
+{
+  "retrieved_utc": "2026-11-07T19:11:39.963684+00:00",
+  "url": "https://api.crossref.org/works/10.3390%2Fcoatings15060727",
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          24
+        ]
+      ],
+      "date-time": "2026-10-24T01:47:40Z",
+      "timestamp": 1792806460150,
+      "version": "4.5.0"
+    },
+    "reference-count": 34,
+    "publisher": "MDPI AG",
+    "issue": "6",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2025,
+              6,
+              18
+            ]
+          ],
+          "date-time": "2025-06-18T00:00:00Z",
+          "timestamp": 1750204800000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "funder": [
+      {
+        "name": "Ministry of Science, Technological Development and Innovation of the Republic of Serbia",
+        "award": [
+          "451-03-136/2025-03/200017"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "451-03-136/2025-03/200017"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ministry of Science, Technological Development and Innovation of the Republic of Serbia",
+        "award": [
+          "451-03-136/2025-03/200026"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "451-03-136/2025-03/200026"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ministry of Science, Technological Development and Innovation of the Republic of Serbia",
+        "award": [
+          "451-03-47/2023-01/200135"
+        ],
+        "award-info": [
+          {
+            "award-number": [
+              "451-03-47/2023-01/200135"
+            ]
+          }
+        ]
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Coatings"
+    ],
+    "abstract": "<jats:p>Dicyclopentadiene (DCPD)\u2013poly(methyl methacrylate) (PMMA) core\u2013shell fibers were fabricated via coaxial electrospinning to develop a self-healing polymer composite. A PMMA shell containing a first-generation Grubbs catalyst was co-spun with a DCPD core at 0.5 mL h\u22121 and 28 kV, yielding smooth, cylindrical fibers. The diameter range of nanofibers was 300\u2013900 nm, with 95% below 800 nm, as confirmed by FESEM image analysis. FTIR spectroscopy monitored shell integrity via the PMMA C=O stretch and core polymerization via the trans-C=C bands. The high presence of the 970 cm\u22121 band in the healed nanofiber mat and the minor appearance in the uncut core\u2013shell mat demonstrated successful DCPD polymerization mostly where the intended damage was. The optical clarity of PMMA enabled the direct monitoring of healing progress via optical microscopy. The presented findings demonstrate that PMMA can retain a liquid active core and catalyst to form a polymer layer on a damaged site and could be used as a model material for other self-healing systems that require healing monitoring.</jats:p>",
+    "DOI": "10.3390/coatings15060727",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2025,
+          6,
+          18
+        ]
+      ],
+      "date-time": "2025-06-18T07:38:15Z",
+      "timestamp": 1750232295000
+    },
+    "page": "727",
+    "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 3,
+    "title": [
+      "Poly(Methyl Methacrylate)-Based Core-Shell Electrospun Fibers: Structural and Morphological Analysis"
+    ],
+    "prefix": "10.3390",
+    "volume": "15",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0001-8278-4491",
+        "authenticated-orcid": false,
+        "given": "Ivana",
+        "family": "Stajcic",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Department of Physical Chemistry, \u201cVin\u010da\u201d Institute of Nuclear Sciences\u2014National Institute of the Republic of Serbia, University of Belgrade, Mike Petrovi\u0107a Alasa 12-14, 11001 Belgrade, Serbia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9301-3983",
+        "authenticated-orcid": false,
+        "given": "Vesna",
+        "family": "Radojevic",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Technology and Metallurgy, University of Belgrade, 11000 Belgrade, Serbia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Zorica",
+        "family": "Lazarevic",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute of Physics, University of Belgrade, Pregrevica 115, 11080 Belgrade, Serbia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0001-9239-0912",
+        "authenticated-orcid": false,
+        "given": "Milica",
+        "family": "Curcic",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute of Physics, University of Belgrade, Pregrevica 115, 11080 Belgrade, Serbia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Branka",
+        "family": "Hadzic",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Institute of Physics, University of Belgrade, Pregrevica 115, 11080 Belgrade, Serbia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-7608-9350",
+        "authenticated-orcid": false,
+        "given": "Aleksandar",
+        "family": "Kojovic",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Faculty of Technology and Metallurgy, University of Belgrade, 11000 Belgrade, Serbia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5892-8819",
+        "authenticated-orcid": false,
+        "given": "Aleksandar",
+        "family": "Stajcic",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Center for Microelectronic Technologies, Institute of Chemistry, Technology and Metallurgy\u2014National Institute of the Republic of Serbia, University of Belgrade, 11000 Belgrade, Serbia"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "1968",
+    "published-online": {
+      "date-parts": [
+        [
+          2025,
+          6,
+          18
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "ref_1",
+        "doi-asserted-by": "crossref",
+        "first-page": "562",
+        "DOI": "10.1038/s41578-020-0202-4",
+        "article-title": "Self-Healing Polymers",
+        "volume": "5",
+        "author": "Wang",
+        "year": "2020",
+        "journal-title": "Nat. Rev. Mater."
+      },
+      {
+        "key": "ref_2",
+        "doi-asserted-by": "crossref",
+        "first-page": "701",
+        "DOI": "10.1021/acs.chemrev.2c00575",
+        "article-title": "Intrinsically Self-Healing Polymers: From Mechanistic Insight to Current Challenges",
+        "volume": "123",
+        "author": "Li",
+        "year": "2023",
+        "journal-title": "Chem. Rev."
+      },
+      {
+        "key": "ref_3",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Vintila, I.S., Ghitman, J., Iovu, H., Paraschiv, A., Cucuruz, A., Mihai, D., and Popa, I.F. (2022). A Microvascular System Self-Healing Approach on Polymeric Composite Materials. Polymers, 14.",
+        "DOI": "10.3390/polym14142798"
+      },
+      {
+        "key": "ref_4",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Spinelli, G., Guarini, R., Ivanov, E., Calabrese, E., Raimondo, M., Longo, R., Guadagno, L., and Vertuccio, L. (2024). Nanoindentation Response of Structural Self-Healing Epoxy Resin: A Hybrid Experimental\u2013Simulation Approach. Polymers, 16.",
+        "DOI": "10.20944/preprints202406.0112.v1"
+      },
+      {
+        "key": "ref_5",
+        "doi-asserted-by": "crossref",
+        "first-page": "1896",
+        "DOI": "10.1039/D0MA00873G",
+        "article-title": "Progress and Challenges in Self-Healing Composite Materials",
+        "volume": "2",
+        "author": "Islam",
+        "year": "2021",
+        "journal-title": "Mater. Adv."
+      },
+      {
+        "key": "ref_6",
+        "doi-asserted-by": "crossref",
+        "first-page": "105041",
+        "DOI": "10.1016/j.reactfunctpolym.2021.105041",
+        "article-title": "Recent Advancements in Self-Healing Materials: Mechanicals, Performances and Features",
+        "volume": "168",
+        "author": "Wen",
+        "year": "2021",
+        "journal-title": "React. Funct. Polym."
+      },
+      {
+        "key": "ref_7",
+        "doi-asserted-by": "crossref",
+        "first-page": "101816",
+        "DOI": "10.1016/j.progpolymsci.2024.101816",
+        "article-title": "Sustainability of Self-Healing Polymers: A Holistic Perspective towards Circularity in Polymer Networks",
+        "volume": "152",
+        "author": "Cerdan",
+        "year": "2024",
+        "journal-title": "Prog. Polym. Sci."
+      },
+      {
+        "key": "ref_8",
+        "doi-asserted-by": "crossref",
+        "first-page": "123761",
+        "DOI": "10.1016/j.matchemphys.2020.123761",
+        "article-title": "Solvent Effects on Structural Changes in Self-Healing Epoxy Composites",
+        "volume": "256",
+        "author": "Radovic",
+        "year": "2020",
+        "journal-title": "Mater. Chem. Phys."
+      },
+      {
+        "key": "ref_9",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Pan, J., Liu, Z., Zhang, B., Qi, M., and Feng, Y. (2024). Embedment of Molybdenum Disulfide in Electrospun Fibers as an Integrated Cathode for Lithium-Ion Batteries. Coatings, 14.",
+        "DOI": "10.3390/coatings14111465"
+      },
+      {
+        "key": "ref_10",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Yoon, S.-K., Pahn, L.-O., Kyun, J.-J., and Cho, S.-H. (2024). Fabrication of Air Conditioning Antimicrobial Filter for Electrically Powered Port Tractors via Electrospinning Coating. Coatings, 14.",
+        "DOI": "10.3390/coatings14020180"
+      },
+      {
+        "key": "ref_11",
+        "doi-asserted-by": "crossref",
+        "first-page": "4020",
+        "DOI": "10.1007/s10853-021-06826-w",
+        "article-title": "Synthetic-Based Blended Electrospun Scaffolds in Tissue Engineering Applications",
+        "volume": "57",
+        "author": "Mohammadalizadeh",
+        "year": "2022",
+        "journal-title": "J. Mater. Sci."
+      },
+      {
+        "key": "ref_12",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Mostofizadeh, M., Pitcher, M.L., and Sheikhi, A. (2023). Coaxial Electrospinning. Electrospun and Nanofibrous Membranes, Elsevier.",
+        "DOI": "10.1016/B978-0-12-823032-9.00006-4"
+      },
+      {
+        "key": "ref_13",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Serrano-Garcia, W., Ramakrishna, S., and Thomas, S.W. (2022). Electrospinning Technique for Fabrication of Coaxial Nanofibers of Semiconductive Polymers. Polymers, 14.",
+        "DOI": "10.3390/polym14235073"
+      },
+      {
+        "key": "ref_14",
+        "doi-asserted-by": "crossref",
+        "first-page": "821",
+        "DOI": "10.1002/pat.5933",
+        "article-title": "Coaxial Mechano-electrospinning of Oriented Fibers with Core-shell Structure for Tactile Sensing",
+        "volume": "34",
+        "author": "Yu",
+        "year": "2023",
+        "journal-title": "Polym. Adv. Technol."
+      },
+      {
+        "key": "ref_15",
+        "doi-asserted-by": "crossref",
+        "first-page": "109577",
+        "DOI": "10.1016/j.compscitech.2022.109577",
+        "article-title": "Research on Electrospinning Thermosetting-Thermoplastic Core-Shell Nanofiber for Rapid Self-Healing of Carbon Fiber/Epoxy Composites",
+        "volume": "227",
+        "author": "Chen",
+        "year": "2022",
+        "journal-title": "Compos. Sci. Technol."
+      },
+      {
+        "key": "ref_16",
+        "doi-asserted-by": "crossref",
+        "first-page": "234305",
+        "DOI": "10.1016/j.jpowsour.2024.234305",
+        "article-title": "Construction of Novel Coaxial Electrospun Polyetherimide@polyaniline Core-Shell Fibrous Membranes as Free-Standing Flexible Electrodes for Supercapacitors",
+        "volume": "602",
+        "author": "Wang",
+        "year": "2024",
+        "journal-title": "J. Power Sources"
+      },
+      {
+        "key": "ref_17",
+        "doi-asserted-by": "crossref",
+        "first-page": "151051",
+        "DOI": "10.1016/j.cej.2024.151051",
+        "article-title": "Washable and Stable Coaxial Electrospinning Fabric with Superior Electromagnetic Interference Shielding Performance for Multifunctional Electronics",
+        "volume": "488",
+        "author": "Fan",
+        "year": "2024",
+        "journal-title": "Chem. Eng. J."
+      },
+      {
+        "key": "ref_18",
+        "doi-asserted-by": "crossref",
+        "first-page": "387",
+        "DOI": "10.3233/BME-240050",
+        "article-title": "Aloe Vera Mucilage Loaded Gelatin Electrospun Fibers Contained in Polylactic Acid Coaxial System and Polylactic Acid and Poly(e-Caprolactone) Tri-Layer Membranes for Tissue Engineering",
+        "volume": "35",
+        "author": "Manero",
+        "year": "2024",
+        "journal-title": "Bio-Med. Mater. Eng."
+      },
+      {
+        "key": "ref_19",
+        "doi-asserted-by": "crossref",
+        "first-page": "e2303285",
+        "DOI": "10.1002/smll.202303285",
+        "article-title": "Simulation Guided Coaxial Electrospinning of Polyvinylidene Fluoride Hollow Fibers with Tailored Piezoelectric Performance",
+        "volume": "19",
+        "author": "Shao",
+        "year": "2023",
+        "journal-title": "Small"
+      },
+      {
+        "key": "ref_20",
+        "doi-asserted-by": "crossref",
+        "first-page": "1028",
+        "DOI": "10.1002/jctb.2398",
+        "article-title": "Investigating the Microbial Inactivation Efficiency of a 25 L Batch Solar Disinfection (SODIS) Reactor Enhanced with a Compound Parabolic Collector (CPC) for Household Use",
+        "volume": "85",
+        "author": "Navntoft",
+        "year": "2010",
+        "journal-title": "J. Chem. Technol. Biotechnol."
+      },
+      {
+        "key": "ref_21",
+        "doi-asserted-by": "crossref",
+        "first-page": "132494",
+        "DOI": "10.1016/j.cej.2021.132494",
+        "article-title": "Meeting Daily Drinking Water Needs for Communities in Sub-Saharan Africa Using Solar Reactors for Harvested Rainwater",
+        "volume": "428",
+        "author": "Oller",
+        "year": "2022",
+        "journal-title": "Chem. Eng. J."
+      },
+      {
+        "key": "ref_22",
+        "doi-asserted-by": "crossref",
+        "first-page": "500",
+        "DOI": "10.1016/j.nanoen.2018.12.037",
+        "article-title": "Surface Potential Tailoring of PMMA Fibers by Electrospinning for Enhanced Triboelectric Performance",
+        "volume": "57",
+        "author": "Busolo",
+        "year": "2019",
+        "journal-title": "Nano Energy"
+      },
+      {
+        "key": "ref_23",
+        "doi-asserted-by": "crossref",
+        "first-page": "127033",
+        "DOI": "10.1016/j.surfcoat.2021.127033",
+        "article-title": "Bioactive Response of PMMA Coating Obtained by Electrospinning on ISO5832-9 and Ti6Al4V Biomaterials",
+        "volume": "412",
+        "author": "Camargo",
+        "year": "2021",
+        "journal-title": "Surf. Coat. Technol."
+      },
+      {
+        "key": "ref_24",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Ura, D.P., Karbowniczek, J.E., Szewczyk, P.K., Metwally, S., Kopy\u015bcia\u0144ski, M., and Stachewicz, U. (2019). Cell Integration with Electrospun PMMA Nanofibers, Microfibers, Ribbons, and Films: A Microscopy Study. Bioengineering, 6.",
+        "DOI": "10.3390/bioengineering6020041"
+      },
+      {
+        "key": "ref_25",
+        "doi-asserted-by": "crossref",
+        "first-page": "105398",
+        "DOI": "10.1016/j.porgcoat.2019.105398",
+        "article-title": "Barrier Properties of High Performance PMMA-Silica Anticorrosion Coatings",
+        "volume": "138",
+        "author": "Trentin",
+        "year": "2020",
+        "journal-title": "Prog. Org. Coat."
+      },
+      {
+        "key": "ref_26",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Kova\u010d, N., Kapun, B., Mo\u017ee, M., Golobi\u010d, I., Kralj, S., Milo\u0161ev, I., and Rodi\u010d, P. (2025). Superhydrophobic Coatings Based on PMMA-Siloxane-Silica and Modified Silica Nanoparticles Deposited on AA2024-T3. Polymers, 17.",
+        "DOI": "10.3390/polym17020195"
+      },
+      {
+        "key": "ref_27",
+        "doi-asserted-by": "crossref",
+        "first-page": "867",
+        "DOI": "10.2298/JSC131014011D",
+        "article-title": "Electrospinning of Laser Dye Rhodamine B-Doped Poly(Methyl Methacrylate) Nanofibers",
+        "volume": "79",
+        "author": "Dukali",
+        "year": "2014",
+        "journal-title": "J. Serbian Chem. Soc."
+      },
+      {
+        "key": "ref_28",
+        "doi-asserted-by": "crossref",
+        "first-page": "405",
+        "DOI": "10.1016/j.optmat.2019.05.012",
+        "article-title": "Optical Properties and Fluorescence of Quantum Dots CdSe/ZnS-PMMA Composite Films with Interface Modifications",
+        "volume": "92",
+        "author": "Abozaid",
+        "year": "2019",
+        "journal-title": "Opt. Mater."
+      },
+      {
+        "key": "ref_29",
+        "doi-asserted-by": "crossref",
+        "first-page": "1981",
+        "DOI": "10.1039/C9RA10166G",
+        "article-title": "Crosslinked Poly(Methyl Methacrylate) with Perfluorocyclobutyl Aryl Ether Moiety as Crosslinking Unit: Thermally Stable Polymer with High Glass Transition Temperature",
+        "volume": "10",
+        "author": "Li",
+        "year": "2020",
+        "journal-title": "RSC Adv."
+      },
+      {
+        "key": "ref_30",
+        "doi-asserted-by": "crossref",
+        "first-page": "102776",
+        "DOI": "10.1016/j.rinp.2019.102776",
+        "article-title": "Effect of Carbon Nano-Dots (CNDs) on Structural and Optical Properties of PMMA Polymer Composite",
+        "volume": "15",
+        "author": "Aziz",
+        "year": "2019",
+        "journal-title": "Results Phys."
+      },
+      {
+        "key": "ref_31",
+        "doi-asserted-by": "crossref",
+        "unstructured": "Chriti, D., Raptopoulos, G., Brandenburg, B., and Paraskevopoulou, P. (2020). Large, Rapid Swelling of High-Cis Polydicyclopentadiene Aerogels Suitable for Solvent-Responsive Actuators. Polymers, 12.",
+        "DOI": "10.3390/polym12051033"
+      },
+      {
+        "key": "ref_32",
+        "doi-asserted-by": "crossref",
+        "first-page": "258",
+        "DOI": "10.1016/j.polymdegradstab.2019.06.003",
+        "article-title": "Thermal Oxidation of Poly(Dicyclopentadiene)\u2013Kinetic Modeling of Double Bond Consumption",
+        "volume": "166",
+        "author": "Huang",
+        "year": "2019",
+        "journal-title": "Polym. Degrad. Stab."
+      },
+      {
+        "key": "ref_33",
+        "doi-asserted-by": "crossref",
+        "first-page": "065311",
+        "DOI": "10.1088/2053-1591/aac87b",
+        "article-title": "Electrospun PMMA Polymer Blend Nanofibrous Membrane: Electrospinability, Surface Morphology and Mechanical Response",
+        "volume": "5",
+        "author": "Lee",
+        "year": "2018",
+        "journal-title": "Mater. Res. Express"
+      },
+      {
+        "key": "ref_34",
+        "doi-asserted-by": "crossref",
+        "first-page": "2235",
+        "DOI": "10.1039/D0QM00296H",
+        "article-title": "Ring-Opening Metathesis Polymerisation Derived Poly(Dicyclopentadiene) Based Materials",
+        "volume": "4",
+        "author": "Slugovc",
+        "year": "2020",
+        "journal-title": "Mater. Chem. Front."
+      }
+    ],
+    "container-title": [
+      "Coatings"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.mdpi.com/2079-6412/15/6/727/pdf",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          9
+        ]
+      ],
+      "date-time": "2025-10-09T17:54:13Z",
+      "timestamp": 1760032453000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://www.mdpi.com/2079-6412/15/6/727"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          6,
+          18
+        ]
+      ]
+    },
+    "references-count": 34,
+    "journal-issue": {
+      "issue": "6",
+      "published-online": {
+        "date-parts": [
+          [
+            2025,
+            6
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "coatings15060727"
+    ],
+    "URL": "https://doi.org/10.3390/coatings15060727",
+    "relation": {},
+    "ISSN": [
+      "2079-6412"
+    ],
+    "issn-type": [
+      {
+        "value": "2079-6412",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          6,
+          18
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "execution_id": "hermes_evidence_round_20261108_01",
+  "started_utc": "2026-11-07T19:31:23.281367+00:00",
+  "software_version": "Python 3.12.14; existing Hermes local profile",
+  "input_sha256": "3658424799dcfc536ae7de5fb0fc5987fdb9445bbc39df7b708e658e48941bfb",
+  "input": {
+    "problem": "Review PMMA-shell/DCPD-core/epoxy scientific readiness using only original supporting evidence. Target formulation/material data remain OPEN. Actual case efff5620-6ca7-4e6a-899a-8c7d7d7391d8 is an intact axisymmetric finite-domain single-capsule elastic verification cell, not a periodic RVE or explicit crack. MATLAB/ANSYS numerical-only agreement metrics {\"displacementRelativeL2\": 2.5716833670804373e-05, \"stressCentroidRelativeRMS\": 9.794336748517645e-05, \"pressureRelativeError\": 1.616884673463248e-05, \"closureNormalizedResidual\": 2.909578388920278e-15}. The reported core gauge pressure is approximately -7.317MPa: do not accept a liquid tension/cavitation state as physically validated; absolute pressure, prepressure/cavitation evidence and model review are missing. It is CONSISTENT WITH ANALYTICAL MODEL, physically INSUFFICIENT EVIDENCE. Fracture, CFD and optimization gates remain closed. Papers are different-system comparators, not target calibration. Propose reviews/gaps only; no approval or permission to advance.",
+    "evidence": [
+      {
+        "evidence_id": "MAD_GEL_CROSSOVER_V1",
+        "paper_id": "MADBOULY2025",
+        "source_location": "{\"doi\": \"10.1021/acsomega.5c09864\", \"source_url\": \"https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12756721/fullTextXML\", \"source_path\": \"research/evidence_workflow/v20261108_01/sources/madbouly2025.xml\", \"source_sha256\": \"9f750bf8e890ed0aadbfd568c48e77813bc16538fa62a4ea13f3da6a008ad58a\", \"figure_table_equation\": \"XML fig1 caption\", \"page\": null, \"passage_id\": null, \"quote\": \"at 19.7 min.\", \"section\": \"3 Results and Discussion / Real-Time Curing Kinetics of DCPD\"}",
+        "fact": "{\"property_name\": \"Published operational rheological crossover time converted to SI\", \"value\": 1182.0, \"unit\": \"s\", \"equation\": \"19.7 min * 60 s/min = 1182 s\", \"evidence_type\": \"DERIVED\", \"composition\": \"DCPD / Sigma-Aldrich second-generation Grubbs catalyst0.04wt%\", \"conditions\": \"55degC,1rad/s; Gprime/Gdoubleprime crossover; not target conversion gel threshold\", \"uncertainty\": \"Approximately19.7min; digitization not performed and numerical uncertainty not reported\", \"confidence\": \"MODERATE\", \"target_transfer\": \"NOT_APPROVED\"}"
+      },
+      {
+        "evidence_id": "MCD_D_CAPSULE_MEAN_V1",
+        "paper_id": "MCDONALD2019",
+        "source_location": "{\"doi\": \"10.1038/s41598-019-54242-7\", \"source_url\": \"https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6883056/unicode\", \"source_path\": \"research/evidence_workflow/v20261108_01/sources/mcdonald2019_bioc.json\", \"source_sha256\": \"f4988a5fe9f662d4cbd256e74b659bcb4c3dc2b56cd07e4d447bc8b842175fc0\", \"figure_table_equation\": null, \"page\": null, \"passage_id\": \"BioC document0 passages[22], offset19762\", \"quote\": \"average microcapsule diameter was 155\u2009\u00b5m\", \"section\": \"Methods / Materials\"}",
+        "fact": "{\"property_name\": \"Published CT-measured mean capsule diameter\", \"value\": 0.000155, \"unit\": \"m\", \"equation\": null, \"evidence_type\": \"MEASURED\", \"composition\": \"UF shell / EPON862 dissolved in ethyl phenylacetate; EPON828/DETA matrix\", \"conditions\": \"Segmented CT capsule population; reported SD61um; study-specific morphology\", \"uncertainty\": \"Published diameter SD61um; sample count and mean confidence interval not established\", \"confidence\": \"MODERATE\", \"target_transfer\": \"NOT_APPROVED\"}"
+      },
+      {
+        "evidence_id": "STA_DMF_CORE_FRACTION_V1",
+        "paper_id": "STAJCIC2025",
+        "source_location": "{\"doi\": \"10.3390/coatings15060727\", \"source_url\": \"https://mdpi-res.com/d_attachment/coatings/coatings-15-00727/article_deploy/coatings-15-00727.pdf\", \"source_path\": \"research/evidence_workflow/v20261108_01/sources/stajcic2025.pdf\", \"source_sha256\": \"02d6abaf0e48eeb46c1f203b9afd8830366c128076c9989b216fe74d76420293\", \"figure_table_equation\": null, \"page\": \"PDF3 (printed3 of11)\", \"passage_id\": null, \"quote\": \"a 90:10 volumetric ratio.\", \"section\": \"2.1 Coaxial Electrospinning\"}",
+        "fact": "{\"property_name\": \"Published preparation DMF core volume fraction\", \"value\": 0.9, \"unit\": \"1\", \"equation\": \"90/(90+10)=0.90\", \"evidence_type\": \"ASSUMED\", \"composition\": \"DMF:DCPD core; PMMA shell with first-generation Grubbs catalyst; electrospun fibres\", \"conditions\": \"Prepared core mixture90:10 by volume; reported preparation composition, not measured material property\", \"uncertainty\": \"Composition preparation uncertainty is not reported\", \"confidence\": \"MODERATE\", \"target_transfer\": \"NOT_APPROVED\"}"
+      }
+    ],
+    "delegation_depth": 0
+  },
+  "source_retrieval": "EvidenceStore.retrieve with original supporting source+integrity checks",
+  "scientific_approval": false,
+  "scheduler": "Prefect only; no job submissions",
+  "model_route": "Existing local authenticated OmniRoute shc-hermes; runtime guard checked per actual invocation",
+  "max_calls": 7,
+  "calls_per_role": 1,
+  "automatic_retries": 0,
+  "status": "STOPPED_REQUIRES_REVIEW",
+  "roles": [
+    {
+      "role": "discovery",
+      "delegation_depth": 1,
+      "scheduler": "Prefect only",
+      "prompt_sha256": "adfac5fb195e02e2b3532bd54731995ac94af72592c83ace93867eec8d818cec",
+      "execution_rights": [],
+      "scientific_approval": false,
+      "proposed_next_role": "paper_analysis",
+      "local_route": {
+        "cloudEnabled": false,
+        "combo": "shc-hermes",
+        "targets": [
+          "shc-local/shc-gemma4:64k"
+        ],
+        "baseUrl": "http://127.0.0.1:11434/v1",
+        "maxRetries": 0
+      },
+      "profile_config_unchanged": true,
+      "status": "PROPOSAL_SCHEMA_VERIFIED",
+      "proposal": {
+        "role": "discovery",
+        "decision": "REQUIRES_REVIEW",
+        "evidence_ids": [
+          "MAD_GEL_CROSSOVER_V1",
+          "MCD_D_CAPSULE_MEAN_V1",
+          "STA_DMF_CORE_FRACTION_V1"
+        ],
+        "gaps": [
+          "Target formulation/material data remains OPEN.",
+          "Absolute pressure, prepressure/cavitation evidence, and model review are missing for core gauge pressure evaluation."
+        ],
+        "proposed_next_role": "paper_analysis"
+      },
+      "schema_verified": true,
+      "model": "shc-hermes via local authenticated OmniRoute",
+      "note": "Schema validity is not scientific correctness or permission to advance"
+    },
+    {
+      "role": "paper_analysis",
+      "delegation_depth": 1,
+      "scheduler": "Prefect only",
+      "prompt_sha256": "954d4e74962c5fece530ad2f0b149dd2457ca93c8f7d05890f7c0e06ef606385",
+      "execution_rights": [],
+      "scientific_approval": false,
+      "proposed_next_role": "physics",
+      "status": "BLOCKED_RESOURCE_BUDGET",
+      "reason": "Less than 12 GiB available RAM"
+    }
+  ],
+  "skipped_roles": [
+    {
+      "role": "physics",
+      "status": "NOT_CALLED_STOPPED_AT_PREVIOUS_GUARD_OR_INVALID_PROPOSAL"
+    },
+    {
+      "role": "matlab",
+      "status": "NOT_CALLED_STOPPED_AT_PREVIOUS_GUARD_OR_INVALID_PROPOSAL"
+    },
+    {
+      "role": "structural",
+      "status": "NOT_CALLED_STOPPED_AT_PREVIOUS_GUARD_OR_INVALID_PROPOSAL"
+    },
+    {
+      "role": "cfd",
+      "status": "NOT_CALLED_STOPPED_AT_PREVIOUS_GUARD_OR_INVALID_PROPOSAL"
+    },
+    {
+      "role": "independent_validation",
+      "status": "NOT_CALLED_STOPPED_AT_PREVIOUS_GUARD_OR_INVALID_PROPOSAL"
+    }
+  ],
+  "completed_utc": "2026-11-07T19:32:04.927979+00:00",
+  "called_roles": 2,
+  "schema_verified_roles": 1,
+  "blocked_or_invalid_roles": 1
+}

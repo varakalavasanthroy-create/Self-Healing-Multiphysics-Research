@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "0e554d4dd2f4ee44dcc4b7a893cfeb8388a8530f26673fa106d0a75be15e1717",
+    "chunk_sha256": "b06be1ce5f1ea478d8e8dfdcc7ac6adc481822309c3b2b462f7d6370a58b3a6f",
+    "start": 48000,
+    "end": 52965,
+    "index": 8
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:42:45.614706+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:42:57.1504116Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 39 references related to self-healing materials, microcapsules, epoxy resins, and cementitious composites, focusing on synthesis, characterization, and testing.\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Design and construction of microcapsules containing rejuvenator for asphalt\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11421401100,
+    "load_duration": 2842046000,
+    "prompt_eval_count": 2031,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3007906000,
+    "eval_count": 87,
+    "eval_duration": 5557471000
+  },
+  "draft": {
+    "summary": "This excerpt lists 39 references related to self-healing materials, microcapsules, epoxy resins, and cementitious composites, focusing on synthesis, characterization, and testing.",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Design and construction of microcapsules containing rejuvenator for asphalt",
+        "topic": "material",
+        "start_character": 48074,
+        "end_character": 48149,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:42:57.176836+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "19b6ec0d839c787cf9c4b462e3ef52901c2e67022f1abf64538c6ea01488473f",
+    "chunk_sha256": "59dcb47bdee5a2f6ad31001dafa51f61cfe3923e18d607792d60c63a5e5f437e",
+    "start": 24000,
+    "end": 30000,
+    "index": 4
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:53:11.614532+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:53:25.9662722Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Adding microcapsules to primers improved gloss and reduced color difference compared to topcoats, with optimal gloss at three-layer primer and two-layer topcoat (0.9 color delta).\",\n  \"excerpts\": [\n    {\n      \"quote\": \"When the microcapsules were added to the primer and the layer number of topcoat was three, the gloss of coating decreased with the increase of the layer number of primer.\",\n      \"topic\": \"geometry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 14237302400,
+    "load_duration": 3202126900,
+    "prompt_eval_count": 2551,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3838799000,
+    "eval_count": 109,
+    "eval_duration": 7180158000
+  },
+  "draft": {
+    "summary": "Adding microcapsules to primers improved gloss and reduced color difference compared to topcoats, with optimal gloss at three-layer primer and two-layer topcoat (0.9 color delta).",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "When the microcapsules were added to the primer and the layer number of topcoat was three, the gloss of coating decreased with the increase of the layer number of primer.",
+        "topic": "geometry",
+        "start_character": 24109,
+        "end_character": 24279,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:53:25.999389+00:00"
+}

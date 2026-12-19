@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "0e554d4dd2f4ee44dcc4b7a893cfeb8388a8530f26673fa106d0a75be15e1717",
+    "chunk_sha256": "b2cd18c73a1eb94586d57466b27a5e25da6a4dffcbbf196a7411820e4897a37c",
+    "start": 24000,
+    "end": 30000,
+    "index": 4
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:41:42.039459+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:41:58.3177649Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Table 2 shows kinetic parameters for epoxy curing with varying BGE and MC120D contents, indicating optimal performance at 20% MC120D with lowest activation energy (46.73 kJ/mol) in\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The data presented in Table 4, which were obtained by keeping the BGE content unchanged at 17.5%, show that the value of A for the MC120D content of 20% is much smaller than those\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 16145645400,
+    "load_duration": 2859532300,
+    "prompt_eval_count": 2796,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 4273631999,
+    "eval_count": 136,
+    "eval_duration": 8995918000
+  },
+  "draft": {
+    "summary": "Table 2 shows kinetic parameters for epoxy curing with varying BGE and MC120D contents, indicating optimal performance at 20% MC120D with lowest activation energy (46.73 kJ/mol) in",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The data presented in Table 4, which were obtained by keeping the BGE content unchanged at 17.5%, show that the value of A for the MC120D content of 20% is much smaller than those",
+        "topic": "chemistry",
+        "start_character": 27244,
+        "end_character": 27423,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:41:58.342798+00:00"
+}

@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "f281abd9d7ebd0758f94860ee4ab7deabdbfa4957b06c9c9f5810b8c811c76f2",
+    "chunk_sha256": "0a1ab7ba7f0ad2ae1851fd60c14a079a3ef8be1a8dd63d8e521450e65d0b2e92",
+    "start": 48000,
+    "end": 54000,
+    "index": 8
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:31:55.627366+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:32:07.3421122Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes electric resistance changes in MWCNT/epoxy composite plates with cracks under vertical displacements. It shows how crack growth affects resistance, with piez\",\n  \"excerpts\": [\n    {\n      \"quote\": \"When 𝛿𝑥= 0, the greater 𝛿𝑦is, the lower is the electric resistance observed.\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11606446100,
+    "load_duration": 2826255200,
+    "prompt_eval_count": 1902,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2832662000,
+    "eval_count": 96,
+    "eval_duration": 5929666000
+  },
+  "draft": {
+    "summary": "This excerpt describes electric resistance changes in MWCNT/epoxy composite plates with cracks under vertical displacements. It shows how crack growth affects resistance, with piez",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "When 𝛿𝑥= 0, the greater 𝛿𝑦is, the lower is the electric resistance observed.",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:32:07.363957+00:00"
+}

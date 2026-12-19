@@ -1,0 +1,50 @@
+{
+  "started_at": "2026-11-08T15:19:14.211770+00:00",
+  "status": "FAILED_NO_RETRY",
+  "mesh": {
+    "passed": true,
+    "nodes": 4247,
+    "elements": 23808,
+    "all_signed_volumes_positive": true,
+    "all_internal_faces_matched": true,
+    "cell_volume_relative_error": 0.0,
+    "capsule_surface_volume_relative_error": 0.01872036163906199,
+    "mesh_capsule_volume_fraction": 0.09812796383609379,
+    "region_volume_m3": {
+      "1": 2.7539817555184596e-11,
+      "2": 1.76215998321544e-13,
+      "3": 2.8202470393866533e-12
+    },
+    "minimum_element_volume_m3": 1.0954503190465151e-17,
+    "scope": "Conforming piecewise-planar sphere approximation; geometric error reported, not hidden"
+  },
+  "interface": "Native Mechanical APDL batch; no new gRPC listener",
+  "initial_memory_mib": 1024,
+  "cores": 2,
+  "input_sha256": "f78f0dc4a8935fe9f742a780e61c5c273876a2cd19403265937accbc19b409e0",
+  "command": [
+    "C:\\Program Files\\ANSYS Inc\\v261\\ansys\\bin\\winx64\\ANSYS261.exe",
+    "-b",
+    "-smp",
+    "-np",
+    "2",
+    "-m",
+    "1024",
+    "-j",
+    "cube",
+    "-i",
+    "batch.inp",
+    "-o",
+    "solver.out"
+  ],
+  "launcher_pid": 44348,
+  "exit_code": 15,
+  "solver_error_markers": 0,
+  "solver_warning_markers": 6913,
+  "error_category": "RuntimeError",
+  "error": "Actual solver failed; inspect retained output",
+  "finished_at": "2026-11-08T15:25:35.925413+00:00",
+  "elapsed_seconds": 381.71899999998277,
+  "peak_owned_process_rss_bytes": 615792640,
+  "min_observed_free_ram_bytes": 9940361216
+}

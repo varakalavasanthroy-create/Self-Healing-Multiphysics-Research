@@ -1,0 +1,16 @@
+names,passed,failed,incomplete,duration
+testBaselineCorrections/testAllSampleEstimatorAndSamplingThickness,1,0,0,0.2007052
+testBaselineCorrections/testExactWeibullShellGeometry,1,0,0,0.2057795
+testBaselineCorrections/testCharacteristicStressIsNotDeterministicStrength,1,0,0,0.12196
+testBaselineCorrections/testReleaseMaximumIsMultiplicative,1,0,0,0.065059
+testBaselineCorrections/testUnknownPhaseDoesNotBecomeUniversalSolid,1,0,0,0.0645106
+testBaselineCorrections/testDerivedCODMatchesCrackFaceJump,0,1,1,0.0841919
+testBaselineCorrections/testCompleteConfigurationIdentity,1,0,0,0.150332
+testBaselineCorrections/testMissingEvidenceCannotBecomeGreen,1,0,0,0.181645
+testBaselineCorrections/testVolumetricFluxIndependentResistance,1,0,0,0.1606804
+testBaselineCorrections/testIndependentFluxLedgerAndTimeGate,1,0,0,0.4160221
+testBaselineCorrections/testSampledModulusReachesDirectSolver,0,1,1,0.2783726
+testBaselineCorrections/testInvalidDesignIsRejectedWithoutClipping,1,0,0,0.8931675
+testBaselineCorrections/testCoefficientCacheIncludesRequestedGridAndVerification,1,0,0,0.1001269
+testBaselineCorrections/testPhysicalReleaseAndFixedTargetCoverage,0,1,1,0.9192405
+testBaselineCorrections/testFrozenUnchangedModeIElasticityAndSuppliedTransport,1,0,0,0.3365112

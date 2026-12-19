@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "0e554d4dd2f4ee44dcc4b7a893cfeb8388a8530f26673fa106d0a75be15e1717",
+    "chunk_sha256": "0ff579f9ef52254bad303ec18e3e7f0d40b97ca98a7b6a0d70974cdea2c2fd66",
+    "start": 18000,
+    "end": 24000,
+    "index": 3
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:41:27.379291+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:41:42.0110754Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Curing reaction occurs in two stages with higher initial rate; heating rate increases peak temperatures and broadens exothermic peaks. 17.5% BGE gives lowest activation energy (46.\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The reaction order _n_ of the curing process is determined by the type of chemical reaction and the <u>interaction of various reactions. The change in</u> _<u>n</u>_ <u>should反映\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 14521960300,
+    "load_duration": 2797824200,
+    "prompt_eval_count": 2390,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3598789000,
+    "eval_count": 125,
+    "eval_duration": 8108967000
+  },
+  "draft": {
+    "summary": "Curing reaction occurs in two stages with higher initial rate; heating rate increases peak temperatures and broadens exothermic peaks. 17.5% BGE gives lowest activation energy (46.",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "The reaction order _n_ of the curing process is determined by the type of chemical reaction and the <u>interaction of various reactions. The change in</u> _<u>n</u>_ <u>should反映",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:41:42.039459+00:00"
+}

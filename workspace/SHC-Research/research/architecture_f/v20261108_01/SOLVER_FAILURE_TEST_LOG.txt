@@ -1,0 +1,119 @@
+21:21:04.271 | INFO    | Flow run 'silver-grouse' - Beginning flow run 'silver-grouse' for flow 'shc-architecture-f-controlled-native-failure-test'
+21:21:04.276 | INFO    | Flow run 'silver-grouse' - View at http://127.0.0.1:4200/runs/flow-run/7098a4a5-5fcc-4028-938f-784600d77d8b
+21:21:20.531 | ERROR   | Task run 'expect_native_failure-05b' - Task run failed with exception: AttributeError("'TaskRunContext' object has no attribute 'flow_run'")
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1058, in run_context
+    yield self
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1755, in run_task_sync
+    engine.call_task_fn(txn)
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1075, in call_task_fn
+    result = call_with_parameters(self.task.fn, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\utilities\callables\__init__.py", line 404, in call_with_parameters
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\scripts\test_architecture_solver_failure.py", line 25, in expect_native_failure
+    report={'execution_id':'architecture_f_20261108_01','observed_at':utc(),'case_id':case_id,'prefect_run_id':str(get_run_context().flow_run.id),
+                                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\pydantic\main.py", line 1110, in __getattr__
+    raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+AttributeError: 'TaskRunContext' object has no attribute 'flow_run'
+21:21:20.548 | ERROR   | Task run 'expect_native_failure-05b' - Finished in state Failed("Task run encountered an exception AttributeError: 'TaskRunContext' object has no attribute 'flow_run'")
+21:21:21.288 | ERROR   | Flow run 'silver-grouse' - Encountered exception during execution: AttributeError("'TaskRunContext' object has no attribute 'flow_run'")
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flow_engine.py", line 1339, in run_context
+    yield self
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flow_engine.py", line 2133, in run_flow_sync
+    engine.call_flow_fn()
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flow_engine.py", line 1361, in call_flow_fn
+    result = call_with_parameters(self.flow.fn, self.parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\utilities\callables\__init__.py", line 404, in call_with_parameters
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\scripts\test_architecture_solver_failure.py", line 37, in controlled_failure
+    result=expect_native_failure(case);reg.finish(case,'COMPLETED',result);reg.event(case,'controlled_solver_failure','WORKING',{'activity':'EXPECTED_NATIVE_ERROR_DETECTED','physical_result':False});return result
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\tasks.py", line 1240, in __call__
+    return run_task(
+           ^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1988, in run_task
+    return run_task_sync(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1758, in run_task_sync
+    return engine.state if return_type == "state" else engine.result()
+                                                       ^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 622, in result
+    raise self._raised
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1058, in run_context
+    yield self
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1755, in run_task_sync
+    engine.call_task_fn(txn)
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1075, in call_task_fn
+    result = call_with_parameters(self.task.fn, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\utilities\callables\__init__.py", line 404, in call_with_parameters
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\scripts\test_architecture_solver_failure.py", line 25, in expect_native_failure
+    report={'execution_id':'architecture_f_20261108_01','observed_at':utc(),'case_id':case_id,'prefect_run_id':str(get_run_context().flow_run.id),
+                                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\pydantic\main.py", line 1110, in __getattr__
+    raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+AttributeError: 'TaskRunContext' object has no attribute 'flow_run'
+21:21:21.313 | INFO    | Flow run 'silver-grouse' - Finished in state Failed("Flow run encountered an exception: AttributeError: 'TaskRunContext' object has no attribute 'flow_run'")
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\scripts\test_architecture_solver_failure.py", line 40, in <module>
+    if __name__=='__main__':controlled_failure()
+                            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flows.py", line 1887, in __call__
+    return run_flow(
+           ^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flow_engine.py", line 2290, in run_flow
+    ret_val = run_flow_sync(**kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flow_engine.py", line 2135, in run_flow_sync
+    return engine.state if return_type == "state" else engine.result()
+                                                       ^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flow_engine.py", line 788, in result
+    raise self._raised
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flow_engine.py", line 1339, in run_context
+    yield self
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flow_engine.py", line 2133, in run_flow_sync
+    engine.call_flow_fn()
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flow_engine.py", line 1361, in call_flow_fn
+    result = call_with_parameters(self.flow.fn, self.parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\utilities\callables\__init__.py", line 404, in call_with_parameters
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\scripts\test_architecture_solver_failure.py", line 37, in controlled_failure
+    result=expect_native_failure(case);reg.finish(case,'COMPLETED',result);reg.event(case,'controlled_solver_failure','WORKING',{'activity':'EXPECTED_NATIVE_ERROR_DETECTED','physical_result':False});return result
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\tasks.py", line 1240, in __call__
+    return run_task(
+           ^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1988, in run_task
+    return run_task_sync(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1758, in run_task_sync
+    return engine.state if return_type == "state" else engine.result()
+                                                       ^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 622, in result
+    raise self._raised
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1058, in run_context
+    yield self
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1755, in run_task_sync
+    engine.call_task_fn(txn)
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1075, in call_task_fn
+    result = call_with_parameters(self.task.fn, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\utilities\callables\__init__.py", line 404, in call_with_parameters
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\scripts\test_architecture_solver_failure.py", line 25, in expect_native_failure
+    report={'execution_id':'architecture_f_20261108_01','observed_at':utc(),'case_id':case_id,'prefect_run_id':str(get_run_context().flow_run.id),
+                                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\pydantic\main.py", line 1110, in __getattr__
+    raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+AttributeError: 'TaskRunContext' object has no attribute 'flow_run'

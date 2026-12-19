@@ -1,0 +1,219 @@
+[
+  {
+    "figure_id": "S07_crack_mode_stresses",
+    "classification": "CROSS_VERIFIED",
+    "caption": "Mid-thickness adjacent element layer of three actual SOLID185 solutions. E=3.4GPa, nu=0.35; active K=0.4213MPa sqrt(m); exact leading-field displacements on cylinder and ends. Undeformed coordinates; no capsule. Separate signed color scales; element means, not nodal peaks. Numerical benchmarks only.",
+    "execution_id": "v20261109_01",
+    "source_sha256": {
+      "research/advanced_multiphysics/v20261109_01/mechanical/crack_I_2/stress.csv": "836c9f4d38ba029f14a83e623fb835dfccc803a989163c808efaefca31bc5704",
+      "research/advanced_multiphysics/v20261109_01/mechanical/crack_I_2/manifest.json": "a1d90096940c92c3027c0cb35ce5d351f658b2e58022b493f80a01d92cc4ae6d",
+      "research/advanced_multiphysics/v20261109_01/mechanical/crack_I_2/execution.json": "b66aa60c890c4f6d9385a8beaf64c68c4b3794c608c21ac662d1b59bf6c08825",
+      "research/advanced_multiphysics/v20261109_01/mechanical/crack_II_2/stress.csv": "61a858bb960b414ed5a9b5b7e77849c93e57815c4ac9a122c5afd6791df8aec4",
+      "research/advanced_multiphysics/v20261109_01/mechanical/crack_II_2/manifest.json": "5f8dfc4be2fddcc6dbb2a9b98f9309c1d8df7d3fb43994e374d0333aa1bc23f5",
+      "research/advanced_multiphysics/v20261109_01/mechanical/crack_II_2/execution.json": "6eb0c3a606d1779563d2ca746b0bdb3f19a0e88b297cc8713b7aadc4f467589d",
+      "research/advanced_multiphysics/v20261109_01/mechanical/crack_III_2/stress.csv": "c4096e447f94d2b5e2014e8b64dbf6dd7b8928a276d9702f593beedf31beee6a",
+      "research/advanced_multiphysics/v20261109_01/mechanical/crack_III_2/manifest.json": "0096859dfa0818e0b98fc988a4b5b32d3ea39de9a9bb2a58b60ad71e6816744d",
+      "research/advanced_multiphysics/v20261109_01/mechanical/crack_III_2/execution.json": "bb1e823a6a398c80ced212792b5e2dc774d637b18e1c71931de37880a40e649d"
+    },
+    "outputs": [
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S07_crack_mode_stresses.png",
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S07_crack_mode_stresses.svg",
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S07_crack_mode_stresses.tiff"
+    ]
+  },
+  {
+    "figure_id": "S15_structural_refinement",
+    "classification": "CROSS_VERIFIED",
+    "caption": "Three executed mesh levels per pure mode. Relative errors use imposed K, not an experimental target. High axial aspect ratios remain a restriction of the z-invariant fixture; no GCI is asserted.",
+    "execution_id": "v20261109_01",
+    "source_sha256": {
+      "research/advanced_multiphysics/v20261109_01/STRUCTURAL_EXECUTION.json": "04303f4712bf37f2c558509021e0b6fdd98b757c992c7c9cec1560d75510ee47"
+    },
+    "outputs": [
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S15_structural_refinement.png",
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S15_structural_refinement.svg",
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S15_structural_refinement.tiff"
+    ]
+  },
+  {
+    "figure_id": "S12_K_and_J_comparison",
+    "classification": "CROSS_VERIFIED",
+    "caption": "Executed MATLAB and independent Python reductions compared with native CINT interaction-integral K and J. Central crack-front node; contours3-6. These are same-boundary mathematical benchmarks, not experimental validation.",
+    "execution_id": "v20261109_01",
+    "source_sha256": {
+      "research/advanced_multiphysics/v20261109_01/matlab_after/matlab_fracture_comparison.csv": "65eb79b08beb5131a36a51047280ce3cbafe8a839f5153b59c87eb8841214c42",
+      "research/advanced_multiphysics/v20261109_01/STRUCTURAL_EXECUTION.json": "04303f4712bf37f2c558509021e0b6fdd98b757c992c7c9cec1560d75510ee47"
+    },
+    "outputs": [
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S12_K_and_J_comparison.png",
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S12_K_and_J_comparison.svg",
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S12_K_and_J_comparison.tiff"
+    ]
+  },
+  {
+    "figure_id": "S02_S03_S06_intact_shell",
+    "classification": "CROSS_VERIFIED",
+    "caption": "Axisymmetric intact bonded shell, outer radius20.14\u00b5m, inner17.76\u00b5m; E_shell3.12GPa and nu0.37 are conditional fixture inputs. Actual hydrostatic plus deviatoric MAPDL element-mean tensors. Matrix3.4GPa/0.35. Core pressure-volume closure; negative gauge pressure and unknown cavitation limit restrict physical applicability. Deformation scale1; geometry is undeformed.",
+    "execution_id": "v20261109_01",
+    "source_sha256": {
+      "research/advanced_multiphysics/v20261109_01/mechanical/shell_2/manifest.json": "b69a0d0ab2950446b669b70633429f3b6b2eabcbcf5378d4d51c3c73dd86e0ac",
+      "research/advanced_multiphysics/v20261109_01/mechanical/shell_2/hydro_stress.csv": "45101b7754c8ebdea01634080c04586d5b950648ac647b98e02852a4e6b492d0",
+      "research/advanced_multiphysics/v20261109_01/mechanical/shell_2/deviator_stress.csv": "412fb801b0d3fc9acdefc07c13ea2dc727b4bfaa4f177b4e28433710bb1ed912",
+      "research/advanced_multiphysics/v20261109_01/mechanical/shell_2/execution.json": "2b925403f917cd2bc4068047b2601e805d0d5bddbb599ed3808f24a1a371a408"
+    },
+    "outputs": [
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S02_S03_S06_intact_shell.png",
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S02_S03_S06_intact_shell.svg",
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S02_S03_S06_intact_shell.tiff"
+    ]
+  },
+  {
+    "figure_id": "S05_intact_stress",
+    "classification": "CROSS_VERIFIED",
+    "caption": "Same intact conditional benchmark as S06, including surrounding matrix. Actual element means; no stress threshold is used to infer rupture.",
+    "execution_id": "v20261109_01",
+    "source_sha256": {
+      "research/advanced_multiphysics/v20261109_01/mechanical/shell_2/manifest.json": "b69a0d0ab2950446b669b70633429f3b6b2eabcbcf5378d4d51c3c73dd86e0ac",
+      "research/advanced_multiphysics/v20261109_01/mechanical/shell_2/hydro_stress.csv": "45101b7754c8ebdea01634080c04586d5b950648ac647b98e02852a4e6b492d0",
+      "research/advanced_multiphysics/v20261109_01/mechanical/shell_2/deviator_stress.csv": "412fb801b0d3fc9acdefc07c13ea2dc727b4bfaa4f177b4e28433710bb1ed912",
+      "research/advanced_multiphysics/v20261109_01/mechanical/shell_2/execution.json": "2b925403f917cd2bc4068047b2601e805d0d5bddbb599ed3808f24a1a371a408"
+    },
+    "outputs": [
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S05_intact_stress.png",
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S05_intact_stress.svg",
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S05_intact_stress.tiff"
+    ]
+  },
+  {
+    "figure_id": "F03_native_volume_fraction",
+    "classification": "EXECUTED",
+    "caption": "Saved 400x8 finite-volume fields, 10\u00b5m aperture and400\u00b5m length; dt15.625ns, 60deg static contact angle, synthetic rho970kg/m3, viscosity0.004Pa s, surface tension0.032N/m. Reservoir-fed slit, not finite capsule. Spatial refinement FAILED; physical validation NOT_ESTABLISHED. No time interpolation.",
+    "execution_id": "v20261109_01",
+    "source_sha256": {
+      "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/field_0000.npz": "2be0b715f918aeb846df3af4d155268bfde5020d4b008e4049d4b375e718fa9e",
+      "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/field_10880.npz": "74d3d532d6c7ad84c6a80497e308e1ea0bfdad0ce44e1889acddfdcc028d1109",
+      "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/field_21760.npz": "75b2af3b2715721c0e8c1a577d7b64882972b541b93a2461250728bc963d5168",
+      "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/field_32000.npz": "6ed8aec0e24ebdd6133995e02940c87be648a63094f2fd8b8697f07203f1893f",
+      "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/execution.json": "9bfdc2aa7c23f5092836b105da9734c5a0084bf327ff339ecc50f51b47550005"
+    },
+    "outputs": [
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F03_native_volume_fraction.png",
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F03_native_volume_fraction.svg",
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F03_native_volume_fraction.tiff"
+    ]
+  },
+  {
+    "figure_id": "F04_velocity",
+    "classification": "EXECUTED",
+    "caption": "Same synthetic middle-grid Fluent solution and limitations as F03. Native saved cell quantities, no generated field interpolation.",
+    "execution_id": "v20261109_01",
+    "source_sha256": {
+      "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/field_32000.npz": "6ed8aec0e24ebdd6133995e02940c87be648a63094f2fd8b8697f07203f1893f",
+      "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/execution.json": "9bfdc2aa7c23f5092836b105da9734c5a0084bf327ff339ecc50f51b47550005"
+    },
+    "outputs": [
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F04_velocity.png",
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F04_velocity.svg",
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F04_velocity.tiff"
+    ]
+  },
+  {
+    "figure_id": "F05_pressure",
+    "classification": "EXECUTED",
+    "caption": "Same synthetic middle-grid Fluent solution and limitations as F03. Native saved cell quantities, no generated field interpolation.",
+    "execution_id": "v20261109_01",
+    "source_sha256": {
+      "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/field_32000.npz": "6ed8aec0e24ebdd6133995e02940c87be648a63094f2fd8b8697f07203f1893f",
+      "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/execution.json": "9bfdc2aa7c23f5092836b105da9734c5a0084bf327ff339ecc50f51b47550005"
+    },
+    "outputs": [
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F05_pressure.png",
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F05_pressure.svg",
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F05_pressure.tiff"
+    ]
+  },
+  {
+    "figure_id": "F06_F07_F10_front_and_filling",
+    "classification": "EXECUTED",
+    "caption": "Actual native volume-equivalent fronts, with initial100\u00b5m removed to avoid a misleading small relative error. MATLAB uses finite gas resistance. Coarse/middle advances differ materially; fine run diverged. No mesh/time-convergence or capsule-release claim.",
+    "execution_id": "v20261109_01",
+    "source_sha256": {
+      "simulation_capsule_healing/v20261109_01/matlab_analytical/executed_02/analytical.csv": "20d444562cf88184a010b5302cf7bf4440a7cb4d69de26e635157d96734ce7d1",
+      "simulation_capsule_healing/v20261109_01/fluent/common_coarse_03/history.json": "94776a48e1747517e81f145a194487b0e94fb131172cbd13864924a8c4a50146",
+      "simulation_capsule_healing/v20261109_01/fluent/common_coarse_03/comparison.json": "afeb10700efcae60a345ba5749d2b57755c8a8925f0ebb7a31a9f51872534403",
+      "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/history.json": "b65afaf0eb93c91fa84ad7c2f33b7ec7e793bcfb9688931754b0300687a2abe2",
+      "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/comparison.json": "4b42bb11023ee1e2eb533c7735b78eb56828e883d3bc874d843117c2f5ceabf5"
+    },
+    "outputs": [
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F06_F07_F10_front_and_filling.png",
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F06_F07_F10_front_and_filling.svg",
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F06_F07_F10_front_and_filling.tiff"
+    ]
+  },
+  {
+    "figure_id": "F15_F16_refinement_and_balance",
+    "classification": "EXECUTED",
+    "caption": "Final conservation residual uses integrated boundary phase flux and inventory, not raw volume change. Very small mass residual does not compensate for spatial disagreement. Fine-grid divergence retained in report; time-step independence unestablished.",
+    "execution_id": "v20261109_01",
+    "source_sha256": {
+      "simulation_capsule_healing/v20261109_01/fluent/common_coarse_03/history.json": "94776a48e1747517e81f145a194487b0e94fb131172cbd13864924a8c4a50146",
+      "simulation_capsule_healing/v20261109_01/fluent/common_coarse_03/comparison.json": "afeb10700efcae60a345ba5749d2b57755c8a8925f0ebb7a31a9f51872534403",
+      "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/history.json": "b65afaf0eb93c91fa84ad7c2f33b7ec7e793bcfb9688931754b0300687a2abe2",
+      "simulation_capsule_healing/v20261109_01/fluent/common_middle_03/comparison.json": "4b42bb11023ee1e2eb533c7735b78eb56828e883d3bc874d843117c2f5ceabf5"
+    },
+    "outputs": [
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F15_F16_refinement_and_balance.png",
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F15_F16_refinement_and_balance.svg",
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F15_F16_refinement_and_balance.tiff"
+    ]
+  },
+  {
+    "figure_id": "structural_and_fluent_overview",
+    "classification": "EXECUTED",
+    "caption": "Separate actual structural and fluid benchmarks. Geometry, material formulations and time definitions are not coupled. See individual figure provenance and acceptance reports.",
+    "execution_id": "v20261109_01",
+    "source_sha256": {
+      "research/advanced_multiphysics/v20261109_01/figures_v2/S07_crack_mode_stresses.png": "697930d5d380e242ccdfdf580f9954b8b635c5f477a521372c291dc8629cbf02",
+      "research/advanced_multiphysics/v20261109_01/figures_v2/F03_native_volume_fraction.png": "47e60568c8e7cec7ffe914e2ab2af9453cd7f1d2fd23a6a27ce029fe67f9fd78"
+    },
+    "outputs": [
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\structural_and_fluent_overview.png",
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\structural_and_fluent_overview.svg",
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\structural_and_fluent_overview.tiff"
+    ]
+  },
+  {
+    "figure_id": "S03_crack_tip_mesh",
+    "classification": "EXECUTED",
+    "caption": "Actual fine3D Mode I model section. 20736 elements total,24 radial by72 angular by12 axial. Linear prisms at the crack front; no quarter-point singularity. Axially elongated elements restrict applicability to this z-invariant benchmark.",
+    "execution_id": "v20261109_01",
+    "source_sha256": {
+      "research/advanced_multiphysics/v20261109_01/mechanical/crack_I_2/manifest.json": "a1d90096940c92c3027c0cb35ce5d351f658b2e58022b493f80a01d92cc4ae6d",
+      "research/advanced_multiphysics/v20261109_01/mechanical/crack_I_2/execution.json": "b66aa60c890c4f6d9385a8beaf64c68c4b3794c608c21ac662d1b59bf6c08825"
+    },
+    "outputs": [
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S03_crack_tip_mesh.png",
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S03_crack_tip_mesh.svg",
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S03_crack_tip_mesh.tiff"
+    ]
+  },
+  {
+    "figure_id": "S04_boundary_displacements",
+    "classification": "EXECUTED",
+    "caption": "Cylinder radius1mm, depth2mm, fixed initial crack x<0,y=0; z is crack front. Sampled central-plane outer-boundary nodal displacements of solved models; outer cylinder and both ends carry exact analytical displacements. Arrow magnification100, geometry undeformed. ModeIII displacement is genuinely out of plane. No free-end specimen or propagation claim.",
+    "execution_id": "v20261109_01",
+    "source_sha256": {
+      "research/advanced_multiphysics/v20261109_01/mechanical/crack_I_2/manifest.json": "a1d90096940c92c3027c0cb35ce5d351f658b2e58022b493f80a01d92cc4ae6d",
+      "research/advanced_multiphysics/v20261109_01/mechanical/crack_I_2/displacement.csv": "d02154c9978aeb148403920af7850ca1f5353d8398f257cc129fec13a2837f9e",
+      "research/advanced_multiphysics/v20261109_01/mechanical/crack_II_2/manifest.json": "5f8dfc4be2fddcc6dbb2a9b98f9309c1d8df7d3fb43994e374d0333aa1bc23f5",
+      "research/advanced_multiphysics/v20261109_01/mechanical/crack_II_2/displacement.csv": "9c5bb0ef4850e4efae10255c93d1d6b14920d20f71a9335eebbac515302fca41",
+      "research/advanced_multiphysics/v20261109_01/mechanical/crack_III_2/manifest.json": "0096859dfa0818e0b98fc988a4b5b32d3ea39de9a9bb2a58b60ad71e6816744d",
+      "research/advanced_multiphysics/v20261109_01/mechanical/crack_III_2/displacement.csv": "a5b1263edcf9adddc4d287779085a9e331825a83aa26254c80b29d78d7537954"
+    },
+    "outputs": [
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S04_boundary_displacements.png",
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S04_boundary_displacements.svg",
+      "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S04_boundary_displacements.tiff"
+    ]
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "41d792551e8ebd649604c4abc27a5e794e4da5839b752206cc9e68aa432cc632",
+    "chunk_sha256": "5ff49a97d5d9c9d0dba5ed5d24302d823d6e7ebee26ede2bbc2aadbdba0eaec9",
+    "start": 6000,
+    "end": 12000,
+    "index": 1
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:59:35.385532+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:59:45.9256717Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes using synchrotron X-ray micro-CT to study in situ crack healing in epoxy materials with microcapsules. It highlights phase contrast imaging to differentiate \",\n  \"excerpts\": [\n    {\n      \"quote\": \"X-ray CT has enabled the study of crack healing in MAX-phase ceramics\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10430666500,
+    "load_duration": 3089754300,
+    "prompt_eval_count": 1460,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2183408000,
+    "eval_count": 84,
+    "eval_duration": 5140323000
+  },
+  "draft": {
+    "summary": "This excerpt describes using synchrotron X-ray micro-CT to study in situ crack healing in epoxy materials with microcapsules. It highlights phase contrast imaging to differentiate ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "X-ray CT has enabled the study of crack healing in MAX-phase ceramics",
+        "topic": "material",
+        "start_character": 6820,
+        "end_character": 6889,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:59:45.953254+00:00"
+}

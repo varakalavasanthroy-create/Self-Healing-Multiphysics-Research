@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "aefc7b0a95ccf44f82004aaeadf7cc29084a209af24a7d0884f487cff23b008e",
+    "chunk_sha256": "5852b79473e08abcf39a02428276cbe46aca2edb2771919ab419a0644bd7b625",
+    "start": 54000,
+    "end": 60000,
+    "index": 9
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:32:26.910024+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:32:37.9162929Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"The quadratic damage healing model shows partial stiffness recovery depending on rest period length; longer rest periods yield higher stiffness recovery than linear models, with 50\",\n  \"excerpts\": [\n    {\n      \"quote\": \"It can be observed from Fig. 10 that the quadratic damage healing model describes the recovery of the material stiffness.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10902221600,
+    "load_duration": 2848679700,
+    "prompt_eval_count": 1584,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2454464000,
+    "eval_count": 89,
+    "eval_duration": 5587489000
+  },
+  "draft": {
+    "summary": "The quadratic damage healing model shows partial stiffness recovery depending on rest period length; longer rest periods yield higher stiffness recovery than linear models, with 50",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "It can be observed from Fig. 10 that the quadratic damage healing model describes the recovery of the material stiffness.",
+        "topic": "material",
+        "start_character": 56113,
+        "end_character": 56234,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:32:37.939730+00:00"
+}

@@ -1,0 +1,59 @@
+{
+  "started_at": "2026-11-09T03:31:05.173434+00:00",
+  "status": "SOLVED_AWAITING_COMPARISON",
+  "mesh": {
+    "passed": true,
+    "nodes": 21533,
+    "elements": 122880,
+    "all_signed_volumes_positive": true,
+    "all_internal_faces_matched": true,
+    "cell_volume_relative_error": 0.0,
+    "capsule_surface_volume_relative_error": 0.004742270304384122,
+    "mesh_capsule_volume_fraction": 0.09952577296956157,
+    "region_volume_m3": {
+      "1": 2.7497133663269722e-11,
+      "2": 1.7872615263727417e-13,
+      "3": 2.8604207769858035e-12
+    },
+    "minimum_element_volume_m3": 1.268741894940917e-18,
+    "scope": "Conforming piecewise-planar sphere approximation; geometric error reported, not hidden"
+  },
+  "interface": "Native Mechanical APDL batch; no new gRPC listener",
+  "initial_memory_mib": 1024,
+  "cores": 2,
+  "input_sha256": "21275b22e6d4b9a1a8f8cdb70d048ac5c762f7ae07e3868feec246cb3c700783",
+  "command": [
+    "C:\\Program Files\\ANSYS Inc\\v261\\ansys\\bin\\winx64\\ANSYS261.exe",
+    "-b",
+    "-smp",
+    "-np",
+    "2",
+    "-m",
+    "1024",
+    "-j",
+    "cube",
+    "-i",
+    "batch.inp",
+    "-o",
+    "solver.out"
+  ],
+  "launcher_pid": 18560,
+  "exit_code": 0,
+  "solver_error_markers": 0,
+  "solver_warning_markers": 57033,
+  "dpf": {
+    "status": "EXTRACTED_ACTUAL_RST",
+    "nodes": 21533,
+    "elements": 122880,
+    "unit": "m",
+    "stress_unit": "Pa",
+    "energy_source": "Native stiffness_matrix_energy field, J",
+    "stress_reduction": "Arithmetic average of four elemental-nodal stresses for each reviewed linear tetrahedron; constant-strain patch only",
+    "max_displacement_norm_m": 1.7437868270835673e-08,
+    "rst_sha256": "f112f1f2eefd741784077cafeacee422f97561b96313fa94197cf92d077b8967"
+  },
+  "finished_at": "2026-11-09T03:31:40.885890+00:00",
+  "elapsed_seconds": 35.687000000005355,
+  "peak_owned_process_rss_bytes": 1497366528,
+  "min_observed_free_ram_bytes": 8818688000
+}

@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "64136e7cbb8f4f30ec7fd38dc2184ad5f6a87d661588d3ee0beeaea73055350b",
+    "chunk_sha256": "b6f5ac5c5893d31e02d44eb8926791d70a8a7a0ae2f765b0698bdcda5049a862",
+    "start": 6000,
+    "end": 12000,
+    "index": 1
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:00:47.819769+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:00:58.494268Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes self-healing of fatigue cracks in epoxy resin using microcapsules and catalyst. Healing efficiency was measured via fatigue life extension, with successful '\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Healing efficiency was defined by the fatigue life-extension,\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10552922000,
+    "load_duration": 3098872700,
+    "prompt_eval_count": 1592,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2434007000,
+    "eval_count": 80,
+    "eval_duration": 5002215000
+  },
+  "draft": {
+    "summary": "This excerpt describes self-healing of fatigue cracks in epoxy resin using microcapsules and catalyst. Healing efficiency was measured via fatigue life extension, with successful '",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Healing efficiency was defined by the fatigue life-extension,",
+        "topic": "mechanics",
+        "start_character": 6571,
+        "end_character": 6632,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:00:58.529442+00:00"
+}

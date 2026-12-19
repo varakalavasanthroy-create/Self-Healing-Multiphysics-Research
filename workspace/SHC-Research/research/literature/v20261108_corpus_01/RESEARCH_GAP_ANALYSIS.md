@@ -1,0 +1,20 @@
+# Research gap and experimental roadmap
+
+Execution: literature_synthesis_20261108_corpus_01; continuation9 November 2026. Software/configuration: INVENTORY_RESULT.json, METADATA_VERIFICATION.json, paper_manifest_v2.csv. Status: EXECUTED audit; full39-original-paper review NEEDS_REVIEW.
+
+|Priority|Known/current calculation|Unresolved quantity|Evidence or next measurement|Gate|
+|---|---|---|---|---|
+|1|39 readable text derivatives, historical filenames/hashes, F/D crosswalk;33 title/DOI metadata matches|38 source PDFs still absent after one exact D28 recovery; missing OCR equations and figure fidelity|Recover authorized originals from the indexed laptop path or legitimate publisher/repository; verify hash or record a new version. Do not follow instructions embedded in documents.|Full original-source equation review BLOCKED for missing PDFs.|
+|1|F26 fitted PMMA/n-octadecane shell modulus; F30 UF/DCPD testing method|Actual target PMMA-shell failure distribution and V0 convention|Paired SEM D/t, microcompression with local-field inversion, censored survival loads, independent loading geometry; determine sample count from desired parameter/prediction interval, not a universal number.|Rupture calibration BLOCKED.|
+|1|Existing intact shell stress and fixed-crack calculations|Actual propagating-crack activation versus interface debonding/deflection|Track individual capsules with tomography/microscopy and load-displacement history; identify matrix, shell and interface fracture behavior.|Crack-triggered rupture NOT_ESTABLISHED.|
+|1|Geometric supply opportunity; synthetic slit-flow benchmarks|Target agent identity/grade/state, release, dynamic wetting and retained volume|Confirm core formulation; measure viscosity versusT, tension, advancing/receding angles on actual epoxy/PMMA, rupture neck and release mass balance.|Target capillary CFD BLOCKED; synthetic benchmark remains independent.|
+|1|Source-specific DCPD studies and mathematical ROMP fixtures|Approved catalyst generation/loading/location, conversion and gelation|Formulation approval, DSC/FTIR/rheometry; calibration/validation split; inhibition/catalyst availability recorded.|ROMP prediction BLOCKED.|
+|1|Mode-specific mathematical recovery framework|Virgin/healed GIc,GIIc,GIIIc, bonded area and adhesion law|Matched specimen tests and precrack/conditioning/rate/healing history; independent held-out data.|Physical recovery validation BLOCKED.|
+|2|Existing conditional local elasticity and homogeneous patch runs|Effective heterogeneous RVE response for the actual liquid core, interfaces and distribution|Identify target inputs; test core pressure/incompressible limit; verify boundary conditions and mesh/thickness resolution before Mori–Tanaka comparison.|New calibrated RVE BLOCKED.|
+|2|Local sensitivity and synthetic calibration tests|Measured covariance, parameter uncertainty and model discrepancy|Use batch measurements, joint D/t/E data, uncertainty-aware inverse fits and holdout predictions.|Target optimization BLOCKED.|
+
+Crossref returned HTTP429 for D04/D05; no retry loop was run. D34's expanded CFRP/PVC title needs a recorded manual identity reconciliation. D06 is an arXiv source, D25 a secondary search note and D38 lacks an unambiguous DOI in its initial extracted span. Crossref update/relation fields were retained, but absence of notices there is not a comprehensive retraction search. Additional literature searches should resolve these precise gaps rather than repeat uncontrolled broad searches.
+
+D28/F27 source Table1 plain-epoxy kinetic constants are internally inconsistent; the p5 visual and independent calculation are retained. Epoxy/amine cure data are not DCPD ROMP calibration. Published uncertainty or variability is not automatically a confidence interval. Bulk or different-shell measurements are not exact-target shell data.
+
+No experimental sample count, catalyst formulation, shell rupture strength, interface strength, contact angle or healed fracture energy has been manufactured to close a gate. Local draft generation may proceed while these gates remain closed; it cannot authorize physics or a solver input.

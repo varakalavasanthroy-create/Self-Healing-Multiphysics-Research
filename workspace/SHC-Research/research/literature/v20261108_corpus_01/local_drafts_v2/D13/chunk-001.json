@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "9f80ba1d63a472fe1fed9ebc70a9c6bcca53f27463945d52bfc1683ca4bd6a7b",
+    "chunk_sha256": "d20eef4348d767a85a57dd9c5fa3d22565f1a58535e9a26a60695894ed5f371c",
+    "start": 6000,
+    "end": 12000,
+    "index": 1
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:48:19.148226+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:48:30.7370053Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This research explores self-healing epoxy resin composites using microcapsules for physical damage repair, analyzing scratch, cross-section, electric tree, and breakdown tests. It\",\n  \"excerpts\": [\n    {\n      \"quote\": \"electrical tree damage in polymers [24]. However, this method requires the stimulation of an external magnetic field, which belongs to the inductive repair system.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11474813800,
+    "load_duration": 2800286100,
+    "prompt_eval_count": 1547,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2380405000,
+    "eval_count": 103,
+    "eval_duration": 6277121000
+  },
+  "draft": {
+    "summary": "This research explores self-healing epoxy resin composites using microcapsules for physical damage repair, analyzing scratch, cross-section, electric tree, and breakdown tests. It",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "electrical tree damage in polymers [24]. However, this method requires the stimulation of an external magnetic field, which belongs to the inductive repair system.",
+        "topic": "material",
+        "start_character": 6000,
+        "end_character": 6163,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:48:30.762098+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "9f80ba1d63a472fe1fed9ebc70a9c6bcca53f27463945d52bfc1683ca4bd6a7b",
+    "chunk_sha256": "5bd4d324dec0b939cc3a2eaf6af4c4629017fda17bd49d4799d46f83bfabc70a",
+    "start": 18000,
+    "end": 24000,
+    "index": 3
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:48:42.546017+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:48:53.3075375Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Epoxy resin lacks self-healing for scratches; heating has minimal impact. Composite with catalyst shows 70-100% repair via microcapsule reaction forming PDCPD.\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The scratch could cause physical structural damage to epoxy resin insulating material.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10658237900,
+    "load_duration": 2809572700,
+    "prompt_eval_count": 1702,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2603786000,
+    "eval_count": 86,
+    "eval_duration": 5227203000
+  },
+  "draft": {
+    "summary": "Epoxy resin lacks self-healing for scratches; heating has minimal impact. Composite with catalyst shows 70-100% repair via microcapsule reaction forming PDCPD.",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The scratch could cause physical structural damage to epoxy resin insulating material.",
+        "topic": "material",
+        "start_character": 18088,
+        "end_character": 18174,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:48:53.336320+00:00"
+}

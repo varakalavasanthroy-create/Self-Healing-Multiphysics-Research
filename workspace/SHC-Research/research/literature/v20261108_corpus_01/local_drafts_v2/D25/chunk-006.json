@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "21fa26652151dc1951ba13b49834c443a956941a867952b85f4ce313a1214e43",
+    "chunk_sha256": "b1f73d98a06757479db36d3f6e9c43aaa58157a34b420fbaca3790f6ed84e979",
+    "start": 36000,
+    "end": 39599,
+    "index": 6
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:11:01.776856+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:11:12.1624967Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 29 research papers focusing on microcapsule mechanics, self-healing materials, epoxy resins, and curing kinetics, with emphasis on quasi-static compressive tests\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Quasi-static Compressive Properties and The Effect of Liquid Core\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10277980100,
+    "load_duration": 3116340800,
+    "prompt_eval_count": 1419,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2129487000,
+    "eval_count": 85,
+    "eval_duration": 5017883000
+  },
+  "draft": {
+    "summary": "This excerpt lists 29 research papers focusing on microcapsule mechanics, self-healing materials, epoxy resins, and curing kinetics, with emphasis on quasi-static compressive tests",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Quasi-static Compressive Properties and The Effect of Liquid Core",
+        "topic": "mechanics",
+        "start_character": 36012,
+        "end_character": 36077,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:11:12.195797+00:00"
+}

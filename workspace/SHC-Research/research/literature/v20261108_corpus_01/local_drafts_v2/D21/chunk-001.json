@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "5e78eeeb78b5e35f9051f403307803435227607297f6e6b1023a02c0f79db415",
+    "chunk_sha256": "7c96f3e4ded9936a967c6335df3d280689295d25689a38889f7112041adb8952",
+    "start": 6000,
+    "end": 12000,
+    "index": 1
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:03:06.673183+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:03:19.4952429Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"TDCB fracture specimens with epoxy resin were tested to determine geometric constant m (0.6 mm⁻¹) and fracture toughness (0.55 MPa m¹/²). Side grooves at 45° internal angle ensure \",\n  \"excerpts\": [\n    {\n      \"quote\": \"0.6 mm -1. This experimental value ofm is in excellent agreement with the value predicted by the finite element method (FEM). 28\",\n      \"topic\": \"geometry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12690722600,
+    "load_duration": 3094132200,
+    "prompt_eval_count": 1524,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2227616000,
+    "eval_count": 120,
+    "eval_duration": 7351199000
+  },
+  "draft": {
+    "summary": "TDCB fracture specimens with epoxy resin were tested to determine geometric constant m (0.6 mm⁻¹) and fracture toughness (0.55 MPa m¹/²). Side grooves at 45° internal angle ensure ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "0.6 mm -1. This experimental value ofm is in excellent agreement with the value predicted by the finite element method (FEM). 28",
+        "topic": "geometry",
+        "start_character": 8303,
+        "end_character": 8431,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:03:19.523680+00:00"
+}

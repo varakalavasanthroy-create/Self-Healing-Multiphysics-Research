@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "4caf8ec70174b82f847e2864138bbdf3bcfa8a465c6b70001b77ddaa98e1d641",
+    "chunk_sha256": "52ade550d6531908614ede267621b4a2fdd1423b168aa022b7ed3a077c217e95",
+    "start": 12000,
+    "end": 18000,
+    "index": 2
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:15:58.558435+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:16:10.5136499Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Linear fitting with 1/T as independent variable established functional relationship between ln n and T for epoxy resin chemical rheological model, showing high consistency with Fig\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The developed chemical rheological model for the epoxy resin provides a theoretical basis for defining the processing temperature window and constraining the processing time during\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11858271900,
+    "load_duration": 2593402900,
+    "prompt_eval_count": 2127,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3214638000,
+    "eval_count": 95,
+    "eval_duration": 6033269000
+  },
+  "draft": {
+    "summary": "Linear fitting with 1/T as independent variable established functional relationship between ln n and T for epoxy resin chemical rheological model, showing high consistency with Fig",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The developed chemical rheological model for the epoxy resin provides a theoretical basis for defining the processing temperature window and constraining the processing time during",
+        "topic": "chemistry",
+        "start_character": 12944,
+        "end_character": 13124,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:16:10.537374+00:00"
+}

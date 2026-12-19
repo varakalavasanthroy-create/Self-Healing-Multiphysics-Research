@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "d5d87fb8e3e3301ff37a16225eb252ceaff753919c9689a2d03325a9cab91aef",
+    "chunk_sha256": "e3e096e15659143d180f4178f78f54842854667e0b69e410dd7bd14d3b02e35f",
+    "start": 42000,
+    "end": 48000,
+    "index": 7
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:34:56.489279+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:35:08.2221233Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes crack predictions in composite laminates after fatigue cycling, showing matrix crack patterns at interfaces with varying orientations. Outer interfaces show \",\n  \"excerpts\": [\n    {\n      \"quote\": \"At the outer 60◦/90◦and 90◦/-60◦interfaces the x-ray CT image reveals short matrix crack patterns which appear to form approximately 300 bands.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11617638500,
+    "load_duration": 2797087700,
+    "prompt_eval_count": 1664,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2487813000,
+    "eval_count": 104,
+    "eval_duration": 6319179000
+  },
+  "draft": {
+    "summary": "This excerpt describes crack predictions in composite laminates after fatigue cycling, showing matrix crack patterns at interfaces with varying orientations. Outer interfaces show ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "At the outer 60◦/90◦and 90◦/-60◦interfaces the x-ray CT image reveals short matrix crack patterns which appear to form approximately 300 bands.",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:35:08.255669+00:00"
+}

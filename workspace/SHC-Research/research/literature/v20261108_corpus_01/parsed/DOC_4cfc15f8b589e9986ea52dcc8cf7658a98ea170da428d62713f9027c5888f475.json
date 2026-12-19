@@ -1,0 +1,61 @@
+{
+  "kind": "PDF",
+  "page_count": 5,
+  "pages": [
+    {
+      "page": 1,
+      "text": "1.Download the package from website which you want to install then right click on the package\nselect EXTRACT ALL.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n2. Go to the extracted folder.\n\nRun setup.exe as Administrator (Right-click → Run as administrator).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n3.  Click Install ANSYS Products, Then Accept the License Agreement.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "text_sha256": "6befd34036aa79f95a284361b58b0897a8e7b1af68e7deb6d5c4cdfa7d829eca",
+      "evidence_status": "UNREVIEWED_MACHINE_EXTRACTION",
+      "equations": "NOT_SEMANTICALLY_VERIFIED",
+      "tables": "Layout-preserved candidates only; cells/units require review"
+    },
+    {
+      "page": 2,
+      "text": "4. After completing the installation open Ansys Licensing settings 2025R1 as administrator\n\n(Right-click → Run as administrator).\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n5. After opening the settings fill the required details as shown in below images, then click on save\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "text_sha256": "3a6c78c828f74ff797759e86a92ee9e4b56260f134cfe909cef2e0c33d11b23c",
+      "evidence_status": "UNREVIEWED_MACHINE_EXTRACTION",
+      "equations": "NOT_SEMANTICALLY_VERIFIED",
+      "tables": "Layout-preserved candidates only; cells/units require review"
+    },
+    {
+      "page": 3,
+      "text": "6. Check the license related information as shown in below images.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n7. If you find any error when you open “Features in use” as shown in below image, then map the above\ngiven ip address to hostname as given in steps below.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "text_sha256": "cfb3070df5804cdafce19a0098141b00d94e593a33740b51fd8f6890c97d3eb4",
+      "evidence_status": "UNREVIEWED_MACHINE_EXTRACTION",
+      "equations": "NOT_SEMANTICALLY_VERIFIED",
+      "tables": "Layout-preserved candidates only; cells/units require review"
+    },
+    {
+      "page": 4,
+      "text": "8. Steps to map the ip address to hostname.\n\nStep 1: Open Notepad as Administrator\n\n     1.   Click on Start (Windows icon).\n     2.   Type notepad in the search bar.\n     3.   Right-click on Notepad and select Run as administrator.\n\n\n\nStep 2: Open the Hosts File\n\n     1.   In Notepad, click File > Open.\n     2.   Navigate to:C:\\Windows\\System32\\drivers\\etc\n     3.   In the bottom right corner, change from Text Documents to All Files.\n     4.   Select the file named hosts and click Open.\n\n\n\nStep 3: Add the IP Address and Hostname\n\nAt the bottom of the file, add a new line in this format:\n\n172.20.0.165   ansys-virtual-machine\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nStep 4: Save the File\n\n     1.   Click File > Save.\n     2.   Close Notepad.",
+      "text_sha256": "35ac351d04495a67d6dd40c0ddf38c6c5350fe7630dbd46a9fac6df8c1146491",
+      "evidence_status": "UNREVIEWED_MACHINE_EXTRACTION",
+      "equations": "NOT_SEMANTICALLY_VERIFIED",
+      "tables": "Layout-preserved candidates only; cells/units require review"
+    },
+    {
+      "page": 5,
+      "text": "Step 5: Test It\n\nOpen Command Prompt and type:\n\nping ansys-virtual-machine\n\n\n",
+      "text_sha256": "d8346934e0db66061c748ea62feeecd1993ca80b6ae0d80535844e2bd3837518",
+      "evidence_status": "UNREVIEWED_MACHINE_EXTRACTION",
+      "equations": "NOT_SEMANTICALLY_VERIFIED",
+      "tables": "Layout-preserved candidates only; cells/units require review"
+    }
+  ],
+  "doi_candidates": [],
+  "doi_status": "CANDIDATES_NOT_VERIFIED",
+  "status": "EXTRACTED_REQUIRES_SCIENTIFIC_REVIEW",
+  "scope": "Text/layout extraction only; scanned pages require OCR, equations and tables require verification",
+  "metadata": {
+    "/Author": "User",
+    "/CreationDate": "D:20250423084702Z",
+    "/Creator": "Microsoft® Word 2019",
+    "/ModDate": "D:20250423084705Z",
+    "/Producer": "Adobe PDF Services"
+  },
+  "low_text_pages": [
+    5
+  ],
+  "scan_status": "POSSIBLE_SCANNED_PAGES"
+}

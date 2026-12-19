@@ -1,0 +1,32 @@
+{
+  "execution_id": "evidence_workflow_20261108_01",
+  "utc": "2026-11-07T19:21:36.167440+00:00",
+  "before": {
+    "id": "7c6a0210-8dd5-469b-93b0-811237492521",
+    "created": "2026-11-06T09:56:45.865840Z",
+    "updated": "2026-11-06T18:36:41.881000Z",
+    "active": true,
+    "name": "shc-heavy-solver",
+    "limit": 1,
+    "active_slots": 1,
+    "slot_decay_per_second": 0.0
+  },
+  "repair": {
+    "active_slots": 0
+  },
+  "proof": {
+    "other_running_flows": 0,
+    "engineering_processes": 0,
+    "both_os_locks_free": true
+  },
+  "after": {
+    "id": "7c6a0210-8dd5-469b-93b0-811237492521",
+    "created": "2026-11-06T09:56:45.865840Z",
+    "updated": "2026-11-07T19:21:36.167000Z",
+    "active": true,
+    "name": "shc-heavy-solver",
+    "limit": 1,
+    "active_slots": 0,
+    "slot_decay_per_second": 0.0
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "aecb7ae54de81c26072b3d35db3a830e99c4b2f33ac0f9a04820ecdef0be4888",
+    "chunk_sha256": "c15f11f6d349ae2aa22c2c09a1d24397378eeb300196496094a89bd0fcab1459",
+    "start": 0,
+    "end": 6000,
+    "index": 0
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:26:28.430384+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:26:40.3035212Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt discusses a study on enhancing mode II interfacial fracture toughness and self-healing efficiency in carbon fiber reinforced polymer/polyvinyl chloride foam composite.\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The results demonstrate that the SHAFs containing 18.75 wt% microcapsules lead to a remarkable 103.95% improvement in mode II interfacial fracture toughness compared to\",\n      \"topic\": \"transport\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11784131900,
+    "load_duration": 2765291100,
+    "prompt_eval_count": 1530,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2256561000,
+    "eval_count": 112,
+    "eval_duration": 6744441000
+  },
+  "draft": {
+    "summary": "This excerpt discusses a study on enhancing mode II interfacial fracture toughness and self-healing efficiency in carbon fiber reinforced polymer/polyvinyl chloride foam composite.",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "The results demonstrate that the SHAFs containing 18.75 wt% microcapsules lead to a remarkable 103.95% improvement in mode II interfacial fracture toughness compared to",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:26:40.330189+00:00"
+}

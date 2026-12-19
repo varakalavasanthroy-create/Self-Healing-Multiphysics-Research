@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "28d810ddb13930edc39ec9904db9d7cb5930c52fd0f5312d294c6fd395fefe11",
+    "chunk_sha256": "49a254bf4c9f7723793e3a99429313f0bb73a1592e385efd3beae27c3834be61",
+    "start": 132000,
+    "end": 137909,
+    "index": 22
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:26:16.304145+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:26:28.3894427Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 27 research papers on self-healing concrete and related materials, focusing on microencapsulated systems, bacterial spores, and electrochemical methods for crack\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Self-healing concrete by use of microencapsulated bacterial spores\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11981109100,
+    "load_duration": 2757741800,
+    "prompt_eval_count": 2458,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3720960000,
+    "eval_count": 87,
+    "eval_duration": 5490624000
+  },
+  "draft": {
+    "summary": "This excerpt lists 27 research papers on self-healing concrete and related materials, focusing on microencapsulated systems, bacterial spores, and electrochemical methods for crack",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Self-healing concrete by use of microencapsulated bacterial spores",
+        "topic": "chemistry",
+        "start_character": 132149,
+        "end_character": 132215,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:26:28.417527+00:00"
+}

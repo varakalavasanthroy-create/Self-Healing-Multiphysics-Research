@@ -1,0 +1,56 @@
+{
+  "execution_id": "image_driven_20261108_01",
+  "date": "2026-11-08T17:42:10.026497+00:00",
+  "input_source": "Existing verification_parameters.json and historical density1e12/m3; user approved existing dimensions",
+  "diameter_m": 4.028e-05,
+  "shell_thickness_m": 2.380000000000001e-06,
+  "inner_radius_m": 1.776e-05,
+  "number_density_m3": 1000000000000.0,
+  "capsule_centres_m": [
+    [
+      -0.0002000000000000001,
+      -2.500000000000001e-05,
+      0
+    ],
+    [
+      -0.00010000000000000005,
+      2.500000000000001e-05,
+      0
+    ],
+    [
+      0.0,
+      -2.500000000000001e-05,
+      0
+    ],
+    [
+      0.00010000000000000005,
+      2.500000000000001e-05,
+      0
+    ],
+    [
+      0.0002000000000000001,
+      -2.500000000000001e-05,
+      0
+    ]
+  ],
+  "box_dimensions_m": [
+    0.0005000000000000002,
+    0.0002000000000000001,
+    5.000000000000002e-05
+  ],
+  "capsule_volume_fraction": 0.03421897590401635,
+  "crack_initial_line_m": [
+    [
+      -0.0002500000000000001,
+      -2.500000000000001e-05,
+      0
+    ],
+    [
+      -0.0002201400000000001,
+      -2.500000000000001e-05,
+      0
+    ]
+  ],
+  "geometry_checks": "Positive core; all five capsules fit without overlap; density and SI volume-fraction checks passed",
+  "limitations": "Derived illustrative five-capsule ROI and constructed positions, not measured specimen dimensions or digitization. Zero-width crack line does not define a rupture opening. Not mesh/solver validated."
+}

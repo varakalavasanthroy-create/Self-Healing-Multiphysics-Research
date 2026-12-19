@@ -1,0 +1,47 @@
+{
+  "root_relative_source": "ACTUAL_CAPSULE_SHELL_FRACTURE/v01/20_validation/UPDATED_240_CASE_REGISTRY.csv",
+  "sha256": "ce6951fa6debd727936a77cdff116b1b76745c411532f6796a4a3d47aaf7dea3",
+  "case_count": 240,
+  "geometry_definition_hashes": 7,
+  "structural_execution": {
+    "CONDITIONAL_SOLVED": 4,
+    "NOT_EXECUTED": 236
+  },
+  "case_status": {
+    "BLOCKED_MISSING_RUPTURE": 2,
+    "BLOCKED_INVALID_CONTACT": 2,
+    "BLOCKED_BASELINE_FRACTURE_QUALIFICATION": 236
+  },
+  "conditionally_executed_ids": [
+    "G01_C01_M1",
+    "G01_C01_M2",
+    "G01_C01_M3",
+    "G01_C01_M4"
+  ],
+  "field_counts": {
+    "capsule_fracture_qualification": {
+      "BLOCKED": 240
+    },
+    "capsule_breach_rupture": {
+      "NOT_DEMONSTRATED": 240
+    },
+    "hydraulic_connection": {
+      "NOT_DEMONSTRATED": 240
+    },
+    "Fluent_admission": {
+      "BLOCKED": 240
+    },
+    "CFD_completion": {
+      "NOT_EXECUTED": 240
+    },
+    "cure_model_qualification": {
+      "BLOCKED_MISSING_FORMULATION_CALIBRATION": 240
+    },
+    "mechanical_recovery": {
+      "BLOCKED_MISSING_CALIBRATION": 240
+    },
+    "experimental_validation": {
+      "PENDING_EXPERIMENTAL_EVIDENCE": 240
+    }
+  }
+}

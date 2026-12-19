@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "dc687324f91020e7035128fbdb4d60fdc2bb238485e7c34c6dab21c25e3bf6be",
+    "chunk_sha256": "16a8d886a4e1a9d7429b1398b371d5fba8da35f472a2d58961f2dc8bb3967154",
+    "start": 24000,
+    "end": 30000,
+    "index": 4
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:38:33.545499+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:38:44.3692211Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Peridynamic (PD) simulations capture PMMA crack branching patterns observed in experiments, while CZM and XFEM fail to predict small branches. PD shows earliest crack initiation (~\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The crack propagation pattern over time is shown in Figs. 11 a-f.\",\n      \"topic\": \"transport\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10715369800,
+    "load_duration": 2776673300,
+    "prompt_eval_count": 1639,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2482498000,
+    "eval_count": 91,
+    "eval_duration": 5444688000
+  },
+  "draft": {
+    "summary": "Peridynamic (PD) simulations capture PMMA crack branching patterns observed in experiments, while CZM and XFEM fail to predict small branches. PD shows earliest crack initiation (~",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "The crack propagation pattern over time is shown in Figs. 11 a-f.",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:38:44.395775+00:00"
+}

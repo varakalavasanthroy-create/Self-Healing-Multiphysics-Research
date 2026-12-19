@@ -1,0 +1,36 @@
+{
+  "title": "Verification of stationary fracture and sealed-cavity work in a microcapsule-based epoxy composite",
+  "markdown": "mechanics_manuscript.md",
+  "docx": "mechanics_manuscript.docx",
+  "markdown_sha256": "b394c70d8bfb8150c01c05b7fe6493038521dfb5eb01d009d3c342507514bf4b",
+  "figures": [
+    {
+      "figure": 1,
+      "source": "../ACTUAL_CAPSULE_SHELL_FRACTURE/v01/13_matlab_comparison/GEOMETRY_A_MATLAB_ANGULAR_STRESSES.png",
+      "caption": "MATLAB angular PMMA stress fields in the intact 40.28 µm Geometry A benchmark. Solid and dashed traces denote inner and outer surfaces. The archived ANSYS comparison applies to the upper virtual Mode I case.",
+      "bytes": 302492,
+      "sha256": "c073fdddc5e839992fe4e7b6e3221a783a8a041f7c3be3a1847517eb6a60ed2d"
+    },
+    {
+      "figure": 2,
+      "source": "../multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_NATIVE_CONTOURS.png",
+      "caption": "V11 prospective epoxy-strip response at 50 nm support separation. Facet colours show mean values reconstructed from native displacements. Lower panels compare the sealed pressure response and peak normal traction at the saved load states.",
+      "bytes": 739435,
+      "sha256": "835db9b00c505499e9cb882ba1cd0424b85b046bfaf474af67ca492c727dfb06"
+    },
+    {
+      "figure": 3,
+      "source": "../ACTUAL_CAPSULE_SHELL_FRACTURE/v01/05_cohesive_verification/PMMA_MODE_I_COUPON/INTER204_NATIVE_TRACTION_SEPARATION.png",
+      "caption": "Bilinear pure-opening envelope, native reaction-derived traction and unloading response in the standalone PMMA constitutive coupon.",
+      "bytes": 140486,
+      "sha256": "f5c84d4ca093f9396a96d3fd6a5f75994302b3f94d3ae6df8eb1684e0bfb6c95"
+    },
+    {
+      "figure": 4,
+      "source": "figures/mechanics_sealed_slit.png",
+      "caption": "The sign-corrected sealed-slit run. Native pressure and work follow the reference. The reported volume residual lies on the single-precision rounding scale and exceeds the frozen tolerance.",
+      "bytes": 232539,
+      "sha256": "82c2bf76cf01b7915c8fafd8dd7c2802c3d86ec9ff9b655182183e3a28d961e3"
+    }
+  ]
+}

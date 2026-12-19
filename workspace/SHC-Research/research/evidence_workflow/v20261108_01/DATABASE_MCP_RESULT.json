@@ -1,0 +1,185 @@
+{
+  "protocol": "2025-11-25",
+  "tools": [
+    "retrieve_research_evidence"
+  ],
+  "schemas": [
+    {
+      "name": "retrieve_research_evidence",
+      "title": null,
+      "description": "Return original supporting quotes, locations, DOI and verified source hashes.",
+      "inputSchema": {
+        "properties": {
+          "query": {
+            "title": "Query",
+            "type": "string"
+          },
+          "limit": {
+            "default": 5,
+            "title": "Limit",
+            "type": "integer"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "type": "object",
+        "title": "retrieve_research_evidenceArguments"
+      },
+      "execution": null,
+      "outputSchema": {
+        "properties": {
+          "result": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "title": "Result",
+            "type": "array"
+          }
+        },
+        "required": [
+          "result"
+        ],
+        "type": "object",
+        "title": "retrieve_research_evidenceOutput"
+      },
+      "icons": null,
+      "annotations": {
+        "title": null,
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      },
+      "_meta": null
+    }
+  ],
+  "call": {
+    "_meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"fact\": {\n    \"composition\": \"UF shell / EPON862 dissolved in ethyl phenylacetate; EPON828/DETA matrix\",\n    \"conditions\": \"Segmented CT capsule population; reported SD61um; study-specific morphology\",\n    \"confidence\": \"MODERATE\",\n    \"equation\": null,\n    \"evidence_type\": \"MEASURED\",\n    \"fact_id\": \"MCD_D_CAPSULE_MEAN_V1\",\n    \"location\": {\n      \"figure_table_equation\": null,\n      \"page\": null,\n      \"passage_id\": \"BioC document0 passages[22], offset19762\",\n      \"quote\": \"average microcapsule diameter was 155\u2009\u00b5m\",\n      \"section\": \"Methods / Materials\"\n    },\n    \"paper_id\": \"MCDONALD2019\",\n    \"property_name\": \"Published CT-measured mean capsule diameter\",\n    \"target_transfer\": \"NOT_APPROVED\",\n    \"uncertainty\": \"Published diameter SD61um; sample count and mean confidence interval not established\",\n    \"unit\": \"m\",\n    \"value\": 0.000155\n  },\n  \"paper\": {\n    \"authorized_access\": \"OPEN_ACCESS\",\n    \"authors\": [\n      \"S. A. McDonald\",\n      \"S. B. Coban\",\n      \"N. R. Sottos\",\n      \"P. J. Withers\"\n    ],\n    \"doi\": \"10.1038/s41598-019-54242-7\",\n    \"extracted_text_path\": null,\n    \"extracted_text_sha256\": null,\n    \"full_text_format\": \"BIOC_JSON\",\n    \"full_text_path\": \"research/evidence_workflow/v20261108_01/sources/mcdonald2019_bioc.json\",\n    \"limitations\": \"Mechanism and measurement-method comparator; not PMMA/DCPD calibration. License: CC BY 4.0\",\n    \"material_system\": \"UF shell; EPON862/EPA resin/solvent core; EPON828/DETA matrix\",\n    \"metadata_verified_url\": \"https://api.crossref.org/works/10.1038%2Fs41598-019-54242-7\",\n    \"paper_id\": \"MCDONALD2019\",\n    \"publication\": \"Scientific Reports 9 (2019), 17773\",\n    \"sha256\": \"f4988a5fe9f662d4cbd256e74b659bcb4c3dc2b56cd07e4d447bc8b842175fc0\",\n    \"source_url\": \"https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6883056/unicode\",\n    \"target_applicability\": \"DIFFERENT_SYSTEM\",\n    \"title\": \"Tracking capsule activation and crack healing in a microcapsule-based self-healing polymer\",\n    \"year\": 2019\n  },\n  \"source_integrity_verified\": true,\n  \"supporting_cases\": [\n    \"efff5620-6ca7-4e6a-899a-8c7d7d7391d8\"\n  ],\n  \"claim_scope\": \"Published system only; no target-material promotion\"\n}",
+        "annotations": null,
+        "_meta": null
+      },
+      {
+        "type": "text",
+        "text": "{\n  \"fact\": {\n    \"composition\": \"DCPD / Sigma-Aldrich second-generation Grubbs catalyst0.04wt%\",\n    \"conditions\": \"55degC,1rad/s; Gprime/Gdoubleprime crossover; not target conversion gel threshold\",\n    \"confidence\": \"MODERATE\",\n    \"equation\": \"19.7 min * 60 s/min = 1182 s\",\n    \"evidence_type\": \"DERIVED\",\n    \"fact_id\": \"MAD_GEL_CROSSOVER_V1\",\n    \"location\": {\n      \"figure_table_equation\": \"XML fig1 caption\",\n      \"page\": null,\n      \"passage_id\": null,\n      \"quote\": \"at 19.7 min.\",\n      \"section\": \"3 Results and Discussion / Real-Time Curing Kinetics of DCPD\"\n    },\n    \"paper_id\": \"MADBOULY2025\",\n    \"property_name\": \"Published operational rheological crossover time converted to SI\",\n    \"target_transfer\": \"NOT_APPROVED\",\n    \"uncertainty\": \"Approximately19.7min; digitization not performed and numerical uncertainty not reported\",\n    \"unit\": \"s\",\n    \"value\": 1182.0\n  },\n  \"paper\": {\n    \"authorized_access\": \"OPEN_ACCESS\",\n    \"authors\": [\n      \"Samy Madbouly\",\n      \"Stephanie R. Doll\",\n      \"Kayle D. Boomer\",\n      \"David J. Swanberg\"\n    ],\n    \"doi\": \"10.1021/acsomega.5c09864\",\n    \"extracted_text_path\": null,\n    \"extracted_text_sha256\": null,\n    \"full_text_format\": \"XML\",\n    \"full_text_path\": \"research/evidence_workflow/v20261108_01/sources/madbouly2025.xml\",\n    \"limitations\": \"Rheokinetics method comparator; no approved target formulation and no steady-flow viscosity equivalence. License: CC BY-NC-ND 4.0; retained unmodified\",\n    \"material_system\": \"DCPD with second-generation Grubbs catalyst; bulk cure/rheometry\",\n    \"metadata_verified_url\": \"https://api.crossref.org/works/10.1021%2Facsomega.5c09864\",\n    \"paper_id\": \"MADBOULY2025\",\n    \"publication\": \"ACS Omega 10 (2025), 63359-63368\",\n    \"sha256\": \"9f750bf8e890ed0aadbfd568c48e77813bc16538fa62a4ea13f3da6a008ad58a\",\n    \"source_url\": \"https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12756721/fullTextXML\",\n    \"target_applicability\": \"DIFFERENT_SYSTEM\",\n    \"title\": \"Influence of Grubbs Catalyst Concentration on the Rheokinetics, Mechanical, and Thermomechanical Properties of Dicyclopentadiene-Based Networks\",\n    \"year\": 2025\n  },\n  \"source_integrity_verified\": true,\n  \"supporting_cases\": [\n    \"efff5620-6ca7-4e6a-899a-8c7d7d7391d8\"\n  ],\n  \"claim_scope\": \"Published system only; no target-material promotion\"\n}",
+        "annotations": null,
+        "_meta": null
+      }
+    ],
+    "structuredContent": {
+      "result": [
+        {
+          "fact": {
+            "composition": "UF shell / EPON862 dissolved in ethyl phenylacetate; EPON828/DETA matrix",
+            "conditions": "Segmented CT capsule population; reported SD61um; study-specific morphology",
+            "confidence": "MODERATE",
+            "equation": null,
+            "evidence_type": "MEASURED",
+            "fact_id": "MCD_D_CAPSULE_MEAN_V1",
+            "location": {
+              "figure_table_equation": null,
+              "page": null,
+              "passage_id": "BioC document0 passages[22], offset19762",
+              "quote": "average microcapsule diameter was 155\u2009\u00b5m",
+              "section": "Methods / Materials"
+            },
+            "paper_id": "MCDONALD2019",
+            "property_name": "Published CT-measured mean capsule diameter",
+            "target_transfer": "NOT_APPROVED",
+            "uncertainty": "Published diameter SD61um; sample count and mean confidence interval not established",
+            "unit": "m",
+            "value": 0.000155
+          },
+          "paper": {
+            "authorized_access": "OPEN_ACCESS",
+            "authors": [
+              "S. A. McDonald",
+              "S. B. Coban",
+              "N. R. Sottos",
+              "P. J. Withers"
+            ],
+            "doi": "10.1038/s41598-019-54242-7",
+            "extracted_text_path": null,
+            "extracted_text_sha256": null,
+            "full_text_format": "BIOC_JSON",
+            "full_text_path": "research/evidence_workflow/v20261108_01/sources/mcdonald2019_bioc.json",
+            "limitations": "Mechanism and measurement-method comparator; not PMMA/DCPD calibration. License: CC BY 4.0",
+            "material_system": "UF shell; EPON862/EPA resin/solvent core; EPON828/DETA matrix",
+            "metadata_verified_url": "https://api.crossref.org/works/10.1038%2Fs41598-019-54242-7",
+            "paper_id": "MCDONALD2019",
+            "publication": "Scientific Reports 9 (2019), 17773",
+            "sha256": "f4988a5fe9f662d4cbd256e74b659bcb4c3dc2b56cd07e4d447bc8b842175fc0",
+            "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6883056/unicode",
+            "target_applicability": "DIFFERENT_SYSTEM",
+            "title": "Tracking capsule activation and crack healing in a microcapsule-based self-healing polymer",
+            "year": 2019
+          },
+          "source_integrity_verified": true,
+          "supporting_cases": [
+            "efff5620-6ca7-4e6a-899a-8c7d7d7391d8"
+          ],
+          "claim_scope": "Published system only; no target-material promotion"
+        },
+        {
+          "fact": {
+            "composition": "DCPD / Sigma-Aldrich second-generation Grubbs catalyst0.04wt%",
+            "conditions": "55degC,1rad/s; Gprime/Gdoubleprime crossover; not target conversion gel threshold",
+            "confidence": "MODERATE",
+            "equation": "19.7 min * 60 s/min = 1182 s",
+            "evidence_type": "DERIVED",
+            "fact_id": "MAD_GEL_CROSSOVER_V1",
+            "location": {
+              "figure_table_equation": "XML fig1 caption",
+              "page": null,
+              "passage_id": null,
+              "quote": "at 19.7 min.",
+              "section": "3 Results and Discussion / Real-Time Curing Kinetics of DCPD"
+            },
+            "paper_id": "MADBOULY2025",
+            "property_name": "Published operational rheological crossover time converted to SI",
+            "target_transfer": "NOT_APPROVED",
+            "uncertainty": "Approximately19.7min; digitization not performed and numerical uncertainty not reported",
+            "unit": "s",
+            "value": 1182.0
+          },
+          "paper": {
+            "authorized_access": "OPEN_ACCESS",
+            "authors": [
+              "Samy Madbouly",
+              "Stephanie R. Doll",
+              "Kayle D. Boomer",
+              "David J. Swanberg"
+            ],
+            "doi": "10.1021/acsomega.5c09864",
+            "extracted_text_path": null,
+            "extracted_text_sha256": null,
+            "full_text_format": "XML",
+            "full_text_path": "research/evidence_workflow/v20261108_01/sources/madbouly2025.xml",
+            "limitations": "Rheokinetics method comparator; no approved target formulation and no steady-flow viscosity equivalence. License: CC BY-NC-ND 4.0; retained unmodified",
+            "material_system": "DCPD with second-generation Grubbs catalyst; bulk cure/rheometry",
+            "metadata_verified_url": "https://api.crossref.org/works/10.1021%2Facsomega.5c09864",
+            "paper_id": "MADBOULY2025",
+            "publication": "ACS Omega 10 (2025), 63359-63368",
+            "sha256": "9f750bf8e890ed0aadbfd568c48e77813bc16538fa62a4ea13f3da6a008ad58a",
+            "source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12756721/fullTextXML",
+            "target_applicability": "DIFFERENT_SYSTEM",
+            "title": "Influence of Grubbs Catalyst Concentration on the Rheokinetics, Mechanical, and Thermomechanical Properties of Dicyclopentadiene-Based Networks",
+            "year": 2025
+          },
+          "source_integrity_verified": true,
+          "supporting_cases": [
+            "efff5620-6ca7-4e6a-899a-8c7d7d7391d8"
+          ],
+          "claim_scope": "Published system only; no target-material promotion"
+        }
+      ]
+    },
+    "isError": false,
+    "resultType": "complete"
+  }
+}

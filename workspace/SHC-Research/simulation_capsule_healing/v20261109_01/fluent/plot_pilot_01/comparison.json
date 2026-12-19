@@ -1,0 +1,47 @@
+{
+  "execution_id": "plot_pilot_01",
+  "date": "2026-11-09",
+  "software": "Fluent2026R1",
+  "inputs": {
+    "name": "plot_pilot_01",
+    "nx": 200,
+    "ny": 4,
+    "dt": 1e-07,
+    "steps": 200,
+    "frames": 10
+  },
+  "status": "EXECUTED_UNVERIFIED_REFINEMENT",
+  "physical_validation": "NOT_ESTABLISHED",
+  "final_time_s": 2e-05,
+  "volume_equivalent_front_m": 0.00010111271705742909,
+  "advance_m": 1.112717057429139e-06,
+  "analytical_advance_m": 1.3072822434291419e-06,
+  "advance_relative_error": 0.14883181269993961,
+  "x_squared_increment_relative_error": 0.1496544739312411,
+  "initial_liquid_volume_unit_depth_m3": 9.999999999999996e-10,
+  "final_liquid_volume_unit_depth_m3": 1.011127170574291e-09,
+  "integrated_net_liquid_influx_unit_depth_m3": 1.1127170422266886e-11,
+  "mass_balance_relative": 1.5202442285382393e-10,
+  "mass_balance_passed": true,
+  "crack_domain_volume_fraction_filled": 0.25278179264357276,
+  "alpha_bounded": true,
+  "max_reported_global_Courant": 0.0178665,
+  "reported_flow_steps": 200,
+  "last_reported_step": 200,
+  "converged_announcements": 201,
+  "analytical_window_sample_count": 0,
+  "analytical_front_relative_error_window_max": null,
+  "meaningful_advance_gate": false,
+  "mesh_convergence": "NOT_ESTABLISHED",
+  "time_convergence": "NOT_ESTABLISHED",
+  "notes": "Reservoir-fed 2D slit, not finite capsule release; startup sample count and displacement reported to avoid false passing from large x0.",
+  "interface": {
+    "central_alpha_half_crossings_m": [
+      9.977381351279654e-05
+    ],
+    "central_front_m": 9.977381351279654e-05,
+    "crossing_count": 1,
+    "spatial_extraction": "Linear interpolation between actual central-row cell values; no temporal interpolation"
+  },
+  "volume_front_minus_centerline_m": 1.3389035446325525e-06
+}

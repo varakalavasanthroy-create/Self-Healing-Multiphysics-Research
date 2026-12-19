@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "149becd50ae19b07edc4c5ff7423984708ac49f1766b6258310d9a140770e17a",
+    "chunk_sha256": "3aa25282d27851ef193aa5e4ca7ce0106098f4e984fa2ce0458fb5451a48177d",
+    "start": 54000,
+    "end": 60000,
+    "index": 9
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:20:36.147704+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:20:48.3580589Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt discusses microcapsule-based self-healing composites in aerospace, constructions, and coatings. It highlights UV-responsive microcapsules for aircraft coatings, thermo\",\n  \"excerpts\": [\n    {\n      \"quote\": \"In a study conducted by Zhu et al. [108] UV-responsive microcapsules were synthesized. These microcapsules were designed with an inner polymeric shell that exhibited rapid deg\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12107443200,
+    "load_duration": 2821079800,
+    "prompt_eval_count": 1712,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2597439000,
+    "eval_count": 110,
+    "eval_duration": 6672455000
+  },
+  "draft": {
+    "summary": "This excerpt discusses microcapsule-based self-healing composites in aerospace, constructions, and coatings. It highlights UV-responsive microcapsules for aircraft coatings, thermo",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "In a study conducted by Zhu et al. [108] UV-responsive microcapsules were synthesized. These microcapsules were designed with an inner polymeric shell that exhibited rapid deg",
+        "topic": "material",
+        "start_character": 54701,
+        "end_character": 54876,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:20:48.389188+00:00"
+}

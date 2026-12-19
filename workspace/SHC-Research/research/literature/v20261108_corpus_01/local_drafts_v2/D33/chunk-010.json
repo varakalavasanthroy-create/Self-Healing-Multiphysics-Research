@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "28d810ddb13930edc39ec9904db9d7cb5930c52fd0f5312d294c6fd395fefe11",
+    "chunk_sha256": "6a725812411b9c488ac5877ca6363fba74566a7a672276254ef589f0b8f82481",
+    "start": 60000,
+    "end": 66000,
+    "index": 10
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:23:55.801357+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:24:06.2585421Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Microcapsule thermal efficiency depends on shell material thermal conductivity and stability. Material selection and processing techniques control thermal efficiency. Compactness (\",\n\n  \"excerpts\": [\n    {\n      \"quote\": \"The microcapsule maximum compactness was attained at the lowest possible leakage.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10350332000,
+    "load_duration": 2843554100,
+    "prompt_eval_count": 1922,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2899315000,
+    "eval_count": 75,
+    "eval_duration": 4597400000
+  },
+  "draft": {
+    "summary": "Microcapsule thermal efficiency depends on shell material thermal conductivity and stability. Material selection and processing techniques control thermal efficiency. Compactness (",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "The microcapsule maximum compactness was attained at the lowest possible leakage.",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:24:06.285546+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "19b6ec0d839c787cf9c4b462e3ef52901c2e67022f1abf64538c6ea01488473f",
+    "chunk_sha256": "b2f699adfc5f262d0f432d7897de1eca6bec74b1809f0757dedd1864bfa0d54b",
+    "start": 6000,
+    "end": 12000,
+    "index": 1
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:52:29.032675+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:52:41.4093823Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Microcapsules prepared via in situ polymerization using urea, formaldehyde, epoxy resin, and surfactants; coatings applied with varying microcapsule concentrations for testing on F\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Urea-formaldehyde-coated epoxy microcapsules were prepared by in situ polymerization.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12258870700,
+    "load_duration": 3678890500,
+    "prompt_eval_count": 1826,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2810904000,
+    "eval_count": 89,
+    "eval_duration": 5756570000
+  },
+  "draft": {
+    "summary": "Microcapsules prepared via in situ polymerization using urea, formaldehyde, epoxy resin, and surfactants; coatings applied with varying microcapsule concentrations for testing on F",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Urea-formaldehyde-coated epoxy microcapsules were prepared by in situ polymerization.",
+        "topic": "material",
+        "start_character": 6530,
+        "end_character": 6615,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:52:41.441547+00:00"
+}

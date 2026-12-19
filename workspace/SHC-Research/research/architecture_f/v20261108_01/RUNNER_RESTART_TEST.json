@@ -1,0 +1,37 @@
+{
+  "observed_at": "2026-11-08T15:48:53.982532+00:00",
+  "test": "Stopped only idle new architecture runner; original services untouched",
+  "watchdog_exit": 0,
+  "owned_stopped_pids": [
+    8376,
+    35948
+  ],
+  "watchdog": {
+    "time": "2026-11-08T21:18:53.687100+05:30",
+    "apiHealthy": true,
+    "serverPids": [
+      17772,
+      23612,
+      23860
+    ],
+    "workerPids": [
+      44036,
+      45348
+    ],
+    "phoneMonitorPids": [
+      26400,
+      36260
+    ],
+    "streamlitPids": [
+      29192,
+      44524
+    ],
+    "architectureRunnerPids": [],
+    "actions": [
+      {
+        "started": "prefect-architecture",
+        "pid": 26692
+      }
+    ]
+  }
+}

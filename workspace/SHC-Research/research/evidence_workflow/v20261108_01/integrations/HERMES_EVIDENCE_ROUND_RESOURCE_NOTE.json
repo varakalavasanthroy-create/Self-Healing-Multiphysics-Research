@@ -1,0 +1,21 @@
+{
+  "execution_id": "hermes_evidence_round_20261108_01",
+  "observed_utc": "2026-11-07T19:33:15.524791+00:00",
+  "original_report_path": "research\\evidence_workflow\\v20261108_01\\integrations\\HERMES_EVIDENCE_ROUND.json",
+  "original_report_sha256": "3a9ec2edeacb8482eadaa79b73fd1930da38d113a3a3b4bea49ed2d2770b0a04",
+  "role_invocation_attempts": 2,
+  "actual_local_model_inferences": 1,
+  "schema_verified_proposals": 1,
+  "blocked_prechecks": 1,
+  "uninvoked_roles": 5,
+  "stop_cause": "paper_analysis resource precheck: less than12GiB available RAM; no model request sent for that role",
+  "resource_measurement_after_stop": {
+    "total_bytes": 34013241344,
+    "available_bytes": 13546450944,
+    "available_GiB": 12.61611557006836
+  },
+  "ollama_observation_after_stop": [],
+  "scientific_approval": false,
+  "model_or_service_changes_performed": false,
+  "limitations": "Seven-role live round NOT completed. Successful proposal schema is not scientific approval. No model outputs were repaired and no failed/blocked role was retried."
+}

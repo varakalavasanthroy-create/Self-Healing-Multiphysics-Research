@@ -1,0 +1,12 @@
+check,observed,tolerance,passed,unit
+all_outputs_finite,1,1,1,boolean
+irreversible_latch,0,0,1,flag increment
+release_before_latch,0,2.34658344025588e-20,1,m3
+delivery_before_latch,0,2.34658344025588e-20,1,m3
+front_advance_before_latch,0,1e-12,1,m
+reservoir_volume_conservation,4.11659174780533e-26,2.34658344025588e-20,1,m3
+delivery_within_available_supply,0,2.34658344025588e-20,1,m3
+nonnegative_remaining,2.34648344026e-14,-2.34658344025588e-20,1,m3
+filled_volume_vs_aperture_quadrature,0,2.34658344025588e-20,1,m3
+intact_latch_zero,0,0,1,flag
+intact_final_delivery_zero,0,2.34658344025588e-20,1,m3

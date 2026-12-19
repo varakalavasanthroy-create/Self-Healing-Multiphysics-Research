@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "f281abd9d7ebd0758f94860ee4ab7deabdbfa4957b06c9c9f5810b8c811c76f2",
+    "chunk_sha256": "2c5feebb961df53f17345106a632fc87c4efc0b8d59832b052877b7bb218d9d5",
+    "start": 24000,
+    "end": 30000,
+    "index": 4
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:31:06.984188+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:31:17.9241303Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes XFEM methodology for virtual crack growth monitoring in nanocomposite panels, detailing kink direction criteria, crack growth mechanisms using cohesive laws,\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The kink angles are well predicted by the plane with the maximum circumferential stress when sweeping around the crack tip.\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10828489400,
+    "load_duration": 2780116000,
+    "prompt_eval_count": 1704,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2576366000,
+    "eval_count": 91,
+    "eval_duration": 5459574000
+  },
+  "draft": {
+    "summary": "This excerpt describes XFEM methodology for virtual crack growth monitoring in nanocomposite panels, detailing kink direction criteria, crack growth mechanisms using cohesive laws,",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "The kink angles are well predicted by the plane with the maximum circumferential stress when sweeping around the crack tip.",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:31:17.950966+00:00"
+}

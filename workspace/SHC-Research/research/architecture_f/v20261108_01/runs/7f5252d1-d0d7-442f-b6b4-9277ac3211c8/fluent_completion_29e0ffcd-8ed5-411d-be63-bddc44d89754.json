@@ -1,0 +1,27 @@
+{
+  "execution_id": "agent_execution_20261108_01",
+  "repair_id": "29e0ffcd-8ed5-411d-be63-bddc44d89754",
+  "parent_case_id": "7f5252d1-d0d7-442f-b6b4-9277ac3211c8",
+  "prefect_run_id": "2762979a-5d23-4562-977c-f57c2fd54a34",
+  "inputs": {
+    "operation": "explicit_fluent_prelaunch_environment_repair_v1",
+    "parent_case_id": "7f5252d1-d0d7-442f-b6b4-9277ac3211c8",
+    "repair_id": "29e0ffcd-8ed5-411d-be63-bddc44d89754",
+    "source_sha256": {
+      "workflows/fluent_completion.py": "e485087e3b94ef2d7f82d67fd9de2ac00844792abec727d13e522be7349a0143",
+      "workflows/all_agents.py": "d73fd06efcd3926e9f82b2ce81378ab6dced68d3d9c6e2114fcb76dd72a7e0ed",
+      "scripts/agent_fluent_solver.py": "7ea1d6f3beb92fbfaae656200268be639e7380bdf1b84bf9e6901c30fe3800ae",
+      "shc/agent_slit.py": "840396382afbdda07f41c159128895c4d743b6bae757f42f6c0da8d663c3a277"
+    },
+    "matlab_reference_sha256": "a995d523164a6bfda359a0daf7c44aa4b9ed28e91a481498082af69e9d184e27",
+    "structural_verification_sha256": "fa0f1b39efbdde981bfec70d8212c38782ab2ea79c63a0b72eb71b136d058480",
+    "scope": "Separate synthetic steady slit; preserve completed MATLAB/structural results"
+  },
+  "started_at": "2026-11-08T17:22:10.567471+00:00",
+  "status": "FAILED",
+  "MATLAB_or_structural_replayed": false,
+  "physical_validation": "UNVERIFIED",
+  "error": "Fluent numerical acceptance failed; no automatic model changes",
+  "error_category": "RuntimeError",
+  "finished_at": "2026-11-08T17:23:12.298321+00:00"
+}

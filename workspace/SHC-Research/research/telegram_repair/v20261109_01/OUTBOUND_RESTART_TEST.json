@@ -1,0 +1,15 @@
+[state/agent-db] agent database integrity gate
+{
+  "action": "send",
+  "channel": "telegram",
+  "dryRun": false,
+  "handledBy": "plugin",
+  "messageId": "94",
+  "payload": {
+    "ok": true,
+    "messageId": "94",
+    "chatId": "1438344444",
+    "receipt": {}
+  }
+}
+[state/agent-db] agent database clean-close receipt: active-leases

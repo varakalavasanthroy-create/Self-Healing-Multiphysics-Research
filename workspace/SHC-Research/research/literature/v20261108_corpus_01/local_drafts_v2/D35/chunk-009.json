@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "d73c774986f892fb4cb0d3f05160dd5feab05c4b520484e108a3193e3e2eb82c",
+    "chunk_sha256": "63dca72c3cab9b174f94ab196ce1464b77db1551a8d700276b38b2d5f4416607",
+    "start": 54000,
+    "end": 60000,
+    "index": 9
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:29:30.494602+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:29:40.9046071Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Mesh sensitivity analysis shows CT specimen's bulk and cohesive zones are mesh-insensitive for mode I fracture, with load-displacement responses unchanged when refining elements.\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The load-displacement curves show a nonlinear increase and decrease in the reaction forces during the loading and unloading, respectively.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10290699500,
+    "load_duration": 2583849000,
+    "prompt_eval_count": 1575,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2405106000,
+    "eval_count": 88,
+    "eval_duration": 5285380000
+  },
+  "draft": {
+    "summary": "Mesh sensitivity analysis shows CT specimen's bulk and cohesive zones are mesh-insensitive for mode I fracture, with load-displacement responses unchanged when refining elements.",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The load-displacement curves show a nonlinear increase and decrease in the reaction forces during the loading and unloading, respectively.",
+        "topic": "material",
+        "start_character": 56461,
+        "end_character": 56599,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:29:40.933368+00:00"
+}

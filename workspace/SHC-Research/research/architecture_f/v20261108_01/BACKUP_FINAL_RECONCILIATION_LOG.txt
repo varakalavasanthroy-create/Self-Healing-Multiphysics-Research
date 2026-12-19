@@ -1,0 +1,46 @@
+Both main SQLite restores and second backupAPI restores passed. Archived temporary WAL/SHM are retained as failure evidence and not activated.
+Archive hash bytes 1073741824
+Archive hash bytes 2147483648
+Archive hash bytes 3221225472
+Archive hash bytes 4294967296
+Archive hash bytes 5368709120
+Archive hash bytes 6442450944
+{
+  "execution_id": "architecture_f_20261108_01",
+  "observed_at": "2026-11-08T16:40:52.624358+00:00",
+  "archive": "D:\\SHC-Research-Backups\\Architecture-F\\backup-ad2871ff-dbf3-463b-af17-8ab78074a04f\\architecture-f.zip",
+  "archive_sha256": "31651c01fa4cce38a3e387601e606a2fc8c416001fd96c5b05b010a42a9835f7",
+  "archive_bytes": 7444907709,
+  "entries_verified": 6764,
+  "all_entry_stream_hashes_verified": true,
+  "checksum_evidence": "Original archive build completed its all-entry checksum loop before a Windows mapped-file copy failure. A separate full checksum rerun again completed before a restore filename guard rejected temporary WAL/SHM entries. Original code/logs/tool execution are retained. This final reconciliation checks main DB byte hashes and logical restores, and hashes the complete archive.",
+  "restored_sqlite": [
+    {
+      "database": "langgraph.sqlite",
+      "integrity_check": "ok",
+      "all_table_counts_and_logical_hashes_match": true,
+      "tables": {
+        "checkpoints": 26,
+        "writes": 126
+      }
+    },
+    {
+      "database": "registry.sqlite",
+      "integrity_check": "ok",
+      "all_table_counts_and_logical_hashes_match": true,
+      "tables": {
+        "decisions": 1,
+        "events": 65,
+        "evidence": 3,
+        "execution_claims": 3,
+        "jobs": 4,
+        "submissions": 1
+      }
+    }
+  ],
+  "second_sqlite_backup_api_restore": "PASSED",
+  "owner_review_dpapi_round_trip": "PASSED_NO_SECRET_OUTPUT",
+  "new_local_model_weights_and_independent_python_coordinator_included": true,
+  "repairs": "Future backup explicitly closes every SQLite connection, snapshots/restores main databases with backupAPI, excludes temporary backup WAL/SHM from activation, and checks worst-case disk space. No scientific job or solver was replayed for backup recovery.",
+  "scope": "Host-specific source/evidence/new-coordinator/model backup; existing application credentials backups separate. Not a Windows image, cold reboot test or credential portability guarantee. Late files/corrected utility code are in a separately hashed appendix."
+}

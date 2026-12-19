@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "dc687324f91020e7035128fbdb4d60fdc2bb238485e7c34c6dab21c25e3bf6be",
+    "chunk_sha256": "b3e2b920f7fc66c2134cfbbc8210236f9dffa036e38f06fc6445432dca8201b3",
+    "start": 30000,
+    "end": 34366,
+    "index": 5
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:38:44.396788+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:38:54.6587619Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 24 references related to dynamic fracture research, including works by Ravi-Chandar, Knauss, Sharon, Barenblatt, and others, covering experimental investigations\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Dynamic fracture of nominally brittle materials\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10142766800,
+    "load_duration": 2804120300,
+    "prompt_eval_count": 1660,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2492941000,
+    "eval_count": 81,
+    "eval_duration": 4831428000
+  },
+  "draft": {
+    "summary": "This excerpt lists 24 references related to dynamic fracture research, including works by Ravi-Chandar, Knauss, Sharon, Barenblatt, and others, covering experimental investigations",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "Dynamic fracture of nominally brittle materials",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:38:54.686696+00:00"
+}

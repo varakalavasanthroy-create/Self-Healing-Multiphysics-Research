@@ -1,0 +1,29 @@
+{
+  "status": "FAILED",
+  "papers_attempted": 1,
+  "papers_requested": 1,
+  "results": [
+    {
+      "doc_id": "D18",
+      "f_id": "F18",
+      "title": "Effect of microcapsule size on the performance of self-healing polymers",
+      "source_sha256": "db1b084c4369a741f65d8b76ad55d43e22060fc7c1b8f70e5a150706ff6d1e18",
+      "normalized_text_sha256": "6fe5dfe530fd3bf3723e1e9b02cf3d423a75904c39335a71bbce4129d46552c8",
+      "characters": 40792,
+      "chunks_total": 7,
+      "chunks_recorded": 6,
+      "chunks_failed": 1,
+      "exact_excerpts": 5,
+      "rejected_excerpts": 1,
+      "status": "FAILED",
+      "source_path": "imports\\analytical-9e20085dd0f6\\research\\PAPER_BY_PAPER_EXTRACTION\\F18_1-s2.0-S0032386107003254-main.pdf.md",
+      "prefect_run_id": "db9c73fe-b7fc-416c-93ad-cb6a2bbd6fff",
+      "experimental_validation": "NOT_ESTABLISHED",
+      "observed_at_utc": "2026-11-08T18:23:35.712854+00:00",
+      "scope": "All consecutive text chunks attempted locally; source PDFs/figures/equations not visually verified. Exact text matches are not accepted material measurements."
+    }
+  ],
+  "prefect_run_id": "db9c73fe-b7fc-416c-93ad-cb6a2bbd6fff",
+  "source_pin_verified": true,
+  "physical_validation": "NOT_ESTABLISHED"
+}

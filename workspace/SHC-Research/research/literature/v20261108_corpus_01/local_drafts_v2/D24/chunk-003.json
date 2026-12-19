@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "bea14053b109930f5113f87518b2407ed682ee9cd6ff523eb5471c94610ecfae",
+    "chunk_sha256": "1f50501799d40426d87eacac9e7d1dc0abadc3eac3029d8f11c8cb90ef227509",
+    "start": 18000,
+    "end": 24000,
+    "index": 3
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:07:22.965790+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:07:35.694503Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes a crack healing model using composite-based constitutive relations where healing material and original material contribute to traction components via volume-\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The traction components of the composite response, _t_<sup>˜</sup> n and _t_<sup>˜</sup> s _,_ are expressed as a weighted sum of the traction contributions from the original\",\n      \"topic\": \"transport\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12622522800,
+    "load_duration": 3173648800,
+    "prompt_eval_count": 1651,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2498055000,
+    "eval_count": 107,
+    "eval_duration": 6935017000
+  },
+  "draft": {
+    "summary": "This excerpt describes a crack healing model using composite-based constitutive relations where healing material and original material contribute to traction components via volume-",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The traction components of the composite response, _t_<sup>˜</sup> n and _t_<sup>˜</sup> s _,_ are expressed as a weighted sum of the traction contributions from the original",
+        "topic": "transport",
+        "start_character": 19332,
+        "end_character": 19506,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:07:35.726793+00:00"
+}

@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "bea14053b109930f5113f87518b2407ed682ee9cd6ff523eb5471c94610ecfae",
+    "chunk_sha256": "32ed063bdf4bf61e186a6df19d28fb929464f34edfe9ee2827b73ebf3385668a",
+    "start": 0,
+    "end": 6000,
+    "index": 0
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:06:46.601898+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:06:59.0544211Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes a cohesive-zone crack healing model for self-healing materials, extending fracture mechanics to simulate multiple healing events using a composite-type model\",\n  \"excerpts\": [\n    {\n      \"quote\": \"A cohesive zone-based constitutive model, originally developed to model fracture, is extended to include a healing variable to simulate crack healing processes and thus recovery of\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12320906400,
+    "load_duration": 3452408400,
+    "prompt_eval_count": 1612,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2488355000,
+    "eval_count": 96,
+    "eval_duration": 6358555000
+  },
+  "draft": {
+    "summary": "This excerpt describes a cohesive-zone crack healing model for self-healing materials, extending fracture mechanics to simulate multiple healing events using a composite-type model",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "A cohesive zone-based constitutive model, originally developed to model fracture, is extended to include a healing variable to simulate crack healing processes and thus recovery of",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:06:59.085207+00:00"
+}

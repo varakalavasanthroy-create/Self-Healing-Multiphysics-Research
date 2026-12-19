@@ -1,0 +1,152 @@
+{
+  "status": "CAPABILITY_DISCOVERY_EXECUTED_NO_SOLUTION",
+  "iterations": 0,
+  "scope": "CAPABILITY_DISCOVERY_ONLY_NOT_A_SIMULATION_RESULT",
+  "version": "Ansys Fluent 2026 R1",
+  "time_options": [
+    "steady",
+    "transient"
+  ],
+  "multiphase_options": [
+    "none",
+    "vof",
+    "eulerian",
+    "mixture",
+    "wetsteam"
+  ],
+  "multiphase": {
+    "model": "vof",
+    "hybrid_models": {
+      "coupled_level_set": {
+        "level_set": false
+      }
+    },
+    "number_of_phases": {
+      "number_of_eulerian_phases": 2
+    },
+    "vof_sub_models": {
+      "open_channel_flow": false,
+      "open_channel_flow_wave_bc": false
+    },
+    "vof_parameters": {
+      "vof_formulation": "explicit",
+      "vof_cutoff": 1e-06,
+      "vof_courant_number": 0.25,
+      "interface_modeling_options": {
+        "interface_type": "sharp",
+        "anti_diffusion": false
+      }
+    },
+    "advanced_formulation": {
+      "implicit_body_force": false,
+      "explicit_expert_options": {
+        "sub_time_step_method": "hybrid",
+        "solve_vof_every_iter": false,
+        "vof_filtering": {
+          "enable_vof_filtering": false
+        }
+      }
+    },
+    "phases": {
+      "phase-1": {
+        "name": "phase-1",
+        "material": "air"
+      },
+      "phase-2": {
+        "name": "phase-2",
+        "material": "air"
+      }
+    },
+    "phase_interaction": {
+      "forces": {
+        "surface_tension_model": false,
+        "surface_tension": [
+          {
+            "ppt_methods": "none"
+          }
+        ]
+      },
+      "mass_transfer_list": []
+    }
+  },
+  "setup_children": [
+    "general",
+    "models",
+    "materials",
+    "cell_zone_conditions",
+    "model_topology",
+    "physics",
+    "boundary_conditions",
+    "mesh_interfaces",
+    "turbo_interfaces",
+    "dynamic_mesh",
+    "reference_values",
+    "reference_frames",
+    "named_expressions",
+    "turbomachinery",
+    "user_defined",
+    "profiles"
+  ],
+  "top_wall": {
+    "name": "top",
+    "phase": {
+      "mixture": {
+        "momentum": {
+          "wall_motion": "Stationary Wall",
+          "shear_condition": "No Slip"
+        },
+        "multiphase": {}
+      },
+      "phase-1": {
+        "momentum": {},
+        "multiphase": {}
+      },
+      "phase-2": {
+        "momentum": {},
+        "multiphase": {}
+      }
+    }
+  },
+  "initialization": {
+    "initialization_type": "standard",
+    "reference_frame": "relative",
+    "defaults": {
+      "phase-2-mp": 0,
+      "pressure": 0,
+      "x-velocity": 0,
+      "y-velocity": 0
+    },
+    "enable_profile_memory_flushing": false
+  },
+  "calculation": {
+    "parameters": {
+      "time_step_count": 0,
+      "time_step_size": 1.0,
+      "max_iter_per_time_step": 20,
+      "reporting_interval": 1,
+      "profile_update_interval": 1
+    },
+    "transient_controls": {
+      "type": "Fixed",
+      "method": "User-Specified",
+      "flow_time": 0,
+      "predict_next": false,
+      "mp_specific_time_stepping": {
+        "enabled": false,
+        "time_constraints": {}
+      },
+      "fixed_periodic": {
+        "enabled": false
+      }
+    },
+    "options": {
+      "extrapolate_variables": false
+    },
+    "data_sampling": {
+      "enabled": false
+    },
+    "compute_resources": {}
+  },
+  "owned_solver_exit_confirmed": true,
+  "source_sha256": "d1be6b9de7b14c278dededc101576f3c13e0e5431b0cc648458d565e512d796b"
+}

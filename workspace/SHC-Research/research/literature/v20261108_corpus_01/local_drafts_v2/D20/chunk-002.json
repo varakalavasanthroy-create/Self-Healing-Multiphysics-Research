@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "b2315257133716d161e7313c0f42fffbd6d0b6e7e0459565f3994183199257af",
+    "chunk_sha256": "a11e0ec896d2a9fc7ca1a8545638b7003b478c6d563b967676e6cf7de601a3e2",
+    "start": 12000,
+    "end": 18000,
+    "index": 2
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:01:58.860599+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:02:11.9563341Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Polymerizes DCPD at room temperature to form crosslinked network; microcapsules with urea-formaldehyde shell protect catalyst. Self-healing epoxy composites show 60% healing via Dc\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Self-healing composite and control samples were fabricated. Control samples consisted of: (1) neat epoxy containing no Grubbs’ catalyst or microspheres; (2) epoxy with Grubbs’催化剂\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12959446500,
+    "load_duration": 3483634800,
+    "prompt_eval_count": 1470,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2171380000,
+    "eval_count": 121,
+    "eval_duration": 7287387000
+  },
+  "draft": {
+    "summary": "Polymerizes DCPD at room temperature to form crosslinked network; microcapsules with urea-formaldehyde shell protect catalyst. Self-healing epoxy composites show 60% healing via Dc",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "Self-healing composite and control samples were fabricated. Control samples consisted of: (1) neat epoxy containing no Grubbs’ catalyst or microspheres; (2) epoxy with Grubbs’催化剂",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:02:11.989843+00:00"
+}

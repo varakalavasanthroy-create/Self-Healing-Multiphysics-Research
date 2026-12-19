@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "28d810ddb13930edc39ec9904db9d7cb5930c52fd0f5312d294c6fd395fefe11",
+    "chunk_sha256": "675374e95e5bde48d15d7c5a13b30f21c9c13d8774f9c2f428f1f4cb046690ab",
+    "start": 102000,
+    "end": 108000,
+    "index": 17
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:25:15.025824+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:25:26.4860076Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 25 research papers on self-healing concrete techniques, including chemical additives, microcapsules, microbial methods, and their effectiveness in repairing and封\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Self-healing in ordinary Portland cement concrete containing chemical additives.\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11363693500,
+    "load_duration": 2778135400,
+    "prompt_eval_count": 2377,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3554670000,
+    "eval_count": 79,
+    "eval_duration": 5018695000
+  },
+  "draft": {
+    "summary": "This excerpt lists 25 research papers on self-healing concrete techniques, including chemical additives, microcapsules, microbial methods, and their effectiveness in repairing and封",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "Self-healing in ordinary Portland cement concrete containing chemical additives.",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:25:26.510360+00:00"
+}

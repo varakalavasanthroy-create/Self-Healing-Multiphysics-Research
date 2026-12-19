@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "441c2e4d31cdc8242a43fcb5a1efa07c0311555df9007a5c0b6a786613da9da1",
+    "chunk_sha256": "a620aaf193cf2b8935e1751c78c8ee90f9b1faf625e8b12d0d6d08b2f99a55af",
+    "start": 36000,
+    "end": 40074,
+    "index": 6
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:55:10.734005+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:55:22.3794052Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 35 research references related to self-healing polymers, microencapsulated healing agents, and epoxy coatings, focusing on preparation methods, performance, and \",\n  \"excerpts\": [\n    {\n      \"quote\": \"Effect of microcapsule size on the performance of self-healing polymers\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11514133100,
+    "load_duration": 3389740500,
+    "prompt_eval_count": 1789,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2688603000,
+    "eval_count": 86,
+    "eval_duration": 5422768000
+  },
+  "draft": {
+    "summary": "This excerpt lists 35 research references related to self-healing polymers, microencapsulated healing agents, and epoxy coatings, focusing on preparation methods, performance, and ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Effect of microcapsule size on the performance of self-healing polymers",
+        "topic": "material",
+        "start_character": 36126,
+        "end_character": 36197,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:55:22.402613+00:00"
+}

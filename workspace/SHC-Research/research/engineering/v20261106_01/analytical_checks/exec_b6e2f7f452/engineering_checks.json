@@ -1,0 +1,39 @@
+{
+  "executionId": "engineering_05ae65d5-83d9-479b-ac56-a64f2f11a249",
+  "matlabVersion": "26.1.0.3346908 (R2026a) Update 5",
+  "executedAtUTC": "2026-11-06T14:51:14Z",
+  "inputConfiguration": "Preserved analytical-v1 and formal connected_consistent; conditional SI verification fixtures",
+  "physicalValidation": "NOT_COMPLETED",
+  "capsuleComparisons": [
+    {
+      "caseName": "cap_40_0_I_c74e3a7f",
+      "domainFactor": 40,
+      "meshLevel": 0,
+      "shellNodes": 233,
+      "shellElements": 64,
+      "displacementRelativeL2": 0.0007929568242353301,
+      "stressCentroidRelativeRMS": 0.00094914052756292868,
+      "analyticCoreGaugePressure_Pa": -7.3173277472114479E+6,
+      "FECoreGaugePressure_Pa": -7.3240459483112E+6,
+      "pressureRelativeError": 0.0009181222068825166,
+      "closureNormalizedResidual": 5.0327842402945225E-15,
+      "FEStressTensorRMS_Pa": 2.0328442853008728E+7,
+      "FEShellDisplacementRMS_m": 3.096986454099485E-8
+    },
+    {
+      "caseName": "cap_40_1_I_2658bb38",
+      "domainFactor": 40,
+      "meshLevel": 1,
+      "shellNodes": 641,
+      "shellElements": 192,
+      "displacementRelativeL2": 0.00014845205417650902,
+      "stressCentroidRelativeRMS": 0.00023381660449907476,
+      "analyticCoreGaugePressure_Pa": -7.3173277472114479E+6,
+      "FECoreGaugePressure_Pa": -7.3185955230133E+6,
+      "pressureRelativeError": 0.00017325666495333363,
+      "closureNormalizedResidual": 3.145490150184045E-16,
+      "FEStressTensorRMS_Pa": 2.031561030783692E+7,
+      "FEShellDisplacementRMS_m": 3.0933814912601653E-8
+    }
+  ]
+}

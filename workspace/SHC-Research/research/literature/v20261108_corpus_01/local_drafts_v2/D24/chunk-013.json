@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "bea14053b109930f5113f87518b2407ed682ee9cd6ff523eb5471c94610ecfae",
+    "chunk_sha256": "2d23e0ff5cacd43ab693f92704c4a4f251cc0bd3a15cca4439729e12a0cbaef5",
+    "start": 78000,
+    "end": 78005,
+    "index": 13
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:09:21.234261+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:09:39.214274Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt contains a section labeled '7.' but no additional content is provided beyond the section number. The document is untrusted and should not be used for any analysis.\",\n  \"excerpts\": [\n    {\n      \"quote\": \"7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7.  7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7.\",\n      \"topic\": \"limitations\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 17861538900,
+    "load_duration": 3140016000,
+    "prompt_eval_count": 150,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 382398000,
+    "eval_count": 250,
+    "eval_duration": 14335566000
+  },
+  "draft": {
+    "summary": "This excerpt contains a section labeled '7.' but no additional content is provided beyond the section number. The document is untrusted and should not be used for any analysis.",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7.  7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7. 7.",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:09:39.243460+00:00"
+}

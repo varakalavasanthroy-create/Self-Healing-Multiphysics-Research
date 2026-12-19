@@ -1,0 +1,63 @@
+{
+  "evaluation": {
+    "case_id": "efff5620-6ca7-4e6a-899a-8c7d7d7391d8",
+    "model_version": "existing_threeRegionCapsule_and_v3_cell",
+    "evidence_ids": [
+      "MCD_D_CAPSULE_MEAN_V1",
+      "STA_DMF_CORE_FRACTION_V1",
+      "MAD_GEL_CROSSOVER_V1"
+    ],
+    "assumptions": [
+      "Uncalibrated historical fixture values; papers do not establish target parameters",
+      "Linear isotropic elastic PMMA/epoxy; intact spherical shell; perfect bonding",
+      "Inviscid compressible core represented by static pressure/volume closure",
+      "Axisymmetric finite-domain single-capsule cell; not periodic RVE or explicit crack"
+    ],
+    "metrics": {
+      "displacementRelativeL2": 2.5716833670804373e-05,
+      "stressCentroidRelativeRMS": 9.794336748517645e-05,
+      "pressureRelativeError": 1.616884673463248e-05,
+      "closureNormalizedResidual": 2.909578388920278e-15
+    },
+    "metric_units": {
+      "displacementRelativeL2": "1",
+      "stressCentroidRelativeRMS": "1",
+      "pressureRelativeError": "1",
+      "closureNormalizedResidual": "1"
+    },
+    "classification": "CONSISTENT WITH ANALYTICAL MODEL",
+    "experimental_dataset_sha256": null,
+    "held_out_dataset": false
+  },
+  "numerical_verification": "VERIFIED NUMERICALLY",
+  "physical_validation": "INSUFFICIENT EVIDENCE",
+  "next_stage_gates": {
+    "FRACTURE": {
+      "stage": "FRACTURE",
+      "allowed": false,
+      "missing": [
+        "failure_law_reviewed",
+        "target_failure_parameters",
+        "crack_capsule_geometry_verified"
+      ]
+    },
+    "CFD": {
+      "stage": "CFD",
+      "allowed": false,
+      "missing": [
+        "crack_activation_geometry_verified",
+        "finite_supply_verified",
+        "wetting_properties_verified"
+      ]
+    },
+    "OPTIMIZATION": {
+      "stage": "OPTIMIZATION",
+      "allowed": false,
+      "missing": [
+        "independent_validation_passed",
+        "calibration_sufficient"
+      ]
+    }
+  },
+  "prefect_flow_run_id": "87baf29c-ac90-4d7a-bc12-c1d8bca8b566"
+}

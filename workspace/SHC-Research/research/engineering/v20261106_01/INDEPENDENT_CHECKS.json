@@ -1,0 +1,227 @@
+{
+  "execution_id": "engineering_05ae65d5-83d9-479b-ac56-a64f2f11a249",
+  "created_utc": "2026-11-06T14:45:54.400077+00:00",
+  "software": "Python 3.12; current MATLAB and solver versions recorded by actual runs",
+  "input_configuration": "Preserved analytical-v1 and formal connected_consistent; conditional SI verification fixtures",
+  "target_formulation": "PMMA shell / DCPD core / epoxy; actual formulation UNIDENTIFIED",
+  "physical_validation": "NOT_COMPLETED",
+  "structural_authorization": "Latest user master prompt reopens local structural verification; no background scheduling",
+  "software_version": "Python 3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "matlab_input": "analytical_checks\\exec_37821e6dae\\engineering_checks.json",
+  "checks": [
+    {
+      "name": "MATLAB_Re",
+      "observed": 0.00485,
+      "independent_expected": 0.00485,
+      "passed": true,
+      "relative_tolerance": 1e-11,
+      "absolute_tolerance": 1e-25
+    },
+    {
+      "name": "MATLAB_Ca",
+      "observed": 0.00125,
+      "independent_expected": 0.00125,
+      "passed": true,
+      "relative_tolerance": 1e-11,
+      "absolute_tolerance": 1e-25
+    },
+    {
+      "name": "MATLAB_We",
+      "observed": 6.0625e-06,
+      "independent_expected": 6.0625e-06,
+      "passed": true,
+      "relative_tolerance": 1e-11,
+      "absolute_tolerance": 1e-25
+    },
+    {
+      "name": "MATLAB_Bo",
+      "observed": 1.1882362500000001e-06,
+      "independent_expected": 1.1882362500000001e-06,
+      "passed": true,
+      "relative_tolerance": 1e-11,
+      "absolute_tolerance": 1e-25
+    },
+    {
+      "name": "MATLAB_ledger_unreleased_m3",
+      "observed": 1.9999999999999994e-15,
+      "independent_expected": 2e-15,
+      "passed": true,
+      "relative_tolerance": 1e-11,
+      "absolute_tolerance": 1e-25
+    },
+    {
+      "name": "MATLAB_ledger_lostBeforeDelivery_m3",
+      "observed": 2.000000000000001e-15,
+      "independent_expected": 2e-15,
+      "passed": true,
+      "relative_tolerance": 1e-11,
+      "absolute_tolerance": 1e-25
+    },
+    {
+      "name": "MATLAB_ledger_lostAfterDelivery_m3",
+      "observed": 9.999999999999997e-16,
+      "independent_expected": 1e-15,
+      "passed": true,
+      "relative_tolerance": 1e-11,
+      "absolute_tolerance": 1e-25
+    },
+    {
+      "name": "MATLAB_ledger_retainedUnreacted_m3",
+      "observed": 4e-15,
+      "independent_expected": 4e-15,
+      "passed": true,
+      "relative_tolerance": 1e-11,
+      "absolute_tolerance": 1e-25
+    },
+    {
+      "name": "MATLAB_ledger_reactedReference_m3",
+      "observed": 1e-15,
+      "independent_expected": 1e-15,
+      "passed": true,
+      "relative_tolerance": 1e-11,
+      "absolute_tolerance": 1e-25
+    },
+    {
+      "name": "MATLAB_viscous_slit_front",
+      "observed": 2.309401076758503e-07,
+      "independent_expected": 2.309401076758503e-07,
+      "passed": true,
+      "relative_tolerance": 1e-11,
+      "absolute_tolerance": 1e-25
+    },
+    {
+      "name": "MATLAB_finite_supply",
+      "observed": 1e-14,
+      "independent_expected": 1e-14,
+      "passed": true,
+      "relative_tolerance": 1e-11,
+      "absolute_tolerance": 1e-25
+    },
+    {
+      "name": "hydrostatic_linear_system_residual",
+      "observed": 2.7194799110210365e-16,
+      "independent_expected": 0.0,
+      "passed": true,
+      "relative_tolerance": 1e-11,
+      "absolute_tolerance": 2e-14
+    },
+    {
+      "name": "independent_core_pressure_cap_20_2_I_a972a018",
+      "observed": -7317327.747211448,
+      "independent_expected": -7317327.74721145,
+      "passed": true,
+      "relative_tolerance": 1e-12,
+      "absolute_tolerance": 1e-06
+    },
+    {
+      "name": "independent_core_pressure_cap_40_0_I_c74e3a7f",
+      "observed": -7317327.747211448,
+      "independent_expected": -7317327.74721145,
+      "passed": true,
+      "relative_tolerance": 1e-12,
+      "absolute_tolerance": 1e-06
+    },
+    {
+      "name": "independent_core_pressure_cap_40_0_I_fe44ad15",
+      "observed": -7317327.747211448,
+      "independent_expected": -7317327.74721145,
+      "passed": true,
+      "relative_tolerance": 1e-12,
+      "absolute_tolerance": 1e-06
+    },
+    {
+      "name": "independent_core_pressure_cap_40_1_I_2658bb38",
+      "observed": -7317327.747211448,
+      "independent_expected": -7317327.74721145,
+      "passed": true,
+      "relative_tolerance": 1e-12,
+      "absolute_tolerance": 1e-06
+    },
+    {
+      "name": "independent_core_pressure_cap_40_1_I_c37bac31",
+      "observed": -7317327.747211448,
+      "independent_expected": -7317327.74721145,
+      "passed": true,
+      "relative_tolerance": 1e-12,
+      "absolute_tolerance": 1e-06
+    },
+    {
+      "name": "independent_core_pressure_cap_40_2_I_0a2bd97b",
+      "observed": -7317327.747211448,
+      "independent_expected": -7317327.74721145,
+      "passed": true,
+      "relative_tolerance": 1e-12,
+      "absolute_tolerance": 1e-06
+    },
+    {
+      "name": "independent_core_pressure_cap_40_2_I_2a7c8d2b",
+      "observed": -7317327.747211448,
+      "independent_expected": -7317327.74721145,
+      "passed": true,
+      "relative_tolerance": 1e-12,
+      "absolute_tolerance": 1e-06
+    },
+    {
+      "name": "independent_core_pressure_cap_80_2_I_ab15097a",
+      "observed": -7317327.747211448,
+      "independent_expected": -7317327.74721145,
+      "passed": true,
+      "relative_tolerance": 1e-12,
+      "absolute_tolerance": 1e-06
+    },
+    {
+      "name": "independent_core_pressure_cap_80_2_I_c793a07d",
+      "observed": -7317327.747211448,
+      "independent_expected": -7317327.74721145,
+      "passed": true,
+      "relative_tolerance": 1e-12,
+      "absolute_tolerance": 1e-06
+    },
+    {
+      "name": "published_Mw_F_rounded_means",
+      "observed": 423.96298446799085,
+      "independent_expected": 424.657,
+      "passed": true,
+      "relative_tolerance": 0.01,
+      "absolute_tolerance": 0
+    },
+    {
+      "name": "ANOVA_partition",
+      "observed": 0.7966627500000003,
+      "independent_expected": 0.7966627500000001,
+      "passed": true,
+      "relative_tolerance": 1e-12,
+      "absolute_tolerance": 1e-25
+    }
+  ],
+  "passed": 23,
+  "total": 23,
+  "paper_reproduction": {
+    "doi": "10.1016/j.polymertesting.2017.10.014",
+    "source_location": "printed p333 Table4/Table5; PDF p5; factors from p331 Table2",
+    "modulus_means_GPa": [
+      3.495,
+      2.682,
+      3.282,
+      2.386
+    ],
+    "reported_plus_minus_GPa": [
+      0.525,
+      1.318,
+      1.593,
+      0.715
+    ],
+    "sum_squares_GPa2": {
+      "core": 0.06477024999999986,
+      "PMMA_Mw": 0.7301702500000005,
+      "mixing": 0.0017222500000000076
+    },
+    "reconstructed_F_from_rounded_means": 423.96298446799085,
+    "published_F": 424.657,
+    "relative_difference": 0.0016342966959431546,
+    "meaning": "Reproduces rounding-limited statistical arithmetic only; no raw indentation curves or target strength statistics",
+    "target_transfer": false
+  },
+  "core_pressure_Pa": -7317327.74721145,
+  "hydrostatic_matrix_condition_number": 6.9439338896379335
+}

@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "67977f12d3cffdae775c2ec3de623de703991ab272716ca615cc530ba328b249",
+    "chunk_sha256": "e8b7fc3402cb0c2ed651604e8d329164b8be166511573150078705ab0f4ce28f",
+    "start": 6000,
+    "end": 12000,
+    "index": 1
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:33:28.335939+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:33:39.759812Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Microcapsule-based self-healing in polymer composites shows high potential with 100% healing efficiency achievable when damage volume is fully filled. Optimal 1:1 resin-hardener (1\", \"excerpts\": [\n    {\n      \"quote\": \"Self-healing efficiency was found to increase with additional microcapsule concentration, and that healing efficiencies above 100% are achievable.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11313608800,
+    "load_duration": 2811551400,
+    "prompt_eval_count": 1341,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2060197999,
+    "eval_count": 103,
+    "eval_duration": 6426226000
+  },
+  "draft": {
+    "summary": "Microcapsule-based self-healing in polymer composites shows high potential with 100% healing efficiency achievable when damage volume is fully filled. Optimal 1:1 resin-hardener (1",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "Self-healing efficiency was found to increase with additional microcapsule concentration, and that healing efficiencies above 100% are achievable.",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:33:39.786602+00:00"
+}

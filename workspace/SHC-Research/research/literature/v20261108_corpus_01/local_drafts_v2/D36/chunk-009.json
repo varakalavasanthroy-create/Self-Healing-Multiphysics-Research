@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "f281abd9d7ebd0758f94860ee4ab7deabdbfa4957b06c9c9f5810b8c811c76f2",
+    "chunk_sha256": "ed3d7cee5cf06af259955caddb96a875439885a709e1c63bdf490b38e3a210c4",
+    "start": 54000,
+    "end": 60000,
+    "index": 9
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:32:07.370403+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:32:18.5791142Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Convergence study shows fine mesh required for beam response analysis; crack growth affects electric resistance non-monotonously with deflection, indicating crack growth arrest and\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The deflection is presented relative to the imposed vertical displacement,i.e., 𝑢𝑜=̄ 𝑢𝑦\",\n      \"topic\": \"geometry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11103616200,
+    "load_duration": 2782516800,
+    "prompt_eval_count": 1676,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2565086000,
+    "eval_count": 94,
+    "eval_duration": 5738682000
+  },
+  "draft": {
+    "summary": "Convergence study shows fine mesh required for beam response analysis; crack growth affects electric resistance non-monotonously with deflection, indicating crack growth arrest and",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "The deflection is presented relative to the imposed vertical displacement,i.e., 𝑢𝑜=̄ 𝑢𝑦",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:32:18.606233+00:00"
+}

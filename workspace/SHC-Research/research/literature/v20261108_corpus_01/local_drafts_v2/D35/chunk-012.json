@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "d73c774986f892fb4cb0d3f05160dd5feab05c4b520484e108a3193e3e2eb82c",
+    "chunk_sha256": "a899d7708cb06775f523f0906c8e4b21ef4d32a82d09c22ec03ee6f63e8aba1c",
+    "start": 72000,
+    "end": 76158,
+    "index": 12
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:30:05.321030+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:30:16.5707245Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 50 references related to damage-healing models, fracture mechanics, cohesive zone models, and self-healing materials from engineering literature, focusing on the\",\n  \"excerpts\": [\n    {\n      \"quote\": \"damage-healing model for self-healing materials. Appl Mech Mater 2015;784:111–8.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11140720900,
+    "load_duration": 2796112100,
+    "prompt_eval_count": 1586,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2420160000,
+    "eval_count": 96,
+    "eval_duration": 5913560000
+  },
+  "draft": {
+    "summary": "This excerpt lists 50 references related to damage-healing models, fracture mechanics, cohesive zone models, and self-healing materials from engineering literature, focusing on the",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "damage-healing model for self-healing materials. Appl Mech Mater 2015;784:111–8.",
+        "topic": "material",
+        "start_character": 72001,
+        "end_character": 72081,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:30:16.585553+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "observed_at": "2026-11-08T15:07:40.357604+00:00",
+  "model": "qwen3:4b",
+  "seconds": 256.75,
+  "events": [
+    {
+      "status": "pulling manifest"
+    },
+    {
+      "status": "pulling 3e4cb1417446",
+      "digest": "sha256:3e4cb14174460404e7a233e531675303b2fbf7749c02f91864fe311ab6344e4f",
+      "total": 2497280480
+    },
+    {
+      "status": "pulling 2d54db2b9bb2",
+      "digest": "sha256:2d54db2b9bb29ce7db54fea63a891f5859603813c555b1f88b5e0994652897f9",
+      "total": 1506
+    },
+    {
+      "status": "pulling d18a5cc71b84",
+      "digest": "sha256:d18a5cc71b84bc4af394a31116bd3932b42241de70c77d2b76d69a314ec8aa12",
+      "total": 11338
+    },
+    {
+      "status": "pulling cff3f395ef37",
+      "digest": "sha256:cff3f395ef3756ab63e58b0ad1b32bb6f802905cae1472e6a12034e4246fbbdb",
+      "total": 120
+    },
+    {
+      "status": "pulling e18a783aae55",
+      "digest": "sha256:e18a783aae5525fd2852fc94c985541a77e791e034abc2d3056474d59de336fc",
+      "total": 487,
+      "completed": 487
+    },
+    {
+      "status": "verifying sha256 digest"
+    },
+    {
+      "status": "writing manifest"
+    },
+    {
+      "status": "success"
+    }
+  ],
+  "status": "success",
+  "scope": "Added official Ollama model only; existing installed models and routing were preserved"
+}

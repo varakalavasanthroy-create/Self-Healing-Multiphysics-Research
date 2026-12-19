@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "225fbaa6f9fe53a7f0186ea9ee74dc4131f7223dd734d931d2589cbac254c385",
+    "chunk_sha256": "680a4e3aa9d5e49f31cc5867922d8c0bee0edc81f39b08d8d1fc0e981c7b7d32",
+    "start": 42000,
+    "end": 48000,
+    "index": 7
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:58:26.464675+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:58:38.5516896Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Microcapsules significantly alter polymeric network response to mechanical loading, enabling self-healing resin development through pharmaceutical-inspired encapsulation techniques\",\n  \"excerpts\": [\n    {\n      \"quote\": \"the presence of microcapsules proved to significantly change the response of the polymeric network to mechanical loading\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11971411500,
+    "load_duration": 3201576800,
+    "prompt_eval_count": 2229,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3370715000,
+    "eval_count": 82,
+    "eval_duration": 5380534000
+  },
+  "draft": {
+    "summary": "Microcapsules significantly alter polymeric network response to mechanical loading, enabling self-healing resin development through pharmaceutical-inspired encapsulation techniques",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "the presence of microcapsules proved to significantly change the response of the polymeric network to mechanical loading",
+        "topic": "mechanics",
+        "start_character": 42142,
+        "end_character": 42262,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:58:38.585086+00:00"
+}

@@ -1,0 +1,24 @@
+{
+  "category": "CONDITIONAL_ASSUMED_INPUTS",
+  "missing": [],
+  "scientificValidation": "NOT_ESTABLISHED",
+  "missingTargetInputs": {
+    "category": "NOT_IDENTIFIABLE",
+    "missing": [
+      "calibratedStrength",
+      "measuredViscosity"
+    ],
+    "scientificValidation": "NOT_ESTABLISHED"
+  },
+  "record": {
+    "value": 0.008,
+    "unit": "Pa s",
+    "formulationId": "OPEN",
+    "temperatureRangeK": [
+      293,
+      303
+    ],
+    "provenance": "ASSUMED"
+  },
+  "schemaVersion": 1
+}

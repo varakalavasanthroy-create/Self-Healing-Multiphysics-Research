@@ -1,0 +1,95 @@
+{
+  "status": "SPECIFICATION_ONLY_NOT_CONFIGURED_OR_SOLVED",
+  "units": "m,kg,s,Pa,K",
+  "physics": {
+    "solver": "transient pressure-based laminar VOF air/liquid, isothermal, no reaction initially",
+    "interface": "surface tension and measured wall adhesion; choose supported curvature/interface reconstruction in installed release",
+    "gas": "vented benchmark: consistent ambient reference; trapped branch: compressible gas and measured initial absolute pressure",
+    "gravity": "include only when measured geometry/properties produce significant Bond number",
+    "inertial_startup": "resolve or exclude from viscous Washburn comparison; no claim of zero-time singular speed"
+  },
+  "existing_verification_working_points_not_measurements": {
+    "capsule_inner_radius_m": 1.776e-05,
+    "liquid_viscosity_Pa_s": 0.008,
+    "surface_tension_N_m": 0.032,
+    "advancing_angle_deg": 25,
+    "core_total_geometric_volume_m3": 2.3464834402558837e-14
+  },
+  "required_actual_inputs": {
+    "mechanical_aperture_file": null,
+    "aperture_file_columns": [
+      "x_m",
+      "z_m",
+      "gap_m",
+      "connected_fluid_flag",
+      "mechanical_load_id"
+    ],
+    "capsule_initial_liquid_volume_m3": null,
+    "capsule_initial_gas_volume_m3": null,
+    "capsule_gas_replacement_mechanism": null,
+    "rupture_neck_radius_m": null,
+    "rupture_neck_length_m": null,
+    "liquid_density_kg_m3": null,
+    "gas_density_model_and_initial_absolute_pressure_Pa": null,
+    "liquid_viscosity_vs_temperature_data": null,
+    "surface_tension_vs_temperature_data": null,
+    "advancing_receding_contact_angle_data": null
+  },
+  "geometry": {
+    "regions": [
+      "finite_capsule_reservoir",
+      "actual_rupture_neck",
+      "connected_crack_gap",
+      "air_escape_path_if_present"
+    ],
+    "crack_gap_rule": "Use deformed normal separation and connectivity. Zero gap under pure II/III gives NO_FLOW_DOMAIN, not an artificial positive gap.",
+    "reservoir_rule": "Liquid patch is finite; full liquid volume cannot leave a rigid sealed capsule without gas entry, initial gas expansion or shell compliance. Model the selected mechanism.",
+    "neck_rule": "Retain explicit neck or compare with independent Poiseuille neck resistance only when slender laminar conditions hold.",
+    "wall_conditions": "no slip; stationary walls first; moving walls require validated geometric conservation"
+  },
+  "boundaries": {
+    "vented_crack": "gas pressure outlet to declared ambient; liquid backflow fraction zero unless measured liquid return is physical",
+    "trapped_crack": "sealed gas region, compressible gas, no artificial outlet",
+    "reservoir": "no permanent liquid velocity/mass-flow inlet; patch measured initial liquid/gas, use wall/actual gas vent",
+    "synthetic_Washburn_benchmark_exception": "Infinite reservoir is permitted only in separately named analytic benchmark; not finite capsule release"
+  },
+  "study_sequence": [
+    "Static Laplace pressure with matching 2D cylindrical or 3D spherical curvature",
+    "Vented constant slit Washburn after inertial startup",
+    "Variable aperture with matched rectangular sidewall correction",
+    "Finite capsule reservoir and resolved neck",
+    "Vented versus trapped gas and reservoir replacement mechanism",
+    "Independent mesh/time-step convergence and mass ledger",
+    "Only then measured ROMP viscosity/thermal/reactive coupling"
+  ],
+  "refinement_plan_engineering_choices": {
+    "cells_through_minimum_open_gap": [
+      8,
+      16,
+      32
+    ],
+    "time_step_factors": [
+      1,
+      0.5,
+      0.25
+    ],
+    "initial_interface_Courant_upper_trial": 0.25,
+    "acceptance": "Predeclare observable-based tolerances; initial 2 percent front/pressure changes and 1 percent mass imbalance are proposals, not universal constants"
+  },
+  "actual_solver_exports_required": [
+    "time_s",
+    "front_position_definition_and_m",
+    "liquid_mass_reservoir_kg",
+    "liquid_mass_crack_kg",
+    "liquid_mass_neck_kg",
+    "cumulative_liquid_in_kg",
+    "cumulative_liquid_out_kg",
+    "mass_balance_residual_kg",
+    "pressure_liquid_Pa",
+    "pressure_gas_absolute_Pa",
+    "neck_flow_m3_s",
+    "capillary_pressure_Pa",
+    "velocity_m_s"
+  ],
+  "validation_granted": false
+}

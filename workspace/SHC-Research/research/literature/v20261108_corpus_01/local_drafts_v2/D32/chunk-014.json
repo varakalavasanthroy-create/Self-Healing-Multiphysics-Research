@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "149becd50ae19b07edc4c5ff7423984708ac49f1766b6258310d9a140770e17a",
+    "chunk_sha256": "fdd6bde7ab971681dbab6e7bf648cd7dd3f863126a67103d4efeeb732fa46762",
+    "start": 84000,
+    "end": 90000,
+    "index": 14
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:21:37.402347+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:21:50.0444713Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 25 research references on self-healing materials using microencapsulation techniques, focusing on epoxy composites, microcapsule design, healing efficiency, and \",\n  \"excerpts\": [\n    {\n      \"quote\": \"Preparation and performance of self-healing epoxy composites by microcapsulated approach\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12530462000,
+    "load_duration": 2799262100,
+    "prompt_eval_count": 2738,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 4167785000,
+    "eval_count": 86,
+    "eval_duration": 5551886000
+  },
+  "draft": {
+    "summary": "This excerpt lists 25 research references on self-healing materials using microencapsulation techniques, focusing on epoxy composites, microcapsule design, healing efficiency, and ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Preparation and performance of self-healing epoxy composites by microcapsulated approach",
+        "topic": "material",
+        "start_character": 84125,
+        "end_character": 84213,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:21:50.072076+00:00"
+}

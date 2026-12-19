@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "d496d65e20161626d81eb5d11805bdd2a2e6dbaed9cc9990a49087365376415d",
+    "chunk_sha256": "f43175e04743b9e25715c6340e8ca71cca52245d43b2f69406c1ba80cfd89fc5",
+    "start": 24000,
+    "end": 30000,
+    "index": 4
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:37:32.782038+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:37:43.7356665Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Theoretical model describes crack intersection probability with microcapsules in self-healing composites using binomial distribution, assuming negligible wall thickness and random \",\n  \"excerpts\": [\n    {\n      \"quote\": \"The probability that a linear crack passes through a microcapsule in the sampling region is\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10832378300,
+    "load_duration": 3364431400,
+    "prompt_eval_count": 1339,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2068453000,
+    "eval_count": 84,
+    "eval_duration": 5387169000
+  },
+  "draft": {
+    "summary": "Theoretical model describes crack intersection probability with microcapsules in self-healing composites using binomial distribution, assuming negligible wall thickness and random ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "The probability that a linear crack passes through a microcapsule in the sampling region is",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:37:43.766423+00:00"
+}

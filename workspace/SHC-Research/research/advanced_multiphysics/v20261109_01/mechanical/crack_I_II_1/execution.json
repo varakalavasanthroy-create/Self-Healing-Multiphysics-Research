@@ -1,0 +1,87 @@
+{
+  "kind": "crack",
+  "family": "I_II",
+  "mesh_level": 1,
+  "status": "SOLVED_NOT_YET_NUMERICALLY_VERIFIED",
+  "started_utc": "2026-11-09T15:39:41.180200+00:00",
+  "configuration": {
+    "parameter_status": "Existing uncalibrated verification working points; not measured target-system properties",
+    "outer_radius_m": 2.014e-05,
+    "inner_radius_m": 1.776e-05,
+    "matrix_E_Pa": 3400000000,
+    "matrix_nu": 0.35,
+    "shell_E_Pa": 3120000000,
+    "shell_nu": 0.37,
+    "core_bulk_Pa": 1500000000,
+    "KI_reference_Pa_sqrt_m": 421300,
+    "standoff_m": 0.0002014,
+    "core_initial_absolute_pressure_Pa": null,
+    "core_cavitation_pressure_Pa": null,
+    "domain_factors": [
+      20,
+      40,
+      80
+    ],
+    "shell_layers": [
+      4,
+      8,
+      12
+    ],
+    "matrix_layers": [
+      12,
+      18,
+      24
+    ],
+    "angular_cells": [
+      16,
+      24,
+      32
+    ],
+    "crack_radius_m": 0.001,
+    "crack_refinement_factors": [
+      1,
+      2,
+      3
+    ],
+    "crack_domain_factors": [
+      1,
+      2
+    ],
+    "crack_depth_radius_ratios": [
+      2,
+      4
+    ]
+  },
+  "input_sha256": "202b8dbcf520c96c31ba25b350a9c134d1d04ee8ee5d5ef608b7fc82bc1f5b02",
+  "prefect_task_run_id": "01a1c0f7-1683-7f75-ae38-5fd0618a520e",
+  "physical_validation": "NOT_ESTABLISHED",
+  "model": "3D capsule-free fixed crack, exact leading-field boundary; not growth",
+  "command": [
+    "C:\\Program Files\\ANSYS Inc\\v261\\ansys\\bin\\winx64\\ANSYS261.exe",
+    "-b",
+    "-smp",
+    "-np",
+    "2",
+    "-m",
+    "1024",
+    "-j",
+    "bench",
+    "-i",
+    "crack.inp",
+    "-o",
+    "solver.out"
+  ],
+  "pid": 45712,
+  "exit_code": 0,
+  "elapsed_seconds": 21.953000000008615,
+  "solver_error_markers": 0,
+  "solver_warning_markers": 2122,
+  "output_checksums": {
+    "fracture.csv": "edad1587a54abc208ad8edd279ba026fc957c941de87fcaf1e07e746ccfc1db6",
+    "displacement.csv": "475ad236f6d010df80bcdd940b2a4ad7fe7e8397f3cf5f8e62f635fe0e2e385f",
+    "stress.csv": "79585e76bc7283a0a15717c148694a97c8f2db46e8950230c6d03fe8bc4c28ec",
+    "reactions.csv": "fc89c86173fbdd9b4e9e8cd21da600d2644da014683d3d5d75990f828e5d7418",
+    "crack.rst": "1dd9bafe95101a2a92f31844428c27754875f1bd712b2672077cb3c38b0bf45a"
+  },
+  "finished_utc": "2026-11-09T15:40:03.236738+00:00"
+}

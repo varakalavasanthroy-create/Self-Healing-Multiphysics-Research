@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "225fbaa6f9fe53a7f0186ea9ee74dc4131f7223dd734d931d2589cbac254c385",
+    "chunk_sha256": "d6900ca0218f18a92957f73c2ce5a00a9c48ebcdadae5d8402ea244876ed10dc",
+    "start": 48000,
+    "end": 54000,
+    "index": 8
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:58:38.587649+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:58:52.9608221Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt details research on self-healing dental polymers using N,N-Dimethylacrylamide (DMAM) microcapsules to enhance fracture toughness. The study shows DMAM acts as a buffer\", \"excerpts\": [\n    {\n      \"quote\": \"A high-toughness healing agent system containing N,N-Dimethylacrylamide (DMAM) was specifically designed for microcapsule-based self-healing dental polymers.\",\n      \"topic\": \"transport\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 14266747300,
+    "load_duration": 3113574700,
+    "prompt_eval_count": 2298,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3457456000,
+    "eval_count": 115,
+    "eval_duration": 7681218000
+  },
+  "draft": {
+    "summary": "This excerpt details research on self-healing dental polymers using N,N-Dimethylacrylamide (DMAM) microcapsules to enhance fracture toughness. The study shows DMAM acts as a buffer",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "A high-toughness healing agent system containing N,N-Dimethylacrylamide (DMAM) was specifically designed for microcapsule-based self-healing dental polymers.",
+        "topic": "transport",
+        "start_character": 51094,
+        "end_character": 51251,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:58:52.987335+00:00"
+}

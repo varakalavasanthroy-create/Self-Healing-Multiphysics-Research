@@ -1,0 +1,51 @@
+{
+  "execution_id": "master14_20261109",
+  "observed_at": "2026-11-09T02:56:04.934728+00:00",
+  "software": {
+    "python": "3.12.14",
+    "MATLAB": "R2026a Update5",
+    "ANSYS": "2026 R1"
+  },
+  "input_configuration": "39 hash-pinned local text derivatives; source candidates not target-approved; fixed synthetic geometry/slit fixtures",
+  "jobs": {
+    "corpus_drafts": {
+      "id": "eba162cc-f6dd-4c63-a8af-8d573b19cf08",
+      "state": "COMPLETED",
+      "start_time": "2026-11-08T18:28:30.842448Z",
+      "end_time": "2026-11-08T19:38:54.739834Z",
+      "run_count": 1
+    },
+    "matlab": {
+      "id": "ee1bda53-51cd-43b1-a650-c6191041dbf3",
+      "state": "COMPLETED",
+      "start_time": "2026-11-08T19:39:07.684264Z",
+      "end_time": "2026-11-08T19:39:22.747715Z",
+      "run_count": 1
+    },
+    "telegram_health": {
+      "id": "42bf86c8-b34c-4be8-a092-5ef78b905951",
+      "state": "COMPLETED",
+      "start_time": "2026-11-09T02:38:46.053423Z",
+      "end_time": "2026-11-09T02:38:46.149418Z",
+      "run_count": 1
+    },
+    "fluent_vof_smoke": {
+      "id": "c489935a-50d6-49e1-96a0-b11ef3ad4d2c",
+      "state": "COMPLETED",
+      "start_time": "2026-11-09T02:48:59.677129Z",
+      "end_time": "2026-11-09T02:49:36.119667Z",
+      "run_count": 1
+    },
+    "fluent_saved_result_images": {
+      "id": "27a8653e-d027-4f31-aafd-22626a516dc1",
+      "state": "COMPLETED",
+      "start_time": "2026-11-09T02:51:58.433793Z",
+      "end_time": "2026-11-09T02:53:12.244272Z",
+      "run_count": 1
+    }
+  },
+  "science_tests_passed": 113,
+  "frozen_source_files_unchanged": 355,
+  "scientific_acceptance": "NEEDS_REVIEW",
+  "experimental_validation": "NOT_ESTABLISHED"
+}

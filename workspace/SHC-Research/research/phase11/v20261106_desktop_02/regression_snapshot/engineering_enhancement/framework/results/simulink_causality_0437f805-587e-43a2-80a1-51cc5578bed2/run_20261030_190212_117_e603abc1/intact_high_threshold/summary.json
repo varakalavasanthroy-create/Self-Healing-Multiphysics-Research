@@ -1,0 +1,101 @@
+{
+  "name": "intact_high_threshold",
+  "outputDir": "results\\simulink_causality_0437f805-587e-43a2-80a1-51cc5578bed2\\run_20261030_190212_117_e603abc1\\intact_high_threshold",
+  "status": "EXECUTED",
+  "gate": "GREEN",
+  "syntheticThresholdPa": 3.360174364363949E+7,
+  "numberDensity": 1.0E+12,
+  "buildStatus": "BUILT",
+  "rawMat": "results\\simulink_causality_0437f805-587e-43a2-80a1-51cc5578bed2\\run_20261030_190212_117_e603abc1\\intact_high_threshold\\raw_simulation.mat",
+  "checks": [
+    {
+      "check": "all_outputs_finite",
+      "observed": 1,
+      "tolerance": 1,
+      "passed": true,
+      "unit": "boolean"
+    },
+    {
+      "check": "irreversible_latch",
+      "observed": 0,
+      "tolerance": 0,
+      "passed": true,
+      "unit": "flag increment"
+    },
+    {
+      "check": "release_before_latch",
+      "observed": 0,
+      "tolerance": 2.3465834402558831E-20,
+      "passed": true,
+      "unit": "m3"
+    },
+    {
+      "check": "delivery_before_latch",
+      "observed": 0,
+      "tolerance": 2.3465834402558831E-20,
+      "passed": true,
+      "unit": "m3"
+    },
+    {
+      "check": "front_advance_before_latch",
+      "observed": 0,
+      "tolerance": 1E-12,
+      "passed": true,
+      "unit": "m"
+    },
+    {
+      "check": "reservoir_volume_conservation",
+      "observed": 4.116591747805328E-26,
+      "tolerance": 2.3465834402558831E-20,
+      "passed": true,
+      "unit": "m3"
+    },
+    {
+      "check": "delivery_within_available_supply",
+      "observed": 0,
+      "tolerance": 2.3465834402558831E-20,
+      "passed": true,
+      "unit": "m3"
+    },
+    {
+      "check": "nonnegative_remaining",
+      "observed": 2.34648344026E-14,
+      "tolerance": -2.3465834402558831E-20,
+      "passed": true,
+      "unit": "m3"
+    },
+    {
+      "check": "filled_volume_vs_aperture_quadrature",
+      "observed": 0,
+      "tolerance": 2.3465834402558831E-20,
+      "passed": true,
+      "unit": "m3"
+    },
+    {
+      "check": "intact_latch_zero",
+      "observed": 0,
+      "tolerance": 0,
+      "passed": true,
+      "unit": "flag"
+    },
+    {
+      "check": "intact_final_delivery_zero",
+      "observed": 0,
+      "tolerance": 2.3465834402558831E-20,
+      "passed": true,
+      "unit": "m3"
+    }
+  ],
+  "finalOutputs": {
+    "time_s": 0.0041739686312,
+    "sigma1_out": 1.680087250554036E+7,
+    "ruptured_out": 0,
+    "Vrelease_out": 0,
+    "Vremaining_out": 2.34648344026E-14,
+    "L_front_out": 0.000201,
+    "Vdelivered_out": 0,
+    "coverage_out": 0,
+    "population_coverage_out": 0
+  },
+  "reason": "Synthetic release-causality/ledger checks only; no transient-convergence claim."
+}

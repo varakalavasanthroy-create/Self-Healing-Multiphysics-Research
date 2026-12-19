@@ -1,0 +1,39 @@
+{
+  "execution_id": "case_bound_scientific_review_20261108_01",
+  "created_utc": "2026-11-07T19:33:06.491905+00:00",
+  "case_id": "efff5620-6ca7-4e6a-899a-8c7d7d7391d8",
+  "case_prefect_run": "87baf29c-ac90-4d7a-bc12-c1d8bca8b566",
+  "input_classification": "REAL_COMPLETED_BASELINE_REVIEW_RECEIPT_NOT_HUMAN_APPROVAL",
+  "review": {
+    "review_id": "ede29cd6-eba0-4fb4-b653-f95376ee89d1",
+    "case_id": "efff5620-6ca7-4e6a-899a-8c7d7d7391d8",
+    "stage": "VALIDATION",
+    "artifact_path": "research/evidence_workflow/v20261108_01/runs/efff5620-6ca7-4e6a-899a-8c7d7d7391d8/validation.json",
+    "artifact_sha256": "6871b8559df0a7201211c532efa14ae796a1c41c72f3af023bd9b0931133d5f5",
+    "status": "DELIVERED_PENDING_HUMAN",
+    "created_utc": "2026-11-07T19:33:06.324538+00:00",
+    "delivery_started_utc": "2026-11-07T19:33:06.334185+00:00",
+    "decision_json": null,
+    "receipt": {
+      "approval_granted": false,
+      "artifact_sha256": "6871b8559df0a7201211c532efa14ae796a1c41c72f3af023bd9b0931133d5f5",
+      "decision": "PENDING_HUMAN_REVIEW",
+      "http_status": 202,
+      "received": true,
+      "review_id": "ede29cd6-eba0-4fb4-b653-f95376ee89d1",
+      "scheduler": "Prefect only",
+      "schema_version": 1,
+      "valid": true
+    }
+  },
+  "gmail_emails_sent": 0,
+  "scientific_jobs_submitted": 0,
+  "material_laws_enabled": 0,
+  "cfd_enabled": false,
+  "physical_validation": "INSUFFICIENT EVIDENCE",
+  "software": {
+    "n8n": "2.46.6",
+    "python": "3.12.14"
+  },
+  "input_configuration": "Namespaced loopback review-receipt channel; no scientific approval or execution"
+}

@@ -1,0 +1,21 @@
+{
+  "execution_id": "master14_20261109",
+  "date": "2026-11-09T02:43:25.192225+00:00",
+  "software": "Python3.12.14",
+  "inputs_SI": {
+    "h_m": 1e-05,
+    "x0_m": 0.0001,
+    "mu_Pa_s": 0.004,
+    "gamma_N_m": 0.032,
+    "theta_rad": 1.0471975511965976,
+    "rho_kg_m3": 970.0
+  },
+  "results": {
+    "capillary_pressure_Pa": 3200.0000000000005,
+    "squared_front_coefficient_m2_s": 1.3333333333333335e-05,
+    "initial_ideal_speed_m_s": 0.06666666666666667,
+    "Re_h": 0.1616666666666667,
+    "Ca": 0.008333333333333333
+  },
+  "scope": "Synthetic analytical screening, not CFD or target validation"
+}

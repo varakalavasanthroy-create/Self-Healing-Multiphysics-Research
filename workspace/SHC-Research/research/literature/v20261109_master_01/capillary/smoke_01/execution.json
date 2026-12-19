@@ -1,0 +1,50 @@
+{
+  "execution_id": "master14_20261109",
+  "date": "2026-11-09",
+  "status": "FAILED",
+  "input_configuration_SI": {
+    "h_m": 1e-05,
+    "x0_m": 0.0001,
+    "mu_Pa_s": 0.004,
+    "gamma_N_m": 0.032,
+    "theta_rad": 1.0471975511965976,
+    "rho_kg_m3": 970.0
+  },
+  "analytical_screen": {
+    "capillary_pressure_Pa": 3200.0000000000005,
+    "squared_front_coefficient_m2_s": 1.3333333333333335e-05,
+    "initial_ideal_speed_m_s": 0.06666666666666667,
+    "Re_h": 0.1616666666666667,
+    "Ca": 0.008333333333333333
+  },
+  "classification": "SYNTHETIC_NATIVE_SMOKE_NOT_CAPILLARY_VALIDATION",
+  "requested_steps": 10,
+  "time_step_s": 1e-08,
+  "steps_completed": 0,
+  "version": "Ansys Fluent 2026 R1",
+  "native_mesh_check_passed": true,
+  "scalar_fields": [
+    "cell-volume",
+    "cell-equivolume-skew",
+    "boundary-volume-dist",
+    "cell-volume-change",
+    "phase-1-density",
+    "phase-1-density-all",
+    "phase-1-vof",
+    "phase-1-sm-vof-grad-dx",
+    "phase-1-sm-vof-grad-dy",
+    "phase-1-sm-vof-grad-mag",
+    "phase-1-viscosity-lam",
+    "phase-2-density",
+    "phase-2-density-all",
+    "phase-2-vof",
+    "phase-2-sm-vof-grad-dx",
+    "phase-2-sm-vof-grad-dy",
+    "phase-2-sm-vof-grad-mag",
+    "phase-2-viscosity-lam"
+  ],
+  "error_type": "RuntimeError",
+  "reason": "Value is not allowed\nError Object: (volume-fraction is_not_in (pressure pressure-coefficient dynamic-pressure absolute-pressure total-pressure rel-total-pressure density density-all velocity-magnitude x-velocity y-velocity stream-function radial-velocity tangential-velocity rel-velocity-magnitude relative-x-velocity relative-y-velocity rel-radial-velocity rel-tangential-velocity mesh-x-velocity mesh-y-velocity velocity-angle relative-velocity-angle vorticity-mag cell-reynolds-number cell-convective-courant-number q-criterion raw-q-criterion lambda2-criterion viscosity-lam wall-shear x-wall-shear y-wall-shear skin-friction-coef cell-partition-active cell-partition-stored cell-id cell-element-type cell-type cell-zone partition-neighbors cell-weight x-coordinate y-coordinate axial-coordinate radial-coordinate face-area-magnitude x-face-area y-face-area cell-volume orthogonal-quality cell-equiangle-skew cell-equivolume-skew face-handedness mark-poor-elements interface-overlap-fraction cell-wall-distance aspect-ratio cell-refine-level smoothed-cell-refine-level boundary-layer-cells boundary-cell-dist boundary-normal-dist boundary-volume-dist cell-volume-change mass-imbalance strain-rate",
+  "owned_solver_exit_confirmed": true,
+  "source_sha256": "9dcc7a8d09e86a89377c5a824b7e6c4f8b47eeb334a0d03e1d6217d7023ac443"
+}

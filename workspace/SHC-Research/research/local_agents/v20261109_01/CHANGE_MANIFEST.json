@@ -1,0 +1,92 @@
+{
+  "new_sources": [
+    {
+      "path": "shc/local_scientific_team.py",
+      "sha256": "e9dd76e1a88acd7d4c91d46a35f9146284795008e7273b81547e7bebc0e632d4"
+    },
+    {
+      "path": "shc/local_team_status.py",
+      "sha256": "3a956811e1e773e294464454f1da2cef4dc9e78ada7759c381336978a87069fa"
+    },
+    {
+      "path": "shc/local_mcp_tool_gate.py",
+      "sha256": "23ef51887cd77d7d6a0c37d062e7f907caf2fb1ce2867b14c16a2bae706a2782"
+    },
+    {
+      "path": "mcp/local_scientific_agents.py",
+      "sha256": "386a70260c5642459f670b225e6ab52e328d4786c3e62d4139f5275bca7f0020"
+    },
+    {
+      "path": "workflows/local_scientific_team.py",
+      "sha256": "478da75261dbe38e0e0ce237044fe2ac724da9713c994681c4a8ec1c2d7391a8"
+    },
+    {
+      "path": "scripts/run_local_scientific_team.py",
+      "sha256": "203d8145fe633712abbb68a2c2e0546433a8df22e4e468cf83af8e89e7d0994e"
+    },
+    {
+      "path": "scripts/qualify_local_readonly_mcp.py",
+      "sha256": "bec41a4131166926b9d44c86183e81aff49db55c4d055fa46907c1bd05d8bc34"
+    },
+    {
+      "path": "scripts/report_local_scientific_team.py",
+      "sha256": "69a36ce79bd928435bc6b552d768c606b490df5c5c1d9ecdb6743a0a6d1c41d6"
+    },
+    {
+      "path": "scripts/backup_local_scientific_team.py",
+      "sha256": "e1fd60e321617429a17da91ed13e7194f11c48c2c340e1f9e1172b48a258348c"
+    },
+    {
+      "path": "tests/test_local_scientific_team.py",
+      "sha256": "cecdfb11601ebf732d739f989cdf9fb4ab2ee91d66b1648d81543f43c126dbf6"
+    },
+    {
+      "path": "tests/test_local_scientific_mcp.py",
+      "sha256": "873dd74ae981cf7d89ec8e69ccc612337664734ebe80739fc3115ea737ca089d"
+    },
+    {
+      "path": "tests/test_local_mcp_tool_gate.py",
+      "sha256": "77a6c9b4ebdc48654c841e5f0e5a0b82171814a7a4ca77b2bb77b0dd3806b583"
+    },
+    {
+      "path": "tests/test_local_team_status.py",
+      "sha256": "713be526d0c7882ea6b212b0958ff0d77be4475e0e4e6579ead44050c149874d"
+    }
+  ],
+  "modified_preexisting_sources": [
+    {
+      "path": "scripts/serve_architecture.py",
+      "before_sha256": "13676b6f5425098882e32c4a2bc4ff3e6497fc3ccfaa53d2cecb2bc51fe52010",
+      "after_sha256": "692ff63520799ecf23efd14aa0723d4343e9672f0db4a312e5b128e3948a2d74"
+    },
+    {
+      "path": "scripts/architecture_dashboard.py",
+      "before_sha256": "9e7c0417eee66a4482f3c84be9c42a258e284b416ad6c3bf67ce0393d6bddf14",
+      "after_sha256": "c720b2d01d0ffda32f2ae8fa53542619854046410b9f20974170440580947fb6"
+    }
+  ],
+  "new_plugin": [
+    {
+      "file": "index.mjs",
+      "sha256": "64c5976ab0a8e24b105df15070cf119c770acf7e6bbdb292467d9e34f303565d",
+      "installed_copy_matches": true
+    },
+    {
+      "file": "package.json",
+      "sha256": "caf68a5393f0a04215a0587ea23fc362894a8b7a8cc80e424265b677d3565701",
+      "installed_copy_matches": true
+    },
+    {
+      "file": "openclaw.plugin.json",
+      "sha256": "945cef88b8c6c226a72017015fb4fafbf823d1f3585c05e4c1bb9d68f369e221",
+      "installed_copy_matches": true
+    }
+  ],
+  "application_config_changes": [
+    "new shc-local-scientific plugin entry, owner-only config and supported install/load registration"
+  ],
+  "original_phone_source": "RESTORED_UNCHANGED",
+  "existing_solver_models": "PRESERVED_NO_SOURCE_MODIFICATION",
+  "no_new_windows_startup_tasks": true,
+  "no_security_permission_changes": true
+}

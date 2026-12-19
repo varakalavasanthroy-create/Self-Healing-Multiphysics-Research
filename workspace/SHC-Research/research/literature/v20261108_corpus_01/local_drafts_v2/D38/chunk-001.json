@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "dc687324f91020e7035128fbdb4d60fdc2bb238485e7c34c6dab21c25e3bf6be",
+    "chunk_sha256": "0b8f0c638c7fbec0a815feda9a7bdefd8fd318e75f922836ef26c60acafbe720",
+    "start": 6000,
+    "end": 12000,
+    "index": 1
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:37:57.006351+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:38:08.1182077Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"XFEM and cohesive zone models (CZM) require external criteria for crack growth prediction, while peridynamic (PD) theory avoids this by modeling damage without spatial derivatives.\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The major difficulty in predicting fracture with computational methods, which are based on classical continuum theory, is rooted in mathematical formulation which assumes that the \",\n      \"topic\": \"limitations\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11000190100,
+    "load_duration": 2842877700,
+    "prompt_eval_count": 1484,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2222530000,
+    "eval_count": 99,
+    "eval_duration": 5924019000
+  },
+  "draft": {
+    "summary": "XFEM and cohesive zone models (CZM) require external criteria for crack growth prediction, while peridynamic (PD) theory avoids this by modeling damage without spatial derivatives.",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "The major difficulty in predicting fracture with computational methods, which are based on classical continuum theory, is rooted in mathematical formulation which assumes that the ",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:38:08.145413+00:00"
+}

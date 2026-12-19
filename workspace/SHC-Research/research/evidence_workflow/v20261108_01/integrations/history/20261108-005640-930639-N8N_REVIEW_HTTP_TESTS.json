@@ -1,0 +1,59 @@
+{
+  "execution_id": "n8n_scientific_review_http_tests_20261108_01",
+  "created_utc": "2026-11-07T19:24:49.084552+00:00",
+  "input_classification": "CONTROLLED_INTEGRATION_TEST_NO_SCIENTIFIC_APPROVAL",
+  "tests": [
+    {
+      "test": "missing_auth",
+      "http_status": 403,
+      "passed": true,
+      "receipt_decision": null,
+      "approval_granted": null
+    },
+    {
+      "test": "wrong_auth",
+      "http_status": 403,
+      "passed": true,
+      "receipt_decision": null,
+      "approval_granted": null
+    },
+    {
+      "test": "null_body",
+      "http_status": 400,
+      "passed": true,
+      "receipt_decision": null,
+      "approval_granted": false
+    },
+    {
+      "test": "missing_review_identity",
+      "http_status": 400,
+      "passed": true,
+      "receipt_decision": null,
+      "approval_granted": false
+    },
+    {
+      "test": "malformed_hash",
+      "http_status": 400,
+      "passed": true,
+      "receipt_decision": null,
+      "approval_granted": false
+    },
+    {
+      "test": "unexpected_execution_field",
+      "http_status": 400,
+      "passed": true,
+      "receipt_decision": null,
+      "approval_granted": false
+    },
+    {
+      "test": "valid_receipt",
+      "http_status": 202,
+      "passed": true,
+      "receipt_decision": "PENDING_HUMAN_REVIEW",
+      "approval_granted": false
+    }
+  ],
+  "all_passed": true,
+  "emails_sent": 0,
+  "scientific_jobs_submitted": 0
+}

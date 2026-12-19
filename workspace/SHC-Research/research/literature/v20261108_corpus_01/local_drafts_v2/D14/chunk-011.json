@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "39934c41968010d2d518cc7671e2d13f9bb4cecae23f489233452682b2a1978f",
+    "chunk_sha256": "45d71954b144f594598b183ab46ef48b511780c70af561047f3341ff68552a98",
+    "start": 66000,
+    "end": 66742,
+    "index": 11
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:52:04.958103+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:52:14.856089Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt contains a journal reference (Buildings 2024, 14, 2201), a list of citations (Bureau of Transport and Communications Economics, ISO 679:2009), and a disclaimer from MD\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The Cost of Maintaining the Australian National Highway System\",\n      \"topic\": \"transport\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 9750977800,
+    "load_duration": 3128290100,
+    "prompt_eval_count": 344,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 639854000,
+    "eval_count": 100,
+    "eval_duration": 5976581000
+  },
+  "draft": {
+    "summary": "This excerpt contains a journal reference (Buildings 2024, 14, 2201), a list of citations (Bureau of Transport and Communications Economics, ISO 679:2009), and a disclaimer from MD",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The Cost of Maintaining the Australian National Highway System",
+        "topic": "transport",
+        "start_character": 66124,
+        "end_character": 66186,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:52:14.888090+00:00"
+}

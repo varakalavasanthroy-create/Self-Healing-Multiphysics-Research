@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "96d7277015ea67b2f2a40ea8a2d9408daaba29774dbf40b892d3e88d49f24051",
+    "chunk_sha256": "d8f6eb17f3c5fb8a1c51e16f207535845cf29ab01df9a72a39fe16f8b32343d1",
+    "start": 24000,
+    "end": 30000,
+    "index": 4
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:36:43.597254+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:36:55.868866Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This study uses XFEM with cohesive surfaces to simulate healed concrete specimens under uniaxial tension, varying healed crack length ratios (25%-100%) and interfacial fracture co-\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The healed length with the smallest healed crack ratio has the smallest healed length which is equal to 25% of the cracked length and vice versa.\",\n      \"topic\": \"geometry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12148423500,
+    "load_duration": 2813965100,
+    "prompt_eval_count": 1885,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2806851000,
+    "eval_count": 104,
+    "eval_duration": 6510853000
+  },
+  "draft": {
+    "summary": "This study uses XFEM with cohesive surfaces to simulate healed concrete specimens under uniaxial tension, varying healed crack length ratios (25%-100%) and interfacial fracture co-",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "The healed length with the smallest healed crack ratio has the smallest healed length which is equal to 25% of the cracked length and vice versa.",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:36:55.895731+00:00"
+}

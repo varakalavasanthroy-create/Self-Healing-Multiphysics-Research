@@ -1,0 +1,11 @@
+{
+  "execution_id": "research_integrations_20261108_01",
+  "created_utc": "2026-11-07T19:25:56.082450+00:00",
+  "python": "3.12.14",
+  "input": "Controlled synthetic contracts; no live service writes",
+  "tests": 13,
+  "failures": 0,
+  "errors": 0,
+  "passed": true,
+  "output": "test_delegation_loop_rejected (test_integrations.ScientificIntegrationTests.test_delegation_loop_rejected) ... ok\ntest_fixed_dag_dry_run_has_no_execution_rights (test_integrations.ScientificIntegrationTests.test_fixed_dag_dry_run_has_no_execution_rights) ... ok\ntest_n8n_candidate_cannot_schedule_or_send (test_integrations.ScientificIntegrationTests.test_n8n_candidate_cannot_schedule_or_send) ... ok\ntest_nested_delegation_rejected (test_integrations.ScientificIntegrationTests.test_nested_delegation_rejected) ... ok\ntest_review_rollback_cannot_deactivate_another_workflow (test_integrations.ScientificIntegrationTests.test_review_rollback_cannot_deactivate_another_workflow) ... ok\ntest_review_rollback_uses_only_scoped_deactivation (test_integrations.ScientificIntegrationTests.test_review_rollback_uses_only_scoped_deactivation) ... ok\ntest_ris_duplicate_doi_rejected (test_integrations.ScientificIntegrationTests.test_ris_duplicate_doi_rejected) ... ok\ntest_ris_field_injection_rejected (test_integrations.ScientificIntegrationTests.test_ris_field_injection_rejected) ... ok\ntest_ris_round_trip_fields (test_integrations.ScientificIntegrationTests.test_ris_round_trip_fields) ... ok\ntest_role_cannot_self_approve (test_integrations.ScientificIntegrationTests.test_role_cannot_self_approve) ... ok\ntest_router_guard_rejects_cloud_or_additional_targets (test_integrations.ScientificIntegrationTests.test_router_guard_rejects_cloud_or_additional_targets) ... ok\ntest_unavailable_evidence_reference_rejected (test_integrations.ScientificIntegrationTests.test_unavailable_evidence_reference_rejected) ... ok\ntest_valid_proposal_is_still_only_review (test_integrations.ScientificIntegrationTests.test_valid_proposal_is_still_only_review) ... ok\n\n----------------------------------------------------------------------\nRan 13 tests in 0.002s\n\nOK\n"
+}

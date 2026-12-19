@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "19d11f5b100a904998cfec176832cea4062b43dcc1dec1acd90e6ac822558806",
+    "chunk_sha256": "580280c3aa9b54d807a7219d3c6133badcf38f63046de650150b3eb2a8e69b13",
+    "start": 24000,
+    "end": 28618,
+    "index": 4
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:13:48.616258+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:13:59.9935968Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 27 research references focusing on bio-based epoxy composites, natural fibers (e.g., mallow, jute, cellulose), and their mechanical properties, including impact,\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Kinetics and mechanical properties of bio-based epoxy composites comprising lignin-based epoxy resins.\",\n      \"topic\": \"limitations\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11256034700,
+    "load_duration": 2827638300,
+    "prompt_eval_count": 1918,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2789014000,
+    "eval_count": 94,
+    "eval_duration": 5630245000
+  },
+  "draft": {
+    "summary": "This excerpt lists 27 research references focusing on bio-based epoxy composites, natural fibers (e.g., mallow, jute, cellulose), and their mechanical properties, including impact,",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "Kinetics and mechanical properties of bio-based epoxy composites comprising lignin-based epoxy resins.",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:14:00.020629+00:00"
+}

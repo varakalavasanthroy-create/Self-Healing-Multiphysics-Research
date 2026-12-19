@@ -1,0 +1,121 @@
+{
+  "execution_id": "efff5620-6ca7-4e6a-899a-8c7d7d7391d8",
+  "executed_at_utc": "2026-11-07T19:24:57Z",
+  "matlab_version": "26.1.0.3346908 (R2026a) Update 5",
+  "configuration": {
+    "parameter_status": "Existing uncalibrated verification working points; not measured target-system properties",
+    "outer_radius_m": 2.014E-5,
+    "inner_radius_m": 1.776E-5,
+    "matrix_E_Pa": 3.4E+9,
+    "matrix_nu": 0.35,
+    "shell_E_Pa": 3.12E+9,
+    "shell_nu": 0.37,
+    "core_bulk_Pa": 1.5E+9,
+    "KI_reference_Pa_sqrt_m": 421300,
+    "standoff_m": 0.0002014,
+    "core_initial_absolute_pressure_Pa": [],
+    "core_cavitation_pressure_Pa": [],
+    "domain_factors": [
+      20,
+      40,
+      80
+    ],
+    "shell_layers": [
+      4,
+      8,
+      12
+    ],
+    "matrix_layers": [
+      12,
+      18,
+      24
+    ],
+    "angular_cells": [
+      16,
+      24,
+      32
+    ],
+    "crack_radius_m": 0.001,
+    "crack_refinement_factors": [
+      1,
+      2,
+      3
+    ],
+    "crack_domain_factors": [
+      1,
+      2
+    ],
+    "crack_depth_radius_ratios": [
+      2,
+      4
+    ]
+  },
+  "capsuleComparisons": [
+    {
+      "caseFolder": "C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/research/evidence_workflow/v20261108_01/runs/efff5620-6ca7-4e6a-899a-8c7d7d7391d8/mesh_0",
+      "meshLevel": 0,
+      "domainFactor": 40,
+      "shellNodes": 233,
+      "shellElements": 64,
+      "displacementRelativeL2": 0.00033344912259273364,
+      "stressCentroidRelativeRMS": 0.00050558798457483621,
+      "analyticCoreGaugePressure_Pa": -7.3173277472114479E+6,
+      "FECoreGaugePressure_Pa": -7.3200755859691E+6,
+      "pressureRelativeError": 0.0003755248982388453,
+      "closureNormalizedResidual": 3.145490150184045E-16,
+      "FEStressTensorRMS_Pa": 2.0318531176462475E+7,
+      "FEShellDisplacementRMS_m": 3.0955839915411529E-8
+    },
+    {
+      "caseFolder": "C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/research/evidence_workflow/v20261108_01/runs/efff5620-6ca7-4e6a-899a-8c7d7d7391d8/mesh_1",
+      "meshLevel": 1,
+      "domainFactor": 40,
+      "shellNodes": 641,
+      "shellElements": 192,
+      "displacementRelativeL2": 6.3347042697246091E-5,
+      "stressCentroidRelativeRMS": 0.00017527473421126381,
+      "analyticCoreGaugePressure_Pa": -7.3173277472114479E+6,
+      "FECoreGaugePressure_Pa": -7.317799728892E+6,
+      "pressureRelativeError": 6.4501918850408491E-5,
+      "closureNormalizedResidual": 9.436470450552388E-16,
+      "FEStressTensorRMS_Pa": 2.0313628422097012E+7,
+      "FEShellDisplacementRMS_m": 3.093098718681178E-8
+    },
+    {
+      "caseFolder": "C:/Users/Admin/Desktop/vasanth_25mem4r27/SHC-Research/research/evidence_workflow/v20261108_01/runs/efff5620-6ca7-4e6a-899a-8c7d7d7391d8/mesh_2",
+      "meshLevel": 2,
+      "domainFactor": 40,
+      "shellNodes": 1241,
+      "shellElements": 384,
+      "displacementRelativeL2": 2.5716833670804373E-5,
+      "stressCentroidRelativeRMS": 9.7943367485176452E-5,
+      "analyticCoreGaugePressure_Pa": -7.3173277472114479E+6,
+      "FECoreGaugePressure_Pa": -7.3174460599623E+6,
+      "pressureRelativeError": 1.6168846734632481E-5,
+      "closureNormalizedResidual": 2.9095783889202779E-15,
+      "FEStressTensorRMS_Pa": 2.0312967750304203E+7,
+      "FEShellDisplacementRMS_m": 3.09226523561501E-8
+    }
+  ],
+  "refinement": [
+    {
+      "beforeLevel": 0,
+      "afterLevel": 1,
+      "pressureRelativeChange": 0.00031100291910338655,
+      "displacementRMSRelativeChange": 0.00080348966716283843,
+      "stressRMSRelativeChange": 0.00024135296085900785
+    },
+    {
+      "beforeLevel": 1,
+      "afterLevel": 2,
+      "pressureRelativeChange": 4.8332290638376339E-5,
+      "displacementRMSRelativeChange": 0.00026953802557706851,
+      "stressRMSRelativeChange": 3.2524631601358497E-5
+    }
+  ],
+  "analytical_comparison_gate": true,
+  "mesh_convergence_gate": true,
+  "physical_validation": "NOT_COMPLETED",
+  "rupture_activation_gate": "NOT_EVALUATED",
+  "scope": "Conditional intact, bonded, axisymmetric representative cell; finite-domain approximation to single spherical inclusion. Not periodic RVE, not crack-triggered rupture."
+}

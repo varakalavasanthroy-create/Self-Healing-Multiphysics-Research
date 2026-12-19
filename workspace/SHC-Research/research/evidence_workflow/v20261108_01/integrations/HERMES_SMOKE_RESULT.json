@@ -1,0 +1,26 @@
+{
+  "role": "discovery",
+  "delegation_depth": 1,
+  "scheduler": "Prefect only",
+  "prompt_sha256": "218812564efd871f1c30d3e1cb8dfd0991d4c5eb6e9fdcb96450c27e00f14fc4",
+  "execution_rights": [],
+  "scientific_approval": false,
+  "proposed_next_role": "paper_analysis",
+  "status": "PROPOSAL_SCHEMA_VERIFIED",
+  "proposal": {
+    "role": "discovery",
+    "decision": "INSUFFICIENT_EVIDENCE",
+    "evidence_ids": [],
+    "gaps": [
+      "No papers were supplied for review.",
+      "No evidence_ids were provided to reference."
+    ],
+    "proposed_next_role": "paper_analysis"
+  },
+  "schema_verified": true,
+  "model": "shc-hermes via local authenticated OmniRoute",
+  "note": "Schema validity is not scientific correctness or permission to advance",
+  "execution_id": "hermes_scientific_role_smoke_20261108_01",
+  "created_utc": "2026-11-07T19:15:12.786033+00:00",
+  "input_classification": "SYNTHETIC_INTEGRATION_SMOKE_NOT_SCIENTIFIC_EVIDENCE"
+}

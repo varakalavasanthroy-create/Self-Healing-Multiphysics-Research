@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "telegram_delivery_enabled": true,
+  "authorized_users": [
+    "1438344444"
+  ],
+  "authorized_chats": [
+    "1438344444"
+  ],
+  "approved_deployments": {
+    "baseline": "403cb267-637a-47f9-a234-e3b093a91e0f",
+    "health": "2182015a-586a-468e-b01f-69738bfbc0b6",
+    "reference_review": "d14822f9-78f6-456a-b98b-6bf0b5be8c9b"
+  },
+  "external_heartbeat": {
+    "enabled": false,
+    "it_approval_reference": null,
+    "provider": null
+  },
+  "http_bind": "127.0.0.1",
+  "http_port": 20131,
+  "streamlit_bind": "127.0.0.1",
+  "streamlit_port": 8501,
+  "telegram_limit_mib": 20,
+  "dashboard_limit_mib": 100,
+  "pdf_page_limit": 300,
+  "image_pixel_limit": 25000000,
+  "plugin_runtime_verified": true,
+  "ingress_live_verified": true
+}

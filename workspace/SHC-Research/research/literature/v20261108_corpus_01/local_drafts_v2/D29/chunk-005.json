@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "347a6277a6c6547006167c12d27d5c82ff0239774a666d72c39a328165c5afe3",
+    "chunk_sha256": "5baab7a0ca7a37619e99dbf5729e27815ea6a0247f0a88197a81b62a9de3ceb7",
+    "start": 30000,
+    "end": 36000,
+    "index": 5
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:15:03.796525+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:15:22.7204722Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt details coefficients C0-C5 for spherical cavity eigenstrains using Eshelby's tensor, with expressions for stress components across a spherical porosity in Appendix A.1\",\n  \"excerpts\": [\n    {\n      \"quote\": \"_σ_ 11 = **_C_** 1111<sup>_m_</sup> � _−_ ( **_C_** 11 _m mn_<sup>**_ϵ_**</sup> _mn_<sup>_∗M_</sup> 11<sup>_n_</sup> 1<sup>_n_</sup> 1<sup>+</sup><sup>**_C_**</sup> 22<sup>_m_</sup\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 18804760600,
+    "load_duration": 2845235200,
+    "prompt_eval_count": 2581,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 4045437000,
+    "eval_count": 185,
+    "eval_duration": 11902596000
+  },
+  "draft": {
+    "summary": "This excerpt details coefficients C0-C5 for spherical cavity eigenstrains using Eshelby's tensor, with expressions for stress components across a spherical porosity in Appendix A.1",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "_σ_ 11 = **_C_** 1111<sup>_m_</sup> � _−_ ( **_C_** 11 _m mn_<sup>**_ϵ_**</sup> _mn_<sup>_∗M_</sup> 11<sup>_n_</sup> 1<sup>_n_</sup> 1<sup>+</sup><sup>**_C_**</sup> 22<sup>_m_</sup",
+        "topic": "chemistry",
+        "start_character": 31972,
+        "end_character": 32152,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:15:22.744683+00:00"
+}

@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "39934c41968010d2d518cc7671e2d13f9bb4cecae23f489233452682b2a1978f",
+    "chunk_sha256": "96f8122177211b00bc90093ff9a806de4ea2881b556564174e698f3eb0f24464",
+    "start": 60000,
+    "end": 66000,
+    "index": 10
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:51:51.540740+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:52:04.9337517Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Adding microcapsules to cement mortar improves impermeability and reduces chloride diffusion but excessive amounts (6%) increase chloride diffusion coefficient by 9.15% due to pore\",\n  \"excerpts\": [\n    {\n      \"quote\": \"When the doped microcapsules rose to 6% (W4-2), the chloride ion diffusion coefficient of the cement mortar increased by 9.15% compared with the comparison sample.\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 13261462200,
+    "load_duration": 3395577000,
+    "prompt_eval_count": 1780,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2660750000,
+    "eval_count": 113,
+    "eval_duration": 7192448000
+  },
+  "draft": {
+    "summary": "Adding microcapsules to cement mortar improves impermeability and reduces chloride diffusion but excessive amounts (6%) increase chloride diffusion coefficient by 9.15% due to pore",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "When the doped microcapsules rose to 6% (W4-2), the chloride ion diffusion coefficient of the cement mortar increased by 9.15% compared with the comparison sample.",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:52:04.958103+00:00"
+}

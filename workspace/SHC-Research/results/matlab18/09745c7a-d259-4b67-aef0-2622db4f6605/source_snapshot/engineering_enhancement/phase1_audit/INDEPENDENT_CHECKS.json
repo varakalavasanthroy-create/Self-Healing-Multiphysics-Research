@@ -1,0 +1,30 @@
+{
+  "geometry": {
+    "b_m": 2.014e-05,
+    "a_m": 1.776e-05,
+    "h_m": 2.38e-06,
+    "core_volume_m3": 2.3464834402558837e-14,
+    "exact_shell_volume_m3": 1.0754141501457558e-14,
+    "thin_shell_relative_excess": 0.1280543041794946
+  },
+  "population": {
+    "H_m": 0.0004,
+    "nominal_D_m": 4.028e-05,
+    "corrected_to_old_normalization_ratio_at_nominal_D": 9.9304865938431
+  },
+  "COD": {
+    "KI_Pa_sqrt_m": 421300.0,
+    "Eprime_Pa": 3874643874.643874,
+    "consistent_k_sqrt_m": 0.00034702416670192,
+    "existing_k_sqrt_m": 0.00036769552621700467,
+    "existing_relative_excess": 0.05956749269522943
+  },
+  "Lame_pressure_boundary_check": {
+    "pi_Pa": 5000000.0,
+    "po_Pa": 2000000.0,
+    "normalized_inner_residual": 0.0,
+    "normalized_outer_residual": 1.862645149230957e-16
+  },
+  "reference_weibull_probability": 0.6321205588285577,
+  "scope": "Independent arithmetic/identity checks; no production regression, FEA or experiments run."
+}

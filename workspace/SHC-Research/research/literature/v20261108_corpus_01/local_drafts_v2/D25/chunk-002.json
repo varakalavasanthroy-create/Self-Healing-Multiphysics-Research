@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "21fa26652151dc1951ba13b49834c443a956941a867952b85f4ce313a1214e43",
+    "chunk_sha256": "b10f3d388b2d521ab188a79a76b348bc13dfc8bc5e17e64018c4611dac9d2e24",
+    "start": 12000,
+    "end": 18000,
+    "index": 2
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:10:04.897134+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:10:18.1981925Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"TETA (a liquid healing agent) has low thermal conductivity (0.00045 cal/s·cm·°C), high boiling point (260°C), and flash point (118°C). It reduces surface tension in epoxy resins, w\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The contact angle is expected to approach zero, promoting aggressive, surface-tension-driven capillary permeation into the deepest and narrowest geometries of the structural damage\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 13171659900,
+    "load_duration": 3076345600,
+    "prompt_eval_count": 1549,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2371710000,
+    "eval_count": 126,
+    "eval_duration": 7709653000
+  },
+  "draft": {
+    "summary": "TETA (a liquid healing agent) has low thermal conductivity (0.00045 cal/s·cm·°C), high boiling point (260°C), and flash point (118°C). It reduces surface tension in epoxy resins, w",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The contact angle is expected to approach zero, promoting aggressive, surface-tension-driven capillary permeation into the deepest and narrowest geometries of the structural damage",
+        "topic": "mechanics",
+        "start_character": 12896,
+        "end_character": 13076,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:10:18.222925+00:00"
+}

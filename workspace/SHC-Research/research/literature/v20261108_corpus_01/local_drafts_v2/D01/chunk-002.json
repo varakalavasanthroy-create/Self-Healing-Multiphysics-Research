@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "9751024fd4c25911200cf1a5d8c27080e6fd0bf4dc088aeeae8a8d9f8354b08c",
+    "chunk_sha256": "bbb442d797f38dc4411fefb41888c98bb93b2b37d78a5cd2bb689b94d088e5aa",
+    "start": 12000,
+    "end": 18000,
+    "index": 2
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:28:54.360491+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:29:04.868653Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes a composite material model where fibers and interfaces are integrated into Sub-model 2, with interface treated as a new matrix. It details the calculation of\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The interface is the transition region or an area between the reinforcing fiber and the matrix.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10394444400,
+    "load_duration": 2802306700,
+    "prompt_eval_count": 1663,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2479160000,
+    "eval_count": 83,
+    "eval_duration": 5097689000
+  },
+  "draft": {
+    "summary": "This excerpt describes a composite material model where fibers and interfaces are integrated into Sub-model 2, with interface treated as a new matrix. It details the calculation of",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The interface is the transition region or an area between the reinforcing fiber and the matrix.",
+        "topic": "material",
+        "start_character": 12836,
+        "end_character": 12931,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:29:04.892178+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "651f39b9bcaddd778423244ff7f7a20be454382cefbcd49bcbbf3486fe0fad17",
+    "chunk_sha256": "8620b5240106a237e7453d91acb35a1f1f8652bcb322fcdd9b8cb710fbdbdc90",
+    "start": 0,
+    "end": 6000,
+    "index": 0
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:55:22.416232+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:55:35.8021283Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This study examines how crack width and healing time affect the healing performance of microcapsule-based self-healing concrete through chloride ion permeability and three-point弯曲t\",\n  \"excerpts\": [\n    {\n      \"quote\": \"When the crack width is less than 0.05 mm, the self-healing can restore or even exceed the initial performance of concrete specimens.\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11601149500,
+    "load_duration": 2768625900,
+    "prompt_eval_count": 1591,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2432444000,
+    "eval_count": 99,
+    "eval_duration": 6382942000
+  },
+  "draft": {
+    "summary": "This study examines how crack width and healing time affect the healing performance of microcapsule-based self-healing concrete through chloride ion permeability and three-point弯曲t",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "When the crack width is less than 0.05 mm, the self-healing can restore or even exceed the initial performance of concrete specimens.",
+        "topic": "mechanics",
+        "start_character": 2569,
+        "end_character": 2702,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:55:35.829415+00:00"
+}

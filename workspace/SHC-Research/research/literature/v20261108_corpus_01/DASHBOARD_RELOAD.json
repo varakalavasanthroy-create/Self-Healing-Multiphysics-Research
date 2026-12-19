@@ -1,0 +1,28 @@
+{
+  "action": "Reload read-only dashboard after source update",
+  "owned_pids": [
+    26688,
+    44700,
+    32004
+  ],
+  "arguments": [
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\.venv-monitor\\Scripts\\python.exe",
+    "-m",
+    "streamlit",
+    "run",
+    "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\scripts\\phone_dashboard.py",
+    "--server.address",
+    "127.0.0.1",
+    "--server.port",
+    "8501",
+    "--server.headless",
+    "true",
+    "--server.maxUploadSize",
+    "100",
+    "--browser.gatherUsageStats",
+    "false",
+    "--server.fileWatcherType",
+    "none"
+  ],
+  "scientific_job_processes_affected": false
+}

@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "347a6277a6c6547006167c12d27d5c82ff0239774a666d72c39a328165c5afe3",
+    "chunk_sha256": "f7af6c9d0896096de64a807a2a102653d3e6e829fa096f292229e6d1bbcf238f",
+    "start": 24000,
+    "end": 30000,
+    "index": 4
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:14:48.513478+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:15:03.7676601Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Tables 1-2 compare analytical (Equations 49-51) and FEA results for stress concentration factors (SCFs) near cavities in cylinders with Poisson ratios 0.25-0.35 and geometric ratio\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Tables 1 and 2 compare the results obtained from Equations (49)–(51) with the results of FEA for three materials with Poisson ratios _ν_ m = 0.25, 0.3, and 0.35.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 15148037000,
+    "load_duration": 2520350900,
+    "prompt_eval_count": 2457,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3649873000,
+    "eval_count": 143,
+    "eval_duration": 8962957000
+  },
+  "draft": {
+    "summary": "Tables 1-2 compare analytical (Equations 49-51) and FEA results for stress concentration factors (SCFs) near cavities in cylinders with Poisson ratios 0.25-0.35 and geometric ratio",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Tables 1 and 2 compare the results obtained from Equations (49)–(51) with the results of FEA for three materials with Poisson ratios _ν_ m = 0.25, 0.3, and 0.35.",
+        "topic": "material",
+        "start_character": 24103,
+        "end_character": 24264,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:15:03.796525+00:00"
+}

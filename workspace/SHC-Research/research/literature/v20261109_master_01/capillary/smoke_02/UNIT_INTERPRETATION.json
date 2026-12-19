@@ -1,0 +1,13 @@
+{
+  "execution_id": "master14_20261109",
+  "date": "2026-11-09T03:03:23.076886+00:00",
+  "model_dimension": "2D planar",
+  "reference_depth_m": 1.0,
+  "native_initial_volume_at_reference_depth_m3": 9.999999999999996e-10,
+  "liquid_cross_section_area_m2": 9.999999999999996e-10,
+  "unit_note": "A 2D planar Fluent volume is a volume for unit depth. Dividing by 1 m gives cross-sectional area. The m3_per_m_depth field names in the smoke record represent this per-depth quantity; they are not a 3D capsule inventory.",
+  "initial_patch_x_m": 0.0001,
+  "aperture_m": 1e-05,
+  "verification": "h*x equals 1e-9 m2; native unit-depth volume equals this number times 1 m",
+  "target_transfer": "NOT_APPROVED"
+}

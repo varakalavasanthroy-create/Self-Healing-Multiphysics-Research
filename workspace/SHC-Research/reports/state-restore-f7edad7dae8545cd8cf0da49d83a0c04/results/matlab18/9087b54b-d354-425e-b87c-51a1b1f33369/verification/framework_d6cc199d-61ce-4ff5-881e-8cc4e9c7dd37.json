@@ -1,0 +1,372 @@
+{
+  "label": "framework",
+  "matlabVersion": "26.1.0.3346908 (R2026a) Update 5",
+  "executedAtUTC": "2026-11-06T13:38:04Z",
+  "total": 51,
+  "passed": 51,
+  "failed": 0,
+  "incomplete": 0,
+  "status": "PASSED",
+  "scientificValidation": "NOT_EXECUTED",
+  "criteria": [
+    {
+      "names": "testAuditRegressions/testEnergyScaledBeforeSquaring",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.3694411
+    },
+    {
+      "names": "testAuditRegressions/testInfiniteLogHazardSaturates",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.050783
+    },
+    {
+      "names": "testBaselineCorrections/testAllSampleEstimatorAndSamplingThickness",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.11417100000000001
+    },
+    {
+      "names": "testBaselineCorrections/testExactWeibullShellGeometry",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.21147349999999998
+    },
+    {
+      "names": "testBaselineCorrections/testCharacteristicStressIsNotDeterministicStrength",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0652691
+    },
+    {
+      "names": "testBaselineCorrections/testReleaseMaximumIsMultiplicative",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0261499
+    },
+    {
+      "names": "testBaselineCorrections/testUnknownPhaseDoesNotBecomeUniversalSolid",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0338807
+    },
+    {
+      "names": "testBaselineCorrections/testDerivedCODMatchesCrackFaceJump",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0602495
+    },
+    {
+      "names": "testBaselineCorrections/testCompleteConfigurationIdentity",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 1.5474564
+    },
+    {
+      "names": "testBaselineCorrections/testMissingEvidenceCannotBecomeGreen",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.27446030000000005
+    },
+    {
+      "names": "testBaselineCorrections/testVolumetricFluxIndependentResistance",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.080508400000000008
+    },
+    {
+      "names": "testBaselineCorrections/testIndependentFluxLedgerAndTimeGate",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.2380976
+    },
+    {
+      "names": "testBaselineCorrections/testSampledModulusReachesDirectSolver",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.3626053
+    },
+    {
+      "names": "testBaselineCorrections/testInvalidDesignIsRejectedWithoutClipping",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.7080602
+    },
+    {
+      "names": "testBaselineCorrections/testCoefficientCacheIncludesRequestedGridAndVerification",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0629648
+    },
+    {
+      "names": "testBaselineCorrections/testPhysicalReleaseAndFixedTargetCoverage",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.4792021
+    },
+    {
+      "names": "testBaselineCorrections/testFrozenUnchangedModeIElasticityAndSuppliedTransport",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.15052770000000001
+    },
+    {
+      "names": "testIntegration/testPureModesDoNotInventAccess",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.74864159999999991
+    },
+    {
+      "names": "testIntegration/testLocalSensitivityAndConvergence",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0588237
+    },
+    {
+      "names": "testMechanics/testAheadNormalizationAndSigns",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.2599866
+    },
+    {
+      "names": "testMechanics/testOriginalModeIFieldParity",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0545282
+    },
+    {
+      "names": "testMechanics/testConstitutiveDifferentiationAndEquilibrium",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0255733
+    },
+    {
+      "names": "testMechanics/testFacesJumpsAndEnergyClosure",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0718436
+    },
+    {
+      "names": "testMechanics/testMTSAndConditionalThreeDEnergy",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0315188
+    },
+    {
+      "names": "testMechanics/testPressureSolutionAndThinLimit",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0262748
+    },
+    {
+      "names": "testMechanics/testQuadratureAndWeibull",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0450719
+    },
+    {
+      "names": "testMechanics/testThreeRegionOriginalModeIParity",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.055666
+    },
+    {
+      "names": "testMechanics/testThreeRegionCovarianceAndShearEquality",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.27922179999999996
+    },
+    {
+      "names": "testMechanics/testThreeRegionInterfacesAndLiquidVolume",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0446689
+    },
+    {
+      "names": "testMechanics/testHomogeneousElasticLimitAllSixLoads",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.1525181
+    },
+    {
+      "names": "testMechanics/testThreeRegionDifferentiationEquilibrium",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0399901
+    },
+    {
+      "names": "testMechanics/testRuptureRemainsConditional",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0155861
+    },
+    {
+      "names": "testMechanics/testSymmetryAtPureShearNullPoint",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0327711
+    },
+    {
+      "names": "testMechanics/testThreeDimensionalHazardQuadratureRefinement",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 1.898667
+    },
+    {
+      "names": "testMechanics/testMoriTanakaLimits",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0162538
+    },
+    {
+      "names": "testMechanics/testAnisotropicObjectivityEnergyAndDissipation",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0581162
+    },
+    {
+      "names": "testTransportCureHealing/testPiecewiseLinearIntegral",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0109831
+    },
+    {
+      "names": "testTransportCureHealing/testConstantCapillaryTimeAndMass",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.20881929999999999
+    },
+    {
+      "names": "testTransportCureHealing/testTaperMeshRefinement",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.13973409999999997
+    },
+    {
+      "names": "testTransportCureHealing/testIntactAndClosedShearNoFlow",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0437017
+    },
+    {
+      "names": "testTransportCureHealing/testNeckAndNonwetting",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.2286605
+    },
+    {
+      "names": "testTransportCureHealing/testTrappedGasSlowsFront",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.3120831
+    },
+    {
+      "names": "testTransportCureHealing/testROMPAnalyticalCatalystLoss",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.036356400000000004
+    },
+    {
+      "names": "testTransportCureHealing/testNetworkAndPostGel",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0471244
+    },
+    {
+      "names": "testTransportCureHealing/testActivationDelayAndHeatBalance",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0252917
+    },
+    {
+      "names": "testTransportCureHealing/testCureArrestsFlowButContinuesReaction",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.1208312
+    },
+    {
+      "names": "testTransportCureHealing/testModeDependentAreaAndRecovery",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0190956
+    },
+    {
+      "names": "testTransportCureHealing/testCohesiveEnergyAndIrreversibility",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0444508
+    },
+    {
+      "names": "testTransportCureHealing/testInvalidInputs",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0284962
+    },
+    {
+      "names": "testTransportCureHealing/testArrayContractsAndScalarGel",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0488759
+    },
+    {
+      "names": "testTransportCureHealing/testOpenFormulationMetadata",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0179065
+    }
+  ],
+  "csvPath": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\results\\matlab18\\9087b54b-d354-425e-b87c-51a1b1f33369\\verification\\framework_d6cc199d-61ce-4ff5-881e-8cc4e9c7dd37.csv",
+  "jsonPath": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\results\\matlab18\\9087b54b-d354-425e-b87c-51a1b1f33369\\verification\\framework_d6cc199d-61ce-4ff5-881e-8cc4e9c7dd37.json"
+}

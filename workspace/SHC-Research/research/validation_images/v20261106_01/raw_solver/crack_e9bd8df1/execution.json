@@ -1,0 +1,87 @@
+{
+  "execution_id": "validation_images_ca69b96f-d907-4871-9311-aca67d485ba4",
+  "created_utc": "2026-11-06T16:06:07.102780+00:00",
+  "input_configuration": "Preserved analytical-v1 / engineering-v20261106_01; actual solver graphics and explicitly separated literature comparator formulations",
+  "target": "PMMA-shell/DCPD-core/epoxy",
+  "target_physical_validation": "NOT_ESTABLISHED",
+  "user_authorization": "User requested real ANSYS images and use of web/published data and formulations; no approval of invented target measurements",
+  "software": "Existing MATLAB R2026a, ANSYS2026R1, Python3.12; exact executed versions in run records",
+  "kind": "crack",
+  "graphics_revision": "v2_explicit_edges_and_scale",
+  "status": "ACTUAL_SOLVER_GRAPHICS_EXPORTED_NOT_PHYSICAL_VALIDATION",
+  "scenes": [
+    "crack_geometry",
+    "crack_mesh_3d",
+    "crack_tip_mesh",
+    "crack_opening_stress",
+    "crack_displacement",
+    "crack_deformation_20x"
+  ],
+  "source_input_sha256": "5587487ba49c815d824a2a36e0ec7bcf206c982551f4730feffba5ab53a98ffa",
+  "command": [
+    "C:\\Program Files\\ANSYS Inc\\v261\\ansys\\bin\\winx64\\ANSYS261.exe",
+    "-b",
+    "-smp",
+    "-np",
+    "2",
+    "-m",
+    "1024",
+    "-j",
+    "render",
+    "-i",
+    "render.inp",
+    "-o",
+    "solver.out"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 20.07800000000134,
+  "error_markers": 0,
+  "warning_markers": 6913,
+  "png_files": [
+    "crack000.png",
+    "crack001.png",
+    "crack002.png",
+    "crack003.png",
+    "crack004.png",
+    "crack005.png"
+  ],
+  "images": [
+    {
+      "file": "images\\ansys_v2_crack_geometry.png",
+      "native_file": "crack000.png",
+      "sha256": "644c3a0184a9bfe0a9d4b70d3d5dd9608c8426e83a7557d10325a0378bd9b385",
+      "source": "Native ANSYS MAPDL PNG export"
+    },
+    {
+      "file": "images\\ansys_v2_crack_mesh_3d.png",
+      "native_file": "crack001.png",
+      "sha256": "67b3df4bc7a74c87425a20919b522d88a3caf9875b2d5dfc929c898f3e2ad2a1",
+      "source": "Native ANSYS MAPDL PNG export"
+    },
+    {
+      "file": "images\\ansys_v2_crack_tip_mesh.png",
+      "native_file": "crack002.png",
+      "sha256": "a0733c5343b717345880e826a3e8d93c7a221192c139599510621ea789683995",
+      "source": "Native ANSYS MAPDL PNG export"
+    },
+    {
+      "file": "images\\ansys_v2_crack_opening_stress.png",
+      "native_file": "crack003.png",
+      "sha256": "b37443706141e307570e0f43b7eb519199d26878a17482814607a81cca61bd90",
+      "source": "Native ANSYS MAPDL PNG export"
+    },
+    {
+      "file": "images\\ansys_v2_crack_displacement.png",
+      "native_file": "crack004.png",
+      "sha256": "129f83c5760d25911928461231d97dfe929c5915b6fd6585698234f41f427943",
+      "source": "Native ANSYS MAPDL PNG export"
+    },
+    {
+      "file": "images\\ansys_v2_crack_deformation_20x.png",
+      "native_file": "crack005.png",
+      "sha256": "ff0a87342ef58a723ca65c06deb892880c40b661210c1f606ffc415e54ebbf75",
+      "source": "Native ANSYS MAPDL PNG export"
+    }
+  ],
+  "finished_utc": "2026-11-06T18:06:04.335070+00:00"
+}

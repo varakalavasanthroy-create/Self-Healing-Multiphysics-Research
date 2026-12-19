@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "ea3396bb635bd8fd9dc7c4793f1d52d1b46e5001b91860a32ee5bbb7d53f3e46",
+    "chunk_sha256": "93db43b57d2bdc248e786bc6bf3ddb7d89f9be372b87f174f65baad46a82e1ad",
+    "start": 42000,
+    "end": 48000,
+    "index": 7
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:40:14.377337+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:40:25.4104307Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"The model predicts damage healing in elastomers using a rate-dependent damage framework with resistive modulus and healing timescales, validated via simulations showing exponential\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The model shows that the resistive modulus and hence the fracture toughness recover exponentially with healing time during the rebonding of broken hydrogen bonds.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10919081800,
+    "load_duration": 2854683500,
+    "prompt_eval_count": 1642,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2510882000,
+    "eval_count": 91,
+    "eval_duration": 5536654000
+  },
+  "draft": {
+    "summary": "The model predicts damage healing in elastomers using a rate-dependent damage framework with resistive modulus and healing timescales, validated via simulations showing exponential",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The model shows that the resistive modulus and hence the fracture toughness recover exponentially with healing time during the rebonding of broken hydrogen bonds.",
+        "topic": "material",
+        "start_character": 43347,
+        "end_character": 43509,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:40:25.436552+00:00"
+}

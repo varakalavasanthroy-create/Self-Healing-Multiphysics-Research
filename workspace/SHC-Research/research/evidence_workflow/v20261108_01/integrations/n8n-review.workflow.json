@@ -1,0 +1,92 @@
+{
+  "name": "SHC scientific review receipts v1 \u2014 no execution or approval",
+  "nodes": [
+    {
+      "id": "incoming",
+      "name": "Authenticated local review request",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "shc-scientific-review-v1",
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "shc-scientific-review-v1",
+        "authentication": "headerAuth",
+        "responseMode": "responseNode",
+        "options": {
+          "ipWhitelist": "127.0.0.1,::1,::ffff:127.0.0.1"
+        }
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "ASSIGN_DEDICATED_REVIEW_CREDENTIAL_LOCALLY",
+          "name": "SHC scientific review receiver"
+        }
+      }
+    },
+    {
+      "id": "validate",
+      "name": "Validate fixed review contract only",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        260,
+        0
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "const body = $input.first().json.body;\nconst expected = ['artifact_sha256','review_id','schema_version'];\nconst plain = body !== null && typeof body === 'object' && !Array.isArray(body);\nconst keys = plain ? Object.keys(body).sort() : [];\nconst valid = plain && JSON.stringify(keys) === JSON.stringify(expected)\n && body.schema_version === 1\n && typeof body.review_id === 'string'\n && /^[0-9a-f]{8}-[0-9a-f]{4}-[1-5][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(body.review_id)\n && typeof body.artifact_sha256 === 'string' && /^[0-9a-f]{64}$/.test(body.artifact_sha256);\nif (!valid) return [{json:{valid:false,received:false,error:'INVALID_REVIEW_CONTRACT',approval_granted:false}}];\nreturn [{json:{valid:true,received:true,schema_version:1,review_id:body.review_id,\n artifact_sha256:body.artifact_sha256,decision:'PENDING_HUMAN_REVIEW',\n approval_granted:false,scheduler:'Prefect only'}}];"
+      }
+    },
+    {
+      "id": "receipt",
+      "name": "Receipt is not scientific approval",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.4,
+      "position": [
+        520,
+        0
+      ],
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify($json) }}",
+        "options": {
+          "responseCode": "={{ $json.valid ? 202 : 400 }}"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Authenticated local review request": {
+      "main": [
+        [
+          {
+            "node": "Validate fixed review contract only",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Validate fixed review contract only": {
+      "main": [
+        [
+          {
+            "node": "Receipt is not scientific approval",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "saveDataSuccessExecution": "none",
+    "saveDataErrorExecution": "all"
+  },
+  "active": false
+}

@@ -1,0 +1,149 @@
+{
+  "execution_id": "capsule_healing_20261109_01",
+  "date": "2026-11-09",
+  "status": "FAILED_OR_BLOCKED",
+  "purpose": "Synthetic capillary numerical verification only",
+  "software": "Fluent2026R1 CPU / PyFluent0.43.0",
+  "common_final_time_s": 0.0005,
+  "plan": [
+    [
+      "common_coarse_03",
+      200,
+      4,
+      1.5625e-08,
+      32000
+    ],
+    [
+      "common_middle_03",
+      400,
+      8,
+      1.5625e-08,
+      32000
+    ],
+    [
+      "common_fine_03",
+      800,
+      16,
+      1.5625e-08,
+      32000
+    ],
+    [
+      "time_middle_03",
+      800,
+      16,
+      1.25e-08,
+      40000
+    ],
+    [
+      "time_fine_03",
+      800,
+      16,
+      1e-08,
+      50000
+    ]
+  ],
+  "physical_validation": "NOT_ESTABLISHED",
+  "results": [
+    {
+      "execution_id": "common_coarse_03",
+      "date": "2026-11-09",
+      "software": "Fluent2026R1",
+      "inputs": {
+        "name": "common_coarse_03",
+        "nx": 200,
+        "ny": 4,
+        "dt": 1.5625e-08,
+        "steps": 32000,
+        "frames": 50
+      },
+      "status": "EXECUTED_UNVERIFIED_REFINEMENT",
+      "physical_validation": "NOT_ESTABLISHED",
+      "final_time_s": 0.0005000000000000007,
+      "volume_equivalent_front_m": 0.00012817506518433778,
+      "advance_m": 2.8175065184337834e-05,
+      "analytical_advance_m": 2.8813978932913108e-05,
+      "advance_relative_error": 0.0221737424762766,
+      "x_squared_increment_relative_error": 0.024904111672090168,
+      "initial_liquid_volume_unit_depth_m3": 9.999999999999996e-10,
+      "final_liquid_volume_unit_depth_m3": 1.281750651843378e-09,
+      "integrated_net_liquid_influx_unit_depth_m3": 2.8175065222869044e-10,
+      "mass_balance_relative": 3.8531210306062305e-10,
+      "mass_balance_passed": true,
+      "crack_domain_volume_fraction_filled": 0.32043766296084447,
+      "alpha_bounded": true,
+      "max_reported_global_Courant": 0.0025507,
+      "reported_flow_steps": 32000,
+      "last_reported_step": 32000,
+      "converged_announcements": 32001,
+      "analytical_window_sample_count": 45,
+      "analytical_front_relative_error_window_max": 0.005375299550242296,
+      "meaningful_advance_gate": true,
+      "mesh_convergence": "NOT_ESTABLISHED",
+      "time_convergence": "NOT_ESTABLISHED",
+      "notes": "Reservoir-fed 2D slit, not finite capsule release; startup sample count and displacement reported to avoid false passing from large x0.",
+      "interface": {
+        "central_alpha_half_crossings_m": [
+          0.00012685107522708412
+        ],
+        "central_front_m": 0.00012685107522708412,
+        "crossing_count": 1,
+        "spatial_extraction": "Linear interpolation between actual central-row cell values; no temporal interpolation"
+      },
+      "volume_front_minus_centerline_m": 1.3239899572536646e-06
+    },
+    {
+      "execution_id": "common_middle_03",
+      "date": "2026-11-09",
+      "software": "Fluent2026R1",
+      "inputs": {
+        "name": "common_middle_03",
+        "nx": 400,
+        "ny": 8,
+        "dt": 1.5625e-08,
+        "steps": 32000,
+        "frames": 50
+      },
+      "status": "EXECUTED_UNVERIFIED_REFINEMENT",
+      "physical_validation": "NOT_ESTABLISHED",
+      "final_time_s": 0.0005000000000000007,
+      "volume_equivalent_front_m": 0.000124456331851675,
+      "advance_m": 2.445633185167595e-05,
+      "analytical_advance_m": 2.8813978932913108e-05,
+      "advance_relative_error": 0.15123378452462125,
+      "x_squared_increment_relative_error": 0.16739810996823867,
+      "initial_liquid_volume_unit_depth_m3": 9.999999999999905e-10,
+      "final_liquid_volume_unit_depth_m3": 1.24456331851675e-09,
+      "integrated_net_liquid_influx_unit_depth_m3": 2.4456331863136954e-10,
+      "mass_balance_relative": 1.1461021656743897e-10,
+      "mass_balance_passed": true,
+      "crack_domain_volume_fraction_filled": 0.3111408296291875,
+      "alpha_bounded": true,
+      "max_reported_global_Courant": 0.00854124,
+      "reported_flow_steps": 32000,
+      "last_reported_step": 32000,
+      "converged_announcements": 32001,
+      "analytical_window_sample_count": 45,
+      "analytical_front_relative_error_window_max": 0.03382899214306234,
+      "meaningful_advance_gate": true,
+      "mesh_convergence": "NOT_ESTABLISHED",
+      "time_convergence": "NOT_ESTABLISHED",
+      "notes": "Reservoir-fed 2D slit, not finite capsule release; startup sample count and displacement reported to avoid false passing from large x0.",
+      "interface": {
+        "central_alpha_half_crossings_m": [
+          0.00012294176932246324
+        ],
+        "central_front_m": 0.00012294176932246324,
+        "crossing_count": 1,
+        "spatial_extraction": "Linear interpolation between actual central-row cell values; no temporal interpolation"
+      },
+      "volume_front_minus_centerline_m": 1.5145625292117555e-06
+    }
+  ],
+  "quiet_policy_equivalence": {
+    "front_relative_difference": 0.0,
+    "passed": true,
+    "purpose": "Graphics disabled; original host-return interval preserved; numerical fields must reproduce"
+  },
+  "error_type": "RuntimeError",
+  "reason": "Native run failed; preserved log common_fine_03"
+}

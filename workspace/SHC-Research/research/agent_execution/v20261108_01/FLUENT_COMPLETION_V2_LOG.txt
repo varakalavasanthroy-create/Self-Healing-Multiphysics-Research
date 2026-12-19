@@ -1,0 +1,112 @@
+22:52:10.545 | INFO    | Flow run 'warm-monkey' - Beginning flow run 'warm-monkey' for flow 'shc-explicit-fluent-completion'
+22:52:10.552 | INFO    | Flow run 'warm-monkey' - View at http://127.0.0.1:4200/runs/flow-run/2762979a-5d23-4562-977c-f57c2fd54a34
+22:53:12.292 | ERROR   | Task run 'structural_mesh_fluent_agent-06a' - Task run failed with exception: RuntimeError('Fluent numerical acceptance failed; no automatic model changes')
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1058, in run_context
+    yield self
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1755, in run_task_sync
+    engine.call_task_fn(txn)
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1075, in call_task_fn
+    result = call_with_parameters(self.task.fn, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\utilities\callables\__init__.py", line 404, in call_with_parameters
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\workflows\all_agents.py", line 81, in structural_mesh_fluent_agent
+    if not report['passed']:raise RuntimeError('Fluent numerical acceptance failed; no automatic model changes')
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Fluent numerical acceptance failed; no automatic model changes
+22:53:12.298 | ERROR   | Task run 'structural_mesh_fluent_agent-06a' - Finished in state Failed('Task run encountered an exception RuntimeError: Fluent numerical acceptance failed; no automatic model changes')
+22:53:12.576 | ERROR   | Flow run 'warm-monkey' - Encountered exception during execution: RuntimeError('Fluent numerical acceptance failed; no automatic model changes')
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flow_engine.py", line 1339, in run_context
+    yield self
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flow_engine.py", line 2133, in run_flow_sync
+    engine.call_flow_fn()
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flow_engine.py", line 1361, in call_flow_fn
+    result = call_with_parameters(self.flow.fn, self.parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\utilities\callables\__init__.py", line 404, in call_with_parameters
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\workflows\fluent_completion.py", line 39, in complete_fluent
+    for ny in [8,16,32]:rows.append(structural_mesh_fluent_agent(parent_id,ny));result['Fluent']=rows;save()
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\tasks.py", line 1240, in __call__
+    return run_task(
+           ^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1988, in run_task
+    return run_task_sync(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1758, in run_task_sync
+    return engine.state if return_type == "state" else engine.result()
+                                                       ^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 622, in result
+    raise self._raised
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1058, in run_context
+    yield self
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1755, in run_task_sync
+    engine.call_task_fn(txn)
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1075, in call_task_fn
+    result = call_with_parameters(self.task.fn, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\utilities\callables\__init__.py", line 404, in call_with_parameters
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\workflows\all_agents.py", line 81, in structural_mesh_fluent_agent
+    if not report['passed']:raise RuntimeError('Fluent numerical acceptance failed; no automatic model changes')
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Fluent numerical acceptance failed; no automatic model changes
+22:53:12.598 | INFO    | Flow run 'warm-monkey' - Finished in state Failed('Flow run encountered an exception: RuntimeError: Fluent numerical acceptance failed; no automatic model changes')
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\scripts\run_fluent_completion.py", line 12, in <module>
+    complete_fluent(parent_id=request['parent_case_id'],repair_id=request['repair_id'])
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flows.py", line 1887, in __call__
+    return run_flow(
+           ^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flow_engine.py", line 2290, in run_flow
+    ret_val = run_flow_sync(**kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flow_engine.py", line 2135, in run_flow_sync
+    return engine.state if return_type == "state" else engine.result()
+                                                       ^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flow_engine.py", line 788, in result
+    raise self._raised
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flow_engine.py", line 1339, in run_context
+    yield self
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flow_engine.py", line 2133, in run_flow_sync
+    engine.call_flow_fn()
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flow_engine.py", line 1361, in call_flow_fn
+    result = call_with_parameters(self.flow.fn, self.parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\utilities\callables\__init__.py", line 404, in call_with_parameters
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\workflows\fluent_completion.py", line 39, in complete_fluent
+    for ny in [8,16,32]:rows.append(structural_mesh_fluent_agent(parent_id,ny));result['Fluent']=rows;save()
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\tasks.py", line 1240, in __call__
+    return run_task(
+           ^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1988, in run_task
+    return run_task_sync(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1758, in run_task_sync
+    return engine.state if return_type == "state" else engine.result()
+                                                       ^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 622, in result
+    raise self._raised
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1058, in run_context
+    yield self
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1755, in run_task_sync
+    engine.call_task_fn(txn)
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1075, in call_task_fn
+    result = call_with_parameters(self.task.fn, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\utilities\callables\__init__.py", line 404, in call_with_parameters
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\workflows\all_agents.py", line 81, in structural_mesh_fluent_agent
+    if not report['passed']:raise RuntimeError('Fluent numerical acceptance failed; no automatic model changes')
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Fluent numerical acceptance failed; no automatic model changes

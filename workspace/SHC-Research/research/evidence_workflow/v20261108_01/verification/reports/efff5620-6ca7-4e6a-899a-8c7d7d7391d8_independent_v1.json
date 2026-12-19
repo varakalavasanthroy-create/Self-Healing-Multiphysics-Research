@@ -1,0 +1,189 @@
+{
+  "execution_id": "efff5620-6ca7-4e6a-899a-8c7d7d7391d8",
+  "checked_at_utc": "2026-11-07T19:26:21.773244+00:00",
+  "software": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.5.4"
+  },
+  "self_checks": {
+    "synthetic_checks_passed": 5,
+    "checks": [
+      "homogeneous shell/matrix closed-form pressure",
+      "signed load linearity",
+      "homogeneous radius independence",
+      "zero load",
+      "invalid geometry rejection"
+    ],
+    "classification": "CODE VERIFICATION ONLY"
+  },
+  "input_configuration": {
+    "parameter_status": "Existing uncalibrated verification working points; not measured target-system properties",
+    "outer_radius_m": 2.014e-05,
+    "inner_radius_m": 1.776e-05,
+    "matrix_E_Pa": 3400000000.0,
+    "matrix_nu": 0.35,
+    "shell_E_Pa": 3120000000.0,
+    "shell_nu": 0.37,
+    "core_bulk_Pa": 1500000000.0,
+    "KI_reference_Pa_sqrt_m": 421300,
+    "standoff_m": 0.0002014,
+    "core_initial_absolute_pressure_Pa": null,
+    "core_cavitation_pressure_Pa": null,
+    "domain_factors": [
+      20,
+      40,
+      80
+    ],
+    "shell_layers": [
+      4,
+      8,
+      12
+    ],
+    "matrix_layers": [
+      12,
+      18,
+      24
+    ],
+    "angular_cells": [
+      16,
+      24,
+      32
+    ],
+    "crack_radius_m": 0.001,
+    "crack_refinement_factors": [
+      1,
+      2,
+      3
+    ],
+    "crack_domain_factors": [
+      1,
+      2
+    ],
+    "crack_depth_radius_ratios": [
+      2,
+      4
+    ]
+  },
+  "independent_hydrostatic_solution": {
+    "core_gauge_pressure_Pa": -7317327.747211449,
+    "matrix_condition_number": 3.875097470239303,
+    "As": 0.0008893930110146779,
+    "Bs_over_b3": 0.0005051603552473394,
+    "Bm_over_b3": 0.00045405804592139144,
+    "residuals": {
+      "inner_traction_normalized": 8.737472639400159e-17,
+      "outer_displacement_coefficient_normalized": 8.64599335879336e-17,
+      "outer_traction_normalized": 8.737472639400159e-17
+    }
+  },
+  "matlab_baseline_pressure_relative_disagreement": 1.2727632365113003e-16,
+  "meshes": [
+    {
+      "level": 0,
+      "shell_node_queries": 233,
+      "shell_element_queries": 64,
+      "FECoreGaugePressure_Pa": -7320075.5859691,
+      "pressureRelativeError": 0.00037552489823871796,
+      "closureNormalizedResidual": 8.414186151742352e-15,
+      "displacementRelativeL2": 0.00033344912259274833,
+      "stressCentroidRelativeRMS": 0.00050558798457477,
+      "FEStressTensorRMS_Pa": 20318531.17646247,
+      "FEShellDisplacementRMS_m": 3.095583991541153e-08,
+      "matlab_reduction_relative_disagreements": {
+        "FECoreGaugePressure_Pa": 0.0,
+        "pressureRelativeError": 3.3909747597463075e-13,
+        "displacementRelativeL2": 4.405751415073216e-14,
+        "stressCentroidRelativeRMS": 1.3102517219544188e-13,
+        "FEStressTensorRMS_Pa": 1.833444684612532e-16,
+        "FEShellDisplacementRMS_m": 0.0
+      }
+    },
+    {
+      "level": 1,
+      "shell_node_queries": 641,
+      "shell_element_queries": 192,
+      "FECoreGaugePressure_Pa": -7317799.728892,
+      "pressureRelativeError": 6.45019188502812e-05,
+      "closureNormalizedResidual": 8.492823405496953e-15,
+      "displacementRelativeL2": 6.33470426972295e-05,
+      "stressCentroidRelativeRMS": 0.00017527473421143658,
+      "FEStressTensorRMS_Pa": 20313628.42209701,
+      "FEShellDisplacementRMS_m": 3.093098718681178e-08,
+      "matlab_reduction_relative_disagreements": {
+        "FECoreGaugePressure_Pa": 0.0,
+        "pressureRelativeError": 1.9733573406551783e-12,
+        "displacementRelativeL2": 2.618637355860239e-13,
+        "stressCentroidRelativeRMS": 9.856960671657515e-13,
+        "FEStressTensorRMS_Pa": 1.8338871919157344e-16,
+        "FEShellDisplacementRMS_m": 0.0
+      }
+    },
+    {
+      "level": 2,
+      "shell_node_queries": 1241,
+      "shell_element_queries": 384,
+      "FECoreGaugePressure_Pa": -7317446.0599623,
+      "pressureRelativeError": 1.6168846734505202e-05,
+      "closureNormalizedResidual": 0.0,
+      "displacementRelativeL2": 2.5716833670797603e-05,
+      "stressCentroidRelativeRMS": 9.794336748515207e-05,
+      "FEStressTensorRMS_Pa": 20312967.7503042,
+      "FEShellDisplacementRMS_m": 3.092265235615009e-08,
+      "matlab_reduction_relative_disagreements": {
+        "FECoreGaugePressure_Pa": 0.0,
+        "pressureRelativeError": 7.871839029409492e-12,
+        "displacementRelativeL2": 2.632317571094137e-13,
+        "stressCentroidRelativeRMS": 2.489295291736605e-13,
+        "FEStressTensorRMS_Pa": 1.8339468384210499e-16,
+        "FEShellDisplacementRMS_m": 2.1399991256274306e-16
+      }
+    }
+  ],
+  "mesh_changes": [
+    {
+      "before_level": 0,
+      "after_level": 1,
+      "FECoreGaugePressure_Pa": 0.00031100291910338655,
+      "FEStressTensorRMS_Pa": 0.0002413529608590079,
+      "FEShellDisplacementRMS_m": 0.0008034896671628384
+    },
+    {
+      "before_level": 1,
+      "after_level": 2,
+      "FECoreGaugePressure_Pa": 4.833229063837634e-05,
+      "FEStressTensorRMS_Pa": 3.25246316013585e-05,
+      "FEShellDisplacementRMS_m": 0.0002695380255772826
+    }
+  ],
+  "comparison_gate": true,
+  "mesh_gate": true,
+  "baseline_files_checked": 355,
+  "baseline_files_changed": [],
+  "source_sha256": "c607494ba3f769a666450d0bc3a2035014df1be3532ee947143073a58ec650fa",
+  "input_sha256": {
+    "research\\evidence_workflow\\v20261108_01\\runs\\efff5620-6ca7-4e6a-899a-8c7d7d7391d8\\comparison\\analytical_comparison.json": "75aea651f92ec428cc889c69684bed65889d67bade6a881b90d27e69e192c252",
+    "research\\evidence_workflow\\v20261108_01\\runs\\efff5620-6ca7-4e6a-899a-8c7d7d7391d8\\analytical\\analytical_baseline.json": "597e43d4412607f8d8ffbe13f9145144d2126defff5809eb9ff37800543468b9",
+    "research\\evidence_workflow\\v20261108_01\\runs\\efff5620-6ca7-4e6a-899a-8c7d7d7391d8\\mesh_0\\execution.json": "6c199808b78c66f9216238b5729ccdaa26f20fc64c93cf12c03649b5cc63d488",
+    "research\\evidence_workflow\\v20261108_01\\runs\\efff5620-6ca7-4e6a-899a-8c7d7d7391d8\\comparison\\mesh_0_matched_comparison.csv": "f31aa6ea7bc9510565acc6d63915a0f056c27588459010e774e834b4dfdd5c3a",
+    "research\\evidence_workflow\\v20261108_01\\runs\\efff5620-6ca7-4e6a-899a-8c7d7d7391d8\\mesh_0\\liquid_closure.csv": "f9cc32b880d24a81aecbcc8136fd476c31d00f1ada0e79eaf0259f3c7fb61e89",
+    "research\\evidence_workflow\\v20261108_01\\runs\\efff5620-6ca7-4e6a-899a-8c7d7d7391d8\\mesh_0\\liquid_residual.csv": "9391be339a74852b9daece658d2332cef1353195a9dd371222700dcfd40aa47c",
+    "research\\evidence_workflow\\v20261108_01\\runs\\efff5620-6ca7-4e6a-899a-8c7d7d7391d8\\mesh_1\\execution.json": "9fbc599919394639b72687efcdfa17169bf25b4b64ef841804294b635e2f63b3",
+    "research\\evidence_workflow\\v20261108_01\\runs\\efff5620-6ca7-4e6a-899a-8c7d7d7391d8\\comparison\\mesh_1_matched_comparison.csv": "327637c21092cbbe21e7f872186cb5a18c8c6728a16c8ffd177774608331377e",
+    "research\\evidence_workflow\\v20261108_01\\runs\\efff5620-6ca7-4e6a-899a-8c7d7d7391d8\\mesh_1\\liquid_closure.csv": "40ffed34b8475e4b74d9bf7adaca8a9b49a9b222c6061f72e003d51c1b5cb1ce",
+    "research\\evidence_workflow\\v20261108_01\\runs\\efff5620-6ca7-4e6a-899a-8c7d7d7391d8\\mesh_1\\liquid_residual.csv": "52cba2abb7d0072ec92e5c1cb6b0adff7b51580018f89fee432847c6ce01748d",
+    "research\\evidence_workflow\\v20261108_01\\runs\\efff5620-6ca7-4e6a-899a-8c7d7d7391d8\\mesh_2\\execution.json": "066bed9111d38c103aa5c817cc7d764a7dd519b2696043d1bfc37435baef9ce2",
+    "research\\evidence_workflow\\v20261108_01\\runs\\efff5620-6ca7-4e6a-899a-8c7d7d7391d8\\comparison\\mesh_2_matched_comparison.csv": "3da9e76f76f5e9fbb43bbbbe74249729e4340a5f7d0a8325f38a4ac2f6a8d184",
+    "research\\evidence_workflow\\v20261108_01\\runs\\efff5620-6ca7-4e6a-899a-8c7d7d7391d8\\mesh_2\\liquid_closure.csv": "3e3a2c929d64d9e40003d8302b8f286c3802c08c1b075fe4535e2bb7cb8e824c",
+    "research\\evidence_workflow\\v20261108_01\\runs\\efff5620-6ca7-4e6a-899a-8c7d7d7391d8\\mesh_2\\liquid_residual.csv": "5aaeaf3fa37fe08554e9add568a0b9df6db7223afcdc8d9767614355c448a440",
+    "research\\evidence_workflow\\v20261108_01\\BASELINE_SNAPSHOT.json": "5e23b00e25754bfe93bdf8e8e6504a0b431308ac1a67d2c7f0e07bb7048aadd0"
+  },
+  "classification": "VERIFIED NUMERICALLY",
+  "physical_validation": "INSUFFICIENT EVIDENCE",
+  "limits": [
+    "Conditional uncalibrated intact bonded axisymmetric fixture; no rupture inference",
+    "Gauge pressure/cavitation context unresolved",
+    "RMS uses unweighted changing query sets; no asymptotic order claim",
+    "Only OPEN initial/cavitation pressure null fields normalized across MATLAB JSON null-to-empty-array serialization",
+    "Raw scalar reduction is independent; deviatoric analytical field is reused from MATLAB, not a second full PDE implementation"
+  ]
+}

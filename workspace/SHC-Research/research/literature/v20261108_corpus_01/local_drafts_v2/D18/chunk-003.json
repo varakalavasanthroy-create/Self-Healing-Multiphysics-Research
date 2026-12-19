@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "db1b084c4369a741f65d8b76ad55d43e22060fc7c1b8f70e5a150706ff6d1e18",
+    "chunk_sha256": "1b2d5fdcba6bf72d5a24db86f08a3269b005afe05848724ddffa690061f7345e",
+    "start": 18000,
+    "end": 24000,
+    "index": 3
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:25:13.934569+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:25:26.5636913Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Microcapsules delivered 4.5 mg/cm² healing agent for optimal self-healing, but manual injection achieved higher performance with 13.5 mg/cm². Catalyst morphology affects polymeriz\\n\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The best healing achieved using microcapsules resulted from specimens containing 10 wt% of 386 mm microcapsules, which corresponds to about 4.5 mg of healing agent delivered\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12518006300,
+    "load_duration": 2796238100,
+    "prompt_eval_count": 1695,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2494245000,
+    "eval_count": 119,
+    "eval_duration": 7215419000
+  },
+  "draft": {
+    "summary": "Microcapsules delivered 4.5 mg/cm² healing agent for optimal self-healing, but manual injection achieved higher performance with 13.5 mg/cm². Catalyst morphology affects polymeriz\n",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The best healing achieved using microcapsules resulted from specimens containing 10 wt% of 386 mm microcapsules, which corresponds to about 4.5 mg of healing agent delivered",
+        "topic": "chemistry",
+        "start_character": 18986,
+        "end_character": 19159,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:25:26.598638+00:00"
+}

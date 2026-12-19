@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "96d7277015ea67b2f2a40ea8a2d9408daaba29774dbf40b892d3e88d49f24051",
+    "chunk_sha256": "e01a66330f0b1d541b707ac207e8b0cac725d699223bf5a9ab09d521104afb24",
+    "start": 18000,
+    "end": 24000,
+    "index": 3
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:36:31.790425+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:36:43.5708175Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes cohesive zone models (CZM) for XFEM and CS techniques, detailing traction-separation laws, damage initiation criteria (e.g., maximum principal stress), and a\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The elastic behavior of a cracked element is expressed in terms of an elastic constitutive matrix that connects normal and shear stresses to normal and shear separations.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11650498200,
+    "load_duration": 2779044600,
+    "prompt_eval_count": 1772,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2641179000,
+    "eval_count": 102,
+    "eval_duration": 6219039000
+  },
+  "draft": {
+    "summary": "This excerpt describes cohesive zone models (CZM) for XFEM and CS techniques, detailing traction-separation laws, damage initiation criteria (e.g., maximum principal stress), and a",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "The elastic behavior of a cracked element is expressed in terms of an elastic constitutive matrix that connects normal and shear stresses to normal and shear separations.",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:36:43.597254+00:00"
+}

@@ -1,0 +1,22 @@
+{
+  "checks": [
+    {
+      "source": "research/literature/v20261108_corpus_01/matlab/literatureSupplyBaseline.m",
+      "sha256_current": "0baa404276de73eba65c58ebfbca4071e7bf24dd4978eceacc0652ac951c6f81",
+      "only_changes_are_volume_field_label_and_client_date_metadata": true
+    },
+    {
+      "source": "research/literature/v20261108_corpus_01/matlab/runLiteratureSupplyBaseline.m",
+      "sha256_current": "eeefefa85cb18c64e4c945843d1e04742fd09a16c7309d7f34d2ca1dccb561dc",
+      "only_changes_are_volume_field_label_and_client_date_metadata": true
+    },
+    {
+      "source": "research/literature/v20261108_corpus_01/matlab/testLiteratureSupplyBaseline.m",
+      "sha256_current": "8cb9262591904a3858130818672a38a296b32f4007d9c238af8f712160232396",
+      "only_changes_are_volume_field_label_and_client_date_metadata": true
+    }
+  ],
+  "governing_equations_changed": false,
+  "new_matlab_run_after_review": "QUEUED_FIXED_FOLLOW_UP",
+  "historical_tested_case": "13aeb4e5-3c71-4050-bdbf-ac0f8c9015f8"
+}

@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "8fc4932b1c49b04fa3c51d7a3bb11e9d1a56e02aa9a294f64273463969ca5805",
+    "chunk_sha256": "3fbdfe1046d2e8f00ddf65c2674c0bb18e15c4dc36e478333eb9437f8d324bd2",
+    "start": 30000,
+    "end": 36000,
+    "index": 5
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:45:23.438310+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:45:36.0241939Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Printing layer height affects flexural strength: smaller layer heights (0.1 mm) yield higher strength than larger ones (0.3 mm). Horizontal vascular networks show higher toughness,\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The curves show different trends after reaching the maximum stress. When the printing direction is horizontal, the stresses remains high level (over 2.0 MPa) till the crack with is\",\n      \"topic\": \"transport\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12459940600,
+    "load_duration": 2859672600,
+    "prompt_eval_count": 1709,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2600684000,
+    "eval_count": 111,
+    "eval_duration": 6981374000
+  },
+  "draft": {
+    "summary": "Printing layer height affects flexural strength: smaller layer heights (0.1 mm) yield higher strength than larger ones (0.3 mm). Horizontal vascular networks show higher toughness,",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The curves show different trends after reaching the maximum stress. When the printing direction is horizontal, the stresses remains high level (over 2.0 MPa) till the crack with is",
+        "topic": "transport",
+        "start_character": 30436,
+        "end_character": 30616,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:45:36.057242+00:00"
+}

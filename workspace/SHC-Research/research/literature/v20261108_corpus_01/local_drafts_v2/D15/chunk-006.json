@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "19b6ec0d839c787cf9c4b462e3ef52901c2e67022f1abf64538c6ea01488473f",
+    "chunk_sha256": "3f19d5b6b30e106dd602dc457cb54d9526bbcece9879d77cd5ac5beec27bf3fa",
+    "start": 36000,
+    "end": 38760,
+    "index": 6
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:53:38.496343+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:53:48.8256428Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 14 research papers from 2006-2019 on self-healing coatings using microencapsulated healing agents like epoxy esters, alkyd resins, and acrylic latexes, focusing.\",\n  \"excerpts\": [\n    {\n      \"quote\": \"containing epoxy ester as healing agent\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10201471200,
+    "load_duration": 2818614800,
+    "prompt_eval_count": 1128,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 1770362000,
+    "eval_count": 94,
+    "eval_duration": 5604189000
+  },
+  "draft": {
+    "summary": "This excerpt lists 14 research papers from 2006-2019 on self-healing coatings using microencapsulated healing agents like epoxy esters, alkyd resins, and acrylic latexes, focusing.",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "containing epoxy ester as healing agent",
+        "topic": "material",
+        "start_character": 36001,
+        "end_character": 36040,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:53:48.854063+00:00"
+}

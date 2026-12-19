@@ -1,0 +1,151 @@
+{
+  "latest_matlab_checks": "analytical_checks\\exec_37821e6dae\\engineering_checks.json",
+  "capsule_cases": 9,
+  "crack_cases": 15,
+  "capsule_mesh_metric_gate": true,
+  "capsule_domain_metric_gate": true,
+  "crack_all_metric_gates": true,
+  "crack_mesh_change_gate": true,
+  "crack_extent_change_gate": true,
+  "target_structural_gate": "NOT_MET: no crack-capsule interaction/activation/interface validation",
+  "target_cfd_gate": false,
+  "physical_validation": "NOT_COMPLETED",
+  "crack_quality": "Aspect-ratio warnings retained; axial elongation in z-invariant fixture is not accepted for target 3D crack/capsule use"
+}
+[
+  {
+    "family": "I",
+    "mesh_level": 0,
+    "signed_SIF_max_normalized_error": 0.008476137852646557,
+    "J_relative_error": 0.018894767155293937,
+    "SIF_contour_spread": 0.00029372726593879174,
+    "J_contour_spread": 0.0009451376158182686,
+    "interior_displacement_relative_L2": 0.010639556956420373
+  },
+  {
+    "family": "II",
+    "mesh_level": 0,
+    "signed_SIF_max_normalized_error": 0.005102534421896513,
+    "J_relative_error": 0.015642411334496408,
+    "SIF_contour_spread": 0.003927729188677987,
+    "J_contour_spread": 0.0026173983035046246,
+    "interior_displacement_relative_L2": 0.013378191075603138
+  },
+  {
+    "family": "III",
+    "mesh_level": 0,
+    "signed_SIF_max_normalized_error": 0.003922227497840038,
+    "J_relative_error": 0.009292807418665632,
+    "SIF_contour_spread": 0.0016410940460478683,
+    "J_contour_spread": 0.0009521493800626635,
+    "interior_displacement_relative_L2": 0.005657824781140612
+  },
+  {
+    "family": "I",
+    "mesh_level": 1,
+    "signed_SIF_max_normalized_error": 0.002288557835942323,
+    "J_relative_error": 0.005223937200673344,
+    "SIF_contour_spread": 0.00017948188917625053,
+    "J_contour_spread": 0.0009373087541784743,
+    "interior_displacement_relative_L2": 0.0032709414582718405
+  },
+  {
+    "family": "I_II",
+    "mesh_level": 1,
+    "signed_SIF_max_normalized_error": 0.002288557835942323,
+    "J_relative_error": 0.00521108715573902,
+    "SIF_contour_spread": 0.003967548543911593,
+    "J_contour_spread": 0.001883962842013494,
+    "interior_displacement_relative_L2": 0.0038573383499170325
+  },
+  {
+    "family": "I_II_III",
+    "mesh_level": 1,
+    "signed_SIF_max_normalized_error": 0.002288557835942323,
+    "J_relative_error": 0.0039736160639022005,
+    "SIF_contour_spread": 0.003967548543911593,
+    "J_contour_spread": 7.621489740802282e-05,
+    "interior_displacement_relative_L2": 0.003159536227593495
+  },
+  {
+    "family": "I_III",
+    "mesh_level": 1,
+    "signed_SIF_max_normalized_error": 0.002288557835942323,
+    "J_relative_error": 0.0034911895908949753,
+    "SIF_contour_spread": 0.002615360318514088,
+    "J_contour_spread": 0.0010363110192135425,
+    "interior_displacement_relative_L2": 0.002571938314449215
+  },
+  {
+    "family": "II",
+    "mesh_level": 1,
+    "signed_SIF_max_normalized_error": 0.0006333292970271242,
+    "J_relative_error": 0.005198237110804697,
+    "SIF_contour_spread": 0.003967548543935357,
+    "J_contour_spread": 0.002830616929826643,
+    "interior_displacement_relative_L2": 0.004177514228638773
+  },
+  {
+    "family": "II_III",
+    "mesh_level": 1,
+    "signed_SIF_max_normalized_error": 0.000633329297032927,
+    "J_relative_error": 0.0034810653130315145,
+    "SIF_contour_spread": 0.003967548543911593,
+    "J_contour_spread": 0.00033915786735425784,
+    "interior_displacement_relative_L2": 0.0031326096239514558
+  },
+  {
+    "family": "III",
+    "mesh_level": 1,
+    "signed_SIF_max_normalized_error": 0.00032961852458456974,
+    "J_relative_error": 0.0023649036444965904,
+    "SIF_contour_spread": 0.002615360318514088,
+    "J_contour_spread": 0.0023191638719325695,
+    "interior_displacement_relative_L2": 0.0022463590103626494
+  },
+  {
+    "family": "I",
+    "mesh_level": 2,
+    "signed_SIF_max_normalized_error": 0.0011084862295277337,
+    "J_relative_error": 0.00262662335188576,
+    "SIF_contour_spread": 0.00014921410553056858,
+    "J_contour_spread": 0.0009145968469259421,
+    "interior_displacement_relative_L2": 0.0017348850431808404
+  },
+  {
+    "family": "I",
+    "mesh_level": 2,
+    "signed_SIF_max_normalized_error": 0.0011070245121825206,
+    "J_relative_error": 0.0026235725306197654,
+    "SIF_contour_spread": 0.00015103247823410198,
+    "J_contour_spread": 0.000918130494649809,
+    "interior_displacement_relative_L2": 0.0016973258826863294
+  },
+  {
+    "family": "II",
+    "mesh_level": 2,
+    "signed_SIF_max_normalized_error": 0.001718067792030657,
+    "J_relative_error": 0.0032225436525318194,
+    "SIF_contour_spread": 0.003966635524922885,
+    "J_contour_spread": 0.002882979366074994,
+    "interior_displacement_relative_L2": 0.002192057154439155
+  },
+  {
+    "family": "III",
+    "mesh_level": 2,
+    "signed_SIF_max_normalized_error": 0.0006939351470329307,
+    "J_relative_error": 0.0003696772704215209,
+    "SIF_contour_spread": 0.0027672328794921463,
+    "J_contour_spread": 0.0026123946393538473,
+    "interior_displacement_relative_L2": 0.0012972618264001459
+  },
+  {
+    "family": "I",
+    "mesh_level": 2,
+    "signed_SIF_max_normalized_error": 0.0011070245121944026,
+    "J_relative_error": 0.002623572530636052,
+    "SIF_contour_spread": 0.0001510324782103381,
+    "J_contour_spread": 0.00091813049469355,
+    "interior_displacement_relative_L2": 0.0016973258826879643
+  }
+]

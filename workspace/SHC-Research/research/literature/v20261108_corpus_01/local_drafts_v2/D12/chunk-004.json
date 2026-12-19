@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "651f39b9bcaddd778423244ff7f7a20be454382cefbcd49bcbbf3486fe0fad17",
+    "chunk_sha256": "0543ea1d2a1472f57b74df6c3a56af98d0e74552aead9bc5b1a71ad90d4ecdc3",
+    "start": 24000,
+    "end": 30000,
+    "index": 4
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:56:18.395540+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:56:31.567419Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Microcapsule self-healing concrete shows recovery in displacement under low load, with significant healing at crack widths <0.05 mm but limited effect beyond 0.15 mm. Healing rate \",\n  \"excerpts\": [\n    {\n      \"quote\": \"When the crack width is less than 0.05 mm, the recovery effect is obvious, and the load-displacement curve at 56 days of repair is basically consistent with that before damage.\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 13048542900,
+    "load_duration": 2835098400,
+    "prompt_eval_count": 1955,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2899597000,
+    "eval_count": 119,
+    "eval_duration": 7302832000
+  },
+  "draft": {
+    "summary": "Microcapsule self-healing concrete shows recovery in displacement under low load, with significant healing at crack widths <0.05 mm but limited effect beyond 0.15 mm. Healing rate ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "When the crack width is less than 0.05 mm, the recovery effect is obvious, and the load-displacement curve at 56 days of repair is basically consistent with that before damage.",
+        "topic": "chemistry",
+        "start_character": 24472,
+        "end_character": 24648,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:56:31.592928+00:00"
+}

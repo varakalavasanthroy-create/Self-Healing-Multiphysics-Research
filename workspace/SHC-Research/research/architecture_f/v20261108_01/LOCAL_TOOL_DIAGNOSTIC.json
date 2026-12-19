@@ -1,0 +1,78 @@
+{
+  "request": {
+    "model": "qwen3:4b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Use the capsule_geometry tool for diameter_m 0.00018, shell_thickness_m 0.0000018 and capsule_volume_fraction 0.1."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "capsule_geometry",
+          "description": "Compute capsule geometry from SI inputs.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "diameter_m": {
+                "type": "number"
+              },
+              "shell_thickness_m": {
+                "type": "number"
+              },
+              "capsule_volume_fraction": {
+                "type": "number"
+              }
+            },
+            "required": [
+              "diameter_m",
+              "shell_thickness_m",
+              "capsule_volume_fraction"
+            ]
+          }
+        }
+      }
+    ],
+    "stream": false,
+    "think": false,
+    "keep_alive": 0,
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 512,
+      "temperature": 0
+    }
+  },
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T15:39:42.005444Z",
+    "message": {
+      "role": "assistant",
+      "content": "Okay, let's see. The user wants me to use the capsule_geometry tool with specific values: diameter_m is 0.00018, shell_thickness_m is 0.0000018, and capsule_volume_fraction is 0.1.\n\nFirst, I need to check the function definition provided. The function is called capsule_geometry, and it takes three parameters: diameter_m (number), shell_thickness_m (number), and capsule_volume_fraction (number). The user provided all three values, so I should structure the tool call accordingly.\n\nWait, the function's parameters are listed as [diameter_m shell_thickness_m capsule_volume_fraction], so the order is correct. The user gave the values in the order: diameter_m 0.00018, shell_thickness_m 0.0000018, capsule_volume_fraction 0.1.\n\nI need to make sure the JSON arguments are correctly formatted. The capsule_volume_fraction is a number, which 0.1 is. The other two are also numbers. So the arguments should be a JSON object with those keys and the given values.\n\nLet me double-check the function signature. The function's parameters are: diameter_m, shell_thickness_m, capsule_volume_fraction. The user specified all three, so no missing parameters.\n\nSo the tool call should be a JSON object with name \"capsule_geometry\" and arguments as {\"diameter_m\": 0.00018, \"shell_thickness_m\": 0.0000018, \"capsule_volume_fraction\": 0.1}.\n\nI think that's it. Just need to format it correctly in the tool_call XML tags.\n</think>\n\n",
+      "tool_calls": [
+        {
+          "id": "call_0m3iahza",
+          "function": {
+            "index": 0,
+            "name": "capsule_geometry",
+            "arguments": {
+              "shell_thickness_m": 1.8e-06,
+              "capsule_volume_fraction": 0.1,
+              "diameter_m": 0.00018
+            }
+          }
+        }
+      ]
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 24221980100,
+    "load_duration": 2506695600,
+    "prompt_eval_count": 198,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 380123000,
+    "eval_count": 407,
+    "eval_duration": 21332065000
+  }
+}

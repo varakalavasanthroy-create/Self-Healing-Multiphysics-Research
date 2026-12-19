@@ -1,0 +1,786 @@
+{
+  "sourceRoot": "C:\\Users\\vasan\\OneDrive\\Desktop\\self healinh\\matlab\\SelfHealingMicrocapsule_PHASE0_PHASE10_v2",
+  "preservedOriginalSources": 128,
+  "modifiedCopies": 37,
+  "addedSources": [
+    {
+      "path": "phase5/deterministicFailureStatus.m",
+      "sha256": "485ffd1f5b18373a29119f5850fa9e0b4cd58a64bde1628d95c30541272f8231"
+    },
+    {
+      "path": "phase7/allSampleVolumePerArea.m",
+      "sha256": "7e19a033b2e76ce6570a9f8f09045de445243c3b0cced5866bc7c02f87545b19"
+    }
+  ],
+  "records": [
+    {
+      "path": "ANSYS/ansysInterface.m",
+      "sourceSHA256": "f355fcb186c3b8d26694f91fbeb54c2e605dc3cc24b5949d7d34347a6100d59a",
+      "correctedSHA256": "41ea24cd5385fe198500cfff43264a30c6091f94707deb9500c2fa04f76121ac",
+      "modified": true
+    },
+    {
+      "path": "CFD/cfdInterface.m",
+      "sourceSHA256": "9575a34f25fd5dbd1f51eff9b05c354c00abfa83957e3a7c6a259e2f4b9559a7",
+      "correctedSHA256": "df9d4fc6f3dfb69adcb8a28a2135bc94934d927f2613ec71a545d610d3a19a91",
+      "modified": true
+    },
+    {
+      "path": "config/ProjectConfig.m",
+      "sourceSHA256": "020dd5490c571d0de6003c7b58401762906e841c3aa835edc3e21e4c0210f20b",
+      "correctedSHA256": "55301b1d761d28f17296275f28fbd8c6e0d3923ff5f6fd7fdae744571fdc716e",
+      "modified": true
+    },
+    {
+      "path": "config/projectPaths.m",
+      "sourceSHA256": "7fb0ca63c505f76762e126b108da984b2da04dba0e4b479ad94a94ea4f4b1436",
+      "correctedSHA256": "7fb0ca63c505f76762e126b108da984b2da04dba0e4b479ad94a94ea4f4b1436",
+      "modified": false
+    },
+    {
+      "path": "experimental/experimentalValidationPlan.m",
+      "sourceSHA256": "6374a4490a860bfdbc60a83917791e13fb5938043f79f3af182b64ddc10946ca",
+      "correctedSHA256": "63711d3b66b65fe5bbf2d14738b9756da684bf459508b05611d047b3053fd168",
+      "modified": true
+    },
+    {
+      "path": "phase0/assumptionRegister.m",
+      "sourceSHA256": "ef11968b81585000c78a7ca2a416e4980fbe1e2b19c6f46129e68553b71af630",
+      "correctedSHA256": "ef11968b81585000c78a7ca2a416e4980fbe1e2b19c6f46129e68553b71af630",
+      "modified": false
+    },
+    {
+      "path": "phase0/literatureEvidenceDatabase.m",
+      "sourceSHA256": "fbe028eaae63f777f1a4092be92a341a9b75c87e8dbadc4fa79649a713f9da6f",
+      "correctedSHA256": "fbe028eaae63f777f1a4092be92a341a9b75c87e8dbadc4fa79649a713f9da6f",
+      "modified": false
+    },
+    {
+      "path": "phase0/parameterEvidenceTable.m",
+      "sourceSHA256": "919e8d24850675ce50f917a77f8be31c890d661c54dbb4943f2216c133e93e0f",
+      "correctedSHA256": "919e8d24850675ce50f917a77f8be31c890d661c54dbb4943f2216c133e93e0f",
+      "modified": false
+    },
+    {
+      "path": "phase0/professorIdeaRegister.m",
+      "sourceSHA256": "bfa25ea2bd523512c28bcf0601aa23ee9e4d98a32b4949218ed9e693a3832a97",
+      "correctedSHA256": "bfa25ea2bd523512c28bcf0601aa23ee9e4d98a32b4949218ed9e693a3832a97",
+      "modified": false
+    },
+    {
+      "path": "phase0/reproducibilityMetadata.m",
+      "sourceSHA256": "77f849254fdb5974c88a6426589861bb3f37135bc9477132a3852e36ad250a90",
+      "correctedSHA256": "24d8f547ca00862953963cf5487ade7874d33f107342e7928f2d2cecd0fd6a20",
+      "modified": true
+    },
+    {
+      "path": "phase0/runPhase0.m",
+      "sourceSHA256": "38ed274a15586cb5a1e8e974e7cf8bd4251db80be0abeb3df9aa004d4df9e067",
+      "correctedSHA256": "38ed274a15586cb5a1e8e974e7cf8bd4251db80be0abeb3df9aa004d4df9e067",
+      "modified": false
+    },
+    {
+      "path": "phase0/uncertaintyRegister.m",
+      "sourceSHA256": "09b3734007a8d33be9054009c5a8d6645f0961abe0ca6c598dd6714cbe746012",
+      "correctedSHA256": "09b3734007a8d33be9054009c5a8d6645f0961abe0ca6c598dd6714cbe746012",
+      "modified": false
+    },
+    {
+      "path": "phase0/validateEvidenceTable.m",
+      "sourceSHA256": "30035850cf883b16adf79579fd5e531f0dfd72d3f2a48e73d6ba5499fd5de8a2",
+      "correctedSHA256": "30035850cf883b16adf79579fd5e531f0dfd72d3f2a48e73d6ba5499fd5de8a2",
+      "modified": false
+    },
+    {
+      "path": "phase1/dcpdPhysicalState.m",
+      "sourceSHA256": "14f2d864c4abbce6363d8a6649c0ac8aa9efe9e079017e5754c2790b628cccb7",
+      "correctedSHA256": "4b6d9eac846a2740abeb244c2bee0d9037f9db5f9cfbb76247d93ba7bc07c87c",
+      "modified": true
+    },
+    {
+      "path": "phase1/fluidPropertyStatus.m",
+      "sourceSHA256": "e9cc7824e25a696223aff5fbfd520e1173b65e1682cb2c9ad77240a1ad99cfd7",
+      "correctedSHA256": "3036b59f6443185efe87aba2913a14708fb12814555635f31d3f3bd443609979",
+      "modified": true
+    },
+    {
+      "path": "phase1/getMaterialProperties.m",
+      "sourceSHA256": "ba7bf93b4d6e12fb7e6273dfafc0e637b543a10924c6870fa0b4f82e9ff78f12",
+      "correctedSHA256": "ba7bf93b4d6e12fb7e6273dfafc0e637b543a10924c6870fa0b4f82e9ff78f12",
+      "modified": false
+    },
+    {
+      "path": "phase1/materialSensitivity.m",
+      "sourceSHA256": "eb15da47e5f72cd7c93219b6b4e28ca082056edf25df79c4501f236bd74ca592",
+      "correctedSHA256": "eb15da47e5f72cd7c93219b6b4e28ca082056edf25df79c4501f236bd74ca592",
+      "modified": false
+    },
+    {
+      "path": "phase1/runPhase1.m",
+      "sourceSHA256": "45794eb207737187eda6b7022c29b3a681fc2718650e02bd3fd44eb9c6d009ae",
+      "correctedSHA256": "9f48dfd7c079f2bdcd69ec882bf7a75702406f68463738ef375105473945427c",
+      "modified": true
+    },
+    {
+      "path": "phase1/validateMaterial.m",
+      "sourceSHA256": "4d71c1c4c6049b10ba5aafc7da7eee29539168dd5f5397058e8ac479af7068f6",
+      "correctedSHA256": "4d71c1c4c6049b10ba5aafc7da7eee29539168dd5f5397058e8ac479af7068f6",
+      "modified": false
+    },
+    {
+      "path": "phase10/designMaps.m",
+      "sourceSHA256": "84dfb0aa20c573f1eb9fc7894f595c9558c888fb8b1415252a07a4da531f0165",
+      "correctedSHA256": "207d42ceb84e112f85252e3535e052b7aa968caa7fe5cc789a67fc8eacec7255",
+      "modified": true
+    },
+    {
+      "path": "phase10/designObjective.m",
+      "sourceSHA256": "38e7860d6e751be9c407e19a478dddbb08a8fb9dc94fe791672c3c4f5cd193fc",
+      "correctedSHA256": "ee55c3b571666265d39f910096c04ba2e717f495d86570476f8b28e0e20eb510",
+      "modified": true
+    },
+    {
+      "path": "phase10/designOptimization.m",
+      "sourceSHA256": "e52d7ee255c186e52af38840ba1b275d6beef830ff230f9a8264a4571446ee3d",
+      "correctedSHA256": "908a0b4de7a8810cdf054c02513265d9969dfb36c38b23d8f2310f222aea8a3f",
+      "modified": true
+    },
+    {
+      "path": "phase10/morrisScreening.m",
+      "sourceSHA256": "abf38f5c2a8eb1a282bad47d44d2e3f8eb9d89f5707fdeec2d06c64ea1f757d7",
+      "correctedSHA256": "abf38f5c2a8eb1a282bad47d44d2e3f8eb9d89f5707fdeec2d06c64ea1f757d7",
+      "modified": false
+    },
+    {
+      "path": "phase10/runPhase10.m",
+      "sourceSHA256": "97020d3e3c01349db094d837042795a4215c706acf483ea440e4677faa06eac0",
+      "correctedSHA256": "97020d3e3c01349db094d837042795a4215c706acf483ea440e4677faa06eac0",
+      "modified": false
+    },
+    {
+      "path": "phase10/sobolIndices.m",
+      "sourceSHA256": "2495a599df1dbdbdf57c282dcb695c24d92ba83db8ccef488629e9c3a13b7954",
+      "correctedSHA256": "ecd36049c90b1783a46ddd22b8f98bbfd502def54362e8a4d4c257941f1a7886",
+      "modified": true
+    },
+    {
+      "path": "phase10/uncertaintyQuantification.m",
+      "sourceSHA256": "bfc1c0b498509dd44a5f0b76516002bb831fe6f0183436b62276b988b58ce560",
+      "correctedSHA256": "62382a7996320170d5bcaa22c7b3c7f276b69346bec13332445c6f7323a07226",
+      "modified": true
+    },
+    {
+      "path": "phase10/uncertaintyQuantityOfInterest.m",
+      "sourceSHA256": "a5a6569416d22321bdc251d0a6f5dfdf0735f5bdaf3fa0cbd6cfe72882c46acf",
+      "correctedSHA256": "0dbb4ed3239b5c416d989882c70beacdeaeb91ee188fbf4c5a2c77b097341591",
+      "modified": true
+    },
+    {
+      "path": "phase2/capsuleGeometry.m",
+      "sourceSHA256": "7f2378ec07c2b8238452ea3164350c743fed044233288eb7f044f4455bee9ff8",
+      "correctedSHA256": "e009c0ae907daeba7c3a55919595363755d60a1ed326655fbe8775c020402a89",
+      "modified": true
+    },
+    {
+      "path": "phase2/crackGeometry.m",
+      "sourceSHA256": "334f09b317b92d98c33e26f4241d538b9f271d26a2107df82df7bce7a9efde50",
+      "correctedSHA256": "334f09b317b92d98c33e26f4241d538b9f271d26a2107df82df7bce7a9efde50",
+      "modified": false
+    },
+    {
+      "path": "phase2/geometry2D.m",
+      "sourceSHA256": "9604648d9a3412a88ff6278d4fccd63d63e5a9f066998b75bc73ebdcec6e5c28",
+      "correctedSHA256": "9604648d9a3412a88ff6278d4fccd63d63e5a9f066998b75bc73ebdcec6e5c28",
+      "modified": false
+    },
+    {
+      "path": "phase2/geometry3D.m",
+      "sourceSHA256": "9bc550dbf3834211869eb5f047aac5dc4f8592be00a03246bbba391aa822a5f2",
+      "correctedSHA256": "9bc550dbf3834211869eb5f047aac5dc4f8592be00a03246bbba391aa822a5f2",
+      "modified": false
+    },
+    {
+      "path": "phase2/intersectionGeometry.m",
+      "sourceSHA256": "8b7d1c0f21864d188059e0f24216b67de00f6149c3d730734ac93ab6315d0cea",
+      "correctedSHA256": "8b7d1c0f21864d188059e0f24216b67de00f6149c3d730734ac93ab6315d0cea",
+      "modified": false
+    },
+    {
+      "path": "phase2/runPhase2.m",
+      "sourceSHA256": "916d2c5a498f546fa5a67a604bec4b166e978252fbc69cfc07aff7c18e48089e",
+      "correctedSHA256": "916d2c5a498f546fa5a67a604bec4b166e978252fbc69cfc07aff7c18e48089e",
+      "modified": false
+    },
+    {
+      "path": "phase3/crackTipStressState.m",
+      "sourceSHA256": "a79bbff8a860c10d091cf88cb5f555115ffcddb66448d57accc8300625c4765c",
+      "correctedSHA256": "a79bbff8a860c10d091cf88cb5f555115ffcddb66448d57accc8300625c4765c",
+      "modified": false
+    },
+    {
+      "path": "phase3/finiteFieldValidity.m",
+      "sourceSHA256": "ba71720aa7989dad286c17f9fd8038d6d94e007101afda56bc227fed695fc053",
+      "correctedSHA256": "ba71720aa7989dad286c17f9fd8038d6d94e007101afda56bc227fed695fc053",
+      "modified": false
+    },
+    {
+      "path": "phase3/principalStresses.m",
+      "sourceSHA256": "68d6ae4aa17b19c2394f871a69c38429e9558308f4ee70a1d4821577e214f16f",
+      "correctedSHA256": "68d6ae4aa17b19c2394f871a69c38429e9558308f4ee70a1d4821577e214f16f",
+      "modified": false
+    },
+    {
+      "path": "phase3/runPhase3.m",
+      "sourceSHA256": "9f6713cfd5d98f36f604b26ee5c63753ce6aa47e0212e738cd224d00d0dfac08",
+      "correctedSHA256": "9f6713cfd5d98f36f604b26ee5c63753ce6aa47e0212e738cd224d00d0dfac08",
+      "modified": false
+    },
+    {
+      "path": "phase3/williamsCrackField.m",
+      "sourceSHA256": "929ecc112848d576f96317be628186fc37457341051f479d6af7e56c9691a15c",
+      "correctedSHA256": "929ecc112848d576f96317be628186fc37457341051f479d6af7e56c9691a15c",
+      "modified": false
+    },
+    {
+      "path": "phase4/crackTipShellStress.m",
+      "sourceSHA256": "be2517cca80e2df636202e0ef4847ae12a2f52f2a73cb567f613c2fc834eb9b7",
+      "correctedSHA256": "be2517cca80e2df636202e0ef4847ae12a2f52f2a73cb567f613c2fc834eb9b7",
+      "modified": false
+    },
+    {
+      "path": "phase4/elasticToBulkShear.m",
+      "sourceSHA256": "39725efe6568711e6922e20e6cf0e316a4cc88bdf186281944fe54e98d4d3b76",
+      "correctedSHA256": "39725efe6568711e6922e20e6cf0e316a4cc88bdf186281944fe54e98d4d3b76",
+      "modified": false
+    },
+    {
+      "path": "phase4/runPhase4.m",
+      "sourceSHA256": "a6fa3f2c177bcd7f560151419cc42efcec690f1b0143790a143ff6f013ca2b1e",
+      "correctedSHA256": "a6fa3f2c177bcd7f560151419cc42efcec690f1b0143790a143ff6f013ca2b1e",
+      "modified": false
+    },
+    {
+      "path": "phase4/shellStressCoefficient.m",
+      "sourceSHA256": "b1866392f1eaa99e67f992ce0c35d8f5d8aa625b9219003156d7e19aa19ac7fb",
+      "correctedSHA256": "b2383de12a661572caf9c0c30ffeb5538ef6ee24dad7d6a78a8186d752267dce",
+      "modified": true
+    },
+    {
+      "path": "phase4/solveGoodierCavity.m",
+      "sourceSHA256": "8d89331a4701462381d3204efd9303a9ffa8f32e3f902782dce4861121d501ea",
+      "correctedSHA256": "8d89331a4701462381d3204efd9303a9ffa8f32e3f902782dce4861121d501ea",
+      "modified": false
+    },
+    {
+      "path": "phase4/solveThreeRegionDeviatoric.m",
+      "sourceSHA256": "43f78a9fcd134bea9bc9f8e58bdc77fa1999f9ef2ca769f54209ee6336d63251",
+      "correctedSHA256": "43f78a9fcd134bea9bc9f8e58bdc77fa1999f9ef2ca769f54209ee6336d63251",
+      "modified": false
+    },
+    {
+      "path": "phase4/solveThreeRegionHydrostatic.m",
+      "sourceSHA256": "3941f68089d95d4a7cf8c2ab86450763bedbf2b64b677ae8b367fcd194189cda",
+      "correctedSHA256": "3941f68089d95d4a7cf8c2ab86450763bedbf2b64b677ae8b367fcd194189cda",
+      "modified": false
+    },
+    {
+      "path": "phase4/threeRegionModeKernels.m",
+      "sourceSHA256": "5f46bd136bcc33513cc25fee9a5f30fa2d134b454562e8007062ba41ffae07fc",
+      "correctedSHA256": "5f46bd136bcc33513cc25fee9a5f30fa2d134b454562e8007062ba41ffae07fc",
+      "modified": false
+    },
+    {
+      "path": "phase4/threeRegionShellField.m",
+      "sourceSHA256": "ed1cb3aaf48720ffac5a87b042a019d2a30630b2031d18ece34fa6d70e60279b",
+      "correctedSHA256": "ed1cb3aaf48720ffac5a87b042a019d2a30630b2031d18ece34fa6d70e60279b",
+      "modified": false
+    },
+    {
+      "path": "phase4/threeRegionStressField.m",
+      "sourceSHA256": "939ff71f4a8c5bf5fc246b821679a144e5cb5fbc074f92903d83b9b63fd2e441",
+      "correctedSHA256": "939ff71f4a8c5bf5fc246b821679a144e5cb5fbc074f92903d83b9b63fd2e441",
+      "modified": false
+    },
+    {
+      "path": "phase4/verifyNavierResidual.m",
+      "sourceSHA256": "a17fac521f732b294e1c0114c4dfd66f25842000cd9326babf482f12f8a31d09",
+      "correctedSHA256": "a17fac521f732b294e1c0114c4dfd66f25842000cd9326babf482f12f8a31d09",
+      "modified": false
+    },
+    {
+      "path": "phase4/verifyThreeRegionLimits.m",
+      "sourceSHA256": "8d782454a1a109af83e21d2450e2b995f384d55fddc6c6e2caff03aefa22e96a",
+      "correctedSHA256": "8d782454a1a109af83e21d2450e2b995f384d55fddc6c6e2caff03aefa22e96a",
+      "modified": false
+    },
+    {
+      "path": "phase5/encounterGeometry.m",
+      "sourceSHA256": "b77a71e3ce25630dfc6ca6270a6e8d8f5e4f708cb42a82c473339513cc087ec8",
+      "correctedSHA256": "b77a71e3ce25630dfc6ca6270a6e8d8f5e4f708cb42a82c473339513cc087ec8",
+      "modified": false
+    },
+    {
+      "path": "phase5/encounterProbability.m",
+      "sourceSHA256": "048b997b9b24107d21665cbb81524b7e9f719527f200ab4be4d78e45eec9e749",
+      "correctedSHA256": "048b997b9b24107d21665cbb81524b7e9f719527f200ab4be4d78e45eec9e749",
+      "modified": false
+    },
+    {
+      "path": "phase5/outerSurfaceTraction.m",
+      "sourceSHA256": "ceee72f2737b9d4f5f06147f2c1b0497b821ce3825ec076e46f85ee203e09375",
+      "correctedSHA256": "ceee72f2737b9d4f5f06147f2c1b0497b821ce3825ec076e46f85ee203e09375",
+      "modified": false
+    },
+    {
+      "path": "phase5/principalStressFailure.m",
+      "sourceSHA256": "73bf558a3b830a772dcf3dc3eb9c66c1f5588c39c90dce343e193c8fdeb8c267",
+      "correctedSHA256": "73bf558a3b830a772dcf3dc3eb9c66c1f5588c39c90dce343e193c8fdeb8c267",
+      "modified": false
+    },
+    {
+      "path": "phase5/releaseFraction.m",
+      "sourceSHA256": "bc65d054ad27b1c4e201caa6334b2c8352b072bf0fa2e79b0fcd346f1cd2c97d",
+      "correctedSHA256": "349916cd8654efc807d97ebf2a15f5067f9d00dcb4a0c644300926f32c7f8d5b",
+      "modified": true
+    },
+    {
+      "path": "phase5/runPhase5.m",
+      "sourceSHA256": "2b8e6ac1c0823e481b49b5b30ca422c1b8f2f860407a07d4b06d9510df3d2e24",
+      "correctedSHA256": "15f4f91febcab1b945b38b4d2921ea796958ee69515faa928a734ca1efb91854",
+      "modified": true
+    },
+    {
+      "path": "phase5/ruptureProbability.m",
+      "sourceSHA256": "b8248345eb5c2822323c2c5bfe4fb89bba36a2d6e473a804d86bfe6450fc7c13",
+      "correctedSHA256": "c4c2e30bb7ec6dd8588f8729c13b78aedcf494a2229b092235d10f0a87579712",
+      "modified": true
+    },
+    {
+      "path": "phase5/weibullFailure.m",
+      "sourceSHA256": "7769beb70929cf964b78cc12ccc9b335dd64b6bf1513e7277de638d67d3ddeef",
+      "correctedSHA256": "8fa9b26cff3091c03faea993b995aac3c68ac16f960637514d8d2959e9584401",
+      "modified": true
+    },
+    {
+      "path": "phase5/weibullSizeEffect.m",
+      "sourceSHA256": "68011912105ce1d77d5348d25305fecabaf48b7d4d246e770c118df19c31907e",
+      "correctedSHA256": "68011912105ce1d77d5348d25305fecabaf48b7d4d246e770c118df19c31907e",
+      "modified": false
+    },
+    {
+      "path": "phase6/contactAngleMode.m",
+      "sourceSHA256": "3b4372a065190ced7cba4ded3a7b3f30a4583682ef1698ef797e2d7a642ba35a",
+      "correctedSHA256": "3b4372a065190ced7cba4ded3a7b3f30a4583682ef1698ef797e2d7a642ba35a",
+      "modified": false
+    },
+    {
+      "path": "phase6/dimensionlessGroups.m",
+      "sourceSHA256": "0c577f021d5cdb7c5e5f4a7ed7ca3d806fdd47e4f2e63c5f4061978c5d1164d1",
+      "correctedSHA256": "581239b705f6af235886af19781bcd00b49f2f8e4f1ed2cae4e4603963ba05ac",
+      "modified": true
+    },
+    {
+      "path": "phase6/quadratureConvergence.m",
+      "sourceSHA256": "8455f46129a3e188cf90d589a6df9d1c8ba6ccdb991f334fe6827714eb1530e1",
+      "correctedSHA256": "8455f46129a3e188cf90d589a6df9d1c8ba6ccdb991f334fe6827714eb1530e1",
+      "modified": false
+    },
+    {
+      "path": "phase6/runPhase6.m",
+      "sourceSHA256": "4e44b1fdc65d5a4ee0552f371bfe2d31e359d0340a972d0011e6f906bcfbc72c",
+      "correctedSHA256": "4e44b1fdc65d5a4ee0552f371bfe2d31e359d0340a972d0011e6f906bcfbc72c",
+      "modified": false
+    },
+    {
+      "path": "phase6/transportGridConvergence.m",
+      "sourceSHA256": "29140d3c999037580daf72771975061088c755738b41041e5264d49d968a2959",
+      "correctedSHA256": "29140d3c999037580daf72771975061088c755738b41041e5264d49d968a2959",
+      "modified": false
+    },
+    {
+      "path": "phase6/TransportModel.m",
+      "sourceSHA256": "61d32676fae241f81b850ae3005f02b56ef56c7542abf0b3905a4ca5500c094c",
+      "correctedSHA256": "3df49cbd0677ba9a44fd3ad0020cd1596b85f7bc3fd2ef4b57d133ac0f26760f",
+      "modified": true
+    },
+    {
+      "path": "phase6/transportSensitivity.m",
+      "sourceSHA256": "7fe6683bf0041dd57b1c88c7240640aca153032abebc7b74c97e943a4f32b094",
+      "correctedSHA256": "7fe6683bf0041dd57b1c88c7240640aca153032abebc7b74c97e943a4f32b094",
+      "modified": false
+    },
+    {
+      "path": "phase6/youngLaplaceGate.m",
+      "sourceSHA256": "70a465d56ac31ceb47ebc262986e7c44b49fef5b4e8346529c1da1f68c9a936e",
+      "correctedSHA256": "70a465d56ac31ceb47ebc262986e7c44b49fef5b4e8346529c1da1f68c9a936e",
+      "modified": false
+    },
+    {
+      "path": "phase7/CapsulePopulation.m",
+      "sourceSHA256": "97f81ee51af08fa2bdab563f8c61627370fafa8bfd87e17dd83bc5a0b227f4ed",
+      "correctedSHA256": "97f81ee51af08fa2bdab563f8c61627370fafa8bfd87e17dd83bc5a0b227f4ed",
+      "modified": false
+    },
+    {
+      "path": "phase7/correlationSensitivity.m",
+      "sourceSHA256": "7e7c1e00ca94d966a834011c5ceb3d2514e210304cf040524e965c1f6b688b52",
+      "correctedSHA256": "7e7c1e00ca94d966a834011c5ceb3d2514e210304cf040524e965c1f6b688b52",
+      "modified": false
+    },
+    {
+      "path": "phase7/distributionShapeSensitivity.m",
+      "sourceSHA256": "62078befe05c931986e959060c432f51fe2774261d88fc3d5d4148bdb6660c12",
+      "correctedSHA256": "62078befe05c931986e959060c432f51fe2774261d88fc3d5d4148bdb6660c12",
+      "modified": false
+    },
+    {
+      "path": "phase7/monteCarloConvergence.m",
+      "sourceSHA256": "83bf397d07abe8e31fb5fdf02c26ce912ff2e3b8db1291321a2c9a5ed1a24098",
+      "correctedSHA256": "83bf397d07abe8e31fb5fdf02c26ce912ff2e3b8db1291321a2c9a5ed1a24098",
+      "modified": false
+    },
+    {
+      "path": "phase7/monteCarloHealingChain.m",
+      "sourceSHA256": "f64054c82e734be83909276b44db2da16c9cc0473a71be198b06036bf6451d9b",
+      "correctedSHA256": "de0cc8f74228b4baf99e6096f0323aca4c20f1fddbec220dce1214cced15afeb",
+      "modified": true
+    },
+    {
+      "path": "phase7/nearestNeighbour.m",
+      "sourceSHA256": "de3abe0700a934c63305eaa6863e4ba9854f0f9ec99dc4d5ba24d79e7dfdffa0",
+      "correctedSHA256": "de3abe0700a934c63305eaa6863e4ba9854f0f9ec99dc4d5ba24d79e7dfdffa0",
+      "modified": false
+    },
+    {
+      "path": "phase7/pairCorrelation.m",
+      "sourceSHA256": "d01d5c1bfd4d84c0d82b65e3f5317bbabc2922179ef4ea2bbed33470e6377df0",
+      "correctedSHA256": "d01d5c1bfd4d84c0d82b65e3f5317bbabc2922179ef4ea2bbed33470e6377df0",
+      "modified": false
+    },
+    {
+      "path": "phase7/ripleyK.m",
+      "sourceSHA256": "ae0f7d41960d5582c211839641bb5f0069715d6cb824d5c2d0e3d8ac613d10e2",
+      "correctedSHA256": "ae0f7d41960d5582c211839641bb5f0069715d6cb824d5c2d0e3d8ac613d10e2",
+      "modified": false
+    },
+    {
+      "path": "phase7/rsaHardCore.m",
+      "sourceSHA256": "5825583fa8f3c236289b9c0ce73c2bd62436514874c99661c37121c0f409227d",
+      "correctedSHA256": "5825583fa8f3c236289b9c0ce73c2bd62436514874c99661c37121c0f409227d",
+      "modified": false
+    },
+    {
+      "path": "phase7/runPhase7.m",
+      "sourceSHA256": "d5d3d96a26cb13e50e07d70de74d1765abbcbff0ebe6959ae8e012da7d0f6968",
+      "correctedSHA256": "348dfb9fb39e52d63d51c855199855a4ad6e3284ff42abca1c7ac9d3decb3aa5",
+      "modified": true
+    },
+    {
+      "path": "phase8/healingCoverage.m",
+      "sourceSHA256": "393018297852d553f9a937c586db124957970c70688668a58b029085396c003c",
+      "correctedSHA256": "393018297852d553f9a937c586db124957970c70688668a58b029085396c003c",
+      "modified": false
+    },
+    {
+      "path": "phase8/runPhase8.m",
+      "sourceSHA256": "68eb63b643043c65e45f23f3a5b1c1444fdc7563307407d674df2c5e768927c5",
+      "correctedSHA256": "68eb63b643043c65e45f23f3a5b1c1444fdc7563307407d674df2c5e768927c5",
+      "modified": false
+    },
+    {
+      "path": "phase8/runSelfHealingDigitalTwin.m",
+      "sourceSHA256": "3db9cb8dbf9af96b12ab88dc0810c241c17d67c3afa88c6e25cfe4141333bd88",
+      "correctedSHA256": "97cc79f2378de01dc51b250986a61734568ba0ce5daf7192bea73d25b45f2fdb",
+      "modified": true
+    },
+    {
+      "path": "phase8/successChain.m",
+      "sourceSHA256": "d3ae2dec72faa85086ea986862f720081a3ef16c003ea6d0489780d2b3852217",
+      "correctedSHA256": "042323b0a694f85b684e36cfc68b846c83869ee7af69e51031d78760801becd7",
+      "modified": true
+    },
+    {
+      "path": "phase9/generateAllFigures.m",
+      "sourceSHA256": "1e99debf7ccecff9f3cbca2f3d9907fe96e47c3930ae0b1d052ca2aecad08c17",
+      "correctedSHA256": "9009d7f973a720d894a0c086ae90f6b384010373f46cedf9186ea2d83889c836",
+      "modified": true
+    },
+    {
+      "path": "phase9/generateAnimations.m",
+      "sourceSHA256": "832ff8e7d3fe3fa58913d5bfd7dbe09b4ad5438ce3cd04fef669b2d445fec3ce",
+      "correctedSHA256": "3501eb347142f65a2ced21f3f4aeea97cf166b906d51c8e2e722701295b23e3d",
+      "modified": true
+    },
+    {
+      "path": "phase9/runPhase9.m",
+      "sourceSHA256": "ea10fcf9ca97cc025201189348f995778fcd677b049f6781c11fc58bb79b716f",
+      "correctedSHA256": "21df61b06bcceb307e3bee87fb8edadddfdf4bd469f56a8f415ac29727519ccc",
+      "modified": true
+    },
+    {
+      "path": "runAllPhases.m",
+      "sourceSHA256": "82cb95aa6c5ae60d89da89520baa4ad25120c68dfdcc097912f66ac260f1b5c3",
+      "correctedSHA256": "82cb95aa6c5ae60d89da89520baa4ad25120c68dfdcc097912f66ac260f1b5c3",
+      "modified": false
+    },
+    {
+      "path": "runAllPhases_wrapper.m",
+      "sourceSHA256": "ff0cc28875660a84ad56b22302fedc895aa2451c044383582f9a20976e7f1b82",
+      "correctedSHA256": "ff0cc28875660a84ad56b22302fedc895aa2451c044383582f9a20976e7f1b82",
+      "modified": false
+    },
+    {
+      "path": "setupProject.m",
+      "sourceSHA256": "b8da9fa35e0e483ab04f0f2898f0fbb5fb4020abf0c8d79d516affdb94498bf2",
+      "correctedSHA256": "b8da9fa35e0e483ab04f0f2898f0fbb5fb4020abf0c8d79d516affdb94498bf2",
+      "modified": false
+    },
+    {
+      "path": "simulink/buildSelfHealingSimulinkModel.m",
+      "sourceSHA256": "4f3de331c565b603872079693c9efa2098c518422a3b7a7284159b2f72c79c5a",
+      "correctedSHA256": "e0e009197625a5ca309d6aa7d7925a9de455bb2155262d4fb005424d48f1e780",
+      "modified": true
+    },
+    {
+      "path": "simulink/compareMatlabSimulink.m",
+      "sourceSHA256": "0e11579d1411d0950a7c300080b67f3760a65b603361d44a26f6ae943f027bd5",
+      "correctedSHA256": "4914dbcfd31ba030e793c7440d518abd358dfb874048c695eecbb5681cb6bd9e",
+      "modified": true
+    },
+    {
+      "path": "simulink/configFromBase.m",
+      "sourceSHA256": "db1f92f70fea86716fc6f686b62e5c8bb482099eadfbf85376d2821d86f3c792",
+      "correctedSHA256": "db1f92f70fea86716fc6f686b62e5c8bb482099eadfbf85376d2821d86f3c792",
+      "modified": false
+    },
+    {
+      "path": "simulink/deliveredVolumeForFront.m",
+      "sourceSHA256": "585dbb70729be90b8fefc4a95f602ab664fe544ddabcd62bcea7e364dc73f88a",
+      "correctedSHA256": "585dbb70729be90b8fefc4a95f602ab664fe544ddabcd62bcea7e364dc73f88a",
+      "modified": false
+    },
+    {
+      "path": "simulink/frontPositionForVolume.m",
+      "sourceSHA256": "e67dc817d974a781f11a3755699ff53740fa1d60d3f7a29939a459075af3ed33",
+      "correctedSHA256": "e67dc817d974a781f11a3755699ff53740fa1d60d3f7a29939a459075af3ed33",
+      "modified": false
+    },
+    {
+      "path": "simulink/outerTractionAmplitude.m",
+      "sourceSHA256": "5827187943d56d52fe959f858ee3058b78f3f0c7fea4bd34c073ba9a53f6705b",
+      "correctedSHA256": "5827187943d56d52fe959f858ee3058b78f3f0c7fea4bd34c073ba9a53f6705b",
+      "modified": false
+    },
+    {
+      "path": "simulink/releaseVolumeForState.m",
+      "sourceSHA256": "267ca6aed5d36b89a389081376a65914240ab845c3bf237a8513ad21c1125b9b",
+      "correctedSHA256": "267ca6aed5d36b89a389081376a65914240ab845c3bf237a8513ad21c1125b9b",
+      "modified": false
+    },
+    {
+      "path": "simulink/runSimulinkValidation.m",
+      "sourceSHA256": "3714ac3fbe64b018a54f7a50234d5b4195529e87e5e756ba19998ef63aeeafdb",
+      "correctedSHA256": "942f6506402afc6892a1be1e4d873aeaa1a89f42d7d6ed6e2becacf3aa9da79e",
+      "modified": true
+    },
+    {
+      "path": "simulink/shellStressFromTraction.m",
+      "sourceSHA256": "1d34dfb37e6737e52938bfdae3c022bc6646ff1ad49b598808d09bc99598f074",
+      "correctedSHA256": "1d34dfb37e6737e52938bfdae3c022bc6646ff1ad49b598808d09bc99598f074",
+      "modified": false
+    },
+    {
+      "path": "simulink/simulinkModelSpecification.m",
+      "sourceSHA256": "b2e76f8e0d2ded2246eaec8442997d1afedd61c81713a6156c90769bbad9b8a9",
+      "correctedSHA256": "b2e76f8e0d2ded2246eaec8442997d1afedd61c81713a6156c90769bbad9b8a9",
+      "modified": false
+    },
+    {
+      "path": "tests/runAllTests.m",
+      "sourceSHA256": "ce00df052aea40f51caf4d4997c4f9bb2bb8a1a307f6caab68711e976477531d",
+      "correctedSHA256": "84aa624621d725c07124491c103407e16ecdd59e31700fbc63f97ed798b17c0d",
+      "modified": true
+    },
+    {
+      "path": "utils/checkDependencies.m",
+      "sourceSHA256": "cf2b5cea68814a8c8294feca73bacb74fcaec876224756500412915fbaafc727",
+      "correctedSHA256": "cf2b5cea68814a8c8294feca73bacb74fcaec876224756500412915fbaafc727",
+      "modified": false
+    },
+    {
+      "path": "utils/checkGeometry.m",
+      "sourceSHA256": "c2742cf8ef9390255530501ab2e6894b4b0d7d47cb4b11935635c8e5f94fb360",
+      "correctedSHA256": "c2742cf8ef9390255530501ab2e6894b4b0d7d47cb4b11935635c8e5f94fb360",
+      "modified": false
+    },
+    {
+      "path": "utils/checkPoisson.m",
+      "sourceSHA256": "113025ad01834fffa834db33e678ef721f058e7c779b827557c178214920c22b",
+      "correctedSHA256": "113025ad01834fffa834db33e678ef721f058e7c779b827557c178214920c22b",
+      "modified": false
+    },
+    {
+      "path": "utils/checkProbability.m",
+      "sourceSHA256": "97c4ac8e7a97c9a0e382d9375bd0c975f5df9cfec5fddf1f2eec11851857930e",
+      "correctedSHA256": "97c4ac8e7a97c9a0e382d9375bd0c975f5df9cfec5fddf1f2eec11851857930e",
+      "modified": false
+    },
+    {
+      "path": "utils/checkVolumeFraction.m",
+      "sourceSHA256": "bd5e78f421f8adf27d656ad673320db7b82d31058ba22800dc5f125b52a78894",
+      "correctedSHA256": "bd5e78f421f8adf27d656ad673320db7b82d31058ba22800dc5f125b52a78894",
+      "modified": false
+    },
+    {
+      "path": "utils/crackAperture.m",
+      "sourceSHA256": "d628ce324f43d9a268332ba9715a493900221460c177e69359d96252f722c30b",
+      "correctedSHA256": "d628ce324f43d9a268332ba9715a493900221460c177e69359d96252f722c30b",
+      "modified": false
+    },
+    {
+      "path": "utils/environmentAudit.m",
+      "sourceSHA256": "ca5ec8955f41526cc69e30d4fa5d0c6d1514543df659704005304842a38e9ab0",
+      "correctedSHA256": "ca5ec8955f41526cc69e30d4fa5d0c6d1514543df659704005304842a38e9ab0",
+      "modified": false
+    },
+    {
+      "path": "utils/fnv1aHash.m",
+      "sourceSHA256": "89227ab84ecb68d0e96438582c30f11cf4f56450d6e1e7e1c6e81c121670bc71",
+      "correctedSHA256": "89227ab84ecb68d0e96438582c30f11cf4f56450d6e1e7e1c6e81c121670bc71",
+      "modified": false
+    },
+    {
+      "path": "utils/guardRequire.m",
+      "sourceSHA256": "8a8cb530cfa29c4c537b9d8d4ee04f11c4959f53396c2d690f4c98237bf8d28a",
+      "correctedSHA256": "8a8cb530cfa29c4c537b9d8d4ee04f11c4959f53396c2d690f4c98237bf8d28a",
+      "modified": false
+    },
+    {
+      "path": "utils/isTierUsable.m",
+      "sourceSHA256": "3002c2891a142d9e530af7682d2602eeb0c12445c74246060780e63706cf11fe",
+      "correctedSHA256": "3002c2891a142d9e530af7682d2602eeb0c12445c74246060780e63706cf11fe",
+      "modified": false
+    },
+    {
+      "path": "utils/legacyPhysicsScanner.m",
+      "sourceSHA256": "674ca8d03b52b0c2152a2141f120c50e5c148e1ebd717e33393b8b248fef835d",
+      "correctedSHA256": "674ca8d03b52b0c2152a2141f120c50e5c148e1ebd717e33393b8b248fef835d",
+      "modified": false
+    },
+    {
+      "path": "utils/logMessage.m",
+      "sourceSHA256": "9a3943b1d3297d0937c791599b74bd1d8f0d2811d5cb394660a50bc883873b22",
+      "correctedSHA256": "9a3943b1d3297d0937c791599b74bd1d8f0d2811d5cb394660a50bc883873b22",
+      "modified": false
+    },
+    {
+      "path": "utils/makeResult.m",
+      "sourceSHA256": "11b468dfb1e70db08642232de4eb973a29c83e69004fb677cb53f4d30876b69d",
+      "correctedSHA256": "11b468dfb1e70db08642232de4eb973a29c83e69004fb677cb53f4d30876b69d",
+      "modified": false
+    },
+    {
+      "path": "utils/parallelWorkers.m",
+      "sourceSHA256": "640a5e42296998ba18c5169fe2e052135d9f29b4b7f3559b53062ba6b85dcea7",
+      "correctedSHA256": "640a5e42296998ba18c5169fe2e052135d9f29b4b7f3559b53062ba6b85dcea7",
+      "modified": false
+    },
+    {
+      "path": "utils/parseEvidenceTier.m",
+      "sourceSHA256": "b977f558da1646ff50d4bd53d51059e709f2bcefb6452fdf0665cabd19a08171",
+      "correctedSHA256": "b977f558da1646ff50d4bd53d51059e709f2bcefb6452fdf0665cabd19a08171",
+      "modified": false
+    },
+    {
+      "path": "utils/projectRoot.m",
+      "sourceSHA256": "0b91ef1c8fad164ce01d066da72fbd2fd99a3d7a226a738335ac4484efbbdc31",
+      "correctedSHA256": "0b91ef1c8fad164ce01d066da72fbd2fd99a3d7a226a738335ac4484efbbdc31",
+      "modified": false
+    },
+    {
+      "path": "utils/savePhaseResults.m",
+      "sourceSHA256": "40580c9dcb584ede3f4ddb7c898d927497d56eff1061486c0fdd1e1070593b7b",
+      "correctedSHA256": "40580c9dcb584ede3f4ddb7c898d927497d56eff1061486c0fdd1e1070593b7b",
+      "modified": false
+    },
+    {
+      "path": "utils/solveEquilibrated.m",
+      "sourceSHA256": "cbb0107b9473d25bd5f7e3b4610285ad150d4cf31bf18dd978fa511424bec9f9",
+      "correctedSHA256": "cbb0107b9473d25bd5f7e3b4610285ad150d4cf31bf18dd978fa511424bec9f9",
+      "modified": false
+    },
+    {
+      "path": "utils/unitCheck.m",
+      "sourceSHA256": "53c2a8050cd8ceecd458ecccae9603df054eb1d036abb380d8086ce23aa6c1bc",
+      "correctedSHA256": "53c2a8050cd8ceecd458ecccae9603df054eb1d036abb380d8086ce23aa6c1bc",
+      "modified": false
+    },
+    {
+      "path": "utils/validatePhysicalUnits.m",
+      "sourceSHA256": "67aaf9900bf1e9bc839114e52a87468f66296bd7b9bbdcdd625aea5e727698bc",
+      "correctedSHA256": "67aaf9900bf1e9bc839114e52a87468f66296bd7b9bbdcdd625aea5e727698bc",
+      "modified": false
+    },
+    {
+      "path": "utils/weakestTier.m",
+      "sourceSHA256": "5635388a252b0d76a8feb849cd762391cf9a7d007f88f0d2fbc04b98922b6e1e",
+      "correctedSHA256": "5635388a252b0d76a8feb849cd762391cf9a7d007f88f0d2fbc04b98922b6e1e",
+      "modified": false
+    },
+    {
+      "path": "utils/writeReport.m",
+      "sourceSHA256": "deca22776d61f45610d4509256a5291ca855a648a873e4a199c927081f4fd80a",
+      "correctedSHA256": "deca22776d61f45610d4509256a5291ca855a648a873e4a199c927081f4fd80a",
+      "modified": false
+    },
+    {
+      "path": "validation/finalGoGate.m",
+      "sourceSHA256": "bd4ae69e4ace949620a3cc9aa0c080be2abd200621fb04103ecaa2e374074aad",
+      "correctedSHA256": "3748a696d0bc18b7f982bfcb54f8f166e792c83b742237734fc606319ed31023",
+      "modified": true
+    },
+    {
+      "path": "validation/goGate.m",
+      "sourceSHA256": "87e151617cc166b3d498b29bd48cb7e836aeacc63f93da5b9eb27b9d6e4f523b",
+      "correctedSHA256": "f1cc48c5ab2cbd5807f562dd26ff61206e5206362f53efeade66419206dc59b3",
+      "modified": true
+    },
+    {
+      "path": "validation/matlabOdeReferenceModel.m",
+      "sourceSHA256": "05591509f9f1479b9e2577b60a5316bb3743804b3027764bb9507c9ea83eabcf",
+      "correctedSHA256": "05591509f9f1479b9e2577b60a5316bb3743804b3027764bb9507c9ea83eabcf",
+      "modified": false
+    },
+    {
+      "path": "validation/pdeIndependentCrossCheck.m",
+      "sourceSHA256": "32e32d93e76e91b5a70b65906bc9aa5c4eecc51f9379db32078fd9ea6bd5e4f0",
+      "correctedSHA256": "5116b7e6009411927eee601aa284b0170e96b9a66ce4616ee5832ee15aea5294",
+      "modified": true
+    },
+    {
+      "path": "validation/regressionBenchmarks.m",
+      "sourceSHA256": "d86c730257679b9fa2369966dd15e7d5b63e843b541aae2c6aca52b31eb18a26",
+      "correctedSHA256": "79f6bdc7b776bc232199d02c5e97f42a04ed635455e27da43998fb997b88783f",
+      "modified": true
+    },
+    {
+      "path": "validation/runParallelValidation.m",
+      "sourceSHA256": "99cd3317faac73d95d07fe98075bfd3704d399e10d4eb936ff3cdd14bb47a0cb",
+      "correctedSHA256": "99cd3317faac73d95d07fe98075bfd3704d399e10d4eb936ff3cdd14bb47a0cb",
+      "modified": false
+    },
+    {
+      "path": "validation/shellGridConvergence.m",
+      "sourceSHA256": "8f087ae05c8faf32b7cf734658af39880d207616bc723ac76578df79e34d1f98",
+      "correctedSHA256": "8f087ae05c8faf32b7cf734658af39880d207616bc723ac76578df79e34d1f98",
+      "modified": false
+    },
+    {
+      "path": "validation/toolboxSmokeTests.m",
+      "sourceSHA256": "051f59eaac0387b022ce76103b52af63f8e6bf6bbcdef518b1460277510b3ebd",
+      "correctedSHA256": "051f59eaac0387b022ce76103b52af63f8e6bf6bbcdef518b1460277510b3ebd",
+      "modified": false
+    }
+  ],
+  "scope": "Final copied-source comparison; generated models/results are separate artifacts."
+}

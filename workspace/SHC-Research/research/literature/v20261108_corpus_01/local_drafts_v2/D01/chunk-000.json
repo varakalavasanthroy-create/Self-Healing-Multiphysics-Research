@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "9751024fd4c25911200cf1a5d8c27080e6fd0bf4dc088aeeae8a8d9f8354b08c",
+    "chunk_sha256": "be98eaa66206b95e06e2e57cb91ba2c08d8a84659bc11d9e376e4ae4aa4194f8",
+    "start": 0,
+    "end": 6000,
+    "index": 0
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:28:31.047547+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:28:42.8572467Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes a modified Halpin–Tsai model for predicting composite material elastic modulus by incorporating three-phase components (fiber, matrix, and interface), using \",\n  \"excerpts\": [\n    {\n      \"quote\": \"A modified Halpin–Tsai model for predicting the elastic modulus of composite materials\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 9997375500,
+    "load_duration": 2511659000,
+    "prompt_eval_count": 1614,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2384394000,
+    "eval_count": 83,
+    "eval_duration": 5086548000
+  },
+  "draft": {
+    "summary": "This excerpt describes a modified Halpin–Tsai model for predicting composite material elastic modulus by incorporating three-phase components (fiber, matrix, and interface), using ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "A modified Halpin–Tsai model for predicting the elastic modulus of composite materials",
+        "topic": "material",
+        "start_character": 60,
+        "end_character": 146,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:28:42.889927+00:00"
+}

@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "bea14053b109930f5113f87518b2407ed682ee9cd6ff523eb5471c94610ecfae",
+    "chunk_sha256": "359089c31d6510e90d205ce61483f4d798198177f79ddaf9eb6e54baae5cd6fe",
+    "start": 60000,
+    "end": 66000,
+    "index": 10
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:08:44.876516+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:08:57.5890107Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Healing efficiency impacts crack recovery: partial filling reduces load-carrying capability, with simulations showing decreasing recovery as filling ratio (Vh/Vc) drops from 1 to 0\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The curve shown in Fig. 11b corresponding to a complete filling (filling ratio Vh/Vc = 1) represents the highest possible recovery of the load-carrying capability for the given\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12592771600,
+    "load_duration": 2827350400,
+    "prompt_eval_count": 1565,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2514116000,
+    "eval_count": 116,
+    "eval_duration": 7232636000
+  },
+  "draft": {
+    "summary": "Healing efficiency impacts crack recovery: partial filling reduces load-carrying capability, with simulations showing decreasing recovery as filling ratio (Vh/Vc) drops from 1 to 0",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "The curve shown in Fig. 11b corresponding to a complete filling (filling ratio Vh/Vc = 1) represents the highest possible recovery of the load-carrying capability for the given",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:08:57.617388+00:00"
+}

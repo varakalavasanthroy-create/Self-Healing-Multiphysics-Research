@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "f281abd9d7ebd0758f94860ee4ab7deabdbfa4957b06c9c9f5810b8c811c76f2",
+    "chunk_sha256": "99e77be77abba6fc15a6d9114a0b2ed1d058d58f6d89782418710540d87372ef",
+    "start": 30000,
+    "end": 36000,
+    "index": 5
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:31:17.952989+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:31:29.7133733Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes using XFEM in ANSYS for crack analysis, comparing Singularity-Based Method (SBM) and Phantom-Node Method (PNM) for crack growth simulations. It details PNM's\",\n  \"excerpts\": [\n    {\n      \"quote\": \"In this paper, the XFEM formulation, as implemented in the commercial finite element package ANSYS [22], is employed.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11651907600,
+    "load_duration": 2814948200,
+    "prompt_eval_count": 1806,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2664300000,
+    "eval_count": 101,
+    "eval_duration": 6160008000
+  },
+  "draft": {
+    "summary": "This excerpt describes using XFEM in ANSYS for crack analysis, comparing Singularity-Based Method (SBM) and Phantom-Node Method (PNM) for crack growth simulations. It details PNM's",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "In this paper, the XFEM formulation, as implemented in the commercial finite element package ANSYS [22], is employed.",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:31:29.744640+00:00"
+}

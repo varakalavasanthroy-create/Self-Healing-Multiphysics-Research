@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "d887b80eb1d9ced5f335b9211fd081641cb68d9047675bc8f17b0aff43e03f14",
+    "chunk_sha256": "e41fb742a48d9436402a9ed9c687c5b3a7a9f71ec49169f32e9fa4ac281c7bdc",
+    "start": 0,
+    "end": 6000,
+    "index": 0
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:17:11.920493+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:17:22.4091654Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Microcapsules' elastic modulus (3.7 GPa) and failure strength were determined via compression tests. Capsule size affects failure load but not modulus. Testing dry or immersed in a\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Capsule size had no effect on the modulus value determined from comparison with theory.\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10391119600,
+    "load_duration": 2903634000,
+    "prompt_eval_count": 1429,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2147625000,
+    "eval_count": 91,
+    "eval_duration": 5328568000
+  },
+  "draft": {
+    "summary": "Microcapsules' elastic modulus (3.7 GPa) and failure strength were determined via compression tests. Capsule size affects failure load but not modulus. Testing dry or immersed in a",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Capsule size had no effect on the modulus value determined from comparison with theory.",
+        "topic": "mechanics",
+        "start_character": 1076,
+        "end_character": 1163,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:17:22.435006+00:00"
+}

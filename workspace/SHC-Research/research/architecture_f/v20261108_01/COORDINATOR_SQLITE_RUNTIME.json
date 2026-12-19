@@ -1,0 +1,17 @@
+{
+  "observed_at": "2026-11-08T15:55:05.544646+00:00",
+  "reason": "New standalonePython3.12.10 bundlesSQLite3.49.1, affected by upstream WAL-reset bug. Working science/monitor runtimes already use3.53.1. Use a private copied C-ABI-compatible runtime; no existing Python or application upgraded.",
+  "sources": {
+    "pyd": "C:\\Users\\Admin\\AppData\\Local\\Python\\pythoncore-3.12-64\\DLLs\\_sqlite3.pyd",
+    "dll": "C:\\Users\\Admin\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\DLLs\\sqlite3.dll"
+  },
+  "private_runtime_files": {
+    "sqlite3.dll": "421350de9b9bf73fd89e2ac2fd397aac007f3d26c7573ab2ba35df5b30f7fc23",
+    "_sqlite3.pyd": "64b51df2805c58b023a875e8ae3be7ac7f61ef664f32ca6c90f6315da47ef0bc"
+  },
+  "sitecustomize_sha256": "73a4d4cbfca08b8ae2f6749ecc31192e292b9c8978b5aa719b9ce23dc0e2474e",
+  "minimum_required_sqlite": "3.51.3",
+  "source_dll_version": "3.53.1",
+  "upstream": "https://www.sqlite.org/wal.html",
+  "dependency_after_copy": "No reference to Codex runtime files is needed by the new coordinator SQLite loader"
+}

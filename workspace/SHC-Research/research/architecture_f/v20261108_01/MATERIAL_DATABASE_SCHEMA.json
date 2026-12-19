@@ -1,0 +1,108 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Target material evidence record, specification only",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "parameter_id": {
+      "type": "string"
+    },
+    "value": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "si_unit": {
+      "type": "string"
+    },
+    "formulation_id": {
+      "type": "string"
+    },
+    "temperature_K": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "exclusiveMinimum": 0
+    },
+    "loading_conditions": {
+      "type": "string"
+    },
+    "uncertainty": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "provenance": {
+      "enum": [
+        "MEASURED",
+        "PUBLISHED",
+        "DERIVED",
+        "ASSUMED",
+        "SYNTHETIC",
+        "UNKNOWN"
+      ]
+    },
+    "calibration_status": {
+      "enum": [
+        "OPEN",
+        "IDENTIFIED",
+        "CALIBRATED",
+        "INDEPENDENTLY_VALIDATED"
+      ]
+    },
+    "dataset_role": {
+      "enum": [
+        "IDENTIFICATION",
+        "CALIBRATION",
+        "VALIDATION",
+        "REFERENCE",
+        "NONE"
+      ]
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "EVIDENCE_REFERENCE_SCHEMA.json"
+      }
+    }
+  },
+  "required": [
+    "parameter_id",
+    "value",
+    "si_unit",
+    "formulation_id",
+    "temperature_K",
+    "loading_conditions",
+    "uncertainty",
+    "provenance",
+    "calibration_status",
+    "dataset_role",
+    "sources"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "provenance": {
+            "const": "UNKNOWN"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "value": {
+            "type": "null"
+          },
+          "calibration_status": {
+            "const": "OPEN"
+          }
+        }
+      }
+    }
+  ],
+  "description": "No automatic promotion to target data. Runtime uses existing EvidenceBundle plus reviewed reference contracts; this richer target formulation contract is prepared, not an active remote database service."
+}

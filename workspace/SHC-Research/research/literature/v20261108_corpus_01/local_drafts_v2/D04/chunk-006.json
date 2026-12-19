@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "96e472f6a954d76c44f6dd8129c12d03c70e247ba5ae381c7637a1d50b31544c",
+    "chunk_sha256": "7f91ee5e44eb2d76edc1b6807b32be6dbb2203c953bc19fbda45e4646346e684",
+    "start": 36000,
+    "end": 42000,
+    "index": 6
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:36:08.861770+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:36:20.6092236Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Theoretical calculation of capsule requirements for self-healing cementitious materials using geometric probability to model crack patterns and determine optimal capsule dosage via\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The capsule-based self-healing system provides a new method for healing/repairing the cracks and effectively delaying the potential damage of matrix, and prolongs the service life\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11629741000,
+    "load_duration": 2798392400,
+    "prompt_eval_count": 1659,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2576237000,
+    "eval_count": 96,
+    "eval_duration": 6235642000
+  },
+  "draft": {
+    "summary": "Theoretical calculation of capsule requirements for self-healing cementitious materials using geometric probability to model crack patterns and determine optimal capsule dosage via",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The capsule-based self-healing system provides a new method for healing/repairing the cracks and effectively delaying the potential damage of matrix, and prolongs the service life",
+        "topic": "chemistry",
+        "start_character": 36358,
+        "end_character": 36537,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:36:20.645949+00:00"
+}

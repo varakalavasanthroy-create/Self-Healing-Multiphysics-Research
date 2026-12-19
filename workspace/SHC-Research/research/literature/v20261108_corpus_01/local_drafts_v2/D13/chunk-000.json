@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "9f80ba1d63a472fe1fed9ebc70a9c6bcca53f27463945d52bfc1683ca4bd6a7b",
+    "chunk_sha256": "709d1539b4ae8b12aae7b43fa18dd9207279b3bb11a8efe67dce6f9ebf073db1",
+    "start": 0,
+    "end": 6000,
+    "index": 0
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:48:05.607956+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:48:19.1194037Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Self-healing epoxy resin composite with microcapsules repairs physical damage effectively, achieving 100% structural repair and 83% breakdown strength recovery. Microcapsules also \",\n  \"excerpts\": [\n    {\n      \"quote\": \"For mechanical damage, the maximum repair rate of physical structure is 100%, and the breakdown strength can be restored to 83% of the original state.\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11755929500,
+    "load_duration": 2840337300,
+    "prompt_eval_count": 1507,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2305347000,
+    "eval_count": 108,
+    "eval_duration": 6593857000
+  },
+  "draft": {
+    "summary": "Self-healing epoxy resin composite with microcapsules repairs physical damage effectively, achieving 100% structural repair and 83% breakdown strength recovery. Microcapsules also ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "For mechanical damage, the maximum repair rate of physical structure is 100%, and the breakdown strength can be restored to 83% of the original state.",
+        "topic": "mechanics",
+        "start_character": 1410,
+        "end_character": 1560,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:48:19.146217+00:00"
+}

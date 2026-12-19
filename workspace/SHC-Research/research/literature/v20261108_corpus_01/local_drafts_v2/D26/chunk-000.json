@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "39ac8e4318100c38fa6f6414dcbaff59590a2a82a5c85be9befac143f637a2c9",
+    "chunk_sha256": "efe0ba9f3638ddedfdaff5f8333d2a00f951e1d528d1730ffd118cc4b65b49b4",
+    "start": 0,
+    "end": 6000,
+    "index": 0
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:18:06.793833+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:18:18.7291842Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This study investigates strain rate effects on PMMA nanoindentation measurements, finding elastic modulus and hardness increase with strain rate up to 0.2 s⁻¹, with creep behavior显\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The test results indicate that the elastic modulus and hardness of PMMA are strain-rate-dependent. In addition, both the elastic modulus and hardness of PMMA exhibit increases with\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11830937500,
+    "load_duration": 2825129400,
+    "prompt_eval_count": 1569,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2391525000,
+    "eval_count": 108,
+    "eval_duration": 6599316000
+  },
+  "draft": {
+    "summary": "This study investigates strain rate effects on PMMA nanoindentation measurements, finding elastic modulus and hardness increase with strain rate up to 0.2 s⁻¹, with creep behavior显",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The test results indicate that the elastic modulus and hardness of PMMA are strain-rate-dependent. In addition, both the elastic modulus and hardness of PMMA exhibit increases with",
+        "topic": "mechanics",
+        "start_character": 692,
+        "end_character": 872,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:18:18.760499+00:00"
+}

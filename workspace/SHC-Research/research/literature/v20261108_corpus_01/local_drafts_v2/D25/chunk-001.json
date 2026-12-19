@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "21fa26652151dc1951ba13b49834c443a956941a867952b85f4ce313a1214e43",
+    "chunk_sha256": "03cd458b581d61f1196624aeec8b18d2369dd346e89b6639ee435af76e9bc567",
+    "start": 6000,
+    "end": 12000,
+    "index": 1
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:09:52.769577+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:10:04.8689335Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Microcapsules of DCPD release hydrostatic pressure upon shell rupture, expelling DCPD into cracks. Flow kinetics depend on capsule size and internal volume, with low viscosity of D\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The total volume of liquid delivered to a crack face increases linearly with the diameter of the microcapsules for a given weight percentage embedded within the matrix\",\n      \"topic\": \"transport\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11973435100,
+    "load_duration": 3158634600,
+    "prompt_eval_count": 1596,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2431148000,
+    "eval_count": 103,
+    "eval_duration": 6365551000
+  },
+  "draft": {
+    "summary": "Microcapsules of DCPD release hydrostatic pressure upon shell rupture, expelling DCPD into cracks. Flow kinetics depend on capsule size and internal volume, with low viscosity of D",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The total volume of liquid delivered to a crack face increases linearly with the diameter of the microcapsules for a given weight percentage embedded within the matrix",
+        "topic": "transport",
+        "start_character": 7009,
+        "end_character": 7176,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:10:04.897134+00:00"
+}

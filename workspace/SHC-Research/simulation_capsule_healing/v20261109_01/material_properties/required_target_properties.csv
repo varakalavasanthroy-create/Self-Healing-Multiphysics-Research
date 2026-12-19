@@ -1,0 +1,16 @@
+parameter,SI_units,evidence_status,limitations
+matrix_E,Pa,OPEN,PMMA/DCPD target matrix grade unknown; existing 3.4GPa fixture uncalibrated
+matrix_nu,1,OPEN,Existing .35 fixture not direct target measurement
+matrix_fracture_energy,J/m2,OPEN,Need compatible precracked epoxy tests
+capsule_D,m,CONDITIONAL,40.28um source PMMA/n-octadecane group3; not target triplet
+shell_t,m,CONDITIONAL,2.38um representative image; not paired with group3 mean
+shell_E,Pa,CONDITIONAL,3.12GPa fitted PMMA/n-octadecane; no target transfer approval
+shell_nu,1,OPEN,"Published FE assumption .37, not shell measurement"
+shell_rupture_distribution,Pa and m3,OPEN,"Need target population load histories, censoring, V0 and stress mapping"
+interface_traction_and_Gc,Pa and J/m2,OPEN,"Need shell/matrix adhesion, failure mode and rate conditions"
+liquid_density,kg/m3,ASSUMED,970 synthetic capillary fixture
+liquid_mu,Pa s,ASSUMED,".004 synthetic fixture, not adopted target grade measurement"
+surface_tension,N/m,ASSUMED,.032 synthetic fixture
+contact_angle,rad,ASSUMED,pi/3 synthetic static wetting fixture
+catalyst_and_kinetics,formulation-dependent,OPEN,No approved target DCPD catalyst loading and independent conversion/gel data
+healed_properties,Pa and J/m2,OPEN,No compatible virgin/damaged/healed mode-dependent dataset

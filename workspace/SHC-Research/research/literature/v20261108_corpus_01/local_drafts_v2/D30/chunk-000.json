@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "4caf8ec70174b82f847e2864138bbdf3bcfa8a465c6b70001b77ddaa98e1d641",
+    "chunk_sha256": "a2f58a989edd0732cc1a9b6554d6ab6734bf9a65ff80f310c2448f4186a1b4c3",
+    "start": 0,
+    "end": 6000,
+    "index": 0
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:15:34.258250+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:15:47.0071274Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes a study developing rheological and curing kinetics models for epoxy resins using rotational rheometry and DSC. Models were validated across temperature and a\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Epoxy resins with excellent overall performance, are widely used in aerospace, automotive, and related fields, frequently in combination with reinforcing fibers to fabricate compos\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10847214000,
+    "load_duration": 2736023800,
+    "prompt_eval_count": 1450,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2144609000,
+    "eval_count": 100,
+    "eval_duration": 5954966000
+  },
+  "draft": {
+    "summary": "This excerpt describes a study developing rheological and curing kinetics models for epoxy resins using rotational rheometry and DSC. Models were validated across temperature and a",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Epoxy resins with excellent overall performance, are widely used in aerospace, automotive, and related fields, frequently in combination with reinforcing fibers to fabricate compos",
+        "topic": "material",
+        "start_character": 648,
+        "end_character": 828,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:15:47.032426+00:00"
+}

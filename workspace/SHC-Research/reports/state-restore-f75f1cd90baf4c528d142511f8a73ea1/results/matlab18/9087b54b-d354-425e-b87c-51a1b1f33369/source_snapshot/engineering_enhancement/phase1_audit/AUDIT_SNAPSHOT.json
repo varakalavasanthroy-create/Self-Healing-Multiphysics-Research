@@ -1,0 +1,79 @@
+{
+  "prepared_date": "2026-10-30",
+  "input_prompt": {
+    "path": "C:\\Users\\vasan\\OneDrive\\\u6587\u6863\\Downloads\\prompt.md",
+    "sha256": "84a7d083dc8c87e03f8014214f7e14c4c1d8a42c421142f155703a7085805e3e"
+  },
+  "files_by_root": {
+    "workspace": 577,
+    "production": 519,
+    "papers": 56
+  },
+  "production_matlab_files": 128,
+  "excluded_parts": [
+    ".git",
+    ".venv",
+    "__pycache__",
+    "node_modules",
+    "slprj"
+  ],
+  "original_inventory_count": 286,
+  "original_files_changed": [],
+  "malformed_workspace_csvs": [
+    {
+      "path": "01_literature/full_corpus/FULL_CORPUS_MATLAB_TRACEABILITY.csv",
+      "header_width": 8,
+      "bad_record_numbers": [
+        6,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "path": "01_literature/pilot/PILOT_LITERATURE_CONFLICTS.csv",
+      "header_width": 11,
+      "bad_record_numbers": [
+        2
+      ]
+    },
+    {
+      "path": "01_literature/pilot/PILOT_MATLAB_LITERATURE_TRACEABILITY.csv",
+      "header_width": 12,
+      "bad_record_numbers": [
+        7,
+        8
+      ]
+    },
+    {
+      "path": "02_scientific_audit/STAGE2_CODE_EQUATION_AUDIT.csv",
+      "header_width": 8,
+      "bad_record_numbers": [
+        2,
+        5,
+        6,
+        7,
+        9
+      ]
+    },
+    {
+      "path": "02_scientific_audit/STAGE2_HISTORICAL_ISSUE_AUDIT.csv",
+      "header_width": 6,
+      "bad_record_numbers": [
+        4,
+        9,
+        11
+      ]
+    },
+    {
+      "path": "02_scientific_audit/STAGE2_LITERATURE_DATABASE_CROSSCHECK.csv",
+      "header_width": 6,
+      "bad_record_numbers": [
+        7,
+        9,
+        11
+      ]
+    }
+  ],
+  "read_failures": []
+}

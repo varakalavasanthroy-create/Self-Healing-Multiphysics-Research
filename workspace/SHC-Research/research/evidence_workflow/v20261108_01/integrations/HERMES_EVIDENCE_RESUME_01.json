@@ -1,0 +1,382 @@
+{
+  "execution_id": "hermes_evidence_resume_20261108_01",
+  "started_utc": "2026-11-07T19:34:18.347229+00:00",
+  "prior_execution_id": "hermes_evidence_round_20261108_01",
+  "prior_report_path": "research\\evidence_workflow\\v20261108_01\\integrations\\HERMES_EVIDENCE_ROUND.json",
+  "prior_report_sha256": "3a9ec2edeacb8482eadaa79b73fd1930da38d113a3a3b4bea49ed2d2770b0a04",
+  "input_sha256": "3658424799dcfc536ae7de5fb0fc5987fdb9445bbc39df7b708e658e48941bfb",
+  "resume_authorization": "Resume only roles without a previous model inference; discovery is not repeated",
+  "discovery_repeated": false,
+  "automatic_retries": 0,
+  "max_inferences_per_remaining_role": 1,
+  "scheduler": "Prefect only; no scientific jobs submitted",
+  "scientific_approval": false,
+  "status": "SIX_REMAINING_PROPOSALS_SCHEMA_VERIFIED_NO_SCIENTIFIC_APPROVAL",
+  "roles": [
+    {
+      "role": "paper_analysis",
+      "delegation_depth": 1,
+      "scheduler": "Prefect only",
+      "prompt_sha256": "954d4e74962c5fece530ad2f0b149dd2457ca93c8f7d05890f7c0e06ef606385",
+      "execution_rights": [],
+      "scientific_approval": false,
+      "proposed_next_role": "physics",
+      "local_route": {
+        "cloudEnabled": false,
+        "combo": "shc-hermes",
+        "targets": [
+          "shc-local/shc-gemma4:64k"
+        ],
+        "baseUrl": "http://127.0.0.1:11434/v1",
+        "maxRetries": 0
+      },
+      "profile_config_unchanged": true,
+      "status": "PROPOSAL_SCHEMA_VERIFIED",
+      "proposal": {
+        "role": "paper_analysis",
+        "decision": "INSUFFICIENT_EVIDENCE",
+        "evidence_ids": [
+          "MAD_GEL_CROSSOVER_V1",
+          "MCD_D_CAPSULE_MEAN_V1",
+          "STA_DMF_CORE_FRACTION_V1"
+        ],
+        "gaps": [
+          "Target formulation/material data remain OPEN.",
+          "Actual case efff5620-6ca7-4e6a-899a-8c7d7d7391d8 is an intact axisymmetric finite-domain single-capsule elastic verification cell, not a periodic RVE or explicit crack.",
+          "Absolute pressure, prepressure/cavitation evidence, and model review are missing for the core gauge pressure.",
+          "Fracture, CFD, and optimization gates remain closed."
+        ],
+        "proposed_next_role": "physics"
+      },
+      "schema_verified": true,
+      "model": "shc-hermes via local authenticated OmniRoute",
+      "note": "Schema validity is not scientific correctness or permission to advance"
+    },
+    {
+      "role": "physics",
+      "delegation_depth": 1,
+      "scheduler": "Prefect only",
+      "prompt_sha256": "e96faed34683fb6f40489700f571e038f544b956bd39ef4ec7df66cc5d77349d",
+      "execution_rights": [],
+      "scientific_approval": false,
+      "proposed_next_role": "matlab",
+      "local_route": {
+        "cloudEnabled": false,
+        "combo": "shc-hermes",
+        "targets": [
+          "shc-local/shc-gemma4:64k"
+        ],
+        "baseUrl": "http://127.0.0.1:11434/v1",
+        "maxRetries": 0
+      },
+      "profile_config_unchanged": true,
+      "status": "PROPOSAL_SCHEMA_VERIFIED",
+      "proposal": {
+        "role": "physics",
+        "decision": "REQUIRES_REVIEW",
+        "evidence_ids": [
+          "MAD_GEL_CROSSOVER_V1",
+          "MCD_D_CAPSULE_MEAN_V1",
+          "STA_DMF_CORE_FRACTION_V1"
+        ],
+        "gaps": [
+          "Absolute pressure and prepressure/cavitation evidence for the core are missing.",
+          "Fracture, CFD, and optimization gate evidence is absent."
+        ],
+        "proposed_next_role": "matlab"
+      },
+      "schema_verified": true,
+      "model": "shc-hermes via local authenticated OmniRoute",
+      "note": "Schema validity is not scientific correctness or permission to advance"
+    },
+    {
+      "role": "matlab",
+      "delegation_depth": 1,
+      "scheduler": "Prefect only",
+      "prompt_sha256": "0fc52788bfd0a43a0bf6f12e8930217570305e1db54999c0598bc9aacc65ba3c",
+      "execution_rights": [],
+      "scientific_approval": false,
+      "proposed_next_role": "structural",
+      "local_route": {
+        "cloudEnabled": false,
+        "combo": "shc-hermes",
+        "targets": [
+          "shc-local/shc-gemma4:64k"
+        ],
+        "baseUrl": "http://127.0.0.1:11434/v1",
+        "maxRetries": 0
+      },
+      "profile_config_unchanged": true,
+      "status": "PROPOSAL_SCHEMA_VERIFIED",
+      "proposal": {
+        "role": "matlab",
+        "decision": "REQUIRES_REVIEW",
+        "evidence_ids": [
+          "MAD_GEL_CROSSOVER_V1",
+          "MCD_D_CAPSULE_MEAN_V1",
+          "STA_DMF_CORE_FRACTION_V1"
+        ],
+        "gaps": [
+          "Absolute pressure evidence for core gauge pressure of -7.317MPa",
+          "Dimensional checks for numerical agreement metrics (displacementRelativeL2, stressCentroidRelativeRMS, pressureRelativeError) against formulation parameters",
+          "Numerical evaluation of critical failure criteria based on reported materials"
+        ],
+        "proposed_next_role": "structural"
+      },
+      "schema_verified": true,
+      "model": "shc-hermes via local authenticated OmniRoute",
+      "note": "Schema validity is not scientific correctness or permission to advance"
+    },
+    {
+      "role": "structural",
+      "delegation_depth": 1,
+      "scheduler": "Prefect only",
+      "prompt_sha256": "939a169b30f1c1cc2d0fce27be15fad1fa2f741adb5ba4f893784a478e10fda8",
+      "execution_rights": [],
+      "scientific_approval": false,
+      "proposed_next_role": "cfd",
+      "local_route": {
+        "cloudEnabled": false,
+        "combo": "shc-hermes",
+        "targets": [
+          "shc-local/shc-gemma4:64k"
+        ],
+        "baseUrl": "http://127.0.0.1:11434/v1",
+        "maxRetries": 0
+      },
+      "profile_config_unchanged": true,
+      "status": "PROPOSAL_SCHEMA_VERIFIED",
+      "proposal": {
+        "role": "structural",
+        "decision": "INSUFFICIENT_EVIDENCE",
+        "evidence_ids": [],
+        "gaps": [
+          "Missing absolute pressure validation for core gauge pressure (-7.317MPa).",
+          "Material formulation and target data remain open."
+        ],
+        "proposed_next_role": "cfd"
+      },
+      "schema_verified": true,
+      "model": "shc-hermes via local authenticated OmniRoute",
+      "note": "Schema validity is not scientific correctness or permission to advance"
+    },
+    {
+      "role": "cfd",
+      "delegation_depth": 1,
+      "scheduler": "Prefect only",
+      "prompt_sha256": "4a211496e977d42f185476c4cc7fdd31f8528a3f18ee345b5e804977c37b3ac5",
+      "execution_rights": [],
+      "scientific_approval": false,
+      "proposed_next_role": "independent_validation",
+      "local_route": {
+        "cloudEnabled": false,
+        "combo": "shc-hermes",
+        "targets": [
+          "shc-local/shc-gemma4:64k"
+        ],
+        "baseUrl": "http://127.0.0.1:11434/v1",
+        "maxRetries": 0
+      },
+      "profile_config_unchanged": true,
+      "status": "PROPOSAL_SCHEMA_VERIFIED",
+      "proposal": {
+        "role": "cfd",
+        "decision": "INSUFFICIENT_EVIDENCE",
+        "evidence_ids": [
+          "MAD_GEL_CROSSOVER_V1",
+          "MCD_D_CAPSULE_MEAN_V1",
+          "STA_DMF_CORE_FRACTION_V1"
+        ],
+        "gaps": [
+          "Missing absolute pressure evidence",
+          "Missing finite liquid volume evidence",
+          "Missing wetting evidence"
+        ],
+        "proposed_next_role": "independent_validation"
+      },
+      "schema_verified": true,
+      "model": "shc-hermes via local authenticated OmniRoute",
+      "note": "Schema validity is not scientific correctness or permission to advance"
+    },
+    {
+      "role": "independent_validation",
+      "delegation_depth": 1,
+      "scheduler": "Prefect only",
+      "prompt_sha256": "84783b08bc32b97cae6753a3c79b09fec06220cbfe982d997fdd67e39083bbc7",
+      "execution_rights": [],
+      "scientific_approval": false,
+      "proposed_next_role": null,
+      "local_route": {
+        "cloudEnabled": false,
+        "combo": "shc-hermes",
+        "targets": [
+          "shc-local/shc-gemma4:64k"
+        ],
+        "baseUrl": "http://127.0.0.1:11434/v1",
+        "maxRetries": 0
+      },
+      "profile_config_unchanged": true,
+      "status": "PROPOSAL_SCHEMA_VERIFIED",
+      "proposal": {
+        "role": "independent_validation",
+        "decision": "INSUFFICIENT_EVIDENCE",
+        "evidence_ids": [
+          "MAD_GEL_CROSSOVER_V1",
+          "MCD_D_CAPSULE_MEAN_V1",
+          "STA_DMF_CORE_FRACTION_V1"
+        ],
+        "gaps": [
+          "Missing absolute pressure/prepressure/cavitation evidence for the elastic verification cell.",
+          "Fracture, CFD, and optimization gates remain closed, meaning target formulation/material data are uncalibrated.",
+          "Paper comparisons are system comparisons, not target calibration."
+        ],
+        "proposed_next_role": null
+      },
+      "schema_verified": true,
+      "model": "shc-hermes via local authenticated OmniRoute",
+      "note": "Schema validity is not scientific correctness or permission to advance"
+    }
+  ],
+  "resource_gates": [
+    {
+      "role": "paper_analysis",
+      "max_wait_seconds": 30,
+      "observations": [
+        {
+          "utc": "2026-11-07T19:34:18.385754+00:00",
+          "available_bytes": 13701709824,
+          "available_GiB": 12.760711669921875,
+          "model_names": [],
+          "model_observation_status": "OBSERVED"
+        }
+      ],
+      "ready": true,
+      "waited_seconds": 0.031000000002677552
+    },
+    {
+      "role": "physics",
+      "max_wait_seconds": 30,
+      "observations": [
+        {
+          "utc": "2026-11-07T19:34:59.236643+00:00",
+          "available_bytes": 6339784704,
+          "available_GiB": 5.904384613037109,
+          "model_names": [
+            "shc-gemma4:64k"
+          ],
+          "model_observation_status": "OBSERVED"
+        },
+        {
+          "utc": "2026-11-07T19:35:02.261410+00:00",
+          "available_bytes": 13728858112,
+          "available_GiB": 12.785995483398438,
+          "model_names": [],
+          "model_observation_status": "OBSERVED"
+        }
+      ],
+      "ready": true,
+      "waited_seconds": 3.0310000000026776
+    },
+    {
+      "role": "matlab",
+      "max_wait_seconds": 30,
+      "observations": [
+        {
+          "utc": "2026-11-07T19:35:35.277442+00:00",
+          "available_bytes": 6401601536,
+          "available_GiB": 5.961956024169922,
+          "model_names": [
+            "shc-gemma4:64k"
+          ],
+          "model_observation_status": "OBSERVED"
+        },
+        {
+          "utc": "2026-11-07T19:35:38.291882+00:00",
+          "available_bytes": 13806850048,
+          "available_GiB": 12.858631134033203,
+          "model_names": [],
+          "model_observation_status": "OBSERVED"
+        }
+      ],
+      "ready": true,
+      "waited_seconds": 3.014999999999418
+    },
+    {
+      "role": "structural",
+      "max_wait_seconds": 30,
+      "observations": [
+        {
+          "utc": "2026-11-07T19:36:14.912780+00:00",
+          "available_bytes": 6470115328,
+          "available_GiB": 6.025764465332031,
+          "model_names": [
+            "shc-gemma4:64k"
+          ],
+          "model_observation_status": "OBSERVED"
+        },
+        {
+          "utc": "2026-11-07T19:36:17.939941+00:00",
+          "available_bytes": 13885448192,
+          "available_GiB": 12.931831359863281,
+          "model_names": [],
+          "model_observation_status": "OBSERVED"
+        }
+      ],
+      "ready": true,
+      "waited_seconds": 3.0469999999913853
+    },
+    {
+      "role": "cfd",
+      "max_wait_seconds": 30,
+      "observations": [
+        {
+          "utc": "2026-11-07T19:36:49.035785+00:00",
+          "available_bytes": 6550175744,
+          "available_GiB": 6.1003265380859375,
+          "model_names": [
+            "shc-gemma4:64k"
+          ],
+          "model_observation_status": "OBSERVED"
+        },
+        {
+          "utc": "2026-11-07T19:36:52.053158+00:00",
+          "available_bytes": 13939564544,
+          "available_GiB": 12.982231140136719,
+          "model_names": [],
+          "model_observation_status": "OBSERVED"
+        }
+      ],
+      "ready": true,
+      "waited_seconds": 3.0469999999913853
+    },
+    {
+      "role": "independent_validation",
+      "max_wait_seconds": 30,
+      "observations": [
+        {
+          "utc": "2026-11-07T19:37:23.745014+00:00",
+          "available_bytes": 6564814848,
+          "available_GiB": 6.113960266113281,
+          "model_names": [
+            "shc-gemma4:64k"
+          ],
+          "model_observation_status": "OBSERVED"
+        },
+        {
+          "utc": "2026-11-07T19:37:26.772554+00:00",
+          "available_bytes": 13953085440,
+          "available_GiB": 12.994823455810547,
+          "model_names": [],
+          "model_observation_status": "OBSERVED"
+        }
+      ],
+      "ready": true,
+      "waited_seconds": 3.0319999999919673
+    }
+  ],
+  "skipped_roles": [],
+  "completed_utc": "2026-11-07T19:38:03.634715+00:00",
+  "schema_verified_roles": 6,
+  "remaining_role_invocations": 6,
+  "total_schema_verified_including_prior_discovery": 7
+}

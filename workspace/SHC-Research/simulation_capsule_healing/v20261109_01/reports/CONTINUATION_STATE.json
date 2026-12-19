@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-09",
+  "active_campaign_id": "e57b011e-6e18-4ae5-8401-6a25a6a5bcbb",
+  "active_campaign_source": "scripts/run_healing_refinement_v3.py",
+  "active_campaign_session_id": 4114,
+  "active_stage": "common_coarse_03",
+  "critical": "Do not restart or duplicate the running native case. It holds the existing Prefect heavy solver slot. Use actual metadata/API for current state.",
+  "completed_coarse_id": "d07664e1-7037-4838-b12d-4102d94330cf",
+  "completed_video": "animations/coarse_01_v3/computed_capillary.mp4",
+  "coarse_metrics": "fluent/coarse_01/comparison.json",
+  "restart_test": "validation/restart_01/result.json",
+  "pending": "Finish numerical mesh/time verification before any finite capsule solve. Finite geometry and native adapter are prepared, not executed. Native sphere register was checked against installed v261 metadata; its runtime setup remains untested.",
+  "target_fracture_cure_recovery": "BLOCKED missing calibration, not physically validated",
+  "refinement_history": "Campaign01 prelaunch RAM refusal, campaign02 strict output equivalence failure; host interval reverted1, plot-only qualification passed exactly. Campaign03 is running.",
+  "resource_policy": "CPU1, stable >=9GiB samples then original8GiB/20GiB guard, global Prefect solver occupancy1, no automatic replay, new jobs12h deadline, five native checkpoints per production case",
+  "backup": "D:/SHC-Research-Backups/Capsule-Healing/88705cfc-8504-4a5e-8a0e-3f0033dd669d/capsule-healing-evidence.zip",
+  "telegram_completed_component": "Outbox53 SENT_VERIFIED provider121; no full-healing completion claimed"
+}

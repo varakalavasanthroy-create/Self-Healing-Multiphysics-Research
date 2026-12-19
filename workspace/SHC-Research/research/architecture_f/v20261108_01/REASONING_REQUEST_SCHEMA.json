@@ -1,0 +1,64 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "request_id": {
+      "title": "Request Id",
+      "type": "string"
+    },
+    "input_sha": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Input Sha",
+      "type": "string"
+    },
+    "problem": {
+      "maxLength": 1500,
+      "minLength": 10,
+      "title": "Problem",
+      "type": "string"
+    },
+    "evidence": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "maxItems": 12,
+      "title": "Evidence",
+      "type": "array"
+    },
+    "bundle_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Bundle Sha256",
+      "type": "string"
+    },
+    "specification_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Specification Sha256",
+      "type": "string"
+    },
+    "numeric_manifest_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Numeric Manifest Sha256",
+      "type": "string"
+    },
+    "backend": {
+      "enum": [
+        "qualified_local",
+        "existing_hermes"
+      ],
+      "title": "Backend",
+      "type": "string"
+    }
+  },
+  "required": [
+    "request_id",
+    "input_sha",
+    "problem",
+    "evidence",
+    "bundle_sha256",
+    "specification_sha256",
+    "numeric_manifest_sha256",
+    "backend"
+  ],
+  "title": "ReasoningRequest",
+  "type": "object"
+}

@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "4caf8ec70174b82f847e2864138bbdf3bcfa8a465c6b70001b77ddaa98e1d641",
+    "chunk_sha256": "4c02d44e1b27b833c1d4200ad76bde9f1c0bf6071798fff64308ec210fd484bc",
+    "start": 18000,
+    "end": 24000,
+    "index": 3
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:16:10.541388+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:16:23.5498163Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"The excerpt describes determination of kinetic parameters for epoxy resin curing using DSC data, including activation energy (Ea) values from multiple methods (64,693.562 J/mol, 67\",\n  \"excerpts\": [\n    {\n      \"quote\": \"he slope of the fitted line as 64,693.562 J _·_ mol<sup>_−_1</sup>\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12898996100,
+    "load_duration": 2776072600,
+    "prompt_eval_count": 2005,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3013059000,
+    "eval_count": 114,
+    "eval_duration": 7093285000
+  },
+  "draft": {
+    "summary": "The excerpt describes determination of kinetic parameters for epoxy resin curing using DSC data, including activation energy (Ea) values from multiple methods (64,693.562 J/mol, 67",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "he slope of the fitted line as 64,693.562 J _·_ mol<sup>_−_1</sup>",
+        "topic": "mechanics",
+        "start_character": 18000,
+        "end_character": 18066,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:16:23.577947+00:00"
+}

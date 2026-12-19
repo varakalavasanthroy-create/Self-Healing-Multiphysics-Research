@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "28d810ddb13930edc39ec9904db9d7cb5930c52fd0f5312d294c6fd395fefe11",
+    "chunk_sha256": "a7a8d9b8d3ff96ab8e50618e4d97a18ccbc5692a6548b6f46370c0a4141a3f50",
+    "start": 84000,
+    "end": 90000,
+    "index": 14
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:24:40.161116+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:24:53.1551024Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Microcapsules in concrete affect strength and healing; >3% inclusion reduces compressive strength by 25-36%, but sodium silicate heals larger cracks better than epoxy. Optimal use:\",\n  \"excerpts\": [\n    {\n      \"quote\": \"When it comes to sealing, sodium silicate works better than polymers. Complete healing is seen in 110-170 μm broad fissures and 80% healing in 180–250μm cracks in samples having 6%\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12900368100,
+    "load_duration": 2776334700,
+    "prompt_eval_count": 1501,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2215342000,
+    "eval_count": 133,
+    "eval_duration": 7895714000
+  },
+  "draft": {
+    "summary": "Microcapsules in concrete affect strength and healing; >3% inclusion reduces compressive strength by 25-36%, but sodium silicate heals larger cracks better than epoxy. Optimal use:",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "When it comes to sealing, sodium silicate works better than polymers. Complete healing is seen in 110-170 μm broad fissures and 80% healing in 180–250μm cracks in samples having 6%",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:24:53.187465+00:00"
+}

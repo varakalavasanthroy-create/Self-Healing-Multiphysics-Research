@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "4caf8ec70174b82f847e2864138bbdf3bcfa8a465c6b70001b77ddaa98e1d641",
+    "chunk_sha256": "6f573ef137e91e81e00f1d8819bfdcc1a7e52ebd52b0f5b2e2cd9ff470301f93",
+    "start": 6000,
+    "end": 12000,
+    "index": 1
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:15:47.034494+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:15:58.5306779Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This study investigates epoxy resin rheology and curing kinetics using rotational rheometry and DSC. It develops a two-parameter autocatalytic kinetic model validated against non-1\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The viscosity decreased sharply with increasing temperature at the early stage, which was attributed to enhanced segmental mobility and increased flowability of\",\n      \"topic\": \"validation\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11377799500,
+    "load_duration": 2763457500,
+    "prompt_eval_count": 1728,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2591029000,
+    "eval_count": 97,
+    "eval_duration": 6012626000
+  },
+  "draft": {
+    "summary": "This study investigates epoxy resin rheology and curing kinetics using rotational rheometry and DSC. It develops a two-parameter autocatalytic kinetic model validated against non-1",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The viscosity decreased sharply with increasing temperature at the early stage, which was attributed to enhanced segmental mobility and increased flowability of",
+        "topic": "validation",
+        "start_character": 7769,
+        "end_character": 7929,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:15:58.553345+00:00"
+}

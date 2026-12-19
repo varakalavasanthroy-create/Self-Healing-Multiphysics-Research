@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "d496d65e20161626d81eb5d11805bdd2a2e6dbaed9cc9990a49087365376415d",
+    "chunk_sha256": "abb9306b5efc4b288043e0bcb6aae07e6e3c08817f4254c4607b04e9f3c3d6a6",
+    "start": 12000,
+    "end": 18000,
+    "index": 2
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:37:09.813802+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:37:21.8747422Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt discusses modeling microcapsules in self-healing composites using binomial probability to predict crack intersection efficiency, addressing agglomeration issues via 2D\", \"excerpts\": [\n    {\n      \"quote\": \"The engineering use of microcapsules technology in the design of self-healing materials is limited due to the difficulty of achieving the desired restorative effect with current\",\n      \"topic\": \"limitations\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11924675600,
+    "load_duration": 3414686300,
+    "prompt_eval_count": 1334,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2078802000,
+    "eval_count": 99,
+    "eval_duration": 6412683000
+  },
+  "draft": {
+    "summary": "This excerpt discusses modeling microcapsules in self-healing composites using binomial probability to predict crack intersection efficiency, addressing agglomeration issues via 2D",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The engineering use of microcapsules technology in the design of self-healing materials is limited due to the difficulty of achieving the desired restorative effect with current",
+        "topic": "limitations",
+        "start_character": 12459,
+        "end_character": 12636,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:37:21.908249+00:00"
+}

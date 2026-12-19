@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "bea14053b109930f5113f87518b2407ed682ee9cd6ff523eb5471c94610ecfae",
+    "chunk_sha256": "5006d23f66e5282ccdaaeb30fecc4cbe68c4f6667d89b873808cae12d90903e4",
+    "start": 30000,
+    "end": 36000,
+    "index": 5
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:07:47.260159+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:08:01.058453Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes a cohesive crack healing model with multiple healing events, tracking material phases and their volume fractions through recursive damage parameters. It uses\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The fracture energy _G_<sup>˜[</sup> c<sup>_m_]</sup> of a multiply-healed composite-like crack, which is a generalization of (10) for _m >_ 1, corresponds to the weighted sum of\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 13687598000,
+    "load_duration": 3409544800,
+    "prompt_eval_count": 1637,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2504655000,
+    "eval_count": 120,
+    "eval_duration": 7752322000
+  },
+  "draft": {
+    "summary": "This excerpt describes a cohesive crack healing model with multiple healing events, tracking material phases and their volume fractions through recursive damage parameters. It uses",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The fracture energy _G_<sup>˜[</sup> c<sup>_m_]</sup> of a multiply-healed composite-like crack, which is a generalization of (10) for _m >_ 1, corresponds to the weighted sum of",
+        "topic": "material",
+        "start_character": 31720,
+        "end_character": 31898,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:08:01.087176+00:00"
+}

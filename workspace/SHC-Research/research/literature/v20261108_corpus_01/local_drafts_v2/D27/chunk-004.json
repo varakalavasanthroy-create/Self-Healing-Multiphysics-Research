@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "d3c0b84005d89b042c04e7bbb74a9ed57f23bac7e5373b97d3e11d22c0f9351a",
+    "chunk_sha256": "db0f6584e9506b6421060da6cd1d06072e8395db9e853efc1f813cdcf3504039",
+    "start": 24000,
+    "end": 30000,
+    "index": 4
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:11:58.411017+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:12:10.3674172Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"The excerpt describes how the shell elastic modulus of PMMA microcapsules increases with diameter, using microcompression tests and Reissner's method. The proposed method showed 3.\",\n  \"excerpts\": [\n    {\n      \"quote\": \"shell exhibits size dependence. Whether using the proposed method or the Reissner’s’ss method, the determined shell elastic modulus increases with the increase of the microcapsule\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11844158300,
+    "load_duration": 2789832700,
+    "prompt_eval_count": 1777,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2600415000,
+    "eval_count": 105,
+    "eval_duration": 6437135000
+  },
+  "draft": {
+    "summary": "The excerpt describes how the shell elastic modulus of PMMA microcapsules increases with diameter, using microcompression tests and Reissner's method. The proposed method showed 3.",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "shell exhibits size dependence. Whether using the proposed method or the Reissner’s’ss method, the determined shell elastic modulus increases with the increase of the microcapsule",
+        "topic": "material",
+        "start_character": 26339,
+        "end_character": 26518,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:12:10.394389+00:00"
+}

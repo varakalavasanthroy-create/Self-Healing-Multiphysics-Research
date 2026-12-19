@@ -1,0 +1,19 @@
+{
+  "utc": "2026-11-07T19:28:41.662275+00:00",
+  "deployments": [
+    {
+      "id": "403cb267-637a-47f9-a234-e3b093a91e0f",
+      "name": "evidence-first-elastic-baseline",
+      "paused": false,
+      "entrypoint": "workflows\\evidence_research.py:evidence_baseline",
+      "schedules": []
+    },
+    {
+      "id": "84e89d70-6081-4712-a328-e56bec17d5d8",
+      "name": "synthetic-verification",
+      "paused": false,
+      "entrypoint": "workflows\\elastic.py:elastic",
+      "schedules": []
+    }
+  ]
+}

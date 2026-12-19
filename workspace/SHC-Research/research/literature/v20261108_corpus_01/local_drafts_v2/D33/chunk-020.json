@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "28d810ddb13930edc39ec9904db9d7cb5930c52fd0f5312d294c6fd395fefe11",
+    "chunk_sha256": "5178536175119fd258bf66d8ca52c368ced56bcaf69b52b30100525df209c65f",
+    "start": 120000,
+    "end": 126000,
+    "index": 20
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:25:51.245047+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:26:04.1654636Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 28 research papers on concrete self-healing mechanisms, materials, and properties from 2006 to 2023, focusing on microcapsules, microorganisms, fibers, and eco-s\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Self-healing of drying shrinkage cracks in cement-based materials incorporating reactive MgO\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12825372600,
+    "load_duration": 2776546800,
+    "prompt_eval_count": 2415,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3604854000,
+    "eval_count": 100,
+    "eval_duration": 6432476000
+  },
+  "draft": {
+    "summary": "This excerpt lists 28 research papers on concrete self-healing mechanisms, materials, and properties from 2006 to 2023, focusing on microcapsules, microorganisms, fibers, and eco-s",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Self-healing of drying shrinkage cracks in cement-based materials incorporating reactive MgO",
+        "topic": "chemistry",
+        "start_character": 123777,
+        "end_character": 123869,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:26:04.190381+00:00"
+}

@@ -1,0 +1,31 @@
+{
+  "execution_id": "literature_synthesis_20261108_corpus_01",
+  "added_or_updated_source_sha256": {
+    "shc/literature_inventory.py": "d9bfe8bfef78a6eafdd96174520c978827cf20f797c5544e4ca793282d56b206",
+    "shc/corpus_review.py": "1aa67689dc12e4d01248256cf1214ba77cbba16544b8ce7d1531f4f568422fb9",
+    "shc/literature_status.py": "55d0a4f49dcadbc5161009346a66e6b20ae85df8968d9ef530a856b747507756",
+    "tests/test_literature_inventory.py": "72286e67df7924f4b3df8abad9df360ddb639e141021e69b47b66dd518b72d14",
+    "tests/test_corpus_review.py": "61bab97fdc29cf2c5de3d15eb7b3755f90ac283c86560634dc04a21c4491e7a7",
+    "tests/test_literature_status.py": "e5bd855ab09217197dc9ef3eaa31fd26ed71bce4cd2f244209177ef5979994a7",
+    "tests/test_corpus_finalization.py": "c4eace358fe7ec57a1aa22d1dc07fcb49b89dd2792c68a131aaf1372c9ecd56b",
+    "scripts/audit_local_literature.py": "f7047404ed366f848faed6195bd0c01e4dbd7f957bad1e23cab1aa7ce03c3d4a",
+    "scripts/verify_collection_metadata.py": "3ea4e43f1299f13abc0a715d7e1ea22d1d02485097704e3adcbd0277dd04d568",
+    "scripts/build_corpus_reports.py": "5b135e3f66f998a75f80888dc2a2b51c6bd6b55a1159aa540f1f7cbe9a815eb5",
+    "scripts/run_literature_baseline.py": "c7fad71c0e1897915447bd6c39af799c27207f0c949d35dfe75836cc942ccbc5",
+    "scripts/check_literature_baseline.py": "5d2eef820f2dd7435a7f826b8b74107edea18c57a47f83c426980ce0313a9e8f",
+    "scripts/run_corpus_review.py": "934b41986c2e3f53c79ed8744b0ba971342bba044a61f57005862abea9a10bbc",
+    "scripts/query_literature.py": "65dbcd3314cdf67638b20af8880ced3ad1c43a254e731391573ffb0913a4fb8f",
+    "scripts/watch_corpus_review.py": "9fb0f6351a1bb10185fe598beaf911646788fc41fc16d5affa241b9967ebc478",
+    "scripts/finalize_corpus_math.py": "3a86afe8d3b61e2c08eefa99f7475d756b16370a546ac7c955cb1aa4d5d965b7",
+    "scripts/plot_literature_audit.py": "0f927c64c8572a9584326cdbb200576fe04c913c964dbbdf20b75c29749af82e",
+    "scripts/architecture_dashboard.py": "0d40ab6016bfbef2237ec78ce2f9712192e03440f1283ec20e966ca09414084e"
+  },
+  "existing_source_modified": [
+    "scripts/architecture_dashboard.py"
+  ],
+  "new_application_installs": [],
+  "new_startup_tasks": [],
+  "new_public_endpoints": [],
+  "new_credentials": [],
+  "models_or_equations_changed_in_frozen_baseline": false
+}

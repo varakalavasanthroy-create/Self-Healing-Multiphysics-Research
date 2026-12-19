@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "db1b084c4369a741f65d8b76ad55d43e22060fc7c1b8f70e5a150706ff6d1e18",
+    "chunk_sha256": "c389bc2461379f2a387f9e2e953fc657d1f58adeec6dd3ece7a900e5a0124cef",
+    "start": 36000,
+    "end": 40792,
+    "index": 6
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:25:50.178000+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:26:02.692656Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Localized TDCB specimens with 10 wt% microcapsules in blank and center regions show similar fracture toughness (KIC) to full specimens, reducing catalyst use while maintaining near\",\n  \"excerpts\": [\n    {\n      \"quote\": \"only 3 h before being filled, the average fracture toughness is even closer. Thus, when microcapsules are present in both the blank and the center region, the localized samples\",\n      \"topic\": \"transport\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12399553500,
+    "load_duration": 2780690900,
+    "prompt_eval_count": 1881,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2801480000,
+    "eval_count": 111,
+    "eval_duration": 6807998000
+  },
+  "draft": {
+    "summary": "Localized TDCB specimens with 10 wt% microcapsules in blank and center regions show similar fracture toughness (KIC) to full specimens, reducing catalyst use while maintaining near",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "only 3 h before being filled, the average fracture toughness is even closer. Thus, when microcapsules are present in both the blank and the center region, the localized samples",
+        "topic": "transport",
+        "start_character": 36875,
+        "end_character": 37051,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:26:02.719241+00:00"
+}

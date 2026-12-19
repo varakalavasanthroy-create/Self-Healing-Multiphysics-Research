@@ -1,0 +1,83 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "case_id": {
+      "title": "Case Id",
+      "type": "string"
+    },
+    "model_version": {
+      "title": "Model Version",
+      "type": "string"
+    },
+    "evidence_ids": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "title": "Evidence Ids",
+      "type": "array"
+    },
+    "assumptions": {
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "title": "Assumptions",
+      "type": "array"
+    },
+    "metrics": {
+      "additionalProperties": {
+        "type": "number"
+      },
+      "title": "Metrics",
+      "type": "object"
+    },
+    "metric_units": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Metric Units",
+      "type": "object"
+    },
+    "classification": {
+      "enum": [
+        "VERIFIED NUMERICALLY",
+        "CONSISTENT WITH ANALYTICAL MODEL",
+        "PHYSICALLY VALIDATED",
+        "REQUIRES REVIEW",
+        "INSUFFICIENT EVIDENCE"
+      ],
+      "title": "Classification",
+      "type": "string"
+    },
+    "experimental_dataset_sha256": {
+      "anyOf": [
+        {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Experimental Dataset Sha256"
+    },
+    "held_out_dataset": {
+      "default": false,
+      "title": "Held Out Dataset",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "case_id",
+    "model_version",
+    "evidence_ids",
+    "assumptions",
+    "metrics",
+    "metric_units",
+    "classification"
+  ],
+  "title": "Evaluation",
+  "type": "object"
+}

@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "8fc4932b1c49b04fa3c51d7a3bb11e9d1a56e02aa9a294f64273463969ca5805",
+    "chunk_sha256": "85b747c2a606a9a3d15eca53c8bd94a411e50156acbc33ad8525767be8ad58ab",
+    "start": 12000,
+    "end": 18000,
+    "index": 2
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:44:47.847433+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:44:59.7922475Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"The study investigates vascular self-healing concrete using 3D-printed octet-structure lattices for improved healing efficiency and multiple healing cycles. Flexural strength wasme\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The strength recovery potential of the four vascular based self-healing concretes was investigated by analyzing the flexural strength before and after 2 healing processes.\",\n      \"topic\": \"validation\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11824877100,
+    "load_duration": 2803540700,
+    "prompt_eval_count": 1650,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2526785000,
+    "eval_count": 104,
+    "eval_duration": 6477968000
+  },
+  "draft": {
+    "summary": "The study investigates vascular self-healing concrete using 3D-printed octet-structure lattices for improved healing efficiency and multiple healing cycles. Flexural strength wasme",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "The strength recovery potential of the four vascular based self-healing concretes was investigated by analyzing the flexural strength before and after 2 healing processes.",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:44:59.820187+00:00"
+}

@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "39ac8e4318100c38fa6f6414dcbaff59590a2a82a5c85be9befac143f637a2c9",
+    "chunk_sha256": "e11e93bd57518332969555b035fdab2e7afeb81a7d47115fd7a931633985e18d",
+    "start": 12000,
+    "end": 18000,
+    "index": 2
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:18:31.383691+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:18:43.876325Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"PMMA's elastic modulus and hardness increase with strain rate up to 0.2 s⁻¹, stabilizing at higher rates; indentation displacement decreases with higher strain rates.\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The elastic modulus is rate-dependent for PMMA which exhibits increase as the strain rate increases until 0.2 s⁻¹ in accordance with the contact stiffness.\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12379395300,
+    "load_duration": 2850403100,
+    "prompt_eval_count": 1928,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2967409000,
+    "eval_count": 102,
+    "eval_duration": 6547105000
+  },
+  "draft": {
+    "summary": "PMMA's elastic modulus and hardness increase with strain rate up to 0.2 s⁻¹, stabilizing at higher rates; indentation displacement decreases with higher strain rates.",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "The elastic modulus is rate-dependent for PMMA which exhibits increase as the strain rate increases until 0.2 s⁻¹ in accordance with the contact stiffness.",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:18:43.906891+00:00"
+}

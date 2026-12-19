@@ -1,0 +1,120 @@
+{
+  "utc": "2026-11-09T19:24:24.319548+00:00",
+  "fact_ids": [
+    "MCD2019_TRIANGULAR_SUPPLY_WIDTH_REVIEW20261110"
+  ],
+  "new_pdf_sha256": "f5a253a52aacf36c1e6e6d728b7bdee7db8a00ac61e0c4235d5f2a9b4a44f375",
+  "new_pdf_checked_pages": [
+    4,
+    5,
+    6
+  ],
+  "new_target_parameters_approved": 0,
+  "independent_source_page_check": "EXECUTED",
+  "query": [
+    {
+      "fact": {
+        "composition": "UF shell / EPON862 in ethyl phenylacetate; EPON828/DETA matrix; not PMMA/DCPD",
+        "conditions": "Second observed crack-growth step; length2.3mm, mouth60um, reported inventory2.32e8um3. Geometric capacity only; no bonded-area or toughness inference.",
+        "confidence": "MODERATE",
+        "equation": "width = 2 V_released / (crack_length * mouth_opening)",
+        "evidence_type": "DERIVED",
+        "fact_id": "MCD2019_TRIANGULAR_SUPPLY_WIDTH_REVIEW20261110",
+        "location": {
+          "figure_table_equation": "Text below Figure4",
+          "page": "PDF5",
+          "passage_id": null,
+          "quote": "For a triangular crack of 2.3",
+          "section": "Results and Discussion"
+        },
+        "paper_id": "MCDONALD2019",
+        "property_name": "Ideal triangular crack width supported by published released inventory",
+        "target_transfer": "NOT_APPROVED",
+        "uncertainty": "Approximate dimensions; source uncertainty not quantified. No confidence interval inferred.",
+        "unit": "m",
+        "value": 0.003362318840579711
+      },
+      "paper": {
+        "authorized_access": "OPEN_ACCESS",
+        "authors": [
+          "S. A. McDonald",
+          "S. B. Coban",
+          "N. R. Sottos",
+          "P. J. Withers"
+        ],
+        "doi": "10.1038/s41598-019-54242-7",
+        "extracted_text_path": null,
+        "extracted_text_sha256": null,
+        "full_text_format": "BIOC_JSON",
+        "full_text_path": "research/evidence_workflow/v20261108_01/sources/mcdonald2019_bioc.json",
+        "limitations": "Mechanism and measurement-method comparator; not PMMA/DCPD calibration. License: CC BY 4.0",
+        "material_system": "UF shell; EPON862/EPA resin/solvent core; EPON828/DETA matrix",
+        "metadata_verified_url": "https://api.crossref.org/works/10.1038%2Fs41598-019-54242-7",
+        "paper_id": "MCDONALD2019",
+        "publication": "Scientific Reports 9 (2019), 17773",
+        "sha256": "f4988a5fe9f662d4cbd256e74b659bcb4c3dc2b56cd07e4d447bc8b842175fc0",
+        "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6883056/unicode",
+        "target_applicability": "DIFFERENT_SYSTEM",
+        "title": "Tracking capsule activation and crack healing in a microcapsule-based self-healing polymer",
+        "year": 2019
+      },
+      "source_integrity_verified": true,
+      "supporting_cases": [],
+      "claim_scope": "Published system only; no target-material promotion"
+    },
+    {
+      "fact": {
+        "composition": "UF shell / EPON862 dissolved in ethyl phenylacetate; EPON828/DETA matrix",
+        "conditions": "Segmented CT capsule population; reported SD61um; study-specific morphology",
+        "confidence": "MODERATE",
+        "equation": null,
+        "evidence_type": "MEASURED",
+        "fact_id": "MCD_D_CAPSULE_MEAN_V1",
+        "location": {
+          "figure_table_equation": null,
+          "page": null,
+          "passage_id": "BioC document0 passages[22], offset19762",
+          "quote": "average microcapsule diameter was 155\u2009\u00b5m",
+          "section": "Methods / Materials"
+        },
+        "paper_id": "MCDONALD2019",
+        "property_name": "Published CT-measured mean capsule diameter",
+        "target_transfer": "NOT_APPROVED",
+        "uncertainty": "Published diameter SD61um; sample count and mean confidence interval not established",
+        "unit": "m",
+        "value": 0.000155
+      },
+      "paper": {
+        "authorized_access": "OPEN_ACCESS",
+        "authors": [
+          "S. A. McDonald",
+          "S. B. Coban",
+          "N. R. Sottos",
+          "P. J. Withers"
+        ],
+        "doi": "10.1038/s41598-019-54242-7",
+        "extracted_text_path": null,
+        "extracted_text_sha256": null,
+        "full_text_format": "BIOC_JSON",
+        "full_text_path": "research/evidence_workflow/v20261108_01/sources/mcdonald2019_bioc.json",
+        "limitations": "Mechanism and measurement-method comparator; not PMMA/DCPD calibration. License: CC BY 4.0",
+        "material_system": "UF shell; EPON862/EPA resin/solvent core; EPON828/DETA matrix",
+        "metadata_verified_url": "https://api.crossref.org/works/10.1038%2Fs41598-019-54242-7",
+        "paper_id": "MCDONALD2019",
+        "publication": "Scientific Reports 9 (2019), 17773",
+        "sha256": "f4988a5fe9f662d4cbd256e74b659bcb4c3dc2b56cd07e4d447bc8b842175fc0",
+        "source_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_json/PMC6883056/unicode",
+        "target_applicability": "DIFFERENT_SYSTEM",
+        "title": "Tracking capsule activation and crack healing in a microcapsule-based self-healing polymer",
+        "year": 2019
+      },
+      "source_integrity_verified": true,
+      "supporting_cases": [
+        "efff5620-6ca7-4e6a-899a-8c7d7d7391d8"
+      ],
+      "claim_scope": "Published system only; no target-material promotion"
+    }
+  ],
+  "source_reproduction_width_mm": 3.362318840579711,
+  "interpretation": "Approximate source geometric calculation reproduced; not target material or mechanical healing validation"
+}

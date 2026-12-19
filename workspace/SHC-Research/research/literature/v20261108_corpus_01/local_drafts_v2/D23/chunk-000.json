@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "7af6be4e73c9183a89a735b5d5ed7c09d8c7e30542e47117e895f09c9911c550",
+    "chunk_sha256": "964838e0a4b707b91da82509f8878a8f81e7034f9fc9d4122457329e491d67bb",
+    "start": 0,
+    "end": 6000,
+    "index": 0
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:05:34.857472+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:05:50.6144354Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes a dual-microcapsule system for thermally stable autonomic healing in epoxy polymers cured at high temperatures (121–177°C). The system uses thermally stable,\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Epoxy resin capsules (123 ± 34 μm) were produced by in situ polymerization a polyurethane (PU) - poly(urea-formaldehyde) (UF) double-shell wall following a previously established\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 13588009500,
+    "load_duration": 3469757100,
+    "prompt_eval_count": 1628,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2469498000,
+    "eval_count": 126,
+    "eval_duration": 7633644000
+  },
+  "draft": {
+    "summary": "This excerpt describes a dual-microcapsule system for thermally stable autonomic healing in epoxy polymers cured at high temperatures (121–177°C). The system uses thermally stable,",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Epoxy resin capsules (123 ± 34 μm) were produced by in situ polymerization a polyurethane (PU) - poly(urea-formaldehyde) (UF) double-shell wall following a previously established",
+        "topic": "material",
+        "start_character": 4006,
+        "end_character": 4184,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:05:50.642488+00:00"
+}

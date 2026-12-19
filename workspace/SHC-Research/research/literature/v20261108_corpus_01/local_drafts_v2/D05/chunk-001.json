@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "d496d65e20161626d81eb5d11805bdd2a2e6dbaed9cc9990a49087365376415d",
+    "chunk_sha256": "f67c3de70bb121c15afcbd8f88571e9ce89993b6cc27aa5c35ed792b97198f7a",
+    "start": 6000,
+    "end": 12000,
+    "index": 1
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:36:58.033377+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:37:09.7792681Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Research shows spray-dried fermentation bacterium method potential for microbial healing agents in concrete. Core-shell carriers prolong microbial survival; capsule size/dosage and\",\n  \"excerpts\": [\n    {\n      \"quote\": \"the healing efficiency was proportional to the capsule size, and the larger capsule could achieve 68% of the maximum load recovery\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11615461000,
+    "load_duration": 3427341600,
+    "prompt_eval_count": 1289,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2033237000,
+    "eval_count": 94,
+    "eval_duration": 6139391000
+  },
+  "draft": {
+    "summary": "Research shows spray-dried fermentation bacterium method potential for microbial healing agents in concrete. Core-shell carriers prolong microbial survival; capsule size/dosage and",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "the healing efficiency was proportional to the capsule size, and the larger capsule could achieve 68% of the maximum load recovery",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:37:09.803827+00:00"
+}

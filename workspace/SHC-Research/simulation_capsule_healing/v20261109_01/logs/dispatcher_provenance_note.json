@@ -1,0 +1,8 @@
+{
+  "date": "2026-11-09",
+  "execution_id": "capsule_healing_20261109_01",
+  "loaded_dispatcher_source": "refinement_campaign_03_loaded_dispatcher.py",
+  "sha256": "33e75fc0d0857c952e281755e1714d155d0ca52907648e5771137ecf809a173f",
+  "note": "This campaign imported the dispatcher once. Later on-disk dispatcher snapshots can contain newly added finite-mode/privacy guards and are not proof that those changes were loaded by the running campaign. All native children independently snapshot the exact script and mesh source they load.",
+  "first_two_dispatch_snapshots_identical": true
+}

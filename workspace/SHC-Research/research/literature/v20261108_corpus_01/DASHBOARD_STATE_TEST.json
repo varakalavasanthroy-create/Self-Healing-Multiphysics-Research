@@ -1,0 +1,74 @@
+{
+  "status": "EXECUTED",
+  "collection_id": "literature_inventory_20261108_corpus_01",
+  "indexed_documents": 39,
+  "readable_text_derivatives": 39,
+  "exact_original_pdf_matches_initial": 0,
+  "open_access_pdfs_recovered": 1,
+  "full_original_pdf_reviews_completed": 0,
+  "draft_papers_recorded": 2,
+  "draft_chunks_recorded": 14,
+  "draft_chunks_failed": 0,
+  "papers": [
+    {
+      "doc_id": "D01",
+      "f_id": "F01",
+      "title": "A modified Halpin-Tsai model for predicting the elastic modulus of composite materials",
+      "source_sha256": "9751024fd4c25911200cf1a5d8c27080e6fd0bf4dc088aeeae8a8d9f8354b08c",
+      "normalized_text_sha256": "db88869922f41e3c290da461da9fda4053155cdf9a722847a0b77c4f3ec49e7a",
+      "characters": 38405,
+      "chunks_total": 7,
+      "chunks_recorded": 7,
+      "chunks_failed": 0,
+      "exact_excerpts": 6,
+      "rejected_excerpts": 1,
+      "status": "NEEDS_REVIEW",
+      "source_path": "imports\\analytical-9e20085dd0f6\\research\\PAPER_BY_PAPER_EXTRACTION\\F01_015157_1_5.0160256.pdf.md",
+      "prefect_run_id": "eba162cc-f6dd-4c63-a8af-8d573b19cf08",
+      "experimental_validation": "NOT_ESTABLISHED",
+      "observed_at_utc": "2026-11-08T18:29:53.276110+00:00",
+      "scope": "All consecutive text chunks attempted locally; source PDFs/figures/equations not visually verified. Exact text matches are not accepted material measurements."
+    },
+    {
+      "doc_id": "D18",
+      "f_id": "F18",
+      "title": "Effect of microcapsule size on the performance of self-healing polymers",
+      "source_sha256": "db1b084c4369a741f65d8b76ad55d43e22060fc7c1b8f70e5a150706ff6d1e18",
+      "normalized_text_sha256": "6fe5dfe530fd3bf3723e1e9b02cf3d423a75904c39335a71bbce4129d46552c8",
+      "characters": 40792,
+      "chunks_total": 7,
+      "chunks_recorded": 7,
+      "chunks_failed": 0,
+      "exact_excerpts": 6,
+      "rejected_excerpts": 1,
+      "status": "NEEDS_REVIEW",
+      "source_path": "imports\\analytical-9e20085dd0f6\\research\\PAPER_BY_PAPER_EXTRACTION\\F18_1-s2.0-S0032386107003254-main.pdf.md",
+      "prefect_run_id": "eba162cc-f6dd-4c63-a8af-8d573b19cf08",
+      "experimental_validation": "NOT_ESTABLISHED",
+      "observed_at_utc": "2026-11-08T18:28:31.037253+00:00",
+      "scope": "All consecutive text chunks attempted locally; source PDFs/figures/equations not visually verified. Exact text matches are not accepted material measurements."
+    }
+  ],
+  "review_job": {
+    "id": "eba162cc-f6dd-4c63-a8af-8d573b19cf08",
+    "state": "RUNNING",
+    "state_name": "Running",
+    "observed_from": "ACTUAL_PREFECT_API"
+  },
+  "local_qualification": "NEEDS_REVIEW",
+  "matlab": {
+    "case_id": "13aeb4e5-3c71-4050-bdbf-ac0f8c9015f8",
+    "prefect_run_id": "b1e527be-1235-4613-b35b-0266982ff413",
+    "result": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\literature\\v20261108_corpus_01\\runs\\13aeb4e5-3c71-4050-bdbf-ac0f8c9015f8\\results\\result.json",
+    "tests_passed": 10,
+    "classification": "VERIFIED_CODE_ONLY",
+    "physical_validation": "NOT_ESTABLISHED"
+  },
+  "independent_checks": {
+    "passed": true,
+    "count": 17
+  },
+  "physical_validation": "NOT_ESTABLISHED",
+  "approved_material_candidates": 0,
+  "scope": "Draft text processing is separate from full-paper scientific review and experimental validation."
+}

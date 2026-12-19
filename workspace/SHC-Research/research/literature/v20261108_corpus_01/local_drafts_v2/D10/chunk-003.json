@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "cc96511a9d4a1ed679a7bcf90432a06b24708b9417f569489a8dbec424e8de61",
+    "chunk_sha256": "bc1dacf7090a93a6f40ba0d665e140749d5b2e7ed9dcf9fee14c24ea56736349",
+    "start": 18000,
+    "end": 24000,
+    "index": 3
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:47:26.657861+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:47:39.8473857Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes microcapsule compression experiments and modeling results for pure UF and PU/UF shells, showing how shell thickness, diameter, and PU content affect Young's模\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Fig. 7. Model results for simulations of j comprised between 17 and 40 with 20 steps.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 13122213800,
+    "load_duration": 3444151600,
+    "prompt_eval_count": 2072,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3334675000,
+    "eval_count": 95,
+    "eval_duration": 6326771000
+  },
+  "draft": {
+    "summary": "This excerpt describes microcapsule compression experiments and modeling results for pure UF and PU/UF shells, showing how shell thickness, diameter, and PU content affect Young's模",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Fig. 7. Model results for simulations of j comprised between 17 and 40 with 20 steps.",
+        "topic": "material",
+        "start_character": 20007,
+        "end_character": 20092,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:47:39.881675+00:00"
+}

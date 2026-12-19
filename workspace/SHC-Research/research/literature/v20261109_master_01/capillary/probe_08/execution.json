@@ -1,0 +1,300 @@
+{
+  "execution_id": "master14_20261109",
+  "iterations": 0,
+  "status": "FAILED",
+  "scope": "NATIVE_INTERFACE_INSPECTION_NO_SOLUTION",
+  "phases_before": {
+    "phase-1": {
+      "name": "phase-1",
+      "material": "air"
+    },
+    "phase-2": {
+      "name": "phase-2",
+      "material": "synthetic-capillary-liquid"
+    }
+  },
+  "force_state_before": {
+    "surface_tension_model": false,
+    "surface_tension": [
+      {
+        "ppt_methods": "none"
+      }
+    ]
+  },
+  "force_flag_read_only": false,
+  "pair_children": [
+    "ppt_methods",
+    "ppt_constant",
+    "ppt_udf",
+    "ppt_polynomial",
+    "ppt_piecewise_polynomial",
+    "ppt_piecewise_linear",
+    "ppt_rgp",
+    "antal_coeff_1",
+    "antal_coeff_1_const",
+    "antal_coeff_2",
+    "antal_coeff_2_const",
+    "antal_coeff_2_udf",
+    "tomiyama_coeff_1",
+    "tomiyama_coeff_1_const",
+    "frank_coeff_1",
+    "frank_coeff_1_const",
+    "frank_coeff_1_udf",
+    "frank_coeff_2",
+    "frank_coeff_2_const",
+    "frank_coeff_2_udf",
+    "frank_coeff_3",
+    "frank_coeff_3_const",
+    "frank_coeff_3_udf",
+    "td_coeff",
+    "td_coeff_const",
+    "td_coeff_udf"
+  ],
+  "pair_methods": [
+    "none",
+    "constant",
+    "user-defined"
+  ],
+  "pair_constant_children": [
+    "ppt_methods",
+    "ppt_constant",
+    "ppt_udf",
+    "ppt_polynomial",
+    "ppt_piecewise_polynomial",
+    "ppt_piecewise_linear",
+    "ppt_rgp",
+    "antal_coeff_1",
+    "antal_coeff_1_const",
+    "antal_coeff_2",
+    "antal_coeff_2_const",
+    "antal_coeff_2_udf",
+    "tomiyama_coeff_1",
+    "tomiyama_coeff_1_const",
+    "frank_coeff_1",
+    "frank_coeff_1_const",
+    "frank_coeff_1_udf",
+    "frank_coeff_2",
+    "frank_coeff_2_const",
+    "frank_coeff_2_udf",
+    "frank_coeff_3",
+    "frank_coeff_3_const",
+    "frank_coeff_3_udf",
+    "td_coeff",
+    "td_coeff_const",
+    "td_coeff_udf"
+  ],
+  "pair_constant_state": {
+    "ppt_methods": "constant",
+    "ppt_constant": 0.032
+  },
+  "phases": {
+    "phase-1": {
+      "name": "phase-1",
+      "material": "air"
+    },
+    "phase-2": {
+      "name": "phase-2",
+      "material": "synthetic-capillary-liquid"
+    }
+  },
+  "surface_forces": {
+    "surface_tension_model": true,
+    "surface_tension_model_type": "Continuum Surface Force",
+    "wall_adhesion": true,
+    "jump_adhesion": false,
+    "surface_tension": [
+      {
+        "ppt_methods": "constant",
+        "ppt_constant": 0.032
+      }
+    ]
+  },
+  "surface_children": [
+    "surface_tension_model",
+    "surface_tension_model_type",
+    "wall_adhesion",
+    "jump_adhesion",
+    "drag_mixture",
+    "drag_euler",
+    "lift_euler",
+    "wall_lub_euler",
+    "turb_disp_euler",
+    "slip_velocity",
+    "surface_tension",
+    "rest_coeff"
+  ],
+  "top_wall": {
+    "name": "top",
+    "phase": {
+      "mixture": {
+        "momentum": {
+          "wall_motion": "Stationary Wall",
+          "shear_condition": "No Slip"
+        },
+        "multiphase": {
+          "contact_angles": {
+            "phase-2-phase-1": {
+              "option": "value",
+              "value": 1.5707963267948966
+            }
+          }
+        }
+      },
+      "phase-1": {
+        "momentum": {},
+        "multiphase": {}
+      },
+      "phase-2": {
+        "momentum": {},
+        "multiphase": {}
+      }
+    }
+  },
+  "inlet": {
+    "name": "inlet",
+    "phase": {
+      "mixture": {
+        "momentum": {
+          "reference_frame": "Absolute",
+          "gauge_total_pressure": {
+            "option": "value",
+            "value": 0
+          },
+          "supersonic_or_initial_gauge_pressure": {
+            "option": "value",
+            "value": 0
+          },
+          "direction_specification_method": "Normal to Boundary"
+        },
+        "multiphase": {}
+      },
+      "phase-1": {
+        "momentum": {},
+        "multiphase": {}
+      },
+      "phase-2": {
+        "momentum": {},
+        "multiphase": {
+          "volume_fraction": {
+            "option": "value",
+            "value": 0
+          }
+        }
+      }
+    }
+  },
+  "outlet": {
+    "name": "outlet",
+    "phase": {
+      "mixture": {
+        "momentum": {
+          "pressure_spec": "Gauge Pressure",
+          "gauge_pressure": {
+            "option": "value",
+            "value": 0
+          },
+          "pressure_profile_multiplier": 1.0,
+          "backflow_dir_spec_method": "From Neighboring Cell",
+          "backflow_pressure_spec": "Total Pressure"
+        },
+        "multiphase": {}
+      },
+      "phase-1": {
+        "momentum": {},
+        "multiphase": {}
+      },
+      "phase-2": {
+        "momentum": {},
+        "multiphase": {
+          "volume_frac_spec_method": "Backflow Volume Fraction",
+          "backflow_volume_fraction": {
+            "option": "value",
+            "value": 0
+          }
+        }
+      }
+    }
+  },
+  "initialization_children": [
+    "initialization_type",
+    "reference_frame",
+    "defaults",
+    "localized_turb_init",
+    "hybrid_init_options",
+    "patch",
+    "open_channel_auto_init",
+    "fmg",
+    "enable_profile_memory_flushing",
+    "species_selection"
+  ],
+  "initialization_commands": [
+    "initialize",
+    "compute_defaults",
+    "standard_initialize",
+    "hybrid_initialize",
+    "list_defaults",
+    "init_turb_vel_fluctuations",
+    "init_flow_statistics",
+    "show_iterations_sampled",
+    "show_time_sampled",
+    "dpm_reset",
+    "lwf_reset",
+    "init_lwf",
+    "init_acoustics_options",
+    "levelset_auto_init",
+    "reset_initialization"
+  ],
+  "register_names": [],
+  "register_created": "<settings_261.cell_registers_child object at 0x0000016A8F53D5E0>",
+  "register": {
+    "type": "cell_registers_child",
+    "child_names": [
+      "name",
+      "python_name_1",
+      "type",
+      "display_options"
+    ],
+    "command_names": [
+      "display",
+      "refine",
+      "coarsen",
+      "apply_poor_mesh_numerics",
+      "create_volume_surface"
+    ],
+    "state": {
+      "name": "initial_liquid",
+      "python_name_1": "initial_liquid",
+      "type": {
+        "option": "boundary",
+        "boundary": {
+          "distance_option": {
+            "option": "cell-distance",
+            "cell_distance": 1
+          },
+          "boundary_list": null
+        }
+      },
+      "display_options": {
+        "draw_mesh": false,
+        "filled": false,
+        "marker": true,
+        "marker_symbol": "o",
+        "marker_size": 0.1,
+        "wireframe": true,
+        "color": "black"
+      }
+    }
+  },
+  "register_type_options": [
+    "hexahedron",
+    "sphere",
+    "cylinder",
+    "boundary",
+    "residual",
+    "volume"
+  ],
+  "error_type": "ValueError",
+  "reason": "'option' has no attribute 'region'.\nThe most similar names are: residual",
+  "owned_solver_exit_confirmed": true,
+  "source_sha256": "46c66f509367a4200a7a5382033c0a699f63671256167fe7c3aa6ffb31ed34f7"
+}

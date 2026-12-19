@@ -1,0 +1,38 @@
+{
+  "execution_id": "architecture_f_20261108_01",
+  "observed_at_utc": "2026-11-08T16:04:03Z",
+  "matlab_version": "26.1.0.3346908 (R2026a) Update 5",
+  "input_configuration": "Existing unchanged source and test fixtures; no target calibration",
+  "suites": [
+    {
+      "suite": "framework",
+      "total": 53,
+      "passed": 51,
+      "failed": 2,
+      "incomplete": 2
+    },
+    {
+      "suite": "independent_mechanics",
+      "total": 16,
+      "passed": 16,
+      "failed": 0,
+      "incomplete": 0
+    },
+    {
+      "suite": "phase11_synthetic_calibration",
+      "total": 6,
+      "passed": 6,
+      "failed": 0,
+      "incomplete": 0
+    },
+    {
+      "suite": "phases12_18_synthetic_evidence_gates",
+      "total": 11,
+      "passed": 11,
+      "failed": 0,
+      "incomplete": 0
+    }
+  ],
+  "passed": false,
+  "physical_validation": "NOT_ESTABLISHED"
+}

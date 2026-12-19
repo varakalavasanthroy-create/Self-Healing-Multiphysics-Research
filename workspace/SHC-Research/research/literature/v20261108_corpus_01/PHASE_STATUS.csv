@@ -1,0 +1,11 @@
+phase,name,status,executed_evidence,remaining_gate
+1,Local collection inventory,VERIFIED,39indexed text records;97actual files hashed;1original PDF recovered after initial audit,38original PDFs still unlocated; candidate PDFs are not all research papers
+2,Full literature review,NEEDS_REVIEW,39provenance records; bounded local full-text drafts RUNNING,Original figures/tables/equations and semantic conclusions require review
+3,Additional evidence acquisition,EXECUTED,Crossref metadata checks;1publisher PDF exact hash match;403and429logged,Remaining primary full texts and missing target evidence
+4,Physical model selection,NEEDS_REVIEW,Source-linked comparison and independently derived baseline,Target formulation and material laws not approved
+5,MATLAB analytical baseline,EXECUTED,10MATLAB tests and17independent checks passed on recorded case,Full target model calibration and legacy optimizer dependency remain open; final label-only repeat waiting
+6,ANSYS Structural,EXECUTED,Prior scoped native elastic benchmarks and mesh records retained,New target heterogeneous fracture and rupture remain BLOCKED
+7,Fluent transport,EXECUTED,Prior separate steady-slit solver benchmark retained,Transient capillary benchmark and structural-to-fluid handoff remain BLOCKED
+8,Coupled interpretation,NEEDS_REVIEW,Separate numerical and physical evidence classes documented,No experimental healing validation
+9,Target optimization,BLOCKED,Historical conditional finite-grid results preserved,Calibrated target inputs and demonstrated recovery required
+10,Reports and dashboard,EXECUTED,Versioned reports;source retrieval;actual running job and counts displayed,Full research completion and unattended reboot recovery not established

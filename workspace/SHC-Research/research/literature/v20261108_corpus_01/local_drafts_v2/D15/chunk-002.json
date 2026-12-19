@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "19b6ec0d839c787cf9c4b462e3ef52901c2e67022f1abf64538c6ea01488473f",
+    "chunk_sha256": "96a73948ff3d5dd9e2fdcc9b0de3c964e669a11eda46fb20085491e2af23003f",
+    "start": 12000,
+    "end": 18000,
+    "index": 2
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:52:41.442555+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:52:58.4738406Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Microcapsules (3–5 µm) reduced coating gloss from 23.4% to 1.8% (0–12% mass fraction) due to increased surface roughness and decreased solvents.\",\n  \"excerpts\": [\n    {\n      \"quote\": \"When the visible light was incident at different angles of 20°, 60° and 85°, with the increase of the contents of microcapsules from 0% to 12.0%, the gloss of the coating decreased\",\n      \"topic\": \"geometry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 16891826900,
+    "load_duration": 3514059500,
+    "prompt_eval_count": 2584,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 4128978000,
+    "eval_count": 134,
+    "eval_duration": 9231847000
+  },
+  "draft": {
+    "summary": "Microcapsules (3–5 µm) reduced coating gloss from 23.4% to 1.8% (0–12% mass fraction) due to increased surface roughness and decreased solvents.",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "When the visible light was incident at different angles of 20°, 60° and 85°, with the increase of the contents of microcapsules from 0% to 12.0%, the gloss of the coating decreased",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:52:58.504679+00:00"
+}

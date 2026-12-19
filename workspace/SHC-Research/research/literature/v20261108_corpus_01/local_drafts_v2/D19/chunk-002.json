@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "64136e7cbb8f4f30ec7fd38dc2184ad5f6a87d661588d3ee0beeaea73055350b",
+    "chunk_sha256": "7288cd3a85e9b6f933f2fa997e21d3fb82034ee7f7b12cee079b44b6a595be2e",
+    "start": 12000,
+    "end": 18000,
+    "index": 2
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:00:58.529442+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:01:11.4075039Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Self-healing epoxy showed minimal fatigue life extension (k ≈ 0%) without rest periods, but with 10h rest under load at Kmax, crack regression up to 1mm occurred, achieving 73-118%\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The crack tip regressed to the approximate position of the TDCB notch, as shown in Fig. 3.\",\n      \"topic\": \"transport\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12762247800,
+    "load_duration": 3125518200,
+    "prompt_eval_count": 1748,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2638686000,
+    "eval_count": 111,
+    "eval_duration": 6984766000
+  },
+  "draft": {
+    "summary": "Self-healing epoxy showed minimal fatigue life extension (k ≈ 0%) without rest periods, but with 10h rest under load at Kmax, crack regression up to 1mm occurred, achieving 73-118%",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The crack tip regressed to the approximate position of the TDCB notch, as shown in Fig. 3.",
+        "topic": "transport",
+        "start_character": 12682,
+        "end_character": 12772,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:01:11.435877+00:00"
+}

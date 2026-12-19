@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "67977f12d3cffdae775c2ec3de623de703991ab272716ca615cc530ba328b249",
+    "chunk_sha256": "d58046bcaa7271474fc1d54b85f10041a84caac0e6316d0c2d1579a710824d50",
+    "start": 24000,
+    "end": 30000,
+    "index": 4
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:34:02.560298+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:34:14.2228672Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Shear stress-strain curves for MC (5% microcapsules) and Pure samples show stiffness differences due to microcapsules acting as stiffeners or flaws. Damage variable d increases per\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Microcapsules can act as particle stiffeners or as flaws in the laminate.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11555026100,
+    "load_duration": 2851399800,
+    "prompt_eval_count": 1771,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2772988000,
+    "eval_count": 89,
+    "eval_duration": 5913668000
+  },
+  "draft": {
+    "summary": "Shear stress-strain curves for MC (5% microcapsules) and Pure samples show stiffness differences due to microcapsules acting as stiffeners or flaws. Damage variable d increases per",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Microcapsules can act as particle stiffeners or as flaws in the laminate.",
+        "topic": "material",
+        "start_character": 24443,
+        "end_character": 24516,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:34:14.251739+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "a3d4e0aba177930358e521bc0a336224704f19c321cad9c4b6414f09f0a4617c",
+    "chunk_sha256": "13b822f0cc4cdace6f3ca027145e0318c4518b6d1b46c22a2baee04bf3964733",
+    "start": 6000,
+    "end": 12000,
+    "index": 1
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:43:10.353977+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:43:20.8863334Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes a two-step homogenisation scheme for modeling damage in composite materials using Mori-Tanaka method. It identifies fibre, matrix, and interface as key micro\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Two-step homogenisation scheme\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10450545800,
+    "load_duration": 3524866200,
+    "prompt_eval_count": 1451,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2185627000,
+    "eval_count": 76,
+    "eval_duration": 4723059000
+  },
+  "draft": {
+    "summary": "This excerpt describes a two-step homogenisation scheme for modeling damage in composite materials using Mori-Tanaka method. It identifies fibre, matrix, and interface as key micro",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Two-step homogenisation scheme",
+        "topic": "material",
+        "start_character": 7203,
+        "end_character": 7233,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:43:20.917600+00:00"
+}

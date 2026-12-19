@@ -1,0 +1,44 @@
+"""Second bounded native API inspection: enables models, never iterates."""
+import json,sys
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT))
+from shc.agent_slit import mesh
+from shc.literature_inventory import file_hash
+OUT=ROOT/'research/literature/v20261109_master_01/capillary/probe_03'
+def main():
+    OUT.mkdir(parents=True,exist_ok=False)
+    state={'execution_id':'master14_20261109','iterations':0,'status':'CONFIGURING','scope':'NATIVE_INTERFACE_INSPECTION_NO_SOLUTION'}
+    def save():(OUT/'execution.json').write_text(json.dumps(state,indent=2))
+    mesh(OUT/'slit.msh',120,8);save()
+    import ansys.fluent.core as f
+    f.config.hide_log_secrets=True;f.config.launch_fluent_ip='127.0.0.1';solver=None
+    try:
+        solver=f.launch_fluent(product_version='26.1.0',dimension=2,precision='double',processor_count=2,ui_mode='no_gui',cwd=str(OUT),fluent_path='C:/Program Files/ANSYS Inc/v261/fluent/ntbin/win64/fluent.exe',env={'REMOTING_SERVER_ADDRESS':'127.0.0.1'},start_timeout=120,cleanup_on_exit=True,insecure_mode=False)
+        solver.transcript.start(file_name=str(OUT/'native.trn'),write_to_stdout=False)
+        s=solver.settings;s.file.read_mesh(file_name=str(OUT/'slit.msh'));s.mesh.check()
+        s.setup.general.solver.time='transient';s.setup.models.viscous.model='laminar';mp=s.setup.models.multiphase;mp.model='vof'
+        mat=s.setup.materials.fluid.create(name='synthetic-capillary-liquid');mat.density.option='constant';mat.density.value=970;mat.viscosity.option='constant';mat.viscosity.value=.004
+        mp.phases['phase-2'].material='synthetic-capillary-liquid'
+        mp.phase_interaction.forces.surface_tension_model=True
+        mp.phase_interaction.forces.wall_adhesion=True
+        state['phases']=mp.phases.get_state()
+        state['surface_forces']=mp.phase_interaction.forces.get_state()
+        state['surface_children']=mp.phase_interaction.forces.child_names
+        state['top_wall']=s.setup.boundary_conditions.wall['top'].get_state()
+        state['inlet']=s.setup.boundary_conditions.pressure_inlet['inlet'].get_state()
+        state['outlet']=s.setup.boundary_conditions.pressure_outlet['outlet'].get_state()
+        state['initialization_children']=s.solution.initialization.child_names
+        state['initialization_commands']=s.solution.initialization.command_names
+        state['register_names']=s.solution.cell_registers.get_object_names();reg=s.solution.cell_registers.create(name='initial-liquid');state['register_state']=reg.get_state();state['register_children']=reg.child_names;state['patch_args']=s.solution.initialization.patch.argument_names
+        state['patch_arguments']={n:{'doc':getattr(s.solution.initialization.patch,n).__doc__,'state':getattr(s.solution.initialization.patch,n).get_state()} for n in s.solution.initialization.patch.argument_names}
+        state['calculation_commands']=s.solution.run_calculation.command_names
+        state['status']='CAPABILITY_DISCOVERY_EXECUTED_NO_SOLUTION'
+    except Exception as e:
+        state.update(status='FAILED',error_type=type(e).__name__,reason=str(e)[:1200]);raise
+    finally:
+        if solver:
+            try:solver.exit();state['owned_solver_exit_confirmed']=True
+            except Exception as e:state['exit_error_type']=type(e).__name__
+        state['source_sha256']=file_hash(Path(__file__));save()
+if __name__=='__main__':main()
+

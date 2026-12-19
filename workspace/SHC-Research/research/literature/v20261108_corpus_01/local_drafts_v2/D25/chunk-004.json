@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "21fa26652151dc1951ba13b49834c443a956941a867952b85f4ce313a1214e43",
+    "chunk_sha256": "6e5e72f4079213602b0ff7c7a4bbb3efc6b7605c36be69020819d0703c6719d8",
+    "start": 24000,
+    "end": 30000,
+    "index": 4
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:10:32.651294+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:10:49.0810744Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt presents physical and flow properties of triethylenetetramine (TETA) and PMMA microcapsule shell mechanics data from tables 2 and 3, including density, molecularweight\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Densi<br>ty||0.978|g/cm³|20-2<br>5 °C,<br>Liqui<br>d|Gravi<br>metri<br>c|High<br>Purity|2|Tech<br>nical<br>Data|L3\",\n      \"topic\": \"transport\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 16313876100,
+    "load_duration": 3154914500,
+    "prompt_eval_count": 2640,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 4109069000,
+    "eval_count": 138,
+    "eval_duration": 9033362000
+  },
+  "draft": {
+    "summary": "This excerpt presents physical and flow properties of triethylenetetramine (TETA) and PMMA microcapsule shell mechanics data from tables 2 and 3, including density, molecularweight",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Densi<br>ty||0.978|g/cm³|20-2<br>5 °C,<br>Liqui<br>d|Gravi<br>metri<br>c|High<br>Purity|2|Tech<br>nical<br>Data|L3",
+        "topic": "transport",
+        "start_character": 24045,
+        "end_character": 24159,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:10:49.112258+00:00"
+}

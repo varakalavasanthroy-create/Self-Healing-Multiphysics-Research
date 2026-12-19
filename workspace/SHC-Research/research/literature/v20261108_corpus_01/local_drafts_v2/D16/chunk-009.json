@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "225fbaa6f9fe53a7f0186ea9ee74dc4131f7223dd734d931d2589cbac254c385",
+    "chunk_sha256": "774c08fb4f769c5751060c0f9e36b96e5057267abb1b06d6c540d2e03bfa10bf",
+    "start": 54000,
+    "end": 60000,
+    "index": 9
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:58:52.991073+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:59:07.3118317Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Figures 3-7 show rheology, microstructure, polymerization kinetics, and healing performance of dental resins with TEGDMA/DMAM microcapsules. DMAM concentration affects shear moduli\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Crossover (G’/G”) time (in seconds) and shear storage modulus (G’) (in GPa) for all tested TEGDMA healing agent formulations containing incremental concentrations of DMAM\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 14202525900,
+    "load_duration": 3115096600,
+    "prompt_eval_count": 2236,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3388437000,
+    "eval_count": 119,
+    "eval_duration": 7681837000
+  },
+  "draft": {
+    "summary": "Figures 3-7 show rheology, microstructure, polymerization kinetics, and healing performance of dental resins with TEGDMA/DMAM microcapsules. DMAM concentration affects shear moduli",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "Crossover (G’/G”) time (in seconds) and shear storage modulus (G’) (in GPa) for all tested TEGDMA healing agent formulations containing incremental concentrations of DMAM",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:59:07.345300+00:00"
+}

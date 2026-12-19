@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "39ac8e4318100c38fa6f6414dcbaff59590a2a82a5c85be9befac143f637a2c9",
+    "chunk_sha256": "dc0ea5d213dbafd0be2e89577b6224757c1338dd45169a7b3e988531b0a1e602",
+    "start": 18000,
+    "end": 20724,
+    "index": 3
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:18:43.906891+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:18:55.2716428Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"PMMA nanoindentation measurements are sensitive to strain rate due to ion occurrence during indentation, with 'bulge' phenomenon and negative initial unloading stiffness causing in\",\n  \"excerpts\": [\n    {\n      \"quote\": \"ion occurs throughout the indentation process, which results in the sensitivity of PMMA nanoindentation measurements to strain rate.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11254071700,
+    "load_duration": 3405361600,
+    "prompt_eval_count": 1420,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2180054000,
+    "eval_count": 90,
+    "eval_duration": 5659483000
+  },
+  "draft": {
+    "summary": "PMMA nanoindentation measurements are sensitive to strain rate due to ion occurrence during indentation, with 'bulge' phenomenon and negative initial unloading stiffness causing in",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "ion occurs throughout the indentation process, which results in the sensitivity of PMMA nanoindentation measurements to strain rate.",
+        "topic": "material",
+        "start_character": 18000,
+        "end_character": 18132,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:18:55.308999+00:00"
+}

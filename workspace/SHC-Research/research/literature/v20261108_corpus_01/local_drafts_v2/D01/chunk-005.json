@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "9751024fd4c25911200cf1a5d8c27080e6fd0bf4dc088aeeae8a8d9f8354b08c",
+    "chunk_sha256": "9eacb9ba571adf85c0682646e0e5b35260a6d6a2ba65720b141947f9612291f6",
+    "start": 30000,
+    "end": 36000,
+    "index": 5
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:29:28.129447+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:29:41.2929796Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt presents comparative data on composite materials using improved Halpin-Tsai equations, showing error rates under 15% for predicting modulus (E2) with calibrated ξ. It\", \"excerpts\": [\n    {\n      \"quote\": \"The improved Halpin–Tsai model proposed in this paper requires only the volume ratio, geometric properties of fibers, and material parameters of interfaces and main components to\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 13054278400,
+    "load_duration": 3109667800,
+    "prompt_eval_count": 2110,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3214511000,
+    "eval_count": 105,
+    "eval_duration": 6718763000
+  },
+  "draft": {
+    "summary": "This excerpt presents comparative data on composite materials using improved Halpin-Tsai equations, showing error rates under 15% for predicting modulus (E2) with calibrated ξ. It",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The improved Halpin–Tsai model proposed in this paper requires only the volume ratio, geometric properties of fibers, and material parameters of interfaces and main components to",
+        "topic": "material",
+        "start_character": 32362,
+        "end_character": 32540,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:29:41.320323+00:00"
+}

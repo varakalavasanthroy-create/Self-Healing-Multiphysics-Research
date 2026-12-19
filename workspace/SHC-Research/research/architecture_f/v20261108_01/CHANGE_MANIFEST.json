@@ -1,0 +1,123 @@
+{
+  "execution_id": "architecture_f_20261108_01",
+  "observed_at": "2026-11-08T16:15:07.649682+00:00",
+  "modified_preexisting_files": [
+    {
+      "path": "shc/phone_jobs.py",
+      "before_sha256": "27522eceaa50f15d9c5f529eadf957c36664160d8d5357a0a25a7ce4bfc5e909",
+      "after_sha256": "d17c80fb485dd45296841661fda07a5bcc996baeb99ff157086ee6de5b925f6c"
+    },
+    {
+      "path": "scripts/phone_dashboard.py",
+      "before_sha256": "1f4d1c6269009fa13722fc8961e28a2dd61a3b32723fcb2606bd1a2df73d188f",
+      "after_sha256": "e372574d47234125d0ac536e11eb8cf5739d562d05848c7bfbcbffea614de22f"
+    },
+    {
+      "path": "scripts/phone_service.py",
+      "before_sha256": "b59ba1a4779d70f7b8f57f2e9196e487e93dc3e2f1ce147c9e589d7ce876add1",
+      "after_sha256": "0d6d77e4f2b2c8f0c72374c6dff27209439d1782a3211eb2022506a0e1a9d0b5"
+    },
+    {
+      "path": "scripts/watchdog.py",
+      "before_sha256": "0ebc8b168ef7abfcc0d691c592252079d0d890aa176adb4d1c137df53c2fff35",
+      "after_sha256": "1cb3e95912db2065b08a00f5247b26f383b2ae9df98b776c69f706b1df014cfe"
+    }
+  ],
+  "new_source_files": [
+    {
+      "path": "shc/architecture_api.py",
+      "sha256": "d5cc0821134c2ccdb3838b7ddfedec8e831c4dcc4342616afa26446c91061da2"
+    },
+    {
+      "path": "shc/architecture_state.py",
+      "sha256": "e7c6f5f2a2aa966d757c91bf179c1552f8b74eeb65255982895e6fc45546ac5b"
+    },
+    {
+      "path": "shc/cube_mesh.py",
+      "sha256": "9c8ea8700ad5efe98a7d46e1d4c3c4ae85f659c0c98b509c804583c0e4b0f622"
+    },
+    {
+      "path": "shc/local_reasoning.py",
+      "sha256": "5d15aae0bc4e9b0aad85718f0eb831ad8cf8fdc2d405434414285100051d2068"
+    },
+    {
+      "path": "shc/reasoning_graph.py",
+      "sha256": "8873a860829b41d02fabf15d720748222ec4b35eb14f28565f1fbcbec4db7e75"
+    },
+    {
+      "path": "shc/rve_geometry.py",
+      "sha256": "d4029d6dda92b4217b5d8d3e7a0910b410fc70b5fec054e49f81a3c3370c665d"
+    },
+    {
+      "path": "scripts/architecture_dashboard.py",
+      "sha256": "04de36f52d7fd6fc68f638166955fd19907afe6592b0351495d54cae8d1958dd"
+    },
+    {
+      "path": "scripts/architecture_reasoning.py",
+      "sha256": "83ac4c21f76d0f384852a85de604d13a917cd7c4f895697bbf2b9dddcdf47e7c"
+    },
+    {
+      "path": "scripts/benchmark_local_reasoning.py",
+      "sha256": "0954ed2d833b336ea15fa602e99051b7a8e923aea6e118631c11e8cef8f37968"
+    },
+    {
+      "path": "scripts/build_architecture_reports.py",
+      "sha256": "4dcac0c8daa64d289330df959fcc0e10f98c682368e3ef9221aecc0800964fd2"
+    },
+    {
+      "path": "scripts/qualify_local_proposals.py",
+      "sha256": "9600bc8783bdb23a7a02ca2f251c57d29c6e533a2eb4546e23a07c462a054f70"
+    },
+    {
+      "path": "scripts/render_architecture_results.py",
+      "sha256": "54cc710b232446a3475474f8efec639c698716ab713c0ccd536423013a37890a"
+    },
+    {
+      "path": "scripts/run_architecture_matlab_regression.py",
+      "sha256": "716c8ec3b05d83f783da934dec88c54d893641b04315b2f83c5724bfd3115152"
+    },
+    {
+      "path": "scripts/serve_architecture.py",
+      "sha256": "65daff2ab29ca7f078557ecea4f30ab1ad22097fd2cf71607da101498cdfdaca"
+    },
+    {
+      "path": "scripts/test_architecture_solver_failure.py",
+      "sha256": "95f53b594cce58018c49e05afd8fff50a6022dc373848d45695bf7b295788573"
+    },
+    {
+      "path": "workflows/architecture_analysis.py",
+      "sha256": "ec51a05a3d997a7d5c879d4357baf115adaef00b1168c87c87e7c2b1d6a33e3d"
+    },
+    {
+      "path": "workflows/cubic_proof.py",
+      "sha256": "69bfe626ea3288b2b0ddb7bc7de2dfef9bafa5bb425acdbb8093746b376950c7"
+    },
+    {
+      "path": "tests/test_architecture_api.py",
+      "sha256": "53c73f451faad3e303548cdec35e5603f86de801b9df8efe721afe5636b11de9"
+    },
+    {
+      "path": "tests/test_architecture_state.py",
+      "sha256": "891c244f39f2abd27a0fd908cbb42953706f2221465613fb858842a999097476"
+    },
+    {
+      "path": "tests/test_cube_mesh.py",
+      "sha256": "f899fbb2d02d5c46fc6cfbf148b23f9a8c7d96348629bf849611a95b34a87d59"
+    },
+    {
+      "path": "tests/test_graph_process_recovery.py",
+      "sha256": "54b936b321d853b670c541932474a864c184aaefe6c69f0c14963f9465cbe99f"
+    },
+    {
+      "path": "tests/test_reasoning_graph.py",
+      "sha256": "2ee69808e1a18666c296b6015dbb585ff22bc48744e582da69c941db51dce79d"
+    },
+    {
+      "path": "tests/test_rve_geometry.py",
+      "sha256": "b718743a5e13622a73a86e0f1f42dc4730b16e44de5f2eff761705a09a109a7c"
+    }
+  ],
+  "phone_config_before_sha256": "e1bf6202780d0d054b3426e46901aa2388f0256b79fd766e6e8cb699f4f9e739",
+  "phone_config_after_sha256": "3b42c798eea04784f4c6361834872f145506d30f3354c87f1d856ab8c33f1011",
+  "other_new_outputs": "Versioned research/architecture_f/v20261108_01, new isolated coordinator env/runtime, installed standalonePython3.12.10 and qwen3:4b weights. No original application reinstall."
+}

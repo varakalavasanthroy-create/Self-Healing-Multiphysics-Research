@@ -1,0 +1,39 @@
+{
+  "execution_id": "local_scientific_agents_20261109_01",
+  "run_id": "5cdef7d0-af79-4848-bb29-0986bc09e2cb",
+  "prefect_run_id": "9783bd0f-c6b5-4b0f-8cfc-e3f72a6b51f3",
+  "status": "COMPLETED_LOCAL_TEAM_VERIFICATION_ONLY",
+  "role_states": {
+    "science": "EXECUTED_PROPOSAL_REQUIRES_SCIENTIFIC_REVIEW",
+    "matlab": "EXECUTED_PROPOSAL_REQUIRES_SCIENTIFIC_REVIEW",
+    "structural": "EXECUTED_PROPOSAL_REQUIRES_SCIENTIFIC_REVIEW",
+    "fluent": "EXECUTED_PROPOSAL_REQUIRES_SCIENTIFIC_REVIEW"
+  },
+  "cloud_requests": false,
+  "scheduler": "Prefect only",
+  "physical_validation": "NOT_ESTABLISHED",
+  "observed_at": "2026-11-09T03:38:41.040630+00:00",
+  "mcp_protocol": "2025-11-25",
+  "native_mcp_diagnostics": {
+    "matlab": {
+      "protocol": "2025-11-25",
+      "tool": "detect_matlab_toolboxes",
+      "status": "EXECUTED_READ_ONLY_DIAGNOSTIC",
+      "tool_count": 5
+    },
+    "mechanical": {
+      "protocol": "2025-11-25",
+      "tool": "check_mechanical_installed",
+      "status": "EXECUTED_READ_ONLY_DIAGNOSTIC",
+      "tool_count": 6
+    },
+    "fluent": {
+      "protocol": "2025-11-25",
+      "tool": "find_api",
+      "status": "EXECUTED_READ_ONLY_DIAGNOSTIC",
+      "tool_count": 24
+    }
+  },
+  "verification_case_id": "5cdef7d0-af79-4848-bb29-0986bc09e2cb",
+  "verification_state": "COMPLETED_NUMERICAL_VERIFICATION"
+}

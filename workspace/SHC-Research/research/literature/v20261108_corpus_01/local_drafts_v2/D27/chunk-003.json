@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "d3c0b84005d89b042c04e7bbb74a9ed57f23bac7e5373b97d3e11d22c0f9351a",
+    "chunk_sha256": "7d81bf1152af1615db0813259f0334308c4315f582a1dd45a9da0a7bc0a45fb7",
+    "start": 18000,
+    "end": 24000,
+    "index": 3
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:11:47.275615+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:11:58.385643Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes methods for characterizing n-octadecane@PMMA microcapsules' surface morphology and shell thickness using SEM and nanoindentation tests. It details preparing,\",\"excerpts\": [\n    {\n      \"quote\": \"Microcompression Tests on a Single Microcapsule. Before testing, microcapsules with different diameters and thicknesses were scattered on the specimen holder.\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11008554100,
+    "load_duration": 2602920200,
+    "prompt_eval_count": 1607,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2407596000,
+    "eval_count": 101,
+    "eval_duration": 5981373000
+  },
+  "draft": {
+    "summary": "This excerpt describes methods for characterizing n-octadecane@PMMA microcapsules' surface morphology and shell thickness using SEM and nanoindentation tests. It details preparing,",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Microcompression Tests on a Single Microcapsule. Before testing, microcapsules with different diameters and thicknesses were scattered on the specimen holder.",
+        "topic": "mechanics",
+        "start_character": 19134,
+        "end_character": 19292,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:11:58.411017+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "7af6be4e73c9183a89a735b5d5ed7c09d8c7e30542e47117e895f09c9911c550",
+    "chunk_sha256": "8166d0874b9e21fe13ed1dd21de7f5094332a9ef216fa1b46559beac0778effa",
+    "start": 12000,
+    "end": 18000,
+    "index": 2
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:06:03.634478+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:06:18.2955665Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Epoxy specimens cured at 121°C show 90% recovery of fracture toughness after self-healing with amine-epoxy capsules, achieving high healing efficiency (84±7%) at 5:5 mass ratio. C1\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Most importantly, the autonomic reaction of healing agents at the crack plane leads to the ca. 90% recovery of virgin fracture toughness of epoxy cured at elevated temperature (121\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 14526998700,
+    "load_duration": 3454331400,
+    "prompt_eval_count": 1728,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2640540000,
+    "eval_count": 127,
+    "eval_duration": 8410367000
+  },
+  "draft": {
+    "summary": "Epoxy specimens cured at 121°C show 90% recovery of fracture toughness after self-healing with amine-epoxy capsules, achieving high healing efficiency (84±7%) at 5:5 mass ratio. C1",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Most importantly, the autonomic reaction of healing agents at the crack plane leads to the ca. 90% recovery of virgin fracture toughness of epoxy cured at elevated temperature (121",
+        "topic": "mechanics",
+        "start_character": 12174,
+        "end_character": 12354,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:06:18.325545+00:00"
+}

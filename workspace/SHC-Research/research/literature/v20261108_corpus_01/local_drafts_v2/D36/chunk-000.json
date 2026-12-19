@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "f281abd9d7ebd0758f94860ee4ab7deabdbfa4957b06c9c9f5810b8c811c76f2",
+    "chunk_sha256": "372d38b62bb252fda9cb02bf1de734a7bf8080cf7c704fd0cef3148a0b6fbb67",
+    "start": 0,
+    "end": 6000,
+    "index": 0
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:30:16.607442+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:30:30.1436219Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This paper uses XFEM in ANSYS to monitor crack growth in CNT-reinforced polymer nanocomposites by measuring electrical resistance changes from piezorresistive elements.\",\n  \"excerpts\": [\n    {\n      \"quote\": \"This paper presents an eXtended Finite Element Method (XFEM)-based numerical scheme to compute electrical resistivity changes caused by the presence of cracks and the crack growth.\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11313653400,
+    "load_duration": 2491999600,
+    "prompt_eval_count": 1650,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2503093000,
+    "eval_count": 106,
+    "eval_duration": 6300340000
+  },
+  "draft": {
+    "summary": "This paper uses XFEM in ANSYS to monitor crack growth in CNT-reinforced polymer nanocomposites by measuring electrical resistance changes from piezorresistive elements.",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "This paper presents an eXtended Finite Element Method (XFEM)-based numerical scheme to compute electrical resistivity changes caused by the presence of cracks and the crack growth.",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:30:30.170486+00:00"
+}

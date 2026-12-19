@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "7af6be4e73c9183a89a735b5d5ed7c09d8c7e30542e47117e895f09c9911c550",
+    "chunk_sha256": "94167c763e6efcf237910e81407447dbd126ff778b3fc2ed54dff0f19296b505",
+    "start": 24000,
+    "end": 24611,
+    "index": 4
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:06:33.071429+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:06:46.5539803Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 14 references from a materials science research document, including journal articles and a PhD thesis, focusing on polymer mechanics and related studies from 200\",\n  \"excerpts\": [\n    {\n      \"quote\": \"M. M. Caruso, B. J. Blaiszik, H. Jin, S. R. Schelkopf, D. S. Stradley, N. R. Sottos, S. R. White, J. S. Moore, ACS Appl. Mater. Interfaces 2010, 2, 1195.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 13357146400,
+    "load_duration": 3725507800,
+    "prompt_eval_count": 459,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 807617000,
+    "eval_count": 146,
+    "eval_duration": 8817805000
+  },
+  "draft": {
+    "summary": "This excerpt lists 14 references from a materials science research document, including journal articles and a PhD thesis, focusing on polymer mechanics and related studies from 200",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "M. M. Caruso, B. J. Blaiszik, H. Jin, S. R. Schelkopf, D. S. Stradley, N. R. Sottos, S. R. White, J. S. Moore, ACS Appl. Mater. Interfaces 2010, 2, 1195.",
+        "topic": "material",
+        "start_character": 24089,
+        "end_character": 24242,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:06:46.584970+00:00"
+}

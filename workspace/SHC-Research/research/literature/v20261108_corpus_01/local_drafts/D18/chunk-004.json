@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "db1b084c4369a741f65d8b76ad55d43e22060fc7c1b8f70e5a150706ff6d1e18",
+    "chunk_sha256": "69b3a8aa431484f60beb9d4ed084874a015a7692d639096b51ac7352db47c662",
+    "start": 24000,
+    "end": 30000,
+    "index": 4
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:22:56.953161+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:23:10.5704515Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Catalyst crystals in wax microspheres show improved healing performance with non-solvent addition technique, achieving higher peak loads with less healing agent. Short-groove specimens require lower microcapsule weight fractions (1.25 wt%) for effective self-healing compared to long-groove specimens (10 wt%).\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The unfractured material in front of the crack tip reduces the crack face separation by both ensuring alignment of the two crack faces and preventing complete separation of the crack planes.\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 13507347900,
+    "load_duration": 2800575100,
+    "prompt_eval_count": 1631,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2458578000,
+    "eval_count": 137,
+    "eval_duration": 8231527000
+  },
+  "draft": {
+    "summary": "Catalyst crystals in wax microspheres show improved healing performance with non-solvent addition technique, achieving higher peak loads with less healing agent. Short-groove specimens require lower microcapsule weight fractions (1.25 wt%) for effective self-healing compared to long-groove specimens (10 wt%).",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The unfractured material in front of the crack tip reduces the crack face separation by both ensuring alignment of the two crack faces and preventing complete separation of the crack planes.",
+        "topic": "mechanics",
+        "start_character": 24677,
+        "end_character": 24867,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:23:10.599344+00:00"
+}

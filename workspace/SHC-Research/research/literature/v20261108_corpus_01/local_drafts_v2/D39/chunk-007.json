@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "96d7277015ea67b2f2a40ea8a2d9408daaba29774dbf40b892d3e88d49f24051",
+    "chunk_sha256": "caf14422eb93b0a2a17fbd2beba4f7de002f96d6f5e6ed9088658fdc25eb092d",
+    "start": 42000,
+    "end": 48000,
+    "index": 7
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:37:22.989642+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:37:35.0146524Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt discusses the numerical study of interfacial transition zone (ITZ) properties between solidified healing agents and concrete matrix cracks, showing how healed crack长度,\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The healed crack length (Lh) has a signiﬁcant role in governing the specimen strength, as the higher the healed crack length ratio, the higher the maximum carrying load capacity of\",\n      \"topic\": \"limitations\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11893644500,
+    "load_duration": 2890440300,
+    "prompt_eval_count": 1662,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2481098000,
+    "eval_count": 108,
+    "eval_duration": 6505904000
+  },
+  "draft": {
+    "summary": "This excerpt discusses the numerical study of interfacial transition zone (ITZ) properties between solidified healing agents and concrete matrix cracks, showing how healed crack长度,",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "The healed crack length (Lh) has a signiﬁcant role in governing the specimen strength, as the higher the healed crack length ratio, the higher the maximum carrying load capacity of",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:37:35.040313+00:00"
+}

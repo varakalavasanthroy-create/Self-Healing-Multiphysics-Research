@@ -1,0 +1,51 @@
+{
+  "execution_id": "capsule_healing_20261109_01",
+  "date_utc": "2026-11-09T09:09:28.494501+00:00",
+  "software_versions": "reports/software_resource_audit.json; matlab_analytical/executed_02/tests.json",
+  "input_configuration": "input_manifest.json",
+  "new_source_files_sha256": {
+    "shc/healing_benchmark.py": "be4505be503576a6197cf9c6535de290b5ce499cc7b3907902bf8bf92d02bf98",
+    "shc/healing_status.py": "455427cbaba95954dec279952cac3835dc4cbbd78ba0f74a6b435e80f4342a2d",
+    "shc/finite_capsule_mesh.py": "f6164a53321b8c3f54b5aa7076bd4e4bebe28ddd6fcd5385012f3fe92fa46a08",
+    "shc/healing_gates.py": "dd5d512c5a1996f5b9a16c4f545fd642a801e31f6989b5efb3dd95779566eb13",
+    "shc/healing_registry.py": "53ca823686d24a0897617cab2fa1f6c0af780c5de7b706a9bd7fa3f6a146e752",
+    "tests/test_healing_benchmark.py": "98ac4219c2b7b2b3c5b26f73cfe9a9cb187eab4a466023b714d87ac2b696ceae",
+    "tests/test_finite_capsule_mesh.py": "4157f79efc1755b5a5aad14bfdb881235c0a0eae387c0c74b23ceabfab8d3f48",
+    "tests/test_healing_gates.py": "176774505cb91bee32fc3b0e516fa160caa054425af382e55e50369f1fb65589",
+    "tests/test_healing_registry.py": "93dcf2c85d85a305be7bf507b88d893ccfb672b24722737bc524d6cf9eab74bf",
+    "scripts/run_healing_native.py": "2d39b3e28aa337ebd2840a978722e3fc7fcd63fe1e4d6f4d384caeb954b8cf87",
+    "scripts/run_healing_flow.py": "74ce207a1c5293462823e22af1de8e1eb27e6d32a675b0adc4a2f6bc5ea8c8ef",
+    "scripts/run_healing_matlab.py": "b325253e4d6f5e9904d9c0cf8243c3d4f2abead30e04e66157242df5d03d3648",
+    "scripts/render_healing_fields.py": "e3ba7aaf7778601c4e38f10506209b6adc4022bdb09c1d4dc592dd8cb913869a",
+    "scripts/render_healing_structural.py": "8f0a9b97b73340f84b936fbd3614c6748e4c7f6bb96a0bf2e526cbf24b0abf29",
+    "scripts/compare_healing_run.py": "3093f1c4bf7d9cec06edfb50de5e43541dcd1e3d4087adcbdedf5d5599a63624",
+    "scripts/encode_healing_video.py": "8b9f99d366bfce2946f48f3a91aa3cc9d540f26626b08a5072facfdb41d88871",
+    "scripts/extract_healing_residuals.py": "ca9a14055866acd13103a2098e529ad3619613ccc114d8ec2c116b2729c6d432",
+    "scripts/run_healing_refinement.py": "dc9d433894c12be39daa9b34e1a95ae71370b074bafc278e43f7597fee207f94",
+    "scripts/run_healing_refinement_v2.py": "db8e806d1c01ce1dfe42bf3a4d1beb2fd00bcbe00fbb9adee280d4eb5937191c",
+    "scripts/run_healing_refinement_v3.py": "b23923ccaa3db5cba4e4b49df69bea165c30b2ac9c332210c7186d7d66e97256",
+    "scripts/verify_healing_restart.py": "f7d8984c26a82873d6bf4000cc7f228cf775432bee104a81beda398757d0502b",
+    "scripts/backup_healing_packet.py": "cec3612aea147e9a3cba89072c1527550279d0536ff8eb6193cca9a18c252158",
+    "scripts/run_finite_healing_native.py": "cd10d3b30e3e154a80f1e4d55ab61c26b30ccf5b3af1cae530eea83e858ee046",
+    "scripts/run_finite_healing_flow.py": "68518e04151a6e4a9cab1d5c438738646ef866290ae394a2cd3a7283740283ef",
+    "scripts/plot_healing_comparison.py": "79bd497cb0d2ee8291324975bd372ae3df03b7d051595fcac0c7d1ea86fc12f5",
+    "scripts/postprocess_healing_campaign.py": "a5d4c5b3353ce71c0fa0da37405ba943ab44d86a3873210f1ca7262ea225c95d",
+    "scripts/healing_dashboard.py": "127eca643c515450835b41910ee71e40ccc488b6c09cc6a918bc33250da7c4dd"
+  },
+  "modified_preexisting_source": {
+    "scripts/phone_dashboard.py": {
+      "before_sha256": "e372574d47234125d0ac536e11eb8cf5739d562d05848c7bfbcbffea614de22f",
+      "after_sha256": "9b4ed0c54fd517c41e420b6febc7c29ae4bd952ddd897b6a34f8f01e8fe299bb",
+      "change": "Two-line read-only panel integration"
+    }
+  },
+  "existing_database_additions": [
+    "literature_documents:1 new repository document",
+    "literature_property_candidates:12 unapproved measurements",
+    "scientific_run_records:1 completed synthetic native benchmark observation"
+  ],
+  "preserved": "Existing accepted paper/fact/job rows,355frozen source files, original solver outputs and deployments",
+  "service_changes": "Only owned Streamlit reloads; no new startup tasks, tunnels, firewall rules, package upgrades or app reinstallations",
+  "runtime": "Experimental manual Prefect flows; active refinement not complete",
+  "test_results": "48model/gate tests plus2registry tests;5MATLAB tests; actual native5000step case and saved-case restart; validated51frame MP4/GIF; live dashboard application tests"
+}

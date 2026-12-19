@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "a3d4e0aba177930358e521bc0a336224704f19c321cad9c4b6414f09f0a4617c",
+    "chunk_sha256": "152a40ac58da46438ce1380f5ddc160efef85223c88e6dbae1ea9dfc117f7b72",
+    "start": 42000,
+    "end": 42823,
+    "index": 7
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:44:16.467635+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:44:24.8125319Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 18 references from research on fiber composites, including studies on strength variability, specimen size effects, and numerical methods in composite materials.\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Relationship between strength variability and size effect in unidirectional carbon fibre/epoxy\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 8208823300,
+    "load_duration": 2812868800,
+    "prompt_eval_count": 459,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 774844000,
+    "eval_count": 81,
+    "eval_duration": 4614757000
+  },
+  "draft": {
+    "summary": "This excerpt lists 18 references from research on fiber composites, including studies on strength variability, specimen size effects, and numerical methods in composite materials.",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Relationship between strength variability and size effect in unidirectional carbon fibre/epoxy",
+        "topic": "material",
+        "start_character": 42153,
+        "end_character": 42247,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:44:24.836927+00:00"
+}

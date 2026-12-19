@@ -1,0 +1,57 @@
+{
+  "label": "phase18_orchestration",
+  "matlabVersion": "26.1.0.3346908 (R2026a) Update 5",
+  "executedAtUTC": "2026-11-06T13:38:14Z",
+  "total": 6,
+  "passed": 6,
+  "failed": 0,
+  "incomplete": 0,
+  "status": "PASSED",
+  "scientificValidation": "NOT_EXECUTED",
+  "criteria": [
+    {
+      "names": "testPhase18Orchestration/testGammaMomentsAndPositivity",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0790435
+    },
+    {
+      "names": "testPhase18Orchestration/testGammaReproducibilityAndRNGIsolation",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0158979
+    },
+    {
+      "names": "testPhase18Orchestration/testEvidenceMissingAndSynthetic",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.042197799999999994
+    },
+    {
+      "names": "testPhase18Orchestration/testMeasuredEvidenceNeedsArtifact",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0058433
+    },
+    {
+      "names": "testPhase18Orchestration/testHeldoutMetricsAndLeakage",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0674944
+    },
+    {
+      "names": "testPhase18Orchestration/testGridSelectionAndParetoContract",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.7091114
+    }
+  ],
+  "csvPath": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\results\\matlab18\\9087b54b-d354-425e-b87c-51a1b1f33369\\verification\\phase18_orchestration_977c88ed-65ae-46fe-8cf4-364804fec8db.csv",
+  "jsonPath": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\results\\matlab18\\9087b54b-d354-425e-b87c-51a1b1f33369\\verification\\phase18_orchestration_977c88ed-65ae-46fe-8cf4-364804fec8db.json"
+}

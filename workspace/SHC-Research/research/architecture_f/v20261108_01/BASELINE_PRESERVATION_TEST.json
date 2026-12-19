@@ -1,0 +1,38 @@
+{
+  "observed_at": "2026-11-08T16:15:08.818586+00:00",
+  "frozen_scientific_files_unchanged": 355,
+  "original_deployments": [
+    {
+      "id": "403cb267-637a-47f9-a234-e3b093a91e0f",
+      "name": "evidence-first-elastic-baseline",
+      "same_name": true,
+      "same_entrypoint": true,
+      "same_schedules": true,
+      "same_pool": true
+    },
+    {
+      "id": "2182015a-586a-468e-b01f-69738bfbc0b6",
+      "name": "phone-health-verification",
+      "same_name": true,
+      "same_entrypoint": true,
+      "same_schedules": true,
+      "same_pool": true
+    },
+    {
+      "id": "d14822f9-78f6-456a-b98b-6bf0b5be8c9b",
+      "name": "reference-scientific-review",
+      "same_name": true,
+      "same_entrypoint": true,
+      "same_schedules": true,
+      "same_pool": true
+    },
+    {
+      "id": "84e89d70-6081-4712-a328-e56bec17d5d8",
+      "name": "synthetic-verification",
+      "same_name": true,
+      "same_entrypoint": true,
+      "same_schedules": true,
+      "same_pool": true
+    }
+  ]
+}

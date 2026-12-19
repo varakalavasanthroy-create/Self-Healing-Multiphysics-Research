@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "64136e7cbb8f4f30ec7fd38dc2184ad5f6a87d661588d3ee0beeaea73055350b",
+    "chunk_sha256": "6f7b3a38099a16427ef7fdd11440b0894b34f89285ddae176b9b35306d2cfa6b",
+    "start": 0,
+    "end": 6000,
+    "index": 0
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:00:32.709732+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:00:47.7907966Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes a self-healing epoxy composite using microencapsulated dicyclopentadiene (DCPD) and Grubbs catalyst for fatigue crack retardation. The material shows crack- \",\n  \"excerpts\": [\n    {\n      \"quote\": \"In loading cases where the crack grows too rapidly (maximum applied stress intensity factor is a significant percentage of the mode-I fracture toughness value), a carefully timed 1\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 13215732900,
+    "load_duration": 3523249700,
+    "prompt_eval_count": 1553,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2455541000,
+    "eval_count": 112,
+    "eval_duration": 7220914000
+  },
+  "draft": {
+    "summary": "This excerpt describes a self-healing epoxy composite using microencapsulated dicyclopentadiene (DCPD) and Grubbs catalyst for fatigue crack retardation. The material shows crack- ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "In loading cases where the crack grows too rapidly (maximum applied stress intensity factor is a significant percentage of the mode-I fracture toughness value), a carefully timed 1",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:00:47.815367+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "ea3396bb635bd8fd9dc7c4793f1d52d1b46e5001b91860a32ee5bbb7d53f3e46",
+    "chunk_sha256": "191cee390038150e1f1bec70a4342bb49a3f10d2a5ce3530a352dcafcbd1e976",
+    "start": 12000,
+    "end": 18000,
+    "index": 2
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:39:16.250544+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:39:27.7242412Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes a geometrically inspired non-local damage-healing model for elastomers using Ricci curvature to define resistive free energy, predicting damage and self-heal\",\n  \"excerpts\": [\n    {\n      \"quote\": \"We use the Ricci curvature to define the resistive part of the free energy density, the variation of which determines the evolution of the damage variable.\",\n      \"topic\": \"geometry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11360516000,
+    "load_duration": 2850464100,
+    "prompt_eval_count": 1436,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2248530000,
+    "eval_count": 101,
+    "eval_duration": 6243278000
+  },
+  "draft": {
+    "summary": "This excerpt describes a geometrically inspired non-local damage-healing model for elastomers using Ricci curvature to define resistive free energy, predicting damage and self-heal",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "We use the Ricci curvature to define the resistive part of the free energy density, the variation of which determines the evolution of the damage variable.",
+        "topic": "geometry",
+        "start_character": 12054,
+        "end_character": 12209,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:39:27.752822+00:00"
+}

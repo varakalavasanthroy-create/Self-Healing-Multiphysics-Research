@@ -1,0 +1,59 @@
+{
+  "logContributions": [
+    -1.5801006087034648,
+    -10.546874999999975,
+    -0.457763782660516
+  ],
+  "logLikelihood": -12.584739391363955,
+  "sigma0_Pa": 4.0E+6,
+  "m": 3,
+  "fixedV0_m3": 1E-15,
+  "input": [
+    {
+      "capsule_id": "exact",
+      "event": "exact",
+      "loadLower_N": 2,
+      "loadUpper_N": 2,
+      "referenceLoad_N": 1,
+      "referenceStress_Pa": [
+        1.0E+6,
+        2.0E+6
+      ],
+      "volumeWeights_m3": [
+        1E-15,
+        3E-15
+      ]
+    },
+    {
+      "capsule_id": "right",
+      "event": "right",
+      "loadLower_N": 3,
+      "loadUpper_N": null,
+      "referenceLoad_N": 1,
+      "referenceStress_Pa": [
+        1.0E+6,
+        2.0E+6
+      ],
+      "volumeWeights_m3": [
+        1E-15,
+        3E-15
+      ]
+    },
+    {
+      "capsule_id": "interval",
+      "event": "interval",
+      "loadLower_N": 1,
+      "loadUpper_N": 2,
+      "referenceLoad_N": 1,
+      "referenceStress_Pa": [
+        1.0E+6,
+        2.0E+6
+      ],
+      "volumeWeights_m3": [
+        1E-15,
+        3E-15
+      ]
+    }
+  ],
+  "provenance": "SYNTHETIC_TEST_ONLY"
+}

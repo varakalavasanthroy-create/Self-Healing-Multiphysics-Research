@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "ea3396bb635bd8fd9dc7c4793f1d52d1b46e5001b91860a32ee5bbb7d53f3e46",
+    "chunk_sha256": "94df3c430dacb213b06b98e3df3428e63dacddf3b5e0823f42b71430f60ee0be",
+    "start": 0,
+    "end": 6000,
+    "index": 0
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:38:50.112503+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:39:03.9838493Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes a geometric framework for damage and self-healing in elastomers, where damage creates incompatibility in Euclidean manifold, transforming it into Riemannian.\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Autonomic interfacial self-healing in elastomers enables their reprocessing and recycling, making them valuable for applications such as ballistic resistance, surface coatings, adh\",\n      \"topic\": \"geometry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11546123800,
+    "load_duration": 2822867500,
+    "prompt_eval_count": 1323,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2062540000,
+    "eval_count": 106,
+    "eval_duration": 6644017000
+  },
+  "draft": {
+    "summary": "This excerpt describes a geometric framework for damage and self-healing in elastomers, where damage creates incompatibility in Euclidean manifold, transforming it into Riemannian.",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Autonomic interfacial self-healing in elastomers enables their reprocessing and recycling, making them valuable for applications such as ballistic resistance, surface coatings, adh",
+        "topic": "geometry",
+        "start_character": 264,
+        "end_character": 444,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:39:04.009635+00:00"
+}

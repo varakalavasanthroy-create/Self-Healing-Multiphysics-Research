@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "d73c774986f892fb4cb0d3f05160dd5feab05c4b520484e108a3193e3e2eb82c",
+    "chunk_sha256": "4c45a4eee3790a055ef4b06977601030e1ed540898a79b08d51c13a0abf98d07",
+    "start": 6000,
+    "end": 12000,
+    "index": 1
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:27:54.411086+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:28:05.6423858Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt discusses thermal interdiffusion healing in polymers like PMMA and Diels-Alder (DA) reactions for self-healing materials. It highlights the development of a cohesive z\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The thermal interdiffusion healing method proved to be the most sustainable for thermoplastic materials such that in these materials repeated healing of a crack can be achieved [3]\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11110196100,
+    "load_duration": 2550098500,
+    "prompt_eval_count": 1495,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2261258000,
+    "eval_count": 105,
+    "eval_duration": 6281868000
+  },
+  "draft": {
+    "summary": "This excerpt discusses thermal interdiffusion healing in polymers like PMMA and Diels-Alder (DA) reactions for self-healing materials. It highlights the development of a cohesive z",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The thermal interdiffusion healing method proved to be the most sustainable for thermoplastic materials such that in these materials repeated healing of a crack can be achieved [3]",
+        "topic": "material",
+        "start_character": 6503,
+        "end_character": 6683,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:28:05.667721+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "67977f12d3cffdae775c2ec3de623de703991ab272716ca615cc530ba328b249",
+    "chunk_sha256": "98e737fbab319a05beec59e4cb7cdeabe71963541a25855ac77a28de2ed5f818",
+    "start": 18000,
+    "end": 24000,
+    "index": 3
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:33:51.106439+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:34:02.5296328Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes stiffness degradation in composites due to microcracking and fibre-matrix debonding, which can be repaired via self-healing. It details damage modeling using\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The stiffness degradation can be attributed to microcracking and fibre-matrix de-bonding, both of which can be repaired.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11310750300,
+    "load_duration": 2798139000,
+    "prompt_eval_count": 1623,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2567461000,
+    "eval_count": 95,
+    "eval_duration": 5927543000
+  },
+  "draft": {
+    "summary": "This excerpt describes stiffness degradation in composites due to microcracking and fibre-matrix debonding, which can be repaired via self-healing. It details damage modeling using",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The stiffness degradation can be attributed to microcracking and fibre-matrix de-bonding, both of which can be repaired.",
+        "topic": "material",
+        "start_character": 18011,
+        "end_character": 18131,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:34:02.557893+00:00"
+}

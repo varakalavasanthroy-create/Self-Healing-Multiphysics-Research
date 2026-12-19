@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "96d7277015ea67b2f2a40ea8a2d9408daaba29774dbf40b892d3e88d49f24051",
+    "chunk_sha256": "52c5743c4ed3308b6c75749a2114ced631cb02ec8ab193f8ed4b3ed3c7739c7e",
+    "start": 0,
+    "end": 6000,
+    "index": 0
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:35:56.671951+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:36:09.7581772Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This study uses XFEM and cohesive surface technique to computationally investigate how healed crack length and interfacial cohesive properties affect load capacity and fracture in \",\n  \"excerpts\": [\n    {\n      \"quote\": \"The solidiﬁed healing agent will be debonded from the concrete matrix when the interfacial cohesive properties are less than 25% of the fracture properties of the solidiﬁed healing\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11171364000,
+    "load_duration": 2518875800,
+    "prompt_eval_count": 1526,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2243342000,
+    "eval_count": 106,
+    "eval_duration": 6392030000
+  },
+  "draft": {
+    "summary": "This study uses XFEM and cohesive surface technique to computationally investigate how healed crack length and interfacial cohesive properties affect load capacity and fracture in ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "The solidiﬁed healing agent will be debonded from the concrete matrix when the interfacial cohesive properties are less than 25% of the fracture properties of the solidiﬁed healing",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:36:09.780428+00:00"
+}

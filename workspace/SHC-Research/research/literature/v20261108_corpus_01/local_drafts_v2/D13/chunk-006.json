@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "9f80ba1d63a472fe1fed9ebc70a9c6bcca53f27463945d52bfc1683ca4bd6a7b",
+    "chunk_sha256": "c1de88f93a852cdb00dfb5a1183f4b7a278d208c44e494fda8e16f1aa1bf6cb1",
+    "start": 36000,
+    "end": 42000,
+    "index": 6
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:49:16.106671+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:49:27.6708282Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"The microcapsule/epoxy resin composite effectively inhibits electrical tree propagation and repairs damaged tubules, enabling self-healing of electrical damage with high repair效率 (\",\n  \"excerpts\": [\n    {\n      \"quote\": \"the microcapsule can not only attract the electrical tree and inhibit its propagation, but also repair the tubules of electrical tree effectively\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11451597700,
+    "load_duration": 2876795500,
+    "prompt_eval_count": 1708,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2607094000,
+    "eval_count": 97,
+    "eval_duration": 5952745000
+  },
+  "draft": {
+    "summary": "The microcapsule/epoxy resin composite effectively inhibits electrical tree propagation and repairs damaged tubules, enabling self-healing of electrical damage with high repair效率 (",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "the microcapsule can not only attract the electrical tree and inhibit its propagation, but also repair the tubules of electrical tree effectively",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:49:27.693877+00:00"
+}

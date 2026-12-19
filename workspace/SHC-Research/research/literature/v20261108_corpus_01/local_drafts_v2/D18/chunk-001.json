@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "db1b084c4369a741f65d8b76ad55d43e22060fc7c1b8f70e5a150706ff6d1e18",
+    "chunk_sha256": "61456833eda0f9bb8399259d6d9a0e96b690199c3deca68e7d419485f9204ed3",
+    "start": 6000,
+    "end": 12000,
+    "index": 1
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:24:49.551134+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:25:01.7568557Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Microcapsules of healing agent (DCPD) were produced via freeze-drying or non-solvent addition with diameters ranging from 14 to 386 μm. Catalyst was embedded in wax microspheres (2\",\n  \"excerpts\": [\n    {\n      \"quote\": \"DCPD microcapsules were also included in the outer section (10 wt%, average diameter ¼ 180 mm).\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12095395100,
+    "load_duration": 2823585400,
+    "prompt_eval_count": 1716,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2522751000,
+    "eval_count": 111,
+    "eval_duration": 6737973000
+  },
+  "draft": {
+    "summary": "Microcapsules of healing agent (DCPD) were produced via freeze-drying or non-solvent addition with diameters ranging from 14 to 386 μm. Catalyst was embedded in wax microspheres (2",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "DCPD microcapsules were also included in the outer section (10 wt%, average diameter ¼ 180 mm).",
+        "topic": "material",
+        "start_character": 8237,
+        "end_character": 8332,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:25:01.786542+00:00"
+}

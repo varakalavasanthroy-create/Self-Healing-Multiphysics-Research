@@ -1,0 +1,51 @@
+{
+  "request_id": "96fb0b5d-2cee-4056-9663-fbefc4fba783",
+  "input_sha": "5c5d8e07b534cd4f67fdc99bf089b55b5d2fba4c91256184db3ea93246829fcd",
+  "problem": "Audit the PMMA-shell/DCPD-core epoxy research evidence. Check the corrected cubic geometry and homogeneous elastic verification fixture. Identify missing experimental rupture, wetting, catalyst, fracture recovery and structural-to-fluid handoff evidence. Propose only; never execute, approve material laws, or treat numerical agreement as experimental validation.",
+  "evidence": [
+    {
+      "evidence_id": "MCD_D_CAPSULE_MEAN_V1",
+      "paper_id": "MCDONALD2019",
+      "source_location": "10.1038/s41598-019-54242-7; {'section': 'Methods / Materials', 'page': None, 'figure_table_equation': None, 'passage_id': 'BioC document0 passages[22], offset19762', 'quote': 'average microcapsule diameter was 155\\u2009\u00b5m'}; SHA256 f4988a5fe9f662d4cbd256e74b659bcb4c3dc2b56cd07e4d447bc8b842175fc0",
+      "fact": "UNAPPROVED TARGET TRANSFER. average microcapsule diameter was 155\u2009\u00b5m"
+    },
+    {
+      "evidence_id": "STA_DMF_CORE_FRACTION_V1",
+      "paper_id": "STAJCIC2025",
+      "source_location": "10.3390/coatings15060727; {'section': '2.1 Coaxial Electrospinning', 'page': 'PDF3 (printed3 of11)', 'figure_table_equation': None, 'passage_id': None, 'quote': 'a 90:10 volumetric ratio.'}; SHA256 02d6abaf0e48eeb46c1f203b9afd8830366c128076c9989b216fe74d76420293",
+      "fact": "UNAPPROVED TARGET TRANSFER. a 90:10 volumetric ratio."
+    },
+    {
+      "evidence_id": "MAD_GEL_CROSSOVER_V1",
+      "paper_id": "MADBOULY2025",
+      "source_location": "10.1021/acsomega.5c09864; {'section': '3 Results and Discussion / Real-Time Curing Kinetics of DCPD', 'page': None, 'figure_table_equation': 'XML fig1 caption', 'passage_id': None, 'quote': 'at 19.7 min.'}; SHA256 9f750bf8e890ed0aadbfd568c48e77813bc16538fa62a4ea13f3da6a008ad58a",
+      "fact": "UNAPPROVED TARGET TRANSFER. at 19.7 min."
+    }
+  ],
+  "bundle_sha256": "cf49e9b09bb990d804584b83f7a0ab77ab83dca28fd88a282583784cdaa6df92",
+  "specification_sha256": "d0b00f6ae807d3cb66f601fbd1cbf1ef881abdf1c186ff2beaa78e6b89e457b1",
+  "numeric_manifest_sha256": "d5b90e67df83e7cc738ec70c4b7de2e1ff7e8a880700b0c8f691769e2df3638f",
+  "backend": "qualified_local",
+  "proposals": [
+    {
+      "role": "discovery",
+      "status": "BLOCKED_BEFORE_INFERENCE",
+      "error_category": "RuntimeError",
+      "reason": "Model qualification failed or model identity changed"
+    }
+  ],
+  "stages": {
+    "discovery": "BLOCKED"
+  },
+  "steps": 1,
+  "status": "BLOCKED",
+  "intent": {
+    "allowed": false,
+    "reason": "A local proposal failed/needs review. No automatic inference or solver replay."
+  },
+  "observed_at": "2026-11-08T15:39:14.839933+00:00",
+  "checkpoint_backend": "Local SQLite WAL; synchronous durability",
+  "scientific_validation": "UNVERIFIED",
+  "provider_failover_owner": "Existing OpenClaw routing; no new provider retry loop",
+  "standalone_codex_transfer": "UNSUPPORTED"
+}

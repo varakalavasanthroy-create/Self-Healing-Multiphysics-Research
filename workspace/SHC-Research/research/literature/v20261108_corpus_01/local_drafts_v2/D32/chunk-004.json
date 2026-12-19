@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "149becd50ae19b07edc4c5ff7423984708ac49f1766b6258310d9a140770e17a",
+    "chunk_sha256": "bf1a67b5d3857ba9ca4f6a91ff7b8a98d48139ef6886ef840ef93f818e23b864",
+    "start": 24000,
+    "end": 30000,
+    "index": 4
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:19:40.751717+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:19:52.0133642Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Microcapsule-based self-healing systems' efficiency depends on factors like microcapsule properties, environmental conditions (UV, temperature), and crack geometry. UV radiation de\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Extreme temperatures, UV radiation, moisture, and oxidation can degrade healing agents, alter shell stability, and hinder curing processes\",\n      \"topic\": \"limitations\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11150599300,
+    "load_duration": 2780171200,
+    "prompt_eval_count": 1838,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2732134000,
+    "eval_count": 92,
+    "eval_duration": 5623769000
+  },
+  "draft": {
+    "summary": "Microcapsule-based self-healing systems' efficiency depends on factors like microcapsule properties, environmental conditions (UV, temperature), and crack geometry. UV radiation de",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Extreme temperatures, UV radiation, moisture, and oxidation can degrade healing agents, alter shell stability, and hinder curing processes",
+        "topic": "limitations",
+        "start_character": 24687,
+        "end_character": 24825,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:19:52.037968+00:00"
+}

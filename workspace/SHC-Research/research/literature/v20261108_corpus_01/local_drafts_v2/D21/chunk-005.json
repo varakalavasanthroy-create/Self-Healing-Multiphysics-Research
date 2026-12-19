@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "5e78eeeb78b5e35f9051f403307803435227607297f6e6b1023a02c0f79db415",
+    "chunk_sha256": "db1c5abf01cb54caa1f46ef7bfb6ee369c6b06f5869de68c88da851c8e2fd346",
+    "start": 30000,
+    "end": 36000,
+    "index": 5
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:03:56.710570+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:04:09.7545791Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 36 research references related to self-healing materials, focusing on concrete, polymers, and composites. It includes studies on autogenous healing, microcapsule\",\"excerpts\": [\n    {\n      \"quote\": \"Effect of Autogenous Healing of Concrete Subjected to Periodic Freeze Thaw\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12934141700,
+    "load_duration": 3451973600,
+    "prompt_eval_count": 2505,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3723893000,
+    "eval_count": 87,
+    "eval_duration": 5744483000
+  },
+  "draft": {
+    "summary": "This excerpt lists 36 research references related to self-healing materials, focusing on concrete, polymers, and composites. It includes studies on autogenous healing, microcapsule",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Effect of Autogenous Healing of Concrete Subjected to Periodic Freeze Thaw",
+        "topic": "chemistry",
+        "start_character": 30122,
+        "end_character": 30196,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:04:09.785877+00:00"
+}

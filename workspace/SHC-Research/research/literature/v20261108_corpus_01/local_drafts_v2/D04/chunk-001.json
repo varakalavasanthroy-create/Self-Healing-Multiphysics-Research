@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "96e472f6a954d76c44f6dd8129c12d03c70e247ba5ae381c7637a1d50b31544c",
+    "chunk_sha256": "3d60952af1e2266202129399467d7a4eb357a2a040b3cad957d1389245e12ab1",
+    "start": 6000,
+    "end": 12000,
+    "index": 1
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:35:14.150593+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:35:24.9496713Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"The excerpt discusses the probability-based design of capsule-based self-healing materials, emphasizing the critical role of capsule geometry, distribution, and crack interaction.它\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The amount of embedded capsules is one of the key factors that will affect the self-healing efficiency and the whole performance of matrix.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10664995600,
+    "load_duration": 3112455700,
+    "prompt_eval_count": 1271,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 1974980000,
+    "eval_count": 90,
+    "eval_duration": 5559074000
+  },
+  "draft": {
+    "summary": "The excerpt discusses the probability-based design of capsule-based self-healing materials, emphasizing the critical role of capsule geometry, distribution, and crack interaction.它",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The amount of embedded capsules is one of the key factors that will affect the self-healing efficiency and the whole performance of matrix.",
+        "topic": "material",
+        "start_character": 10327,
+        "end_character": 10466,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:35:24.975893+00:00"
+}

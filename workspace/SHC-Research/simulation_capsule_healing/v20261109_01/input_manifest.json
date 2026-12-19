@@ -1,0 +1,47 @@
+{
+  "execution_id": "capsule_healing_20261109_01",
+  "date_utc": "2026-11-09T04:28:50.704187+00:00",
+  "source_parameter_register_sha256": "5fafb08a07f56122fb7e308d8c8da905270930c2147ee710977b0077820884cd",
+  "material_target": "PMMA shell / DCPD core / epoxy intended; formulation not calibrated",
+  "statuses": {
+    "fracture": "BLOCKED: missing target shell/interface failure law",
+    "capillary": "PROPOSED",
+    "finite_release": "BLOCKED pending capillary verification",
+    "curing": "BLOCKED: target catalyst/kinetics missing",
+    "recovery": "BLOCKED: compatible calibrated healed properties missing"
+  },
+  "benchmark_inputs_SI": {
+    "h": 1e-05,
+    "length": 0.0004,
+    "x0": 0.0001,
+    "rho": 970,
+    "mu": 0.004,
+    "gamma": 0.032,
+    "contact_angle_rad": 1.0471975511965976
+  },
+  "benchmark_evidence": "ASSUMED synthetic numerical fixture, not target DCPD measurements",
+  "geometry_change": "New 400um domain for refinement, no historical input overwritten",
+  "acceptance": {
+    "mass_balance_relative_max": 0.001,
+    "mesh_front_change_max": 0.02,
+    "dt_front_change_max": 0.01,
+    "analytical_front_error_max": 0.05,
+    "minimum_final_advance_m": 2e-05,
+    "comparison_start_s": 5.5e-05
+  },
+  "mesh_family": [
+    [
+      200,
+      4
+    ],
+    [
+      400,
+      8
+    ],
+    [
+      800,
+      16
+    ]
+  ],
+  "no_automatic_retry": true
+}

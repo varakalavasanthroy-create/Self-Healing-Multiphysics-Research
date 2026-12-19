@@ -1,0 +1,110 @@
+{
+  "execution_id": "master14_20261109",
+  "source_pdf_sha256": "182f000f9ed160e14b4fbd39882913719dad1e5d2b7db3083186e4db2e98d104",
+  "source_locations": [
+    "p4Eq4and5",
+    "p7Table1",
+    "p8Table2"
+  ],
+  "source_internal_time_unit_check": "FAILED",
+  "records": [
+    {
+      "BGE_reported_mass_percent": 10,
+      "beta_K_per_min": 5,
+      "peak_temperature_K": 407.3,
+      "energy_J_per_mol": 47590,
+      "printed_A_column_labeled_per_s": 219000.0,
+      "printed_k_no_unit": 0.17,
+      "A_per_s_from_equation4_with_SI_time": 3675.3206475960797,
+      "printed_A_divided_by_computed_SI_A": 59.58663773819069,
+      "A_per_min_from_same_equation": 220519.2388557648,
+      "status": "SOURCE_TIME_UNIT_INCONSISTENCY_REQUIRES_REVIEW"
+    },
+    {
+      "BGE_reported_mass_percent": 10,
+      "beta_K_per_min": 10,
+      "peak_temperature_K": 425.0,
+      "energy_J_per_mol": 47590,
+      "printed_A_column_labeled_per_s": 224000.0,
+      "printed_k_no_unit": 0.32,
+      "A_per_s_from_equation4_with_SI_time": 3758.9191168782195,
+      "printed_A_divided_by_computed_SI_A": 59.591598817383414,
+      "A_per_min_from_same_equation": 225535.14701269317,
+      "status": "SOURCE_TIME_UNIT_INCONSISTENCY_REQUIRES_REVIEW"
+    },
+    {
+      "BGE_reported_mass_percent": 10,
+      "beta_K_per_min": 15,
+      "peak_temperature_K": 436.0,
+      "energy_J_per_mol": 47590,
+      "printed_A_column_labeled_per_s": 227000.0,
+      "printed_k_no_unit": 0.45,
+      "A_per_s_from_equation4_with_SI_time": 3813.4228680843285,
+      "printed_A_divided_by_computed_SI_A": 59.526574380153484,
+      "A_per_min_from_same_equation": 228805.3720850597,
+      "status": "SOURCE_TIME_UNIT_INCONSISTENCY_REQUIRES_REVIEW"
+    },
+    {
+      "BGE_reported_mass_percent": 10,
+      "beta_K_per_min": 20,
+      "peak_temperature_K": 446.1,
+      "energy_J_per_mol": 47590,
+      "printed_A_column_labeled_per_s": 215000.0,
+      "printed_k_no_unit": 0.58,
+      "A_per_s_from_equation4_with_SI_time": 3607.5310794252514,
+      "printed_A_divided_by_computed_SI_A": 59.59754615177248,
+      "A_per_min_from_same_equation": 216451.86476551509,
+      "status": "SOURCE_TIME_UNIT_INCONSISTENCY_REQUIRES_REVIEW"
+    },
+    {
+      "BGE_reported_mass_percent": 17.5,
+      "beta_K_per_min": 5,
+      "peak_temperature_K": 408.5,
+      "energy_J_per_mol": 46730,
+      "printed_A_column_labeled_per_s": 159000.0,
+      "printed_k_no_unit": 0.17,
+      "A_per_s_from_equation4_with_SI_time": 2672.129182436447,
+      "printed_A_divided_by_computed_SI_A": 59.50311124368015,
+      "A_per_min_from_same_equation": 160327.75094618683,
+      "status": "SOURCE_TIME_UNIT_INCONSISTENCY_REQUIRES_REVIEW"
+    },
+    {
+      "BGE_reported_mass_percent": 17.5,
+      "beta_K_per_min": 10,
+      "peak_temperature_K": 425.3,
+      "energy_J_per_mol": 46730,
+      "printed_A_column_labeled_per_s": 170000.0,
+      "printed_k_no_unit": 0.31,
+      "A_per_s_from_equation4_with_SI_time": 2862.3567199917356,
+      "printed_A_divided_by_computed_SI_A": 59.39161908530074,
+      "A_per_min_from_same_equation": 171741.40319950413,
+      "status": "SOURCE_TIME_UNIT_INCONSISTENCY_REQUIRES_REVIEW"
+    },
+    {
+      "BGE_reported_mass_percent": 17.5,
+      "beta_K_per_min": 15,
+      "peak_temperature_K": 438.1,
+      "energy_J_per_mol": 46730,
+      "printed_A_column_labeled_per_s": 164000.0,
+      "printed_k_no_unit": 0.44,
+      "A_per_s_from_equation4_with_SI_time": 2749.710164549258,
+      "printed_A_divided_by_computed_SI_A": 59.642649656089645,
+      "A_per_min_from_same_equation": 164982.60987295548,
+      "status": "SOURCE_TIME_UNIT_INCONSISTENCY_REQUIRES_REVIEW"
+    },
+    {
+      "BGE_reported_mass_percent": 17.5,
+      "beta_K_per_min": 20,
+      "peak_temperature_K": 447.7,
+      "energy_J_per_mol": 46730,
+      "printed_A_column_labeled_per_s": 159000.0,
+      "printed_k_no_unit": 0.56,
+      "A_per_s_from_equation4_with_SI_time": 2666.0260323557136,
+      "printed_A_divided_by_computed_SI_A": 59.63932762483449,
+      "A_per_min_from_same_equation": 159961.5619413428,
+      "status": "SOURCE_TIME_UNIT_INCONSISTENCY_REQUIRES_REVIEW"
+    }
+  ],
+  "target_transfer": "NOT_APPROVED",
+  "interpretation": "Printed A numbers reproduce the per-minute input convention approximately, but the source labels A as1/s. Correcting beta toK/s yields A about60times smaller. This diagnoses a time-base inconsistency; it is not approved DCPD ROMP calibration."
+}

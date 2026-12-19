@@ -1,0 +1,55 @@
+{
+  "role": "matlab",
+  "observed_at": "2026-11-09T03:27:59.812209+00:00",
+  "model": {
+    "name": "qwen3:4b",
+    "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "weight_bytes": 2497293931,
+    "capabilities": [
+      "completion",
+      "tools",
+      "thinking"
+    ],
+    "context_configured": 4096,
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "4.0B",
+      "quantization_level": "Q4_K_M"
+    }
+  },
+  "backend": "NATIVE_OLLAMA_WITH_HERMES_PROPOSAL_CONTRACT",
+  "prompt_sha256": "c0c6b3cd2ddf9d3c818016ca497ba75dfe8fac2d0f20d32d73067c78c41c17e8",
+  "execution_rights": [],
+  "scientific_approval": false,
+  "automatic_retries": 0,
+  "status": "PROPOSAL_SCHEMA_VERIFIED",
+  "proposal": {
+    "role": "matlab",
+    "decision": "REQUIRES_REVIEW",
+    "evidence_ids": [],
+    "gaps": [
+      "No evidence for capsule RVE/core geometry validation against SI units in current evidence set"
+    ],
+    "proposed_next_role": "structural"
+  },
+  "metrics": {
+    "load_duration": 2493114500,
+    "eval_count": 65,
+    "eval_duration": 3658319000,
+    "prompt_eval_count": 1146,
+    "prompt_eval_duration": 1663032000,
+    "done_reason": "stop"
+  },
+  "scope": "Schema-verified local proposal; scientific conclusions remain unreviewed",
+  "profile_role": "matlab",
+  "skill_sha256": {
+    "matlab-design-optimizer": "02082cb13a68f95f62e74a1b7959f3c55181ed8ef633316a76a8ddb6c7b87d09",
+    "vendor/matlab-read-documentation": "37fec3c7357eac2265ba03567c87f621e798e28c40402615fd3d924f26c76bb3"
+  },
+  "mcp_context_sha256": "64012e1ea33c80d3f49aab138a390291c9e3e3d798fa7ac404cee7e836d76c85"
+}

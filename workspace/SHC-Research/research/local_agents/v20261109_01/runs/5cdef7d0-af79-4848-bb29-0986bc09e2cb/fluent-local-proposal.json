@@ -1,0 +1,57 @@
+{
+  "role": "cfd",
+  "observed_at": "2026-11-09T03:28:23.729606+00:00",
+  "model": {
+    "name": "qwen3:4b",
+    "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+    "weight_bytes": 2497293931,
+    "capabilities": [
+      "completion",
+      "tools",
+      "thinking"
+    ],
+    "context_configured": 4096,
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen3",
+      "families": [
+        "qwen3"
+      ],
+      "parameter_size": "4.0B",
+      "quantization_level": "Q4_K_M"
+    }
+  },
+  "backend": "NATIVE_OLLAMA_WITH_HERMES_PROPOSAL_CONTRACT",
+  "prompt_sha256": "99c6f97c2eef9358dd7ded82640163220a8c553a7f35933cff8d8ee0ff30b56c",
+  "execution_rights": [],
+  "scientific_approval": false,
+  "automatic_retries": 0,
+  "status": "PROPOSAL_SCHEMA_VERIFIED",
+  "proposal": {
+    "role": "cfd",
+    "decision": "REQUIRES_REVIEW",
+    "evidence_ids": [],
+    "gaps": [
+      "Missing contact-angle data for capillary flow validation",
+      "No evidence for phase-flux conservation in VOF smoke verification",
+      "Finite capsule handoff not approved without ROMP convergence checks"
+    ],
+    "proposed_next_role": "independent_validation"
+  },
+  "metrics": {
+    "load_duration": 2490196100,
+    "eval_count": 89,
+    "eval_duration": 4939963000,
+    "prompt_eval_count": 1066,
+    "prompt_eval_duration": 1580843000,
+    "done_reason": "stop"
+  },
+  "scope": "Schema-verified local proposal; scientific conclusions remain unreviewed",
+  "profile_role": "fluent",
+  "skill_sha256": {
+    "healing-agent-flow": "04f8cad2d9cbc046f6c1ffac1b31c2011c174215dde5fb2b6649c7945a471f54",
+    "microcapsule-mesh-validator": "ebbb87ec922d181caa3433eb4c1176398f0196f0eed759deca5fc532385e4631"
+  },
+  "mcp_context_sha256": "b4afd6e48ccc8e553424a2fe708af2a17028682b0547d6c8d7249eed69ee7e39"
+}

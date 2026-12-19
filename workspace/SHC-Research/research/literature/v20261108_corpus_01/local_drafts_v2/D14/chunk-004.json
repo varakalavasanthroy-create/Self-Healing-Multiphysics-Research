@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "39934c41968010d2d518cc7671e2d13f9bb4cecae23f489233452682b2a1978f",
+    "chunk_sha256": "1f66517599393067e73fcee1f8c8c9daccaceb55776d52d1ce9821406d206ef9",
+    "start": 24000,
+    "end": 30000,
+    "index": 4
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:50:31.393610+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:50:45.4012311Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Ultrasonic testing assessed repair efficacy in hardened concrete (4000-5000 m/s) vs. water/air. Three conditions: original, damaged, repaired. Flexural/compressive tests evaluated \",\n  \"excerpts\": [\n    {\n      \"quote\": \"Ultrasonic testing, which is more effective in hardened concrete (4000~5000 m/s) compared to water (1480 m/s) or air (350 m/s), was employed to assess the repair efficacy of microc\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 13883191000,
+    "load_duration": 2877715400,
+    "prompt_eval_count": 1744,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2640677000,
+    "eval_count": 135,
+    "eval_duration": 8353505999
+  },
+  "draft": {
+    "summary": "Ultrasonic testing assessed repair efficacy in hardened concrete (4000-5000 m/s) vs. water/air. Three conditions: original, damaged, repaired. Flexural/compressive tests evaluated ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Ultrasonic testing, which is more effective in hardened concrete (4000~5000 m/s) compared to water (1480 m/s) or air (350 m/s), was employed to assess the repair efficacy of microc",
+        "topic": "material",
+        "start_character": 24219,
+        "end_character": 24399,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:50:45.428217+00:00"
+}

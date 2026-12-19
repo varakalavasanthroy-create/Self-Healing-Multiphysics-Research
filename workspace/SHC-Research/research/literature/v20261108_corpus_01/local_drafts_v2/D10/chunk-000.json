@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "cc96511a9d4a1ed679a7bcf90432a06b24708b9417f569489a8dbec424e8de61",
+    "chunk_sha256": "096868603d10ec5b17c5ae6cea49e1f39ef1284dc26a67a63e5529eaa206ce41",
+    "start": 0,
+    "end": 6000,
+    "index": 0
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:46:46.198156+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:46:59.8414747Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes research on polyurethane (PU) reinforced urea-formaldehyde (UF) microcapsules for self-healing materials. The study characterizes mechanical properties of PU\",\n  \"excerpts\": [\n    {\n      \"quote\": \"PU-reinforced shells had a lower modulus but higher ductility in terms of elongation at break, leading to more resistant microcapsules overall.\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11510603600,
+    "load_duration": 2764678400,
+    "prompt_eval_count": 1581,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2411007000,
+    "eval_count": 103,
+    "eval_duration": 6322748000
+  },
+  "draft": {
+    "summary": "This excerpt describes research on polyurethane (PU) reinforced urea-formaldehyde (UF) microcapsules for self-healing materials. The study characterizes mechanical properties of PU",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "PU-reinforced shells had a lower modulus but higher ductility in terms of elongation at break, leading to more resistant microcapsules overall.",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:46:59.865502+00:00"
+}

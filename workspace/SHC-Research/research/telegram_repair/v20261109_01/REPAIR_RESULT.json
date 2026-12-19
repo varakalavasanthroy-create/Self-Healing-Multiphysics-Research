@@ -1,0 +1,20 @@
+{
+  "memory_setting": "agents.entries.<id>.memory.search.provider=none",
+  "affected_agents": [
+    "shc-research",
+    "shc-failover-test"
+  ],
+  "scope": "FTS keyword-only, no cloud embeddings; existing memory files and model routes preserved",
+  "config_runtime_evidence": "Gateway log: config hot reload applied; config source revision15accepted",
+  "receipt_repair": "Cache-miss reconciliation through existing idempotent instruction backend for exact approved research commands only",
+  "tests_passed": 4,
+  "test_scope": "CONTROLLED; no live phone command claimed",
+  "gateway": "RUNNING_VERIFIED_BY_CLAWCTL",
+  "scientific_continuity": {
+    "id": "eba162cc-f6dd-4c63-a8af-8d573b19cf08",
+    "state": "RUNNING",
+    "state_name": "Running",
+    "observed_from": "ACTUAL_PREFECT_API"
+  },
+  "live_phone_test": "WAITING_FOR_OWNER_MESSAGE"
+}

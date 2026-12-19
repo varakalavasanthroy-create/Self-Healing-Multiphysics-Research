@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "5e78eeeb78b5e35f9051f403307803435227607297f6e6b1023a02c0f79db415",
+    "chunk_sha256": "3d20c2e9fbbc644e3e4cd9acc4d5586485b47e1ac25d153e7a249b2accd32e1f",
+    "start": 0,
+    "end": 6000,
+    "index": 0
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:02:54.349847+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:03:06.6445923Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes a self-healing polymer composite developed by embedding microencapsulated healing agents in epoxy that release upon cracking, triggering polymerization with嵌\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The self-healing material under investigation is an epoxy matrix composite, which incorporates a microencapsulated healing agent that is released upon crack intrusion.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10523208800,
+    "load_duration": 2764171500,
+    "prompt_eval_count": 1468,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2122772000,
+    "eval_count": 94,
+    "eval_duration": 5622979000
+  },
+  "draft": {
+    "summary": "This excerpt describes a self-healing polymer composite developed by embedding microencapsulated healing agents in epoxy that release upon cracking, triggering polymerization with嵌",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "The self-healing material under investigation is an epoxy matrix composite, which incorporates a microencapsulated healing agent that is released upon crack intrusion.",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:03:06.671197+00:00"
+}

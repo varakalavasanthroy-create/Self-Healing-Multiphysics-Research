@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "39ac8e4318100c38fa6f6414dcbaff59590a2a82a5c85be9befac143f637a2c9",
+    "chunk_sha256": "37942489f5934a4758ea023d76dd377783a3098c279cc7a69ad40d21ddb617e7",
+    "start": 6000,
+    "end": 12000,
+    "index": 1
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:18:18.763012+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:18:31.3517779Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"CSM indentation tests at 2000 nm depth with 10s hold for creep release, 0.1Pmax thermal drift correction. Mean hardness/modulus from 500-1900nm to avoid size effects. Room temp (25\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The indents were chosen to have the same displacement, in order to enable a better visual comparison.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12488081500,
+    "load_duration": 2815328000,
+    "prompt_eval_count": 1826,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2754865000,
+    "eval_count": 112,
+    "eval_duration": 6907558000
+  },
+  "draft": {
+    "summary": "CSM indentation tests at 2000 nm depth with 10s hold for creep release, 0.1Pmax thermal drift correction. Mean hardness/modulus from 500-1900nm to avoid size effects. Room temp (25",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The indents were chosen to have the same displacement, in order to enable a better visual comparison.",
+        "topic": "material",
+        "start_character": 6975,
+        "end_character": 7076,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:18:31.379125+00:00"
+}

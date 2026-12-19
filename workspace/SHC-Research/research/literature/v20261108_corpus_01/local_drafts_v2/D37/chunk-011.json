@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "d5d87fb8e3e3301ff37a16225eb252ceaff753919c9689a2d03325a9cab91aef",
+    "chunk_sha256": "b64c09cedccf03b2de6d1e6b2c4994eae2c066d5555447c8a93ba837e27aec99",
+    "start": 66000,
+    "end": 67992,
+    "index": 11
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:35:47.156204+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:35:56.6450157Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 11 research references related to composite material modeling, focusing on fracture mechanics, delamination, and damage modeling in laminated composites using FE\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Implementation of the regularized extended finite element method in Abaqus framework for fracture modeling in laminated composites\",\n      \"topic\": \"limitations\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 9357840900,
+    "load_duration": 2801295800,
+    "prompt_eval_count": 816,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 1275308000,
+    "eval_count": 92,
+    "eval_duration": 5275147000
+  },
+  "draft": {
+    "summary": "This excerpt lists 11 research references related to composite material modeling, focusing on fracture mechanics, delamination, and damage modeling in laminated composites using FE",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "Implementation of the regularized extended finite element method in Abaqus framework for fracture modeling in laminated composites",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:35:56.671951+00:00"
+}

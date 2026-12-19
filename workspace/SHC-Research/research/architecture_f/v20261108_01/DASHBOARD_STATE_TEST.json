@@ -1,0 +1,536 @@
+{
+  "observed_at": "2026-11-08T15:48:53.465568+00:00",
+  "jobs": [
+    {
+      "id": "d86b3792-d07e-4dfb-8d55-1c26e28f7706",
+      "input_sha": "d5b90e67df83e7cc738ec70c4b7de2e1ff7e8a880700b0c8f691769e2df3638f",
+      "state": "COMPLETED",
+      "prefect_id": "c055c01e-f951-4537-b264-e9c82036cf5a",
+      "created": "2026-11-08T15:35:45.306764+00:00"
+    },
+    {
+      "id": "914beeba-fe5a-4cf9-b436-bf236b6c42a9",
+      "input_sha": "5241321bed60ed9e8e86e558b1abce273fd143fc96dc6c1456ab2896e3d57596",
+      "state": "FAILED",
+      "prefect_id": "c84c31b5-0ee6-497d-bbfd-c1213d088688",
+      "created": "2026-11-08T15:18:56.819444+00:00"
+    },
+    {
+      "id": "869ea876-6bd0-4b69-9138-6b4cbc7cd2d4",
+      "input_sha": "ee5658e3e3efceed39689317d49307dc5ae20e8ad732372ab3c1a330176c66e1",
+      "state": "FAILED",
+      "prefect_id": "6a424aa5-afb5-425e-8f42-5e222a0b1fca",
+      "created": "2026-11-08T15:17:47.709009+00:00"
+    }
+  ],
+  "events": [
+    {
+      "seq": 43,
+      "case_id": "55e42451-2b33-4843-83d9-18ad1058bd66",
+      "stage": "Prefect.local_analysis",
+      "status": "BLOCKED",
+      "detail": "{\"activity\":\"COMPLETED\",\"pending_review\":true,\"proposal_count\":7,\"solvers_submitted\":false}",
+      "created": "2026-11-08T15:46:25.076318+00:00"
+    },
+    {
+      "seq": 42,
+      "case_id": "55e42451-2b33-4843-83d9-18ad1058bd66",
+      "stage": "graph.review",
+      "status": "BLOCKED",
+      "detail": "{\"activity\":\"AWAITING_APPROVAL\",\"input_sha\":\"c191732ea48c8bbc44acbd69b64e46c6da0bd97e7b11f7eb35dfb3303fad8241\",\"scope\":\"Homogeneous verification only; no material-law adoption\"}",
+      "created": "2026-11-08T15:46:24.925100+00:00"
+    },
+    {
+      "seq": 41,
+      "case_id": "55e42451-2b33-4843-83d9-18ad1058bd66",
+      "stage": "agent.independent_validation",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"COMPLETED\",\"result_status\":\"PROPOSAL_SCHEMA_VERIFIED\",\"scientific_approval\":false}",
+      "created": "2026-11-08T15:46:24.906879+00:00"
+    },
+    {
+      "seq": 40,
+      "case_id": "55e42451-2b33-4843-83d9-18ad1058bd66",
+      "stage": "agent.independent_validation",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"STARTED\",\"backend\":\"qualified_local\"}",
+      "created": "2026-11-08T15:46:15.658956+00:00"
+    },
+    {
+      "seq": 39,
+      "case_id": "55e42451-2b33-4843-83d9-18ad1058bd66",
+      "stage": "agent.cfd",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"COMPLETED\",\"result_status\":\"PROPOSAL_SCHEMA_VERIFIED\",\"scientific_approval\":false}",
+      "created": "2026-11-08T15:46:15.638666+00:00"
+    },
+    {
+      "seq": 38,
+      "case_id": "55e42451-2b33-4843-83d9-18ad1058bd66",
+      "stage": "agent.cfd",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"STARTED\",\"backend\":\"qualified_local\"}",
+      "created": "2026-11-08T15:46:08.057823+00:00"
+    },
+    {
+      "seq": 37,
+      "case_id": "55e42451-2b33-4843-83d9-18ad1058bd66",
+      "stage": "agent.structural",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"COMPLETED\",\"result_status\":\"PROPOSAL_SCHEMA_VERIFIED\",\"scientific_approval\":false}",
+      "created": "2026-11-08T15:46:08.037679+00:00"
+    },
+    {
+      "seq": 36,
+      "case_id": "55e42451-2b33-4843-83d9-18ad1058bd66",
+      "stage": "agent.structural",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"STARTED\",\"backend\":\"qualified_local\"}",
+      "created": "2026-11-08T15:45:56.958996+00:00"
+    },
+    {
+      "seq": 35,
+      "case_id": "55e42451-2b33-4843-83d9-18ad1058bd66",
+      "stage": "agent.matlab",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"COMPLETED\",\"result_status\":\"PROPOSAL_SCHEMA_VERIFIED\",\"scientific_approval\":false}",
+      "created": "2026-11-08T15:45:56.936933+00:00"
+    },
+    {
+      "seq": 34,
+      "case_id": "55e42451-2b33-4843-83d9-18ad1058bd66",
+      "stage": "agent.matlab",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"STARTED\",\"backend\":\"qualified_local\"}",
+      "created": "2026-11-08T15:45:49.241901+00:00"
+    },
+    {
+      "seq": 33,
+      "case_id": "55e42451-2b33-4843-83d9-18ad1058bd66",
+      "stage": "agent.physics",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"COMPLETED\",\"result_status\":\"PROPOSAL_SCHEMA_VERIFIED\",\"scientific_approval\":false}",
+      "created": "2026-11-08T15:45:49.221789+00:00"
+    },
+    {
+      "seq": 32,
+      "case_id": "55e42451-2b33-4843-83d9-18ad1058bd66",
+      "stage": "agent.physics",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"STARTED\",\"backend\":\"qualified_local\"}",
+      "created": "2026-11-08T15:45:40.012366+00:00"
+    },
+    {
+      "seq": 31,
+      "case_id": "55e42451-2b33-4843-83d9-18ad1058bd66",
+      "stage": "agent.paper_analysis",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"COMPLETED\",\"result_status\":\"PROPOSAL_SCHEMA_VERIFIED\",\"scientific_approval\":false}",
+      "created": "2026-11-08T15:45:39.990686+00:00"
+    },
+    {
+      "seq": 30,
+      "case_id": "55e42451-2b33-4843-83d9-18ad1058bd66",
+      "stage": "agent.paper_analysis",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"STARTED\",\"backend\":\"qualified_local\"}",
+      "created": "2026-11-08T15:45:30.423193+00:00"
+    },
+    {
+      "seq": 29,
+      "case_id": "55e42451-2b33-4843-83d9-18ad1058bd66",
+      "stage": "agent.discovery",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"COMPLETED\",\"result_status\":\"PROPOSAL_SCHEMA_VERIFIED\",\"scientific_approval\":false}",
+      "created": "2026-11-08T15:45:30.402110+00:00"
+    },
+    {
+      "seq": 28,
+      "case_id": "55e42451-2b33-4843-83d9-18ad1058bd66",
+      "stage": "agent.discovery",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"STARTED\",\"backend\":\"qualified_local\"}",
+      "created": "2026-11-08T15:45:19.040100+00:00"
+    },
+    {
+      "seq": 27,
+      "case_id": "55e42451-2b33-4843-83d9-18ad1058bd66",
+      "stage": "graph.evidence",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"COMPLETED\",\"source_count\":3,\"source_integrity_verified\":true}",
+      "created": "2026-11-08T15:45:19.010507+00:00"
+    },
+    {
+      "seq": 26,
+      "case_id": "55e42451-2b33-4843-83d9-18ad1058bd66",
+      "stage": "Prefect.local_analysis",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"STARTED\",\"cloud_requests_allowed\":false}",
+      "created": "2026-11-08T15:45:18.132026+00:00"
+    },
+    {
+      "seq": 25,
+      "case_id": "96fb0b5d-2cee-4056-9663-fbefc4fba783",
+      "stage": "Prefect.local_analysis",
+      "status": "BLOCKED",
+      "detail": "{\"activity\":\"COMPLETED\",\"pending_review\":false,\"proposal_count\":1,\"solvers_submitted\":false}",
+      "created": "2026-11-08T15:39:14.921645+00:00"
+    },
+    {
+      "seq": 24,
+      "case_id": "96fb0b5d-2cee-4056-9663-fbefc4fba783",
+      "stage": "agent.discovery",
+      "status": "BLOCKED",
+      "detail": "{\"activity\":\"STOPPED\",\"result_status\":\"BLOCKED_BEFORE_INFERENCE\",\"scientific_approval\":false}",
+      "created": "2026-11-08T15:39:14.836329+00:00"
+    },
+    {
+      "seq": 23,
+      "case_id": "96fb0b5d-2cee-4056-9663-fbefc4fba783",
+      "stage": "agent.discovery",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"STARTED\",\"backend\":\"qualified_local\"}",
+      "created": "2026-11-08T15:39:14.762052+00:00"
+    },
+    {
+      "seq": 22,
+      "case_id": "96fb0b5d-2cee-4056-9663-fbefc4fba783",
+      "stage": "graph.evidence",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"COMPLETED\",\"source_count\":3,\"source_integrity_verified\":true}",
+      "created": "2026-11-08T15:39:14.755216+00:00"
+    },
+    {
+      "seq": 21,
+      "case_id": "96fb0b5d-2cee-4056-9663-fbefc4fba783",
+      "stage": "Prefect.local_analysis",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"STARTED\",\"cloud_requests_allowed\":false}",
+      "created": "2026-11-08T15:39:13.785206+00:00"
+    },
+    {
+      "seq": 20,
+      "case_id": "d86b3792-d07e-4dfb-8d55-1c26e28f7706",
+      "stage": "Fluent_handoff",
+      "status": "BLOCKED",
+      "detail": "{\"reason\":\"No verified rupture opening, wetting/finite release or deformation transfer\"}",
+      "created": "2026-11-08T15:36:54.407935+00:00"
+    },
+    {
+      "seq": 19,
+      "case_id": "d86b3792-d07e-4dfb-8d55-1c26e28f7706",
+      "stage": "physical_validation",
+      "status": "UNVERIFIED",
+      "detail": "{\"reason\":\"No target experiments or heterogeneous liquid-core validation\"}",
+      "created": "2026-11-08T15:36:54.402471+00:00"
+    },
+    {
+      "seq": 18,
+      "case_id": "d86b3792-d07e-4dfb-8d55-1c26e28f7706",
+      "stage": "comparison",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"COMPLETED\",\"gci\":\"NOT_IDENTIFIABLE_FOR_EXACT_AFFINE_PATCH_LIMIT; no fabricated observed order\",\"numerical_passed\":true,\"physical_validation\":\"UNVERIFIED\"}",
+      "created": "2026-11-08T15:36:54.378102+00:00"
+    },
+    {
+      "seq": 17,
+      "case_id": "d86b3792-d07e-4dfb-8d55-1c26e28f7706",
+      "stage": "Mechanical_APDL.mesh_2",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"COMPLETED\",\"rst_extracted\":true,\"source\":\"Actual solver and in-process DPF\"}",
+      "created": "2026-11-08T15:36:53.612584+00:00"
+    },
+    {
+      "seq": 16,
+      "case_id": "d86b3792-d07e-4dfb-8d55-1c26e28f7706",
+      "stage": "Mechanical_APDL.mesh_2",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"STARTED\",\"mesh_level\":2}",
+      "created": "2026-11-08T15:36:18.271049+00:00"
+    },
+    {
+      "seq": 15,
+      "case_id": "d86b3792-d07e-4dfb-8d55-1c26e28f7706",
+      "stage": "Mechanical_APDL.mesh_1",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"COMPLETED\",\"rst_extracted\":true,\"source\":\"Actual solver and in-process DPF\"}",
+      "created": "2026-11-08T15:36:18.261880+00:00"
+    },
+    {
+      "seq": 14,
+      "case_id": "d86b3792-d07e-4dfb-8d55-1c26e28f7706",
+      "stage": "Mechanical_APDL.mesh_1",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"STARTED\",\"mesh_level\":1}",
+      "created": "2026-11-08T15:35:50.586962+00:00"
+    },
+    {
+      "seq": 13,
+      "case_id": "d86b3792-d07e-4dfb-8d55-1c26e28f7706",
+      "stage": "Mechanical_APDL.mesh_0",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"COMPLETED\",\"rst_extracted\":true,\"source\":\"Actual solver and in-process DPF\"}",
+      "created": "2026-11-08T15:35:50.567354+00:00"
+    },
+    {
+      "seq": 12,
+      "case_id": "d86b3792-d07e-4dfb-8d55-1c26e28f7706",
+      "stage": "Mechanical_APDL.mesh_0",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"STARTED\",\"mesh_level\":0}",
+      "created": "2026-11-08T15:35:45.445513+00:00"
+    },
+    {
+      "seq": 11,
+      "case_id": "d86b3792-d07e-4dfb-8d55-1c26e28f7706",
+      "stage": "MATLAB",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"COMPLETED\",\"actual_version\":\"26.1.0.3346908 (R2026a) Update 5\",\"tests\":6}",
+      "created": "2026-11-08T15:35:45.435237+00:00"
+    },
+    {
+      "seq": 10,
+      "case_id": "d86b3792-d07e-4dfb-8d55-1c26e28f7706",
+      "stage": "MATLAB",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"STARTED\"}",
+      "created": "2026-11-08T15:35:45.420084+00:00"
+    },
+    {
+      "seq": 9,
+      "case_id": "d86b3792-d07e-4dfb-8d55-1c26e28f7706",
+      "stage": "paper_evidence",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"COMPLETED\",\"facts\":3,\"papers\":3,\"target_transfer\":\"NOT_APPROVED\"}",
+      "created": "2026-11-08T15:35:45.410884+00:00"
+    },
+    {
+      "seq": 8,
+      "case_id": "914beeba-fe5a-4cf9-b436-bf236b6c42a9",
+      "stage": "proof",
+      "status": "FAILED",
+      "detail": "{\"activity\":\"STOPPED\",\"error_category\":\"RuntimeError\",\"raw_output_preserved\":true}",
+      "created": "2026-11-08T15:25:35.983671+00:00"
+    },
+    {
+      "seq": 7,
+      "case_id": "914beeba-fe5a-4cf9-b436-bf236b6c42a9",
+      "stage": "Mechanical_APDL.mesh_0",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"STARTED\",\"mesh_level\":0}",
+      "created": "2026-11-08T15:19:13.751268+00:00"
+    },
+    {
+      "seq": 6,
+      "case_id": "914beeba-fe5a-4cf9-b436-bf236b6c42a9",
+      "stage": "MATLAB",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"COMPLETED\",\"actual_version\":\"26.1.0.3346908 (R2026a) Update 5\",\"tests\":6}",
+      "created": "2026-11-08T15:19:13.730376+00:00"
+    },
+    {
+      "seq": 5,
+      "case_id": "914beeba-fe5a-4cf9-b436-bf236b6c42a9",
+      "stage": "MATLAB",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"STARTED\"}",
+      "created": "2026-11-08T15:18:56.905224+00:00"
+    },
+    {
+      "seq": 4,
+      "case_id": "914beeba-fe5a-4cf9-b436-bf236b6c42a9",
+      "stage": "paper_evidence",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"COMPLETED\",\"facts\":3,\"papers\":3,\"target_transfer\":\"NOT_APPROVED\"}",
+      "created": "2026-11-08T15:18:56.894634+00:00"
+    },
+    {
+      "seq": 3,
+      "case_id": "869ea876-6bd0-4b69-9138-6b4cbc7cd2d4",
+      "stage": "proof",
+      "status": "FAILED",
+      "detail": "{\"activity\":\"STOPPED\",\"error_category\":\"RuntimeError\",\"raw_output_preserved\":true}",
+      "created": "2026-11-08T15:18:00.481714+00:00"
+    },
+    {
+      "seq": 2,
+      "case_id": "869ea876-6bd0-4b69-9138-6b4cbc7cd2d4",
+      "stage": "MATLAB",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"STARTED\"}",
+      "created": "2026-11-08T15:17:47.845449+00:00"
+    },
+    {
+      "seq": 1,
+      "case_id": "869ea876-6bd0-4b69-9138-6b4cbc7cd2d4",
+      "stage": "paper_evidence",
+      "status": "WORKING",
+      "detail": "{\"activity\":\"COMPLETED\",\"facts\":3,\"papers\":3,\"target_transfer\":\"NOT_APPROVED\"}",
+      "created": "2026-11-08T15:17:47.839928+00:00"
+    }
+  ],
+  "execution_ownership": [
+    {
+      "task_id": "proof:d86b3792-d07e-4dfb-8d55-1c26e28f7706",
+      "owner": "desktop",
+      "state": "COMPLETED",
+      "epoch": 1,
+      "updated": "2026-11-08T15:36:54.397990+00:00"
+    },
+    {
+      "task_id": "proof:914beeba-fe5a-4cf9-b436-bf236b6c42a9",
+      "owner": "desktop",
+      "state": "FAILED",
+      "epoch": 1,
+      "updated": "2026-11-08T15:25:35.975323+00:00"
+    },
+    {
+      "task_id": "proof:869ea876-6bd0-4b69-9138-6b4cbc7cd2d4",
+      "owner": "desktop",
+      "state": "FAILED",
+      "epoch": 1,
+      "updated": "2026-11-08T15:18:00.468672+00:00"
+    }
+  ],
+  "database_boundary": "Local fixed-drive WAL only; API operations, never shared SQLite files",
+  "analyses": [
+    {
+      "request_id": "55e42451-2b33-4843-83d9-18ad1058bd66",
+      "input_sha": "c191732ea48c8bbc44acbd69b64e46c6da0bd97e7b11f7eb35dfb3303fad8241",
+      "status": "BLOCKED",
+      "proposals": 7,
+      "stages": {
+        "discovery": "WORKING",
+        "paper_analysis": "WORKING",
+        "physics": "WORKING",
+        "matlab": "WORKING",
+        "structural": "WORKING",
+        "cfd": "WORKING",
+        "independent_validation": "WORKING"
+      },
+      "pending_review": true,
+      "observed_at": "2026-11-08T15:46:24.929697+00:00"
+    },
+    {
+      "request_id": "96fb0b5d-2cee-4056-9663-fbefc4fba783",
+      "input_sha": "5c5d8e07b534cd4f67fdc99bf089b55b5d2fba4c91256184db3ea93246829fcd",
+      "status": "BLOCKED",
+      "proposals": 1,
+      "stages": {
+        "discovery": "BLOCKED"
+      },
+      "pending_review": false,
+      "observed_at": "2026-11-08T15:39:14.839933+00:00"
+    }
+  ],
+  "numerical_verification": {
+    "case_id": "d86b3792-d07e-4dfb-8d55-1c26e28f7706",
+    "observed_at": "2026-11-08T15:36:54.374593+00:00",
+    "configuration": {
+      "template_id": "cubic_homogeneous_patch_v1",
+      "geometry": {
+        "diameter_m": 0.00018,
+        "shell_thickness_m": 1.8e-06,
+        "capsule_volume_fraction": 0.1
+      },
+      "elastic": {
+        "modulus_pa": 3400000000.0,
+        "poisson_ratio": 0.35,
+        "axial_strain": 0.0001
+      },
+      "units": "SI: m, Pa, N, J",
+      "material_provenance": "SYNTHETIC_HOMOGENEOUS_LIMIT_NOT_TARGET_DCPD",
+      "boundary_condition": "Affine uniform displacement; not heterogeneous periodic homogenization",
+      "physical_validation": "UNVERIFIED"
+    },
+    "matlab_tests_passed": 6,
+    "meshes": [
+      {
+        "level": 0,
+        "nodes": 4247,
+        "elements": 23808,
+        "displacement_relative_error": 1.1697580451357311e-14,
+        "stress_relative_error": 4.9549136387750036e-14,
+        "right_reaction_n": 0.03321668913819395,
+        "reaction_relative_error": 8.002487561498128e-13,
+        "strain_energy_j": 5.191167712871088e-10,
+        "energy_relative_error": 2.326896897386632e-09,
+        "reaction_balance_relative_error": 5.222445466377133e-15,
+        "capsule_volume_geometry_relative_error": 0.01872036163906199,
+        "mesh_capsule_volume_fraction": 0.09812796383609379,
+        "native_volume_relative_error": 2.3407720206591875e-10,
+        "passed": true
+      },
+      {
+        "level": 1,
+        "nodes": 10393,
+        "elements": 58752,
+        "displacement_relative_error": 1.6756233440357785e-14,
+        "stress_relative_error": 8.29339950702232e-14,
+        "right_reaction_n": 0.03321668913819412,
+        "reaction_relative_error": 8.055778266680136e-13,
+        "strain_energy_j": 5.191167708777272e-10,
+        "energy_relative_error": 1.5382850548917304e-09,
+        "reaction_balance_relative_error": 5.431343285032218e-15,
+        "capsule_volume_geometry_relative_error": 0.008401733789732413,
+        "mesh_capsule_volume_fraction": 0.09915982662102675,
+        "native_volume_relative_error": 7.372181753950713e-10,
+        "passed": true
+      },
+      {
+        "level": 2,
+        "nodes": 21533,
+        "elements": 122880,
+        "displacement_relative_error": 7.88319803696291e-14,
+        "stress_relative_error": 2.00236149449184e-13,
+        "right_reaction_n": 0.03321668913819413,
+        "reaction_relative_error": 8.057998712729386e-13,
+        "strain_energy_j": 5.191167700090618e-10,
+        "energy_relative_error": 1.3506740170754483e-10,
+        "reaction_balance_relative_error": 4.97176808399103e-14,
+        "capsule_volume_geometry_relative_error": 0.004742270304384122,
+        "mesh_capsule_volume_fraction": 0.09952577296956157,
+        "native_volume_relative_error": 8.131895157248437e-10,
+        "passed": true
+      }
+    ],
+    "geometry_convergence_passed": true,
+    "passed": true,
+    "classification": "NUMERICAL_PATCH_VERIFICATION_ONLY",
+    "physical_validation": "UNVERIFIED",
+    "gci": "NOT_IDENTIFIABLE_FOR_EXACT_AFFINE_PATCH_LIMIT; no fabricated observed order",
+    "scope": "Cubic capsule-partition geometry and homogeneous elastic solver limit; not a calibrated PMMA/DCPD heterogeneous RVE or Workbench Mechanical GUI proof",
+    "prefect_run_id": "c055c01e-f951-4537-b264-e9c82036cf5a",
+    "evidence": {
+      "papers": 3,
+      "facts": 3,
+      "fact_ids": [
+        "MCD_D_CAPSULE_MEAN_V1",
+        "STA_DMF_CORE_FRACTION_V1",
+        "MAD_GEL_CROSSOVER_V1"
+      ]
+    },
+    "input_manifest_sha256": "8477efe4a12193687a599994b155a5bca28ef305828b70731e9c12876bfa7ce2"
+  },
+  "workers": [
+    {
+      "name": "architecture-f-cubic-elastic-proof",
+      "status": "READY",
+      "last_polled": "2026-11-08T15:48:51.065845Z"
+    },
+    {
+      "name": "architecture-f-local-analysis",
+      "status": "READY",
+      "last_polled": "2026-11-08T15:48:51.065845Z"
+    }
+  ],
+  "local_model": {
+    "name": "qwen3:4b",
+    "qualified": true
+  },
+  "physical_validation": "UNVERIFIED",
+  "rupture_transport_curing_recovery": "BLOCKED_TARGET_EVIDENCE_REQUIRED",
+  "Fluent_handoff": "BLOCKED",
+  "standalone_codex_transfer": "UNSUPPORTED",
+  "view_contract": "Read-only projections of recorded events and actual Prefect/solver results"
+}

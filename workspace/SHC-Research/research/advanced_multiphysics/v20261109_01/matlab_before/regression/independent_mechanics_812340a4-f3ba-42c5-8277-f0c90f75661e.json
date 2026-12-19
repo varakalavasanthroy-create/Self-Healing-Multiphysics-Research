@@ -1,0 +1,127 @@
+{
+  "label": "independent_mechanics",
+  "matlabVersion": "26.1.0.3346908 (R2026a) Update 5",
+  "executedAtUTC": "2026-11-09T15:35:48Z",
+  "total": 16,
+  "passed": 16,
+  "failed": 0,
+  "incomplete": 0,
+  "status": "PASSED",
+  "scientificValidation": "NOT_EXECUTED",
+  "criteria": [
+    {
+      "names": "testIndependentMechanics/testFivePointConstitutiveRecoveryBothPlanes",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.1519387
+    },
+    {
+      "names": "testIndependentMechanics/testActualFieldCircularJIntegral",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.44197960000000003
+    },
+    {
+      "names": "testIndependentMechanics/testFaceJumpsSeparateApertureAndSigns",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0107094
+    },
+    {
+      "names": "testIndependentMechanics/testMTSFromTangentialProjectionOfActualTensor",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.1456081
+    },
+    {
+      "names": "testIndependentMechanics/testModeIIILimitsAndUndecidedPropagation",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0070362
+    },
+    {
+      "names": "testIndependentMechanics/testEnergyFiniteScaleAdversary",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0049695
+    },
+    {
+      "names": "testIndependentMechanics/testHydrostaticScalarEliminationClosedForm",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0423683
+    },
+    {
+      "names": "testIndependentMechanics/testLiquidVolumeFromPhysicalSurfaceDisplacement",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.052830999999999996
+    },
+    {
+      "names": "testIndependentMechanics/testAxisPolesPhiRotationAndRepeatedRemoteEigenvalues",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.010114699999999999
+    },
+    {
+      "names": "testIndependentMechanics/testQuadratureAngularMomentsAndGeometrySimilarity",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0364608
+    },
+    {
+      "names": "testIndependentMechanics/testHazardReferenceVolumeAndPartitionIndependence",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0106074
+    },
+    {
+      "names": "testIndependentMechanics/testHazardInfiniteLogTermsSaturateWithoutNaN",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0055953999999999995
+    },
+    {
+      "names": "testIndependentMechanics/testInverseProbabilityAndIndependentFailureThresholds",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0122721
+    },
+    {
+      "names": "testIndependentMechanics/testPrincipalStrainCanTriggerUnderUniaxialCompression",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0091273999999999991
+    },
+    {
+      "names": "testIndependentMechanics/testBoundaryExtremaMustBeSampledSeparately",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0073044
+    },
+    {
+      "names": "testIndependentMechanics/testZeroLoadAndPureShearNullRoundoff",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0350531
+    }
+  ],
+  "csvPath": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\matlab_before\\regression\\independent_mechanics_812340a4-f3ba-42c5-8277-f0c90f75661e.csv",
+  "jsonPath": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\matlab_before\\regression\\independent_mechanics_812340a4-f3ba-42c5-8277-f0c90f75661e.json"
+}

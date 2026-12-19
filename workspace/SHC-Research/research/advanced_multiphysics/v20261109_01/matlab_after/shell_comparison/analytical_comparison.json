@@ -1,0 +1,121 @@
+{
+  "execution_id": "advanced_multiphysics_v20261109_01",
+  "executed_at_utc": "2026-11-09T15:42:25Z",
+  "matlab_version": "26.1.0.3346908 (R2026a) Update 5",
+  "configuration": {
+    "parameter_status": "Existing uncalibrated verification working points; not measured target-system properties",
+    "outer_radius_m": 2.014E-5,
+    "inner_radius_m": 1.776E-5,
+    "matrix_E_Pa": 3.4E+9,
+    "matrix_nu": 0.35,
+    "shell_E_Pa": 3.12E+9,
+    "shell_nu": 0.37,
+    "core_bulk_Pa": 1.5E+9,
+    "KI_reference_Pa_sqrt_m": 421300,
+    "standoff_m": 0.0002014,
+    "core_initial_absolute_pressure_Pa": [],
+    "core_cavitation_pressure_Pa": [],
+    "domain_factors": [
+      20,
+      40,
+      80
+    ],
+    "shell_layers": [
+      4,
+      8,
+      12
+    ],
+    "matrix_layers": [
+      12,
+      18,
+      24
+    ],
+    "angular_cells": [
+      16,
+      24,
+      32
+    ],
+    "crack_radius_m": 0.001,
+    "crack_refinement_factors": [
+      1,
+      2,
+      3
+    ],
+    "crack_domain_factors": [
+      1,
+      2
+    ],
+    "crack_depth_radius_ratios": [
+      2,
+      4
+    ]
+  },
+  "capsuleComparisons": [
+    {
+      "caseFolder": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\shell_0",
+      "meshLevel": 0,
+      "domainFactor": 40,
+      "shellNodes": 233,
+      "shellElements": 64,
+      "displacementRelativeL2": 0.00033344912259274855,
+      "stressCentroidRelativeRMS": 0.00050558798457483621,
+      "analyticCoreGaugePressure_Pa": -7.3173277472114479E+6,
+      "FECoreGaugePressure_Pa": -7.3200755859691E+6,
+      "pressureRelativeError": 0.0003755248982388453,
+      "closureNormalizedResidual": 4.71823522527611E-16,
+      "FEStressTensorRMS_Pa": 2.0318531176462475E+7,
+      "FEShellDisplacementRMS_m": 3.0955839915411589E-8
+    },
+    {
+      "caseFolder": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\shell_1",
+      "meshLevel": 1,
+      "domainFactor": 40,
+      "shellNodes": 641,
+      "shellElements": 192,
+      "displacementRelativeL2": 6.33470427066652E-5,
+      "stressCentroidRelativeRMS": 0.00017527473421126381,
+      "analyticCoreGaugePressure_Pa": -7.3173277472114479E+6,
+      "FECoreGaugePressure_Pa": -7.317799728892E+6,
+      "pressureRelativeError": 6.4501918850408491E-5,
+      "closureNormalizedResidual": 6.29098030036809E-16,
+      "FEStressTensorRMS_Pa": 2.0313628422097012E+7,
+      "FEShellDisplacementRMS_m": 3.093098718681137E-8
+    },
+    {
+      "caseFolder": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\advanced_multiphysics\\v20261109_01\\mechanical\\shell_2",
+      "meshLevel": 2,
+      "domainFactor": 40,
+      "shellNodes": 1241,
+      "shellElements": 384,
+      "displacementRelativeL2": 2.5716833665329148E-5,
+      "stressCentroidRelativeRMS": 9.7943367485176452E-5,
+      "analyticCoreGaugePressure_Pa": -7.3173277472114479E+6,
+      "FECoreGaugePressure_Pa": -7.3174460599623E+6,
+      "pressureRelativeError": 1.6168846734632481E-5,
+      "closureNormalizedResidual": 3.1454901501840453E-15,
+      "FEStressTensorRMS_Pa": 2.0312967750304203E+7,
+      "FEShellDisplacementRMS_m": 3.0922652356149985E-8
+    }
+  ],
+  "refinement": [
+    {
+      "beforeLevel": 0,
+      "afterLevel": 1,
+      "pressureRelativeChange": 0.00031100291910338655,
+      "displacementRMSRelativeChange": 0.00080348966717803906,
+      "stressRMSRelativeChange": 0.00024135296085900785
+    },
+    {
+      "beforeLevel": 1,
+      "afterLevel": 2,
+      "pressureRelativeChange": 4.8332290638376339E-5,
+      "displacementRMSRelativeChange": 0.00026953802556743949,
+      "stressRMSRelativeChange": 3.2524631601358497E-5
+    }
+  ],
+  "analytical_comparison_gate": true,
+  "mesh_convergence_gate": true,
+  "physical_validation": "NOT_COMPLETED",
+  "rupture_activation_gate": "NOT_EVALUATED",
+  "scope": "Conditional intact, bonded, axisymmetric representative cell; finite-domain approximation to single spherical inclusion. Not periodic RVE, not crack-triggered rupture."
+}

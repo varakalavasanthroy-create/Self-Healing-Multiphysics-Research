@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "schemaVersion": 1,
+  "command": "gateway-service status",
+  "gateway": {
+    "state": "running",
+    "port": 52981,
+    "ownership": {
+      "sandboxId": "iso:eyJ2ZXJzaW9uIjoxLCJhZ2VudFVzZXJOYW1lIjoiWjMtRjkiLCJhcHBJZCI6IlBGTjpPcGVuQ2xhd0ZvdW5kYXRpb24uT3BlbkNsYXdHYXRld2F5X3JmY2JrZTJwNzFzZTIifQ",
+      "agentUserSid": "S-1-5-21-627035054-1549562132-3777703618-1005",
+      "listeners": [
+        {
+          "port": 52981,
+          "processId": 23604,
+          "processStartTimeUtc": "2026-11-09T00:36:00.6753908+05:30",
+          "sequenceNumber": 108520
+        }
+      ]
+    }
+  },
+  "integration": {
+    "kind": "isolated-session",
+    "version": 1
+  },
+  "stateTransfer": {
+    "schemaVersion": 1,
+    "kind": "state-transfer",
+    "requestId": "76b3477b68fa49f0ab1e0c96180bc484",
+    "profileDirectory": "C:\\Users\\Z3-F9",
+    "assets": [],
+    "mappings": [],
+    "requiredSources": [],
+    "warnings": [],
+    "hasState": true,
+    "pending": false,
+    "gatewayStopped": false
+  }
+}

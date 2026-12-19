@@ -1,0 +1,47 @@
+caseName,check,observed,tolerance,passed,unit
+intact_high_threshold,all_outputs_finite,1,1,1,boolean
+intact_high_threshold,irreversible_latch,0,0,1,flag increment
+intact_high_threshold,release_before_latch,0,2.34658344025588e-20,1,m3
+intact_high_threshold,delivery_before_latch,0,2.34658344025588e-20,1,m3
+intact_high_threshold,front_advance_before_latch,0,1e-12,1,m
+intact_high_threshold,reservoir_volume_conservation,4.11659174780533e-26,2.34658344025588e-20,1,m3
+intact_high_threshold,delivery_within_available_supply,0,2.34658344025588e-20,1,m3
+intact_high_threshold,nonnegative_remaining,2.34648344026e-14,-2.34658344025588e-20,1,m3
+intact_high_threshold,filled_volume_vs_aperture_quadrature,0,2.34658344025588e-20,1,m3
+intact_high_threshold,intact_latch_zero,0,0,1,flag
+intact_high_threshold,intact_final_delivery_zero,0,2.34658344025588e-20,1,m3
+rupture_10MPa_synthetic,all_outputs_finite,1,1,1,boolean
+rupture_10MPa_synthetic,irreversible_latch,0,0,1,flag increment
+rupture_10MPa_synthetic,release_before_latch,0,2.34658344025588e-20,1,m3
+rupture_10MPa_synthetic,delivery_before_latch,0,2.34658344025588e-20,1,m3
+rupture_10MPa_synthetic,front_advance_before_latch,0,1e-12,1,m
+rupture_10MPa_synthetic,reservoir_volume_conservation,4.11674951998637e-26,2.34658344025588e-20,1,m3
+rupture_10MPa_synthetic,delivery_within_available_supply,0,2.34658344025588e-20,1,m3
+rupture_10MPa_synthetic,nonnegative_remaining,1.07940052150943e-14,-2.34658344025588e-20,1,m3
+rupture_10MPa_synthetic,filled_volume_vs_aperture_quadrature,1.68816233717297e-28,2.34658344025588e-20,1,m3
+rupture_10MPa_synthetic,rupture_occurs,1,1,1,flag
+rupture_10MPa_synthetic,positive_postrupture_delivery,1.26708291875057e-14,2.34658344025588e-20,1,m3
+rupture_10MPa_synthetic,release_not_before_event,0,-1e-09,1,s
+rupture_10MPa_synthetic,delivery_not_before_event,5.58750141424133e-11,-1e-09,1,s
+rupture_double_density,all_outputs_finite,1,1,1,boolean
+rupture_double_density,irreversible_latch,0,0,1,flag increment
+rupture_double_density,release_before_latch,0,2.34658344025588e-20,1,m3
+rupture_double_density,delivery_before_latch,0,2.34658344025588e-20,1,m3
+rupture_double_density,front_advance_before_latch,0,1e-12,1,m
+rupture_double_density,reservoir_volume_conservation,4.11674951998637e-26,2.34658344025588e-20,1,m3
+rupture_double_density,delivery_within_available_supply,0,2.34658344025588e-20,1,m3
+rupture_double_density,nonnegative_remaining,1.07940052150943e-14,-2.34658344025588e-20,1,m3
+rupture_double_density,filled_volume_vs_aperture_quadrature,1.68816233717297e-28,2.34658344025588e-20,1,m3
+rupture_double_density,rupture_occurs,1,1,1,flag
+rupture_double_density,positive_postrupture_delivery,1.26708291875057e-14,2.34658344025588e-20,1,m3
+rupture_double_density,release_not_before_event,0,-1e-09,1,s
+rupture_double_density,delivery_not_before_event,5.58750141424133e-11,-1e-09,1,s
+density_pair,population_unsaturated,0.0502482886327794,0.9999999999,1,fraction
+density_pair,double_density_doubles_population,0,5.03482886327794e-08,1,fraction
+density_pair,single_capsule_final_unchanged_sigma1_out,0,16.8008725055404,1,output units
+density_pair,single_capsule_final_unchanged_ruptured_out,0,1e-06,1,output units
+density_pair,single_capsule_final_unchanged_Vrelease_out,0,2.34658344025588e-20,1,output units
+density_pair,single_capsule_final_unchanged_Vremaining_out,0,2.34658344025588e-20,1,output units
+density_pair,single_capsule_final_unchanged_L_front_out,0,2.02e-10,1,output units
+density_pair,single_capsule_final_unchanged_Vdelivered_out,0,2.34658344025588e-20,1,output units
+density_pair,single_capsule_final_unchanged_coverage_out,0,1.0001e-06,1,output units

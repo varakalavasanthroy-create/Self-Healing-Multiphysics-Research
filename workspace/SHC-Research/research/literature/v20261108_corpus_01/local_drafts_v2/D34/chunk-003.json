@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "aecb7ae54de81c26072b3d35db3a830e99c4b2f33ac0f9a04820ecdef0be4888",
+    "chunk_sha256": "f3afdb8dce3d498fe88baf7c9848a2a244809a7474e09620a87aa1b6e7c49a9a",
+    "start": 18000,
+    "end": 24000,
+    "index": 3
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:27:04.253126+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:27:17.0154422Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Microcapsule content (6.25-31.25 wt%) in CFRP/PVC composites significantly impacts mode II interfacial fracture toughness (G1c), peaking at 18.75 wt% (0.845 kJ/m²) before declining\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The addition of AFs significantly improved the G1c of the composite sandwich structures.\",\n      \"topic\": \"transport\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12646876700,
+    "load_duration": 2796182000,
+    "prompt_eval_count": 1810,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2719724000,
+    "eval_count": 115,
+    "eval_duration": 7117713000
+  },
+  "draft": {
+    "summary": "Microcapsule content (6.25-31.25 wt%) in CFRP/PVC composites significantly impacts mode II interfacial fracture toughness (G1c), peaking at 18.75 wt% (0.845 kJ/m²) before declining",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The addition of AFs significantly improved the G1c of the composite sandwich structures.",
+        "topic": "transport",
+        "start_character": 18317,
+        "end_character": 18405,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:27:17.038156+00:00"
+}

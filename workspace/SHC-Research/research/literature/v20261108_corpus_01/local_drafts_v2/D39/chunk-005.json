@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "96d7277015ea67b2f2a40ea8a2d9408daaba29774dbf40b892d3e88d49f24051",
+    "chunk_sha256": "e1636aabaae5d57bbb72ff62956863e7dfa8833e78b0431827734027f18aeed7",
+    "start": 30000,
+    "end": 36000,
+    "index": 5
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:36:55.897730+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:37:09.1975139Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt discusses how interfacial cohesive properties (itz) and healed crack length ratios affect the load carrying capacity of self-healing concrete (SHC) specimens. Numerica\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The maximum load carried by the specimen decreased from 702.1 N for itz = 100% to 360.3 N for itz = 25%\",\n      \"topic\": \"limitations\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 13194510800,
+    "load_duration": 2863822300,
+    "prompt_eval_count": 2219,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3352128000,
+    "eval_count": 112,
+    "eval_duration": 6968151000
+  },
+  "draft": {
+    "summary": "This excerpt discusses how interfacial cohesive properties (itz) and healed crack length ratios affect the load carrying capacity of self-healing concrete (SHC) specimens. Numerica",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "The maximum load carried by the specimen decreased from 702.1 N for itz = 100% to 360.3 N for itz = 25%",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:37:09.222929+00:00"
+}

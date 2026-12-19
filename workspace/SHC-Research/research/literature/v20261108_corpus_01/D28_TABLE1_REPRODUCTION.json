@@ -1,0 +1,35 @@
+{
+  "source_sha256": "0ca2326294713ea47e29a720d06e5c538745c1607195d4edfe71648af6c9003b",
+  "source_pdf": "reacquired/D28.pdf",
+  "page": 5,
+  "table": "1; plain epoxy resin row",
+  "visual_review": "EXECUTED_PDF_PAGE_RENDER_INSPECTED",
+  "table_internal_consistency": "FAILED",
+  "comparisons": [
+    {
+      "temperature_C": 25,
+      "table_rate_per_min": 0.005,
+      "rate_from_printed_Z_1_080e5_per_min": 5.0387954531254365e-06,
+      "table_to_computed_ratio": 992.3006493344808
+    },
+    {
+      "temperature_C": 50,
+      "table_rate_per_min": 0.0316,
+      "rate_from_printed_Z_1_080e5_per_min": 3.173774549901887e-05,
+      "table_to_computed_ratio": 995.6598839377823
+    },
+    {
+      "temperature_C": 80,
+      "table_rate_per_min": 0.2039,
+      "rate_from_printed_Z_1_080e5_per_min": 0.00020478777959841932,
+      "table_to_computed_ratio": 995.6648800032882
+    },
+    {
+      "temperature_C": 100,
+      "table_rate_per_min": 0.5987,
+      "rate_from_printed_Z_1_080e5_per_min": 0.0006008831417328299,
+      "table_to_computed_ratio": 996.3667781949514
+    }
+  ],
+  "interpretation": "Approximately1000 discrepancy; record source inconsistency, do not silently replace Z or transfer to target chemistry."
+}

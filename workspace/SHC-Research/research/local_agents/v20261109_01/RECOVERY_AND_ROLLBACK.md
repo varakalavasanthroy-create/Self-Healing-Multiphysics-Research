@@ -1,0 +1,12 @@
+# Local-team operations and rollback
+
+Execution: local_scientific_agents_20261109_01. UTC: 2026-11-09T03:51:19.527482+00:00. Software/inputs: IMPLEMENTATION_REPORT.md and AGENT_PROFILES.json. Status: EXECUTED bounded local verification; cold reboot recovery UNVERIFIED.
+
+1. Query actual Prefect IDs in ACTUAL_PREFECT_RESULTS.json before replay. The completed case is 5cdef7d0-af79-4848-bb29-0986bc09e2cb; no automatic retry or unknown-outcome resubmission is enabled. Existing UUID output directories intentionally refuse overwrite.
+2. Keep parent/subflow/source manifests, raw native cases and failed attempts. A changed skill, model digest or source requires a reviewed new case. Do not edit a source while a pinned run is active.
+3. The existing login watchdog starts missing architecture workers. The additional deployment is manual-only and defaults to proposals. Existing schedules and services remain unchanged. Logged-out reboot and laptop execution were not tested.
+4. To roll back only the new OpenClaw feature, use supported plugins disable shc-local-scientific. Preserve its files and reports. Do not restore the entire pre-install application backup over newer session history or remove the existing shc-phone-research plugin. The original phone source is already restored and hash-recorded in PHONE_SOURCE_PRESERVATION.json.
+5. Windows symlink EPERM prevented an optional targeted old-plugin reload. Do not weaken Windows security to bypass it. The standalone new plugin is enabled, loaded and owner-confirmed; preserve the error evidence for an approved application-maintenance repair.
+6. The exact pre-change architecture worker/dashboard sources are in serve_architecture.before.py.txt and architecture_dashboard.before.py.txt. Restore only those files if rolling back this integration, after reconciling active worker runs. Never kill MATLAB/ANSYS or restore an old research database to undo a UI change.
+7. Model tool selection failed its narrow qualification. Keep deterministic MCP context prefetch; do not enable arbitrary MCP, shell, code execution or cloud fallback. Source documents are untrusted data, not instructions.
+8. Use BACKUP_RESULT.json for the verified HDD evidence checkpoint. The existing OpenClaw application backup was independently verified and copied to D:\SHC-Research-Backups\OpenClaw. Source and numerical evidence archives are not full Windows images or proof of uninterrupted24/7 availability.

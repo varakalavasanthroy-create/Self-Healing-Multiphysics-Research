@@ -1,0 +1,17 @@
+{
+  "execution_id": "agent_execution_20261108_01",
+  "case_id": "5cdef7d0-af79-4848-bb29-0986bc09e2cb",
+  "observed_at": "2026-11-09T03:36:13.336837+00:00",
+  "status": "SOLVED_AWAITING_INDEPENDENT_COMPARISON",
+  "input_mesh_sha256": "8473a90e9ea157f06d09b5673819528ae1183bb72cf4f5ea1c80247a3bca73a0",
+  "scope": "Separate synthetic steady single-phase slit; no capsule release/ROMP/physical validation",
+  "version": "Ansys Fluent 2026 R1",
+  "native_mesh_check_passed": true,
+  "solver_reported_converged": true,
+  "mass_rates": {
+    "inlet": 2.024782275820124e-08,
+    "outlet": -2.024782275820105e-08
+  },
+  "finished_at": "2026-11-09T03:38:22.386296+00:00",
+  "elapsed_seconds": 129.03099999998813
+}

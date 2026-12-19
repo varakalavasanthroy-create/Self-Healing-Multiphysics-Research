@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "28d810ddb13930edc39ec9904db9d7cb5930c52fd0f5312d294c6fd395fefe11",
+    "chunk_sha256": "634945eab95c8c8a4653c338cb39dcf997dc00a36a0aae078b8fb4a095dee29a",
+    "start": 30000,
+    "end": 36000,
+    "index": 5
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:22:58.086305+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:23:10.2173175Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Self-healing concrete methods show limited mechanical strength recovery but prioritize physical fracture closure, permeability reduction, and microstructural assessments for trust.\",\n  \"excerpts\": [\n    {\n      \"quote\": \"For the majority of the self-healing methods in concrete, there is little recovery in the mechanical strength. Therefore, physical fracture closure, improvement in durability, i.e.\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12021650900,
+    "load_duration": 2839951600,
+    "prompt_eval_count": 1999,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2988097000,
+    "eval_count": 99,
+    "eval_duration": 6181667000
+  },
+  "draft": {
+    "summary": "Self-healing concrete methods show limited mechanical strength recovery but prioritize physical fracture closure, permeability reduction, and microstructural assessments for trust.",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "For the majority of the self-healing methods in concrete, there is little recovery in the mechanical strength. Therefore, physical fracture closure, improvement in durability, i.e.",
+        "topic": "mechanics",
+        "start_character": 30011,
+        "end_character": 30191,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:23:10.243128+00:00"
+}

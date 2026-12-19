@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "db1b084c4369a741f65d8b76ad55d43e22060fc7c1b8f70e5a150706ff6d1e18",
+    "chunk_sha256": "25685bd9a27136d2dd371b1582f3b0133f9f0daa5281cdcc9d5346a0fd95ae1f",
+    "start": 30000,
+    "end": 36000,
+    "index": 5
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:25:38.514405+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:25:50.1505465Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Self-healing performance depends on crack volume and microcapsule size; 0.3 mg/cm² healing agent needed for 3mm crack. Microcapsules smaller than 30mm effective with low weight (1.\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The minimum amount of healing agent delivery expected to fill this crack is about 0.3 mg/cm<sup>2</sup>\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11535122600,
+    "load_duration": 2785245700,
+    "prompt_eval_count": 1496,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2223124000,
+    "eval_count": 109,
+    "eval_duration": 6510335000
+  },
+  "draft": {
+    "summary": "Self-healing performance depends on crack volume and microcapsule size; 0.3 mg/cm² healing agent needed for 3mm crack. Microcapsules smaller than 30mm effective with low weight (1.",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "The minimum amount of healing agent delivery expected to fill this crack is about 0.3 mg/cm<sup>2</sup>",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:25:50.173402+00:00"
+}

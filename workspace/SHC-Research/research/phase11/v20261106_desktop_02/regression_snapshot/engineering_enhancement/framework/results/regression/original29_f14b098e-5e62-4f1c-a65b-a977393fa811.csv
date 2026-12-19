@@ -1,0 +1,30 @@
+name,passed,status,detail,elapsed
+units,1,PASS,"17 parameters audited against the SI dictionary",0.086623
+guards,1,PASS,"invalid inputs rejected loudly; closed aperture gives exactly zero flow",0.0176914
+evidence tiers,1,PASS,"6 ambiguous labels refused; 6 tier-F parameters all carry NaN",0.1051359
+geometry,1,PASS,"volume identity residual 0.00e+00; tangent case excluded",0.0060384
+materials,1,PASS,"elastic identities to 0.0e+00; E(T) extrapolation refused; unknown grade phase does not establish liquid flow",0.06575
+Williams field,1,PASS,"crack plane recovers sigma_xx = sigma_yy = p; crack faces traction free",0.0240122
+crack-plane deviator,1,PASS,"sigmaM = 0.900*p, SZZ = -0.200*p; obsolete -0.100*p absent",0.022593
+Navier modes,1,PASS,"all four n = 2 modes satisfy Navier identically (numeric max 0.0e+00)",0.2015865
+Goodier cavity,1,PASS,"cavity surface traction free to 0.00e+00",0.0497887
+three-region limits,1,PASS,"cavity 3.8e-09, homogeneous 2.0e-16, liquid 9.2e-08, continuity 3.4e-16, Legendre 4.2e-16",0.1314604
+C2 benchmarks,1,PASS,"C2 tip 0.4960 MPa, remote -0.4188 MPa",0.009209
+shell stress benchmarks,1,PASS,"16.8009 MPa crack tip, 5.5829 MPa remote",0.2172821
+shell stress reduction,1,PASS,"interpolation 7.68e-08, reduction against exact solver 4.07e-08",1.3889822
+outer traction,1,PASS,"reconstructs as C0 + C2*P2 to 4.20e-16",0.0863432
+Weibull rupture,1,PASS,"band [9.69e-12, 0.2383]; compression carries no failure probability",0.0252833
+Weibull size effect,1,PASS,"larger volume weaker (30.0 MPa), effect milder at high m (92.5 MPa)",0.0037968
+encounter estimator,1,PASS,"Monte Carlo within 1.37 percent of the exact geometric expectation",0.2415018
+transport closed form,1,PASS,"monotone convergence to 1.32e-14 against the closed form",0.6075141
+mass conservation,1,PASS,"residual 1.45e-28; reservoir cutoff fires; large reservoir becomes time-limited",0.1517027
+transport regression,1,PASS,"fill 100.1527 um, partial 1.4036 D",0.2608929
+dimensionless groups,1,PASS,"Re 4.593e-02, Bo 1.223e-05, Ca 1.469e-02, Da 3.457e-07; not gelation-limited",0.1018689
+wetting gates,1,PASS,"non-wetting fluid blocks flow; static angle refused for an advancing front",0.0543303
+population,1,PASS,"mean 40.296 um, CV 0.2499, correlation 0.5892, phi 0.0411",0.3864983
+spatial statistics,1,PASS,"Poisson g(r) = 1.0057; hard core empty inside exclusion; spacing increased",6.2608454
+testMonteCarloChain,0,FAIL,"ERROR: Arrays have incompatible sizes for this operation.",0.9360421
+MATLAB ODE reference,1,PASS,"agrees with the closed form to 8.03e-09; labelled MATLAB ODE REFERENCE, not Simulink",0.4047274
+GO gate logic,1,PASS,"green, red, zero-reference and not-executed cases all classify correctly",0.0597557
+legacy physics scan,1,PASS,"CLEAN - 129 files scanned, no retired physics in active code; 14 documented mentions retained as audit trail",20.8357787
+Simulink twin,0,NOT_EXECUTED,"Simulink comparison not executed; required verification remains incomplete",0.5373204

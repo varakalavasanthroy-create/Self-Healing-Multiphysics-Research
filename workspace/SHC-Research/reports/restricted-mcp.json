@@ -1,0 +1,59 @@
+{
+  "protocol": "2025-11-25",
+  "tools": [
+    "read_research_evidence"
+  ],
+  "schemas": [
+    {
+      "name": "read_research_evidence",
+      "title": "Read Research Evidence",
+      "description": "Read bounded text evidence from docs, reports or materials.",
+      "inputSchema": {
+        "properties": {
+          "path": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "path"
+        ],
+        "type": "object",
+        "additionalProperties": false
+      },
+      "execution": null,
+      "outputSchema": {
+        "properties": {
+          "result": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "result"
+        ],
+        "type": "object",
+        "x-fastmcp-wrap-result": true
+      },
+      "icons": null,
+      "annotations": null,
+      "_meta": {
+        "fastmcp": {
+          "tags": []
+        }
+      }
+    }
+  ],
+  "call": {
+    "_meta": null,
+    "content": [
+      {
+        "type": "text",
+        "text": "Error calling tool 'read_research_evidence': Path not allowlisted",
+        "annotations": null,
+        "_meta": null
+      }
+    ],
+    "structuredContent": null,
+    "isError": true,
+    "resultType": "complete"
+  }
+}

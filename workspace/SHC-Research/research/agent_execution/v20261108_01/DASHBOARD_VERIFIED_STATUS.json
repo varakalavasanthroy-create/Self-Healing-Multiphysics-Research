@@ -1,0 +1,20 @@
+{
+  "observed_at": "2026-11-08T17:45:55.579693+00:00",
+  "authenticated_status": {
+    "case_id": "7f5252d1-d0d7-442f-b6b4-9277ac3211c8",
+    "scope": "Synthetic structural and separate steady Fluent verification; no physical healing validation",
+    "local_roles_recorded": 7,
+    "MATLAB_geometry_tests": 6,
+    "structural_meshes_passed": 3,
+    "Fluent_meshes_passed": 3,
+    "numerical_benchmarks_passed": true,
+    "initial_batch_state": "FAILED",
+    "current_Fluent_completion_state": "COMPLETED_NUMERICAL_VERIFICATION",
+    "prefect": {
+      "job_id": "ef6e735f-c0aa-429c-bc98-4368ece75db6",
+      "state": "COMPLETED",
+      "observed_timestamp": "2026-11-08T17:40:27.488594Z"
+    },
+    "physical_validation": "UNVERIFIED"
+  }
+}

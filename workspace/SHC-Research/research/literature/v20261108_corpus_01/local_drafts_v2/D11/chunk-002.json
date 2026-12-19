@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "441c2e4d31cdc8242a43fcb5a1efa07c0311555df9007a5c0b6a786613da9da1",
+    "chunk_sha256": "3b42381df9374a80c9118c5886c8565289036ec345faa7641291ab3b5405155a",
+    "start": 12000,
+    "end": 18000,
+    "index": 2
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:54:14.691617+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:54:29.928996Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"FTIR and SEM analysis showed PUF microcapsules from four processes had varying agglomeration, particle sizes (42.3–114.8 μm), and pH effects on emulsion stability.\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The peaks of the epoxy group and benzene ring appeared at 912, 831 cm<sup>−1</sup> , and 1248, 1510 cm<sup>−1</sup> , which demonstrated the existence of the epoxy resin.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 15139561700,
+    "load_duration": 3067146100,
+    "prompt_eval_count": 1975,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2952284000,
+    "eval_count": 143,
+    "eval_duration": 9109533000
+  },
+  "draft": {
+    "summary": "FTIR and SEM analysis showed PUF microcapsules from four processes had varying agglomeration, particle sizes (42.3–114.8 μm), and pH effects on emulsion stability.",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The peaks of the epoxy group and benzene ring appeared at 912, 831 cm<sup>−1</sup> , and 1248, 1510 cm<sup>−1</sup> , which demonstrated the existence of the epoxy resin.",
+        "topic": "material",
+        "start_character": 12146,
+        "end_character": 12316,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:54:29.965454+00:00"
+}

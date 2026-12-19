@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "67977f12d3cffdae775c2ec3de623de703991ab272716ca615cc530ba328b249",
+    "chunk_sha256": "c2a7ee4737cc7f82972c9a13b65766e50b7c0251e1b843776402446eab4f0e86",
+    "start": 42000,
+    "end": 48000,
+    "index": 7
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:34:38.668307+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:34:51.8273061Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Microcapsule-loaded composites showed reduced shrinkage during cooling due to healing agent release and cure, improving self-healing efficiency at 10 wt% concentration (23.8%)\",\n  \"excerpts\": [\n    {\n      \"quote\": \"This method of comparison was applied to specimens containing a range of microcapsule concentrations (5–20 wt%), at a damage level of 3.0% additional tensile strain.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 13043651200,
+    "load_duration": 3104593800,
+    "prompt_eval_count": 1887,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2908325000,
+    "eval_count": 110,
+    "eval_duration": 7013801000
+  },
+  "draft": {
+    "summary": "Microcapsule-loaded composites showed reduced shrinkage during cooling due to healing agent release and cure, improving self-healing efficiency at 10 wt% concentration (23.8%)",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "This method of comparison was applied to specimens containing a range of microcapsule concentrations (5–20 wt%), at a damage level of 3.0% additional tensile strain.",
+        "topic": "material",
+        "start_character": 43948,
+        "end_character": 44113,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:34:51.857317+00:00"
+}

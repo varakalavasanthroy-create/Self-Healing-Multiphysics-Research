@@ -1,0 +1,16 @@
+{
+  "execution_id": "master14_20261109",
+  "date": "2026-11-09",
+  "iterations": 0,
+  "status": "FAILED",
+  "input_hashes": {
+    "ten-step.cas.h5": "3a5de70148df269ad72cce6bd26c9ba172e224e14ff6a25c9073236d119d11e5",
+    "ten-step.dat.h5": "7fd9f46e01c2c939352c0b80d205f8d3ce41895c87e109217ae7081695f538d5"
+  },
+  "scope": "Actual native mesh and secondary-phase VOF from synthetic ten-step smoke; not target capsule release or validation",
+  "error_type": "KeyError",
+  "reason": "\"'mesh' has no attribute 'capillary_smoke_mesh'.\\nThe most similar names are: capillary-smoke-mesh\"",
+  "owned_solver_exit_confirmed": true,
+  "source_hashes_unchanged": true,
+  "source_sha256": "2cb0511a02185e26b4d127fbeaa2c49bfac61fa5dcf8a3af083efe783a469c71"
+}

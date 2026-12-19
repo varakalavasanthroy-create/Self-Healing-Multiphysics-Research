@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "b2315257133716d161e7313c0f42fffbd6d0b6e7e0459565f3994183199257af",
+    "chunk_sha256": "60f2651c0d42bdf3c102cbec88155f9d4f6a5d28318371dd656510c163fd2ce4",
+    "start": 18000,
+    "end": 24000,
+    "index": 3
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:02:11.992944+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:02:22.3733914Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes a method for creating self-healing polymers using microcapsules that release healing agents when cracks form, improving material durability in applications.\",\n  \"excerpts\": [\n    {\n      \"quote\": \"cracks autonomically and recover\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10260643300,
+    "load_duration": 2925467400,
+    "prompt_eval_count": 2031,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2938272000,
+    "eval_count": 70,
+    "eval_duration": 4385211000
+  },
+  "draft": {
+    "summary": "This excerpt describes a method for creating self-healing polymers using microcapsules that release healing agents when cracks form, improving material durability in applications.",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "cracks autonomically and recover",
+        "topic": "material",
+        "start_character": 18001,
+        "end_character": 18033,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:02:22.399849+00:00"
+}

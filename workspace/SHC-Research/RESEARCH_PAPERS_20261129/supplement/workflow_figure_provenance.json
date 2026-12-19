@@ -1,0 +1,22 @@
+{
+  "title": "Evidence Traceability for a 240 Case Self Healing Composite Campaign",
+  "markdown": "workflow_manuscript.md",
+  "docx": "workflow_manuscript.docx",
+  "markdown_sha256": "45eb1ed79f628eca27dfe2963cf4729d85647ac013459e9437d980bbaa7fde74",
+  "figures": [
+    {
+      "figure": 1,
+      "source": "../microcapsule_geometry_library/comparisons/twelve_designs.png",
+      "caption": "Twelve legacy CAD configurations from the existing parametric library. The views document the study geometry choices and illustrate repeat capsule families. They do not show fracture or hydraulic connection in a solved case.",
+      "bytes": 571343,
+      "sha256": "dbfc1dbdf6e9c22f5739ef78fe1a85be1d9cf8f6f6b89bbdfd8b951678f03328"
+    },
+    {
+      "figure": 2,
+      "source": "figures/candidate_execution_matrix.png",
+      "caption": "Structural execution across the 240 source-pinned case identities. Each loading block contains crack definitions C01 through C05. The four filled cells identify conditional executions of G01 C01, one for each nominal loading mode. The plot counts executions and has no qualification colors.",
+      "bytes": 100308,
+      "sha256": "4a120160c37909486d6fb41043e469a8768b46455e268eab945f3620413ffa0f"
+    }
+  ]
+}

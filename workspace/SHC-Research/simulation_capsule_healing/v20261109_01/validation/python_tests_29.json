@@ -1,0 +1,10 @@
+{
+  "date_utc": "2026-11-09T07:41:00.501224+00:00",
+  "command": ".venv/Scripts/python.exe -m pytest tests/test_rve_geometry.py tests/test_capillary_screen.py tests/test_healing_benchmark.py -q",
+  "observed_result": "29 passed in 0.48s",
+  "tests_sources_sha256": {
+    "tests\\test_rve_geometry.py": "b718743a5e13622a73a86e0f1f42dc4730b16e44de5f2eff761705a09a109a7c",
+    "tests\\test_capillary_screen.py": "cc48927ac981e9b99742c4d96331f34245ebb380ae68357e52491ea748dd4f74",
+    "tests\\test_healing_benchmark.py": "c02c073d48a784822e2e5be21689d9194e0f811d0e45ae9b97abb2b2e2825826"
+  }
+}

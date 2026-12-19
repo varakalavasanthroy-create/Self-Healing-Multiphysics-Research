@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "ea3396bb635bd8fd9dc7c4793f1d52d1b46e5001b91860a32ee5bbb7d53f3e46",
+    "chunk_sha256": "f92f0ac0678614565b3ec8db137f80457a9f3c2a1ea6cbde77c4ad90ec9dfd24",
+    "start": 48000,
+    "end": 54000,
+    "index": 8
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:40:25.436552+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:40:38.9000502Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 44 references related to self-healing materials, fracture mechanics, and damage modeling in polymers and elastomers, with a focus on theoretical frameworks, case\",\n  \"excerpts\": [\n    {\n      \"quote\": \"To derive the relationship between _M_ , the resistive modulus and the fracture toughness _Gc_ we adopt the process of enforcing Γ-convergence on the surface energy density Ψ _Rd_\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 13358882400,
+    "load_duration": 2800926800,
+    "prompt_eval_count": 2187,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3386536000,
+    "eval_count": 111,
+    "eval_duration": 7156034000
+  },
+  "draft": {
+    "summary": "This excerpt lists 44 references related to self-healing materials, fracture mechanics, and damage modeling in polymers and elastomers, with a focus on theoretical frameworks, case",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "To derive the relationship between _M_ , the resistive modulus and the fracture toughness _Gc_ we adopt the process of enforcing Γ-convergence on the surface energy density Ψ _Rd_",
+        "topic": "material",
+        "start_character": 53633,
+        "end_character": 53812,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:40:38.927025+00:00"
+}

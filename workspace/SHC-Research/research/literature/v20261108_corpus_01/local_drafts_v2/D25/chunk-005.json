@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "21fa26652151dc1951ba13b49834c443a956941a867952b85f4ce313a1214e43",
+    "chunk_sha256": "7803a97188831cd16d9536986d7a19cba2330c732561b15297351dca0ee1b167",
+    "start": 30000,
+    "end": 36000,
+    "index": 5
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:10:49.112258+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:11:01.7401136Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Fluid transport in microcracks governed by capillary forces and surface tension, modeled via Young-Laplace and Lucas-Washburn equations. Healing agents polymerize, altering fluid- \",\n  \"excerpts\": [\n    {\n      \"quote\": \"The flow dynamics through the micro-crack channel are governed by the Lucas-Washburn equation (derived from the Hagen-Poiseuille equation for one-dimensional pressure-driven visc  \",\n      \"topic\": \"limitations\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12520933500,
+    "load_duration": 3120049100,
+    "prompt_eval_count": 1656,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2478310000,
+    "eval_count": 110,
+    "eval_duration": 6900892000
+  },
+  "draft": {
+    "summary": "Fluid transport in microcracks governed by capillary forces and surface tension, modeled via Young-Laplace and Lucas-Washburn equations. Healing agents polymerize, altering fluid- ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "The flow dynamics through the micro-crack channel are governed by the Lucas-Washburn equation (derived from the Hagen-Poiseuille equation for one-dimensional pressure-driven visc  ",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:11:01.776362+00:00"
+}

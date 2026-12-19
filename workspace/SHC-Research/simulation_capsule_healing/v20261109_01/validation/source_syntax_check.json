@@ -1,0 +1,31 @@
+{
+  "execution_id": "capsule_healing_20261109_01",
+  "date": "2026-11-09",
+  "software": "Python3.12.14",
+  "files_compiled": [
+    "scripts\\backup_healing_packet.py",
+    "scripts\\compare_healing_run.py",
+    "scripts\\encode_healing_video.py",
+    "scripts\\extract_healing_residuals.py",
+    "scripts\\healing_dashboard.py",
+    "scripts\\plot_healing_comparison.py",
+    "scripts\\postprocess_healing_campaign.py",
+    "scripts\\render_healing_fields.py",
+    "scripts\\render_healing_structural.py",
+    "scripts\\run_finite_healing_flow.py",
+    "scripts\\run_finite_healing_native.py",
+    "scripts\\run_healing_flow.py",
+    "scripts\\run_healing_matlab.py",
+    "scripts\\run_healing_native.py",
+    "scripts\\run_healing_refinement.py",
+    "scripts\\run_healing_refinement_v2.py",
+    "scripts\\run_healing_refinement_v3.py",
+    "scripts\\verify_healing_restart.py",
+    "shc\\healing_benchmark.py",
+    "shc\\healing_status.py",
+    "shc\\healing_gates.py",
+    "shc\\finite_capsule_mesh.py"
+  ],
+  "passed": true,
+  "note": "Compilation is not native solver execution; proposed finite adapter remains untested"
+}

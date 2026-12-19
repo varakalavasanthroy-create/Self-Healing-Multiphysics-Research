@@ -1,0 +1,58 @@
+{
+  "execution_id": "efff5620-6ca7-4e6a-899a-8c7d7d7391d8",
+  "software": "matplotlib 3.11.2",
+  "source_configuration": {
+    "parameter_status": "Existing uncalibrated verification working points; not measured target-system properties",
+    "outer_radius_m": 2.014e-05,
+    "inner_radius_m": 1.776e-05,
+    "matrix_E_Pa": 3400000000.0,
+    "matrix_nu": 0.35,
+    "shell_E_Pa": 3120000000.0,
+    "shell_nu": 0.37,
+    "core_bulk_Pa": 1500000000.0,
+    "KI_reference_Pa_sqrt_m": 421300,
+    "standoff_m": 0.0002014,
+    "core_initial_absolute_pressure_Pa": [],
+    "core_cavitation_pressure_Pa": [],
+    "domain_factors": [
+      20,
+      40,
+      80
+    ],
+    "shell_layers": [
+      4,
+      8,
+      12
+    ],
+    "matrix_layers": [
+      12,
+      18,
+      24
+    ],
+    "angular_cells": [
+      16,
+      24,
+      32
+    ],
+    "crack_radius_m": 0.001,
+    "crack_refinement_factors": [
+      1,
+      2,
+      3
+    ],
+    "crack_domain_factors": [
+      1,
+      2
+    ],
+    "crack_depth_radius_ratios": [
+      2,
+      4
+    ]
+  },
+  "source_manifest_sha256": "b69a0d0ab2950446b669b70633429f3b6b2eabcbcf5378d4d51c3c73dd86e0ac",
+  "scope": "Actual solver mesh and numerical comparisons, not physical rupture or healing images",
+  "figures": {
+    "actual_ansys_mesh.png": "77d9251f197dcbb2f1cc205cb0644cc1821dcb218f6f4fbe96d3f9fe042bdc97",
+    "analytical_ansys_convergence.png": "ae679263c2ff0157a6a9b1277a49370d0cc220338249aea33a5c0c790e9c303c"
+  }
+}

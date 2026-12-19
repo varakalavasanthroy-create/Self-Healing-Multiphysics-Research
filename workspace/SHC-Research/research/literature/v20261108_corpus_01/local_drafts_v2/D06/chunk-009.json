@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "ea3396bb635bd8fd9dc7c4793f1d52d1b46e5001b91860a32ee5bbb7d53f3e46",
+    "chunk_sha256": "ea3cf802df5155caa79da096efa841e30ab18aabe8747c73b4758fd9bc10636a",
+    "start": 54000,
+    "end": 54556,
+    "index": 9
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:40:38.927025+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:40:48.3247041Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Equation (49) simplified to one dimension shows fracture toughness Gc approaches MlR as lR- approaches zero, with boundary conditions D=1 at X=0 and D=0 at infinity.\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Gc = MlR . 18 18 18 18\",\n      \"topic\": \"limitations\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 9285329800,
+    "load_duration": 3112047500,
+    "prompt_eval_count": 314,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 567821000,
+    "eval_count": 98,
+    "eval_duration": 5601202000
+  },
+  "draft": {
+    "summary": "Equation (49) simplified to one dimension shows fracture toughness Gc approaches MlR as lR- approaches zero, with boundary conditions D=1 at X=0 and D=0 at infinity.",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "Gc = MlR . 18 18 18 18",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:40:48.349983+00:00"
+}

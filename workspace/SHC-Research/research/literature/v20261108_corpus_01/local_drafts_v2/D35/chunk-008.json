@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "d73c774986f892fb4cb0d3f05160dd5feab05c4b520484e108a3193e3e2eb82c",
+    "chunk_sha256": "6327f6095e3735b96ad7e55a91a84dd78ca10986f7e1ed38eb108c2a49013d8d",
+    "start": 48000,
+    "end": 54000,
+    "index": 8
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:29:17.754248+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:29:30.4687399Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes how instantaneous healing in a material model reduces damage during unloading, shown through traction-separation curves and effective damage variable changes\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The same case is simulated again but with consideration of healing. As mentioned earlier, healing is triggered when d 6 d<sup>th</sup> . Fig. 13(a) illustrates that the materialrec\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12588751400,
+    "load_duration": 2798763900,
+    "prompt_eval_count": 2108,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3177564000,
+    "eval_count": 106,
+    "eval_duration": 6602343000
+  },
+  "draft": {
+    "summary": "This excerpt describes how instantaneous healing in a material model reduces damage during unloading, shown through traction-separation curves and effective damage variable changes",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "The same case is simulated again but with consideration of healing. As mentioned earlier, healing is triggered when d 6 d<sup>th</sup> . Fig. 13(a) illustrates that the materialrec",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:29:30.492600+00:00"
+}

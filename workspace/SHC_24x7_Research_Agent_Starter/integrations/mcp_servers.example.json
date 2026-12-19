@@ -1,0 +1,11 @@
+{
+  "notes": "Configuration inventory only: no server is installed, exposed, or invoked by this file.",
+  "servers": {
+    "matlab": {"enabled": false, "transport": "stdio", "official_docs": "https://github.com/matlab/matlab-mcp-server", "purpose": "Interactive MATLAB authoring and diagnostics; use vetted batch scripts for unattended sweeps."},
+    "pymechanical": {"enabled": false, "transport": "stdio", "official_docs": "https://github.com/ansys/pymechanical-mcp", "purpose": "Interactive structural diagnostics, with license/approval controls."},
+    "pyfluent": {"enabled": false, "transport": "stdio", "official_docs": "https://github.com/ansys/pyfluent-mcp", "purpose": "Interactive CFD diagnostics, not uncontrolled solver loops."},
+    "zotero": {"enabled": false, "transport": "stdio", "official_docs": "https://github.com/54yyyu/zotero-mcp", "purpose": "Read source papers and metadata; preserve DOI/page provenance."},
+    "docling": {"enabled": false, "transport": "stdio", "official_docs": "https://github.com/docling-project/docling-mcp", "purpose": "Parse scientific PDFs and tables; check all critical equations against originals."},
+    "github": {"enabled": false, "transport": "stdio", "official_docs": "https://github.com/github/github-mcp-server", "purpose": "Versioning and issues, only with approved credentials."}
+  }
+}

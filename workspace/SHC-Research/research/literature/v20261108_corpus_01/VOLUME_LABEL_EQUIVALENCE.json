@@ -1,0 +1,19 @@
+{
+  "status": "VERIFIED_STATIC_SOURCE_EQUIVALENCE",
+  "checks": [
+    {
+      "source": "research/literature/v20261108_corpus_01/matlab/literatureSupplyBaseline.m",
+      "only_change_is_unit_accurate_field_name": true
+    },
+    {
+      "source": "research/literature/v20261108_corpus_01/matlab/runLiteratureSupplyBaseline.m",
+      "only_change_is_unit_accurate_field_name": true
+    },
+    {
+      "source": "research/literature/v20261108_corpus_01/matlab/testLiteratureSupplyBaseline.m",
+      "only_change_is_unit_accurate_field_name": true
+    }
+  ],
+  "previous_tested_case": "13aeb4e5-3c71-4050-bdbf-ac0f8c9015f8",
+  "new_execution_pending_resource": true
+}

@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "28d810ddb13930edc39ec9904db9d7cb5930c52fd0f5312d294c6fd395fefe11",
+    "chunk_sha256": "b3e8280970e467d062e30169914ae8661d32ceaa3e82262ea7f38194bf932972",
+    "start": 78000,
+    "end": 84000,
+    "index": 13
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:24:29.937873+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:24:40.1218239Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Microcapsules in concrete self-healing systems require robust shells to withstand mixing stresses and ensure timely healing material release upon cracks. Shell thickness, shape, ad\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Microcapsules alter the characteristics of both moist and hardened concrete because they are external elements introduced in the host matrix.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10088839600,
+    "load_duration": 2842590400,
+    "prompt_eval_count": 1311,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 1966618000,
+    "eval_count": 89,
+    "eval_duration": 5264110000
+  },
+  "draft": {
+    "summary": "Microcapsules in concrete self-healing systems require robust shells to withstand mixing stresses and ensure timely healing material release upon cracks. Shell thickness, shape, ad",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Microcapsules alter the characteristics of both moist and hardened concrete because they are external elements introduced in the host matrix.",
+        "topic": "material",
+        "start_character": 78530,
+        "end_character": 78671,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:24:40.161116+00:00"
+}

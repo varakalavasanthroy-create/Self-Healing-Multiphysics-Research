@@ -1,0 +1,399 @@
+{
+  "execution_id": "v20261109_01",
+  "observed_utc": "2026-11-09T19:31:51.307195+00:00",
+  "physical_validation": "NOT_ESTABLISHED",
+  "historical_baseline_files_unchanged": 355,
+  "initial_snapshot": {
+    "files": 56,
+    "unchanged": 54,
+    "intentional_changes": [
+      "scripts/phone_dashboard.py",
+      "scripts/run_healing_native.py"
+    ],
+    "backup_hashes_match": true
+  },
+  "fracture_cases": [
+    {
+      "case": "crack_I_0",
+      "hashes_match": true,
+      "matlab_python_agree": true,
+      "max_absolute_reduction_difference": 1.5959455978986625e-16,
+      "warnings": 490
+    },
+    {
+      "case": "crack_I_1",
+      "hashes_match": true,
+      "matlab_python_agree": true,
+      "max_absolute_reduction_difference": 5.820766091346741e-11,
+      "warnings": 2122
+    },
+    {
+      "case": "crack_I_2",
+      "hashes_match": true,
+      "matlab_python_agree": true,
+      "max_absolute_reduction_difference": 7.105427357601002e-15,
+      "warnings": 7114
+    },
+    {
+      "case": "crack_II_0",
+      "hashes_match": true,
+      "matlab_python_agree": true,
+      "max_absolute_reduction_difference": 1.5612511283791264e-16,
+      "warnings": 490
+    },
+    {
+      "case": "crack_II_1",
+      "hashes_match": true,
+      "matlab_python_agree": true,
+      "max_absolute_reduction_difference": 1.5525775109992423e-16,
+      "warnings": 2122
+    },
+    {
+      "case": "crack_II_2",
+      "hashes_match": true,
+      "matlab_python_agree": true,
+      "max_absolute_reduction_difference": 1.5569143196891844e-16,
+      "warnings": 7114
+    },
+    {
+      "case": "crack_III_0",
+      "hashes_match": true,
+      "matlab_python_agree": true,
+      "max_absolute_reduction_difference": 0.0,
+      "warnings": 490
+    },
+    {
+      "case": "crack_III_1",
+      "hashes_match": true,
+      "matlab_python_agree": true,
+      "max_absolute_reduction_difference": 5.820766091346741e-11,
+      "warnings": 2122
+    },
+    {
+      "case": "crack_III_2",
+      "hashes_match": true,
+      "matlab_python_agree": true,
+      "max_absolute_reduction_difference": 5.820766091346741e-11,
+      "warnings": 7114
+    },
+    {
+      "case": "crack_I_II_1",
+      "hashes_match": true,
+      "matlab_python_agree": true,
+      "max_absolute_reduction_difference": 5.820766091346741e-11,
+      "warnings": 2122
+    },
+    {
+      "case": "crack_I_III_1",
+      "hashes_match": true,
+      "matlab_python_agree": true,
+      "max_absolute_reduction_difference": 5.820766091346741e-11,
+      "warnings": 2122
+    },
+    {
+      "case": "crack_II_III_1",
+      "hashes_match": true,
+      "matlab_python_agree": true,
+      "max_absolute_reduction_difference": 5.820766091346741e-11,
+      "warnings": 2122
+    },
+    {
+      "case": "crack_I_II_III_1",
+      "hashes_match": true,
+      "matlab_python_agree": true,
+      "max_absolute_reduction_difference": 5.820766091346741e-11,
+      "warnings": 2122
+    }
+  ],
+  "shell_cases": [
+    {
+      "level": 0,
+      "hashes_match": true,
+      "warnings": 1
+    },
+    {
+      "level": 1,
+      "hashes_match": true,
+      "warnings": 1
+    },
+    {
+      "level": 2,
+      "hashes_match": true,
+      "warnings": 1
+    }
+  ],
+  "matlab_tests": {
+    "framework": {
+      "total": 51,
+      "passed": 51,
+      "failed": 0,
+      "incomplete": 0
+    },
+    "independent_mechanics": {
+      "total": 16,
+      "passed": 16,
+      "failed": 0,
+      "incomplete": 0
+    },
+    "weibull_inference": {
+      "total": 6,
+      "passed": 6,
+      "failed": 0,
+      "incomplete": 0
+    },
+    "phase12_18": {
+      "total": 11,
+      "passed": 11,
+      "failed": 0,
+      "incomplete": 0
+    },
+    "portable_kernel_checks": {
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "incomplete": 0
+    }
+  },
+  "matlab_tests_excluded": [
+    "testDesignOptimization/testNormalizedMapAndPhysicalFeasibility",
+    "testDesignOptimization/testGridIncumbentAndObjectiveArePreserved"
+  ],
+  "matlab_version": "26.1.0.3346908 (R2026a) Update 5",
+  "prefect": [
+    {
+      "label": "structural",
+      "id": "d27ca6f3-a9eb-4de7-83c3-5874f71a8a39",
+      "state": "COMPLETED",
+      "name": "burgundy-porcupine"
+    },
+    {
+      "label": "restart",
+      "id": "6a94d97b-8e93-454b-af1a-3b7305cc654f",
+      "state": "COMPLETED",
+      "name": "rampant-locust"
+    },
+    {
+      "label": "production_guard_smoke",
+      "id": "7fbf47ca-5354-4d23-a1e3-9e5d1e2dd2ce",
+      "state": "COMPLETED",
+      "name": "large-alligator"
+    },
+    {
+      "label": "video_encoding",
+      "id": "67234762-2cb2-4302-958b-f96162d3d063",
+      "state": "COMPLETED",
+      "name": "rainbow-lorikeet"
+    },
+    {
+      "label": "failed_refinement",
+      "id": "e57b011e-6e18-4ae5-8401-6a25a6a5bcbb",
+      "state": "FAILED",
+      "name": "pistachio-petrel"
+    }
+  ],
+  "restart_checkpoint_unchanged": true,
+  "guard_smoke": {
+    "status": "EXECUTED_PENDING_COMPARISON",
+    "steps_completed": 20,
+    "time_s": 2e-07,
+    "source_snapshot_sha256_unchanged": true
+  },
+  "invalid_fine_snapshot_count": 2,
+  "figures": [
+    {
+      "figure_id": "S07_crack_mode_stresses",
+      "source_hashes_match": true,
+      "png_dimensions": [
+        4232,
+        1274
+      ],
+      "exports": {
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S07_crack_mode_stresses.png": "697930d5d380e242ccdfdf580f9954b8b635c5f477a521372c291dc8629cbf02",
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S07_crack_mode_stresses.svg": "a30645f279ed5cceb41fc92ccf6774cb0256143d91490f68dc59cd601c4f5aed",
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S07_crack_mode_stresses.tiff": "78007544306624f020de73263046759f6b4c4d2fcd13fdb143af52f18c310cac"
+      }
+    },
+    {
+      "figure_id": "S15_structural_refinement",
+      "source_hashes_match": true,
+      "png_dimensions": [
+        2134,
+        1534
+      ],
+      "exports": {
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S15_structural_refinement.png": "bf0ae71b56297e0a9e2e507863f09d00d858c1c4e9c2e0a664cfa7035d2e6d41",
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S15_structural_refinement.svg": "bf9333b4f1532bd656d9e4fc70ba87eda45cb0020de5c1ce4b3913ab9aa95388",
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S15_structural_refinement.tiff": "6934e2a916e9012dc42383831838ef240bba6f97801ab03369086f2e459cdbfc"
+      }
+    },
+    {
+      "figure_id": "S12_K_and_J_comparison",
+      "source_hashes_match": true,
+      "png_dimensions": [
+        3334,
+        1354
+      ],
+      "exports": {
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S12_K_and_J_comparison.png": "2d69455f7d71059a906209b38d82013a38e4136807771b1db682106a71e99429",
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S12_K_and_J_comparison.svg": "2dba0715a07d9e8806981b748080bc93be32f8d7b67c821966184c5985a21d41",
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S12_K_and_J_comparison.tiff": "eee53f8e07a2cf0e43d67af9329a1fdcab4066aa1dfb650ae58290fd578061f2"
+      }
+    },
+    {
+      "figure_id": "S02_S03_S06_intact_shell",
+      "source_hashes_match": true,
+      "png_dimensions": [
+        4232,
+        1425
+      ],
+      "exports": {
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S02_S03_S06_intact_shell.png": "f11c6a99b844225f423f75bea5df030691616e952fcf4194a0064d7e5ce1e2e8",
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S02_S03_S06_intact_shell.svg": "5a715e92c9cff3b7f0c625a34fe0dcabce31bafc70f0060ae04275d5b373d7de",
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S02_S03_S06_intact_shell.tiff": "2f8295be2150d0c2bd050a6035b523f5859af8103abcaa59f19e3532b8a1d544"
+      }
+    },
+    {
+      "figure_id": "S05_intact_stress",
+      "source_hashes_match": true,
+      "png_dimensions": [
+        1787,
+        1534
+      ],
+      "exports": {
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S05_intact_stress.png": "eb7be116b52de4a1fc9bfe02979510cacf0487a7da5c3b822f963df3b127449c",
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S05_intact_stress.svg": "89fea227b1884557e32bad18b0026f6c6957505dbeec430663df846c0ba81283",
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S05_intact_stress.tiff": "5c06e3b268b52386ad9cd5cfebfd2f3880fca04f293ef3a2379fa7bfc660c7cc"
+      }
+    },
+    {
+      "figure_id": "F03_native_volume_fraction",
+      "source_hashes_match": true,
+      "png_dimensions": [
+        3028,
+        1834
+      ],
+      "exports": {
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F03_native_volume_fraction.png": "47e60568c8e7cec7ffe914e2ab2af9453cd7f1d2fd23a6a27ce029fe67f9fd78",
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F03_native_volume_fraction.svg": "22ae8a2548d86746e6e500d33feabaf8192413f77a261a2652edfabb69f79925",
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F03_native_volume_fraction.tiff": "11cc04fff4a7b53454aade252b3cc54f107433391bac58d40e326811ef61b8d6"
+      }
+    },
+    {
+      "figure_id": "F04_velocity",
+      "source_hashes_match": true,
+      "png_dimensions": [
+        3028,
+        934
+      ],
+      "exports": {
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F04_velocity.png": "cb354a4ffdf59731c080832930102664424f63ba59de608898696fe6c7385cfc",
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F04_velocity.svg": "6a08386c3dc359bcc6ed10ab730de43bbec4abbf7ac1f70ac6fef722cc3a9c62",
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F04_velocity.tiff": "bf0238a92ca8668b2ee05eb06259a6a9418e24efd5bac5d1b7ff7237bd8402ed"
+      }
+    },
+    {
+      "figure_id": "F05_pressure",
+      "source_hashes_match": true,
+      "png_dimensions": [
+        3028,
+        934
+      ],
+      "exports": {
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F05_pressure.png": "0111372f679e0a127c619d201dfbb94a33a8c87d03b4e79818e231e3465b696b",
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F05_pressure.svg": "0fa146b22d07cd7f298ba33761f6eef2f4ad89b68fc62317e06302f493d912d6",
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F05_pressure.tiff": "72935391d472bc79770a553f5432f346f344f2d6a33c4215828687b95d21dce4"
+      }
+    },
+    {
+      "figure_id": "F06_F07_F10_front_and_filling",
+      "source_hashes_match": true,
+      "png_dimensions": [
+        3334,
+        1384
+      ],
+      "exports": {
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F06_F07_F10_front_and_filling.png": "6a431bf20f16be37afc214f8a3b2e30accec8c60279032285ba37c44a6274f02",
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F06_F07_F10_front_and_filling.svg": "982e9bdb1b3c9afc6cf2bc33d5308ed85eab30f9e47449e496de2e6e0f0e4b80",
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F06_F07_F10_front_and_filling.tiff": "50f0fed9b0daff426741a7c6ed5fc5b5d706f3f9125890859755aa7ba63e31ad"
+      }
+    },
+    {
+      "figure_id": "F15_F16_refinement_and_balance",
+      "source_hashes_match": true,
+      "png_dimensions": [
+        3034,
+        1354
+      ],
+      "exports": {
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F15_F16_refinement_and_balance.png": "98f16e5646235624fb230ca65a86c4f897409e4ecceb4acee2d52343271f799a",
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F15_F16_refinement_and_balance.svg": "8191f2e57cec2f1f22bd0e3ef297d2e51bbb9d432fcdba99e00e84f8455158e1",
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\F15_F16_refinement_and_balance.tiff": "28730c5b25bfc50212b0434985ea556899912fed31968b5b2bc6ef2ec1457436"
+      }
+    },
+    {
+      "figure_id": "structural_and_fluent_overview",
+      "source_hashes_match": true,
+      "png_dimensions": [
+        3634,
+        1370
+      ],
+      "exports": {
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\structural_and_fluent_overview.png": "3528c96a5eb68b14aa550bdfb363d019e6a7944242c2eacbe1cdd471bbe74886",
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\structural_and_fluent_overview.svg": "19adcde15b95abcc9aade39e03d0ac1a1f34a6a0792bc72c5b71ace5f143498a",
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\structural_and_fluent_overview.tiff": "e4ab317cbca9fcc6d671cdbc4aa496dfa4daf865d65b396f8dba981d41b89a1a"
+      }
+    },
+    {
+      "figure_id": "S03_crack_tip_mesh",
+      "source_hashes_match": true,
+      "png_dimensions": [
+        2953,
+        1474
+      ],
+      "exports": {
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S03_crack_tip_mesh.png": "e781820abfc6388fe1c5ef96487144cf2dfa77e509fb946d5ad1aa317b99df20",
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S03_crack_tip_mesh.svg": "47f27b3772e00ed0cc631f5fd6a17cdacf42185e0e4128a68df2d6ce4f106721",
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S03_crack_tip_mesh.tiff": "2a867402e74cd3c62a46efefad4fe61405a4f78234735b1a0fa28e82fe428b75"
+      }
+    },
+    {
+      "figure_id": "S04_boundary_displacements",
+      "source_hashes_match": true,
+      "png_dimensions": [
+        3979,
+        1442
+      ],
+      "exports": {
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S04_boundary_displacements.png": "62db4f336ec169c3fbb97c39517fbad755add602cb93c707296b4ea7d84ed9e0",
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S04_boundary_displacements.svg": "36188ad122d07451b85f1cc5a5f5c5062be61bc55268424fc79922e2cf868e51",
+        "research\\advanced_multiphysics\\v20261109_01\\figures_v2\\S04_boundary_displacements.tiff": "42c7edb5dfe61d1a9980c6805cef9885a7866533387b047be18f0c28bf797239"
+      }
+    }
+  ],
+  "animation": {
+    "execution_id": "capsule_healing_20261109_01",
+    "date": "09-Nov-2026 19:24:42",
+    "matlab": "26.1.0.3346908 (R2026a) Update 5",
+    "input_frames": 51,
+    "decoded_frames": 51,
+    "width": 1920,
+    "height": 1080,
+    "frame_rate": 4,
+    "playback_duration_s": 12.75,
+    "passed": true,
+    "classification": "ACTUAL_NATIVE_FIELDS_SYNTHETIC_FIXTURE_NOT_CAPSULE_RELEASE",
+    "frame_source_hashes_match": true,
+    "mp4_sha256": "8207bee7840d253183fa2fcd57787492ccbc0641155b9e86c0f7005befd22efc",
+    "gif_sha256": "1c4477378c1eb4eb909387bfe5fddfc416a7e7e0abc6fca088060cf1cee8c3a6"
+  },
+  "dashboard": {
+    "status": "PASSED",
+    "exceptions": [],
+    "dataframes": 2,
+    "warnings": 1,
+    "scope": "Executed Streamlit component with real local files and Prefect API; phone rendering/private connection not tested"
+  },
+  "active_engineering_processes": [],
+  "available_ram_GiB": 8.183719635009766,
+  "scope": "Artifact integrity and independent reductions verified; advanced target fracture/chemistry not validated; CFD refinement failed"
+}

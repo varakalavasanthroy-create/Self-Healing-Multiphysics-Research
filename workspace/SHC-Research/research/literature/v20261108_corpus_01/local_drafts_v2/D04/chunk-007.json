@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "96e472f6a954d76c44f6dd8129c12d03c70e247ba5ae381c7637a1d50b31544c",
+    "chunk_sha256": "1e4327ed1577a98a15db8ad2c6b34960ac2b82135e3cf7bd17b5af260ed77d1c",
+    "start": 42000,
+    "end": 48000,
+    "index": 7
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:36:20.647954+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:36:33.0380001Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This paper uses elementary mathematics to model capsule contents in self-healing materials like cement, with simulation algorithms verifying probability results. Assumptions of non\", \"excerpts\": [\n    {\n      \"quote\": \"this paper is elementary and intuitive and requires less advanced mathematics theory in comparisons to deal with the similar issues via integral geometry theory\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12285408000,
+    "load_duration": 3138090500,
+    "prompt_eval_count": 2085,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3276659000,
+    "eval_count": 88,
+    "eval_duration": 5852971000
+  },
+  "draft": {
+    "summary": "This paper uses elementary mathematics to model capsule contents in self-healing materials like cement, with simulation algorithms verifying probability results. Assumptions of non",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "this paper is elementary and intuitive and requires less advanced mathematics theory in comparisons to deal with the similar issues via integral geometry theory",
+        "topic": "material",
+        "start_character": 42000,
+        "end_character": 42160,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:36:33.074203+00:00"
+}

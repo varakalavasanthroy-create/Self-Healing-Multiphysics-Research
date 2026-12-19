@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "225fbaa6f9fe53a7f0186ea9ee74dc4131f7223dd734d931d2589cbac254c385",
+    "chunk_sha256": "eb3c1250f46b0c485f304e10903084538e3263cf859ad6181c95d8599ef8fcf8",
+    "start": 24000,
+    "end": 30000,
+    "index": 4
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:57:50.981581+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:58:02.764376Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt discusses incorporating high toughness acrylamide (DMAM) into TEGDMA healing agents to enhance polymer network properties. It shows that DMAM concentration up to 60 wt\",\n  \"excerpts\": [\n    {\n      \"quote\": \"This is mainly related to the fact that this strategy is compatible with the current traditional techniques employed to design and manufacture dental polymers for clinical use.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11666999500,
+    "load_duration": 3145005600,
+    "prompt_eval_count": 1454,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2196627000,
+    "eval_count": 102,
+    "eval_duration": 6307234000
+  },
+  "draft": {
+    "summary": "This excerpt discusses incorporating high toughness acrylamide (DMAM) into TEGDMA healing agents to enhance polymer network properties. It shows that DMAM concentration up to 60 wt",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "This is mainly related to the fact that this strategy is compatible with the current traditional techniques employed to design and manufacture dental polymers for clinical use.",
+        "topic": "material",
+        "start_character": 24046,
+        "end_character": 24222,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:58:02.799341+00:00"
+}

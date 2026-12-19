@@ -1,0 +1,119 @@
+21:33:44.824 | INFO    | Flow run 'rich-bird' - Beginning flow run 'rich-bird' for flow 'shc-architecture-f-existing-matlab-regression'
+21:33:44.828 | INFO    | Flow run 'rich-bird' - View at http://127.0.0.1:4200/runs/flow-run/7ce6c0e5-7077-46b8-8537-cb57a9e4b162
+21:34:06.417 | ERROR   | Task run 'architecture_matlab_regressions-507' - Task run failed with exception: RuntimeError('MATLAB batch failed (1); inspect C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\architecture_f\\v20261108_01\\regressions\\22661fef-152a-4bac-9225-bb4a30a87f23')
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1058, in run_context
+    yield self
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1755, in run_task_sync
+    engine.call_task_fn(txn)
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1075, in call_task_fn
+    result = call_with_parameters(self.task.fn, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\utilities\callables\__init__.py", line 404, in call_with_parameters
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\scripts\run_architecture_matlab_regression.py", line 19, in architecture_matlab_regressions
+    matlab_batch(f"addpath('{q(BASE/'adapters')}');runArchitectureFRegressions('{q(ROOT)}','{q(folder/'results')}');",folder)
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\workflows\evidence_research.py", line 84, in matlab_batch
+    if code:raise RuntimeError(f'MATLAB batch failed ({code}); inspect {folder}')
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: MATLAB batch failed (1); inspect C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\research\architecture_f\v20261108_01\regressions\22661fef-152a-4bac-9225-bb4a30a87f23
+21:34:06.422 | ERROR   | Task run 'architecture_matlab_regressions-507' - Finished in state Failed('Task run encountered an exception RuntimeError: MATLAB batch failed (1); inspect C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\architecture_f\\v20261108_01\\regressions\\22661fef-152a-4bac-9225-bb4a30a87f23')
+21:34:06.842 | ERROR   | Flow run 'rich-bird' - Encountered exception during execution: RuntimeError('MATLAB batch failed (1); inspect C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\architecture_f\\v20261108_01\\regressions\\22661fef-152a-4bac-9225-bb4a30a87f23')
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flow_engine.py", line 1339, in run_context
+    yield self
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flow_engine.py", line 2133, in run_flow_sync
+    engine.call_flow_fn()
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flow_engine.py", line 1361, in call_flow_fn
+    result = call_with_parameters(self.flow.fn, self.parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\utilities\callables\__init__.py", line 404, in call_with_parameters
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\scripts\run_architecture_matlab_regression.py", line 27, in regression
+    def regression():return architecture_matlab_regressions()
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\tasks.py", line 1240, in __call__
+    return run_task(
+           ^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1988, in run_task
+    return run_task_sync(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1758, in run_task_sync
+    return engine.state if return_type == "state" else engine.result()
+                                                       ^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 622, in result
+    raise self._raised
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1058, in run_context
+    yield self
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1755, in run_task_sync
+    engine.call_task_fn(txn)
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1075, in call_task_fn
+    result = call_with_parameters(self.task.fn, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\utilities\callables\__init__.py", line 404, in call_with_parameters
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\scripts\run_architecture_matlab_regression.py", line 19, in architecture_matlab_regressions
+    matlab_batch(f"addpath('{q(BASE/'adapters')}');runArchitectureFRegressions('{q(ROOT)}','{q(folder/'results')}');",folder)
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\workflows\evidence_research.py", line 84, in matlab_batch
+    if code:raise RuntimeError(f'MATLAB batch failed ({code}); inspect {folder}')
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: MATLAB batch failed (1); inspect C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\research\architecture_f\v20261108_01\regressions\22661fef-152a-4bac-9225-bb4a30a87f23
+21:34:06.895 | INFO    | Flow run 'rich-bird' - Finished in state Failed('Flow run encountered an exception: RuntimeError: MATLAB batch failed (1); inspect C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\architecture_f\\v20261108_01\\regressions\\22661fef-152a-4bac-9225-bb4a30a87f23')
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\scripts\run_architecture_matlab_regression.py", line 29, in <module>
+    if __name__=='__main__':regression()
+                            ^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flows.py", line 1887, in __call__
+    return run_flow(
+           ^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flow_engine.py", line 2290, in run_flow
+    ret_val = run_flow_sync(**kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flow_engine.py", line 2135, in run_flow_sync
+    return engine.state if return_type == "state" else engine.result()
+                                                       ^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flow_engine.py", line 788, in result
+    raise self._raised
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flow_engine.py", line 1339, in run_context
+    yield self
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flow_engine.py", line 2133, in run_flow_sync
+    engine.call_flow_fn()
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flow_engine.py", line 1361, in call_flow_fn
+    result = call_with_parameters(self.flow.fn, self.parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\utilities\callables\__init__.py", line 404, in call_with_parameters
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\scripts\run_architecture_matlab_regression.py", line 27, in regression
+    def regression():return architecture_matlab_regressions()
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\tasks.py", line 1240, in __call__
+    return run_task(
+           ^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1988, in run_task
+    return run_task_sync(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1758, in run_task_sync
+    return engine.state if return_type == "state" else engine.result()
+                                                       ^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 622, in result
+    raise self._raised
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1058, in run_context
+    yield self
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1755, in run_task_sync
+    engine.call_task_fn(txn)
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\task_engine.py", line 1075, in call_task_fn
+    result = call_with_parameters(self.task.fn, parameters)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\utilities\callables\__init__.py", line 404, in call_with_parameters
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\scripts\run_architecture_matlab_regression.py", line 19, in architecture_matlab_regressions
+    matlab_batch(f"addpath('{q(BASE/'adapters')}');runArchitectureFRegressions('{q(ROOT)}','{q(folder/'results')}');",folder)
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\workflows\evidence_research.py", line 84, in matlab_batch
+    if code:raise RuntimeError(f'MATLAB batch failed ({code}); inspect {folder}')
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: MATLAB batch failed (1); inspect C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\research\architecture_f\v20261108_01\regressions\22661fef-152a-4bac-9225-bb4a30a87f23

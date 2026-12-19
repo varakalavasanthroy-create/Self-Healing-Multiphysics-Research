@@ -1,0 +1,75 @@
+{
+  "execution_id": "5cdef7d0-af79-4848-bb29-0986bc09e2cb",
+  "date_utc": "09-Nov-2026 03:29:59",
+  "matlab_version": "26.1.0.3346908 (R2026a) Update 5",
+  "matlab_release": "2026a",
+  "configuration": {
+    "template_id": "cubic_homogeneous_patch_v1",
+    "geometry": {
+      "diameter_m": 0.00018,
+      "shell_thickness_m": 1.8E-6,
+      "capsule_volume_fraction": 0.1
+    },
+    "elastic": {
+      "modulus_pa": 3.4E+9,
+      "poisson_ratio": 0.35,
+      "axial_strain": 0.0001
+    },
+    "units": "SI: m, Pa, N, J",
+    "material_provenance": "SYNTHETIC_HOMOGENEOUS_LIMIT_NOT_TARGET_DCPD",
+    "boundary_condition": "Affine uniform displacement; not heterogeneous periodic homogenization",
+    "physical_validation": "UNVERIFIED",
+    "case_id": "5cdef7d0-af79-4848-bb29-0986bc09e2cb"
+  },
+  "geometry": {
+    "cell_side_m": 0.00031256382472068283,
+    "outer_radius_m": 9E-5,
+    "inner_radius_m": 8.82E-5,
+    "capsule_volume_m3": 3.0536280592892793E-12,
+    "core_volume_m3": 2.8740503003785955E-12,
+    "shell_volume_m3": 1.7957775891068394E-13,
+    "cell_volume_m3": 3.0536280592892829E-11,
+    "recovered_capsule_volume_fraction": 0.099999999999999881
+  },
+  "expected": {
+    "strain": [
+      [
+        0.0001,
+        0,
+        0
+      ],
+      [
+        0,
+        -3.5E-5,
+        0
+      ],
+      [
+        0,
+        0,
+        -3.5E-5
+      ]
+    ],
+    "stress_pa": [
+      [
+        340000,
+        0,
+        0
+      ],
+      [
+        0,
+        2.9103830456733704E-11,
+        0
+      ],
+      [
+        0,
+        0,
+        2.9103830456733704E-11
+      ]
+    ],
+    "reaction_right_x_n": 0.033216689138167388,
+    "strain_energy_j": 5.1911677007917809E-10
+  },
+  "tests_passed": 6,
+  "tests_total": 6,
+  "scope": "Homogeneous elastic patch limit on capsule-partitioned cube. Synthetic numerical verification, not PMMA/DCPD calibration or physical validation."
+}

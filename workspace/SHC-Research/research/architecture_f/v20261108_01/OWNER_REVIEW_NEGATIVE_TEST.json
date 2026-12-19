@@ -1,0 +1,17 @@
+{
+  "execution_id": "architecture_f_20261108_01",
+  "observed_at": "2026-11-08T16:41:46.188002+00:00",
+  "records": [
+    {
+      "test": "Wrong hash",
+      "actual_http_status": 403
+    },
+    {
+      "test": "Unsupported target-law approval",
+      "actual_http_status": 400
+    }
+  ],
+  "decision_count_before": 0,
+  "decision_count_after": 0,
+  "no_approval_or_model_call_performed": true
+}

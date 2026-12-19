@@ -1,0 +1,20 @@
+{
+  "source": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\simulation_capsule_healing\\v20261109_01\\fluent\\common_fine_03",
+  "reason": "Native solve stopped advancing after divergence; later requested-step fields are invalid. Preserve originals, exclude from scientific exports.",
+  "rejected_history_rows": [
+    {
+      "step": 10880,
+      "expected_time_s": 0.00016999999999999999,
+      "observed_time_s": 0.000169859375,
+      "liquid_volume_per_depth_m2": 1.090067460283658e-09
+    },
+    {
+      "step": 11520,
+      "expected_time_s": 0.00017999999999999998,
+      "observed_time_s": 0.000169875,
+      "liquid_volume_per_depth_m2": 0.0
+    }
+  ],
+  "fine_run_validation": "FAILED",
+  "earlier_steps": "Time-consistent only; not independently numerically verified"
+}

@@ -1,0 +1,18 @@
+{
+  "template_id": "cubic_homogeneous_patch_v1",
+  "geometry": {
+    "diameter_m": 0.00018,
+    "shell_thickness_m": 1.8e-06,
+    "capsule_volume_fraction": 0.1
+  },
+  "elastic": {
+    "modulus_pa": 3400000000.0,
+    "poisson_ratio": 0.35,
+    "axial_strain": 0.0001
+  },
+  "units": "SI: m, Pa, N, J",
+  "material_provenance": "SYNTHETIC_HOMOGENEOUS_LIMIT_NOT_TARGET_DCPD",
+  "boundary_condition": "Affine uniform displacement; not heterogeneous periodic homogenization",
+  "physical_validation": "UNVERIFIED",
+  "case_id": "d86b3792-d07e-4dfb-8d55-1c26e28f7706"
+}

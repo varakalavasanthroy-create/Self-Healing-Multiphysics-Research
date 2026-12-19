@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "aecb7ae54de81c26072b3d35db3a830e99c4b2f33ac0f9a04820ecdef0be4888",
+    "chunk_sha256": "3f94fc233543e2bbc5f079e80b2a8f637fdd9bb95cbac03606c0a965f33e3c07",
+    "start": 30000,
+    "end": 32328,
+    "index": 5
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:27:30.261452+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:27:40.8057283Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 46 references from a research document, each with authors, journal names, publication years, volumes, and page numbers. The references cover various materials, a\",\n  \"excerpts\": [\n    {\n      \"quote\": \"2021, 310, 125303.  \",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10421513100,
+    "load_duration": 2762452900,
+    "prompt_eval_count": 1496,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2248945000,
+    "eval_count": 89,
+    "eval_duration": 5405016000
+  },
+  "draft": {
+    "summary": "This excerpt lists 46 references from a research document, each with authors, journal names, publication years, volumes, and page numbers. The references cover various materials, a",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "2021, 310, 125303.  ",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:27:40.829822+00:00"
+}

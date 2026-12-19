@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "96e472f6a954d76c44f6dd8129c12d03c70e247ba5ae381c7637a1d50b31544c",
+    "chunk_sha256": "1d29aaccf942afa9f137994ea5159047038791752bea08f72820c22c5d051b30",
+    "start": 24000,
+    "end": 30000,
+    "index": 4
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:35:47.224373+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:35:58.1605355Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes the calculation of hitting probabilities for needle-like capsules intersecting with various crack patterns (parallelogram and triangular grids) and convex n-\",\n  \"excerpts\": [\n    {\n      \"quote\": \"A test needle-like capsule intersection with a triangular crack.\",\n      \"topic\": \"transport\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10812075000,
+    "load_duration": 2838343400,
+    "prompt_eval_count": 1984,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3019341000,
+    "eval_count": 77,
+    "eval_duration": 4937057000
+  },
+  "draft": {
+    "summary": "This excerpt describes the calculation of hitting probabilities for needle-like capsules intersecting with various crack patterns (parallelogram and triangular grids) and convex n-",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "A test needle-like capsule intersection with a triangular crack.",
+        "topic": "transport",
+        "start_character": 24656,
+        "end_character": 24720,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:35:58.183403+00:00"
+}

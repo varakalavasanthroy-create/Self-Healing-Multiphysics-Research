@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "execution_id": "openalex-59b1ac601d41468e9143b8c321269597",
+  "created_utc": "2026-11-07T19:22:24.802775+00:00",
+  "software_version": "Python 3.12.14",
+  "source": "openalex",
+  "topic": "capsule_mechanics",
+  "public_query": "PMMA microcapsule epoxy crack interaction",
+  "source_url": "https://api.openalex.org/works?search=PMMA+microcapsule+epoxy+crack+interaction&per_page=3&page=1&select=id%2Cdoi%2Cdisplay_name%2Cauthorships%2Cpublication_year%2Cprimary_location%2Copen_access",
+  "request_method": "GET",
+  "max_results": 3,
+  "page": 1,
+  "automatic_retries": 0,
+  "authentication": "NONE",
+  "claim_scope": "Metadata discovery only; not downloaded papers or verified properties",
+  "request_sent": true,
+  "http_status": 200,
+  "status": "METADATA_RETRIEVED_REVIEW_REQUIRED",
+  "items": [
+    {
+      "doi": "10.1016/j.polymertesting.2017.10.014",
+      "title": "Micromechanical assessment of PMMA microcapsules containing epoxy and mercaptan as self-healing agents",
+      "authors": [
+        "Fatemeh Ahangaran",
+        "Mehran Hayaty",
+        "Amir Hossin Navarchian",
+        "Francesco Picchioni"
+      ],
+      "year": 2017,
+      "record_url": "https://openalex.org/W2766548085",
+      "discovery_source": "openalex",
+      "classification": "UNREVIEWED_BIBLIOGRAPHIC_METADATA",
+      "full_text_retrieved": false,
+      "target_material_transfer": "NOT_APPROVED"
+    },
+    {
+      "doi": "10.3390/ma12091387",
+      "title": "Three-Dimensional Nano-Morphology of Carbon Nanotube/Epoxy Filled Poly(methyl methacrylate) Microcapsules",
+      "authors": [
+        "M. Galip \u0130\u00e7duygu",
+        "Meltem Asilt\u00fcrk",
+        "M. Akif Yalcinkaya",
+        "Youssef K. Hamidi",
+        "M. Cengiz Altan"
+      ],
+      "year": 2019,
+      "record_url": "https://openalex.org/W2940877935",
+      "discovery_source": "openalex",
+      "classification": "UNREVIEWED_BIBLIOGRAPHIC_METADATA",
+      "full_text_retrieved": false,
+      "target_material_transfer": "NOT_APPROVED"
+    },
+    {
+      "doi": "10.37358/mp.23.4.5696",
+      "title": "Mechanical Properties of PMMA and PLA Modified Epoxy Resins",
+      "authors": [
+        "Ana Miroznicenco",
+        "Gabriel S\u0102RACU",
+        "Vasile Bria",
+        "Mihaela-Claudia GOROVEI",
+        "Adrian C\u00eerciumaru"
+      ],
+      "year": 2024,
+      "record_url": "https://openalex.org/W4390730676",
+      "discovery_source": "openalex",
+      "classification": "UNREVIEWED_BIBLIOGRAPHIC_METADATA",
+      "full_text_retrieved": false,
+      "target_material_transfer": "NOT_APPROVED"
+    }
+  ],
+  "rate_limit": {
+    "X-RateLimit-Limit": "1000",
+    "X-RateLimit-Remaining": "980",
+    "X-RateLimit-Credits-Used": "10",
+    "X-RateLimit-Reset": "16651"
+  },
+  "raw_response_path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\evidence_workflow\\v20261108_01\\sources\\discovery\\openalex-59b1ac601d41468e9143b8c321269597\\provider_response.bin",
+  "raw_response_sha256": "d862b69d3830cc51949ee8f184b49fe08b33717fa6a0583e9f946efd889e3668"
+}

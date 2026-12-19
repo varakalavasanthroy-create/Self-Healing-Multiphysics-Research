@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "nodes": 4247,
+  "elements": 23808,
+  "all_signed_volumes_positive": true,
+  "all_internal_faces_matched": true,
+  "cell_volume_relative_error": 0.0,
+  "capsule_surface_volume_relative_error": 0.01872036163906199,
+  "mesh_capsule_volume_fraction": 0.09812796383609379,
+  "region_volume_m3": {
+    "1": 2.7539817555184596e-11,
+    "2": 1.76215998321544e-13,
+    "3": 2.8202470393866533e-12
+  },
+  "minimum_element_volume_m3": 1.0954503190465151e-17,
+  "scope": "Conforming piecewise-planar sphere approximation; geometric error reported, not hidden"
+}

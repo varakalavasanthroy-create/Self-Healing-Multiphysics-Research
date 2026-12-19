@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "28d810ddb13930edc39ec9904db9d7cb5930c52fd0f5312d294c6fd395fefe11",
+    "chunk_sha256": "def26b5fad491f807441134545eb35fe77e92738104a92260e8fcb3d241311c1",
+    "start": 114000,
+    "end": 120000,
+    "index": 19
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:25:38.839440+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:25:51.2056059Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists multiple research papers on self-healing cementitious materials using microcapsules, adhesives, and other mechanisms for structural repair in concrete. The focus\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The effect of varying volume fraction of microcapsules on fresh, mechanical and self-healing properties of mortars.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12252490300,
+    "load_duration": 2876924300,
+    "prompt_eval_count": 2331,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3491357000,
+    "eval_count": 93,
+    "eval_duration": 5872709000
+  },
+  "draft": {
+    "summary": "This excerpt lists multiple research papers on self-healing cementitious materials using microcapsules, adhesives, and other mechanisms for structural repair in concrete. The focus",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The effect of varying volume fraction of microcapsules on fresh, mechanical and self-healing properties of mortars.",
+        "topic": "material",
+        "start_character": 114226,
+        "end_character": 114341,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:25:51.243045+00:00"
+}

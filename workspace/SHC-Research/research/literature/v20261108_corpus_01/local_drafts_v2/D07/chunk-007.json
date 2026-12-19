@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "0e554d4dd2f4ee44dcc4b7a893cfeb8388a8530f26673fa106d0a75be15e1717",
+    "chunk_sha256": "b23702616dfcd6684db9f2ca80d2b2e35d715f4cab7484f5a18fa9a8f8583303",
+    "start": 42000,
+    "end": 48000,
+    "index": 7
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:42:31.278545+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:42:45.5850425Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"The study analyzed crosslinking and curing kinetics of epoxy resin with healing agent BGE and curing agent MC120D. Optimal mass fractions were 17.5% BGE and 20% MC120D. Infrared谱s,\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Hydroxyl peak of the cured BADGE resin. ( **A** ) 20% MC120D; ( **B** ) 17.5% BGE.\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 14195189700,
+    "load_duration": 2831141000,
+    "prompt_eval_count": 1983,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2942610000,
+    "eval_count": 133,
+    "eval_duration": 8410066000
+  },
+  "draft": {
+    "summary": "The study analyzed crosslinking and curing kinetics of epoxy resin with healing agent BGE and curing agent MC120D. Optimal mass fractions were 17.5% BGE and 20% MC120D. Infrared谱s,",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Hydroxyl peak of the cured BADGE resin. ( **A** ) 20% MC120D; ( **B** ) 17.5% BGE.",
+        "topic": "chemistry",
+        "start_character": 42110,
+        "end_character": 42192,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:42:45.612665+00:00"
+}

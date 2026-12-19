@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "225fbaa6f9fe53a7f0186ea9ee74dc4131f7223dd734d931d2589cbac254c385",
+    "chunk_sha256": "9a694bb371cc272ac9219dfb868a2ea6ea9812470f61340b230f7a4e7ffb508a",
+    "start": 6000,
+    "end": 12000,
+    "index": 1
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:57:11.377328+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:57:23.9391607Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt discusses using DMAM to enhance mechanical properties of dental polymers through microcapsule encapsulation, with focus on crack propagation kinetics analysis via the \",\n  \"excerpts\": [\n    {\n      \"quote\": \"Therefore, the replacement of part of the TEGDMA with DMAM seems to be a promising alternative to enhance the mechanical properties of the healed area and to improve the material’s\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12450047500,
+    "load_duration": 3445058900,
+    "prompt_eval_count": 1585,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2412602000,
+    "eval_count": 104,
+    "eval_duration": 6576442000
+  },
+  "draft": {
+    "summary": "This excerpt discusses using DMAM to enhance mechanical properties of dental polymers through microcapsule encapsulation, with focus on crack propagation kinetics analysis via the ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Therefore, the replacement of part of the TEGDMA with DMAM seems to be a promising alternative to enhance the mechanical properties of the healed area and to improve the material’s",
+        "topic": "mechanics",
+        "start_character": 6098,
+        "end_character": 6278,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:57:23.970907+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "f281abd9d7ebd0758f94860ee4ab7deabdbfa4957b06c9c9f5810b8c811c76f2",
+    "chunk_sha256": "93e23f3cb494b8d14a8191f915360a6681fca06b493718012000e18fd1a1e4ad",
+    "start": 18000,
+    "end": 24000,
+    "index": 3
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:30:53.541896+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:31:06.9405936Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"The excerpt details the Mori-Tanaka method for estimating composite conductivity in MWCNT/epoxy nanocomposites, including percolation thresholds and strain-induced effects on piezơ\",\n  \"excerpts\": [\n    {\n      \"quote\": \"𝜿𝑒𝑓𝑓= 𝜿𝑚+ (1 −𝜉𝑝) ⟨𝜞𝐸𝐻⟩+ 𝜉𝑝⟨𝜞𝐶𝑁⟩\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 13293191900,
+    "load_duration": 2825311100,
+    "prompt_eval_count": 2300,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3517158000,
+    "eval_count": 110,
+    "eval_duration": 6933631000
+  },
+  "draft": {
+    "summary": "The excerpt details the Mori-Tanaka method for estimating composite conductivity in MWCNT/epoxy nanocomposites, including percolation thresholds and strain-induced effects on piezơ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "𝜿𝑒𝑓𝑓= 𝜿𝑚+ (1 −𝜉𝑝) ⟨𝜞𝐸𝐻⟩+ 𝜉𝑝⟨𝜞𝐶𝑁⟩",
+        "topic": "material",
+        "start_character": 18084,
+        "end_character": 18116,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:31:06.983686+00:00"
+}

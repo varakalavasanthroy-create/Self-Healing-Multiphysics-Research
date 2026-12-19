@@ -1,0 +1,79 @@
+{
+  "case_id": "7f5252d1-d0d7-442f-b6b4-9277ac3211c8",
+  "observed_at": "2026-11-08T17:18:03.815841+00:00",
+  "configuration": {
+    "template_id": "cubic_homogeneous_patch_v1",
+    "geometry": {
+      "diameter_m": 0.00018,
+      "shell_thickness_m": 1.8e-06,
+      "capsule_volume_fraction": 0.1
+    },
+    "elastic": {
+      "modulus_pa": 3400000000.0,
+      "poisson_ratio": 0.35,
+      "axial_strain": 0.0001
+    },
+    "units": "SI: m, Pa, N, J",
+    "material_provenance": "SYNTHETIC_HOMOGENEOUS_LIMIT_NOT_TARGET_DCPD",
+    "boundary_condition": "Affine uniform displacement; not heterogeneous periodic homogenization",
+    "physical_validation": "UNVERIFIED"
+  },
+  "matlab_tests_passed": 6,
+  "meshes": [
+    {
+      "level": 0,
+      "nodes": 4247,
+      "elements": 23808,
+      "displacement_relative_error": 1.1713132043410168e-14,
+      "stress_relative_error": 4.950599472396202e-14,
+      "right_reaction_n": 0.03321668913819394,
+      "reaction_relative_error": 8.000267115448878e-13,
+      "strain_energy_j": 5.191167712871088e-10,
+      "energy_relative_error": 2.326896897386632e-09,
+      "reaction_balance_relative_error": 5.431343285032218e-15,
+      "capsule_volume_geometry_relative_error": 0.01872036163906199,
+      "mesh_capsule_volume_fraction": 0.09812796383609379,
+      "native_volume_relative_error": 2.3407720206591875e-10,
+      "passed": true
+    },
+    {
+      "level": 1,
+      "nodes": 10393,
+      "elements": 58752,
+      "displacement_relative_error": 1.6737850779828532e-14,
+      "stress_relative_error": 8.29708778515846e-14,
+      "right_reaction_n": 0.033216689138194117,
+      "reaction_relative_error": 8.053557820630886e-13,
+      "strain_energy_j": 5.191167708777272e-10,
+      "energy_relative_error": 1.5382850548917304e-09,
+      "reaction_balance_relative_error": 5.222445466377133e-15,
+      "capsule_volume_geometry_relative_error": 0.008401733789732413,
+      "mesh_capsule_volume_fraction": 0.09915982662102675,
+      "native_volume_relative_error": 7.372181753950713e-10,
+      "passed": true
+    },
+    {
+      "level": 2,
+      "nodes": 21533,
+      "elements": 122880,
+      "displacement_relative_error": 7.890241960957448e-14,
+      "stress_relative_error": 2.0040568634222082e-13,
+      "right_reaction_n": 0.03321668913819412,
+      "reaction_relative_error": 8.055778266680136e-13,
+      "strain_energy_j": 5.191167700090618e-10,
+      "energy_relative_error": 1.3506740170754483e-10,
+      "reaction_balance_relative_error": 4.9926578658565386e-14,
+      "capsule_volume_geometry_relative_error": 0.004742270304384122,
+      "mesh_capsule_volume_fraction": 0.09952577296956157,
+      "native_volume_relative_error": 8.131895157248437e-10,
+      "passed": true
+    }
+  ],
+  "geometry_convergence_passed": true,
+  "passed": true,
+  "classification": "NUMERICAL_PATCH_VERIFICATION_ONLY",
+  "physical_validation": "UNVERIFIED",
+  "gci": "NOT_IDENTIFIABLE_FOR_EXACT_AFFINE_PATCH_LIMIT; no fabricated observed order",
+  "scope": "Cubic capsule-partition geometry and homogeneous elastic solver limit; not a calibrated PMMA/DCPD heterogeneous RVE or Workbench Mechanical GUI proof",
+  "prefect_run_id": "3e2b9a32-ceba-44a1-86e1-b6e13a0ba9a8"
+}

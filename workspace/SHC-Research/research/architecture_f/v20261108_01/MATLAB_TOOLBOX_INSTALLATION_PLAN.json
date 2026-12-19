@@ -1,0 +1,11 @@
+{
+  "execution_id": "architecture_f_20261108_01",
+  "observed_at": "2026-11-08T16:25:20.876278+00:00",
+  "approved_matlab_installation_needed": true,
+  "observed_failure": "Undefined optimoptions in existing designOptimization;2framework tests fail/incomplete",
+  "installed_directory_checked": "C:/Program Files/MATLAB/R2026a/toolbox/optim/optim/optimoptions.m",
+  "installed_directory_present": false,
+  "required_action": "Through supported MathWorks installer/Add-On products, verify entitlement and add Optimization Toolbox for the existing R2026a installation. Also verify Global Optimization Toolbox functions required by designOptimization before accepting optimizer readiness. Do not change equations/test assumptions to bypass absent functions.",
+  "approval_boundary": "Installation/sign-in/EULA and any privileged workstation change require authorized user/IT action. No unattended installer or license-setting change was performed.",
+  "retest": "Rerun the same existing testDesignOptimization and archived regression suites into a fresh versioned output; preserve current failures."
+}

@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "a3d4e0aba177930358e521bc0a336224704f19c321cad9c4b6414f09f0a4617c",
+    "chunk_sha256": "dcbca89a1b786729afc60dec35af1a6e0e76e1d4a3136dce7b30d36d6dc8cf78",
+    "start": 30000,
+    "end": 36000,
+    "index": 5
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:43:54.594559+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:44:05.301257Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes a study comparing simulation results with experimental data for class 1 and class 2 composite materials using a generalized Mori-Tanaka scheme. The model's '\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Stress-strain curve for the class 2 material.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10583017500,
+    "load_duration": 2801716200,
+    "prompt_eval_count": 1837,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2777496000,
+    "eval_count": 80,
+    "eval_duration": 4991088000
+  },
+  "draft": {
+    "summary": "This excerpt describes a study comparing simulation results with experimental data for class 1 and class 2 composite materials using a generalized Mori-Tanaka scheme. The model's '",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Stress-strain curve for the class 2 material.",
+        "topic": "material",
+        "start_character": 30120,
+        "end_character": 30165,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:44:05.326157+00:00"
+}

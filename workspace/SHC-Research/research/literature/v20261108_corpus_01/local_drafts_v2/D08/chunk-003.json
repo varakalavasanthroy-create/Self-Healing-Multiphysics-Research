@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "a3d4e0aba177930358e521bc0a336224704f19c321cad9c4b6414f09f0a4617c",
+    "chunk_sha256": "b70ec7675d3acedd47d76b3a3f5b6a690e5f37c47f26681217d54779de41d186",
+    "start": 18000,
+    "end": 24000,
+    "index": 3
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:43:31.989691+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:43:43.9456678Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes a 2D failure criterion for composite materials where fibres break under tension along their principal direction, matrix degradation introduces transverse mic\",\n  \"excerpts\": [\n    {\n      \"quote\": \"A 2-D failure criterion is applied to the matrix at the microscopic scale. It is assumed that the matrix failure occurs in a plane and this degradation may introduce microcracks.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11840198000,
+    "load_duration": 2840435300,
+    "prompt_eval_count": 1794,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2723074000,
+    "eval_count": 100,
+    "eval_duration": 6265665000
+  },
+  "draft": {
+    "summary": "This excerpt describes a 2D failure criterion for composite materials where fibres break under tension along their principal direction, matrix degradation introduces transverse mic",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "A 2-D failure criterion is applied to the matrix at the microscopic scale. It is assumed that the matrix failure occurs in a plane and this degradation may introduce microcracks.",
+        "topic": "material",
+        "start_character": 18133,
+        "end_character": 18311,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:43:43.972468+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "d73c774986f892fb4cb0d3f05160dd5feab05c4b520484e108a3193e3e2eb82c",
+    "chunk_sha256": "ecaac2095ea73db5adfa2697e99dc5346cd9addf9f22ad548b81743455ffd4f2",
+    "start": 30000,
+    "end": 36000,
+    "index": 5
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:28:42.638716+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:28:55.4022408Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes a damage-healing model where damage evolves when d > d<sup>th</sup> and healing activates when d < d<sup>th</sup>. Once complete healing occurs, variables re\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Eq. (10) applies when d > d<sup>th</sup> which triggers damage evolution whereas Eq. (13) applies when d 6 d<sup>th</sup> which activates the healing mechanism of the degraded\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12652399600,
+    "load_duration": 2817671700,
+    "prompt_eval_count": 1466,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2162228000,
+    "eval_count": 129,
+    "eval_duration": 7659922000
+  },
+  "draft": {
+    "summary": "This excerpt describes a damage-healing model where damage evolves when d > d<sup>th</sup> and healing activates when d < d<sup>th</sup>. Once complete healing occurs, variables re",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Eq. (10) applies when d > d<sup>th</sup> which triggers damage evolution whereas Eq. (13) applies when d 6 d<sup>th</sup> which activates the healing mechanism of the degraded",
+        "topic": "material",
+        "start_character": 30034,
+        "end_character": 30209,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:28:55.428295+00:00"
+}

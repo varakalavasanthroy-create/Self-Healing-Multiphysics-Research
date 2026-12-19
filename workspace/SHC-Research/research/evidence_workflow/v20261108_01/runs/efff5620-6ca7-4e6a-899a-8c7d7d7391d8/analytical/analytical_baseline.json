@@ -1,0 +1,90 @@
+{
+  "execution_id": "efff5620-6ca7-4e6a-899a-8c7d7d7391d8",
+  "executed_at_utc": "2026-11-07T19:23:40Z",
+  "matlab_version": "26.1.0.3346908 (R2026a) Update 5",
+  "configuration": {
+    "parameter_status": "Existing uncalibrated verification working points; not measured target-system properties",
+    "outer_radius_m": 2.014E-5,
+    "inner_radius_m": 1.776E-5,
+    "matrix_E_Pa": 3.4E+9,
+    "matrix_nu": 0.35,
+    "shell_E_Pa": 3.12E+9,
+    "shell_nu": 0.37,
+    "core_bulk_Pa": 1.5E+9,
+    "KI_reference_Pa_sqrt_m": 421300,
+    "standoff_m": 0.0002014,
+    "core_initial_absolute_pressure_Pa": [],
+    "core_cavitation_pressure_Pa": [],
+    "domain_factors": [
+      20,
+      40,
+      80
+    ],
+    "shell_layers": [
+      4,
+      8,
+      12
+    ],
+    "matrix_layers": [
+      12,
+      18,
+      24
+    ],
+    "angular_cells": [
+      16,
+      24,
+      32
+    ],
+    "crack_radius_m": 0.001,
+    "crack_refinement_factors": [
+      1,
+      2,
+      3
+    ],
+    "crack_domain_factors": [
+      1,
+      2
+    ],
+    "crack_depth_radius_ratios": [
+      2,
+      4
+    ]
+  },
+  "units": "SI: m, Pa, m3",
+  "input_status": "ASSUMED VERIFICATION FIXTURE; NOT MEASURED TARGET PROPERTIES",
+  "core_volume_m3": 2.3464834402558837E-14,
+  "shell_volume_m3": 1.0754141501457558E-14,
+  "outer_volume_m3": 3.4218975904016397E-14,
+  "wall_ratio": 0.1181727904667329,
+  "remote_stress_Pa": [
+    [
+      1.1843274404289361E+7,
+      0,
+      0
+    ],
+    [
+      0,
+      1.1843274404289361E+7,
+      0
+    ],
+    [
+      0,
+      0,
+      8.2902920830025524E+6
+    ]
+  ],
+  "core_gauge_pressure_Pa": -7.3173277472114479E+6,
+  "core_volumetric_strain": 0.0048782184981409652,
+  "stress_linearity_error": 0,
+  "displacement_linearity_error": 0,
+  "outer_traction_residual": 2.9926544946429783E-16,
+  "outer_displacement_residual": 7.6373777830083987E-17,
+  "inner_traction_residual": 3.5435856488719434E-16,
+  "liquid_volume_residual": 8.6736173798840355E-19,
+  "invalid_region_rejected": true,
+  "invalid_wall_rejected": true,
+  "checks_passed": true,
+  "physical_validation": "NOT_COMPLETED",
+  "assumptions": "Concentric isotropic perfectly bonded elastic shell/matrix; uniform undisturbed remote stress; small strain. No crack propagation, contact, debonding, liquid cavitation or nonuniform loading solve.",
+  "cavitation": "UNASSESSED: gauge pressure reference and initial absolute pressure unavailable"
+}

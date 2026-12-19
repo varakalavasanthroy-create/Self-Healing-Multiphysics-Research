@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "225fbaa6f9fe53a7f0186ea9ee74dc4131f7223dd734d931d2589cbac254c385",
+    "chunk_sha256": "59583f1b11b8d568705a1fde929f47a49bfe3392347d8e31fa507f736506d118",
+    "start": 18000,
+    "end": 24000,
+    "index": 3
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:57:37.244461+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:57:50.9478118Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Test standardized by descending straight line in graph; crack propagation up to 10 mm (±1 mm) observed; outliers replaced; cracked samples stored dry at 37°C for 48h healing. Crack\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Two subsequent loadings were performed until a crack of approximately 10 mm (±1 mm) in length became evident on the top surface of the specimens (Fig. 1C).\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 13599634500,
+    "load_duration": 3156203700,
+    "prompt_eval_count": 1804,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2725516000,
+    "eval_count": 120,
+    "eval_duration": 7697587000
+  },
+  "draft": {
+    "summary": "Test standardized by descending straight line in graph; crack propagation up to 10 mm (±1 mm) observed; outliers replaced; cracked samples stored dry at 37°C for 48h healing. Crack",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Two subsequent loadings were performed until a crack of approximately 10 mm (±1 mm) in length became evident on the top surface of the specimens (Fig. 1C).",
+        "topic": "chemistry",
+        "start_character": 18109,
+        "end_character": 18264,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:57:50.967945+00:00"
+}

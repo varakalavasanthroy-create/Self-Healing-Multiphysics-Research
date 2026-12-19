@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "d5d87fb8e3e3301ff37a16225eb252ceaff753919c9689a2d03325a9cab91aef",
+    "chunk_sha256": "26400cc15e2ee14f2de71abd18d22d4dd375b9d55a72c87f80249dfb34727c8d",
+    "start": 24000,
+    "end": 30000,
+    "index": 4
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:34:22.342708+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:34:33.5173524Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"The excerpt describes a method for twinning elements in mesh partitioning to model cracks in laminated composites without considering crack mutual positioning. It details creating \",\n  \"excerpts\": [\n    {\n      \"quote\": \"The three-region partitioning of the original mesh, shown in Fig. 3, is achieved without any consideration of mutual positioning of the cracks.\",\n      \"topic\": \"transport\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11069483400,
+    "load_duration": 2785532700,
+    "prompt_eval_count": 1634,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2464247000,
+    "eval_count": 96,
+    "eval_duration": 5807071000
+  },
+  "draft": {
+    "summary": "The excerpt describes a method for twinning elements in mesh partitioning to model cracks in laminated composites without considering crack mutual positioning. It details creating ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "The three-region partitioning of the original mesh, shown in Fig. 3, is achieved without any consideration of mutual positioning of the cracks.",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:34:33.542730+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "8fc4932b1c49b04fa3c51d7a3bb11e9d1a56e02aa9a294f64273463969ca5805",
+    "chunk_sha256": "b3cd325d1780c613b5fab4196ee3b72241cfefef0257468a446bf1403311c6e3",
+    "start": 54000,
+    "end": 60000,
+    "index": 9
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:46:11.873554+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:46:23.6019466Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"The study investigates how printing parameters affect vascular self-healing concrete's initial properties and healing efficiency using epoxy resin. Key findings include that print \",\n  \"excerpts\": [\n    {\n      \"quote\": \"The watertightness recoveries of 4 vascular based self-healing concretes are 100%, which means that the printing direction and printing layer-height do not have obvious effect on\",\n      \"topic\": \"validation\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11624142100,
+    "load_duration": 2927807000,
+    "prompt_eval_count": 1439,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2173043000,
+    "eval_count": 107,
+    "eval_duration": 6507427000
+  },
+  "draft": {
+    "summary": "The study investigates how printing parameters affect vascular self-healing concrete's initial properties and healing efficiency using epoxy resin. Key findings include that print ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The watertightness recoveries of 4 vascular based self-healing concretes are 100%, which means that the printing direction and printing layer-height do not have obvious effect on",
+        "topic": "validation",
+        "start_character": 57992,
+        "end_character": 58170,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:46:23.627816+00:00"
+}

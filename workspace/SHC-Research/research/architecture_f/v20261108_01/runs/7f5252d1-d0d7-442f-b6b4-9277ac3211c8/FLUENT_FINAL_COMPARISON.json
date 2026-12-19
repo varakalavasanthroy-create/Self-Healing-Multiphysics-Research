@@ -1,0 +1,53 @@
+{
+  "execution_id": "agent_execution_20261108_01",
+  "observed_at": "2026-11-08T17:40:27.459197+00:00",
+  "case_id": "7f5252d1-d0d7-442f-b6b4-9277ac3211c8",
+  "Fluent": [
+    {
+      "ny": 8,
+      "cells": 960,
+      "profile_L2_relative_error": 0.02140105871587821,
+      "pressure_gradient_relative_error": 8.45976128869097e-06,
+      "inlet_mass_flow_kg_s_per_m": 2.084001979726205e-08,
+      "outlet_mass_flow_kg_s_per_m": -2.084001979723714e-08,
+      "mean_mass_flow_kg_s_per_m": 2.0840019797249594e-08,
+      "analytical_mass_flow_kg_s_per_m": 2.020833333333334e-08,
+      "flow_relative_error": 0.03125871161647442,
+      "mass_imbalance_relative": 1.1952034041965768e-12,
+      "solver_reported_converged": true,
+      "passed": true
+    },
+    {
+      "ny": 16,
+      "cells": 1920,
+      "profile_L2_relative_error": 0.005351930809310844,
+      "pressure_gradient_relative_error": 3.4085522624991427e-06,
+      "inlet_mass_flow_kg_s_per_m": 2.03662799323887e-08,
+      "outlet_mass_flow_kg_s_per_m": -2.036627993238488e-08,
+      "mean_mass_flow_kg_s_per_m": 2.0366279932386788e-08,
+      "analytical_mass_flow_kg_s_per_m": 2.020833333333334e-08,
+      "flow_relative_error": 0.0078159141799643,
+      "mass_imbalance_relative": 1.876422421120638e-13,
+      "solver_reported_converged": true,
+      "passed": true
+    },
+    {
+      "ny": 32,
+      "cells": 3840,
+      "profile_L2_relative_error": 0.0013381355894258261,
+      "pressure_gradient_relative_error": 1.0396007329518398e-06,
+      "inlet_mass_flow_kg_s_per_m": 2.024782275820124e-08,
+      "outlet_mass_flow_kg_s_per_m": -2.024782275820105e-08,
+      "mean_mass_flow_kg_s_per_m": 2.0247822758201144e-08,
+      "analytical_mass_flow_kg_s_per_m": 2.020833333333334e-08,
+      "flow_relative_error": 0.0019541158697469196,
+      "mass_imbalance_relative": 9.477853713163958e-15,
+      "solver_reported_converged": true,
+      "passed": true
+    }
+  ],
+  "fine_middle_flow_change": 0.005816338309151403,
+  "passed": true,
+  "physical_validation": "UNVERIFIED",
+  "scope": "Separate steady-slit numerical verification only"
+}

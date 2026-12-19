@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "d73c774986f892fb4cb0d3f05160dd5feab05c4b520484e108a3193e3e2eb82c",
+    "chunk_sha256": "6425e472cf06165eef0faaabe34ef809c65b0b133a40a84109c771563503ae68",
+    "start": 0,
+    "end": 6000,
+    "index": 0
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:27:40.838002+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:27:54.3838202Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes a cohesive zone damage-healing model (CZDHM) for self-healing polymers, incorporating temperature, pressure, resting time, and damage history effects to simu\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Self-healing polymers have attracted intensive research interests during the last two decades for being high-potential sustainable materials for civil, military and aerospace\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11151031500,
+    "load_duration": 2477903300,
+    "prompt_eval_count": 1634,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2467316000,
+    "eval_count": 102,
+    "eval_duration": 6190767000
+  },
+  "draft": {
+    "summary": "This excerpt describes a cohesive zone damage-healing model (CZDHM) for self-healing polymers, incorporating temperature, pressure, resting time, and damage history effects to simu",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Self-healing polymers have attracted intensive research interests during the last two decades for being high-potential sustainable materials for civil, military and aerospace",
+        "topic": "material",
+        "start_character": 819,
+        "end_character": 993,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:27:54.410577+00:00"
+}

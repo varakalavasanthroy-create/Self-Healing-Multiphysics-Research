@@ -1,0 +1,32 @@
+parameter,value,unit,status,conditions,source_or_basis,target_requirement
+matrixE,3.4e9,Pa,PROVISIONAL_BASELINE,Isotropic linear elasticity,ProjectConfig baseline,Actual cured matrix modulus
+matrixNu,0.35,1,PROVISIONAL_BASELINE,Isotropic linear elasticity,ProjectConfig baseline,Actual cured matrix Poisson ratio
+matrixKIc,550000,Pa sqrt(m),PROVISIONAL_BASELINE,Mode I,ProjectConfig baseline,Matched matrix fracture test
+shellE,3.12e9,Pa,LITERATURE_TRANSFER,n-octadecane PMMA capsule average,Peng 2020 DOI 10.1021/acs.langmuir.0c00399,Confirm PMMA DCPD shell processing and size
+shellNu,0.37,1,LITERATURE_TRANSFER,PMMA FE input in Peng,Peng 2020,Confirm applicability
+capsuleDiameter,40.28e-6,m,LITERATURE_WORKING_POINT,One diameter group,Peng 2020,Paired target diameter and thickness
+shellThickness,2.38e-6,m,LITERATURE_WORKING_POINT,Representative SEM not paired group value,Peng 2020,Paired target diameter and thickness
+coreBulkModulus,1.5e9,Pa,ASSUMED,Pressure-only liquid,ProjectConfig baseline,Grade temperature dependent compressibility
+coreRho,980,kg/m3,ASSUMED_IN_CURRENT_RUN,No gravity influence in this scenario,ProjectConfig baseline,Do not treat 30 C Shell density as 20 C measurement
+sigma0,120e6,Pa,ASSUMED_WEIBULL,Not deterministic tensile strength,Archival sensitivity centre,Fit target failure statistics and V0
+weibullM,4,1,ASSUMED_WEIBULL,Nonuniform volume hazard,Archival sensitivity centre,Fit target failure statistics
+V0,1.0754141501457557e-14,m3,DECLARED_REFERENCE,Fixed nominal shell volume,Derived from chosen geometry,Calibrate same V0 convention
+halfCrack,0.001,m,ILLUSTRATIVE_SPECIMEN,Infinite central crack,Assigned analytical example,Actual specimen geometry
+Y,1,1,ILLUSTRATIVE_SPECIMEN,Infinite central crack,Analytical idealization,Actual geometry factor
+grossArea,1e-5,m2,ILLUSTRATIVE_SPECIMEN,10 mm2,Assigned analytical example,Actual cross section
+baselineViscosity,0.008,Pa s,ASSUMED,25 C synthetic reaction example,Archival working point,Actual grade temperature and conversion
+referenceViscosity,0.004,Pa s,MANUFACTURER_REFERENCE,Shell DCPD 94 percent at 20 C nonreacting only,Shell cargo sheet rev7 p2,Target grade remains OPEN
+gamma,0.032,N/m,ASSUMED,Constant liquid air surface tension,Archival working point,Actual released blend and temperature
+theta,25,degree,ASSUMED,Constant advancing angle,Archival working point,Fractured epoxy advancing receding angle
+neckRadius,2e-6,m,ASSUMED_CONNECTED_ACCESS,Finite developed circular neck,Assigned flow scenario,Rupture opening or resolved fracture model
+reservoir,vented,category,ASSUMED,Entire core available without trapped gas,Assigned flow scenario,Actual venting evacuation and residual liquid
+kp_times_ca,0.001,1/s,SYNTHETIC,Isothermal 25 C n1 no catalyst loss,Software demonstration only,Selected catalyst activity and kinetic fit
+kx_times_ca,0.0005,1/s,SYNTHETIC,Separate network index,Software demonstration only,Selected network kinetics
+betaGel,0.7,1,SYNTHETIC,Flow stops at network threshold,Software demonstration only,Rheometry and conversion at gel
+viscosityExponent,2,1,SYNTHETIC,Pre-gel divergence,Software demonstration only,Rheometry versus conversion
+betaBond,0.2,1,SYNTHETIC,Onset of candidate bond maturity,Software demonstration only,Adhesion and fracture versus cure
+adhesionEfficiency,1,1,SYNTHETIC_OPTIMISTIC,Uniform wetted strip,Assigned scenario,Independent interfacial bonding evidence
+recoveryDeltaGc,[100 150 200],J/m2,SYNTHETIC,Mode I II III fully mature increments,Software demonstration only,Mode-specific healed fracture properties
+virginGII_GIII,[200 300],J/m2,SYNTHETIC,Virgin reference II III,Software demonstration only,Actual mode II III critical energies
+DCPD_composition,OPEN,category,TARGET_UNSELECTED,No endo exo blend chosen,User instruction,Select and confirm actual grade and composition
+catalyst_formulation,OPEN,category,TARGET_UNSELECTED,Identity loading activity location unselected,User instruction,Select formulation then measure surviving accessible activity

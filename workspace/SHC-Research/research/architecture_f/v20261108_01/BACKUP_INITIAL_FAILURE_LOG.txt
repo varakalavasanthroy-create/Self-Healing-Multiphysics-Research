@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\scripts\backup_architecture_f.py", line 96, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\scripts\backup_architecture_f.py", line 55, in main
+    if not modelmanifest.is_file() or stream_hash(modelmanifest)!=benchmark['model']['digest']:raise RuntimeError('Verified local model manifest identity changed')
+                                                                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Verified local model manifest identity changed

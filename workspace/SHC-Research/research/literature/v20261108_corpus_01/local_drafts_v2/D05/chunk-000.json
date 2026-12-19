@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "d496d65e20161626d81eb5d11805bdd2a2e6dbaed9cc9990a49087365376415d",
+    "chunk_sha256": "814047e7ecd064589a990a1e8b41a865616da0d35cea6fedeef59ef961d1ec79",
+    "start": 0,
+    "end": 6000,
+    "index": 0
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:36:46.628679+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:36:58.0072941Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This research uses geometrical probability to model crack intersection with embedded microcapsules in self-healing composites, analyzing how microcapsule size and dosage affect the\",\n  \"excerpts\": [\n    {\n      \"quote\": \"A probability characteristic of crack intersecting with embedded microcapsules in capsule-based self-healing materials\",\n      \"topic\": \"geometry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11277937600,
+    "load_duration": 3380485400,
+    "prompt_eval_count": 1386,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2133125000,
+    "eval_count": 89,
+    "eval_duration": 5744903000
+  },
+  "draft": {
+    "summary": "This research uses geometrical probability to model crack intersection with embedded microcapsules in self-healing composites, analyzing how microcapsule size and dosage affect the",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "A probability characteristic of crack intersecting with embedded microcapsules in capsule-based self-healing materials",
+        "topic": "geometry",
+        "start_character": 185,
+        "end_character": 303,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:36:58.033377+00:00"
+}

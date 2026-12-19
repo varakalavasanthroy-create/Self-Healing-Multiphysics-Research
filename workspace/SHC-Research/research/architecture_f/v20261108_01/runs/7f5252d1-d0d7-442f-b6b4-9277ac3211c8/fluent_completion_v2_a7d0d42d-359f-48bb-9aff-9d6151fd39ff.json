@@ -1,0 +1,58 @@
+{
+  "execution_id": "agent_execution_20261108_01",
+  "repair_id": "a7d0d42d-359f-48bb-9aff-9d6151fd39ff",
+  "parent_case_id": "7f5252d1-d0d7-442f-b6b4-9277ac3211c8",
+  "prefect_run_id": "9990fbc2-f3d7-4991-aba7-99646ef7e890",
+  "inputs": {
+    "operation": "explicit_native_mesh_verified_fluent_completion_v2",
+    "parent_case_id": "7f5252d1-d0d7-442f-b6b4-9277ac3211c8",
+    "repair_id": "a7d0d42d-359f-48bb-9aff-9d6151fd39ff",
+    "source_sha256": {
+      "workflows/fluent_completion_v2.py": "cd974484d9d6cd53bc242146face5ef53b66b7f0d5bbb9b2a38753f9cc6bfaa0",
+      "workflows/all_agents.py": "59c6578c277e831ca87620929b045cd2ae5fc48b1aba09d2b622ac2dbbd5490f",
+      "scripts/agent_fluent_solver.py": "10ef23eb230cd6069fb6c0d2e10a59fb670c856bdde9ac041c75d8471d89a28c",
+      "shc/agent_slit.py": "5d26b9866f043984ee155f9cab1921982d6dbea16ad6a45955007b31d90176eb",
+      "research/agent_execution/v20261108_01/SCOPE_V2.md": "c9ef43ed56b14a21fb455fc53faed98a64375479664849db664674fbc5274cc0"
+    },
+    "matlab_reference_sha256": "a995d523164a6bfda359a0daf7c44aa4b9ed28e91a481498082af69e9d184e27",
+    "structural_verification_sha256": "fa0f1b39efbdde981bfec70d8212c38782ab2ea79c63a0b72eb71b136d058480",
+    "scope": "Corrected and native-checked synthetic steady slit; preserve completed MATLAB/structural results"
+  },
+  "started_at": "2026-11-08T17:25:21.692859+00:00",
+  "status": "FAILED",
+  "MATLAB_or_structural_replayed": false,
+  "physical_validation": "UNVERIFIED",
+  "Fluent": [
+    {
+      "ny": 8,
+      "cells": 960,
+      "profile_L2_relative_error": 0.02140105871587821,
+      "pressure_gradient_relative_error": 8.45976128869097e-06,
+      "inlet_mass_flow_kg_s_per_m": 2.084001979726205e-08,
+      "outlet_mass_flow_kg_s_per_m": -2.084001979723714e-08,
+      "mean_mass_flow_kg_s_per_m": 2.0840019797249594e-08,
+      "analytical_mass_flow_kg_s_per_m": 2.020833333333334e-08,
+      "flow_relative_error": 0.03125871161647442,
+      "mass_imbalance_relative": 1.1952034041965768e-12,
+      "solver_reported_converged": true,
+      "passed": true
+    },
+    {
+      "ny": 16,
+      "cells": 1920,
+      "profile_L2_relative_error": 0.005351930809310844,
+      "pressure_gradient_relative_error": 3.4085522624991427e-06,
+      "inlet_mass_flow_kg_s_per_m": 2.03662799323887e-08,
+      "outlet_mass_flow_kg_s_per_m": -2.036627993238488e-08,
+      "mean_mass_flow_kg_s_per_m": 2.0366279932386788e-08,
+      "analytical_mass_flow_kg_s_per_m": 2.020833333333334e-08,
+      "flow_relative_error": 0.0078159141799643,
+      "mass_imbalance_relative": 1.876422421120638e-13,
+      "solver_reported_converged": true,
+      "passed": true
+    }
+  ],
+  "error": "Fluent numerical acceptance failed; no automatic model changes",
+  "error_category": "RuntimeError",
+  "finished_at": "2026-11-08T17:29:51.687794+00:00"
+}

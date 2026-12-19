@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "00a419664404004fd19573e75cc70a980fe2ace89de535e0e91fa6fb7ceebdf4",
+    "chunk_sha256": "4d219838a73812b241cf4c6c0635be229829d35fa21476dede58354aa34ba230",
+    "start": 18000,
+    "end": 24000,
+    "index": 3
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:04:58.053920+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:05:10.2437383Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Fracture analysis shows mirror-like brittle fracture transitioning to hackle markings within 2.0mm from precrack tip in epoxy. Microcapsules eliminate plastic zone, causing direct \",\n  \"excerpts\": [\n    {\n      \"quote\": \"Complete transitionbacktoamirrorfracturesurfaceoccurswithin 2.0mmasshowninFig.7d.\",\n      \"topic\": \"transport\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12066557700,
+    "load_duration": 3433769300,
+    "prompt_eval_count": 1516,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2226764000,
+    "eval_count": 101,
+    "eval_duration": 6394820000
+  },
+  "draft": {
+    "summary": "Fracture analysis shows mirror-like brittle fracture transitioning to hackle markings within 2.0mm from precrack tip in epoxy. Microcapsules eliminate plastic zone, causing direct ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Complete transitionbacktoamirrorfracturesurfaceoccurswithin 2.0mmasshowninFig.7d.",
+        "topic": "transport",
+        "start_character": 18884,
+        "end_character": 18965,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:05:10.272901+00:00"
+}

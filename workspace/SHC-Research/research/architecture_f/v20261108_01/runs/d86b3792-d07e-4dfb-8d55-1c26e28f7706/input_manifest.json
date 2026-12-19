@@ -1,0 +1,37 @@
+{
+  "operation": "architecture_f_cubic_homogeneous_patch_v1",
+  "fixture": {
+    "template_id": "cubic_homogeneous_patch_v1",
+    "geometry": {
+      "diameter_m": 0.00018,
+      "shell_thickness_m": 1.8e-06,
+      "capsule_volume_fraction": 0.1
+    },
+    "elastic": {
+      "modulus_pa": 3400000000.0,
+      "poisson_ratio": 0.35,
+      "axial_strain": 0.0001
+    },
+    "units": "SI: m, Pa, N, J",
+    "material_provenance": "SYNTHETIC_HOMOGENEOUS_LIMIT_NOT_TARGET_DCPD",
+    "boundary_condition": "Affine uniform displacement; not heterogeneous periodic homogenization",
+    "physical_validation": "UNVERIFIED"
+  },
+  "source_sha256": {
+    "workflows/cubic_proof.py": "69bfe626ea3288b2b0ddb7bc7de2dfef9bafa5bb425acdbb8093746b376950c7",
+    "shc/rve_geometry.py": "d4029d6dda92b4217b5d8d3e7a0910b410fc70b5fec054e49f81a3c3370c665d",
+    "shc/cube_mesh.py": "9c8ea8700ad5efe98a7d46e1d4c3c4ae85f659c0c98b509c804583c0e4b0f622",
+    "shc/architecture_state.py": "e7c6f5f2a2aa966d757c91bf179c1552f8b74eeb65255982895e6fc45546ac5b",
+    "research/architecture_f/v20261108_01/ELASTIC_PROOF_SPECIFICATION.md": "d0b00f6ae807d3cb66f601fbd1cbf1ef881abdf1c186ff2beaa78e6b89e457b1",
+    "research/evidence_workflow/v20261108_01/sources/accepted_evidence.json": "cf49e9b09bb990d804584b83f7a0ab77ab83dca28fd88a282583784cdaa6df92",
+    "research/architecture_f/v20261108_01/adapters/cube_solver.py": "635fcb00635685c79e66f4b09bde10e570f265046d15a356812e1578a1f63923",
+    "research/architecture_f/v20261108_01/adapters/architectureFGeometry.m": "02350a83f3d14b6040510e679dc6fa45c5dcc012c1b2eee6198d46baabad5677",
+    "research/architecture_f/v20261108_01/adapters/testArchitectureFGeometry.m": "cd8ebd12794f365927200417d12292162205f3b85f1b93bd4d29f299d4b7a3f1",
+    "research/architecture_f/v20261108_01/adapters/runArchitectureFBaseline.m": "514e6c2fb3775e0b738392f9a63182fd8f89f495a514caecf79da59a00160e19"
+  },
+  "mesh_levels": [
+    0,
+    1,
+    2
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "observed_at": "2026-11-08T16:19:33.122835+00:00",
+  "deployments": [
+    {
+      "id": "e0b426bc-e2a3-481e-a3a0-540978ee191e",
+      "name": "architecture-f-cubic-elastic-proof",
+      "entrypoint": "workflows\\cubic_proof.py:cubic_proof",
+      "work_pool_name": null,
+      "schedules": [],
+      "tags": [
+        "architecture-f",
+        "conditional-homogeneous-limit",
+        "manual-only"
+      ],
+      "parameters": {},
+      "concurrency_limit": null
+    },
+    {
+      "id": "81579cc0-8e2d-4fbc-867c-d3f428aa4c8d",
+      "name": "architecture-f-local-analysis",
+      "entrypoint": "workflows\\architecture_analysis.py:architecture_analysis",
+      "work_pool_name": null,
+      "schedules": [],
+      "tags": [
+        "architecture-f",
+        "local-only",
+        "proposal-only",
+        "manual-only"
+      ],
+      "parameters": {},
+      "concurrency_limit": null
+    },
+    {
+      "id": "403cb267-637a-47f9-a234-e3b093a91e0f",
+      "name": "evidence-first-elastic-baseline",
+      "entrypoint": "workflows\\evidence_research.py:evidence_baseline",
+      "work_pool_name": null,
+      "schedules": [],
+      "tags": [
+        "research-first",
+        "conditional-elastic",
+        "manual-only"
+      ],
+      "parameters": {},
+      "concurrency_limit": null
+    },
+    {
+      "id": "2182015a-586a-468e-b01f-69738bfbc0b6",
+      "name": "phone-health-verification",
+      "entrypoint": "workflows\\phone_health.py:phone_health",
+      "work_pool_name": null,
+      "schedules": [],
+      "tags": [
+        "metadata-only",
+        "manual-only"
+      ],
+      "parameters": {},
+      "concurrency_limit": null
+    },
+    {
+      "id": "d14822f9-78f6-456a-b98b-6bf0b5be8c9b",
+      "name": "reference-scientific-review",
+      "entrypoint": "workflows\\reference_review.py:reference_review",
+      "work_pool_name": null,
+      "schedules": [],
+      "tags": [
+        "proposals-only",
+        "manual-only"
+      ],
+      "parameters": {},
+      "concurrency_limit": null
+    },
+    {
+      "id": "84e89d70-6081-4712-a328-e56bec17d5d8",
+      "name": "synthetic-verification",
+      "entrypoint": "workflows\\elastic.py:elastic",
+      "work_pool_name": null,
+      "schedules": [],
+      "tags": [],
+      "parameters": {},
+      "concurrency_limit": null
+    }
+  ],
+  "new_runner": "scripts/serve_architecture.py",
+  "new_runner_limit": 1,
+  "heavy_concurrency_limit_name": "shc-heavy-solver",
+  "new_numerical_recurring_schedule_enabled": false,
+  "endpoints_exposed_by_change": [],
+  "local_model_loaded": []
+}

@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "651f39b9bcaddd778423244ff7f7a20be454382cefbcd49bcbbf3486fe0fad17",
+    "chunk_sha256": "56203aca0cb0acadd3dec6fcd16a797675a0d82d833df24f84cfb9bc97284e45",
+    "start": 36000,
+    "end": 38158,
+    "index": 6
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:56:44.967009+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:56:56.1971798Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 10 research references related to self-healing concrete, microcapsules, and cementitious materials, covering synthesis methods, mechanisms, and testing standards\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Sodium Silicate/Polyurethane Microcapsules Synthesized for Enhancing Self-Healing Ability of Cementitious Materials: Optimization of Stirring Speeds and Evaluation of Self-Healing\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11114733400,
+    "load_duration": 3090142100,
+    "prompt_eval_count": 932,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 1448726000,
+    "eval_count": 109,
+    "eval_duration": 6568471000
+  },
+  "draft": {
+    "summary": "This excerpt lists 10 research references related to self-healing concrete, microcapsules, and cementitious materials, covering synthesis methods, mechanisms, and testing standards",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Sodium Silicate/Polyurethane Microcapsules Synthesized for Enhancing Self-Healing Ability of Cementitious Materials: Optimization of Stirring Speeds and Evaluation of Self-Healing",
+        "topic": "chemistry",
+        "start_character": 36228,
+        "end_character": 36407,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:56:56.231885+00:00"
+}

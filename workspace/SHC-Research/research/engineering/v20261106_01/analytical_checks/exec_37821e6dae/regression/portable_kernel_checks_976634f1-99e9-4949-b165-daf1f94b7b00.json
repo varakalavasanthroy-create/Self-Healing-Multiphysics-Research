@@ -1,0 +1,29 @@
+{
+  "label": "portable_kernel_checks",
+  "matlabVersion": "26.1.0.3346908 (R2026a) Update 5",
+  "executedAtUTC": "2026-11-06T15:06:34Z",
+  "total": 2,
+  "passed": 2,
+  "failed": 0,
+  "incomplete": 0,
+  "status": "PASSED",
+  "scientificValidation": "NOT_EXECUTED",
+  "criteria": [
+    {
+      "names": "testPortableKernels/testNumericalEquilibriumOfEveryMode",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.223837
+    },
+    {
+      "names": "testPortableKernels/testPolesRemainFinite",
+      "passed": true,
+      "failed": false,
+      "incomplete": false,
+      "duration": 0.0306458
+    }
+  ],
+  "csvPath": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\engineering\\v20261106_01\\analytical_checks\\exec_37821e6dae\\regression\\portable_kernel_checks_976634f1-99e9-4949-b165-daf1f94b7b00.csv",
+  "jsonPath": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\engineering\\v20261106_01\\analytical_checks\\exec_37821e6dae\\regression\\portable_kernel_checks_976634f1-99e9-4949-b165-daf1f94b7b00.json"
+}

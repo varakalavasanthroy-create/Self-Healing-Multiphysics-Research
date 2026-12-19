@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "d5d87fb8e3e3301ff37a16225eb252ceaff753919c9689a2d03325a9cab91aef",
+    "chunk_sha256": "f630d519eadd98710bc0339e8bdb491736f7251251e4214ed850873dbc237762",
+    "start": 0,
+    "end": 6000,
+    "index": 0
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:33:37.340986+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:33:49.7335632Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes a research paper using Rx-FEM and strength tracking to model fatigue damage in composites, showing excellent agreement with experimental data for open hole l\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The predictions were compared with the experimental data for three different open hole composite laminates under tension–tension fatigue and showed excellent agreement.\",\n      \"topic\": \"transport\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10560132600,
+    "load_duration": 2500095600,
+    "prompt_eval_count": 1514,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2245287000,
+    "eval_count": 96,
+    "eval_duration": 5797609000
+  },
+  "draft": {
+    "summary": "This excerpt describes a research paper using Rx-FEM and strength tracking to model fatigue damage in composites, showing excellent agreement with experimental data for open hole l",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "The predictions were compared with the experimental data for three different open hole composite laminates under tension–tension fatigue and showed excellent agreement.",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:33:49.758514+00:00"
+}

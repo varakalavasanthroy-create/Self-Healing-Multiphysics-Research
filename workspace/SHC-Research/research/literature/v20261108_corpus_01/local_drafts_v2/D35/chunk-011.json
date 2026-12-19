@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "d73c774986f892fb4cb0d3f05160dd5feab05c4b520484e108a3193e3e2eb82c",
+    "chunk_sha256": "68249aa8b3ba629605322b192d901a12c09ed743bdcd7151e5e84f486a16e381",
+    "start": 66000,
+    "end": 72000,
+    "index": 11
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:29:53.359956+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:30:05.2978447Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"The CZDHM model uses a single internal state variable to simulate healing in polymeric materials, validated for PMMA but targeting advanced cross-linking materials like DA and urea\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The proposed CZDHM was used to provide predictions for PMMA to show the capability of the model to capture healing in polymeric self-healing materials.\",\n      \"topic\": \"validation\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11803065600,
+    "load_duration": 2844293900,
+    "prompt_eval_count": 1881,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2818582000,
+    "eval_count": 101,
+    "eval_duration": 6129992000
+  },
+  "draft": {
+    "summary": "The CZDHM model uses a single internal state variable to simulate healing in polymeric materials, validated for PMMA but targeting advanced cross-linking materials like DA and urea",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The proposed CZDHM was used to provide predictions for PMMA to show the capability of the model to capture healing in polymeric self-healing materials.",
+        "topic": "validation",
+        "start_character": 66142,
+        "end_character": 66293,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:30:05.321030+00:00"
+}

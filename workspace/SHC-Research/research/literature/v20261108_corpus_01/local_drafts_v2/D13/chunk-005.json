@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "9f80ba1d63a472fe1fed9ebc70a9c6bcca53f27463945d52bfc1683ca4bd6a7b",
+    "chunk_sha256": "51137f16d648d4124c57b012438762e5ef3a3b317e58f527a35002b1259eccb4",
+    "start": 30000,
+    "end": 36000,
+    "index": 5
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:49:04.994826+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:49:16.0811Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Microcapsule repair in epoxy composites reduces electrical tree propagation by uniforming electric fields and filling defects, improving insulation but not fully restoring initial \",\n  \"excerpts\": [\n    {\n      \"quote\": \"the dielectric constant of the repair product (PDCPD) is about 2.78 which is closed to that of epoxy resin (about 3)\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10953282800,
+    "load_duration": 2825637100,
+    "prompt_eval_count": 1434,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2196827000,
+    "eval_count": 96,
+    "eval_duration": 5913751000
+  },
+  "draft": {
+    "summary": "Microcapsule repair in epoxy composites reduces electrical tree propagation by uniforming electric fields and filling defects, improving insulation but not fully restoring initial ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "the dielectric constant of the repair product (PDCPD) is about 2.78 which is closed to that of epoxy resin (about 3)",
+        "topic": "material",
+        "start_character": 30328,
+        "end_character": 30444,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:49:16.106671+00:00"
+}

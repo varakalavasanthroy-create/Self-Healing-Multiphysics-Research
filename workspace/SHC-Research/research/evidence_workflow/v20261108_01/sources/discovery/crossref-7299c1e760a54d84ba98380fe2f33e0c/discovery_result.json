@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "execution_id": "crossref-7299c1e760a54d84ba98380fe2f33e0c",
+  "created_utc": "2026-11-07T19:22:44.118640+00:00",
+  "software_version": "Python 3.12.14",
+  "source": "crossref",
+  "topic": "capsule_mechanics",
+  "public_query": "PMMA microcapsule epoxy crack interaction",
+  "source_url": "https://api.crossref.org/works?query.bibliographic=PMMA+microcapsule+epoxy+crack+interaction&rows=3&offset=0&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title%2CURL%2Clink%2Ctype",
+  "request_method": "GET",
+  "max_results": 3,
+  "page": 1,
+  "automatic_retries": 0,
+  "authentication": "NONE",
+  "claim_scope": "Metadata discovery only; not downloaded papers or verified properties",
+  "request_sent": true,
+  "http_status": 200,
+  "status": "METADATA_RETRIEVED_REVIEW_REQUIRED",
+  "items": [
+    {
+      "doi": "10.1002/app.47757",
+      "title": "Latent curing agent DDM\u2010PMMA microcapsule for epoxy resin",
+      "authors": [
+        "Liyang Zhao",
+        "Xiaojun Yang",
+        "Qingyang Li",
+        "Limin Ma"
+      ],
+      "year": 2019,
+      "record_url": "https://doi.org/10.1002/app.47757",
+      "discovery_source": "crossref",
+      "classification": "UNREVIEWED_BIBLIOGRAPHIC_METADATA",
+      "full_text_retrieved": false,
+      "target_material_transfer": "NOT_APPROVED"
+    },
+    {
+      "doi": "10.1088/1402-4896/ad69e7",
+      "title": "Modelling and optimization of epoxy-PMMA microcapsule synthesis parameter: A response surface methodology approach",
+      "authors": [
+        "Abdulafeez Olayinka Akorede",
+        "Adetutu O Aliyu",
+        "Adetayo Abdulmumin Adebisi"
+      ],
+      "year": 2024,
+      "record_url": "https://doi.org/10.1088/1402-4896/ad69e7",
+      "discovery_source": "crossref",
+      "classification": "UNREVIEWED_BIBLIOGRAPHIC_METADATA",
+      "full_text_retrieved": false,
+      "target_material_transfer": "NOT_APPROVED"
+    },
+    {
+      "doi": "10.1007/s10853-006-0512-y",
+      "title": "Fatigue crack propagation in microcapsule-toughened epoxy",
+      "authors": [
+        "E. N. Brown",
+        "S. R. White",
+        "N. R. Sottos"
+      ],
+      "year": 2006,
+      "record_url": "https://doi.org/10.1007/s10853-006-0512-y",
+      "discovery_source": "crossref",
+      "classification": "UNREVIEWED_BIBLIOGRAPHIC_METADATA",
+      "full_text_retrieved": false,
+      "target_material_transfer": "NOT_APPROVED"
+    }
+  ],
+  "rate_limit": {},
+  "raw_response_path": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\evidence_workflow\\v20261108_01\\sources\\discovery\\crossref-7299c1e760a54d84ba98380fe2f33e0c\\provider_response.bin",
+  "raw_response_sha256": "bb50c8920eed539d1fbbdc43db928387805817e120ed874ca61f53bc72b6354d"
+}

@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "347a6277a6c6547006167c12d27d5c82ff0239774a666d72c39a328165c5afe3",
+    "chunk_sha256": "a19060fb516f4cf0d1192b54a10174ed25ac8ee58504317be0878d14fe2768bb",
+    "start": 36000,
+    "end": 38212,
+    "index": 6
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:15:22.746778+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:15:34.2224901Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 27 references related to micromechanics, including studies on inhomogeneities, elastic interactions, and stress concentrations in solids, with citations from 200\",\n  \"excerpts\": [\n    {\n      \"quote\": \"In _Fundamentals of Micromechanics of Solids_ ; Wiley: Hoboken, NJ, USA, 2007; pp. 71–98. [CrossRef]\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11369877000,
+    "load_duration": 2908924100,
+    "prompt_eval_count": 980,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 1466161000,
+    "eval_count": 119,
+    "eval_duration": 6989552000
+  },
+  "draft": {
+    "summary": "This excerpt lists 27 references related to micromechanics, including studies on inhomogeneities, elastic interactions, and stress concentrations in solids, with citations from 200",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "In _Fundamentals of Micromechanics of Solids_ ; Wiley: Hoboken, NJ, USA, 2007; pp. 71–98. [CrossRef]",
+        "topic": "chemistry",
+        "start_character": 36028,
+        "end_character": 36128,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:15:34.245064+00:00"
+}

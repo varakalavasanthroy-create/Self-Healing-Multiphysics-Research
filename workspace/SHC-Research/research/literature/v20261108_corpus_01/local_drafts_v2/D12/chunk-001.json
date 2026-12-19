@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "651f39b9bcaddd778423244ff7f7a20be454382cefbcd49bcbbf3486fe0fad17",
+    "chunk_sha256": "e97b68ba6e853fe8742690e9a38876d2318de9844703b396e2ccd4e7b5dd066b",
+    "start": 6000,
+    "end": 12000,
+    "index": 1
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:55:35.831418+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:55:52.3986963Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt discusses microcapsule self-healing concrete research, focusing on healing mechanisms, materials like Na2SiO3, and experimental methods to evaluate self-healing under裂\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The other part of the research focuses on the diversity of healing conditions and the healing mechanism of microcapsule self-healing concrete.\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 16456866100,
+    "load_duration": 2792684800,
+    "prompt_eval_count": 1541,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 7604562000,
+    "eval_count": 97,
+    "eval_duration": 6041437000
+  },
+  "draft": {
+    "summary": "This excerpt discusses microcapsule self-healing concrete research, focusing on healing mechanisms, materials like Na2SiO3, and experimental methods to evaluate self-healing under裂",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The other part of the research focuses on the diversity of healing conditions and the healing mechanism of microcapsule self-healing concrete.",
+        "topic": "mechanics",
+        "start_character": 6056,
+        "end_character": 6198,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:55:52.432188+00:00"
+}

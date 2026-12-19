@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "149becd50ae19b07edc4c5ff7423984708ac49f1766b6258310d9a140770e17a",
+    "chunk_sha256": "9916e056f0308205a5b15891eab449c646038f17c1e37e079b5f79753b727c6e",
+    "start": 6000,
+    "end": 12000,
+    "index": 1
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:19:08.059719+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:19:18.545419Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Self-healing materials using microcapsules release healing agents upon damage, restoring mechanical properties like tensile strength. They apply in metals, concrete, ceramics, and \",\n  \"excerpts\": [\n    {\n      \"quote\": \"Self-healing materials based on capsules include inserting the capsules, which contain healing agents, into composite structures.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10372933600,
+    "load_duration": 3172711300,
+    "prompt_eval_count": 1288,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2007539000,
+    "eval_count": 88,
+    "eval_duration": 5176647000
+  },
+  "draft": {
+    "summary": "Self-healing materials using microcapsules release healing agents upon damage, restoring mechanical properties like tensile strength. They apply in metals, concrete, ceramics, and ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Self-healing materials based on capsules include inserting the capsules, which contain healing agents, into composite structures.",
+        "topic": "material",
+        "start_character": 6112,
+        "end_character": 6241,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:19:18.571009+00:00"
+}

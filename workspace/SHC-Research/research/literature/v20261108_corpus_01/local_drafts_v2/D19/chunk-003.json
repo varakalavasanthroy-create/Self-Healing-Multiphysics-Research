@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "64136e7cbb8f4f30ec7fd38dc2184ad5f6a87d661588d3ee0beeaea73055350b",
+    "chunk_sha256": "8c4499ce4b705e29e2b88370ec8fc6c2e0d4b70c86afc05d1ccb51f078c1160b",
+    "start": 18000,
+    "end": 24000,
+    "index": 3
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:01:11.436887+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:01:23.2565137Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Self-healing epoxy under fatigue loading showed crack arrest and life-extension via polyDCPD wedge formation. Life-extension ranged 89-213% with rest periods at Kmax, improving to \",\n  \"excerpts\": [\n    {\n      \"quote\": \"The fatigue life-extension due to precrack healing was dramatically improved by adding a rest period at Kmax.\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11698774600,
+    "load_duration": 3124553300,
+    "prompt_eval_count": 1646,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2464862000,
+    "eval_count": 99,
+    "eval_duration": 6098730000
+  },
+  "draft": {
+    "summary": "Self-healing epoxy under fatigue loading showed crack arrest and life-extension via polyDCPD wedge formation. Life-extension ranged 89-213% with rest periods at Kmax, improving to ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The fatigue life-extension due to precrack healing was dramatically improved by adding a rest period at Kmax.",
+        "topic": "mechanics",
+        "start_character": 20087,
+        "end_character": 20196,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:01:23.309588+00:00"
+}

@@ -1,0 +1,182 @@
+{
+  "$defs": {
+    "Location": {
+      "additionalProperties": false,
+      "properties": {
+        "section": {
+          "minLength": 1,
+          "title": "Section",
+          "type": "string"
+        },
+        "page": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Page"
+        },
+        "figure_table_equation": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Figure Table Equation"
+        },
+        "passage_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Passage Id"
+        },
+        "quote": {
+          "maxLength": 1800,
+          "minLength": 8,
+          "title": "Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "section",
+        "quote"
+      ],
+      "title": "Location",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "fact_id": {
+      "pattern": "^[A-Za-z0-9_-]{1,80}$",
+      "title": "Fact Id",
+      "type": "string"
+    },
+    "paper_id": {
+      "title": "Paper Id",
+      "type": "string"
+    },
+    "property_name": {
+      "minLength": 3,
+      "title": "Property Name",
+      "type": "string"
+    },
+    "value": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Value"
+    },
+    "unit": {
+      "enum": [
+        "1",
+        "m",
+        "Pa",
+        "Pa*s",
+        "kg/m3",
+        "N/m",
+        "J/m2",
+        "s",
+        "K",
+        "rad",
+        "RELATIONSHIP",
+        "UNKNOWN"
+      ],
+      "title": "Unit",
+      "type": "string"
+    },
+    "equation": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Equation"
+    },
+    "evidence_type": {
+      "enum": [
+        "MEASURED",
+        "DERIVED",
+        "ASSUMED",
+        "UNKNOWN"
+      ],
+      "title": "Evidence Type",
+      "type": "string"
+    },
+    "composition": {
+      "minLength": 3,
+      "title": "Composition",
+      "type": "string"
+    },
+    "conditions": {
+      "minLength": 5,
+      "title": "Conditions",
+      "type": "string"
+    },
+    "uncertainty": {
+      "minLength": 4,
+      "title": "Uncertainty",
+      "type": "string"
+    },
+    "confidence": {
+      "enum": [
+        "HIGH",
+        "MODERATE",
+        "LOW",
+        "UNKNOWN"
+      ],
+      "title": "Confidence",
+      "type": "string"
+    },
+    "location": {
+      "$ref": "#/$defs/Location"
+    },
+    "target_transfer": {
+      "default": "NOT_APPROVED",
+      "enum": [
+        "NOT_APPROVED",
+        "APPROVED_COMPARISON_ONLY"
+      ],
+      "title": "Target Transfer",
+      "type": "string"
+    }
+  },
+  "required": [
+    "fact_id",
+    "paper_id",
+    "property_name",
+    "unit",
+    "evidence_type",
+    "composition",
+    "conditions",
+    "uncertainty",
+    "confidence",
+    "location"
+  ],
+  "title": "Fact",
+  "type": "object"
+}

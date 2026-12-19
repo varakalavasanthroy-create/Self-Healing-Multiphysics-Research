@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "ea3396bb635bd8fd9dc7c4793f1d52d1b46e5001b91860a32ee5bbb7d53f3e46",
+    "chunk_sha256": "c1d5f755bebabf616fe779ea5dd010c1e365eae1f901f459dccaec44c3f3e134",
+    "start": 36000,
+    "end": 42000,
+    "index": 6
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:40:02.226353+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:40:14.3494006Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Simulation terminated early due to computational constraints; material constants derived from 180-min healing data show modulus recovery follows power law, with experimental and FE\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The recovered modulus of resistivity, _Mh_ which is a function of the healing time, _th_ must be used instead of the modulus for the virgin material.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12007731000,
+    "load_duration": 3078719900,
+    "prompt_eval_count": 1639,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2516590000,
+    "eval_count": 101,
+    "eval_duration": 6400015000
+  },
+  "draft": {
+    "summary": "Simulation terminated early due to computational constraints; material constants derived from 180-min healing data show modulus recovery follows power law, with experimental and FE",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The recovered modulus of resistivity, _Mh_ which is a function of the healing time, _th_ must be used instead of the modulus for the virgin material.",
+        "topic": "material",
+        "start_character": 36478,
+        "end_character": 36627,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:40:14.376334+00:00"
+}

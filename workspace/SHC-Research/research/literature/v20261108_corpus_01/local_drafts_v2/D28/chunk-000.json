@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "19d11f5b100a904998cfec176832cea4062b43dcc1dec1acd90e6ac822558806",
+    "chunk_sha256": "3b98cc5d3494a488fb3755d968490da94307468cb9dc14cd1ed2695ec437699a",
+    "start": 0,
+    "end": 6000,
+    "index": 0
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:12:58.051963+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:13:11.0142716Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes a study using DSC to determine curing kinetic parameters for epoxy composites reinforced with 20 vol% mallow fibers, analyzing effects of temperature (25-100\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The results showed that the average curing time used for the production of diglycidyl ether of bisphenol A/triethylenetetramine (DGEBA/TETA) epoxy systems or their composites ...\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12858607300,
+    "load_duration": 2819856800,
+    "prompt_eval_count": 1736,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2561920000,
+    "eval_count": 124,
+    "eval_duration": 7466275000
+  },
+  "draft": {
+    "summary": "This excerpt describes a study using DSC to determine curing kinetic parameters for epoxy composites reinforced with 20 vol% mallow fibers, analyzing effects of temperature (25-100",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "The results showed that the average curing time used for the production of diglycidyl ether of bisphenol A/triethylenetetramine (DGEBA/TETA) epoxy systems or their composites ...",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:13:11.038557+00:00"
+}

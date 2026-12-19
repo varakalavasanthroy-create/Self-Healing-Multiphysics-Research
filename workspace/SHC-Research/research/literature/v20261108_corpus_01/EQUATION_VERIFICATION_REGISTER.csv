@@ -1,0 +1,6 @@
+﻿id,equation,units,source,assumptions,status,tests
+EQ-GEO-01,L=D*(pi/(6*vf))^(1/3),m,Independent sphere-volume derivation; not an OCR transcription,One complete sphere in cubic cell; L>=D; vf<=pi/6,VERIFIED_CODE_ONLY,MATLAB10; independent17
+EQ-GEO-02,Vcore/Vouter=(1-2*t/D)^3,1,Independent concentric sphere geometry,0<2t<D; ideal spherical uniform shell,VERIFIED_CODE_ONLY,MATLAB10; independent17
+EQ-SUP-01,E[N_intersections]/A=n*D; E[Videal]/A=n*D*Vcore,1/m2; m,Independent stationary center-slab integration; F18 section3 p3521-3522 supports size/supply mechanism,Planar crack; monodisperse spheres; stationary centers; negligible edge effects; all intersected cores accessible only as upper bound,VERIFIED_CODE_ONLY,MATLAB10; independent17
+EQ-FLOW-01,q_per_depth=h^3*dp/(12*mu*x),m2/s,Independent no-slip planar Stokes integration; existing steady Fluent fixture separately recorded,Constant gap; Newtonian; steady lubrication; no contact-angle calibration,VERIFIED_CODE_ONLY,Prior actual steady Fluent3meshes; newMATLAB test
+EQ-FLOW-02,x^2=x0^2+h*gamma*cos(theta)*time/(3*mu); x<=x0+Vreservoir/(w*h),m2,Independent slit-flow and Young-Laplace force balance,"Two-wall curvature only; theta<pi/2; x0/h>=100; vented gas; fixed liquid pressure; no neck losses, curing or contact-line dynamics",VERIFIED_CODE_ONLY,Independent adaptive x-ODE17checks; no transient CFD executed

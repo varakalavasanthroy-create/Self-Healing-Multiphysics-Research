@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "28d810ddb13930edc39ec9904db9d7cb5930c52fd0f5312d294c6fd395fefe11",
+    "chunk_sha256": "b8e6f7c49f9d64b8fd0ac76d78611ae9b819b1ef6e2f803f1a2f50c9009b376f",
+    "start": 66000,
+    "end": 72000,
+    "index": 11
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:24:06.288122+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:24:17.8927283Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Microcapsule shell sealing effectiveness requires further research. Material selection, structural design, and encapsulation methods impact sealing performance, with challenges in \",\n  \"excerpts\": [\n    {\n      \"quote\": \"Through an emphasis on material choice, structural planning and creative encapsulation methods, scientists want to improve microcapsule sealing capabilities to satisfy a range of\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11486912700,
+    "load_duration": 2798076900,
+    "prompt_eval_count": 1980,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2983906000,
+    "eval_count": 92,
+    "eval_duration": 5689606000
+  },
+  "draft": {
+    "summary": "Microcapsule shell sealing effectiveness requires further research. Material selection, structural design, and encapsulation methods impact sealing performance, with challenges in ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Through an emphasis on material choice, structural planning and creative encapsulation methods, scientists want to improve microcapsule sealing capabilities to satisfy a range of",
+        "topic": "material",
+        "start_character": 66088,
+        "end_character": 66266,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:24:17.927345+00:00"
+}

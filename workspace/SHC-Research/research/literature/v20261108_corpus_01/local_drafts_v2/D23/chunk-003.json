@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "7af6be4e73c9183a89a735b5d5ed7c09d8c7e30542e47117e895f09c9911c550",
+    "chunk_sha256": "40fa10dab1a173c354bc22b750f1cc32345445a7cc02c3d59e5657e9dfb4be92",
+    "start": 18000,
+    "end": 24000,
+    "index": 3
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:06:18.329050+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:06:33.0352465Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes synthesis and characterization of epoxy microcapsules using EPON 813 and amine curing agents, with detailed procedures for capsule preparation, size analysis\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Capsules were filtered and rinsed two to three times using ethanol and then sieved between 125-180 μm, yielding an average diameter of 123 ± 34 μm.\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 14567482300,
+    "load_duration": 3402898500,
+    "prompt_eval_count": 2231,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3434160000,
+    "eval_count": 114,
+    "eval_duration": 7710962000
+  },
+  "draft": {
+    "summary": "This excerpt describes synthesis and characterization of epoxy microcapsules using EPON 813 and amine curing agents, with detailed procedures for capsule preparation, size analysis",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Capsules were filtered and rinsed two to three times using ethanol and then sieved between 125-180 μm, yielding an average diameter of 123 ± 34 μm.",
+        "topic": "chemistry",
+        "start_character": 19040,
+        "end_character": 19187,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:06:33.068736+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "d887b80eb1d9ced5f335b9211fd081641cb68d9047675bc8f17b0aff43e03f14",
+    "chunk_sha256": "a9c561b737c12a69f4f5811a67013d542e5a91bcf7dcd830675734c28b5e2a8e",
+    "start": 18000,
+    "end": 24000,
+    "index": 3
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:17:44.093440+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:17:55.5460054Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Microcapsule compression model using linear elastic strain energy with Poisson's ratio 1/3; solved via Runge-Kutta in MATLAB. Model fits experimental data until ~15% deformation, y\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The model predicts a maximum of 3–4% strain in the capsule shell wall at this point.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11357915800,
+    "load_duration": 2564986200,
+    "prompt_eval_count": 1860,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2798697000,
+    "eval_count": 97,
+    "eval_duration": 5979175000
+  },
+  "draft": {
+    "summary": "Microcapsule compression model using linear elastic strain energy with Poisson's ratio 1/3; solved via Runge-Kutta in MATLAB. Model fits experimental data until ~15% deformation, y",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The model predicts a maximum of 3–4% strain in the capsule shell wall at this point.",
+        "topic": "material",
+        "start_character": 21929,
+        "end_character": 22013,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:17:55.571271+00:00"
+}

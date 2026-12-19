@@ -1,0 +1,58 @@
+{
+  "execution_id": "scholarly_discovery_20261108_01",
+  "created_utc": "2026-11-07T19:23:12.120483+00:00",
+  "software_version": "3.12.14",
+  "configuration": {
+    "query": "PMMA microcapsule epoxy crack interaction",
+    "max_results": 3,
+    "page": 1,
+    "automatic_retries": 0,
+    "credentials": "NONE",
+    "external_account_created": false,
+    "database_search_ledger": "research.sqlite / searches",
+    "numerical_job_scheduler_unchanged": "Prefect"
+  },
+  "official_auth_documentation": {
+    "url": "https://help.openalex.org/api/authentication/",
+    "page_updated": "2026-11-03",
+    "reviewed_finding": "Basic no-key API calls are documented as available. A free key raises budget and cursor paging requires authentication. No new key/account/payment was created."
+  },
+  "live_results": [
+    {
+      "source": "crossref",
+      "status": "METADATA_RETRIEVED_REVIEW_REQUIRED",
+      "http_status": 200,
+      "result_count": 3,
+      "result_path": "research\\evidence_workflow\\v20261108_01\\sources\\discovery\\crossref-7299c1e760a54d84ba98380fe2f33e0c\\discovery_result.json",
+      "result_sha256": "4b5a0cb23dc3975b10d8b244ce0769d344e49c2269562cabc63e9ec1464bf6f4",
+      "raw_response_sha256": "bb50c8920eed539d1fbbdc43db928387805817e120ed874ca61f53bc72b6354d",
+      "request_url": "https://api.crossref.org/works?query.bibliographic=PMMA+microcapsule+epoxy+crack+interaction&rows=3&offset=0&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ccontainer-title%2CURL%2Clink%2Ctype"
+    },
+    {
+      "source": "openalex",
+      "status": "METADATA_RETRIEVED_REVIEW_REQUIRED",
+      "http_status": 200,
+      "result_count": 3,
+      "result_path": "research\\evidence_workflow\\v20261108_01\\sources\\discovery\\openalex-59b1ac601d41468e9143b8c321269597\\discovery_result.json",
+      "result_sha256": "e6b2ae72c9b432a195f35abbdaa9c802fabbbf635293ad01992ab0ca9fb396ce",
+      "raw_response_sha256": "d862b69d3830cc51949ee8f184b49fe08b33717fa6a0583e9f946efd889e3668",
+      "request_url": "https://api.openalex.org/works?search=PMMA+microcapsule+epoxy+crack+interaction&per_page=3&page=1&select=id%2Cdoi%2Cdisplay_name%2Cauthorships%2Cpublication_year%2Cprimary_location%2Copen_access"
+    }
+  ],
+  "fixture_tests": {
+    "exit_code": 0,
+    "output": "test_failed_auth_request_is_recorded_and_never_retried (test_scholarly_discovery.DiscoveryTests.test_failed_auth_request_is_recorded_and_never_retried) ... ok\ntest_fixed_endpoint_three_results_first_page_and_no_credentials (test_scholarly_discovery.DiscoveryTests.test_fixed_endpoint_three_results_first_page_and_no_credentials) ... ok\ntest_free_form_private_queries_and_unknown_sources_rejected (test_scholarly_discovery.DiscoveryTests.test_free_form_private_queries_and_unknown_sources_rejected) ... ok\ntest_metadata_is_not_promoted_to_fulltext_or_target_evidence (test_scholarly_discovery.DiscoveryTests.test_metadata_is_not_promoted_to_fulltext_or_target_evidence) ... ok\ntest_oversized_provider_result_count_rejected (test_scholarly_discovery.DiscoveryTests.test_oversized_provider_result_count_rejected) ... ok\ntest_public_approval_required_before_any_network_or_reservation (test_scholarly_discovery.DiscoveryTests.test_public_approval_required_before_any_network_or_reservation) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.151s\n\nOK\n",
+    "test_count": 6
+  },
+  "zotero_export": {
+    "path": "research\\evidence_workflow\\v20261108_01\\sources\\accepted_evidence.ris",
+    "records": 3,
+    "status": "RIS_EXPORTED_ZOTERO_IMPORT_REQUIRED"
+  },
+  "scientific_limits": [
+    "Discovery metadata is unreviewed, not downloaded full text or target data.",
+    "Top3 relevance ranking needs human/scientific review; no discovered item automatically admitted to Paper/Fact tables.",
+    "All accepted three fulltexts/facts remain separately provenance checked.",
+    "No publication threshold, material law, catalyst or solver model changed."
+  ]
+}

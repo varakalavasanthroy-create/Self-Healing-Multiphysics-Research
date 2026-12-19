@@ -1,0 +1,22 @@
+{
+  "parameter_status": "Existing uncalibrated verification working points; not measured target-system properties",
+  "outer_radius_m": 0.00002014,
+  "inner_radius_m": 0.00001776,
+  "matrix_E_Pa": 3400000000,
+  "matrix_nu": 0.35,
+  "shell_E_Pa": 3120000000,
+  "shell_nu": 0.37,
+  "core_bulk_Pa": 1500000000,
+  "KI_reference_Pa_sqrt_m": 421300,
+  "standoff_m": 0.0002014,
+  "core_initial_absolute_pressure_Pa": null,
+  "core_cavitation_pressure_Pa": null,
+  "domain_factors": [20, 40, 80],
+  "shell_layers": [4, 8, 12],
+  "matrix_layers": [12, 18, 24],
+  "angular_cells": [16, 24, 32],
+  "crack_radius_m": 0.001,
+  "crack_refinement_factors": [1, 2, 3],
+  "crack_domain_factors": [1, 2],
+  "crack_depth_radius_ratios": [2, 4]
+}

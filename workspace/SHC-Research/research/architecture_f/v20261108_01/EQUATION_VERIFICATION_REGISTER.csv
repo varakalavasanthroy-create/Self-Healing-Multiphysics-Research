@@ -1,0 +1,8 @@
+id,equation,units,status,evidence
+AF.GEOM.L,L=D*(pi/(6Vf))^(1/3),m,WORKING,Independent Python/MATLAB plus actual mesh volume
+AF.GEOM.CORE,Ri=D/2-t;Vcore=4piRi^3/3,m;m3,WORKING,Exact volume/additivity/scaling/unit tests
+AF.ELASTIC.PATCH,sigma_x=Eepsilon;Rx=sigma_xL^2;U=.5Eepsilon^2L^3,Pa;N;J,WORKING,Actual MATLAB tensor/independent scalar/native ANSYS
+AF.SLIT.IDEAL,Lfront^2/t=hgamma*cos(theta)/(3mu),m2/s,WORKING,Mathematical relation/domain tests only; target inputs unknown
+LEGACY.LEFM,KI=Ysigma*sqrt(pi*a);GI=KI^2/Eprime,Pa*sqrt(m);J/m2,UNVERIFIED,Existing independent regression; not rederived here for every specimen
+LEGACY.WEIBULL,Pf=-expm1(-integral((sigmaeff/sigma0)^m*dV/V0)),1,BLOCKED,Mathematics retained; target statistics/reference volume not calibrated
+LEGACY.RECOVERY,"eta_G,mode=Gc_healed/Gc_virgin",1,BLOCKED,Needs independent target mode-specific fracture data

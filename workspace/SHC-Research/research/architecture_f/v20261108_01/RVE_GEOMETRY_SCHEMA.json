@@ -1,0 +1,28 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "diameter_m": {
+      "exclusiveMinimum": 0,
+      "title": "Diameter M",
+      "type": "number"
+    },
+    "shell_thickness_m": {
+      "exclusiveMinimum": 0,
+      "title": "Shell Thickness M",
+      "type": "number"
+    },
+    "capsule_volume_fraction": {
+      "exclusiveMaximum": 0.5235987755982988,
+      "exclusiveMinimum": 0,
+      "title": "Capsule Volume Fraction",
+      "type": "number"
+    }
+  },
+  "required": [
+    "diameter_m",
+    "shell_thickness_m",
+    "capsule_volume_fraction"
+  ],
+  "title": "CubicCapsule",
+  "type": "object"
+}

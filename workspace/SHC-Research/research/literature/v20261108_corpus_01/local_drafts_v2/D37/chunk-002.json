@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "d5d87fb8e3e3301ff37a16225eb252ceaff753919c9689a2d03325a9cab91aef",
+    "chunk_sha256": "3132d3a81cc1e6cf370c629c26615f465364b454ac86fb451516329d1763538d",
+    "start": 12000,
+    "end": 18000,
+    "index": 2
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:34:00.361944+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:34:10.967191Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes a fatigue analysis method using Strength Tracking (ST) to update residual failure limits in composite laminates, incorporating matrix cracks via CZM and Rx-F\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The LaRC failure criterion [47] is used to calculate the static failure index f in each integration point.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10499173800,
+    "load_duration": 2556048300,
+    "prompt_eval_count": 1571,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2409613000,
+    "eval_count": 90,
+    "eval_duration": 5515958000
+  },
+  "draft": {
+    "summary": "This excerpt describes a fatigue analysis method using Strength Tracking (ST) to update residual failure limits in composite laminates, incorporating matrix cracks via CZM and Rx-F",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "The LaRC failure criterion [47] is used to calculate the static failure index f in each integration point.",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:34:10.991950+00:00"
+}

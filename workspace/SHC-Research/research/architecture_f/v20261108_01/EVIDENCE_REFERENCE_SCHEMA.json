@@ -1,0 +1,53 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "reference_id": {
+      "pattern": "^[A-Za-z0-9_.:-]{1,120}$",
+      "title": "Reference Id",
+      "type": "string"
+    },
+    "source_path": {
+      "maxLength": 400,
+      "minLength": 1,
+      "title": "Source Path",
+      "type": "string"
+    },
+    "source_sha256": {
+      "pattern": "^[0-9a-f]{64}$",
+      "title": "Source Sha256",
+      "type": "string"
+    },
+    "location": {
+      "maxLength": 500,
+      "minLength": 1,
+      "title": "Location",
+      "type": "string"
+    },
+    "unit": {
+      "pattern": "^(1|m|m2|m3|Pa|s|Pa\\*s|N/m|J/m2|N|J|K|kg/m3)$",
+      "title": "Unit",
+      "type": "string"
+    },
+    "provenance": {
+      "pattern": "^(MEASURED|PUBLISHED|DERIVED|ASSUMED|SYNTHETIC|UNKNOWN)$",
+      "title": "Provenance",
+      "type": "string"
+    },
+    "validation": {
+      "pattern": "^(CODE_VERIFIED|NUMERICALLY_VERIFIED|EXPERIMENTALLY_VALIDATED|UNVERIFIED)$",
+      "title": "Validation",
+      "type": "string"
+    }
+  },
+  "required": [
+    "reference_id",
+    "source_path",
+    "source_sha256",
+    "location",
+    "unit",
+    "provenance",
+    "validation"
+  ],
+  "title": "EvidenceReference",
+  "type": "object"
+}

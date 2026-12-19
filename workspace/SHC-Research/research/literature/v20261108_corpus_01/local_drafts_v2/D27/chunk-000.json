@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "d3c0b84005d89b042c04e7bbb74a9ed57f23bac7e5373b97d3e11d22c0f9351a",
+    "chunk_sha256": "57083235154a879e0623b8801e48b1d16cfc9f1639d1fee4f21f7b1a1ba3db4b",
+    "start": 0,
+    "end": 6000,
+    "index": 0
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:11:12.211988+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:11:26.0781811Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes a microcompression method to determine size-dependent elastic properties of PMMA microcapsules containing n-octadecane. The method models microcapsules as a \",\n  \"excerpts\": [\n    {\n      \"quote\": \"Accurate evaluation of the shell elastic modulus of Size Dependence microcapsules is of great significanceficancecance to understanding their 4.00 performancethisthis work, micro\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11769001600,
+    "load_duration": 2532625900,
+    "prompt_eval_count": 1644,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2430381000,
+    "eval_count": 113,
+    "eval_duration": 6792020000
+  },
+  "draft": {
+    "summary": "This excerpt describes a microcompression method to determine size-dependent elastic properties of PMMA microcapsules containing n-octadecane. The method models microcapsules as a ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Accurate evaluation of the shell elastic modulus of Size Dependence microcapsules is of great significanceficancecance to understanding their 4.00 performancethisthis work, micro",
+        "topic": "mechanics",
+        "start_character": 1601,
+        "end_character": 1779,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:11:26.105525+00:00"
+}

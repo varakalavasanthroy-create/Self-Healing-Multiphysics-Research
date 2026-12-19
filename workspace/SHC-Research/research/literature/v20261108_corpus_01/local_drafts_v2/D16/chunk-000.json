@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "225fbaa6f9fe53a7f0186ea9ee74dc4131f7223dd734d931d2589cbac254c385",
+    "chunk_sha256": "f6a81c7a6fd450c8e0869c9dcf2c460d6493e69095a1ccad38a1392edd0a8e88",
+    "start": 0,
+    "end": 6000,
+    "index": 0
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:56:56.245480+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:57:11.3467233Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This study innovates microcapsule-based self-healing dental polymers by adding N,N-Dimethylacrylamide (DMAM) to improve crack propagation resistance. DMAM increased toughness by 50\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The addition of DMAM as cushioning agent proved to be a successful strategy since it resulted in increased G’/G” crossover time from 0.06 (control) to 0.57 s and decreased storage\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12852720500,
+    "load_duration": 2865991200,
+    "prompt_eval_count": 1466,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2181508000,
+    "eval_count": 125,
+    "eval_duration": 7786613000
+  },
+  "draft": {
+    "summary": "This study innovates microcapsule-based self-healing dental polymers by adding N,N-Dimethylacrylamide (DMAM) to improve crack propagation resistance. DMAM increased toughness by 50",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The addition of DMAM as cushioning agent proved to be a successful strategy since it resulted in increased G’/G” crossover time from 0.06 (control) to 0.57 s and decreased storage",
+        "topic": "material",
+        "start_character": 1411,
+        "end_character": 1590,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:57:11.375334+00:00"
+}

@@ -1,0 +1,16 @@
+function mu=viscosity(network,temperature,p)
+%VISCOSITY Candidate pre-gel chemorheology, Pa*s; Inf at/after network gel.
+% All coefficients and networkGel need the same formulation's rheometry.
+% Inputs may be equal-sized arrays or scalars; no arbitrary viscosity cap.
+    assert(isnumeric(network)&&isreal(network)&&isnumeric(temperature)&&isreal(temperature)&& ...
+        (isscalar(network)||isscalar(temperature)||isequal(size(network),size(temperature)))&& ...
+        all(isfinite(network(:)))&&all(network(:)>=0)&& ...
+        all(isfinite(temperature(:)))&&all(temperature(:)>0), ...
+        'shm:ViscosityInput','Invalid conversion or temperature.');
+    R=8.31446261815324;
+    thermal=exp(p.viscosityActivationEnergy/R*(1./temperature-1/p.viscosityReferenceTemperature));
+    mu=p.muReference*thermal.*((p.networkGel-p.network0)./ ...
+        max(p.networkGel-network,realmin)).^p.viscosityExponent;
+    expandedNetwork=network+zeros(size(temperature));
+    mu(expandedNetwork>=p.networkGel)=Inf;
+end

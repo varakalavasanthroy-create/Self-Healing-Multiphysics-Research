@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "bea14053b109930f5113f87518b2407ed682ee9cd6ff523eb5471c94610ecfae",
+    "chunk_sha256": "2d28a0aa3568e1c4a7b5166a6bbde6528b12fa5a61be805b8ceef47b3553c636",
+    "start": 6000,
+    "end": 12000,
+    "index": 1
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:06:59.085207+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:07:11.559043Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt discusses modeling crack healing in self-healing materials using cohesive zone approaches, highlighting the need for simulating mechanical property recovery after heal\",\n  \"excerpts\": [\n    {\n      \"quote\": \"In the context of a capsule (or fiber)-based extrinsic self-healing system, there are two critical aspects that need to be addressed in order to achieve a robust self-healing\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12343753500,
+    "load_duration": 3553389700,
+    "prompt_eval_count": 1356,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2063559000,
+    "eval_count": 102,
+    "eval_duration": 6706953000
+  },
+  "draft": {
+    "summary": "This excerpt discusses modeling crack healing in self-healing materials using cohesive zone approaches, highlighting the need for simulating mechanical property recovery after heal",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "In the context of a capsule (or fiber)-based extrinsic self-healing system, there are two critical aspects that need to be addressed in order to achieve a robust self-healing",
+        "topic": "chemistry",
+        "start_character": 6207,
+        "end_character": 6381,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:07:11.598057+00:00"
+}

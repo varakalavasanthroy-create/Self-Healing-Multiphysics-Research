@@ -1,0 +1,43 @@
+{
+  "title": "Capillary entry from a finite microcapsule into a prescribed crack",
+  "markdown": "transport_manuscript.md",
+  "docx": "transport_manuscript.docx",
+  "markdown_sha256": "89a83d1b7094d71d73046e8a56741946c920152eef640f44f66e2522fda54022",
+  "figures": [
+    {
+      "figure": 1,
+      "source": "../reports/paper_draft/v20261116_01/RESEARCH_FIGURES/P04_native_geometry_mesh.png",
+      "caption": "Initial liquid fraction and actual L0 mesh at the prescribed right opening. The circular core and two initially gas-filled passages are the fluid domain. Coordinates are planar.",
+      "bytes": 324028,
+      "sha256": "67c19d53497e900522d139e3c824c97f942639d8d007418bd895132bea813b02"
+    },
+    {
+      "figure": 2,
+      "source": "../reports/paper_draft/v20261116_01/RESEARCH_FIGURES/P05_native_VOF_neck.png",
+      "caption": "Six saved native A07 liquid-volume-fraction fields at the prescribed opening. Flat cell colors display the stored solution. The x = 90 µm plane marks the outer shell radius used to define downstream filling.",
+      "bytes": 171165,
+      "sha256": "fd8616e7d964772683070b426b7388cd0a7a6322684d950aa35b183c3becc3d4"
+    },
+    {
+      "figure": 3,
+      "source": "../reports/paper_draft/v20261116_01/RESEARCH_FIGURES/P07_inventory_and_front.png",
+      "caption": "A07 liquid inventory and penetration metrics through 30 µs. Equivalent occupied length measures bulk liquid in the crack, while the half-liquid cell-front statistic reports the furthest qualifying centroid.",
+      "bytes": 207679,
+      "sha256": "52561624ffb5465dc7955e481f2a36fd3c0258a53c47eca973b2bab4485133f1"
+    },
+    {
+      "figure": 4,
+      "source": "../MICROCAPSULE_REAL_ANSYS_SIMULATION/remaining_stages_validation/v20261116_03/09_figures_and_reports/R01_PRESSURE_FLUX_CONNECTIVITY.png",
+      "caption": "Native liquid phase flux and adjacent-cell pressures for A07, with threshold-dependent disconnected gas-rich mesh volumes. The pressure differences are sampled cell values. The graph diagnostic describes the discretized gas region.",
+      "bytes": 238057,
+      "sha256": "15c5715a83089741809c8b4bc3568b33392a4cb4af9dbcda3e5658be8031bf84"
+    },
+    {
+      "figure": 5,
+      "source": "../reports/paper_draft/v20261116_01/RESEARCH_FIGURES/P08_CFD_numerical_sensitivity.png",
+      "caption": "Matched-time sensitivity from archived case-specific region histories. The left panel combines changes in mesh, step and partition size. The right panel compares the two time steps on one L1 mesh. The table separately applies a fixed physical region to all three cases.",
+      "bytes": 118930,
+      "sha256": "24d5910aac27c284f33d0d71d34532540da8b010c8bb2b60084292a6c07d96af"
+    }
+  ]
+}

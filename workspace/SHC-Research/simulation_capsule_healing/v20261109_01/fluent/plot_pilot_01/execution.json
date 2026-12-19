@@ -1,0 +1,335 @@
+{
+  "status": "EXECUTED_PENDING_COMPARISON",
+  "execution_id": "plot_pilot_01",
+  "software": "Fluent2026R1",
+  "processor_count": 1,
+  "source_sha256": "5f43e16815df98efd382aac7b9d92b43d40dcb1405803f5597b687718e1bc6d7",
+  "classification": "SYNTHETIC_CAPILLARY_NOT_TARGET_MATERIAL_VALIDATION",
+  "inputs": {
+    "name": "plot_pilot_01",
+    "nx": 200,
+    "ny": 4,
+    "dt": 1e-07,
+    "steps": 200,
+    "frames": 10
+  },
+  "started": 1794211726.0648997,
+  "initial_volume_unit_depth_m3": 9.999999999999996e-10,
+  "zones": "<ansys.fluent.core._grpc_services.solution_variable_service_v0.ZonesInfo object at 0x00000270738F2300>",
+  "phase_variables": [
+    "SV_BFP_V",
+    "SV_BF_MARANGONI",
+    "SV_BF_V",
+    "SV_CAP",
+    "SV_CAP_G",
+    "SV_CENTROID",
+    "SV_C_INDEX",
+    "SV_DENSITY",
+    "SV_DENSITY_M1",
+    "SV_MARKING_REGISTER",
+    "SV_MASS_IMBALANCE",
+    "SV_MOM_AP_T",
+    "SV_MOM_AP_T_M1",
+    "SV_MU_LAM",
+    "SV_P",
+    "SV_PARTITION",
+    "SV_POST_VAR",
+    "SV_P_G",
+    "SV_P_M1",
+    "SV_RELATIVE_PERMEABILITY",
+    "SV_U",
+    "SV_U_G",
+    "SV_U_M1",
+    "SV_U_PR",
+    "SV_U_RG",
+    "SV_V",
+    "SV_VOF",
+    "SV_VOF_CURVATURE",
+    "SV_VOF_M1",
+    "SV_VOF_SMOOTHED_GRAD",
+    "SV_VOLUME",
+    "SV_VOLUME_2D",
+    "SV_V_G",
+    "SV_V_M1",
+    "SV_V_PR",
+    "SV_V_RG",
+    "SV_W"
+  ],
+  "mixture_variables": [
+    "SV_BFP_V",
+    "SV_BF_MARANGONI",
+    "SV_BF_V",
+    "SV_CENTROID",
+    "SV_C_INDEX",
+    "SV_DENSITY",
+    "SV_DENSITY_M1",
+    "SV_MARKING_REGISTER",
+    "SV_MASS_IMBALANCE",
+    "SV_MOM_AP_T",
+    "SV_MOM_AP_T_M1",
+    "SV_MU_LAM",
+    "SV_P",
+    "SV_PARTITION",
+    "SV_POST_VAR",
+    "SV_P_G",
+    "SV_P_M1",
+    "SV_U",
+    "SV_U_G",
+    "SV_U_M1",
+    "SV_U_PR",
+    "SV_U_RG",
+    "SV_V",
+    "SV_VMASS_VFLUX",
+    "SV_VOLUME",
+    "SV_VOLUME_2D",
+    "SV_V_G",
+    "SV_V_M1",
+    "SV_V_PR",
+    "SV_V_RG",
+    "SV_W"
+  ],
+  "flux_report_settings": {
+    "liquid_inlet": {
+      "name": "liquid_inlet",
+      "report_type": "flux-massflow",
+      "boundaries": [
+        "inlet"
+      ],
+      "per_selection": false,
+      "average_over": 1,
+      "retain_instantaneous_values": false,
+      "phase": "phase-2",
+      "output_parameter": false,
+      "create_report_file": true,
+      "create_report_plot": false
+    },
+    "liquid_outlet": {
+      "name": "liquid_outlet",
+      "report_type": "flux-massflow",
+      "boundaries": [
+        "outlet"
+      ],
+      "per_selection": false,
+      "average_over": 1,
+      "retain_instantaneous_values": false,
+      "phase": "phase-2",
+      "output_parameter": false,
+      "create_report_file": true,
+      "create_report_plot": false
+    }
+  },
+  "monitor_settings": {
+    "name": "liquid_balance",
+    "file_name": "C:\\\\Users\\\\Admin\\\\Desktop\\\\vasanth_25mem4r27\\\\SHC-Research\\\\simulation_capsule_healing\\\\v20261109_01\\\\fluent\\\\plot_pilot_01\\\\liquid_flux.out",
+    "frequency_of": "time-step",
+    "frequency": 1,
+    "itr_index": "1",
+    "run_index": "0",
+    "report_defs": [
+      "liquid_inlet",
+      "liquid_outlet"
+    ],
+    "print": false,
+    "active": true,
+    "write_instantaneous_values": false
+  },
+  "solution_methods": {
+    "p_v_coupling": {
+      "flow_scheme": "PISO",
+      "skewness_correction_itr_count": 1,
+      "neighbor_correction_itr_count": 1,
+      "skewness_neighbor_coupling": true
+    },
+    "spatial_discretization": {
+      "gradient_scheme": "least-square-cell-based",
+      "discretization_scheme": {
+        "mom": "second-order-upwind",
+        "mp": "geo-reconstruct",
+        "pressure": "presto!"
+      }
+    },
+    "transient_formulation": "unsteady-1st-order",
+    "expert": {
+      "implicit_bodyforce_treatment": false,
+      "velocity_formulation": "absolute",
+      "physical_velocity_formulation": false,
+      "disable_rhie_chow_flux": false,
+      "presto_pressure_scheme": false,
+      "first_to_second_order_blending": 1.0
+    },
+    "high_order_term_relaxation": {
+      "enable": false,
+      "relaxation_factor": 0.75,
+      "select_variables": "flow-variables",
+      "type": "standard"
+    },
+    "multiphase_numerics": {
+      "compressible_flow": {
+        "enhanced_numerics": true,
+        "alternate_bc_formulation": false
+      },
+      "viscous_flow": {
+        "viscosity_averaging": false
+      },
+      "heat_mass_transfer": {
+        "cavitation": {
+          "schnerr_evap_coeff": 1.0,
+          "schnerr_cond_coeff": 0.2,
+          "max_vapor_pressure_ratio": 5.0,
+          "min_vapor_pressure": 1,
+          "display_clipped_pressure": true,
+          "p_limit_method": "local-pvap-min"
+        },
+        "area_density": {
+          "vof_min_seeding": 1e-06,
+          "ia_grad_sym": false
+        }
+      },
+      "advanced_stability_controls": {
+        "p_v_coupling": {
+          "rhie_chow_flux": {
+            "low_order_rhie_chow": false
+          },
+          "skewness_correction": {
+            "limit_pressure_correction_gradient": false
+          }
+        },
+        "equation_order": {
+          "solve_flow_last": false,
+          "solve_exp_vof_at_end": false
+        }
+      },
+      "default_controls": {
+        "recommended_defaults_for_existing_cases": false,
+        "revert_to_pre_r20_1_default_settings": {
+          "old_default_of_operating_density_method": false,
+          "old_default_of_volume_fraction_smoothing": false,
+          "old_variant_of_presto_for_cases_using_structured_mesh": false
+        }
+      },
+      "solution_stabilization": {
+        "execute_settings_optimization": false,
+        "execute_advanced_stabilization": false,
+        "velocity_limiting_treatment": {
+          "enable_velocity_limiting": false
+        }
+      }
+    },
+    "nita": false,
+    "vof_numerics": {
+      "high_order_rc": false,
+      "high_order_rc_hybrid_treatment": false,
+      "force_treatment_of_unsteady_rc": false,
+      "unstructured_var_presto_scheme": true,
+      "new_framework_for_vof_specific_node_based_treatment": false
+    },
+    "warped_face_gradient_correction": {
+      "enable": false
+    },
+    "poor_mesh_numerics": {
+      "cell_quality_based": false,
+      "solution_and_quality_based": false,
+      "gradient_quality_based": false,
+      "reset_poor_elements": false
+    }
+  },
+  "solution_controls": {
+    "p_v_controls": {},
+    "under_relaxation": {
+      "body-force": 1.0,
+      "density": 1,
+      "mom": 1.0,
+      "pressure": 1.0
+    },
+    "equations": {
+      "flow": true,
+      "mp": true
+    },
+    "limits": {
+      "min_pressure": 1,
+      "max_pressure": 50000000000.0
+    },
+    "advanced": {
+      "multi_grid": {
+        "mg_controls": {
+          "pressure": {
+            "cycle_type": "v-cycle",
+            "termination_criteria": 0.1,
+            "stabilization": "none"
+          },
+          "x-mom": {
+            "cycle_type": "flexible-cycle",
+            "termination_criteria": 0.1,
+            "residual_reduction_tolerance": 0.7
+          },
+          "y-mom": {
+            "cycle_type": "flexible-cycle",
+            "termination_criteria": 0.1,
+            "residual_reduction_tolerance": 0.7
+          }
+        },
+        "amg_controls": {
+          "scalar_parameters": {
+            "fixed_cycle_parameters": {
+              "pre_sweeps": 0,
+              "post_sweeps": 1,
+              "max_cycle": 30
+            },
+            "coarsening_parameters": {
+              "max_coarse_levels": 40,
+              "coarsen_by_interval": 2,
+              "conservative_coarsening": true,
+              "aggressive_coarsening": false,
+              "laplace_coarsening": false
+            },
+            "smoother_type": "Gauss-Seidel"
+          },
+          "flexible_cycle_parameters": {
+            "sweeps": 2,
+            "max_fine_relaxations": 30,
+            "max_coarse_relaxations": 50
+          },
+          "options": {
+            "verbosity": 0
+          }
+        }
+      },
+      "expert": {
+        "spatial_discretization_limiter": {
+          "limiter_type": "default",
+          "cell_to_limiting": "cell-to-face",
+          "limiter_filter": false
+        },
+        "linearized_mass_transfer_udf": true,
+        "save_cell_residuals": false,
+        "keep_temporary_memory": false,
+        "allow_all_disc_schemes": false
+      },
+      "secondary_gradient_limiting": {
+        "energy": false,
+        "uds": false
+      },
+      "enhanced_skewness_correction": false,
+      "transient_frame_motion_numerics": false,
+      "boundary_presto_treatment": false,
+      "relaxation_method": "gauss-seidel"
+    }
+  },
+  "residual_options": {
+    "criterion_type": "absolute",
+    "n_save": 1000000,
+    "normalize": false,
+    "residual_values": {
+      "scale_residuals": true,
+      "compute_local_scale": false
+    },
+    "print": true,
+    "plot": false
+  },
+  "reporting_interval": 1,
+  "steps_completed": 200,
+  "time_s": 2e-05,
+  "elapsed_s": 122.40619111061096,
+  "physical_validation": "NOT_ESTABLISHED",
+  "source_snapshot_sha256_unchanged": true
+}

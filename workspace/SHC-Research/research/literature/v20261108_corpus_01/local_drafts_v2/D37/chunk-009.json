@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "d5d87fb8e3e3301ff37a16225eb252ceaff753919c9689a2d03325a9cab91aef",
+    "chunk_sha256": "345296ec69ae6cfc2c1faef2ca1da76a59e89cc12f63d849e07618bdb318c3d5",
+    "start": 54000,
+    "end": 60000,
+    "index": 9
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:35:21.810047+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:35:34.9917884Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes a cohesive zone model (CZM) where damage onset is defined by displacement jump criteria. The damage variable D > 0 occurs when f > fr, with f calculated as λ\",\n  \"excerpts\": [\n    {\n      \"quote\": \"f = λ/Δ0, where λ-is the displacement jump and Δ0 is the static value of the damage onset displacement jump.\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 13052985000,
+    "load_duration": 2799415900,
+    "prompt_eval_count": 2377,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3549182000,
+    "eval_count": 104,
+    "eval_duration": 6688367000
+  },
+  "draft": {
+    "summary": "This excerpt describes a cohesive zone model (CZM) where damage onset is defined by displacement jump criteria. The damage variable D > 0 occurs when f > fr, with f calculated as λ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "f = λ/Δ0, where λ-is the displacement jump and Δ0 is the static value of the damage onset displacement jump.",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:35:35.019736+00:00"
+}

@@ -1,0 +1,15 @@
+usage: review_architecture_analysis.py [-h] --input-sha INPUT_SHA --decision
+                                       {APPROVE_VERIFICATION_ONLY,REJECT}
+                                       --reason REASON
+                                       request_id
+
+Record a reviewed, hash-bound decision. Neither choice submits a solver.
+
+positional arguments:
+  request_id
+
+options:
+  -h, --help            show this help message and exit
+  --input-sha INPUT_SHA
+  --decision {APPROVE_VERIFICATION_ONLY,REJECT}
+  --reason REASON

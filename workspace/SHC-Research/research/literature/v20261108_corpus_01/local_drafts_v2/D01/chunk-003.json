@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "9751024fd4c25911200cf1a5d8c27080e6fd0bf4dc088aeeae8a8d9f8354b08c",
+    "chunk_sha256": "187a385b0a568e44be37ec5f622162a2353f6d56de4a67d6c449db20ba6a3919",
+    "start": 18000,
+    "end": 24000,
+    "index": 3
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:29:04.892178+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:29:15.3745454Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt details elastic constants for epoxy fiber/matrix composites and E-glass fiber/matrix systems, using finite element modeling (FEM) to predict equivalent mechanical modi\",\n  \"excerpts\": [\n    {\n      \"quote\": \"g’s modulus at the interface region.\",\n      \"topic\": \"geometry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10367810500,
+    "load_duration": 2784734700,
+    "prompt_eval_count": 1728,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2593097000,
+    "eval_count": 79,
+    "eval_duration": 4974195000
+  },
+  "draft": {
+    "summary": "This excerpt details elastic constants for epoxy fiber/matrix composites and E-glass fiber/matrix systems, using finite element modeling (FEM) to predict equivalent mechanical modi",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "g’s modulus at the interface region.",
+        "topic": "geometry",
+        "start_character": 18000,
+        "end_character": 18036,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:29:15.399896+00:00"
+}

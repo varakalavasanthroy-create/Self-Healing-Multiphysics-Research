@@ -1,0 +1,71 @@
+Config warnings: plugins.entries.codex: plugin disabled (disabled in config) but config is present
+{
+  "mode": "inspect",
+  "targets": [
+    {
+      "archivedTranscriptFiles": [],
+      "archivedUnreferencedJsonlFiles": [],
+      "importedEntries": 0,
+      "importedTranscriptEvents": 0,
+      "issues": [],
+      "legacyEntries": 0,
+      "referencedTranscriptFiles": 0,
+      "sqliteEntries": 5,
+      "unreferencedJsonlFiles": [],
+      "validatedEntries": 0,
+      "validatedTranscriptEvents": 0,
+      "agentId": "shc-research",
+      "storePath": "C:\\Users\\Z3-F9\\.openclaw\\agents\\shc-research\\sessions\\sessions.json",
+      "sqlitePath": "C:\\Users\\Z3-F9\\.openclaw\\agents\\shc-research\\agent\\openclaw-agent.sqlite",
+      "archivedLegacyStoreFiles": [],
+      "dbStats": {
+        "dbSizeBytes": 966656,
+        "integrityCheck": "ok",
+        "largestSessions": [
+          {
+            "events": 10,
+            "rowBytes": 4035,
+            "sessionId": "33d19ed4-2a13-4cd5-9890-89f2cff62f60"
+          },
+          {
+            "events": 9,
+            "rowBytes": 3752,
+            "sessionId": "526af4b2-4ece-4407-bf9f-bc615859b200"
+          },
+          {
+            "events": 6,
+            "rowBytes": 2029,
+            "sessionId": "eb4009c6-1443-486c-980e-d376bb487c64"
+          },
+          {
+            "events": 6,
+            "rowBytes": 2001,
+            "sessionId": "9009eaec-aeef-4b88-8f70-02342f0d9a84"
+          },
+          {
+            "events": 6,
+            "rowBytes": 1962,
+            "sessionId": "bb726d5d-e02c-4f44-bdb4-13b59ea53549"
+          }
+        ],
+        "totalTranscriptRowBytes": 13779,
+        "walSizeBytes": 0
+      }
+    }
+  ],
+  "totals": {
+    "archivedLegacyStoreFiles": 0,
+    "archivedTranscriptFiles": 0,
+    "archivedUnreferencedJsonlFiles": 0,
+    "importedEntries": 0,
+    "importedTranscriptEvents": 0,
+    "issues": 0,
+    "legacyEntries": 0,
+    "reclaimedBytes": 0,
+    "sqliteEntries": 5,
+    "targets": 1,
+    "unreferencedJsonlFiles": 0,
+    "validatedEntries": 0,
+    "validatedTranscriptEvents": 0
+  }
+}

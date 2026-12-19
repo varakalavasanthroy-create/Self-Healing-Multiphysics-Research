@@ -1,0 +1,20 @@
+{
+  "observed_at": "2026-11-08T16:06:04.644564+00:00",
+  "request_id": "55e42451-2b33-4843-83d9-18ad1058bd66",
+  "resumed_prefect_run_id": "620df80d-5e99-4b5d-8011-9a35365f4ae3",
+  "resumed_state": "COMPLETED",
+  "role_starts_before": 7,
+  "role_starts_after": 7,
+  "local_model_calls_replayed": 0,
+  "intent": {
+    "allowed": true,
+    "template_id": "cubic_homogeneous_patch_v1",
+    "numeric_manifest_sha256": "d5b90e67df83e7cc738ec70c4b7de2e1ff7e8a880700b0c8f691769e2df3638f",
+    "authorization_scope": "Synthetic homogeneous elastic verification only",
+    "scheduler": "Prefect only",
+    "submitted_by_graph": false
+  },
+  "approval_actor": "AUTHORIZED_TASK_OPERATOR",
+  "checkpoint_sqlite_runtime_after_repair": "3.53.1; next invocation uses snapshotted loader",
+  "no_solver_submitted": true
+}

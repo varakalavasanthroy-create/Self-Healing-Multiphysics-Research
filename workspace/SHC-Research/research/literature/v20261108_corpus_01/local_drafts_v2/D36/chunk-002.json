@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "f281abd9d7ebd0758f94860ee4ab7deabdbfa4957b06c9c9f5810b8c811c76f2",
+    "chunk_sha256": "a4c06a28f729dc8ee77f088003adfaa8c06137163ba1fbbe61612f9256eaa8b1",
+    "start": 12000,
+    "end": 18000,
+    "index": 2
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:30:41.149988+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:30:53.5136909Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"The study uses coupled-field elements to correlate crack growth in CNTRC with electrical resistance changes. Numerical validation for stationary cracks and crack-growth cases shows\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The conducted numerical studies reveal that the presence of the crack and its growth significantly modify the electrical behavior and self-sensing capability of the CNTRC.\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12270504100,
+    "load_duration": 2791656800,
+    "prompt_eval_count": 2136,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3245686000,
+    "eval_count": 98,
+    "eval_duration": 6218373000
+  },
+  "draft": {
+    "summary": "The study uses coupled-field elements to correlate crack growth in CNTRC with electrical resistance changes. Numerical validation for stationary cracks and crack-growth cases shows",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "The conducted numerical studies reveal that the presence of the crack and its growth significantly modify the electrical behavior and self-sensing capability of the CNTRC.",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:30:53.538797+00:00"
+}

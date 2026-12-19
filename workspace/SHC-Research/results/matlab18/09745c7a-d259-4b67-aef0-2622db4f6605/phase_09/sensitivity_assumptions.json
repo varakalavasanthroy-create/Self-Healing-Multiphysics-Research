@@ -1,0 +1,59 @@
+{
+  "parameters": {
+    "radius": 2.014E-5,
+    "thickness": 2.38E-6,
+    "shellE": 3.12E+9,
+    "tensileStrength": 8.0E+7,
+    "sigma0": 1.2E+8,
+    "weibullM": 4,
+    "numberDensity": 1.0E+12,
+    "distance": 0.00020140000000000002,
+    "KI": 421300,
+    "KII": 200000,
+    "KIII": 100000,
+    "apertureMultiplier": 1,
+    "viscosity": 0.008,
+    "surfaceTension": 0.032,
+    "contactAngle": 25,
+    "neckRadius": 2E-6,
+    "catalystActive": 1,
+    "temperature": 298.15,
+    "networkGel": 0.7,
+    "bondedFraction": 0.5
+  },
+  "baselineResponses": [
+    3.0527571367820345E+7,
+    0.38159464209775429,
+    0.00091962156584348516,
+    7.6647783067675355E-10,
+    0.016487419772203898,
+    0.0071805757083490329,
+    0.99326205293587133,
+    0.95957231800297671,
+    0.47473269875186047,
+    0.34693649011432981,
+    0.30049484701896628
+  ],
+  "responseNames": [
+    "sampledPeakTensile_Pa",
+    "assumedRankineRatioFromSampledPeak",
+    "assumedWeibullPf",
+    "expectedConditionalSupplyPerArea_m",
+    "flowStopTime_s",
+    "fillingFraction",
+    "ROMPConversion",
+    "networkIndex",
+    "etaGI",
+    "etaGII",
+    "etaGIII"
+  ],
+  "fractionalStep": 0.05,
+  "scope": "Local conditional OAT sensitivity, not global Sobol, uncertainty calibration, or a universal ranking",
+  "peakSearch": {
+    "polarNodes": 73,
+    "azimuthNodes": 72,
+    "radialSamples": "inner/outer surfaces plus interior volume nodes",
+    "status": "Sampled maximum, not a proven global extremum"
+  },
+  "limitations": "20 assumed input OAT, no posterior uncertainty or global ranking; catalyst/network/healing coefficients synthetic. Gel-time sensitivity enters through the separate networkGel constitutive threshold, not a universal fitted time."
+}

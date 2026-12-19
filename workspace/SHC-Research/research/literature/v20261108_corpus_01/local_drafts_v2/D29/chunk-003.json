@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "347a6277a6c6547006167c12d27d5c82ff0239774a666d72c39a328165c5afe3",
+    "chunk_sha256": "51bf763db73ab79ad8a776c12411f8ed78768a896144fdc1e8d2e68536827b94",
+    "start": 18000,
+    "end": 24000,
+    "index": 3
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:14:36.015288+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:14:48.4860017Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"The excerpt describes numerical validation of stress components around a spherical cavity in a cylinder using ANSYS FEA. It compares analytical solutions (Equations 40-48) with FEA\", \"excerpts\": [\n    {\n      \"quote\": \"The focus of this validation was specifically set on the determination of stresses around the main equators of a spherical cavity of radius _ρ_ = 0.5 mm.\",\n      \"topic\": \"validation\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12367837800,
+    "load_duration": 2782506900,
+    "prompt_eval_count": 2110,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3121855000,
+    "eval_count": 106,
+    "eval_duration": 6453207000
+  },
+  "draft": {
+    "summary": "The excerpt describes numerical validation of stress components around a spherical cavity in a cylinder using ANSYS FEA. It compares analytical solutions (Equations 40-48) with FEA",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The focus of this validation was specifically set on the determination of stresses around the main equators of a spherical cavity of radius _ρ_ = 0.5 mm.",
+        "topic": "validation",
+        "start_character": 19546,
+        "end_character": 19699,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:14:48.513478+00:00"
+}

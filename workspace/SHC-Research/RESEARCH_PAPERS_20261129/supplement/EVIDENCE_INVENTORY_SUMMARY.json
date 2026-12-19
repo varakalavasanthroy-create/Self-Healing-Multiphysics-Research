@@ -1,0 +1,83 @@
+{
+  "inventory_scopes": [
+    "SHC-Research",
+    "ANSYS_ENGINEERING_REPORT",
+    "MATLAB_15_STAGE_PRESENTATION",
+    "MATLAB_IMAGE_ATLAS",
+    "MATLAB_ONLY_REPORT",
+    "MATLAB_PRESENTATION_EDITORIAL",
+    "MATLAB_PRESENTATION_MATLAB_IMAGES",
+    "MATLAB_PRESENTATION_OPTIMIZED",
+    "MATLAB_WORKFLOW_REPORT",
+    "SELF_HEALING_RESEARCH_PAPER",
+    "SEMINAR_TECHNICAL_REPORT",
+    "SEMINAR_TECHNICAL_REPORT_10_PAGES",
+    "build/project",
+    "build/research",
+    "build/seminar",
+    "build/seminar_revised",
+    "output/seminar",
+    "output/seminar_revised"
+  ],
+  "total_files": 120296,
+  "total_folders": 13643,
+  "inventory_logical_bytes": 180363852626,
+  "file_class_counts": {
+    "report, presentation or literature": 7703,
+    "data or parameter metadata": 26619,
+    "code or configuration": 35965,
+    "standalone image or visual source": 13902,
+    "other artifact": 27975,
+    "execution output or text": 4372,
+    "native solver or geometry": 3555,
+    "archive": 108,
+    "video or animation": 97
+  },
+  "standalone_visual_files": 13902,
+  "embedded_visual_references": 176726,
+  "embedded_visual_kinds": {
+    "PDF raster object reference": 3826,
+    "archived image member": 172900
+  },
+  "visual_container_notes": 2,
+  "scientific_anchor_sha256_count": 24,
+  "registry_verified_cases": 240,
+  "shell_fracture_level": 1,
+  "original_contact_decision": "REJECTED",
+  "stationary_mode_I_10nm": "RETAINED",
+  "sealed_slit_decision": "FAILED_FIXED_TOPOLOGY",
+  "A03_accepted_checkpoint_s": 1.5e-08,
+  "archive_relocation": {
+    "original_path": "SHC-Research/multiphysics/v20261115_02/runs/G01_C01_M1/L2_A01",
+    "receipt": "SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v12/L2_A01_STORAGE_ARCHIVE.json",
+    "file_hash_manifest": "SHC-Research/multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v12/L2_A01_STORAGE_REPLICA.json",
+    "file_count": 24,
+    "logical_bytes": 28264721961,
+    "scope": "Declared archived path only. Hashes inherited from verified replica."
+  },
+  "ignored_entries_by_reason": {
+    "current manuscript output": 1,
+    "private metadata or generated tooling directory": 149,
+    "potential credential or identity material": 132,
+    "filesystem link; archive receipts indexed separately": 8
+  },
+  "top_level_scopes_outside_selection": [
+    "SHC_24x7_Research_Agent_Starter",
+    "ansys mcp",
+    "development",
+    "extracted_project",
+    "files",
+    "matlab files",
+    "mcp",
+    "prefect",
+    "scienrific agent skills"
+  ],
+  "existing_visual_provenance_catalogs": [
+    "ANSYS_ENGINEERING_REPORT/CAPTURE_COVERAGE.csv",
+    "ANSYS_ENGINEERING_REPORT/IMAGE_MANIFEST.csv",
+    "ANSYS_ENGINEERING_REPORT/IMAGE_PAGES.csv",
+    "MATLAB_IMAGE_ATLAS/MATLAB_IMAGE_LOCATIONS.csv",
+    "SELF_HEALING_RESEARCH_PAPER/FIGURE_PROVENANCE.csv",
+    "SEMINAR_TECHNICAL_REPORT_10_PAGES/Figure_Source_Manifest.json"
+  ]
+}

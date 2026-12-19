@@ -1,0 +1,6 @@
+# Literature reproduction and its limits
+The newly acquired [PMMA-shell comparator](https://doi.org/10.1016/j.polymertesting.2017.10.014) is not a PMMA/DCPD study. Printed p333 Table4 provides four rounded modulus means. Applying the L4 factors from p331 Table2 reconstructs the PMMA-molecular-weight F ratio as 423.962984, versus the published 424.657 (0.163% difference). The independent Python calculation and source values are in INDEPENDENT_CHECKS.json. Rounding limits this comparison. Raw indentation curves were not digitized or refitted.
+
+The Shell reference viscosity conversion, 4 mPa s = 0.004 Pa s, preserves the grade and 20C context. It supplies no target wetting or kinetics. No target PMMA failure distribution, liquid-delivery history, kinetic fit or healing result has been reproduced from unavailable data. Author-host Rice PDF acquisition failed; a full-text reproduction is not claimed.
+
+Execution: `engineering_05ae65d5-83d9-479b-ac56-a64f2f11a249`. Created UTC: 2026-11-06T14:45:54.400077+00:00. Software: Python 3.12; current MATLAB and solver versions recorded by actual runs. Inputs: Preserved analytical-v1 and formal connected_consistent; conditional SI verification fixtures. Actual run timestamps/versions are in the linked execution JSON.

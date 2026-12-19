@@ -1,0 +1,108 @@
+{
+  "manuscripts": [
+    {
+      "paper": "mechanics",
+      "pages": 9,
+      "tables": 4,
+      "figures": [
+        {
+          "archive_path": "manuscript_figures/mechanics_01_GEOMETRY_A_MATLAB_ANGULAR_STRESSES.png",
+          "source_path": "../ACTUAL_CAPSULE_SHELL_FRACTURE/v01/13_matlab_comparison/GEOMETRY_A_MATLAB_ANGULAR_STRESSES.png",
+          "sha256": "c073fdddc5e839992fe4e7b6e3221a783a8a041f7c3be3a1847517eb6a60ed2d"
+        },
+        {
+          "archive_path": "manuscript_figures/mechanics_02_G01_COHESIVE_NATIVE_CONTOURS.png",
+          "source_path": "../multiphysics/WORKBENCH_MULTIPHYSICS_CAMPAIGN_v11/G01_COHESIVE_NATIVE_CONTOURS.png",
+          "sha256": "835db9b00c505499e9cb882ba1cd0424b85b046bfaf474af67ca492c727dfb06"
+        },
+        {
+          "archive_path": "manuscript_figures/mechanics_03_INTER204_NATIVE_TRACTION_SEPARATION.png",
+          "source_path": "../ACTUAL_CAPSULE_SHELL_FRACTURE/v01/05_cohesive_verification/PMMA_MODE_I_COUPON/INTER204_NATIVE_TRACTION_SEPARATION.png",
+          "sha256": "f5c84d4ca093f9396a96d3fd6a5f75994302b3f94d3ae6df8eb1684e0bfb6c95"
+        },
+        {
+          "archive_path": "manuscript_figures/mechanics_04_mechanics_sealed_slit.png",
+          "source_path": "figures/mechanics_sealed_slit.png",
+          "sha256": "82c2bf76cf01b7915c8fafd8dd7c2802c3d86ec9ff9b655182183e3a28d961e3"
+        }
+      ],
+      "word_sha256": "4b7792ae801471b5d8f89385a5f2707fb5ba5ebe3b0d874556d538f9a533d792",
+      "pdf_sha256": "f9eb0315b7649e7b03932ef6c54b77a144bc86de9e34aeff7509b296bcedc3ad"
+    },
+    {
+      "paper": "transport",
+      "pages": 9,
+      "tables": 3,
+      "figures": [
+        {
+          "archive_path": "manuscript_figures/transport_01_P04_native_geometry_mesh.png",
+          "source_path": "../reports/paper_draft/v20261116_01/RESEARCH_FIGURES/P04_native_geometry_mesh.png",
+          "sha256": "67c19d53497e900522d139e3c824c97f942639d8d007418bd895132bea813b02"
+        },
+        {
+          "archive_path": "manuscript_figures/transport_02_P05_native_VOF_neck.png",
+          "source_path": "../reports/paper_draft/v20261116_01/RESEARCH_FIGURES/P05_native_VOF_neck.png",
+          "sha256": "fd8616e7d964772683070b426b7388cd0a7a6322684d950aa35b183c3becc3d4"
+        },
+        {
+          "archive_path": "manuscript_figures/transport_03_P07_inventory_and_front.png",
+          "source_path": "../reports/paper_draft/v20261116_01/RESEARCH_FIGURES/P07_inventory_and_front.png",
+          "sha256": "52561624ffb5465dc7955e481f2a36fd3c0258a53c47eca973b2bab4485133f1"
+        },
+        {
+          "archive_path": "manuscript_figures/transport_04_R01_PRESSURE_FLUX_CONNECTIVITY.png",
+          "source_path": "../MICROCAPSULE_REAL_ANSYS_SIMULATION/remaining_stages_validation/v20261116_03/09_figures_and_reports/R01_PRESSURE_FLUX_CONNECTIVITY.png",
+          "sha256": "15c5715a83089741809c8b4bc3568b33392a4cb4af9dbcda3e5658be8031bf84"
+        },
+        {
+          "archive_path": "manuscript_figures/transport_05_P08_CFD_numerical_sensitivity.png",
+          "source_path": "../reports/paper_draft/v20261116_01/RESEARCH_FIGURES/P08_CFD_numerical_sensitivity.png",
+          "sha256": "24d5910aac27c284f33d0d71d34532540da8b010c8bb2b60084292a6c07d96af"
+        }
+      ],
+      "word_sha256": "87b5274f2a9d9d2e396b9c22a51fe590a2e0d16342f48a86926adc7aa759372d",
+      "pdf_sha256": "391605db909dca2598b52fc52576f06f10088e46f7c120f3bce0e847dceca8fa"
+    },
+    {
+      "paper": "workflow",
+      "pages": 6,
+      "tables": 2,
+      "figures": [
+        {
+          "archive_path": "manuscript_figures/workflow_01_twelve_designs.png",
+          "source_path": "../microcapsule_geometry_library/comparisons/twelve_designs.png",
+          "sha256": "dbfc1dbdf6e9c22f5739ef78fe1a85be1d9cf8f6f6b89bbdfd8b951678f03328"
+        },
+        {
+          "archive_path": "manuscript_figures/workflow_02_candidate_execution_matrix.png",
+          "source_path": "figures/candidate_execution_matrix.png",
+          "sha256": "4a120160c37909486d6fb41043e469a8768b46455e268eab945f3620413ffa0f"
+        }
+      ],
+      "word_sha256": "c309bb204d321421b57e56e73179d9ad42bd42ab7f4bc4f9ab32c4bc415a38c7",
+      "pdf_sha256": "c79e7edbd4d1a1d148333630b9d697b0dcd48d235cee9f8f3b67785f846b419f"
+    }
+  ],
+  "papers": 3,
+  "total_pages": 24,
+  "total_manuscript_figures": 11,
+  "registry_identities_verified": 240,
+  "paper_orchestra": {
+    "repository": "https://github.com/google-research/paper-orchestra",
+    "commit": "d9bae997e793a015ed38bb1605be9eb58c00284f",
+    "upstream_python_executed": "utils/common_utils.py:load_md_file",
+    "upstream_cloud_cli_invoked": false,
+    "file_hashes": {
+      "LICENSE": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+      "methods-paper_writer.py": "c9f7ef5a1d5f0f5befb72662912fc2e66127628bc320594984e6bc5a22ccf8a6",
+      "methods-prompts-content_refinement_agent.py": "a1a47043aa02f7c9a47723dea76a1fd131f5ac921cfcb01bc00a92fbb4ca3158",
+      "methods-prompts-outline_agent.py": "fb9d318dc432208cff41ee1fc340b920ca392e9db4da5dbc1d78a7493ebb2c5b",
+      "methods-prompts-section_writing_agent.py": "e222611a6f57708fe8a1b8fbee73ddcc5318eac774cd46f03478118345d3a383",
+      "paper_writing_cli.py": "bda2ac91d3775539799ebf3af3a0d4473ddfdd4179c8f9ee15bd514c284ce6b9",
+      "README.md": "6d48d5b964cb09e8362541a7c5c0df800e8b179636415299a66abc562863a795",
+      "utils-common_utils.py": "ff356e2aa117b4aa7abbf3994a40ed6aa55982fc68990daf936c7f702a7ade23",
+      "utils-content_parsing_utils.py": "a0ea73c1d1ec35179271badee185e97b75c6ba1870e7a57ea604e241d35cd37a",
+      "utils-prompt_utils.py": "72b19f8adda3b870bc797c30e1260331ce5e429c346e39b05a0ad932b858df9e"
+    }
+  }
+}

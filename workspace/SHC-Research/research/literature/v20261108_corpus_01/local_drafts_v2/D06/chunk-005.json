@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "ea3396bb635bd8fd9dc7c4793f1d52d1b46e5001b91860a32ee5bbb7d53f3e46",
+    "chunk_sha256": "12f457244c00e31b22d4f6d4e565e48560f57010d03ab77dcd96394b011da2d8",
+    "start": 30000,
+    "end": 36000,
+    "index": 5
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:39:51.620644+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:40:02.1992332Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"1D simulation shows narrower interfacial damage heals faster due to shorter chain entanglement paths, with stiffness and fracture toughness recovery decreasing as healing timescale\",\n  \"excerpts\": [\n    {\n      \"quote\": \"narrower damage heals faster than wider damage\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10475100800,
+    "load_duration": 2800454600,
+    "prompt_eval_count": 1796,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2774847000,
+    "eval_count": 77,
+    "eval_duration": 4884128000
+  },
+  "draft": {
+    "summary": "1D simulation shows narrower interfacial damage heals faster due to shorter chain entanglement paths, with stiffness and fracture toughness recovery decreasing as healing timescale",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "narrower damage heals faster than wider damage",
+        "topic": "mechanics",
+        "start_character": 30586,
+        "end_character": 30632,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:40:02.224127+00:00"
+}

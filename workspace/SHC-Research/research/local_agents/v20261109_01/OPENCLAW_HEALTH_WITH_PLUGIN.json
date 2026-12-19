@@ -1,0 +1,312 @@
+{
+  "ok": true,
+  "ts": 1794195455079,
+  "durationMs": 401,
+  "plugins": {
+    "loaded": [
+      "anthropic",
+      "browser",
+      "canvas",
+      "cua-computer",
+      "device-pair",
+      "file-transfer",
+      "gateway-isolation",
+      "geolocation",
+      "github",
+      "linux-node",
+      "memory-core",
+      "ollama",
+      "openai",
+      "shc-local-scientific",
+      "shc-phone-research",
+      "talk-voice",
+      "telegram",
+      "whatsapp",
+      "xai"
+    ],
+    "errors": [],
+    "unavailable": []
+  },
+  "configReload": {
+    "hotReloadStatus": "active"
+  },
+  "channels": {
+    "telegram": {
+      "accountId": "default",
+      "enabled": true,
+      "lastStartAt": 1794195392308,
+      "lastStopAt": 1794195391532,
+      "restartPending": false,
+      "reconnectAttempts": 0,
+      "lastConnectedAt": 1794195429433,
+      "lastEventAt": 1794195429433,
+      "lastTransportActivityAt": 1794195429433,
+      "lifecycle": "ready",
+      "lastInboundAt": null,
+      "lastOutboundAt": null,
+      "tokenSource": "config",
+      "tokenStatus": "available",
+      "mode": "polling",
+      "allowUnmentionedGroups": false,
+      "configured": true,
+      "running": true,
+      "connected": true,
+      "lastError": null,
+      "lastProbeAt": null,
+      "accounts": {
+        "default": {
+          "accountId": "default",
+          "enabled": true,
+          "lastStartAt": 1794195392308,
+          "lastStopAt": 1794195391532,
+          "restartPending": false,
+          "reconnectAttempts": 0,
+          "lastConnectedAt": 1794195429433,
+          "lastEventAt": 1794195429433,
+          "lastTransportActivityAt": 1794195429433,
+          "lifecycle": "ready",
+          "lastInboundAt": null,
+          "lastOutboundAt": null,
+          "tokenSource": "config",
+          "tokenStatus": "available",
+          "mode": "polling",
+          "allowUnmentionedGroups": false,
+          "configured": true,
+          "running": true,
+          "connected": true,
+          "lastError": null,
+          "lastProbeAt": null
+        }
+      }
+    },
+    "whatsapp": {
+      "accountId": "default",
+      "enabled": true,
+      "lastStartAt": null,
+      "lastStopAt": null,
+      "restartPending": false,
+      "reconnectAttempts": 0,
+      "healthState": "stopped",
+      "lifecycle": "stopped",
+      "busy": false,
+      "lastInboundAt": null,
+      "lastOutboundAt": null,
+      "lastConnectedAt": null,
+      "lastDisconnect": null,
+      "lastMessageAt": null,
+      "lastEventAt": null,
+      "lastRunActivityAt": null,
+      "configured": true,
+      "linked": false,
+      "running": false,
+      "stateReason": "not linked",
+      "lastError": null,
+      "statusState": "not-linked",
+      "authAgeMs": null,
+      "self": {
+        "e164": null,
+        "jid": null,
+        "lid": null
+      },
+      "connected": false,
+      "accounts": {
+        "default": {
+          "accountId": "default",
+          "enabled": true,
+          "lastStartAt": null,
+          "lastStopAt": null,
+          "restartPending": false,
+          "reconnectAttempts": 0,
+          "healthState": "stopped",
+          "lifecycle": "stopped",
+          "busy": false,
+          "lastInboundAt": null,
+          "lastOutboundAt": null,
+          "lastConnectedAt": null,
+          "lastDisconnect": null,
+          "lastMessageAt": null,
+          "lastEventAt": null,
+          "lastRunActivityAt": null,
+          "configured": true,
+          "linked": false,
+          "running": false,
+          "stateReason": "not linked",
+          "lastError": null,
+          "statusState": "not-linked",
+          "authAgeMs": null,
+          "self": {
+            "e164": null,
+            "jid": null,
+            "lid": null
+          },
+          "connected": false
+        }
+      }
+    }
+  },
+  "channelOrder": [
+    "telegram",
+    "whatsapp"
+  ],
+  "channelLabels": {
+    "telegram": "Telegram",
+    "whatsapp": "WhatsApp"
+  },
+  "heartbeatSeconds": 1800,
+  "defaultAgentId": "main",
+  "agents": [
+    {
+      "agentId": "main",
+      "isDefault": true,
+      "heartbeat": {
+        "enabled": true,
+        "every": "30m",
+        "everyMs": 1800000,
+        "prompt": "Follow the heartbeat monitor scratch context when provided. Recurring tasks are automations; create or change their schedules with the automations tool, not heartbeat scratch. Do not infer or repeat old tasks from prior chats. If nothing needs attention, reply NO_REPLY.",
+        "target": "owner",
+        "ackMaxChars": 300
+      },
+      "sessions": {
+        "path": "C:\\Users\\Z3-F9\\.openclaw\\agents\\main\\agent\\openclaw-agent.sqlite",
+        "count": 2,
+        "recent": [
+          {
+            "key": "agent:main:main",
+            "updatedAt": 1794195268068,
+            "age": 186692
+          },
+          {
+            "key": "agent:main:cron:64354db4-42bc-476f-aecf-355541677dd6",
+            "updatedAt": 1794173400576,
+            "age": 22054184
+          }
+        ]
+      }
+    },
+    {
+      "agentId": "shc-research",
+      "name": "shc-research",
+      "isDefault": false,
+      "heartbeat": {
+        "enabled": false,
+        "every": "disabled",
+        "everyMs": null,
+        "prompt": "Follow the heartbeat monitor scratch context when provided. Recurring tasks are automations; create or change their schedules with the automations tool, not heartbeat scratch. Do not infer or repeat old tasks from prior chats. If nothing needs attention, reply NO_REPLY.",
+        "target": "owner",
+        "ackMaxChars": 300
+      },
+      "sessions": {
+        "path": "C:\\Users\\Z3-F9\\.openclaw\\agents\\shc-research\\agent\\openclaw-agent.sqlite",
+        "count": 5,
+        "recent": [
+          {
+            "key": "agent:shc-research:main",
+            "updatedAt": 1794191887254,
+            "age": 3567537
+          },
+          {
+            "key": "agent:shc-research:explicit:9009eaec-aeef-4b88-8f70-02342f0d9a84",
+            "updatedAt": 1794057233188,
+            "age": 138221603
+          },
+          {
+            "key": "agent:shc-research:explicit:bb726d5d-e02c-4f44-bdb4-13b59ea53549",
+            "updatedAt": 1794052537902,
+            "age": 142916889
+          },
+          {
+            "key": "agent:shc-research:explicit:eb4009c6-1443-486c-980e-d376bb487c64",
+            "updatedAt": 1794038523022,
+            "age": 156931769
+          },
+          {
+            "key": "agent:shc-research:explicit:526af4b2-4ece-4407-bf9f-bc615859b200",
+            "updatedAt": 1794037540051,
+            "age": 157914740
+          }
+        ]
+      }
+    },
+    {
+      "agentId": "shc-failover-test",
+      "name": "shc-failover-test",
+      "isDefault": false,
+      "heartbeat": {
+        "enabled": false,
+        "every": "disabled",
+        "everyMs": null,
+        "prompt": "Follow the heartbeat monitor scratch context when provided. Recurring tasks are automations; create or change their schedules with the automations tool, not heartbeat scratch. Do not infer or repeat old tasks from prior chats. If nothing needs attention, reply NO_REPLY.",
+        "target": "owner",
+        "ackMaxChars": 300
+      },
+      "sessions": {
+        "path": "C:\\Users\\Z3-F9\\.openclaw\\agents\\shc-failover-test\\agent\\openclaw-agent.sqlite",
+        "count": 5,
+        "recent": [
+          {
+            "key": "agent:shc-failover-test:explicit:503dfb4a-ac82-4fb2-b25c-de25dda75430",
+            "updatedAt": 1794038344986,
+            "age": 157109902
+          },
+          {
+            "key": "agent:shc-failover-test:explicit:62d90fb2-9a6e-4741-bc97-f055b0a64bee",
+            "updatedAt": 1794037086204,
+            "age": 158368684
+          },
+          {
+            "key": "agent:shc-failover-test:explicit:39722366-606d-4f90-b5e1-7313b1a59b94",
+            "updatedAt": 1794036463545,
+            "age": 158991343
+          },
+          {
+            "key": "agent:shc-failover-test:explicit:e8b36667-a2bd-47b5-b4ae-d34ef809a5b9",
+            "updatedAt": 1794035606214,
+            "age": 159848674
+          },
+          {
+            "key": "agent:shc-failover-test:explicit:c0d9befc-f7f8-459d-a72e-b8ddb3b853e2",
+            "updatedAt": 1794035576134,
+            "age": 159878754
+          }
+        ]
+      }
+    }
+  ],
+  "sessions": {
+    "path": "C:\\Users\\Z3-F9\\.openclaw\\agents\\main\\agent\\openclaw-agent.sqlite",
+    "count": 2,
+    "recent": [
+      {
+        "key": "agent:main:main",
+        "updatedAt": 1794195268068,
+        "age": 186692
+      },
+      {
+        "key": "agent:main:cron:64354db4-42bc-476f-aecf-355541677dd6",
+        "updatedAt": 1794173400576,
+        "age": 22054184
+      }
+    ]
+  },
+  "eventLoop": {
+    "degraded": false,
+    "degradedSinceMs": null,
+    "reasons": [],
+    "intervalMs": 1017.3002999997698,
+    "delayP99Ms": 35.4,
+    "delayMaxMs": 35.4,
+    "utilization": 0.03,
+    "cpuCoreRatio": 0.031,
+    "cpuBreakdown": {
+      "mainThreadCoreRatio": 0.031,
+      "hostUtilization": 0.241,
+      "hostCpuCount": 28,
+      "workerCoreRatio": 0,
+      "otherThreadsCoreRatio": 0
+    }
+  },
+  "childRuntime": {
+    "execPath": "C:\\Users\\Z3-F9\\AppData\\Local\\OpenClawGatewayMSIX\\agent-node\\node-v24.22.1-win-x64\\node.exe",
+    "available": true
+  }
+}

@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\utilities\callables\__init__.py", line 71, in get_call_parameters
+    bound_signature = inspect.signature(fn).bind(*call_args, **call_kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\inspect.py", line 3280, in bind
+    return self._bind(args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\Lib\inspect.py", line 3193, in _bind
+    raise TypeError(msg) from None
+TypeError: missing a required argument: 'parent_id'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\scripts\run_fluent_completion.py", line 12, in <module>
+    complete_fluent(**request)
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\flows.py", line 1875, in __call__
+    parameters = get_call_parameters(self.fn, args, kwargs)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Desktop\vasanth_25mem4r27\SHC-Research\.venv\Lib\site-packages\prefect\utilities\callables\__init__.py", line 73, in get_call_parameters
+    raise ParameterBindError.from_bind_failure(fn, exc, call_args, call_kwargs)
+prefect.exceptions.ParameterBindError: Error binding parameters for function 'complete_fluent': missing a required argument: 'parent_id'.
+Function 'complete_fluent' has signature 'parent_id: str, repair_id: str' but received args: () and kwargs: ['parent_case_id', 'repair_id'].

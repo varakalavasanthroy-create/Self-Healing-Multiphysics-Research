@@ -1,0 +1,102 @@
+{
+  "execution_id": "validation_images_ca69b96f-d907-4871-9311-aca67d485ba4",
+  "created_utc": "2026-11-06T16:06:07.102780+00:00",
+  "input_configuration": "Preserved analytical-v1 / engineering-v20261106_01; actual solver graphics and explicitly separated literature comparator formulations",
+  "target": "PMMA-shell/DCPD-core/epoxy",
+  "target_physical_validation": "NOT_ESTABLISHED",
+  "user_authorization": "User requested real ANSYS images and use of web/published data and formulations; no approval of invented target measurements",
+  "software": "Existing MATLAB R2026a, ANSYS2026R1, Python3.12; exact executed versions in run records",
+  "kind": "capsule",
+  "status": "ACTUAL_SOLVER_GRAPHICS_EXPORTED_NOT_PHYSICAL_VALIDATION",
+  "scenes": [
+    "capsule_domain_materials",
+    "capsule_shell_mesh",
+    "capsule_nearfield_mesh",
+    "capsule_total_principal_stress",
+    "capsule_total_equivalent_stress",
+    "capsule_total_displacement",
+    "capsule_nearfield_principal_stress",
+    "capsule_domain_displacement"
+  ],
+  "source_input_sha256": "2d4eb607a441a1b90933d1bc0b4b1be3b6e7462f86b20d1bb58338cae00df8ea",
+  "command": [
+    "C:\\Program Files\\ANSYS Inc\\v261\\ansys\\bin\\winx64\\ANSYS261.exe",
+    "-b",
+    "-smp",
+    "-np",
+    "2",
+    "-m",
+    "1024",
+    "-j",
+    "render",
+    "-i",
+    "render.inp",
+    "-o",
+    "solver.out"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 20.390999999995984,
+  "error_markers": 0,
+  "warning_markers": 1,
+  "png_files": [
+    "capsule000.png",
+    "capsule001.png",
+    "capsule002.png",
+    "capsule003.png",
+    "capsule004.png",
+    "capsule005.png",
+    "capsule006.png",
+    "capsule007.png"
+  ],
+  "images": [
+    {
+      "file": "images\\ansys_capsule_domain_materials.png",
+      "native_file": "capsule000.png",
+      "sha256": "69db5f53ea43ce2704115f26b44c46867147b38d622a356ef9dcc1f76551704f",
+      "source": "Native ANSYS MAPDL PNG export"
+    },
+    {
+      "file": "images\\ansys_capsule_shell_mesh.png",
+      "native_file": "capsule001.png",
+      "sha256": "0feca3f1472b950ae135510e338c82ba89c72b00955fbdaf58c7d69e668b1a2f",
+      "source": "Native ANSYS MAPDL PNG export"
+    },
+    {
+      "file": "images\\ansys_capsule_nearfield_mesh.png",
+      "native_file": "capsule002.png",
+      "sha256": "eeeb9aaad06103c0904f10920a65e2c7d6594f37c7ab8aeaaedcf91594c280f6",
+      "source": "Native ANSYS MAPDL PNG export"
+    },
+    {
+      "file": "images\\ansys_capsule_total_principal_stress.png",
+      "native_file": "capsule003.png",
+      "sha256": "3b2a8ccc246dce3f34b291da2cd0b7a7e9efd14b7967b16911bdb53391828ba7",
+      "source": "Native ANSYS MAPDL PNG export"
+    },
+    {
+      "file": "images\\ansys_capsule_total_equivalent_stress.png",
+      "native_file": "capsule004.png",
+      "sha256": "e001a98c09e2c4dbe6844497c318d9c2854c8e2cb6641b37618158b958d6edae",
+      "source": "Native ANSYS MAPDL PNG export"
+    },
+    {
+      "file": "images\\ansys_capsule_total_displacement.png",
+      "native_file": "capsule005.png",
+      "sha256": "ec2822253fd5039b6311dafad256211c4011faf5ef57be3c2014106ef2a86021",
+      "source": "Native ANSYS MAPDL PNG export"
+    },
+    {
+      "file": "images\\ansys_capsule_nearfield_principal_stress.png",
+      "native_file": "capsule006.png",
+      "sha256": "40e7b2d3b45fea764101eb5e288ccf6b0569d2688187ac0793bb473dbe59d289",
+      "source": "Native ANSYS MAPDL PNG export"
+    },
+    {
+      "file": "images\\ansys_capsule_domain_displacement.png",
+      "native_file": "capsule007.png",
+      "sha256": "a0fc5f7ac516572eccde3d608521ee1c1b5adc3114ffff96f0309a8ef3d87618",
+      "source": "Native ANSYS MAPDL PNG export"
+    }
+  ],
+  "finished_utc": "2026-11-06T18:00:44.739187+00:00"
+}

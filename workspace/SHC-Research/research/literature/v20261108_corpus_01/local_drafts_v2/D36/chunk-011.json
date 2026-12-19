@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "f281abd9d7ebd0758f94860ee4ab7deabdbfa4957b06c9c9f5810b8c811c76f2",
+    "chunk_sha256": "d4e9716893dfade04cd778fb18be56375f22d67e94114bbd081fc522a2552ed1",
+    "start": 66000,
+    "end": 72000,
+    "index": 11
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:32:29.208885+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:33:25.7416219Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 39 references related to carbon nanotube composites, focusing on mechanical properties, electrical percolation, structural health monitoring, fracture analysis, \",\n  \"excerpts\": [\n    {\n      \"quote\": \"Influence of nano-modification on the mechanical and electrical properties of conventional fibre-reinforced composites\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 56431110200,
+    "load_duration": 47326353100,
+    "prompt_eval_count": 2246,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3426708000,
+    "eval_count": 91,
+    "eval_duration": 5663364000
+  },
+  "draft": {
+    "summary": "This excerpt lists 39 references related to carbon nanotube composites, focusing on mechanical properties, electrical percolation, structural health monitoring, fracture analysis, ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "Influence of nano-modification on the mechanical and electrical properties of conventional fibre-reinforced composites",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:33:25.768142+00:00"
+}

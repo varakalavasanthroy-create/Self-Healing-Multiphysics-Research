@@ -1,0 +1,26 @@
+{
+  "execution_id": "capsule_healing_20261109_01",
+  "date": "2026-11-09",
+  "original_case_id": "efff5620-6ca7-4e6a-899a-8c7d7d7391d8",
+  "original_finished_utc": "2026-11-07T19:24:46.111106+00:00",
+  "software": "ANSYS native MAPDL261; preserved actual outputs",
+  "classification": "EXECUTED_HISTORICAL_INTACT_ELASTIC_REPLOTTED",
+  "source_folder": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\evidence_workflow\\v20261108_01\\runs\\efff5620-6ca7-4e6a-899a-8c7d7d7391d8\\mesh_2",
+  "verified_output_sha256": {
+    "capsule.rst": "e74f876faf969a561e27a8d4fd04bc1e49e75ba406e0188b59f618fa061118d6",
+    "hydro_stress.csv": "2259fd539c81bbfd026ea645cbc2fa3c5cc0a007ee983bdb3695b2f89c207745",
+    "deviator_stress.csv": "9d6f8b4ea5900cc6b394ecceef2e5418d30c6b7dcf98e68035f6f4d3661e6e25",
+    "hydro_displacement.csv": "734d37276c6d32440b079af5b9a43e001b979a0d1ee7a04c75615db551ba1df5",
+    "deviator_displacement.csv": "a552d590f183b871c0de115114567556031f027bb604d67ebb5a6af163452dac"
+  },
+  "new_solver_execution": false,
+  "fracture": "BLOCKED",
+  "rupture_numerically": false,
+  "physical_validation": "NOT_ESTABLISHED",
+  "limitations": [
+    "Core negative pressure; cavitation data missing",
+    "Perfectly bonded intact elastic axisymmetric cell",
+    "No calibrated matrix/interface/shell fracture law",
+    "No compatible healed-region properties"
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "execution_id": "master14_20261109",
+  "iterations": 0,
+  "status": "FAILED",
+  "scope": "NATIVE_INTERFACE_INSPECTION_NO_SOLUTION",
+  "surface_forces": {
+    "surface_tension_model": false,
+    "surface_tension": [
+      {
+        "ppt_methods": "none"
+      }
+    ]
+  },
+  "surface_children": [
+    "surface_tension_model",
+    "surface_tension_model_type",
+    "wall_adhesion",
+    "jump_adhesion",
+    "drag_mixture",
+    "drag_euler",
+    "lift_euler",
+    "wall_lub_euler",
+    "turb_disp_euler",
+    "slip_velocity",
+    "surface_tension",
+    "rest_coeff"
+  ],
+  "top_wall": {
+    "name": "top",
+    "phase": {
+      "mixture": {
+        "momentum": {
+          "wall_motion": "Stationary Wall",
+          "shear_condition": "No Slip"
+        },
+        "multiphase": {}
+      },
+      "phase-1": {
+        "momentum": {},
+        "multiphase": {}
+      },
+      "phase-2": {
+        "momentum": {},
+        "multiphase": {}
+      }
+    }
+  },
+  "inlet": {
+    "name": "inlet",
+    "phase": {
+      "mixture": {
+        "momentum": {
+          "reference_frame": "Absolute",
+          "gauge_total_pressure": {
+            "option": "value",
+            "value": 0
+          },
+          "supersonic_or_initial_gauge_pressure": {
+            "option": "value",
+            "value": 0
+          },
+          "direction_specification_method": "Normal to Boundary"
+        },
+        "multiphase": {}
+      },
+      "phase-1": {
+        "momentum": {},
+        "multiphase": {}
+      },
+      "phase-2": {
+        "momentum": {},
+        "multiphase": {
+          "volume_fraction": {
+            "option": "value",
+            "value": 0
+          }
+        }
+      }
+    }
+  },
+  "outlet": {
+    "name": "outlet",
+    "phase": {
+      "mixture": {
+        "momentum": {
+          "pressure_spec": "Gauge Pressure",
+          "gauge_pressure": {
+            "option": "value",
+            "value": 0
+          },
+          "pressure_profile_multiplier": 1.0,
+          "backflow_dir_spec_method": "From Neighboring Cell",
+          "backflow_pressure_spec": "Total Pressure"
+        },
+        "multiphase": {}
+      },
+      "phase-1": {
+        "momentum": {},
+        "multiphase": {}
+      },
+      "phase-2": {
+        "momentum": {},
+        "multiphase": {
+          "volume_frac_spec_method": "Backflow Volume Fraction",
+          "backflow_volume_fraction": {
+            "option": "value",
+            "value": 0
+          }
+        }
+      }
+    }
+  },
+  "initialization_children": [
+    "initialization_type",
+    "reference_frame",
+    "defaults",
+    "localized_turb_init",
+    "hybrid_init_options",
+    "patch",
+    "open_channel_auto_init",
+    "fmg",
+    "enable_profile_memory_flushing",
+    "species_selection"
+  ],
+  "initialization_commands": [
+    "initialize",
+    "compute_defaults",
+    "standard_initialize",
+    "hybrid_initialize",
+    "list_defaults",
+    "init_turb_vel_fluctuations",
+    "init_flow_statistics",
+    "show_iterations_sampled",
+    "show_time_sampled",
+    "dpm_reset",
+    "lwf_reset",
+    "init_lwf",
+    "init_acoustics_options",
+    "levelset_auto_init",
+    "reset_initialization"
+  ],
+  "error_type": "AttributeError",
+  "reason": "'cell_registers' has no attribute 'child_names'",
+  "owned_solver_exit_confirmed": true,
+  "source_sha256": "9e438274e2f2138364ef21872e438e48b16e7a93e930455cf19fac3222f2bb77"
+}

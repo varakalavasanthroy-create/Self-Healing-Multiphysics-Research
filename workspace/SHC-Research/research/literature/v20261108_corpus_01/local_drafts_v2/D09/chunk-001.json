@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "8fc4932b1c49b04fa3c51d7a3bb11e9d1a56e02aa9a294f64273463969ca5805",
+    "chunk_sha256": "8b4dac0cc7481ecca8cd849f685d2c7249ddbdadfba8233a3a8c61e5700be7df",
+    "start": 6000,
+    "end": 12000,
+    "index": 1
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:44:37.797372+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:44:47.8172945Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt discusses vascular network design in self-healing concrete, highlighting challenges like material incompatibility, brittleness without reinforcement, and limitations. \",\n  \"excerpts\": [\n    {\n      \"quote\": \"The presence of such materials in concrete may have some unfavorable influences on the self-healing process.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 9902000500,
+    "load_duration": 2838965100,
+    "prompt_eval_count": 1337,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2034674000,
+    "eval_count": 83,
+    "eval_duration": 5014270000
+  },
+  "draft": {
+    "summary": "This excerpt discusses vascular network design in self-healing concrete, highlighting challenges like material incompatibility, brittleness without reinforcement, and limitations. ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The presence of such materials in concrete may have some unfavorable influences on the self-healing process.",
+        "topic": "material",
+        "start_character": 6058,
+        "end_character": 6166,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:44:47.843123+00:00"
+}

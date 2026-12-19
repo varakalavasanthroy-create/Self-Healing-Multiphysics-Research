@@ -1,0 +1,536 @@
+{
+  "retrieved_utc": "2026-11-07T19:11:38.910853+00:00",
+  "url": "https://api.crossref.org/works/10.1038%2Fs41598-019-54242-7",
+  "record": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          28
+        ]
+      ],
+      "date-time": "2026-10-28T04:44:19Z",
+      "timestamp": 1793162659268,
+      "version": "4.5.0"
+    },
+    "reference-count": 23,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "1",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2019,
+              11,
+              28
+            ]
+          ],
+          "date-time": "2019-11-28T00:00:00Z",
+          "timestamp": 1574899200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      },
+      {
+        "start": {
+          "date-parts": [
+            [
+              2019,
+              11,
+              28
+            ]
+          ],
+          "date-time": "2019-11-28T00:00:00Z",
+          "timestamp": 1574899200000
+        },
+        "content-version": "vor",
+        "delay-in-days": 0,
+        "URL": "https://creativecommons.org/licenses/by/4.0"
+      }
+    ],
+    "content-domain": {
+      "domain": [
+        "link.springer.com"
+      ],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Sci Rep"
+    ],
+    "abstract": "<jats:title>Abstract</jats:title><jats:p>Structural polymeric materials incorporating a microencapsulated liquid healing agent demonstrate the ability to autonomously heal cracks. Understanding how an advancing crack interacts with the microcapsules is critical to optimizing performance through tailoring the size, distribution and density of these capsules. For the first time, time-lapse synchrotron X-ray phase contrast computed tomography (CT) has been used to observe in three-dimensions (3D) the dynamic process of crack growth, microcapsule rupture and progressive release of solvent into a crack as it propagates and widens, providing unique insights into the activation and repair process. In this epoxy self-healing material, 150\u2009\u00b5m diameter microcapsules within 400\u2009\u00b5m of the crack plane are found to rupture and contribute to the healing process, their discharge quantified as a function of crack propagation and distance from the crack plane. Significantly, continued release of solvent takes place to repair the crack as it grows and progressively widens.</jats:p>",
+    "DOI": "10.1038/s41598-019-54242-7",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2019,
+          11,
+          28
+        ]
+      ],
+      "date-time": "2019-11-28T11:03:21Z",
+      "timestamp": 1574939001000
+    },
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 42,
+    "title": [
+      "Tracking capsule activation and crack healing in a microcapsule-based self-healing polymer"
+    ],
+    "prefix": "10.1038",
+    "volume": "9",
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-0904-0477",
+        "authenticated-orcid": false,
+        "given": "S. A.",
+        "family": "McDonald",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "S. B.",
+        "family": "Coban",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-5818-520X",
+        "authenticated-orcid": false,
+        "given": "N. R.",
+        "family": "Sottos",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6896-0839",
+        "authenticated-orcid": false,
+        "given": "P. J.",
+        "family": "Withers",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "297",
+    "published-online": {
+      "date-parts": [
+        [
+          2019,
+          11,
+          28
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "54242_CR1",
+        "doi-asserted-by": "publisher",
+        "first-page": "5424",
+        "DOI": "10.1002/adma.201003036",
+        "volume": "22",
+        "author": "MD Hager",
+        "year": "2010",
+        "unstructured": "Hager, M. D., Greil, P., Leyens, C., van der Zwaag, S. & Schubert, U. S. Self-healing materials. Adv. Mater. 22, 5424\u20135430 (2010).",
+        "journal-title": "Adv. Mater."
+      },
+      {
+        "key": "54242_CR2",
+        "doi-asserted-by": "publisher",
+        "first-page": "1689",
+        "DOI": "10.1098/rsta.2009.0020",
+        "volume": "367",
+        "author": "S van der Zwaag",
+        "year": "2009",
+        "unstructured": "van der Zwaag, S., van Dijk, N. H., Jonkers, H. M., Mookhoek, S. D. & Sloof, W. G. Self-healing behavior in man-made engineering materials: bioinspired but taking into account their intrinsic character. Phil. Trans. R. Soc. A 367, 1689\u20131704 (2009).",
+        "journal-title": "Phil. Trans. R. Soc. A"
+      },
+      {
+        "key": "54242_CR3",
+        "doi-asserted-by": "publisher",
+        "first-page": "794",
+        "DOI": "10.1038/35057232",
+        "volume": "409",
+        "author": "SR White",
+        "year": "2001",
+        "unstructured": "White, S. R. et al. Autonomic healing of polymer composites. Nature 409, 794\u2013797 (2001).",
+        "journal-title": "Nature"
+      },
+      {
+        "key": "54242_CR4",
+        "doi-asserted-by": "publisher",
+        "first-page": "1703",
+        "DOI": "10.1023/B:JMSC.0000016173.73733.dc",
+        "volume": "39",
+        "author": "EN Brown",
+        "year": "2004",
+        "unstructured": "Brown, E. N., White, S. R. & Sottos, N. R. Microcapsule induced toughening in a self-healing polymer composite. J. Mater. Sci. 39, 1703\u20131710 (2004).",
+        "journal-title": "J. Mater. Sci."
+      },
+      {
+        "key": "54242_CR5",
+        "doi-asserted-by": "publisher",
+        "first-page": "6266",
+        "DOI": "10.1007/s10853-006-0512-y",
+        "volume": "41",
+        "author": "EN Brown",
+        "year": "2006",
+        "unstructured": "Brown, E. N., White, S. R. & Sottos, N. R. Fatigue crack propagation in microcapsule-toughened epoxy. J. Mater. Sci. 41, 6266\u20136273 (2006).",
+        "journal-title": "J. Mater. Sci."
+      },
+      {
+        "key": "54242_CR6",
+        "doi-asserted-by": "publisher",
+        "first-page": "8830",
+        "DOI": "10.1021/ma701992z",
+        "volume": "40",
+        "author": "MM Caruso",
+        "year": "2007",
+        "unstructured": "Caruso, M. M. et al. Solvent-promoted self-healing epoxy materials. Macromolecules 40, 8830\u20138832 (2007).",
+        "journal-title": "Macromolecules"
+      },
+      {
+        "key": "54242_CR7",
+        "doi-asserted-by": "publisher",
+        "first-page": "1",
+        "DOI": "10.1179/1743280413Y.0000000023",
+        "volume": "59",
+        "author": "E Maire",
+        "year": "2014",
+        "unstructured": "Maire, E. & Withers, P. J. Quantitative X-ray tomography. Int. Mater. Rev. 59, 1\u201343 (2014).",
+        "journal-title": "Int. Mater. Rev."
+      },
+      {
+        "key": "54242_CR8",
+        "doi-asserted-by": "publisher",
+        "first-page": "127",
+        "DOI": "10.1016/j.engfracmech.2017.07.027",
+        "volume": "182",
+        "author": "SC Wu",
+        "year": "2017",
+        "unstructured": "Wu, S. C., Xiao, T. Q. & Withers, P. J. The imaging of failure in structural materials by synchrotron radiation X-ray microtomography. Eng. Fract. Mech. 182, 127\u2013156 (2017).",
+        "journal-title": "Eng. Fract. Mech."
+      },
+      {
+        "key": "54242_CR9",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/srep23040",
+        "volume": "6",
+        "author": "WG Sloof",
+        "year": "2016",
+        "unstructured": "Sloof, W. G. et al. Repeated crack healing in MAX-phase ceramics revealed by 4D in situ synchrotron X-ray tomographic microscopy. Sci. Rep. 6, 23040 (2016).",
+        "journal-title": "Sci. Rep."
+      },
+      {
+        "key": "54242_CR10",
+        "doi-asserted-by": "publisher",
+        "first-page": "441",
+        "DOI": "10.1016/j.jeurceramsoc.2016.07.018",
+        "volume": "37",
+        "author": "R Pei",
+        "year": "2017",
+        "unstructured": "Pei, R. et al. Crack healing behavior of Cr2AlC MAX phase studied by X-ray tomography. J. Eur. Ceram. Soc. 37, 441\u2013450 (2017).",
+        "journal-title": "J. Eur. Ceram. Soc."
+      },
+      {
+        "key": "54242_CR11",
+        "doi-asserted-by": "publisher",
+        "first-page": "228",
+        "DOI": "10.1002/adem.200900289",
+        "volume": "12",
+        "author": "SD Mookhoek",
+        "year": "2010",
+        "unstructured": "Mookhoek, S. D. et al. Applying SEM-based X-ray microtomography to observe self-healing in solvent encapsulated thermoplastic materials. Adv. Eng. Mater. 12, 228\u2013234 (2010).",
+        "journal-title": "Adv. Eng. Mater."
+      },
+      {
+        "key": "54242_CR12",
+        "doi-asserted-by": "publisher",
+        "first-page": "3520",
+        "DOI": "10.1016/j.polymer.2007.04.008",
+        "volume": "48",
+        "author": "JD Rule",
+        "year": "2007",
+        "unstructured": "Rule, J. D., Sottos, N. R. & White, S. R. Effect of microcapsule size on the performance of self-healing polymers. Polymer 48, 3520\u20133529 (2007).",
+        "journal-title": "Polymer"
+      },
+      {
+        "key": "54242_CR13",
+        "doi-asserted-by": "publisher",
+        "first-page": "363",
+        "DOI": "10.1098/rsif.2006.0194",
+        "volume": "4",
+        "author": "RS Trask",
+        "year": "2007",
+        "unstructured": "Trask, R. S., Williams, G. J. & Bond, I. P. Bioinspired self-healing of advanced composite structures using hollow glass fibres. J. R. Soc. Interface 4, 363\u2013371 (2007).",
+        "journal-title": "J. R. Soc. Interface"
+      },
+      {
+        "key": "54242_CR14",
+        "doi-asserted-by": "publisher",
+        "first-page": "613",
+        "DOI": "10.1016/j.compositesa.2011.12.020",
+        "volume": "43",
+        "author": "GP McCombe",
+        "year": "2012",
+        "unstructured": "McCombe, G. P., Rouse, J., Trask, R. S., Withers, P. J. & Bond, I. P. X-ray damage characterization in self-healing fibre reinforced polymers. Composites Part A 43, 613\u2013620 (2012).",
+        "journal-title": "Composites Part A"
+      },
+      {
+        "key": "54242_CR15",
+        "doi-asserted-by": "publisher",
+        "first-page": "581",
+        "DOI": "10.1038/nmat1934",
+        "volume": "6",
+        "author": "KS Toohey",
+        "year": "2007",
+        "unstructured": "Toohey, K. S., Sottos, N. R., Lewis, J. A., Moore, J. S. & White, S. R. Self-healing materials with microvascular networks. Nat. Mater. 6, 581\u2013585 (2007).",
+        "journal-title": "Nat. Mater."
+      },
+      {
+        "key": "54242_CR16",
+        "doi-asserted-by": "publisher",
+        "first-page": "4143",
+        "DOI": "10.1002/adma.200900588",
+        "volume": "21",
+        "author": "CJ Hansen",
+        "year": "2009",
+        "unstructured": "Hansen, C. J. et al. Self-healing materials with interpenetrating microvascular networks. Adv. Mater. 21, 4143\u20134147 (2009).",
+        "journal-title": "Adv. Mater."
+      },
+      {
+        "key": "54242_CR17",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1038/s41467-019-11521-1",
+        "volume": "10",
+        "author": "F Garcia-Moreno",
+        "year": "2019",
+        "unstructured": "Garcia-Moreno, F. et al. Using X-ray tomoscopy to explore the dynamics of foaming metal. Nat. Commun. 10, 3762 (2019).",
+        "journal-title": "Nat. Commun."
+      },
+      {
+        "key": "54242_CR18",
+        "doi-asserted-by": "publisher",
+        "first-page": "1898",
+        "DOI": "10.1002/adfm.200800300",
+        "volume": "18",
+        "author": "MM Caruso",
+        "year": "2008",
+        "unstructured": "Caruso, M. M., Blaiszik, B. J., White, S. R., Sottos, N. R. & Moore, J. S. Full recovery of fracture toughness using a nontoxic solvent-based self-healing system. Adv. Funct. Mater. 18, 1898\u20131904 (2008).",
+        "journal-title": "Adv. Funct. Mater."
+      },
+      {
+        "key": "54242_CR19",
+        "doi-asserted-by": "publisher",
+        "first-page": "719",
+        "DOI": "10.3109/02652040309178083",
+        "volume": "20",
+        "author": "EN Brown",
+        "year": "2003",
+        "unstructured": "Brown, E. N., Kessler, M. R., Sottos, N. R. & White, S. R. In situ poly(urea-formaldehyde) microencapsulation of dicyclopentadiene. J. Microencapsul. 20, 719\u2013730 (2003).",
+        "journal-title": "J. Microencapsul."
+      },
+      {
+        "key": "54242_CR20",
+        "doi-asserted-by": "publisher",
+        "first-page": "89",
+        "DOI": "10.1007/s11837-011-0217-9",
+        "volume": "64",
+        "author": "C Puncreobutr",
+        "year": "2012",
+        "unstructured": "Puncreobutr, C., Lee, P. D., Hamilton, R. W. & Phillion, A. B. Quantitative 3D characterization of solidification structure and defect evolution in Al alloys. JOM 64, 89\u201395 (2012).",
+        "journal-title": "JOM"
+      },
+      {
+        "key": "54242_CR21",
+        "doi-asserted-by": "publisher",
+        "first-page": "5878",
+        "DOI": "10.1063/1.364374",
+        "volume": "81",
+        "author": "P Cloetens",
+        "year": "1997",
+        "unstructured": "Cloetens, P. et al. Observation of microstructure and damage in materials by phase sensitive radiography and tomography. J. Appl. Phys. 81, 5878\u20135886 (1997).",
+        "journal-title": "J. Appl. Phys."
+      },
+      {
+        "key": "54242_CR22",
+        "doi-asserted-by": "publisher",
+        "first-page": "689",
+        "DOI": "10.1107/S0909049510024908",
+        "volume": "17",
+        "author": "V Titarenko",
+        "year": "2010",
+        "unstructured": "Titarenko, V., Titarenko, S., Withers, P. J., De Carlo, F. & Xiao, X. Improved tomographic reconstructions using adaptive time-dependent intensity normalization. J. Synchrotron Radiat. 17, 689\u2013699 (2010).",
+        "journal-title": "J. Synchrotron Radiat."
+      },
+      {
+        "key": "54242_CR23",
+        "doi-asserted-by": "publisher",
+        "first-page": "33",
+        "DOI": "10.1046/j.1365-2818.2002.01010.x",
+        "volume": "206",
+        "author": "D Paganin",
+        "year": "2002",
+        "unstructured": "Paganin, D., Mayo, S. C., Gureyev, T. E., Miller, P. R. & Wilkins, S. W. Simultaneous phase and amplitude extraction from a single defocused image of a homogeneous object. J. Microsc. 206, 33\u201340 (2002).",
+        "journal-title": "J. Microsc."
+      }
+    ],
+    "container-title": [
+      "Scientific Reports"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://www.nature.com/articles/s41598-019-54242-7.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.nature.com/articles/s41598-019-54242-7",
+        "content-type": "text/html",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://www.nature.com/articles/s41598-019-54242-7.pdf",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2022,
+          12,
+          17
+        ]
+      ],
+      "date-time": "2022-12-17T16:33:28Z",
+      "timestamp": 1671294808000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://www.nature.com/articles/s41598-019-54242-7"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          11,
+          28
+        ]
+      ]
+    },
+    "references-count": 23,
+    "journal-issue": {
+      "issue": "1",
+      "published-online": {
+        "date-parts": [
+          [
+            2019,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "54242"
+    ],
+    "URL": "https://doi.org/10.1038/s41598-019-54242-7",
+    "relation": {},
+    "ISSN": [
+      "2045-2322"
+    ],
+    "issn-type": [
+      {
+        "value": "2045-2322",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2019,
+          11,
+          28
+        ]
+      ]
+    },
+    "assertion": [
+      {
+        "value": "1 September 2019",
+        "order": 1,
+        "name": "received",
+        "label": "Received",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "8 November 2019",
+        "order": 2,
+        "name": "accepted",
+        "label": "Accepted",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "28 November 2019",
+        "order": 3,
+        "name": "first_online",
+        "label": "First Online",
+        "group": {
+          "name": "ArticleHistory",
+          "label": "Article History"
+        }
+      },
+      {
+        "value": "The authors declare no competing interests.",
+        "order": 1,
+        "name": "Ethics",
+        "group": {
+          "name": "EthicsHeading",
+          "label": "Competing interests"
+        }
+      }
+    ],
+    "article-number": "17773"
+  }
+}

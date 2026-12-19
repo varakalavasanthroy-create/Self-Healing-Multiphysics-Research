@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "b2315257133716d161e7313c0f42fffbd6d0b6e7e0459565f3994183199257af",
+    "chunk_sha256": "cd5b611ed4452bc790747cca8fc2a2060ed7412c6f4d9e464cfe465260d488ee",
+    "start": 0,
+    "end": 6000,
+    "index": 0
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:01:33.632401+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:01:46.8124356Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 30 references from physics and materials science literature, including Bell inequality tests, quantum experiments, and polymer composite self-healing research. A\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Violations of Bell’s inequality over 4 km of optical fiber\",\n      \"topic\": \"limitations\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11396996600,
+    "load_duration": 3063250700,
+    "prompt_eval_count": 2018,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3008298000,
+    "eval_count": 81,
+    "eval_duration": 5307156000
+  },
+  "draft": {
+    "summary": "This excerpt lists 30 references from physics and materials science literature, including Bell inequality tests, quantum experiments, and polymer composite self-healing research. A",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "Violations of Bell’s inequality over 4 km of optical fiber",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:01:46.833245+00:00"
+}

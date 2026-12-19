@@ -1,0 +1,1095 @@
+=== PDF PAGE 1 ===
+Investigating the Multistep Polymerization Reactions of DCPD with
+Grubbs’ First-Generation Catalyst
+Başak Ö zeroğlu* and Necati Ö zkan*
+Cite This: ACS Appl. Polym. Mater.2025,7,6250−6261
+ Read Online
+ACCESS
+ Metrics & More
+ Article Recommendations *sı Supporting Information
+ABSTRACT: Self-healing polymer composites using Grubbs’ first-
+generation (G1) catalyst and dicyclopentadiene (DCPD) as the healing
+monomer are widely used in self-healing applications. In such systems,
+DCPD released from ruptured microcapsules reacts with dispersed G1,
+enabling healing without external intervention. This study simulates the
+local DCPD−G1 interaction at the crack site using Differential Scanning
+Calorimetry (DSC) analysis, imitating self-healing conditions. The
+polymerization reactions of the DCPD−G1 system were systematically
+investigated using DSC, Dynamic Mechanical Analysis (DMA), kinetic
+modeling, Fourier Transform Infrared (FT-IR), and nuclear magnetic
+resonance (1H NMR) spectroscopy. One of the main outcomes of this
+work is the identification of three separate exothermic transitions in the
+DSC analysis. These results indicate that the polymerization follows a
+multistep pathway, starting with ROMP to form linear polydicyclopentadiene (L-PDCPD) and proceeding with cross-linking via
+olefin addition and metathesis reactions. DMA analysis, performed within temperature intervals identified in deconvoluted DSC
+peaks, further clarifies that the first process involves linear polymerization, while the second and third processes are associated with
+cross-linking reactions. A slight increase in glass transition temperature (Tg) and shear storage modulus (G′) in the first-process
+interval indicates linear PDCPD growth via increased molecular weight (Mw) and chain entanglements. In contrast, a sharp increase
+in Tg and G′ in the sample that passed through the second-process interval and a distinct stiffness increase at the onset of the third
+process (∼82 °C) indicate two distinct curing mechanisms. These findings are further supported by FT-IR analysis through the
+monitoring of the peaks at 972, 726, and 754 cm−1. Kinetic modeling (Šesták−Berggren) closely matches experimental data,
+validating this multistep polymerization reaction. The findings can clearly show the multistep polymerization process for G1 −
+catalyzed DCPD.
+KEYWORDS: ROMP, dicyclopentadiene, Grubbs’ catalyst, self-healing, deconvolution, multistep kinetics
+■INTRODUCTION
+The development of advanced materials with self-healing
+capabilities has gained significant attention in various industries,
+including aerospace and defense, where material durability and
+reliability are critical. These materials have the potential to
+enhance the structural integrity and longevity of composite
+materials by reducing the risk of catastrophic failures due to
+undetected microcracks, which can propagate and result in
+larger fractures.1 In these materials, microcapsules containing a
+healing agent and a catalytic trigger are embedded within the
+polymer matrix, creating a self-healing system.2 When the
+material is damaged, the rupture of these microcapsules occurs,
+releasing the healing agent into the damaged area. Upon contact
+with the embedded catalyst, the healing agent undergoes
+polymerization, effectively repairing the crack and restoring
+the material’s structural integrity.3 This mechanism enhances
+the usage safety of components as well as reduces the
+maintenance and repair costs.4
+Elucidation of the interaction between the encapsulated
+healing monomer and the catalyst embedded in a resin matrix is
+crucial to understanding the healing mechanism. The choice of
+catalyst is essential for polymerization reactions. It is important
+to analyze how the catalyst initiates the polymerization of the
+healing monomer, leading to the formation of a cross-linked
+network that can fill and repair cracks in the damaged material.
+The ring-opening metathesis polymerization (ROMP) of
+dicyclopentadiene (DCPD) using the ruthenium-based Grubbs’
+catalyst is considered one of the most reliable and widely used
+monomer−catalyst systems for self-healing materials.2,5−8 The
+polymerization mechanism and the resulting structure of
+Received: February 27, 2025
+Revised: April 21, 2025
+Accepted: April 21, 2025
+Published: May 7, 2025
+Articlepubs.acs.org/acsapm
+©2025TheAuthors.Publishedby
+AmericanChemicalSociety
+6250
+https://doi.org/10.1021/acsapm.5c00740
+ACS Appl. Polym. Mater.2025,7,6250−6261
+This article is licensed under CC-BY 4.0
+Downloaded via ORTA DOGU TEKNIK UNIV on June 20, 2025 at 11:52:47 (UTC).
+See https://pubs.acs.org/sharingguidelines for options on how to legitimately share published articles.
+
+
+=== PDF PAGE 2 ===
+polydicyclopentadiene (PDCPD) can vary depending on the
+type of catalyst and the reaction conditions applied.9
+PDCPD is a highly cross-linked, insoluble polymer known for
+its exceptional toughness and thermal stability. 10 It is
+synthesized via the highly exothermic ROMP of DCPD, a
+tricyclic monomer containing two unsaturated bonds that
+undergo metathesis, leading to chain-growth polymerization and
+subsequent polymer formation.2 DCPD exists in two isomeric
+forms:endo andexo.11Endo-DCPD is inexpensive, commercially
+available, and particularly attractive as a healing monomer due to
+the presence of a second olefin in its pendant ring, which
+promotes cross-linking and enables the formation of a polymer
+with good mechanical properties.4 The polymerization process
+is typically catalyzed by metal carbene complexes, with Grubbs’
+first-generation catalyst (G1), a ruthenium-based complex,
+which is the most commonly used due to its high metathesis
+activity and broad functional group compatibility.5
+DCPD has two types of cyclic olefins, which are norbornenic
+and cyclopentenic olefins with the ring strains of 27.2 and 6.8
+kcal mol−1, respectively.12,13 Both of these rings are able to bind
+with the catalyst and participate in metathesis.14−18 These two
+types of cyclic olefins resulted in two possible pathways of
+ROMP that DCPD undergoes: one where the norbornene unit
+opens, leading to linear PDCPD, and another where both the
+norbornene and pendant cyclopentenyl rings are opened,
+resulting in a cross-linked polymer.10,19−21 The reaction is
+primarily driven by the release of ring strain.22 Due to its high
+ring strain, the norbornene unit readily undergoes exothermic
+ring-opening, making the formation of linear PDCPD the
+thermodynamically favored pathway.5,18,23 However, Davidson
+et al.24 proposed an additional mechanism, suggesting that the
+olefin addition, rather than metathesis, plays a significant role in
+cross-linking by reacting at the less-strained double bond of the
+pendant cyclopentenyl ring. This highlights the coexistence of
+multiple polymerization pathways in PDCPD formation.
+To date, kinetic studies on the DCPD−G1 system in the
+literature have been conducted using both isothermal18,25 and
+dynamic5,22 DSC techniques. While isothermal DSC is useful for
+isolating time−temperature effects,18 it may fail to capture
+thermal transitions that occur during the heating phase. As a
+result, the ability to detect multiple overlapping exothermic
+events is significantly limited under isothermal conditions.
+Dynamic DSC data, on the other hand, provide a more
+comprehensive view of the reaction kinetics by capturing the
+entire process from start to finish, allowing for a more accurate
+interpretation of complex reaction mechanisms through
+comparisons at different heating rates.
+Although several dynamic kinetic studies5,22 on DCPD
+polymerization with G1 have been reported, most have
+described only a single broad exothermic peak. Closer
+inspection of those studies reveals slight shoulders in the DSC
+curves, suggesting that overlapping reactions may have occurred.
+Changes in activation energy at higher conversions also support
+the possibility of a multistep mechanism.18,26,27 In this study, we
+designed an experimental setup that enabled the clear resolution
+of three distinct exothermic transitions through deconvolution.
+This allows us to propose a multistep polymerization
+mechanism. We analyze and interpret these possible mecha-
+nisms using DSC, kinetic analysis, DMA, and 1H NMR and FT-
+IR spectroscopy to provide a detailed understanding of the
+polymerization process.
+■MATERIALS AND EXPERIMENTAL METHODS
+Materials. Commercially available endo-dicyclopentadiene (endo-
+DCPD) monomer, stabilized with 4-tert-butylpyrocatechol, was
+purchased from Sigma-Aldrich and used as-received in this study
+without further purification. Bis(tricyclohexylphosphine)benzylidine
+ruthenium(IV) dichloride (1st Generation Grubbs’ Catalyst, G1) was
+purchased from Sigma-Aldrich in the form of a fine, purple powder. The
+catalyst was stored and prepared in a glovebox with N2 purge for the
+minimization of decomposition over time. Deuterated chloroform
+(CDCl3) was purchased from Sigma-Aldrich.
+Methods. DSC Analysis. The Grubbs’ Catalyst First-Generation,
+G1, as-received and previously stored at 2 °C, was placed into a Tzero
+aluminum hermetic pan (TA Instruments, Delaware). To mimic the
+process in which DCPD, released from ruptured microcapsules, comes
+into contact with dispersed G1 particles within the polymeric matrix
+without external intervention, DCPD was added using a micropipette,
+and the pan was immediately sealed before being placed in the DSC
+sample cell (DSC 2500, TA Instruments). Three different heating rates,
+5, 10, and 15 °C min−1, were selected to optimally resolve and
+distinguish the thermal transitions, while also minimizing signal
+distortion that may occur at higher heating rates.26 Fresh samples
+were prepared for each DSC test at different heating rates, ensuring
+consistency. To avoid variations in the test results caused by differences
+in the mass of G1 or DCPD monomer, all samples were prepared with
+approximately the same proportions as those detailed in Table 1.
+1H NMR Spectroscopy Analysis. The samples were prepared
+following the same procedure as that used in the DSC analysis.
+Specifically, two samples were subjected to a dynamic heating program
+in DSC at a rate of 10 °C min−1 inTzero hermetic pans, up to 40 and 150
+°C, respectively. Upon completion of the thermal treatment, the pans
+were opened and the samples were immediately dissolved in deuterated
+chloroform (CDCl3) for 1H NMR analysis.
+Dynamic Mechanical Analysis. DMA analysis was used in this study
+to evaluate the thermal and viscoelastic properties of the materials by
+applying an oscillatory strain and measuring the resulting stress. DMA
+tests were performed using an ARES G2 Rheometer (TA Instruments,
+Delaware) in temperature ramp torsion mode at 0.1% strain and 1 Hz
+frequency. Initial sample dimensions were 28 × 11.9 × 4 mm3,
+remeasured before each run. The analysis was conducted at a 5 °C
+min−1 heating rate, starting from −100 °C, with end temperatures set at
+52, 70, and 200 °C, based on deconvoluted DSC data obtained at the
+same heating rate (Figure 5a).
+Fourier Transform Infrared Spectroscopy (FT-IR) Analysis. FT-IR
+spectroscopy measurements were carried out to investigate the
+polymerization mechanisms of the DCPD G1 system. Spectra were
+recorded using an Attenuated Total Reflectance (ATR) unit in the
+range of 4000−650 cm−1. The spectra were collected using a Bruker
+Tensor 27 FT-IR spectrometer (USA), operating at a resolution of 4
+cm−1 and 64 scans per spectrum. The sample was stepwise heated to
+predetermined temperature levels in a BINDER Classic oven
+(Germany), and FT-IR measurements were taken after each thermal
+step.
+Sample Preparation for DMA and FT-IR Analysis. A 9 ± 0.5 wt %
+mixture of G1 and DCPD was prepared, stirred at 25 °C using a Teflon-
+Table 1. Samples Analyzed by the DSC Technique
+heating rate (°C
+min−1) G1apercent(mass%) molar ratiob (G1/DCPD) molar conc. of G1 inDCPD
+5 9.14 0.0162 0.1198
+10 9.10 0.0161 0.1191
+15 9.13 0.0161 0.1196
+average 9.12 0.02 0.12
+%relativeSt.Dev. 0.33 0.26 0.26
+aDCPD density is equal to 0.978 g cm−3. bMolecular mass of the
+catalyst and DCPD are equal to 822.96 and 132.2 g mol−1,
+respectively.
+ACS Applied Polymer Materials pubs.acs.org/acsapm Article
+https://doi.org/10.1021/acsapm.5c00740
+ACS Appl. Polym. Mater.2025,7,6250−6261
+6251
+
+
+=== PDF PAGE 3 ===
+coated magnetic stir bar, and transferred to a rectangular prism-shaped
+Teflon mold once it reached a nonpourable viscosity. After waiting 14 h
+at 25 °C for handling purposes, the sample was removed for subsequent
+DMA and FT-IR analyses. Therefore, this sample had only a
+temperature history of 25 °C at the beginning.
+■RESULTS ANDDISCUSSION
+DSC Analysis and Data Deconvolution. The polymer-
+ization of DCPD in the presence of G1 was studied using the
+nonisothermal DSC technique at different heating rates (β). An
+endothermic transition is observed around 13 °C in the DSC
+plot, as seen in Figure S1. This endothermic peak is related to the
+melting of DCPD.5−25 The exothermic reaction due to the
+polymerization and melting of DCPD occurs simultaneously.
+The initial exotherm cannot be analyzed accurately due to the
+overlapping reactions. Therefore, the baseline was used for the
+correction. Figure S1 shows the procedure for obtaining the
+corrected heat flow signal, which will be used for the modeling of
+polymerization reactions of the DCPD-G1 mixture.
+The DSC curves of DCPD monomer and G1 mixture at
+various heating rates are presented in Figure 1a. For each heating
+rate, three characteristic exothermic maxima can be observed. As
+the heating rates increase, the exothermic peak shifts toward
+higher temperatures. Experiments with applied heating rates
+lower than 5 °C min−1 did not result in any valuable information,
+as the third exothermic peaks observed were very small. It was
+not possible to use a higher sample mass due to exothermicity,
+since the pan is hermetically sealed.
+The total reaction enthalpy and peak temperatures corre-
+sponding to the three maxima are summarized in Table 2. The
+enthalpy values obtained in this study reflect an experimental
+setup designed to simulate self-healing process conditions.
+Unlike methods that involve fully dissolving the catalyst in
+DCPD,5,18,22 our approach mimics composite systems by
+limiting the contact between G1 and DCPD. Although this
+resulted in lower total heat flow, the characteristic thermal
+transitions remained clearly distinguishable. A schematic
+illustration of the different sample preparation routes, along
+with the resulting differences in the DSC curves, is provided in
+Figure S2. Supporting DSC experiment with dissolved G1
+sample (Figure S2b1) confirmed that our result (ΔHT = 357.26 J
+g−1) is consistent with literature enthalpies.4,18,22
+Polymerization kinetics of thermosetting polymers using DSC
+is a widely used experimental technique.28−32 In DSC analysis,
+the heat evolved during the reaction is measured, enabling the
+determination of the degree of conversion. The degree of
+conversion (α) is defined as the ratio of the heat evolved up to
+the present time to the total heat of reaction that the sample can
+release. This value ranges from 0, indicating no reaction, to 1,
+representing the completion of polymerization reactions. The
+degree of conversion is calculated using the following equation:
+H
+ H
+(T)
+ T
+=
+(1)
+where H(T) is the enthalpy of reaction up to a certain
+temperature T, and HT is the total enthalpy of the polymer-
+ization reaction. DSC continuously records the heat released
+during polymerization, which is then integrated to obtainH(T).
+The heat of the polymerization reaction is obtained by
+integrating the entire area under the heat flow curve. Figure
+1b shows α vs temperature at different heating rates. The curves
+deviate from a smooth S-shape, indicating a multistep
+mechanism. It was hypothesized that the three peaks obtained
+during the DSC analysis correspond to three different
+mechanisms that DCPD undergoes in the presence of the G1.
+Based on this hypothesis, the curves were deconvoluted using
+OriginLab software to examine the kinetic behavior of each
+transition separately. The fitting procedure, detailed in
+Supporting Information, was carried out through iterative
+optimization until the change in parameters between steps
+reached a minimum, ensuring a reliable fit for each peak.
+Deconvoluted data plots for each heating rate as well as Adj.R2
+values for all fits, can be viewed in Supporting Information
+(Figures S3−S5 and Tables S1−S3). Deconvoluted data and
+raw data plots for each heating rate and curves of the sum of
+deconvoluted processes are illustrated in Figure 2. The
+repeatability across heating rates confirmed the reliability of
+the deconvolution approach. Each peak showed a clear shift to
+higher temperatures and an increase in area with increasing
+heating rate, which is characteristic of kinetically controlled
+chemical reactions.26,33 The raw data and the sum of the
+deconvoluted peaks obtained after deconvolution were found to
+be nearly identical. This observation is further supported by the
+Adj. R2 values obtained after fitting, indicate consistent and
+Figure 1. (a) DSC curves of the samples at different heating rates and (b) curves of degree of conversion versus temperature.
+Table 2. Total Heat of Reaction ΔHT (J g−1) and Peak
+Temperatures for DCPD−G1 System for Each Heating Rate
+heating rate (°C min−1) ΔHT (J g−1) Tp1 (°C) Tp2 (°C) Tp3 (°C)
+5 141.93 53.73 86.65 113.48
+10 146.33 59.66 96.79 117.57
+15 148.54 65.61 105.25 127.01
+ACS Applied Polymer Materials pubs.acs.org/acsapm Article
+https://doi.org/10.1021/acsapm.5c00740
+ACS Appl. Polym. Mater.2025,7,6250−6261
+6252
+
+
+=== PDF PAGE 4 ===
+reliable results. Among the curves, the one corresponding to the
+heating rate of 5 °C min−1 exhibited the greatest discrepancy in
+the curve fitting.
+By applying the deconvolution process, the original raw data
+are extracted into three different processes. Heat flow and degree
+of conversion, α, versus temperature curves for each process at
+different heating rates are plotted separately as in Figure 3. All of
+the processes resemble the autocatalytic system characteristics.
+As the heating rate increases, the peak grows linearly, and the
+temperature of the exothermic peak shifts to higher temperature
+values.34−36 This initial large exotherm corresponds to a high
+energy release, which is characteristic of the ring strain energy
+stored in the norbornene unit. This behavior aligns with
+reported findings37 on the high ring strain of norbornene,
+confirming that the first major exotherm primarily arises from its
+ROMP-driven ring-opening reaction.
+Modeling of Polymerization Reactions. The kinetic
+analysis of the healing mechanism facilitated by DCPD and
+embedded G1 will contribute to understanding the self-healing
+process of structures that have been impacted or have undergone
+certain usage, ensuring their recovery and extended lifespan.
+For solid-state reactions, the rate of a reaction is composed of
+two functions: one is temperature-dependent and the second
+one is conversion dependent. This relationship can be expressed
+as38
+d
+ dt k(T) f( ) =
+(2)
+where t is the reaction time, α is the degree of conversion, T is
+the absolute temperature, k(T) is the reaction rate constant, and
+f(α) corresponds to the reaction model.
+The temperature dependence of the rate constant follows the
+Arrhenius equation:
+i
+ k
+j
+j
+ j
+y
+ {
+z
+z
+ z A Ek(T) exp RT a = ·
+(3)
+whereA is the pre-exponential factor,Ea is the activation energy,
+R is the universal gas constant, and T is the temperature in
+Kelvin. The model-free iso-conversional method allows for the
+determination of the activation energy (Ea) without assuming a
+specific reaction model, allowing for a more flexible and accurate
+determination of kinetic parameters. It states that the reaction
+rate depends solely on the temperature. This can be shown by
+combining eqs 2 and 3, taking the logarithm of both sides that39
+i
+ k
+j
+j
+ j
+y
+ {
+z
+z
+ z A E fln d dt ln RT ln ( ( )) a = +
+(4)
+The slope of the plot ln(dα/dt) versus T−1 for the same value of
+alpha conversion gives the value ofEa (Figure S6).
+Following the determination of the apparent activation energy
+(Ea), the explicit form of the f(α) function in eq 2 can be derived
+using various specific kinetic models. 40−43 The Šesták−
+Berggren model,41 a two-parameter (m, n) autocatalytic model
+(eq 5), is widely used for polymer cross-linking reactions:44,45
+i
+ k
+j
+j
+ j
+y
+ {
+z
+z
+ z A Ed dt exp RT (1 ) m na = · · ·
+(5)
+This study applies it to describe the multistep polymerization of
+DCPD, integrating contribution coefficients (X, Y, Z) to
+quantify each reaction step’s influence:
+i
+k
+j
+j
+j
+y
+{
+z
+z
+z
+i
+k
+j
+j
+j
+y
+{
+z
+z
+z
+i
+ k
+j
+j
+j
+y
+ {
+z
+z
+z
+X A
+E
+Y A
+E
+Z A
+E
+d
+dt
+exp
+RT
+(1 )
+exp
+RT
+(1 )
+exp
+ RT (1 )
+n
+n
+n
+1
+a1 m1 1
+2
+a2 m2 2
+3
+a3
+m3 3
+· ·
+· ·
++ · ·
+· ·
++ ·
+·
+· ·
+(6)
+The determination of m and n was performed using Malek’s
+shape factor functions46 and is provided in the Supporting
+Information (eqs S1−S6, Figures S7−S8, and Table S4). Them
+and n values, obtained from y(α) and z(α) plots (Figure S7),
+along with theEa andA values determined from iso-conversional
+analysis, were used as reference parameters in the model
+calculations. Contribution coefficients (X, Y, and Z) represent
+the relative influence of each process in the model calculation.
+The model-fitting approach required an initial data set, followed
+by a trial-and-error process to refine parameters until optimal
+convergence was achieved, ensuring that the model accurately
+represents the experimental data at each heating rate. A
+nonlinear regression approach was used for model-fitting by
+iterative adjustment of the kinetic parameters (m,n,Ea, andA)
+across three different heating rates to minimize the total squared
+error. The predicted conversion (α) curves were calculated for
+each process at each heating rate, and the parameters were
+systematically adjusted to minimize the deviation between the
+modeled and the experimental results. A detailed explanation of
+Figure2. Deconvoluted and raw DSC data for each heating rate, (a) 5 °C min−1, (b) 10 °C min−1, and (c) 15 °C min−1, together with the sum of the
+deconvoluted processes. The raw data and the reconstructed sum of the deconvoluted peaks closely overlap, confirming the accuracy of the
+deconvolution process.
+ACS Applied Polymer Materials pubs.acs.org/acsapm Article
+https://doi.org/10.1021/acsapm.5c00740
+ACS Appl. Polym. Mater.2025,7,6250−6261
+6253
+
+
+=== PDF PAGE 5 ===
+the fitting strategy is provided in the Supporting Information.
+The values obtained from model fitting are provided in Table 3.
+Figure 4a compares the raw experimental data (dotted lines)
+to the modeled data (solid lines). While not perfectly
+overlapping, the model incorporating three distinct mechanisms
+closely aligns with the experimental results. The multistep
+reaction, characterized by three maxima, was successfully
+modeled. Additionally, Figure 4b presents the conversion versus
+temperature comparison for both experimental and modeled
+Figure3.(1) Curves of corrected heat flow signals and(2) the degree of conversion of the (a) first process, (b) second process, and (c) third process at
+different heating rates.
+ACS Applied Polymer Materials pubs.acs.org/acsapm Article
+https://doi.org/10.1021/acsapm.5c00740
+ACS Appl. Polym. Mater.2025,7,6250−6261
+6254
+
+
+=== PDF PAGE 6 ===
+data, demonstrating the strongest agreement at 10 and 15 °C
+min−1.
+The Polymerization Reactions of DCPD Investigated
+byDMA. DMA was performed to investigate the variation inTg
+and storage modulus47 of the linear and cross-linked structures,
+corresponding to the three distinct processes identified in DSC
+analysis at a heating rate of 5 °C min−1 for the polymerization
+reactions of the DCPD−G1 mixture. Figure 5b illustrates the
+storage modulus (G′) and phase angle (tanδ) as functions of
+temperature for different heating runs of the same sample.
+Understanding the relative contributions of linear polymer
+chains, molecular weight (Mw), and cross-linking is crucial for
+accurately interpreting DMA data48,49 and correlating it with the
+polymerization behavior of PDCPD.
+To analyze the glass transition temperatures associated with
+these three processes, the first DMA run up to 52 °C was
+conducted for the sample, which was initially heat-treated at 25
+°C for 14 h for handling purposes, focusing exclusively on the
+first process. At this step, DMA detected aTg of 30.9 °C for the
+sample. The same sample was then reheated to 70 °C, capturing
+the second process. During the second DMA run, Tg of the
+sample increased to 36.2 °C, along with a slight rise in the
+storage modulus. This moderate increase in Tg and storage
+modulus can be attributed to the increase in Mw as the
+polymerization reaction progresses, confirming the formation of
+linear PDCPD via ROMP. As the Mw increases, chain
+entanglements become more significant, restricting mobility
+and slightly increasing Tg and storage modulus. However, this
+effect remains small compared to cross-linking. To evaluate the
+impact of the second process on viscoelastic properties, the third
+DMA scan was conducted on the sample, which was subjected to
+a DMA scan up to 70 °C before the onset of the third process.
+This time, a significant increase inTg to 58 °C and a notable rise
+in the storage modulus were observed, indicating cross-linking
+onset. This increase cannot be solely attributed to highMw linear
+PDCPD, as Tg increases due to less segmental mobility of
+polymer chains with the increase ofMw, which is insufficient to
+mimic the constraints introduced by covalent cross-links. A
+cross-linked network chemically locks polymer chains in place,
+preventing large-scale rearrangements. The sharp increase inTg
+and storage modulus confirms the transition from a linear system
+to a cross-linked network, suggesting that cross-linking occurs at
+70 °C, corresponding to the second process. The third DMA
+scan was extended to 200 °C, ensuring that all three processes
+were completed, leading to further curing. AfterTg was detected
+at 58 °C, the storage modulus of the sample started to increase.
+While a decrease in storage modulus was expected with further
+temperature increase, the continued modulus rise indicates that
+a substantial curing reaction is taking place. This behavior
+suggests that a significant number of cross-links are being
+formed, leading to a notable modulus increment rather than a
+decline. The onset of this modulus increases signals the
+activation of additional cross-linking reactions, which corre-
+sponds to not only the second process but also the third process
+observed in DSC.
+To further investigate whether the sample had cured50 and to
+confirm the origin of the distinct increase in storage modulus
+during the third DMA scan, the fourth DMA run for the same
+sample was performed. In this cycle,Tg reached its highest value
+at 135.6 °C and the storage modulus increased further,
+indicating ongoing cross-linking. The presence of a single tanδ
+peak in this run confirms that the curing process had been nearly
+completed across all three stages. Moreover, the sharp increase
+in the storage modulus beyond the glass temperature during the
+third DMA scan run correlates with the onset of a curing
+mechanism rather than just being a result of the formation of
+linear polymer chains. The difference in stiffness observed
+between the third and fourth heating cycles indicates that further
+cross-linking has occurred. Notably, the storage modulus (G′) in
+the rubbery plateau region shows an increase of around 77%,
+which strongly suggests the formation of additional cross-links
+within the network. These findings validate that the third stage
+of curing, detected in DSC, along with the second process, is
+responsible for the increase of storage modulus andTg.
+Table 3. Kinetic Parameters Obtained from DSC Data Were
+AppliedinNonlinearModelfittingtoDescribetheMultistep
+Polymerization of the DCPD
+kinetic parameters
+first
+process
+second
+process
+third
+process
+contribution coefficient (X,Y,Z) 1.33 0.33 0.28
+activation energy (Ea) [J mol−1] 56,452 79,814 130,114
+pre-exponential factor (A) [s−1] 19.9 26.3 40.2
+reaction order,m 0.04 0.4 0.05
+reaction order,n 1.15 0.9 1.6
+Figure4. Comparison of experimental (dotted line) and modeled (solid straight line). (a) DSC curves and (b) conversion vs temperature plots, with
+the strongest agreement at 10 and 15 °C min−1.
+ACS Applied Polymer Materials pubs.acs.org/acsapm Article
+https://doi.org/10.1021/acsapm.5c00740
+ACS Appl. Polym. Mater.2025,7,6250−6261
+6255
+
+
+=== PDF PAGE 7 ===
+These results, as summarized in Table 4, support the
+conclusion that the first process involves linear polymerization,
+while the second and third processes are associated with cross-
+linking reactions. DMA findings align with DSC analysis,
+demonstrating that the polymerization of DCPD with G1 occurs
+in three distinct steps.
+FT-IR Analysis. To elucidate the polymerization mecha-
+nisms further and confirm the findings of DSC and DMA
+analyses, FT-IR spectra were systematically recorded on the
+PDCPD sample with a thermal history of 25 °C. The sample was
+gradually heated in an oven at predefined temperature steps,
+with FT-IR measurements taken at each increment as illustrated
+in Figure 6b. At each temperature step, the specimen was held
+Figure 5. (a) Deconvoluted DSC data showing three distinct exothermic processes during the polymerization of DCPD with G1. The selected
+temperatures for DMA analysis are indicated, corresponding to the thermal transitions observed in the DSC curve. These temperature intervals were
+used to examine the viscoelastic properties at specific polymerization stages. (b) Storage modulus (G′) and loss factor (tanδ) as functions of
+temperature for different heating cycles of the same sample, showing changes in viscoelastic properties during the polymerization process. (c)
+Chemical structures of polymerization of DCPD, formation of linear PDCPD via ROMP and cross-linking via olefin addition and metathesis.
+Table 4. DMA Runs and Measured Glass Transition Temperatures for the Sample Subjected to Successive Heat Cycles
+DMA
+sample
+temperature history of the
+DMA sample
+temperature range for
+DMA scan
+Tga
+(°C) Tg behaviour polymer type
+1st
+run
+(a) heat-treated at 25 °C for
+14 h
+−100 to 52 °C 30.9 lowTg, high chain flexibility linear PDCPD
+2nd
+run
+(b) (a) + DMA scan up to 52
+°C
+−100 to 70 °C 36.2 moderateTg increase due to less segmentalmovement linear PDCPD
+3rd
+run
+(c) (b) + DMA scan up to 70
+°C
+−100 to 200 °C 58.0 Tg increase due to restricted mobility of cross-
+linked chains
+mixture of linear and cross-
+linked PDCPD
+4th
+run
+(d) (c) + DMA scan up to 200
+°C
+−100 to 200 °C 135.6 significantTg increase due to restricted mobility of
+many cross-linked chains
+cross-linked PDCPD
+aFrom the maximum of tanδ curve.
+ACS Applied Polymer Materials pubs.acs.org/acsapm Article
+https://doi.org/10.1021/acsapm.5c00740
+ACS Appl. Polym. Mater.2025,7,6250−6261
+6256
+
+
+=== PDF PAGE 8 ===
+isothermally for approximately 30 min to ensure uniform
+heating. Since the oven is significantly larger than the sample,
+this waiting period allowed the entire specimen to reach thermal
+equilibrium, minimizing any internal temperature gradients.
+Additionally, the DCPD spectrum was also obtained for the
+determination and comparison of the characteristic peaks. The
+detailed parts of the FT-IR spectra are given in Figure 6a by
+focusing on the characteristics band region,51 composed of three
+distinct bands: a mode near 726 cm−1 assigned to norbornene
+ring,51,52 a mode near 972 cm−1 assigned to acyclic diene (C−H
+bending mode of atrans double bond)50,53−55 and a mode near
+754 cm−1 assigned to cyclopentene ring17,50,56 (C�CH).
+Additionally, the characteristic C−O stretching band near
+1100 cm−1, indicative of oxidative degradation,57 was not
+observed, confirming the absence of significant oxidation. The
+full detailed FT-IR spectra are provided in the Supporting
+Information (Figure S9).
+Upon polymerization of DCPD, a strong band near 972 cm−1
+becomes apparent, which is an indication of the formation of the
+linear PDCPD through ROMP.52,53 This band is also attributed
+to the formation of metathesis at the pendant cyclopentenyl ring,
+leading to cross-linking, where the original cis double bonds in
+the monomer break, resulting in an equilibrium between newly
+formed trans and cis double bonds.51 Therefore, this band
+appears early in the polymerization process, as it primarily
+corresponds to substantial ROMP at the norbornene ring.
+Detecting changes in this band during the onset of metathesis at
+the pendant cyclopentenyl ring is challenging because both
+reactions occur simultaneously, making it difficult to distinguish
+their contributions. A slight increment for the 972 cm−1 band at
+high temperatures is most likely due to the cross-linking during
+the third step. We are principally interested in the bands at 726
+and 754 cm−1 to investigate the second and third processes.
+A notable reduction occurred in the 726 cm−1 band associated
+with the norbornene ring in DCPD. This decrease indicates the
+conversion of the norbornene ring through ring-opening
+metathesis polymerization to form linear PDCPD. The
+simultaneous growth of the 972 cm−1 band and reduction of
+the 726 cm−1 band show the ongoing transformation from the
+norbornene ring to acyclic dienes, indicating their direct
+relationship. Moreover, the FT-IR analysis revealed a temper-
+ature-dependent decrease in the band at 754 cm−1, attributed to
+the C�CH bonds of the pendant cyclopentenyl ring in
+DCPD.50,56
+Figure 6b presents the intensity ratio of the 754 and 972 cm−1
+bands obtained from the FT-IR spectra of samples with the
+indicated thermal history. The figure provides a comprehensive
+overview of the thermal steps experienced by a sample initially
+held at 25 °C for 14 h (for handling purposes) and subsequently
+subjected to controlled heating in an oven. At each thermal step,
+FT-IR spectra were recorded, and the intensity ratio of the 754
+and 972 cm−1 bands (I754/I972) was used to track the extent of
+cross-linking under defined thermal conditions provided in
+Figure 6b. A decrease in the intensity of the 754 cm−1 band
+Figure 6. FT-IR analysis and thermal history of DCPD and PDCPD samples. (a) FT-IR spectrum highlights the characteristic absorption bands of
+DCPD and PDCPD, focusing on the 1200−650 cm−1 region, where characteristic structural transformations occur. (b) Evolution of the I754/I972
+intensity ratio as a function of thermal history, illustrating progressive cross-linking at the pendant cyclopentenyl ring. The upper graph tracks theI754/
+I972 ratio, while the lower graph presents the corresponding thermal history. The alignment of these graphs enables the correlation of the thermal
+history with cross-linking progression. (c) Wavenumbers corresponding to the structural features of DCPD and PDCPD, detailing the spectral
+differences.
+ACS Applied Polymer Materials pubs.acs.org/acsapm Article
+https://doi.org/10.1021/acsapm.5c00740
+ACS Appl. Polym. Mater.2025,7,6250−6261
+6257
+
+
+=== PDF PAGE 9 ===
+corresponds to progressive cross-linking at the cyclopentene
+ring via both olefin addition and metathesis. In the sample held
+at 25 °C for 14 h, theI754/I972 ratio was approximately 1. At this
+stage, unreacted norbornene rings were still present, as indicated
+by the presence of the 726 cm−1 band, which shifted to 732 cm−1
+as the temperature increased.51,52 Upon heating to 70 °C and
+maintaining this temperature for ∼30 min, a reduction in the
+I754/I972 ratio was observed, indicating the opening of the
+cyclopentene ring and the initiation of cross-linking. At 90 °C,
+this ratio decreased significantly, further confirming the
+progression of cross-linking. In samples heated to 100, 110,
+and 200 °C, theI754/I972 ratio exhibited a continued downward
+trend, indicating the progression of cross-linking. Even at 200
+°C, the presence of the 754 cm−1 peak suggests that not all
+cyclopentene rings had reacted. The continuous decrease in the
+754 cm−1 peak intensity supports the idea that the cyclopentene
+ring undergoes sequential cross-linking, most likely through
+olefin addition and subsequently metathesis.18,22,25,51
+Specifically, it has been reported that the olefin in the pendant
+five-membered ring of DCPD is largely inert to traditional
+metathesis polymerization. Instead, this olefin favorably under-
+goes an olefin addition reaction, leading to polymer formation at
+the less-strained double bond.9,18 On the other hand, several
+studies18,22,25,51 have reported that the pendant cyclopentenyl
+ring in DCPD may still participate in cross-linking reactions
+when sufficient thermal energy is provided. In particular,
+elevated temperatures have been shown to promote the
+secondary metathesis of the pendant cyclopentenyl ring,
+following the initial ring-opening metathesis of the norbornene
+moiety. This sequential reactivity is supported by observations
+of increased Tg, enhanced cross-link density, and the delayed
+activation of the second double bond.58 In our study, the
+continuous decrease in the 754 cm−1 FT-IR band with
+increasing thermal exposure aligns with this mechanism and
+further supports the literature findings on the temperature-
+driven cross-linking behavior.
+These findings were further supported by 1H NMR analysis,
+as shown in Figure 7. For comparison, the 1H NMR spectrum of
+the DCPD monomer was recorded (Figure 7a). To investigate
+the structure formed during the first exothermic process
+observed in DSC, a sample ramped from −50 to 40 °C at a
+heating rate of 10 °C min−1 was immediately removed from the
+sealed DSC pan after testing and dissolved in deuterated
+chloroform (CDCl3). The polymer formed under these
+conditions was readily soluble in CDCl3 (Figure 7c), suggesting
+a linear polymer structure. As shown in Figures 7a,b, the
+characteristic olefinic protons of norbornene and pendant
+cyclopentenyl rings in DCPD were observed at peaks 9, 10 and
+1, 2, respectively.17,21,24,59 After polymerization, new peaks
+corresponding to the opened norbornene ring appeared at
+positions c and d, indicating that only the highly strained
+norbornene unit underwent metathesis during the first process,
+leading to the formation of L-PDCPD.17,21,24,59 This conclusion
+is also supported by the solubility behavior: while the polymer
+formed at 40 °C was soluble in CDCl3, the sample heated to 150
+°C remained insoluble (Figure 7d), indicating the occurrence of
+cross-linking in the later stages.
+Based on these findings, the first process is attributed to the
+formation of linear PDCPD via metathesis of the norbornene
+ring. The second exothermic process is interpreted as cross-
+linking via olefin addition, which proceeds with a lower
+activation energy. Subsequently, the third process is associated
+with cross-linking via metathesis, which requires higher energy
+due to the increased steric hindrance and the relatively low ring
+strain of the reacting olefinic moieties.
+■CONCLUSIONS
+This study systematically investigated the polymerization
+mechanisms of the DCPD−G1 system using DSC, DMA, FT-
+Figure 7. 1H NMR spectra and solubility observations support the polymer structure formed during the first exothermic process. (a) 1H NMR
+spectrum of DCPD monomer, showing characteristic olefinic protons of norbornene (peaks 9 and 10) and pendant cyclopentene (peaks 1 and
+2).17,21,24,59 (b) 1H NMR spectrum of L-PDCPD formed by heating from −50 to 40 °C at 10 °C min−1, showing new peaks (c and d) corresponding to
+the opened norbornene ring.17,21,24,59 (c) Complete dissolution of L-PDCPD in CDCl3 confirms its linear structure. (d) DSC sample heated to 150 °C
+remained insoluble in CDCl3, consistent with the formation of a cross-linked network.
+ACS Applied Polymer Materials pubs.acs.org/acsapm Article
+https://doi.org/10.1021/acsapm.5c00740
+ACS Appl. Polym. Mater.2025,7,6250−6261
+6258
+
+
+=== PDF PAGE 10 ===
+IR, 1H NMR and kinetic modeling, providing a comprehensive
+understanding of its multistep polymerization behavior and
+relevance to self-healing applications. DSC analysis identified
+three distinct exothermic peaks, indicating that the polymer-
+ization process involves three stages: (1) linear PDCPD
+formation via ROMP, (2) cross-linking via olefin addition, and
+(3) metathesis-driven cross-linking at higher energy due to steric
+and ring strain effects. The initial large exotherm corresponds to
+the high energy release associated with the ring strain of the
+norbornene unit. This was further validated by 1H NMR
+analysis, confirming that the first major exothermic event
+primarily results from the ROMP-driven ring-opening of the
+norbornene unit.
+The multistep polymerization mechanism was further
+validated through DMA and FT-IR analyses. DMA measure-
+ments revealed a moderate increase in Tg and G′ in the first
+heating cycle, indicating a linear PDCPD growth associated with
+an increased molecular weight. In contrast, a sharp rise inTg and
+G′ in the second-process interval and a distinct stiffness increase
+during the third DMA scan pointed to the onset of two distinct
+cross-linking mechanisms. FT-IR results supported these
+findings, with the 972 cm−1 band confirming ROMP-driven
+PDCPD formation, while the intensity reduction of the 754
+cm−1 band with an increase in temperature demonstrated the
+progression of cross-linking through olefin addition and
+metathesis reactions.
+Kinetic modeling using the Šesták−Berggren autocatalytic
+model closely matched experimental DSC data, validating the
+multistep polymerization behavior of the DCPD−G1 system.
+The multistep polymerization behavior observed in this study is
+specific to the DCPD−G1 system under the given conditions.
+This study shows that the polymerization of DCPD can proceed
+without external heating, allowing for autonomous crack repair
+in damaged materials, and further heat treatment at high
+temperatures will increase the mechanical properties of the
+material due to the initiation of cross-linking reactions at high
+temperatures. The results of this study provide detailed kinetic
+and thermal insights into the DCPD−G1 system under
+conditions that mimic the self-healing process. By carefully
+designing the DSC setup to reflect the localized interaction
+between DCPD and G1 catalyst without external mixing, we
+aimed to replicate the autonomous nature of the polymerization
+process in self-healing systems. Moreover, the findings serve as a
+valuable reference not only for understanding the self-healing
+behavior of the DCPD−G1 system but also for its broader
+applications in polymer science.
+■ASSOCIATED CONTENT
+*sı SupportingInformation
+The Supporting Information is available free of charge at
+https://pubs.acs.org/doi/10.1021/acsapm.5c00740.
+Comparative DSC curves and schematic illustrations for
+two distinct sample preparation methods, deconvoluted
+DSC data and deconvolution parameters for samples
+heated at 5, 10, and 15 °C min−1, Arrhenius plots with
+fitting equations, reaction order determination using
+shape factor functions, model-fitting strategy for multistep
+kinetic analysis, and full FT-IR spectra of DCPD and
+PDCPD (PDF)
+■AUTHOR INFORMATION
+Corresponding Authors
+Başak Ö zeroğlu −DepartmentofPolymerScienceand
+Technology,MiddleEastTechnicalUniversity,Ankara06800,
+Türkiye;DepartmantofOperationalandEnergeticSystems,
+RoketsanInc,Ankara06780,Türkiye;
+ orcid.org/0000-
+0003-3421-8246; Email: basak.demirbas@metu.edu.tr
+Necati Ö zkan −DepartmentofPolymerScienceand
+Technology,MiddleEastTechnicalUniversity,Ankara06800,
+Türkiye;
+ orcid.org/0000-0002-7837-3152;
+Email: nozkan@metu.edu.tr
+Complete contact information is available at:
+https://pubs.acs.org/10.1021/acsapm.5c00740
+Author Contributions
+The manuscript was written with the contributions of all
+authors. All authors have given approval to the final version of
+the manuscript.
+Notes
+The authors declare no competing financial interest.
+■ACKNOWLEDGMENTS
+This study is funded by Roketsan Inc. The authors gratefully
+acknowledge Gökçe Demircioğlu Akar and Furkan Melih Günay
+for their valuable assistance with the 1H NMR measurements.
+■REFERENCES
+(1) Liu, X.; Lee, J. K.; Yoon, S. H.; Kessler, M. R. Characterization of
+diene monomers as healing agents for Autonomic Damage Repair. J.
+Appl.Polym.Sci. 2006,101 (3), 1266−1272.
+(2) White, S. R.; Sottos, N. R.; Geubelle, P. H.; Moore, J. S.; Kessler,
+M. R.; Sriram, S. R.; Brown, E. N.; Viswanathan, S. Autonomic healing
+of polymer composites.Nature 2001,409 (6822), 794−797.
+(3) Kessler, M. R.; Sottos, N. R.; White, S. R. Self-healing structural
+composite materials.Composites,PartA 2003,34 (8), 743−753.
+(4) Mauldin, T. C.; Kessler, M. R. Self-healing polymers and
+composites.Int.Mater.Rev. 2010,55 (6), 317−346.
+(5) Kessler, M. R.; White, S. R. Cure kinetics of the ring-opening
+metathesis polymerization of dicyclopentadiene. J. Polym. Sci., Part
+A:Polym.Chem. 2002,40 (14), 2373−2383.
+(6) Brown, E. N.; Sottos, N. R.; White, S. R. Fracture testing of a self-
+healing polymer composite.Exp.Mech. 2002,42, 372−379.
+(7) Brown, E. N.; White, S. R.; Sottos, N. R. Retardation and repair of
+fatigue cracks in a microcapsule toughened epoxy composite�Part II:
+In situ self-healing. Compos. Sci. Technol. 2005, 65 (15−16), 2474−
+2480.
+(8) Jones, A. S.; Rule, J. D.; Moore, J. S.; Sottos, N. R.; White, S. R. Life
+extension of self-healing polymers with rapidly growing fatigue cracks.J.
+R.Soc.,Interface 2007,4 (13), 395−403.
+(9) Della Martina, A.; Hilborn, J. G.; Mühlebach, A. Macroporous
+cross-linked poly (dicyclopentadiene). Macromolecules 2000, 33 (8),
+2916−2921.
+(10) Dimonie, M.; Coca, S.; Teodorescu, M.; Popescu, L.; Chipara,
+M.; Dragutan, V. Stereoselectivity of cycloolefin polymerization with
+WCL6-based catalytic systems.J.Mol.Catal.1994,90 (1−2), 117−124.
+(11) Rule, J. D.; Moore, J. S. ROMP Reactivity of endo-and e xo-
+Dicyclopentadiene.Macromolecules 2002,35 (21), 7878−7882.
+(12) Njoroge, I.; Kempler, P. A.; Deng, X.; Arnold, S. T.; Jennings, G.
+K. Surface-initiated ring-opening metathesis polymerization of
+dicyclopentadiene from the vapor phase. Langmuir 2017, 33 (49),
+13903−13912.
+(13) Schleyer, P. V. R.; Williams, J. E.; Blanchard, K. R. Evaluation of
+strain in hydrocarbons. The strain in adamantane and its origin.J.Am.
+Chem.Soc. 1970,92 (8), 2377−2386.
+ACS Applied Polymer Materials pubs.acs.org/acsapm Article
+https://doi.org/10.1021/acsapm.5c00740
+ACS Appl. Polym. Mater.2025,7,6250−6261
+6259
+
+
+=== PDF PAGE 11 ===
+(14) Gong, L.; Liu, K.; Ou, E.; Xu, F.; Lu, Y.; Wang, Z.; Xu, W. ROMP
+of acetoxy-substituted dicyclopentadiene to a linear polymer with a high
+Tg.RSCAdv. 2015,5 (33), 26185−26188.
+(15) Chriti, D.; Raptopoulos, G.; Brandenburg, B.; Paraskevopoulou,
+P. Large, rapid swelling of high-cis polydicyclopentadiene aerogels
+suitable for solvent-responsive actuators. Polymers 2020, 12 (5),
+No. 1033.
+(16) Trinh, T. K. H.; Schrodj, G.; Rigolet, S.; Pinaud, J.; Lacroix-
+Desmazes, P.; Pichavant, L.; Chemtob, A. Combining a ligand
+photogenerator and a Ru precatalyst: a photoinduced approach to
+cross-linked ROMP polymer films. RSC Adv. 2019, 9 (48), 27789−
+27799.
+(17) Raptopoulos, G.; Anyfantis, G. C.; Chriti, D.; Paraskevopoulou,
+P. Synthesis and structural characterization of poly (dicyclopentadiene)
+gels obtained with a novel ditungsten versus conventional W and Ru
+mononuclear catalysts.Inorg.Chim.Acta 2017,460, 69−76.
+(18) Yang, G.; Lee, J. K. Curing kinetics and mechanical properties of
+endo-dicyclopentadiene synthesized using different Grubbs’ catalysts.
+Ind.Eng.Chem.Res. 2014,53 (8), 3001−3011.
+(19) Grubbs, R. H.; Fisher, R. A. Unusual synthesis of vinyl monomers
+and polymers.Makromol.Chem.,Macromol.Symp. 1992,63 (1), 299−
+300.
+(20) Dragutan, V.; Streck, R. Chapter 8 ring-opening metathesis
+polymerization of cycloolefins.Stud.Surf.Sci.Catal. 2000, 375−512.
+(21) Ivin, K. J.; Mol, J. C. Olefin Metathesis and Metathesis
+Polymerization; Elsevier, 1997.
+(22) Yang, G.; Lee, J. K. Effect of Grubbs’ catalysts on cure kinetics of
+endo-dicyclopentadiene.Thermochim.Acta 2013,566, 105−111.
+(23) Greenberg, A.; Liebman, J. F. Strained Organic Molecules. In
+OrganicChemistry:ASeriesofMonographs; Academic Press, 2013; Vol.
+38.
+(24) Davidson, T. A.; Wagener, K. B.; Priddy, D. B. Polymerization of
+dicyclopentadiene: A tale of two mechanisms.Macromolecules1996,29
+(2), 786−788.
+(25) Liu, X.; Sheng, X.; Lee, J. K.; Kessler, M. R. Isothermal cure
+characterization of dicyclopentadiene: the glass transition temperature
+and conversion.J.Therm.Anal.Calorim. 2007,89, 453−457.
+(26) Vyazovkin, S.; Burnham, A. K.; Criado, J. M.; Pérez-Maqueda, L.
+A.; Popescu, C.; Sbirrazzuoli, N. ICTAC Kinetics Committee
+recommendations for performing kinetic computations on thermal
+analysis data.Thermochim.Acta 2011,520 (1−2), 1−19.
+(27) Mauldin, T.; Kessler, M. Latent catalytic systems for ring-
+opening metathesis-based thermosets.J.Therm.Anal.Calorim.2009,96
+(3), 705−713.
+(28) Halley, P. J.; Mackay, M. E. Chemorheology of thermosets�an
+overview.Polym.Eng.Sci. 1996,36 (5), 593−609.
+(29) Aris, A.; Shojaei, A.; Bagheri, R. Cure kinetics of nanodiamond-
+filled epoxy resin: Influence of nanodiamond surface functionality.Ind.
+Eng.Chem.Res. 2015,54 (36), 8954−8962.
+(30) Mashouf Roudsari, G.; Mohanty, A. K.; Misra, M. Study of the
+curing kinetics of epoxy resins with biobased hardener and epoxidized
+soybean oil.ACS SustainableChem.Eng. 2014,2 (9), 2111−2116.
+(31) Ding, S.; Fang, Z.; Yu, Z.; Wang, Q. Curing kinetics and
+mechanical properties of epoxy−cyanate ester composite films for
+microelectronic applications.ACSOmega2023,8 (36), 32907−32916.
+(32) Matykiewicz, D.; Dudziec, B. Curing and degradation kinetics of
+phosphorus-modified eugenol-based epoxy resin.ACSOmega2025,10
+(5), 4353−4366.
+(33) Blackman, M. A.; Shofner, M. L.; Chatham, C. A. Investigating
+fast scanning calorimetry and differential scanning calorimetry as
+screening tools for thermoset polymer material compatibility with laser-
+based powder bed fusion.ACSAppl.Polym.Mater. 2025,7 (2), 719−
+728.
+(34) Barati, A.; Wang, P.; Liu, S.; Dashtimoghadam, E. Reactive
+blending of recycled poly(ethylene terephthalate)/recycled polypro-
+pylene: Kinetics modeling of non-isothermal crystallization. ACS
+Omega 2023,8 (17), 15062−15074.
+(35) Domínguez, J. C.; Grivel, J. C.; Madsen, B. Study on the non-
+isothermal curing kinetics of a polyfurfuryl alcohol bioresin by DSC
+using different amounts of catalyst. Thermochim. Acta 2012,529, 29−
+35.
+(36) Haines, P. J.PrinciplesofThermalAnalysisandCalorimetry; Royal
+Society of Chemistry: Cambridge, 2002.
+(37) Davidson, T. A.; Wagener, K. B. The polymerization of
+dicyclopentadiene: An investigation of mechanism. J. Mol. Catal.
+A:Chem. 1998,133 (1−2), 67−74.
+(38) Vyazovkin, S. Isoconversional Kinetics of Thermally Stimulated
+Processes; Springer, 2015.
+(39) Málek, J. The kinetic analysis of non-isothermal Data.
+Thermochim.Acta 1992,200, 257−269.
+(40) Prout, E. G.; Tompkins, F. C. The thermal decomposition of
+potassium permanganate.Trans.FaradaySoc. 1944,40, No. 488.
+(41) Šesták, J.; Berggren, G. Study of the kinetics of the mechanism of
+solid-state reactions at increasing temperatures. Thermochim. Acta
+1971,3 (1), 1−12.
+(42) Ozawa, T. A new method of analyzing thermogravimetric data.
+Bull.Chem.Soc.Jpn. 1965,38 (11), 1881−1886.
+(43) Kamal, M. R.; Sourour, S. Kinetics and thermal characterization
+of Thermoset Cure.Polym.Eng.Sci. 1973,13 (1), 59−64.
+(44) Zhou, T.; Gu, M.; Jin, Y.; Wang, J. Studying on the curing kinetics
+of a DGEBA/EMI-2,4/nano-sized carborundum system with two
+curing kinetic methods.Polymer 2005,46 (16), 6174−6181.
+(45) Sbirrazzuoli, N.; Vyazovkin, S. Learning about epoxy cure
+mechanisms from isoconversional analysis of DSC Data. Thermochim.
+Acta 2002,388 (1−2), 289−298.
+(46) Málek, J.; Criado, J. M. A simple method of kinetic model
+discrimination. part 1. analysis of differential non-isothermal data.
+Thermochim.Acta 1994,236, 187−197.
+(47) Li, W.; Zhan, Q.; Yang, P. Facile approach for the synthesis of
+performance-advantaged degradable bio-based thermoset via ring-
+opening metathesis polymerization from epoxidized soybean oil. ACS
+SustainableChem.Eng. 2023,11 (3), 1200−1206.
+(48) Thayumanasundaram, S.; Venkatesan, T. R.; Ousset, A.; Van
+Hollebeke, K.; Aerts, L.; Wübbenhorst, M.; Van den Mooter, G.
+Complementarity of MDSC, DMA, and DRS techniques in the study of
+Tg and sub-Tg transitions in amorphous solids: PVPVA, indomethacin,
+and amorphous solid dispersions based on Indomethacin/PVPVA.Mol.
+Pharmaceutics 2022,19 (7), 2299−2315.
+(49) Rotter, G.; Ishida, H. Dynamic mechanical analysis of the glass
+transition: Curve resolving applied to polymers.Macromolecules 1992,
+25 (8), 2170−2176.
+(50) Zhan, Q.; Yang, P. Upgrading of thermosets and composites via
+sequential frontal ring-opening metathesis polymerization and radical
+reactions.J.Mater.Sci. 2024,59, 7779−7792.
+(51) Rohde, B. J.; Robertson, M. L.; Krishnamoorti, R. Concurrent
+curing kinetics of an anhydride-cured epoxy resin and polydicyclo-
+pentadiene.Polymer 2015,69, 204−214.
+(52) Zhan, Q.; Huangfu, F.; Yang, P. Achieving performance-
+advantaged polydicyclopentadiene via sequential ring-opening meta-
+thesis polymerization and radical reaction. Polym. Int. 2024, 73, 464−
+470.
+(53) Abadie, M. J.; Dimonie, M.; Couve, C.; Dragutan, V. New
+catalysts for linear polydicyclopentadiene synthesis.Eur.Polym.J.2000,
+36 (6), 1213−1219.
+(54) Parker, S. F.; Williams, K. P.; Steele, D.; Herman, H. The
+vibrational spectra of Norbornene and nadic anhydride. Phys. Chem.
+Chem.Phys. 2003,5 (8), 1508−1514.
+(55) Guadagno, L.; Longo, P.; Raimondo, M.; Naddeo, C.;
+Mariconda, A.; Vittoria, V.; Iannuzzo, G.; Russo, S. Use of hoveyda−
+grubbs’ second generation catalyst in self-healing epoxy mixtures.
+Composites,PartB 2011,42 (2), 296−301.
+(56) Coates, J. Interpretation of infrared spectra, a practical approach.
+Encyclopedia of Analytical Chemistry. 2000. DOI: 10.1002/
+9780470027318.a5606.
+(57) Le Gac, P. Y.; Choqueuse, D.; Paris, M.; Recher, G.; Zimmer, C.;
+Melot, D. Durability of polydicyclopentadiene under high temperature,
+high pressure and seawater (offshore oil production conditions).Polym.
+Degrad.Stab. 2013,98 (3), 809−817.
+ACS Applied Polymer Materials pubs.acs.org/acsapm Article
+https://doi.org/10.1021/acsapm.5c00740
+ACS Appl. Polym. Mater.2025,7,6250−6261
+6260
+
+
+=== PDF PAGE 12 ===
+(58) Vidavsky, Y.; Navon, Y.; Ginzburg, Y.; Gottlieb, M.; Lemcoff, N.
+G. Thermal properties of ruthenium alkylidene-polymerized dicyclo-
+pentadiene.BeilsteinJ.Org.Chem. 2015,11 (1), 1469−1474.
+(59) Kim, B.; Nam, D.; Jeong, S.; Koo, B.Korean Intellectual Property
+Office. Method for producing polydicyclopentadiene using ruthenium
+catalyst and allylsilane. South Korean Patent KR101090485B1, 2011.
+ACS Applied Polymer Materials pubs.acs.org/acsapm Article
+https://doi.org/10.1021/acsapm.5c00740
+ACS Appl. Polym. Mater.2025,7,6250−6261
+6261

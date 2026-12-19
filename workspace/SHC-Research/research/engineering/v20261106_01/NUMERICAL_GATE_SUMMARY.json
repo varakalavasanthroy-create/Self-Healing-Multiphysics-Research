@@ -1,0 +1,14 @@
+{
+  "latest_matlab_checks": "analytical_checks\\exec_37821e6dae\\engineering_checks.json",
+  "capsule_cases": 9,
+  "crack_cases": 15,
+  "capsule_mesh_metric_gate": true,
+  "capsule_domain_metric_gate": true,
+  "crack_all_metric_gates": true,
+  "crack_mesh_change_gate": true,
+  "crack_extent_change_gate": true,
+  "target_structural_gate": "NOT_MET: no crack-capsule interaction/activation/interface validation",
+  "target_cfd_gate": false,
+  "physical_validation": "NOT_COMPLETED",
+  "crack_quality": "Aspect-ratio warnings retained; axial elongation in z-invariant fixture is not accepted for target 3D crack/capsule use"
+}

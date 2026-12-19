@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "96e472f6a954d76c44f6dd8129c12d03c70e247ba5ae381c7637a1d50b31544c",
+    "chunk_sha256": "91dfab5fa9a61bc8f20f6099ac91a30fc25d6020c238b7ec1e868f808697fcd9",
+    "start": 18000,
+    "end": 24000,
+    "index": 3
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:35:35.868969+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:35:47.1946603Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes methods for calculating hitting probabilities of needle-like capsules intersecting with various crack patterns (parallel linear, orthogonal grids, parallelog\",\n  \"excerpts\": [\n    {\n      \"quote\": \"the crack intersecting with capsules and how to calculate the hitting probability for an irregular crack pattern in a material matrix with needle-like capsules is also given.\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11225887200,
+    "load_duration": 2812376900,
+    "prompt_eval_count": 1594,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2486905000,
+    "eval_count": 94,
+    "eval_duration": 5913079000
+  },
+  "draft": {
+    "summary": "This excerpt describes methods for calculating hitting probabilities of needle-like capsules intersecting with various crack patterns (parallel linear, orthogonal grids, parallelog",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "the crack intersecting with capsules and how to calculate the hitting probability for an irregular crack pattern in a material matrix with needle-like capsules is also given.",
+        "topic": "chemistry",
+        "start_character": 18665,
+        "end_character": 18839,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:35:47.222828+00:00"
+}

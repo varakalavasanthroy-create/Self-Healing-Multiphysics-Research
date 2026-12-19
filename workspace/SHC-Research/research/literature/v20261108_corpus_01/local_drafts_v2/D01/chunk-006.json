@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "9751024fd4c25911200cf1a5d8c27080e6fd0bf4dc088aeeae8a8d9f8354b08c",
+    "chunk_sha256": "ee1b02a5775fdcc1f2a24148c88e4c4cbda9751ddfae7b327310c7c765e10ac3",
+    "start": 36000,
+    "end": 38405,
+    "index": 6
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:29:41.322326+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:29:53.250731Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 29 research papers on composite materials, focusing on methods like finite element analysis, Halpin-Tsai equations, neural networks for modulus prediction, inter\",\n  \"excerpts\": [\n    {\n      \"quote\": \"18M. M. Shokrieh and H. Moshrefzadeh-Sani, “On the constant parameters of Halpin-Tsai equation,” Polymer **106** , 14–20 (2016).\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11811938400,
+    "load_duration": 2820941200,
+    "prompt_eval_count": 1047,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 1712923000,
+    "eval_count": 124,
+    "eval_duration": 7271429000
+  },
+  "draft": {
+    "summary": "This excerpt lists 29 research papers on composite materials, focusing on methods like finite element analysis, Halpin-Tsai equations, neural networks for modulus prediction, inter",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "18M. M. Shokrieh and H. Moshrefzadeh-Sani, “On the constant parameters of Halpin-Tsai equation,” Polymer **106** , 14–20 (2016).",
+        "topic": "material",
+        "start_character": 36085,
+        "end_character": 36213,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:29:53.276110+00:00"
+}

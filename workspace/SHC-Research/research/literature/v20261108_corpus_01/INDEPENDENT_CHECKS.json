@@ -1,0 +1,152 @@
+{
+  "execution_id": "literature_independent_20261108_corpus_01",
+  "case_id": "2e982aa1-235d-4a13-abf7-b5877786008a",
+  "software": {
+    "python": "3.12.14",
+    "scipy": "1.18.1"
+  },
+  "input_result_sha256": "ad3bab14a7291cbffee75ce8db9189c9e836044f652e20ee5030de4b5911dbd7",
+  "checker_sha256": "5d2eef820f2dd7435a7f826b8b74107edea18c57a47f83c426980ce0313a9e8f",
+  "checks": [
+    {
+      "name": "outer_volume_by_cross_section_quadrature",
+      "actual": 3.0536280592892793e-12,
+      "expected": 3.0536280592892797e-12,
+      "relative_error": 1.3226783865981488e-16,
+      "prespecified_relative_tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "core_volume_by_cross_section_quadrature",
+      "actual": 2.8740503003785955e-12,
+      "expected": 2.874050300378595e-12,
+      "relative_error": 1.4053225979376674e-16,
+      "prespecified_relative_tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "cube_volume_fraction",
+      "actual": 0.0999999999999999,
+      "expected": 0.1,
+      "relative_error": 1.1102230246251565e-15,
+      "prespecified_relative_tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "planar_encounter_mean_by_slab_integration",
+      "actual": 5894627.52192205,
+      "expected": 5894627.52192205,
+      "relative_error": 0.0,
+      "prespecified_relative_tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "ideal_supply_dimensions_volume_per_area",
+      "actual": 1.6941456000000003e-05,
+      "expected": 1.6941456e-05,
+      "relative_error": 1.999905904791891e-16,
+      "prespecified_relative_tolerance": 1e-12,
+      "passed": true
+    },
+    {
+      "name": "finite_supply_front_t_0",
+      "actual": 0.0001,
+      "expected": 0.0001,
+      "relative_error": 0.0,
+      "prespecified_relative_tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "name": "delivered_volume_t_0",
+      "actual": 1e-30,
+      "expected": 1e-30,
+      "relative_error": 0.0,
+      "prespecified_relative_tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "name": "finite_supply_front_t_0.1",
+      "actual": 0.0003,
+      "expected": 0.0003,
+      "relative_error": 0.0,
+      "prespecified_relative_tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "name": "delivered_volume_t_0.1",
+      "actual": 2e-13,
+      "expected": 2e-13,
+      "relative_error": 0.0,
+      "prespecified_relative_tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "name": "finite_supply_front_t_1",
+      "actual": 0.0003,
+      "expected": 0.0003,
+      "relative_error": 0.0,
+      "prespecified_relative_tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "name": "delivered_volume_t_1",
+      "actual": 2e-13,
+      "expected": 2e-13,
+      "relative_error": 0.0,
+      "prespecified_relative_tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "name": "finite_supply_front_t_100",
+      "actual": 0.0003,
+      "expected": 0.0003,
+      "relative_error": 0.0,
+      "prespecified_relative_tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "name": "delivered_volume_t_100",
+      "actual": 2e-13,
+      "expected": 2e-13,
+      "relative_error": 0.0,
+      "prespecified_relative_tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "name": "finite_supply_stop_time",
+      "actual": 0.03464101615102395,
+      "expected": 0.03464101615137754,
+      "relative_error": 1.0207326309659758e-11,
+      "prespecified_relative_tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "name": "uncapped_front_ODE_t_0.001",
+      "actual": 0.0001109477404064156,
+      "expected": 0.00011094774029586409,
+      "relative_error": 9.964287193174072e-10,
+      "prespecified_relative_tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "name": "uncapped_front_ODE_t_0.005",
+      "actual": 0.00014678898252254349,
+      "expected": 0.00014678898250138707,
+      "relative_error": 1.4412809532398048e-10,
+      "prespecified_relative_tolerance": 2e-09,
+      "passed": true
+    },
+    {
+      "name": "uncapped_front_ODE_t_0.01",
+      "actual": 0.00018191759341161623,
+      "expected": 0.00018191759334265894,
+      "relative_error": 3.7905784581958456e-10,
+      "prespecified_relative_tolerance": 2e-09,
+      "passed": true
+    }
+  ],
+  "all_passed": true,
+  "classification": "VERIFIED_CODE_ONLY",
+  "physical_validation": "NOT_ESTABLISHED",
+  "scope": "Independent numerical quadrature and adaptive ODE; synthetic ideal geometry/transport; no experimental calibration or CFD execution"
+}

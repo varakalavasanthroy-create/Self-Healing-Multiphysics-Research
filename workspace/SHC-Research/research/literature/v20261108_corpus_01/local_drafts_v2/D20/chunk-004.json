@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "b2315257133716d161e7313c0f42fffbd6d0b6e7e0459565f3994183199257af",
+    "chunk_sha256": "4db0ff53ffa3626f5fc73a06f0f4798b912fdb5de08f35b37a5d232f602d4c63",
+    "start": 24000,
+    "end": 30000,
+    "index": 4
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:02:22.399849+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:02:34.361716Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt discusses a chiroselective peptide replicator system that amplifies homochiral products from racemic mixtures through autocatalytic cycles, demonstrating dynamic 'stir\",\n  \"excerpts\": [\n    {\n      \"quote\": \"A chiroselective peptide replicator, designed according to our earlier principles, is capable of efficiently amplifying homochiral products from a racemic mixture of peptide\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11845336400,
+    "load_duration": 2816129600,
+    "prompt_eval_count": 1716,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2534720000,
+    "eval_count": 107,
+    "eval_duration": 6476260000
+  },
+  "draft": {
+    "summary": "This excerpt discusses a chiroselective peptide replicator system that amplifies homochiral products from racemic mixtures through autocatalytic cycles, demonstrating dynamic 'stir",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "A chiroselective peptide replicator, designed according to our earlier principles, is capable of efficiently amplifying homochiral products from a racemic mixture of peptide",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:02:34.388337+00:00"
+}

@@ -1,0 +1,29 @@
+{
+  "execution_id": "n8n_scientific_review_20261108_01",
+  "created_utc": "2026-11-07T19:23:25.575747+00:00",
+  "workflow_id": "4yJoB2hiLZD4uEgT",
+  "version_id": "371f52e3-8446-4aeb-b0f1-a5131d6231db",
+  "active_version_id": "371f52e3-8446-4aeb-b0f1-a5131d6231db",
+  "active": true,
+  "credential_id": "wscmXFKe7Pq9Jz9K",
+  "webhook_url": "http://127.0.0.1:5678/webhook/shc-scientific-review-v1",
+  "header_name": "X-SHC-Review-Key",
+  "secret_storage": "Existing current-user Windows DPAPI and encrypted n8n credential store",
+  "effects": "Receipt only; no approval, scientific job submission or email",
+  "confinement": {
+    "starter_loopback_binding": true,
+    "visible_listener_count": 1,
+    "nonloopback_self_interfaces_tested": 2,
+    "nonloopback_interfaces_reachable": 0,
+    "limitation": "Host/MXC listener enumeration may be incomplete; own-interface probes and route IP allowlist are additional evidence"
+  },
+  "rollback": {
+    "action": "POST /rest/workflows/4yJoB2hiLZD4uEgT/deactivate",
+    "delete_after_review_only": "New workflow 4yJoB2hiLZD4uEgT and dedicated credential wscmXFKe7Pq9Jz9K"
+  },
+  "software": {
+    "n8n": "2.46.6",
+    "python": "3.12.14"
+  },
+  "input_configuration": "Namespaced loopback review-receipt channel; no scientific approval or execution"
+}

@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "441c2e4d31cdc8242a43fcb5a1efa07c0311555df9007a5c0b6a786613da9da1",
+    "chunk_sha256": "00a1f968bbc344b408e6aba28be95f4a7109e51b550633efa450e8b20af49959",
+    "start": 30000,
+    "end": 36000,
+    "index": 5
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:54:55.304166+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:55:10.7018298Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"PUF microcapsules with 61.3% yield and 71.9 wt% core content showed good thermal stability below 216°C and uniform dispersion at 6.13 μm. Epoxy coating with 2 wt% PUF microcapsules\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The epoxy coating with 2 wt% PUF microcapsules showed good self-healing property, and the service life of the coating prolonged about double.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 15268805700,
+    "load_duration": 3157443700,
+    "prompt_eval_count": 2437,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3720643000,
+    "eval_count": 125,
+    "eval_duration": 8375561000
+  },
+  "draft": {
+    "summary": "PUF microcapsules with 61.3% yield and 71.9 wt% core content showed good thermal stability below 216°C and uniform dispersion at 6.13 μm. Epoxy coating with 2 wt% PUF microcapsules",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The epoxy coating with 2 wt% PUF microcapsules showed good self-healing property, and the service life of the coating prolonged about double.",
+        "topic": "material",
+        "start_character": 30311,
+        "end_character": 30452,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:55:10.731969+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "4caf8ec70174b82f847e2864138bbdf3bcfa8a465c6b70001b77ddaa98e1d641",
+    "chunk_sha256": "b3f9dfc2c8a9699ddc92fcca3310f134ea608429159039206e532d2e03956b92",
+    "start": 30000,
+    "end": 36000,
+    "index": 5
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:16:38.151347+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:16:50.204763Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"The study characterizes rheological behavior and curing kinetics of a high-performance epoxy resin using DSC and rheometry. A chemorheological model and autocatalytic kinetic model\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The model predictions agreed well with the experimental data, demonstrating that the proposed model can effectively capture the viscosity evolution of the resin within the process\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11942805600,
+    "load_duration": 2808203800,
+    "prompt_eval_count": 1914,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2831090000,
+    "eval_count": 101,
+    "eval_duration": 6290550000
+  },
+  "draft": {
+    "summary": "The study characterizes rheological behavior and curing kinetics of a high-performance epoxy resin using DSC and rheometry. A chemorheological model and autocatalytic kinetic model",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The model predictions agreed well with the experimental data, demonstrating that the proposed model can effectively capture the viscosity evolution of the resin within the process",
+        "topic": "chemistry",
+        "start_character": 31029,
+        "end_character": 31208,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:16:50.233194+00:00"
+}

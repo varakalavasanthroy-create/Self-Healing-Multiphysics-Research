@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "28d810ddb13930edc39ec9904db9d7cb5930c52fd0f5312d294c6fd395fefe11",
+    "chunk_sha256": "b468bf6eb2671fd62564af5f3dd3658fa6278de0aed64197e2a105aef81d2e1a",
+    "start": 126000,
+    "end": 132000,
+    "index": 21
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:26:04.191967+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:26:16.2746926Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists 28 research references related to self-healing concrete and microencapsulation technologies, focusing on methods, materials, and performance evaluations from 200\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Self-healing of concrete structures - novel approach using porous network concrete\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11969282200,
+    "load_duration": 2780009800,
+    "prompt_eval_count": 2446,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 3724889000,
+    "eval_count": 85,
+    "eval_duration": 5449149000
+  },
+  "draft": {
+    "summary": "This excerpt lists 28 research references related to self-healing concrete and microencapsulation technologies, focusing on methods, materials, and performance evaluations from 200",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "Self-healing of concrete structures - novel approach using porous network concrete",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:26:16.302677+00:00"
+}

@@ -1,0 +1,130 @@
+Config warnings: plugins.entries.codex: plugin disabled (disabled in config) but config is present
+[
+  {
+    "agentId": "shc-research",
+    "status": {
+      "backend": "builtin",
+      "files": 10,
+      "chunks": 20,
+      "dirty": true,
+      "workspaceDir": "C:\\Users\\Public\\SHC-Research-AI\\workspace",
+      "dbPath": "C:\\Users\\Z3-F9\\.openclaw\\agents\\shc-research\\agent\\openclaw-agent.sqlite",
+      "storage": {
+        "databaseBytes": 966656,
+        "walBytes": 284312,
+        "reusableBytes": 0,
+        "embeddingCacheBytes": 0,
+        "embeddingCacheEntries": 0
+      },
+      "provider": "none",
+      "requestedProvider": "none",
+      "sources": [
+        "memory",
+        "sessions"
+      ],
+      "extraPaths": [],
+      "sourceCounts": [
+        {
+          "source": "memory",
+          "files": 5,
+          "chunks": 15,
+          "chunkBytes": 4884,
+          "dirty": false,
+          "eligible": 5,
+          "issues": []
+        },
+        {
+          "source": "sessions",
+          "files": 5,
+          "chunks": 5,
+          "chunkBytes": 676,
+          "eligible": 5,
+          "issues": []
+        }
+      ],
+      "cache": {
+        "enabled": true,
+        "entries": 0,
+        "maxEntries": 50000
+      },
+      "fts": {
+        "enabled": true,
+        "available": true
+      },
+      "vector": {
+        "enabled": false,
+        "index": {
+          "state": "empty"
+        }
+      },
+      "batch": {
+        "enabled": false,
+        "failures": 0,
+        "limit": 2,
+        "wait": true,
+        "concurrency": 2,
+        "pollIntervalMs": 2000,
+        "timeoutMs": 3600000
+      },
+      "custom": {
+        "searchMode": "hybrid",
+        "providerState": {
+          "mode": "pending",
+          "requestedProvider": "none"
+        },
+        "indexIdentity": {
+          "status": "valid"
+        },
+        "automaticRebuildNotice": {
+          "sequence": 0,
+          "warning": ""
+        }
+      }
+    },
+    "scan": {
+      "sources": [
+        {
+          "source": "memory",
+          "totalFiles": 5,
+          "issues": []
+        },
+        {
+          "source": "sessions",
+          "totalFiles": 5,
+          "issues": []
+        }
+      ],
+      "totalFiles": 10,
+      "issues": []
+    },
+    "audit": {
+      "storePath": "plugin-state:memory-core/short-term-recall/e5f081e9554608aa353d9f3ca3fe123429b6728136b9441f47c77daf8d5f455f",
+      "lockPath": "plugin-state:memory-core/short-term-locks/e5f081e9554608aa353d9f3ca3fe123429b6728136b9441f47c77daf8d5f455f",
+      "updatedAt": "2026-11-07T21:30:13.537Z",
+      "exists": true,
+      "entryCount": 28,
+      "promotedCount": 0,
+      "spacedEntryCount": 28,
+      "conceptTaggedEntryCount": 28,
+      "conceptTagScripts": {
+        "latinEntryCount": 28,
+        "cjkEntryCount": 0,
+        "mixedEntryCount": 0,
+        "otherEntryCount": 0
+      },
+      "invalidEntryCount": 0,
+      "danglingEntryCount": 0,
+      "issues": []
+    },
+    "dreamingAudit": {
+      "dreamsPath": "C:\\Users\\Public\\SHC-Research-AI\\workspace\\DREAMS.md",
+      "sessionCorpusDir": "C:\\Users\\Public\\SHC-Research-AI\\workspace\\memory\\.dreams\\session-corpus",
+      "sessionCorpusFileCount": 1,
+      "suspiciousSessionCorpusFileCount": 0,
+      "suspiciousSessionCorpusLineCount": 0,
+      "sessionIngestionPath": "C:\\Users\\Public\\SHC-Research-AI\\workspace\\memory\\.dreams\\session-ingestion.json",
+      "sessionIngestionExists": true,
+      "issues": []
+    }
+  }
+]

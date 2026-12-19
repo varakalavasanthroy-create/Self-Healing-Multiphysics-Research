@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "225fbaa6f9fe53a7f0186ea9ee74dc4131f7223dd734d931d2589cbac254c385",
+    "chunk_sha256": "d83a05af700f2756e4d7e68b170bd3a116b42ec05897d9e2dabb2df3ab688069",
+    "start": 12000,
+    "end": 18000,
+    "index": 2
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:57:23.970907+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:57:37.2098473Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Temperature sensor monitored reaction at 55°C for 4h with specific reagents and conditions; capsules analyzed via microscopy, acetone extraction, and TGA.\",\n  \"excerpts\": [\n    {\n      \"quote\": \"A 50 mm × 20 mm stir bar was placed into the reaction flask, the solution agitated at 300 rpm, and the reaction temperature raised to 55 °C (2 °C/min).\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 13095972100,
+    "load_duration": 3220483300,
+    "prompt_eval_count": 1742,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2642800000,
+    "eval_count": 114,
+    "eval_duration": 7211778000
+  },
+  "draft": {
+    "summary": "Temperature sensor monitored reaction at 55°C for 4h with specific reagents and conditions; capsules analyzed via microscopy, acetone extraction, and TGA.",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "A 50 mm × 20 mm stir bar was placed into the reaction flask, the solution agitated at 300 rpm, and the reaction temperature raised to 55 °C (2 °C/min).",
+        "topic": "material",
+        "start_character": 12149,
+        "end_character": 12300,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:57:37.242450+00:00"
+}

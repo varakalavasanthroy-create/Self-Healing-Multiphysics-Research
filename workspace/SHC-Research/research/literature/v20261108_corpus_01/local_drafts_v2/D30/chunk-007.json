@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "4caf8ec70174b82f847e2864138bbdf3bcfa8a465c6b70001b77ddaa98e1d641",
+    "chunk_sha256": "8e2473509355e489fd60e0715fc9b0fdaa7b46574d9cf04cdf72a9728dda2303",
+    "start": 42000,
+    "end": 42870,
+    "index": 7
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:17:03.290092+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:17:11.8823841Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt lists research publications from 1977 to 2025, including journal articles on thermodynamics, material optimization, and epoxy asphalt curing. It contains a disclaimer.\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Material optimization and curing characterization of cold-mix epoxy asphalt: Towards asphalt overlays for airport runways.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 8466310200,
+    "load_duration": 2783046400,
+    "prompt_eval_count": 420,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 703669000,
+    "eval_count": 91,
+    "eval_duration": 4975588000
+  },
+  "draft": {
+    "summary": "This excerpt lists research publications from 1977 to 2025, including journal articles on thermodynamics, material optimization, and epoxy asphalt curing. It contains a disclaimer.",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Material optimization and curing characterization of cold-mix epoxy asphalt: Towards asphalt overlays for airport runways.",
+        "topic": "material",
+        "start_character": 42279,
+        "end_character": 42401,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:17:11.911338+00:00"
+}

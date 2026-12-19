@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "aefc7b0a95ccf44f82004aaeadf7cc29084a209af24a7d0884f487cff23b008e",
+    "chunk_sha256": "f2b5947321e10519dfb75276ba1cde7363796afb3d8d05f679a0b3fe90102cb7",
+    "start": 42000,
+    "end": 48000,
+    "index": 7
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:31:14.864605+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:31:27.1894997Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"The excerpt describes a coupled self-healing mechanism in materials where healing occurs during loading, with material parameter γ influencing stiffness recovery. For γ=0.001, 31.2\",\n  \"excerpts\": [\n    {\n      \"quote\": \"It is seen from Fig. 7 that the model is able to describe the healing of the damaged material even if the healing is exposed during the loading phase.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12199119400,
+    "load_duration": 3029390900,
+    "prompt_eval_count": 1490,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2327355000,
+    "eval_count": 106,
+    "eval_duration": 6827493000
+  },
+  "draft": {
+    "summary": "The excerpt describes a coupled self-healing mechanism in materials where healing occurs during loading, with material parameter γ influencing stiffness recovery. For γ=0.001, 31.2",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "It is seen from Fig. 7 that the model is able to describe the healing of the damaged material even if the healing is exposed during the loading phase.",
+        "topic": "material",
+        "start_character": 43371,
+        "end_character": 43521,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:31:27.222835+00:00"
+}

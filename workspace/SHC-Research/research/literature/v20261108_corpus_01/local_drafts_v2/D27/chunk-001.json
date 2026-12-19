@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "d3c0b84005d89b042c04e7bbb74a9ed57f23bac7e5373b97d3e11d22c0f9351a",
+    "chunk_sha256": "4f011f869fd97497cd21d1da6f15a38d7c4dd65b1134ad006d89db6c50b45081",
+    "start": 6000,
+    "end": 12000,
+    "index": 1
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:11:26.105525+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:11:37.0773001Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes experimental techniques for measuring microcapsule shell elastic modulus using nanoindentation and microcompression. It details the challenges with shell-ads\",\n  \"excerpts\": [\n    {\n      \"quote\": \"As shown in Figure 1a,b, there is a cantilever deflection, hd, before compression progress because of adhesion.\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10868228400,
+    "load_duration": 2793939800,
+    "prompt_eval_count": 1609,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2367701000,
+    "eval_count": 94,
+    "eval_duration": 5694983000
+  },
+  "draft": {
+    "summary": "This excerpt describes experimental techniques for measuring microcapsule shell elastic modulus using nanoindentation and microcompression. It details the challenges with shell-ads",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "As shown in Figure 1a,b, there is a cantilever deflection, hd, before compression progress because of adhesion.",
+        "topic": "chemistry",
+        "start_character": 7419,
+        "end_character": 7530,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:11:37.100155+00:00"
+}

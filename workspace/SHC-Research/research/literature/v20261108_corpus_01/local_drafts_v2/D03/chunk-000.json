@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "67977f12d3cffdae775c2ec3de623de703991ab272716ca615cc530ba328b249",
+    "chunk_sha256": "178950cbb4f6678ca135c87c6ec6fd736d25af4752d3aef3870ca1efaa92a387",
+    "start": 0,
+    "end": 6000,
+    "index": 0
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:33:15.653876+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:33:28.3110537Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes a study on self-healing polymer composites using microcapsules with epoxy and mercaptan agents in ±45° composite weaves under cyclic tensile loading. The use\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Healing efficiency characterization of self-repairing polymer composites based on damage continuum mechanics\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10726107400,
+    "load_duration": 2783574300,
+    "prompt_eval_count": 1528,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2273586000,
+    "eval_count": 91,
+    "eval_duration": 5655560000
+  },
+  "draft": {
+    "summary": "This excerpt describes a study on self-healing polymer composites using microcapsules with epoxy and mercaptan agents in ±45° composite weaves under cyclic tensile loading. The use",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Healing efficiency characterization of self-repairing polymer composites based on damage continuum mechanics",
+        "topic": "material",
+        "start_character": 260,
+        "end_character": 368,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:33:28.335939+00:00"
+}

@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "21fa26652151dc1951ba13b49834c443a956941a867952b85f4ce313a1214e43",
+    "chunk_sha256": "80b38a5a498a9d0d5b36d4d50a343e58d4b4fb58f37e8f749abe2ac415359af2",
+    "start": 0,
+    "end": 6000,
+    "index": 0
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:09:39.251903+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:09:52.7367479Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Microcapsule-based self-healing composites use mechanical damage to trigger healing via microcapsule rupture, capillary transport, and polymerization. DCPD and TETA systems require\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Dicyclopentadiene ( ) serves as a highly reactive, low-viscosity monomer utilized extensively in self-healing matrices.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11531363200,
+    "load_duration": 3078130500,
+    "prompt_eval_count": 1478,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2226715000,
+    "eval_count": 99,
+    "eval_duration": 6213465000
+  },
+  "draft": {
+    "summary": "Microcapsule-based self-healing composites use mechanical damage to trigger healing via microcapsule rupture, capillary transport, and polymerization. DCPD and TETA systems require",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Dicyclopentadiene ( ) serves as a highly reactive, low-viscosity monomer utilized extensively in self-healing matrices.",
+        "topic": "material",
+        "start_character": 1676,
+        "end_character": 1795,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:09:52.767537+00:00"
+}

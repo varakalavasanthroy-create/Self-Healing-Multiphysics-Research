@@ -1,0 +1,24 @@
+{
+  "executionId": "validation_images_ca69b96f-d907-4871-9311-aca67d485ba4",
+  "executedAtUTC": "2026-11-06T18:17:28Z",
+  "matlabVersion": "26.1.0.3346908 (R2026a) Update 5",
+  "inputConfiguration": "Preserved analytical-v1 / engineering-v20261106_01; actual solver graphics and explicitly separated literature comparator formulations",
+  "testsPassed": 6,
+  "result": {
+    "estimatedEa_J_mol": 99864.72530450394,
+    "logPrefactor_s": -30.348943618898076,
+    "heldOutPredicted_s": 915.47937409263091,
+    "heldOutReported_s": 600,
+    "heldOutRelativeError": 0.52579895682105149,
+    "sourceReportedEa_J_mol": 79300,
+    "sourcePredicted_s": 1853.2072895238368,
+    "sourceReported_s": 4200,
+    "sourceRelativeDiscrepancy": 0.55876016916099114,
+    "alpha": null,
+    "gelConversion": null,
+    "viscosityHistory": null,
+    "status": "PUBLISHED_TEXT_COMPARISON_DISCREPANCY_REQUIRES_RAW_DATA",
+    "scope": "Same-paper approximate textual endpoints; no independent laboratory or target PMMA/DCPD/epoxy validation"
+  },
+  "physicalValidation": "NOT_ESTABLISHED"
+}

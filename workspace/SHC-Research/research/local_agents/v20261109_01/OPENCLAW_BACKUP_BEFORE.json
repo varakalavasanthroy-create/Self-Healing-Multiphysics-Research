@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "schemaVersion": 1,
+  "command": "backup",
+  "integration": {
+    "kind": "isolated-session",
+    "version": 1
+  },
+  "stateTransfer": {
+    "schemaVersion": 1,
+    "kind": "state-transfer",
+    "requestId": "831baa0049544b96b6a60a0d9a0bdb70",
+    "profileDirectory": "C:\\Users\\Z3-F9",
+    "archive": {
+      "path": "C:\\Users\\Admin\\.openclaw-backups\\openclaw-backup-20261109-032927-9439671-444d028487e44bd6bca4d66e639edd56.tar.gz",
+      "length": 851610,
+      "sha256": "702A29C14ECEA2352264C583D943AF7F752F985C05556C084F5F3B790547829F",
+      "verified": true
+    },
+    "assets": [
+      {
+        "kind": "state",
+        "sourcePath": "C:\\Users\\Z3-F9\\.openclaw",
+        "archivePath": "2026-11-09T08-59-29.450\u002B05-30-openclaw-backup/payload/windows/C/Users/Z3-F9/.openclaw"
+      },
+      {
+        "kind": "workspace",
+        "sourcePath": "C:\\Users\\Public\\SHC-Research-AI\\workspace",
+        "archivePath": "2026-11-09T08-59-29.450\u002B05-30-openclaw-backup/payload/windows/C/Users/Public/SHC-Research-AI/workspace"
+      }
+    ],
+    "mappings": [],
+    "requiredSources": [],
+    "warnings": [],
+    "hasState": true,
+    "pending": false,
+    "gatewayStopped": false
+  }
+}

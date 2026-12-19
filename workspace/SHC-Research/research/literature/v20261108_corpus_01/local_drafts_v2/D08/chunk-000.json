@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "a3d4e0aba177930358e521bc0a336224704f19c321cad9c4b6414f09f0a4617c",
+    "chunk_sha256": "092a1cbfe6c7928ffa152935765b217c8627d027ea291782d33aca7ba52e75a4",
+    "start": 0,
+    "end": 6000,
+    "index": 0
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:42:57.191680+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:43:10.0500844Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This work presents a micromechanical model using a two-level Mori-Tanaka scheme to model 3D elastic and damaged behaviour of randomly oriented fibre composites with microcracks, as\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The damage mechanisms are described by the progressive introduction of oriented microcracks in a random discontinuous fibre composite.\",\n      \"topic\": \"material\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10930999900,
+    "load_duration": 2746750400,
+    "prompt_eval_count": 1551,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2401269000,
+    "eval_count": 95,
+    "eval_duration": 5768131000
+  },
+  "draft": {
+    "summary": "This work presents a micromechanical model using a two-level Mori-Tanaka scheme to model 3D elastic and damaged behaviour of randomly oriented fibre composites with microcracks, as",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "The damage mechanisms are described by the progressive introduction of oriented microcracks in a random discontinuous fibre composite.",
+        "topic": "material",
+        "start_character": 497,
+        "end_character": 631,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:43:10.353977+00:00"
+}

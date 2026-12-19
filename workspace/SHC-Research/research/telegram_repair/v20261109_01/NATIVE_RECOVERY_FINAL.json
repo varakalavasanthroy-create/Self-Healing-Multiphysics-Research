@@ -1,0 +1,36 @@
+{
+  "observed_at": "2026-11-09T02:48:46.349910+00:00",
+  "job_id": "42bf86c8-b34c-4be8-a092-5ef78b905951",
+  "receipt": [
+    {
+      "id": "7c6f9b1a-9bac-4107-b18e-30129d5f28ec",
+      "message_id": "83",
+      "state": "COMPLETED",
+      "workflow": "health",
+      "job_id": "42bf86c8-b34c-4be8-a092-5ef78b905951"
+    }
+  ],
+  "notifications": [
+    {
+      "event_key": "queued:42bf86c8-b34c-4be8-a092-5ef78b905951",
+      "state": "SENT_VERIFIED"
+    },
+    {
+      "event_key": "started:42bf86c8-b34c-4be8-a092-5ef78b905951",
+      "state": "SENT_VERIFIED"
+    },
+    {
+      "event_key": "stage:42bf86c8-b34c-4be8-a092-5ef78b905951:verified_health_checkpoint-dd5:started",
+      "state": "SENT_VERIFIED"
+    },
+    {
+      "event_key": "stage:42bf86c8-b34c-4be8-a092-5ef78b905951:verified_health_checkpoint-dd5:COMPLETED",
+      "state": "SENT_VERIFIED"
+    },
+    {
+      "event_key": "terminal:42bf86c8-b34c-4be8-a092-5ef78b905951:COMPLETED",
+      "state": "SENT_VERIFIED"
+    }
+  ],
+  "scope": "Actual recovered private Telegram health path, not a simulation"
+}

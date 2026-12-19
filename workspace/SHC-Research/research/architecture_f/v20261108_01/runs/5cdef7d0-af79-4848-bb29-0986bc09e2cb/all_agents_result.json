@@ -1,0 +1,175 @@
+{
+  "case_id": "5cdef7d0-af79-4848-bb29-0986bc09e2cb",
+  "prefect_run_id": "636bde4d-168a-411f-ab6a-0640be0fc5c0",
+  "execution_id": "agent_execution_20261108_01",
+  "started_at": "2026-11-09T03:28:33.147189+00:00",
+  "physical_validation": "UNVERIFIED",
+  "status": "COMPLETED_NUMERICAL_VERIFICATION",
+  "scope": "Frozen synthetic elastic patch + separate synthetic steady slit; no target material-law approval",
+  "local_analysis": {
+    "request_id": "5cdef7d0-af79-4848-bb29-0986bc09e2cb",
+    "status": "BLOCKED",
+    "result_file": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\architecture_f\\v20261108_01\\reasoning\\5cdef7d0-af79-4848-bb29-0986bc09e2cb\\result-e1cb8d49-9cb1-4ac4-978e-f586fcf828ee.json",
+    "proposal_count": 7,
+    "requires_approval": true,
+    "no_solver_submitted": true
+  },
+  "local_review_resume": {
+    "request_id": "5cdef7d0-af79-4848-bb29-0986bc09e2cb",
+    "status": "WORKING",
+    "result_file": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\architecture_f\\v20261108_01\\reasoning\\5cdef7d0-af79-4848-bb29-0986bc09e2cb\\result-cecdadae-11a3-4cc5-8803-9ba354979a28.json",
+    "proposal_count": 7,
+    "requires_approval": false,
+    "no_solver_submitted": true
+  },
+  "MATLAB": {
+    "geometry_tests_passed": 6,
+    "transport_reference": {
+      "execution_id": "agent_execution_20261108_01",
+      "observed_at_utc": "09-Nov-2026 03:29:59",
+      "matlab_version": "26.1.0.3346908 (R2026a) Update 5",
+      "h_m": 1e-05,
+      "L_m": 0.001,
+      "mu_Pa_s": 0.004,
+      "rho_kg_m3": 970,
+      "delta_p_Pa": 1,
+      "flow_per_depth_m2_s": 2.0833333333333342e-11,
+      "mass_flow_kg_s_per_m_depth": 2.020833333333334e-08,
+      "mean_velocity_m_s": 2.083333333333334e-06,
+      "wall_shear_Pa": 0.005,
+      "Re_aperture": 5.0520833333333344e-06,
+      "checks_passed": true,
+      "scope": "Synthetic steady planar-slit verification, not target DCPD delivery or coupled capsule release"
+    }
+  },
+  "structural": {
+    "case_id": "5cdef7d0-af79-4848-bb29-0986bc09e2cb",
+    "observed_at": "2026-11-09T03:31:41.772503+00:00",
+    "configuration": {
+      "template_id": "cubic_homogeneous_patch_v1",
+      "geometry": {
+        "diameter_m": 0.00018,
+        "shell_thickness_m": 1.8e-06,
+        "capsule_volume_fraction": 0.1
+      },
+      "elastic": {
+        "modulus_pa": 3400000000.0,
+        "poisson_ratio": 0.35,
+        "axial_strain": 0.0001
+      },
+      "units": "SI: m, Pa, N, J",
+      "material_provenance": "SYNTHETIC_HOMOGENEOUS_LIMIT_NOT_TARGET_DCPD",
+      "boundary_condition": "Affine uniform displacement; not heterogeneous periodic homogenization",
+      "physical_validation": "UNVERIFIED"
+    },
+    "matlab_tests_passed": 6,
+    "meshes": [
+      {
+        "level": 0,
+        "nodes": 4247,
+        "elements": 23808,
+        "displacement_relative_error": 1.1727552967192428e-14,
+        "stress_relative_error": 4.986056732663285e-14,
+        "right_reaction_n": 0.03321668913819395,
+        "reaction_relative_error": 8.002487561498128e-13,
+        "strain_energy_j": 5.191167712871088e-10,
+        "energy_relative_error": 2.326896897386632e-09,
+        "reaction_balance_relative_error": 5.222445466377133e-15,
+        "capsule_volume_geometry_relative_error": 0.01872036163906199,
+        "mesh_capsule_volume_fraction": 0.09812796383609379,
+        "native_volume_relative_error": 2.3407720206591875e-10,
+        "passed": true
+      },
+      {
+        "level": 1,
+        "nodes": 10393,
+        "elements": 58752,
+        "displacement_relative_error": 1.684004310637604e-14,
+        "stress_relative_error": 8.288004509518024e-14,
+        "right_reaction_n": 0.03321668913819413,
+        "reaction_relative_error": 8.057998712729386e-13,
+        "strain_energy_j": 5.191167708777272e-10,
+        "energy_relative_error": 1.5382850548917304e-09,
+        "reaction_balance_relative_error": 5.640241103687303e-15,
+        "capsule_volume_geometry_relative_error": 0.008401733789732413,
+        "mesh_capsule_volume_fraction": 0.09915982662102675,
+        "native_volume_relative_error": 7.372181753950713e-10,
+        "passed": true
+      },
+      {
+        "level": 2,
+        "nodes": 21533,
+        "elements": 122880,
+        "displacement_relative_error": 7.887084077247752e-14,
+        "stress_relative_error": 2.0031192240484938e-13,
+        "right_reaction_n": 0.033216689138194144,
+        "reaction_relative_error": 8.062439604827887e-13,
+        "strain_energy_j": 5.191167700090618e-10,
+        "energy_relative_error": 1.3506740170754483e-10,
+        "reaction_balance_relative_error": 4.9299885202600133e-14,
+        "capsule_volume_geometry_relative_error": 0.004742270304384122,
+        "mesh_capsule_volume_fraction": 0.09952577296956157,
+        "native_volume_relative_error": 8.131895157248437e-10,
+        "passed": true
+      }
+    ],
+    "geometry_convergence_passed": true,
+    "passed": true,
+    "classification": "NUMERICAL_PATCH_VERIFICATION_ONLY",
+    "physical_validation": "UNVERIFIED",
+    "gci": "NOT_IDENTIFIABLE_FOR_EXACT_AFFINE_PATCH_LIMIT; no fabricated observed order",
+    "scope": "Cubic capsule-partition geometry and homogeneous elastic solver limit; not a calibrated PMMA/DCPD heterogeneous RVE or Workbench Mechanical GUI proof",
+    "prefect_run_id": "636bde4d-168a-411f-ab6a-0640be0fc5c0"
+  },
+  "Fluent": [
+    {
+      "ny": 8,
+      "cells": 960,
+      "profile_L2_relative_error": 0.02140105871587821,
+      "pressure_gradient_relative_error": 8.45976128869097e-06,
+      "inlet_mass_flow_kg_s_per_m": 2.084001979726205e-08,
+      "outlet_mass_flow_kg_s_per_m": -2.084001979723714e-08,
+      "mean_mass_flow_kg_s_per_m": 2.0840019797249594e-08,
+      "analytical_mass_flow_kg_s_per_m": 2.020833333333334e-08,
+      "flow_relative_error": 0.03125871161647442,
+      "mass_imbalance_relative": 1.1952034041965768e-12,
+      "solver_reported_converged": true,
+      "passed": true
+    },
+    {
+      "ny": 16,
+      "cells": 1920,
+      "profile_L2_relative_error": 0.005351930809310844,
+      "pressure_gradient_relative_error": 3.4085522624991427e-06,
+      "inlet_mass_flow_kg_s_per_m": 2.03662799323887e-08,
+      "outlet_mass_flow_kg_s_per_m": -2.036627993238488e-08,
+      "mean_mass_flow_kg_s_per_m": 2.0366279932386788e-08,
+      "analytical_mass_flow_kg_s_per_m": 2.020833333333334e-08,
+      "flow_relative_error": 0.0078159141799643,
+      "mass_imbalance_relative": 1.876422421120638e-13,
+      "solver_reported_converged": true,
+      "passed": true
+    },
+    {
+      "ny": 32,
+      "cells": 3840,
+      "profile_L2_relative_error": 0.0013381355894258261,
+      "pressure_gradient_relative_error": 1.0396007329518398e-06,
+      "inlet_mass_flow_kg_s_per_m": 2.024782275820124e-08,
+      "outlet_mass_flow_kg_s_per_m": -2.024782275820105e-08,
+      "mean_mass_flow_kg_s_per_m": 2.0247822758201144e-08,
+      "analytical_mass_flow_kg_s_per_m": 2.020833333333334e-08,
+      "flow_relative_error": 0.0019541158697469196,
+      "mass_imbalance_relative": 9.477853713163958e-15,
+      "solver_reported_converged": true,
+      "passed": true
+    }
+  ],
+  "fluent_final_gates": {
+    "passed": true,
+    "fine_middle_flow_change": 0.005816338309151403,
+    "transient_time_convergence": "NOT_APPLICABLE_STEADY_BENCHMARK",
+    "target_structural_fluid_handoff": "BLOCKED"
+  },
+  "finished_at": "2026-11-09T03:38:37.366442+00:00"
+}

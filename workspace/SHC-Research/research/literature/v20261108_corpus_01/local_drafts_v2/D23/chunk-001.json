@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "7af6be4e73c9183a89a735b5d5ed7c09d8c7e30542e47117e895f09c9911c550",
+    "chunk_sha256": "b73559debfde488fcac315ef7deb8b74da16b7d68ccd954f2dfd992dbbaa9d81",
+    "start": 6000,
+    "end": 12000,
+    "index": 1
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:05:50.645997+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:06:03.6026583Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Epoxy-amine dual-capsule healing system with 5:5 amine:epoxy capsule ratio achieved 89±13% healing efficiency at 10 wt% total concentration, showing 92.2% amine core retention post\",\n  \"excerpts\": [\n    {\n      \"quote\": \"89 ± 13% healing efficiency\",\n      \"topic\": \"mechanics\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 12834637700,
+    "load_duration": 3216123200,
+    "prompt_eval_count": 1831,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2750383000,
+    "eval_count": 101,
+    "eval_duration": 6848702000
+  },
+  "draft": {
+    "summary": "Epoxy-amine dual-capsule healing system with 5:5 amine:epoxy capsule ratio achieved 89±13% healing efficiency at 10 wt% total concentration, showing 92.2% amine core retention post",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "89 ± 13% healing efficiency",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:06:03.630015+00:00"
+}

@@ -1,0 +1,15 @@
+id,parameter,unit,value,evidence_status,measurement_or_source
+AF.TARGET.PMMA.E,PMMA microcapsule shell modulus,Pa,UNKNOWN,OPEN,Single-capsule micromechanics/appropriate shell characterization
+AF.TARGET.PMMA.NU,PMMA shell Poisson ratio,1,UNKNOWN,OPEN,Applicable shell test/inverse multi-observable calibration
+AF.TARGET.WEIBULL,"m,sigma0,V0 with per-capsule stress field",1;Pa;m3,UNKNOWN,OPEN,Censored rupture data and geometry plus identifiable likelihood
+AF.TARGET.INTERFACE,Shell/matrix interface traction-separation,Pa;J/m2,UNKNOWN,OPEN,Matched interface/debond/fracture observations
+AF.TARGET.ACTIVATION,Crack-triggered capsule activation probability,1,UNKNOWN,OPEN,Propagating crack tracking and failure-mode classification
+AF.TARGET.DCPD.MU,Target DCPD viscosity versus temperature,Pa*s,UNKNOWN,OPEN,Grade/composition and viscometry; Shell94 .004Pa*s20C remains comparator
+AF.TARGET.DCPD.WET,Epoxy/PMMA advancing and receding contact angles,rad,UNKNOWN,OPEN,Target conditioned surfaces and measured DCPD
+AF.TARGET.RELEASE,Released/delivered/retained liquid volume,m3,UNKNOWN,OPEN,Calibrated rupture and finite-supply volume/mass observation
+AF.TARGET.CATALYST,Catalyst formulation/loading/location/activity,1,UNKNOWN,OPEN,Explicit formulation approval; no automatic literature selection
+AF.TARGET.ROMP,Temperature/conversion/rheology constants,s^-1;J/mol;Pa*s,UNKNOWN,OPEN,Split DSC/FTIR/rheometry calibration/validation datasets
+AF.TARGET.GC,Virgin/healed critical energy by modeI/II/III,J/m2,UNKNOWN,OPEN,Matched held-out fracture tests
+AF.FIXTURE.D,Verification diameter,m,0.00018,SYNTHETIC,User-requested architecture correction; not paper-derived
+AF.FIXTURE.T,Verification shell thickness,m,0.0000018,SYNTHETIC,Frozen proof fixture; not target manufacturing value
+AF.FIXTURE.E,Homogeneous verification modulus,Pa,3400000000,SYNTHETIC,Existing elastic verification fixture; all regions equal

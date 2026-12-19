@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "41d792551e8ebd649604c4abc27a5e794e4da5839b752206cc9e68aa432cc632",
+    "chunk_sha256": "db62f273abf0da4fb4372ff0f70b520431d9930e8c0a2435285bfca28e702437",
+    "start": 12000,
+    "end": 18000,
+    "index": 2
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:59:45.954251+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:59:57.2152221Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes crack healing in epoxy samples using microcapsules, showing how solvent release and crack propagation occur over time. At t=0 min, capsules are unloaded; by \",\n  \"excerpts\": [\n    {\n      \"quote\": \"Crack growth t = 45 min\",\n      \"topic\": \"transport\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11138247100,
+    "load_duration": 3148704400,
+    "prompt_eval_count": 1780,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2659400000,
+    "eval_count": 83,
+    "eval_duration": 5318203000
+  },
+  "draft": {
+    "summary": "This excerpt describes crack healing in epoxy samples using microcapsules, showing how solvent release and crack propagation occur over time. At t=0 min, capsules are unloaded; by ",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Crack growth t = 45 min",
+        "topic": "transport",
+        "start_character": 12050,
+        "end_character": 12073,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:59:57.243876+00:00"
+}

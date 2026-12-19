@@ -1,0 +1,43 @@
+{
+  "pin": {
+    "source_sha256": "96d7277015ea67b2f2a40ea8a2d9408daaba29774dbf40b892d3e88d49f24051",
+    "chunk_sha256": "4531359df3a2436f30ede1321169bc4b1e94ed6366fda8a8b0a370f808f7b9ea",
+    "start": 6000,
+    "end": 12000,
+    "index": 1
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:36:09.786278+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:36:21.1062882Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes a computational model using XFEM and cohesive zone modeling to simulate fracture mechanisms in self-healing concrete, focusing on healing patterns (geometr.\\\\\",\n  \"excerpts\": [\n    {\n      \"quote\": \"The extended finite element method (XFEM) is a powerful, flexible, and promising discrete crack approach that enables crack initiation and propagation without the requirement of re\",\n      \"topic\": \"geometry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 11203538500,
+    "load_duration": 2799254100,
+    "prompt_eval_count": 1415,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2144163000,
+    "eval_count": 103,
+    "eval_duration": 6242902000
+  },
+  "draft": {
+    "summary": "This excerpt describes a computational model using XFEM and cohesive zone modeling to simulate fracture mechanisms in self-healing concrete, focusing on healing patterns (geometr.\\",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [],
+    "rejected_excerpts": [
+      {
+        "quote": "The extended finite element method (XFEM) is a powerful, flexible, and promising discrete crack approach that enables crack initiation and propagation without the requirement of re",
+        "reason": "NOT_AN_EXACT_SOURCE_SUBSTRING"
+      }
+    ],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:36:21.130400+00:00"
+}

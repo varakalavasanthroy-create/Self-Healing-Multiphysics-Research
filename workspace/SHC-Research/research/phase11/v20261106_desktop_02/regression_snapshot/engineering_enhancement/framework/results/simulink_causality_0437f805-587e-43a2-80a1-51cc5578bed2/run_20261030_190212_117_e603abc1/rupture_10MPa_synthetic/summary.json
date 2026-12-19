@@ -1,0 +1,115 @@
+{
+  "name": "rupture_10MPa_synthetic",
+  "outputDir": "results\\simulink_causality_0437f805-587e-43a2-80a1-51cc5578bed2\\run_20261030_190212_117_e603abc1\\rupture_10MPa_synthetic",
+  "status": "EXECUTED",
+  "gate": "GREEN",
+  "syntheticThresholdPa": 1.0E+7,
+  "numberDensity": 1.0E+12,
+  "buildStatus": "BUILT",
+  "rawMat": "results\\simulink_causality_0437f805-587e-43a2-80a1-51cc5578bed2\\run_20261030_190212_117_e603abc1\\rupture_10MPa_synthetic\\raw_simulation.mat",
+  "checks": [
+    {
+      "check": "all_outputs_finite",
+      "observed": 1,
+      "tolerance": 1,
+      "passed": true,
+      "unit": "boolean"
+    },
+    {
+      "check": "irreversible_latch",
+      "observed": 0,
+      "tolerance": 0,
+      "passed": true,
+      "unit": "flag increment"
+    },
+    {
+      "check": "release_before_latch",
+      "observed": 0,
+      "tolerance": 2.3465834402558831E-20,
+      "passed": true,
+      "unit": "m3"
+    },
+    {
+      "check": "delivery_before_latch",
+      "observed": 0,
+      "tolerance": 2.3465834402558831E-20,
+      "passed": true,
+      "unit": "m3"
+    },
+    {
+      "check": "front_advance_before_latch",
+      "observed": 0,
+      "tolerance": 1E-12,
+      "passed": true,
+      "unit": "m"
+    },
+    {
+      "check": "reservoir_volume_conservation",
+      "observed": 4.1167495199863722E-26,
+      "tolerance": 2.3465834402558831E-20,
+      "passed": true,
+      "unit": "m3"
+    },
+    {
+      "check": "delivery_within_available_supply",
+      "observed": 0,
+      "tolerance": 2.3465834402558831E-20,
+      "passed": true,
+      "unit": "m3"
+    },
+    {
+      "check": "nonnegative_remaining",
+      "observed": 1.0794005215094341E-14,
+      "tolerance": -2.3465834402558831E-20,
+      "passed": true,
+      "unit": "m3"
+    },
+    {
+      "check": "filled_volume_vs_aperture_quadrature",
+      "observed": 1.6881623371729653E-28,
+      "tolerance": 2.3465834402558831E-20,
+      "passed": true,
+      "unit": "m3"
+    },
+    {
+      "check": "rupture_occurs",
+      "observed": 1,
+      "tolerance": 1,
+      "passed": true,
+      "unit": "flag"
+    },
+    {
+      "check": "positive_postrupture_delivery",
+      "observed": 1.2670829187505658E-14,
+      "tolerance": 2.3465834402558831E-20,
+      "passed": true,
+      "unit": "m3"
+    },
+    {
+      "check": "release_not_before_event",
+      "observed": 0,
+      "tolerance": -1E-9,
+      "passed": true,
+      "unit": "s"
+    },
+    {
+      "check": "delivery_not_before_event",
+      "observed": 5.5875014142413304E-11,
+      "tolerance": -1E-9,
+      "passed": true,
+      "unit": "s"
+    }
+  ],
+  "finalOutputs": {
+    "time_s": 0.0041739686312,
+    "sigma1_out": 1.680087250554036E+7,
+    "ruptured_out": 1,
+    "Vrelease_out": 1.26708291876E-14,
+    "Vremaining_out": 1.0794005215094341E-14,
+    "L_front_out": 0.000257536785153,
+    "Vdelivered_out": 1.2670829187505658E-14,
+    "coverage_out": 0.003659132285608335,
+    "population_coverage_out": 0.025124144316389679
+  },
+  "reason": "Synthetic release-causality/ledger checks only; no transient-convergence claim."
+}

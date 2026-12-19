@@ -1,0 +1,16 @@
+Config warnings: plugins.entries.codex: plugin disabled (disabled in config) but config is present
+[sqlite/transaction] SQLite transaction lock wait failed async=false database=C:\Users\Z3-F9\.openclaw\state\openclaw.sqlite operation=plugins.metadata.sourceAdmission.publish code=ERR_SQLITE_ERROR elapsedMs=5351 failureKind=lock-contention isMainThread=false pid=36672 sqliteErrcode=5 sqlitePrimaryCode=5 step=begin threadId=4 beginAdmission={"nativeAttempts":1,"nativeMs":5351,"serviceCalls":0,"serviceMs":0}
+(node:36672) Warning: Plugin source receipt was not recorded: Error: database is locked
+(Use `node --trace-warnings ...` to show where the warning was created)
+[secrets] memory search: gateway secrets.resolve unavailable (Gateway not reachable at ws://127.0.0.1:52981 (ETIMEDOUT).
+Start it with `openclaw gateway run` or check `openclaw gateway status`.
+Gateway target: ws://127.0.0.1:52981
+Source: local loopback
+Config: C:\Users\Z3-F9\.openclaw\openclaw.json
+Bind: loopback); resolved command secrets locally.
+[state/agent-db] agent database integrity gate
+{
+  "results": []
+}
+[state/agent-db] agent database clean-close receipt: active-leases
+[state/agent-db] agent database clean-close receipt: active-leases

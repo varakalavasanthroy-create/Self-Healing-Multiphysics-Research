@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "0e554d4dd2f4ee44dcc4b7a893cfeb8388a8530f26673fa106d0a75be15e1717",
+    "chunk_sha256": "08319c514116d727fb7d9c7d3ef674bbdca7d51674164a36619c0a83ea3123d8",
+    "start": 30000,
+    "end": 36000,
+    "index": 5
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:41:58.342798+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:42:16.3769249Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Table 3 shows activation energy and reaction order for MC120D catalysts at 10-50% mass fractions, with E values ranging 46.73-71.96 kJ/mol and n≈0.86-0.91. Table 4 provides kinetic\", \"excerpts\": [\n    {\n      \"quote\": \"y =_−_4.81416 + 6.36782x<br>y =_−_18.96889 + 7.23911x\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 17918224500,
+    "load_duration": 2827096600,
+    "prompt_eval_count": 3107,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 4836745000,
+    "eval_count": 149,
+    "eval_duration": 10239212000
+  },
+  "draft": {
+    "summary": "Table 3 shows activation energy and reaction order for MC120D catalysts at 10-50% mass fractions, with E values ranging 46.73-71.96 kJ/mol and n≈0.86-0.91. Table 4 provides kinetic",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "y =_−_4.81416 + 6.36782x<br>y =_−_18.96889 + 7.23911x",
+        "topic": "chemistry",
+        "start_character": 30466,
+        "end_character": 30519,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:42:16.405739+00:00"
+}

@@ -1,0 +1,14 @@
+{
+  "observed_at": "2026-11-08T15:25:35.757142+00:00",
+  "reason": "Post-processing array *VWRITE inside *DO caused repeated vector output, expanding displacement CSV. Native solve already produced RST; abort only this owned test tree before disk exhaustion.",
+  "owned_launcher_pid": 44348,
+  "owned_child_pids": [
+    6556,
+    47804,
+    48868,
+    5128,
+    25816
+  ],
+  "csv_bytes_observed": 784794646,
+  "solver_result_preserved": "C:\\Users\\Admin\\Desktop\\vasanth_25mem4r27\\SHC-Research\\research\\architecture_f\\v20261108_01\\runs\\914beeba-fe5a-4cf9-b436-bf236b6c42a9\\mesh_0\\cube.rst"
+}

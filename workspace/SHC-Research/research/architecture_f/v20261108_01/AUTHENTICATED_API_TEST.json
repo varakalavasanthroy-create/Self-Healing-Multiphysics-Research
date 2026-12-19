@@ -1,0 +1,36 @@
+{
+  "observed_at": "2026-11-08T15:51:13.501781+00:00",
+  "records": [
+    {
+      "route": "/architecture/status",
+      "status": 401,
+      "scope": "Unauthenticated/wrong key or review forbidden",
+      "result_count": 0
+    },
+    {
+      "route": "/architecture/status",
+      "status": 401,
+      "scope": "Unauthenticated/wrong key or review forbidden",
+      "result_count": 0
+    },
+    {
+      "route": "/architecture/review",
+      "status": 403,
+      "scope": "Unauthenticated/wrong key or review forbidden",
+      "result_count": 0
+    },
+    {
+      "route": "/architecture/status",
+      "status": 200,
+      "scope": "Authenticated metadata/evidence read",
+      "result_count": 0
+    },
+    {
+      "route": "/architecture/evidence?q=PMMA",
+      "status": 200,
+      "scope": "Authenticated metadata/evidence read",
+      "result_count": 1
+    }
+  ],
+  "credentials_printed": false
+}

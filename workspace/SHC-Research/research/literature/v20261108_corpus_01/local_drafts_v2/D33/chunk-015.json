@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "28d810ddb13930edc39ec9904db9d7cb5930c52fd0f5312d294c6fd395fefe11",
+    "chunk_sha256": "597d4be0a71f4bed44b4d489ecd5dd6770dbf403064b820150d568bf05cc4291",
+    "start": 90000,
+    "end": 96000,
+    "index": 15
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T19:24:53.190749+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T19:25:04.130019Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"Microcapsules in cement mortar improve fluidity and strength by reducing absorption rate compared to SAPs, enabling high content viability. They prevent corrosion, protect from tox\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Microcapsule influence on the fluidity of concrete matrix slowed and weakened because microcapsule absorption rate was lower and their absorption speed was slower than SAPs.\",\n      \"topic\": \"chemistry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10810143600,
+    "load_duration": 2841200000,
+    "prompt_eval_count": 1356,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2030536000,
+    "eval_count": 100,
+    "eval_duration": 5920812000
+  },
+  "draft": {
+    "summary": "Microcapsules in cement mortar improve fluidity and strength by reducing absorption rate compared to SAPs, enabling high content viability. They prevent corrosion, protect from tox",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Microcapsule influence on the fluidity of concrete matrix slowed and weakened because microcapsule absorption rate was lower and their absorption speed was slower than SAPs.",
+        "topic": "chemistry",
+        "start_character": 90162,
+        "end_character": 90335,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T19:25:04.155373+00:00"
+}

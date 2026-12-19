@@ -1,0 +1,47 @@
+{
+  "pin": {
+    "source_sha256": "d496d65e20161626d81eb5d11805bdd2a2e6dbaed9cc9990a49087365376415d",
+    "chunk_sha256": "d1a19cd60abd34e7bc225d78548c32f922dcfae8784441248b833ad184fe6e69",
+    "start": 18000,
+    "end": 24000,
+    "index": 3
+  },
+  "status": "NEEDS_REVIEW",
+  "started_utc": "2026-11-08T18:37:21.911264+00:00",
+  "execution_rights": [],
+  "response": {
+    "model": "qwen3:4b",
+    "created_at": "2026-11-08T18:37:32.7527789Z",
+    "message": {
+      "role": "assistant",
+      "content": "{\n  \"summary\": \"This excerpt describes a two-dimensional analytical model for calculating the intersection probability of randomly dispersed microcapsules with emerging cracks in self-healing com.\",\n  \"excerpts\": [\n    {\n      \"quote\": \"Probability characteristic of crack intersecting with embedded microcapsules\",\n      \"topic\": \"geometry\"\n    }\n  ]\n}"
+    },
+    "done": true,
+    "done_reason": "stop",
+    "total_duration": 10711679100,
+    "load_duration": 3502509700,
+    "prompt_eval_count": 1427,
+    "prompt_eval_cached_count": 0,
+    "prompt_eval_duration": 2238101000,
+    "eval_count": 77,
+    "eval_duration": 4955868000
+  },
+  "draft": {
+    "summary": "This excerpt describes a two-dimensional analytical model for calculating the intersection probability of randomly dispersed microcapsules with emerging cracks in self-healing com.",
+    "summary_status": "UNVERIFIED_LOCAL_LLM_DRAFT",
+    "verified_excerpts": [
+      {
+        "quote": "Probability characteristic of crack intersecting with embedded microcapsules",
+        "topic": "geometry",
+        "start_character": 19161,
+        "end_character": 19237,
+        "status": "EXACT_TEXT_MATCH_ONLY",
+        "scientific_status": "NEEDS_REVIEW"
+      }
+    ],
+    "rejected_excerpts": [],
+    "status": "NEEDS_REVIEW",
+    "approved_parameter_values": []
+  },
+  "completed_utc": "2026-11-08T18:37:32.782038+00:00"
+}

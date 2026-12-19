@@ -1,0 +1,203 @@
+{
+  "execution_id": "architecture_f_20261108_01",
+  "finished_at": "2026-11-08T16:44:32.599163+00:00",
+  "scientific_status": "CONDITIONAL_NUMERICAL_VERIFICATION; TARGET_PHYSICAL_VALIDATION_OPEN",
+  "source_report": "GEMINI_SOURCE.json",
+  "baseline_preservation": "BASELINE_PRESERVATION_TEST.json",
+  "main_report": "FINAL_ENGINEERING_VERIFICATION_REPORT.md",
+  "comparison_report": "SCIENTIFIC_COMPARISON_REPORT.md",
+  "runbook": "OPERATIONAL_RUNBOOK.md",
+  "remaining_blockers": "REMAINING_BLOCKERS.md",
+  "additional_limits": "ADDITIONAL_OPERATIONAL_LIMITATIONS.md",
+  "tests": {
+    "science_python": {
+      "passed": 119,
+      "file": "FINAL_SCIENCE_REGRESSION_LOG.txt"
+    },
+    "coordinator_python": {
+      "passed": 12,
+      "overlaps_science_registry_tests": 6,
+      "file": "COORDINATOR_SQLITE_REGRESSION_LOG.txt"
+    },
+    "native_plugin": {
+      "passed": 3,
+      "file": "PLUGIN_REGRESSION_LOG.txt"
+    },
+    "new_matlab_geometry": {
+      "passed": 6,
+      "total": 6
+    },
+    "existing_matlab": [
+      {
+        "suite": "framework",
+        "total": 53,
+        "passed": 51,
+        "failed": 2,
+        "incomplete": 2
+      },
+      {
+        "suite": "independent_mechanics",
+        "total": 16,
+        "passed": 16,
+        "failed": 0,
+        "incomplete": 0
+      },
+      {
+        "suite": "phase11_synthetic_calibration",
+        "total": 6,
+        "passed": 6,
+        "failed": 0,
+        "incomplete": 0
+      },
+      {
+        "suite": "phases12_18_synthetic_evidence_gates",
+        "total": 11,
+        "passed": 11,
+        "failed": 0,
+        "incomplete": 0
+      }
+    ],
+    "actual_solver_meshes": 3,
+    "physical_validation": "NOT_COMPLETED"
+  },
+  "local_analysis": {
+    "request_id": "2355aaaf-dc27-45a8-95a3-9e442287e19e",
+    "prefect_run_id": "f6c2b67b-9a06-4034-abb9-3c6e43376aa8",
+    "actual_role_proposals": 7,
+    "source_manifest_verified": true,
+    "status": "BLOCKED_AWAITING_SCIENTIFIC_REVIEW",
+    "no_solver_submitted": true,
+    "fallback_scope": "Qualified no-tools proposals only; Codex-independent fixed Prefect job, not automatic Codex chat/session transfer"
+  },
+  "routing_actual": "shc-research primary shc-omniroute/shc-local; fallback list[]; automatic Codex-primary quota recovery not demonstrated",
+  "startup": "Existing interactive-login/minute watchdog, no new task/privilege/recurring scientific schedule; cold reboot without login UNVERIFIED",
+  "backup": {
+    "execution_id": "architecture_f_20261108_01",
+    "observed_at": "2026-11-08T16:40:52.624358+00:00",
+    "archive": "D:\\SHC-Research-Backups\\Architecture-F\\backup-ad2871ff-dbf3-463b-af17-8ab78074a04f\\architecture-f.zip",
+    "archive_sha256": "31651c01fa4cce38a3e387601e606a2fc8c416001fd96c5b05b010a42a9835f7",
+    "archive_bytes": 7444907709,
+    "entries_verified": 6764,
+    "all_entry_stream_hashes_verified": true,
+    "checksum_evidence": "Original archive build completed its all-entry checksum loop before a Windows mapped-file copy failure. A separate full checksum rerun again completed before a restore filename guard rejected temporary WAL/SHM entries. Original code/logs/tool execution are retained. This final reconciliation checks main DB byte hashes and logical restores, and hashes the complete archive.",
+    "restored_sqlite": [
+      {
+        "database": "langgraph.sqlite",
+        "integrity_check": "ok",
+        "all_table_counts_and_logical_hashes_match": true,
+        "tables": {
+          "checkpoints": 26,
+          "writes": 126
+        }
+      },
+      {
+        "database": "registry.sqlite",
+        "integrity_check": "ok",
+        "all_table_counts_and_logical_hashes_match": true,
+        "tables": {
+          "decisions": 1,
+          "events": 65,
+          "evidence": 3,
+          "execution_claims": 3,
+          "jobs": 4,
+          "submissions": 1
+        }
+      }
+    ],
+    "second_sqlite_backup_api_restore": "PASSED",
+    "owner_review_dpapi_round_trip": "PASSED_NO_SECRET_OUTPUT",
+    "new_local_model_weights_and_independent_python_coordinator_included": true,
+    "repairs": "Future backup explicitly closes every SQLite connection, snapshots/restores main databases with backupAPI, excludes temporary backup WAL/SHM from activation, and checks worst-case disk space. No scientific job or solver was replayed for backup recovery.",
+    "scope": "Host-specific source/evidence/new-coordinator/model backup; existing application credentials backups separate. Not a Windows image, cold reboot test or credential portability guarantee. Late files/corrected utility code are in a separately hashed appendix."
+  },
+  "all_historical_scientific_sources_unchanged": 355,
+  "original_prefect_deployments_preserved": 4,
+  "new_manual_deployments": 2,
+  "files": {
+    "ACTUAL_CHECKPOINT_RESUME_REQUEST.json": "1df27c30ad11d15108bde3ab81d10b4003b6f7de95d6c4894fc10cfb10fee82f",
+    "ACTUAL_CHECKPOINT_RESUME_TEST.json": "26ec40b43df5b0ae95325ae9376c63c846074fb129701ee436b4ebe7e97b27c9",
+    "ADDITIONAL_OPERATIONAL_LIMITATIONS.md": "a4cd161f0312a36d1840bf6cade15d01fc4c70dbb1ebfbcf6fa33ab1a936944a",
+    "AGENT_ROLE_PERMISSIONS.md": "ee51efbc9de01f1a4fb44d84ba62005fad8f703eec6ed84efab84161a5c963f0",
+    "ANALYTICAL_MODEL_VALIDATION.md": "00ffa014285dd4781efbf60fdc1672f2d09f84c125a661fe98f60c4bece1c1e0",
+    "AUTHENTICATED_API_TEST.json": "5272d286b515caafe14bfcf523bbf73e3a81077cff3d800176ba684d896354b9",
+    "BACKUP_RESULT.json": "cebc1eaabcd3b2a1fc9a0b3420811d7d9204c739370bf12b879531185856bc24",
+    "BASELINE_PRESERVATION_TEST.json": "fa657c9bd4ffc8189c780c968dc56d5e7676075a8f56af820035e8b1ed66a2d8",
+    "BRIDGE_RESTART.json": "54e9b019b6a85c2e4b03b07114c204a47e63de15a6088d9f9c47027365c0efb3",
+    "CHANGE_MANIFEST.json": "8315512ea9851e73af433fc49000f9d56661543023c149c18e50cdac9c8d4742",
+    "COMPATIBILITY_REPORT.md": "81b837ac9a365b5cb2d128b725c93304033e1c4093e173672c42fec3de98f918",
+    "COORDINATOR_INSTALL_PLAN.json": "fd785650c1300e7381780f4233700defaca27aafbe3bde3a6ef1c1631061c8c2",
+    "COORDINATOR_SQLITE_RUNTIME.json": "f17cc7057e8926157dc766747711dd8e9127a3ef3de7ec6e8e8172634b329751",
+    "CORRECTED_ARCHITECTURE_F.md": "d811bc09b93f7e5c0efad844f4f3fee9c24a02d76f49e411a3d119d4a1d8f258",
+    "dashboard-final-gates.png": "5c7bda038a71bf00efd886a53199d9dfbf531b7b203fbcddf2d364e50c6b1914",
+    "dashboard-jarvis.png": "7a3e9ba8ee24d409033068471dfb97befb7e04ad90ae9d3d1d42466487c6bc57",
+    "dashboard-star-office.png": "fd317f92ec0db761af8315dc10d0d4afd0a53c845536e3f0859d7571b01ded4d",
+    "DASHBOARD_STATE_TEST.json": "b1991008532dca4086e1e73d687578d966d578dec6178a6027f5238768ee9327",
+    "DEPLOYMENT_CONFIGURATION.json": "29e7e8412a4766707677c40ff00717c904100b66689b8900b9b3ee70c3b1a524",
+    "ELASTIC_PROOF_SPECIFICATION.md": "d0b00f6ae807d3cb66f601fbd1cbf1ef881abdf1c186ff2beaa78e6b89e457b1",
+    "EVIDENCE_REFERENCE_SCHEMA.json": "907c004f8b4069c87e811f1f617a44eb8b2ee8ac57fe7f59b6d9616b3be7e7d7",
+    "FINAL_CHANGE_MANIFEST.json": "a5be18bec6b7ad6d0b5d423c57b41ff3aeb8d50d071320eae94661fe094d9d09",
+    "FINAL_DASHBOARD_RESTART.json": "76ee41e750125fc3027a81f305993d60f21febd4fc3e0900858c9075fc08269b",
+    "FINAL_ENGINEERING_VERIFICATION_REPORT.md": "77229091a4a4db953e651a336431e09128023f83dcbc74f298b7cae589622aeb",
+    "FINAL_NOTIFICATION_TEST.json": "d4afdd636365a3bd380c7275bfab38677aeb09b018476a9591e215763c96546a",
+    "FLUENT_MCP_DISCOVERY.json": "10c969ccffb2f87aeacdb228a0f4fac78039dbfef5b288f84f8bd8c7d3f5acf6",
+    "FLUENT_MCP_DISCOVERY_REQUEST.json": "b018579df7bcec1fb3a8f4ed8b5372e4e8f1ac1b57301ab1d2d09662be66a8a3",
+    "gemini-page-42.png": "2f0a63f1ef6e7540adc30674e13dda22eb7421e9d3837d8b072dc2a84f9c3576",
+    "GEMINI_EXTRACTED_PAGES.json": "b98fb4e65e9efec6197aea306b13d758c0aa3fce3159639386f10dd283702f50",
+    "GEMINI_RECOMMENDATION_AUDIT.md": "c1d160aa02c4b95590a929831da9f8e512ef07d05c1e7c91e5a282f42ca304ad",
+    "GEMINI_SOURCE.json": "0d84a68b13b20dc0a1a6c8c2e729ab46d9038fc956eec05e36577be1c3e8d0a2",
+    "IMPLEMENTATION_RESULTS.md": "d9afd77480d85a1bd5b27adb9b0dd80372579d2d64a50957b38f425be4f51ffb",
+    "INITIAL_PROOF_REQUEST.json": "a9703925c037a1a3c8881cb4809dd1b0349b323ad1da48f9eb6370c1b1052170",
+    "INITIAL_RUNNER_START.json": "72285b7a50aa55fbe232465ad56cb09508c6ce08b89b93b1136bfd9643e22cdc",
+    "LOCAL_ANALYSIS_REQUEST.json": "ed6faa7db8b7014a8efa8455939e13f7b5a904b8772bc8f2801048c877b6ea33",
+    "LOCAL_COMPATIBILITY.json": "3e577e1f1058766950cc493e22fe1b9b1dbea75e3ab4efcd05923e69ec8c73f0",
+    "LOCAL_MODEL_BENCHMARK.json": "2844455da903c13cbb7fa1382f6e4f3a677ca6752dc64f4a36754166d02f8c58",
+    "LOCAL_MODEL_BENCHMARK_INITIAL_FAILED.json": "b3fa9e2cf504e0a7b6bbe187b3eead26971b81be0113720bfad818ad6224dca1",
+    "LOCAL_MODEL_BENCHMARK_V2_FAILED.json": "b961480d7f3e835da26318f7982ccf7c3658420f5257ad2d249e44580e99936b",
+    "LOCAL_MODEL_BENCHMARK_V3_FAILED.json": "8cee529f3be2723e1388cdbd19d5270aa9339c3d93e166e3617d8c5a40725e45",
+    "LOCAL_MODEL_FAILURE_TEST.json": "3dac0c15e4736c540f9fd4240c107254c18a9443ea95d5db49ce3ed300d7daaf",
+    "LOCAL_SMALL_MODEL_PULL.json": "b6faa85230f35b6cb38b06b53e4ed321a775f5ba2dea6e15019a9f283ee0778b",
+    "LOCAL_SMALL_MODEL_PULL_PROGRESS.json": "2995735ab3ebbeb87ddfbaed0f52a2fb6270f60e1cf6b48d212eed65ea58c8f8",
+    "LOCAL_TOOL_DIAGNOSTIC.json": "6a2fee1a5632472ba75ed737eb0fd595e8d850fed304428b853b62a33e472852",
+    "LOOPBACK_BINDINGS_TEST.json": "10a7b383a04a072502a296c160e4a29319245be10ba04ccdd165ae30c5a6b4c0",
+    "MATERIAL_DATABASE_SCHEMA.json": "7dec4d13b898e9101e7bfd8e50a0986ce45d8e5a1d6f3d1588c3c74f81f9772e",
+    "MATLAB_DEPENDENCY_MAP.json": "e5c913b16708a93f1785b2c3229ac6881a9d026b80af7cd9a484cb17ebbbbfa9",
+    "MATLAB_MCP_DISCOVERY.json": "b67254d206573aa45e6208c79b4f2cfd25bf09bd3984fc8ef9525a0900e77c16",
+    "MATLAB_MCP_DISCOVERY_REQUEST.json": "ed05d52335f9bd95a0c4097b41c16d23da6e1d581defb0e6af45cab045c3f76d",
+    "MATLAB_REGRESSION_REPORT.json": "9312cf9cd4cea8a2df493c738e4a2f5035d7fab2b7a1c07b0280778a4c90e322",
+    "MATLAB_TOOLBOX_INSTALLATION_PLAN.json": "b0322ce430f3b0738b1f808ad7c17a7dfbd14e681e5eb7a2c5b6b0f145ea3f62",
+    "MECHANICAL_MCP_DISCOVERY.json": "52c632473cfd3d4f6ee9ca221e2124f3f5545a575f9fcc56db620755367c2378",
+    "MECHANICAL_MCP_DISCOVERY_REQUEST.json": "fa5dd1a4a5dfb27f589c5b5bbcbf6af4ca4756dd2e7d29b64998e81fc4bc9d20",
+    "OPENCLAW_ROUTING_STATUS_REDACTED.json": "d9b5668c16dc805b2eb9eb88ed69de7c8c5beea4bc5277b8d6041162f5ba60b0",
+    "OPERATIONAL_RUNBOOK.md": "7c0b14012c331bd7ae4303b03749b647c5fcd5a146f8d434ba89c07953e9d5e3",
+    "OWNER_REVIEW_NEGATIVE_TEST.json": "71b124bfbfaa2a14f889384bb7bb69f60b91553ee32ada335c1f4d47c02e1e95",
+    "PAPER_EVIDENCE_SCHEMA.json": "acca1eff7850dd3a2fdbb523671ef46bc96e7863ccd8950dde9eb2e7645ed896",
+    "PAPER_REPRODUCTION_CHECKS.md": "33a4ac6542282971f8770a9d5372e910ccca65f928878077deee2e87272a087c",
+    "phone-config.before.json": "e1bf6202780d0d054b3426e46901aa2388f0256b79fd766e6e8cb699f4f9e739",
+    "PHYSICS_MODEL_SPECIFICATION.md": "160e658dcd3d18fe55d9b46e5d8a05f654dedd2414652a3a427a1be0faaf4f46",
+    "PROJECT_SOURCE_INVENTORY.json": "2d10ff65f6b509f090762661fc306ce8a2e821257e239a9d9312625c58b7cf1f",
+    "PYPI_COMPATIBILITY_METADATA.json": "36b3a017b633e316634e39dc95bf5c4d4a99099b60c4c04c36f3f34fa8dfed4f",
+    "QUALIFIED_LOCAL_ANALYSIS_REQUEST.json": "6f6e4558bff1036e9f29edf5515400123d9fa28ef28ee2cb2bb3e6e2e45a2680",
+    "README.md": "cece179fa6c0576bb151e8fea9c70c890d4d14f0310b14647405f0685d161685",
+    "REASONING_REQUEST_SCHEMA.json": "ddbc16f0f818d9f31b2142c67704d3fa08bf4d9e0e341125b33d0bb38300fbe2",
+    "RECOVERY_AND_ROLLBACK.md": "88a89517e805049a749a9e62a267cdacc08fc577790ee9a7cbcab311adc511f1",
+    "RECOVERY_PROOF_REQUEST.json": "d9742794468c8384ccefa0bbff64a7ef0066be93fe4596673f3cc3199ec82446",
+    "REMAINING_BLOCKERS.md": "e4b02649554fb61a96cfc552d9313eaa26b253ee3f59a491e93451feb8e64766",
+    "RESEARCH_TEST_REPORT.md": "31ad4b386ce54828686ab3e8f22d3d674d9e20632bf67a7a62f8bd1887bd62bc",
+    "RESEARCH_WORKFLOW.md": "7efb7c15d0773b1c1605628eae3ff929c341faec02c79c41aecbde9547828032",
+    "RUNNER_RESTART_TEST.json": "f5f39e61a280eca21d0ec8f03dafef3cf4b9ab08f77c6d9e15e2b28237d458df",
+    "RVE_GEOMETRY_SCHEMA.json": "9e15acc7ecbf45fd7e92b1592cbdf9e4f79de68e8e35b7f8835479038df26e2b",
+    "SCIENTIFIC_ACCEPTANCE_GATES.md": "d945e5fcd04d9955545dd3775e8c0c136499d186aee15541be95ca6148e9d184",
+    "SCIENTIFIC_COMPARISON_REPORT.md": "9f927cfecfce12c3a5ede9747e07dbe68ff8e9d64fa5dbfcc326bd714551630e",
+    "SCIENTIFIC_VALIDATION_RULES.md": "8d632ef430f447049f7281a7786c5af6acefa9a6383d9643243eb882abb68763",
+    "SECOND_PROOF_REQUEST.json": "01fd7ca93d1d96b59d148d5bf597fe6d0812f1fad27a63d26d19cc2dcae2d369",
+    "SOLVER_FAILURE_TEST.json": "c6d3148a34edf95f75f94629036bec85886a069a96eeb79e18e2dfbbc3344db2",
+    "SOURCE_BASELINE.json": "34aa73f4ee0487a221de4d4cb54a44c455d2732771c7647fe7881e3dd75d1735",
+    "SOURCE_PINNED_ANALYSIS_REQUEST.json": "74c6e3fc56204fc34d7df4b55e0a9a8ce20a5b5ff96f533312e821bc6dfb32fc",
+    "SOURCE_PINNED_ANALYSIS_TEST.json": "f0e228a3ad8ad10e591bf001b05645a004ee2d9b9c76bf085ed49da3aa40bae7",
+    "STRUCTURAL_CFD_HANDOFF.md": "277760e65b0781cc7eb9427efa82a2aab4477840946738a7414472775b621755",
+    "TELEGRAM_NOTIFICATION_TEST.json": "eb58711976da8a2df601256e29939984a3b769f5bc3e2b2a2ff9beb351b0fec6",
+    "UPSTREAM_IMMUTABLE_COMMITS.json": "39806993fcab5fb0c7876323e5af18f8fe60c0e3eb20d2d3f4c40e96e7af1d84",
+    "UPSTREAM_REPOSITORY_AUDIT.json": "37ae922c5142fe81c882f86ac5e2a75e58ccaab963c02777012b38d28ea218cc",
+    "WINDOWS_STARTUP_AUDIT.json": "8132c5b6c6dc0a289cbda1a703e30231132c9d568256c3066be5167f9c3acc46"
+  }
+}
