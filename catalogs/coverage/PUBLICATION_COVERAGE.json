@@ -22,10 +22,10 @@
     "safety_ledger": "safety/final_v4/per_path_decisions.jsonl",
     "safety_rows_observed": 87861,
     "stable_hash_rows_observed": 87861,
-    "eligible_files": 83348,
-    "eligible_logical_bytes": 210395879350,
-    "git_files": 65256,
-    "git_logical_bytes": 1073794509,
+    "eligible_files": 83366,
+    "eligible_logical_bytes": 210395934733,
+    "git_files": 65275,
+    "git_logical_bytes": 1099609944,
     "release_files": 18210,
     "release_logical_bytes": 218615287314,
     "pending_or_held_files": 4513,
@@ -34,10 +34,19 @@
       "excluded_confidential_or_nonresearch": 21
     },
     "git_budget_bytes": 1073739489,
-    "sanitized_derivative_files": 118,
-    "sanitized_derivative_bytes": 9293202473,
-    "published_occurrences_planned": 83466,
-    "unresolved_review_holds": 0
+    "sanitized_derivative_files": 119,
+    "sanitized_derivative_bytes": 9318962525,
+    "published_occurrences_planned": 83485,
+    "unresolved_review_holds": 0,
+    "filename_review52": {
+      "eligible": 18,
+      "vendor_runtime_excluded": 31,
+      "protected_or_credential_excluded": 3,
+      "public_disposition_catalog": "catalogs/coverage/FILENAME_REVIEW_52_DISPOSITIONS.jsonl.gz"
+    },
+    "post_inventory_original_archives_accounted": 1,
+    "post_inventory_protected_original_bytes": 28503911,
+    "git_archive_exception": "One25.76MBnewdatedsanitizedbackup keptinGit below100MiBcap; frozen12releaseplans unchanged"
   },
   "credential_file_excluded": {
     "relative_path": "telegeam_bot.txt",
@@ -45,5 +54,21 @@
     "reason": "Confirmed provider-shaped non-placeholder bot credential; value omitted"
   },
   "scientific_admissions_changed": false,
-  "note": "Safety review has declared limits for native scientific formats; this publication does not claim every opaque binary annotation was parsed. Further reviewed originals and sanitized derivatives may be added by subsequent immutable manifests."
+  "note": "Safety review has declared limits for native scientific formats; this publication does not claim every opaque binary annotation was parsed. Further reviewed originals and sanitized derivatives may be added by subsequent immutable manifests.",
+  "filename_review52": {
+    "eligible": 18,
+    "vendor_runtime_excluded": 31,
+    "protected_or_credential_excluded": 3,
+    "public_disposition_catalog": "catalogs/coverage/FILENAME_REVIEW_52_DISPOSITIONS.jsonl.gz"
+  },
+  "excluded_vendor_runtime_files_after_name_review": 728434,
+  "protected_or_operational_original_files_withheld": 4517,
+  "initial_raw_file_inventory_note": "Initial inventory totals remain unchanged;18 filename false positives were subsequently cleared and one later nightly backup was explicitly accounted for separately.",
+  "post_inventory_backup": {
+    "originals_accounted": 1,
+    "original_bytes": 28503911,
+    "publication_form": "One labeled sanitized Git artifact; all626science members retained, private Prefect state omitted",
+    "provenance": "catalogs/sanitized/post_inventory_nightly119/SUMMARY.json",
+    "release_queue_changed": false
+  }
 }

@@ -1,0 +1,216 @@
+{
+  "status": "PASS",
+  "directory_records": 13390,
+  "source_date_ns_changed": 0,
+  "path_or_file_bytes_changed": 0,
+  "previously_missing_or_inconsistent_UTC_records": 23,
+  "all_UTC_fields_exact_from_ns": true,
+  "date_integer_invariant_sha256": "0aa27a7c271943f6a32c41d71434b26102141b9f851c217fd3c7835c886e2e97",
+  "corrections": [
+    {
+      "root_label": "research_backups",
+      "relative_path": "",
+      "reason": "root UTC display did not match later observed authoritative nanoseconds",
+      "initial_inventory_mtime_utc": "2026-12-18T20:30:07.017064Z",
+      "observed_mtime_utc": "2026-12-19T20:30:02.325031800Z"
+    },
+    {
+      "root_label": "sanitized_research_archives",
+      "relative_path": "",
+      "reason": "missing UTC display fields",
+      "fields": [
+        "created_utc",
+        "mtime_utc"
+      ]
+    },
+    {
+      "root_label": "sanitized_research_archives",
+      "relative_path": "research_backups",
+      "reason": "missing UTC display fields",
+      "fields": [
+        "created_utc",
+        "mtime_utc"
+      ]
+    },
+    {
+      "root_label": "sanitized_research_archives",
+      "relative_path": "research_backups/AI-Routing",
+      "reason": "missing UTC display fields",
+      "fields": [
+        "created_utc",
+        "mtime_utc"
+      ]
+    },
+    {
+      "root_label": "sanitized_research_archives",
+      "relative_path": "research_backups/Architecture-F",
+      "reason": "missing UTC display fields",
+      "fields": [
+        "created_utc",
+        "mtime_utc"
+      ]
+    },
+    {
+      "root_label": "sanitized_research_archives",
+      "relative_path": "research_backups/Architecture-F/agent-run-7f5252d1-d0d7-442f-b6b4-9277ac3211c8",
+      "reason": "missing UTC display fields",
+      "fields": [
+        "created_utc",
+        "mtime_utc"
+      ]
+    },
+    {
+      "root_label": "sanitized_research_archives",
+      "relative_path": "research_backups/Architecture-F/backup-ad2871ff-dbf3-463b-af17-8ab78074a04f",
+      "reason": "missing UTC display fields",
+      "fields": [
+        "created_utc",
+        "mtime_utc"
+      ]
+    },
+    {
+      "root_label": "sanitized_research_archives",
+      "relative_path": "research_backups/Literature",
+      "reason": "missing UTC display fields",
+      "fields": [
+        "created_utc",
+        "mtime_utc"
+      ]
+    },
+    {
+      "root_label": "sanitized_research_archives",
+      "relative_path": "research_backups/Literature/master14-7c7e9fd9-03b0-4496-86a3-eb6f42be70c9",
+      "reason": "missing UTC display fields",
+      "fields": [
+        "created_utc",
+        "mtime_utc"
+      ]
+    },
+    {
+      "root_label": "sanitized_research_archives",
+      "relative_path": "research_backups/Literature/master14-942150d6-e78d-4e60-a211-424950b7f03e",
+      "reason": "missing UTC display fields",
+      "fields": [
+        "created_utc",
+        "mtime_utc"
+      ]
+    },
+    {
+      "root_label": "sanitized_research_archives",
+      "relative_path": "research_backups/Literature/master14-a40aae02-0200-4ffb-bae0-9e2b2cfaf678",
+      "reason": "missing UTC display fields",
+      "fields": [
+        "created_utc",
+        "mtime_utc"
+      ]
+    },
+    {
+      "root_label": "sanitized_research_archives",
+      "relative_path": "research_backups/Local-Scientific-Agents",
+      "reason": "missing UTC display fields",
+      "fields": [
+        "created_utc",
+        "mtime_utc"
+      ]
+    },
+    {
+      "root_label": "sanitized_research_archives",
+      "relative_path": "research_backups/Local-Scientific-Agents/71e15559-53ff-4b5b-b1df-6a0e6827a409",
+      "reason": "missing UTC display fields",
+      "fields": [
+        "created_utc",
+        "mtime_utc"
+      ]
+    },
+    {
+      "root_label": "sanitized_research_archives",
+      "relative_path": "research_backups/Research-Workflow-Phone",
+      "reason": "missing UTC display fields",
+      "fields": [
+        "created_utc",
+        "mtime_utc"
+      ]
+    },
+    {
+      "root_label": "sanitized_research_archives",
+      "relative_path": "working_research",
+      "reason": "missing UTC display fields",
+      "fields": [
+        "created_utc",
+        "mtime_utc"
+      ]
+    },
+    {
+      "root_label": "sanitized_research_archives",
+      "relative_path": "working_research/files",
+      "reason": "missing UTC display fields",
+      "fields": [
+        "created_utc",
+        "mtime_utc"
+      ]
+    },
+    {
+      "root_label": "sanitized_research_archives",
+      "relative_path": "working_research/matlab files",
+      "reason": "missing UTC display fields",
+      "fields": [
+        "created_utc",
+        "mtime_utc"
+      ]
+    },
+    {
+      "root_label": "sanitized_research_archives",
+      "relative_path": "working_research/SHC-Research",
+      "reason": "missing UTC display fields",
+      "fields": [
+        "created_utc",
+        "mtime_utc"
+      ]
+    },
+    {
+      "root_label": "sanitized_research_archives",
+      "relative_path": "working_research/SHC-Research/deployment",
+      "reason": "missing UTC display fields",
+      "fields": [
+        "created_utc",
+        "mtime_utc"
+      ]
+    },
+    {
+      "root_label": "sanitized_research_archives",
+      "relative_path": "working_research/SHC-Research/deployment/ai_failover",
+      "reason": "missing UTC display fields",
+      "fields": [
+        "created_utc",
+        "mtime_utc"
+      ]
+    },
+    {
+      "root_label": "sanitized_research_archives",
+      "relative_path": "working_research/SHC-Research/deployment/ai_failover/v20261107_01",
+      "reason": "missing UTC display fields",
+      "fields": [
+        "created_utc",
+        "mtime_utc"
+      ]
+    },
+    {
+      "root_label": "sanitized_research_archives",
+      "relative_path": "working_research/SHC-Research/multiphysics",
+      "reason": "missing UTC display fields",
+      "fields": [
+        "created_utc",
+        "mtime_utc"
+      ]
+    },
+    {
+      "root_label": "sanitized_research_archives",
+      "relative_path": "working_research/SHC-Research/multiphysics/v20261116_05",
+      "reason": "missing UTC display fields",
+      "fields": [
+        "created_utc",
+        "mtime_utc"
+      ]
+    }
+  ]
+}

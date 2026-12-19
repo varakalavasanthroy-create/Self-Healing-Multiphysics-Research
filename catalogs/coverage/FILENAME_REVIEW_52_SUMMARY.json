@@ -1,0 +1,39 @@
+{
+  "complete": true,
+  "input_paths": 52,
+  "input_bytes": 503216,
+  "eligible_paths": 18,
+  "eligible_bytes": 55383,
+  "disposition_counts": {
+    "excluded_confirmed_credential": 1,
+    "excluded_private_or_protected_credential_store": 2,
+    "excluded_external_vendor_runtime_source": 31,
+    "eligible": 18
+  },
+  "excluded_paths": 34,
+  "read_only_fulltext_paths": 18,
+  "read_only_fulltext_bytes": 55383,
+  "source_edits": 0,
+  "repo_or_API_changes": 0,
+  "credential_values_or_source_lines_emitted": false,
+  "known_bot_credential": "excluded without rereading contents",
+  "private_or_DPAPI_stores": "not read or decrypted",
+  "outputs": {
+    "FINAL_eligible_files.jsonl": {
+      "sha256": "a85b9a9844156211038839bf38adc9975ac5dcadaf3e9d9695fc912656887975",
+      "bytes": 19620
+    },
+    "FINAL_dispositions.jsonl": {
+      "sha256": "762718febcfe7053c28e31fa80dd2ae53c9facb899a0c93104042e3f12a0b66d",
+      "bytes": 56334
+    },
+    "FINAL_template_value_categories.json": {
+      "sha256": "a2f203fe07590e596b3e5386c1486cb163af5754e924697a4e03677cfc19a906",
+      "bytes": 13477
+    },
+    "FINAL_post_inventory_backup_metadata.json": {
+      "sha256": "3561ac4c55aee66e2ba2b7a3841692dfd9d00ad0968cabfa6d43f3643c25ba19",
+      "bytes": 1327
+    }
+  }
+}

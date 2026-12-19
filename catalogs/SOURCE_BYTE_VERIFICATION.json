@@ -1,11 +1,14 @@
 {
   "status": "PASS",
-  "approved_original_source_blobs": 65256,
-  "original_source_bytes": 1073794509,
-  "previously_full_SHA256_verified_source_blobs": 65249,
-  "unchanged_prior_index_object_ids": true,
-  "new_blobs_independently_SHA256_verified": 7,
-  "unapproved_original_source_paths": 0,
-  "missing_original_source_paths": 0,
-  "method": "Prior65249actual-index-blob fullSHA256 verification + invariant prior index IDs + independent7new indexblobSHA256 checks; all65256paths match approvedcatalog"
+  "source_and_labeled_derivative_git_bytes": 1099609944,
+  "base_remote_source_verified_commit": "9b8e452de9c394db3b4b0990b595f51a36b5d5aa",
+  "base_source_occurrences_independently_remote_SHA256_verified": 65256,
+  "base_index_object_ids_unchanged": true,
+  "new_reviewed_blobs_independently_SHA256_verified": 19,
+  "new_blob_bytes": 25815435,
+  "release_queue_changed": false,
+  "unapproved_source_paths": 0,
+  "approved_publication_git_occurrences": 65275,
+  "raw_original_git_occurrences": 65274,
+  "labeled_sanitized_derivative_git_occurrences": 1
 }
