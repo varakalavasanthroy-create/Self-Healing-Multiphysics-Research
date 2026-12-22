@@ -21,3 +21,7 @@ Root-level GitHub Actions workflows are not enabled by this archival publication
 This continues the original **single epoxy–PMMA research project**, including the existing 240 candidate identities. Historical assumptions, failed benchmarks, conditional predictions and missing experimental calibration must be interpreted from their original evidence. No new material-system substitution or scientific qualification is implied by this repository.
 
 Publication started on **19 December 2026 (Asia/Calcutta)**. Consult `PUBLICATION_STATUS.json` for the current transfer status.
+
+## License
+
+Original software source code is available under the [MIT License](LICENSE). The [license scope](LICENSE_SCOPE.md) describes how other materials are governed.
