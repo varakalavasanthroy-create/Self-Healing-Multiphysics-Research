@@ -27,6 +27,10 @@ The register records **zero accepted cases** for capsule fracture, a connected b
 
 ## Read the studies
 
+![Conceptual cross-section of a crack approaching an amber-filled spherical microcapsule in blue epoxy](docs/images/epoxy-cross-section.webp)
+
+*AI-generated illustration of the proposed material. See the studies below for model dimensions and simulation results.*
+
 Start with the [manuscript collection](workspace/SHC-Research/RESEARCH_PAPERS_20261129/README.md). These drafts separate three questions that require different kinds of evidence.
 
 | Question | What the study found |
@@ -84,6 +88,8 @@ Expected output is `240 4 236`. This reproduces the register totals only. The mo
 | [Exclusions](catalogs/coverage/) and [derivative records](catalogs/sanitized/) | Private state, credentials, generated environments and caches remain outside the publication. Sanitized archives have separate provenance and differ from the originals. |
 
 ## Restore the archive
+
+![Combine the Git checkout and four downloaded release batches. Verify the archive before restoring to a new directory. Investigate mismatches before proceeding.](docs/images/restore-flow.svg)
 
 Cloning retrieves the Git layer. To reconstruct the native evidence as well, follow the [download layout](RESTORE_AND_VERIFY.md) and [restore helper guide](tools/RESTORE_PUBLICATION.md).
 
