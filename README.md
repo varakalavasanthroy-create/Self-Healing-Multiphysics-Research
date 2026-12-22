@@ -1,22 +1,109 @@
-# Self-Healing Epoxy Composite Research
+<h1 align="center">
+  <img src="docs/images/microcapsule.svg" width="100%" alt="Self-Healing Epoxy Composites — a schematic cross-section of a PMMA microcapsule">
+</h1>
 
-Private research archive for the existing epoxy composite project with spherical PMMA microcapsules, owned by **varakalavasanthroy-create**.
+<p align="center">
+  <a href="#the-240-case-campaign"><strong>Case matrix</strong></a> ·
+  <a href="#read-the-studies">Studies</a> ·
+  <a href="#check-the-register">Replay</a> ·
+  <a href="#restore-the-archive">Restore</a> ·
+  <a href="PUBLICATION_STATUS.json">Status</a>
+</p>
 
-**Publication status: APPROVED CONTENT TRANSFERRED.** All approved release parts have verified GitHub SHA-256 receipts. Consult `PUBLICATION_STATUS.json` and the exclusion/hold catalog for the exact coverage.
+**Can a crack in epoxy rupture a microcapsule and draw liquid into the damaged region?** This private research archive follows that question through MATLAB models, ANSYS Mechanical analyses and Fluent simulations. The proposed composite contains spherical poly(methyl methacrylate) (PMMA) microcapsules.
 
-The publication scope is the existing `vasanth_25mem4r27` research workspace and its `D:/SHC-Research-Backups` native-evidence archive. Original dated folders, versioned campaigns, candidate identities, numerical results, rejected cases and scientific limitations are to be retained. Uploading evidence does not change its scientific admission or experimental-validation status.
+> [!IMPORTANT]
+> **Physical healing remains unverified.** The archive preserves numerical results, failed checks and open questions. A flow calculation with a prescribed opening can study transport, but it cannot establish that a crack created the opening.
 
-## Storage and provenance
+## The 240-case campaign
 
-Suitable source files and documents are stored under `workspace/`. Large native solver results and archives are stored as content-addressed ZIP archive parts in this repository's Releases. The completed catalog will map every retained original path to its exact SHA-256 content, byte size, storage location and original filesystem dates. Identical content may be stored once while every original path remains in the catalog.
+The [case register](workspace/SHC-Research/ACTUAL_CAPSULE_SHELL_FRACTURE/v01/20_validation/UPDATED_240_CASE_REGISTRY.csv) combines **12 legacy geometry labels × 5 crack definitions × 4 loading modes**. Each mark below represents one candidate. The four conditional runs all use the same geometry and crack, `G01_C01`.
 
-Git commit dates record publication activity. Original filesystem creation and modification dates will be recorded separately; historical commits will not be invented from those dates. Git alone does not preserve arbitrary file timestamps or empty directories.
+[![Case matrix showing four conditional structural runs in G01 and C01, one per loading mode, and 236 cases without a structural run](docs/images/case-matrix.svg)](workspace/SHC-Research/RESEARCH_PAPERS_20261129/supplement/registry_analysis.json)
 
-Credentials, protected private runtime state, and generated dependency environments or caches are excluded from publication and retained locally. Any scientific archive requiring a credential-free derivative will be identified explicitly. The final exclusion and coverage reports will state what was withheld and why.
+The register records **zero accepted cases** for capsule fracture, a connected breach, production computational fluid dynamics (CFD) or experimental validation. The 12 geometry labels reduce to seven distinct capsule definitions under the original normalization.
 
-Root-level GitHub Actions workflows are not enabled by this archival publication. Preserved workflow sources remain within their original namespaced project paths.
+[Registry analysis](workspace/SHC-Research/RESEARCH_PAPERS_20261129/supplement/registry_analysis.json) · [Original matrix figure](workspace/SHC-Research/RESEARCH_PAPERS_20261129/figures/candidate_execution_matrix.pdf) · [Evidence across 14 stages](workspace/SHC-Research/RESEARCH_PAPERS_20261129/supplement/SCIENTIFIC_ADMISSION_CROSSWALK.csv)
+
+## Read the studies
+
+Start with the [manuscript collection](workspace/SHC-Research/RESEARCH_PAPERS_20261129/README.md). These drafts separate three questions that require different kinds of evidence.
+
+| Question | What the study found |
+| --- | --- |
+| [Did the shell rupture?](workspace/SHC-Research/RESEARCH_PAPERS_20261129/mechanics_manuscript.md) | The G01 model retains an intact ligament of about 6 µm. Stationary fracture checks and a separate cohesive coupon leave shell rupture unresolved. |
+| [How far did liquid enter a prescribed crack?](workspace/SHC-Research/RESEARCH_PAPERS_20261129/transport_manuscript.md) | At 30 µs, the simulated liquid volume corresponded to 1.755 µm of fully filled crack. This fell below the study’s 4 µm resolution threshold. |
+| [Which cases actually ran?](workspace/SHC-Research/RESEARCH_PAPERS_20261129/workflow_manuscript.md) | Replaying the register separates case identity, solver execution, numerical acceptance and physical validation. |
+
+For a claim-by-claim review, follow the [quantitative claim ledger](workspace/SELF_HEALING_RESEARCH_PAPER/consolidated/QUANTITATIVE_CLAIM_LEDGER.csv) to the [result evidence](workspace/SELF_HEALING_RESEARCH_PAPER/consolidated/RESULT_EVIDENCE_LEDGER.csv). The [remaining research tasks](workspace/SELF_HEALING_RESEARCH_PAPER/consolidated/REMAINING_RESEARCH_TASKS.md) cover material calibration, fracture experiments and connected flow. Some native files and figures referenced by the drafts reside in the release bundles.
+
+## Check the register
+
+With private repository access, Git and **Python 3.10+**, you can check the case counts without a solver, extra Python packages or release downloads.
+
+```sh
+git clone https://github.com/varakalavasanthroy-create/Self-Healing-Multiphysics-Research.git
+cd Self-Healing-Multiphysics-Research
+```
+
+Run this in Python from the repository root. It checks the CSV against the saved SHA-256 digest before counting structural runs.
+
+```python
+import csv
+import hashlib
+import json
+from collections import Counter
+from pathlib import Path
+
+root = Path("workspace/SHC-Research")
+summary = root / "RESEARCH_PAPERS_20261129/supplement/registry_analysis.json"
+record = json.loads(summary.read_text(encoding="utf-8"))
+register = root / record["root_relative_source"]
+assert hashlib.sha256(register.read_bytes()).hexdigest() == record["sha256"]
+
+with register.open(encoding="utf-8-sig", newline="") as stream:
+    cases = list(csv.DictReader(stream))
+
+counts = Counter(row["capsule_structural_execution"] for row in cases)
+assert len({row["case_id"] for row in cases}) == len(cases) == record["case_count"]
+assert counts == record["structural_execution"]
+print(len(cases), counts["CONDITIONAL_SOLVED"], counts["NOT_EXECUTED"])
+```
+
+Expected output is `240 4 236`. This reproduces the register totals only. The model inputs, calibration decisions and native solver outputs remain necessary for a scientific review.
+
+## Archive contents
+
+[Publication status](PUBLICATION_STATUS.json) records completion of the approved transfer with documented exclusions. The archive covers the original `vasanth_25mem4r27` workspace and the `D:/SHC-Research-Backups` native evidence collection.
+
+| Where to look | What it preserves |
+| --- | --- |
+| [Workspace](workspace/) and [Git file catalog](catalogs/git_files.jsonl.gz) | 65,275 files in Git, including selected sources, records and research documents |
+| [Release index](catalogs/releases/BATCH_INDEX.json) and [SHA-256 receipts](catalogs/REMOTE_ASSET_SHA256_RECEIPT.json) | 147 release assets across 12 bundles in four batches, totaling about 100.38 GB |
+| [Path and date catalog](catalogs/date_and_directory_coverage.json) | 83,366 original file occurrences and 119 labeled derivatives. Identical contents can share storage while retaining distinct paths. |
+| [Exclusions](catalogs/coverage/) and [derivative records](catalogs/sanitized/) | Private state, credentials, generated environments and caches remain outside the publication. Sanitized archives have separate provenance and differ from the originals. |
+
+## Restore the archive
+
+Cloning retrieves the Git layer. To reconstruct the native evidence as well, follow the [download layout](RESTORE_AND_VERIFY.md) and [restore helper guide](tools/RESTORE_PUBLICATION.md).
+
+1. Use the [batch index](catalogs/releases/BATCH_INDEX.json) to download the required [private release assets](https://github.com/varakalavasanthroy-create/Self-Healing-Multiphysics-Research/releases). Preserve each batch’s `plan.json`, `file_catalog.jsonl`, bundle directories and manifests. Individual ZIP parts must stay together.
+2. Verify all four batch directories with the offline helper. The example assumes they are under `../downloads/` relative to the checkout.
+3. After verification, change `verify` to `restore` and append `--dest ../fresh-research-restore`. The destination must be new, with an existing parent, outside the repository, downloads and original source trees.
+
+```sh
+python tools/restore_publication.py verify --repo . \
+  --group ../downloads/batch0001_clean \
+  --group ../downloads/batch0002 \
+  --group ../downloads/batch0003 \
+  --group ../downloads/batch0004
+```
+
+The catalogs retain original creation and modification times. Git commit dates describe publication activity. On Windows, `--restore-creation-times` requests creation-time restoration. Some engineering projects may need manual relinking to local paths.
 
 ## Research integrity
+
+For corrections, identify the case ID, source path, campaign version and evidence supporting the change. Preserve the original record and document revisions separately. Keep private assets within authorized channels and check applicable permissions before reuse. Archived workflows remain under their original project paths.
 
 This continues the original **single epoxy–PMMA research project**, including the existing 240 candidate identities. Historical assumptions, failed benchmarks, conditional predictions and missing experimental calibration must be interpreted from their original evidence. No new material-system substitution or scientific qualification is implied by this repository.
 

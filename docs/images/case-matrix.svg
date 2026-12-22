@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420" role="img" aria-labelledby="title desc">
+  <title id="title">Structural execution across the 240 registered cases</title>
+  <desc id="desc">For all four loading modes, only geometry G01 with crack definition C01 has a conditional structural solve. The remaining 236 cases are unexecuted. Source: the v01 updated case registry.</desc>
+  <defs>
+    <g id="open" fill="none" stroke="#7395ab" stroke-width="1.8">
+      <circle r="5"/><circle cx="35" r="5"/><circle cx="70" r="5"/><circle cx="105" r="5"/><circle cx="140" r="5"/>
+    </g>
+    <path id="solved" d="M0-9 9 0 0 9-9 0Z" fill="#ffc46d"/>
+    <g id="mode">
+      <rect x="-31" y="-78" width="202" height="357" rx="10" fill="#132f46"/>
+      <g font-size="14" text-anchor="middle" fill="#b2cede">
+        <text y="-19">C01</text><text x="35" y="-19">C02</text><text x="70" y="-19">C03</text>
+        <text x="105" y="-19">C04</text><text x="140" y="-19">C05</text>
+      </g>
+      <use href="#solved"/>
+      <g fill="none" stroke="#7395ab" stroke-width="1.8">
+        <circle cx="35" r="5"/><circle cx="70" r="5"/><circle cx="105" r="5"/><circle cx="140" r="5"/>
+      </g>
+      <use href="#open" y="23"/><use href="#open" y="46"/><use href="#open" y="69"/>
+      <use href="#open" y="92"/><use href="#open" y="115"/><use href="#open" y="138"/>
+      <use href="#open" y="161"/><use href="#open" y="184"/><use href="#open" y="207"/>
+      <use href="#open" y="230"/><use href="#open" y="253"/>
+    </g>
+  </defs>
+  <rect width="1000" height="420" rx="14" fill="#0b1e30"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g transform="translate(133 94)">
+      <use href="#mode"/><use href="#mode" x="225"/><use href="#mode" x="450"/><use href="#mode" x="675"/>
+      <g text-anchor="middle" font-size="19" font-weight="bold" fill="#a1ebfc">
+        <text x="70" y="-48">Load M1</text><text x="295" y="-48">Load M2</text>
+        <text x="520" y="-48">Load M3</text><text x="745" y="-48">Load M4</text>
+      </g>
+    </g>
+    <g text-anchor="middle" font-size="16" fill="#d6e5f0" transform="translate(54 100)">
+      <text fill="#ffc46d" font-weight="bold">G01</text>
+      <text y="23">G02</text><text y="46">G03</text><text y="69">G04</text>
+      <text y="92">G05</text><text y="115">G06</text><text y="138">G07</text>
+      <text y="161">G08</text><text y="184">G09</text><text y="207">G10</text>
+      <text y="230">G11</text><text y="253">G12</text>
+    </g>
+    <use href="#solved" x="251" y="396"/>
+    <circle cx="594" cy="396" r="5" fill="none" stroke="#7395ab" stroke-width="1.8"/>
+    <g font-size="17" fill="#e3eef6">
+      <text x="271" y="402">4 conditional structural runs</text>
+      <text x="611" y="402">236 unexecuted cases</text>
+    </g>
+  </g>
+</svg>
