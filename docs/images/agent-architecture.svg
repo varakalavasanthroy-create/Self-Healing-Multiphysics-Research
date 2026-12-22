@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="424" viewBox="0 0 960 424" role="img" aria-labelledby="title desc">
+  <title id="title">Local scientific review and approved numerical verification</title>
+  <desc id="desc">Read-only evidence feeds four local reviewers. The default workflow stops at draft proposals. With owner approval, Prefect runs a separate verification workflow with seven LangGraph roles, a scope check and fixed MATLAB and ANSYS benchmarks.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".7">
+      <stop stop-color="#081a2e"/><stop offset="1" stop-color="#102f43"/>
+    </linearGradient>
+    <g id="arrow" fill="currentColor">
+      <path d="M0-1.6h38v3.2H0zM35-7l13 7-13 7Z"/>
+    </g>
+    <g id="file" stroke="currentColor" stroke-linejoin="round" stroke-width="2.4" fill="none">
+      <path d="M-11-14H4l7 7v21h-22ZM3-14v8h8M-5 0H5M-5 6H3"/>
+    </g>
+    <g id="team" stroke="currentColor" stroke-width="2.4" fill="none">
+      <circle cy="-6" r="5"/><path d="M-9 11v-2a9 9 0 0 1 18 0v2M-10-10a5 5 0 1 0 0 10m20-10a5 5 0 0 1 0 10M-11 3q-7 1-7 8m29-8q7 1 7 8"/>
+    </g>
+  </defs>
+  <rect width="960" height="424" fill="url(#bg)" rx="18"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g font-size="17" font-weight="700" letter-spacing="2">
+      <path d="M32 36h30" stroke="#8be9f7" stroke-width="4"/>
+      <text x="78" y="42" fill="#8be9f7">LOCAL REVIEW</text>
+      <path d="M32 240h30" stroke="#ffca7e" stroke-width="4"/>
+      <text x="78" y="246" fill="#ffca7e">APPROVED VERIFICATION</text>
+    </g>
+    <g font-size="18" text-anchor="end" fill="#d4e3ee">
+      <text x="926" y="42">Default workflow</text>
+      <text x="926" y="246">Optional Prefect subflow</text>
+    </g>
+    <path d="M32 211h896" stroke="#436378" stroke-dasharray="5 6"/>
+    <g fill="#122f48" stroke="#589aaf" stroke-width="1.7">
+      <rect x="32" y="64" width="260" height="120" rx="15"/>
+      <rect x="350" y="64" width="260" height="120" rx="15"/>
+      <rect x="668" y="64" width="260" height="120" rx="15"/>
+    </g>
+    <g fill="#1c3445" stroke="#cb9b5c" stroke-width="1.7">
+      <rect x="32" y="268" width="260" height="120" rx="15"/>
+      <rect x="350" y="268" width="260" height="120" rx="15"/>
+      <rect x="668" y="268" width="260" height="120" rx="15"/>
+    </g>
+    <g color="#8be9f7">
+      <use href="#arrow" x="297" y="124"/><use href="#arrow" x="615" y="124"/>
+      <use href="#file" x="162" y="92"/><use href="#team" x="480" y="92"/>
+      <path d="M784 81h28v19h-16l-7 6v-6h-5ZM790 88h16m-16 6h10" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+    </g>
+    <g color="#ffca7e">
+      <use href="#arrow" x="297" y="328"/><use href="#arrow" x="615" y="328"/>
+      <g stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" fill="none">
+        <path d="M162 288v7m-12 7 12-7 12 7"/>
+        <rect x="157" y="281" width="10" height="8" rx="2"/><circle cx="149" cy="305" r="4"/><circle cx="175" cy="305" r="4"/>
+        <path d="M480 282l13 5v8q0 9-13 15-13-6-13-15v-8ZM474 295l5 5 8-10"/>
+        <path d="M782 282v26h32M788 301l8-10 6 5 10-12"/>
+      </g>
+    </g>
+    <g font-size="25" letter-spacing="-.5" font-weight="700" text-anchor="middle">
+      <g fill="#a1edfa">
+        <text x="162" y="134">Read-only MCP</text>
+        <text x="480" y="134">Four reviewers</text>
+        <text x="798" y="134">Draft proposals</text>
+      </g>
+      <g fill="#ffd18d">
+        <text x="162" y="338">LangGraph</text>
+        <text x="480" y="338">Scope check</text>
+        <text x="798" y="338">Fixed benchmarks</text>
+      </g>
+    </g>
+    <g fill="#edf6fa" font-size="20" text-anchor="middle">
+      <text x="162" y="163">Sources and skills</text>
+      <text x="480" y="163">Qwen3 via Ollama</text>
+      <text x="798" y="163">For scientific review</text>
+      <text x="162" y="367">Seven review roles</text>
+      <text x="480" y="367">Approved inputs only</text>
+      <text x="798" y="367">MATLAB and ANSYS</text>
+    </g>
+  </g>
+</svg>

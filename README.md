@@ -3,8 +3,10 @@
 </h1>
 
 <p align="center">
-  <a href="#the-240-case-campaign"><strong>Case matrix</strong></a> ·
+  <a href="#the-240-case-campaign"><strong>Cases</strong></a> ·
   <a href="#read-the-studies">Studies</a> ·
+  <a href="#multi-agent-architecture">Agents</a> ·
+  <a href="#development-roadmap">Roadmap</a><br>
   <a href="#check-the-register">Replay</a> ·
   <a href="#restore-the-archive">Restore</a> ·
   <a href="PUBLICATION_STATUS.json">Status</a>
@@ -39,7 +41,31 @@ Start with the [manuscript collection](workspace/SHC-Research/RESEARCH_PAPERS_20
 | [How far did liquid enter a prescribed crack?](workspace/SHC-Research/RESEARCH_PAPERS_20261129/transport_manuscript.md) | At 30 µs, the simulated liquid volume corresponded to 1.755 µm of fully filled crack. This fell below the study’s 4 µm resolution threshold. |
 | [Which cases actually ran?](workspace/SHC-Research/RESEARCH_PAPERS_20261129/workflow_manuscript.md) | Replaying the register separates case identity, solver execution, numerical acceptance and physical validation. |
 
-For a claim-by-claim review, follow the [quantitative claim ledger](workspace/SELF_HEALING_RESEARCH_PAPER/consolidated/QUANTITATIVE_CLAIM_LEDGER.csv) to the [result evidence](workspace/SELF_HEALING_RESEARCH_PAPER/consolidated/RESULT_EVIDENCE_LEDGER.csv). The [remaining research tasks](workspace/SELF_HEALING_RESEARCH_PAPER/consolidated/REMAINING_RESEARCH_TASKS.md) cover material calibration, fracture experiments and connected flow. Some native files and figures referenced by the drafts reside in the release bundles.
+For a claim-by-claim review, follow the [quantitative claim ledger](workspace/SELF_HEALING_RESEARCH_PAPER/consolidated/QUANTITATIVE_CLAIM_LEDGER.csv) to the [result evidence](workspace/SELF_HEALING_RESEARCH_PAPER/consolidated/RESULT_EVIDENCE_LEDGER.csv). Some native files and figures referenced by the drafts reside in the release bundles.
+
+## Multi-agent architecture
+
+**Local agents review the evidence. Prefect schedules the calculations.** The [default workflow](workspace/SHC-Research/research/local_agents/v20261109_01/IMPLEMENTATION_REPORT.md) ends with draft proposals. Running a fixed benchmark requires separate owner approval.
+
+![Four local reviewers produce proposals from read-only evidence. In the approved Prefect workflow, seven LangGraph roles review the inputs before fixed MATLAB and ANSYS checks.](docs/images/agent-architecture.svg)
+
+- **Four specialist profiles.** The [local team](workspace/SHC-Research/workflows/local_scientific_team.py) reviews the science, MATLAB implementation, structural mechanics and Fluent setup. Each profile uses Qwen3 4B through Ollama. The host retrieves evidence and instructions from a read-only [Model Context Protocol (MCP) server](workspace/SHC-Research/mcp/local_scientific_agents.py) because the model failed its direct tool-use test.
+- **Seven review roles.** The [LangGraph coordinator](workspace/SHC-Research/shc/reasoning_graph.py) steps through discovery, paper analysis, physics, MATLAB, structural analysis, CFD and independent validation. It saves progress in SQLite. In a [restart test](workspace/SHC-Research/research/architecture_f/v20261108_01/ACTUAL_CHECKPOINT_RESUME_TEST.json), the coordinator resumed after approval without repeating any of the seven model calls.
+- **Numerical verification.** The [Prefect workflow](workspace/SHC-Research/workflows/all_agents.py) checks the approved inputs and runs fixed solver scripts. The agents cannot launch solvers, approve material laws or certify their own proposals.
+
+The [run log](workspace/SHC-Research/research/local_agents/v20261109_01/VERIFIED_IMPLEMENTATION_RESULT.json) records six passing MATLAB geometry tests. The structural and steady-flow benchmarks each passed on three meshes. The [architecture notes](workspace/SHC-Research/research/architecture_f/v20261108_01/CORRECTED_ARCHITECTURE_F.md) explain why transferring a fracture opening into Fluent still requires separate verification.
+
+## Development roadmap
+
+The equivalent filled length reached only 1.755 µm at 30 µs, below the study’s 4 µm threshold. The four specialists [reviewed the failed check and refinement data](workspace/SHC-Research/MICROCAPSULE_REAL_ANSYS_SIMULATION/19_local_llm_continuation/README.md). They proposed next steps for scientific review without starting another solver run.
+
+| Next step | Evidence needed to move forward |
+| --- | --- |
+| **Verify transport** | Test Fluent initialization on an isolated two-phase case, check the wall-force balance and refine the mesh and time step independently. |
+| **Connect fracture to flow** | Calibrate shell and interface failure against specimens. Demonstrate a connected breach and verify the opening geometry and mass balance before transferring it to Fluent. |
+| **Measure recovery** | Measure wetting and cure kinetics for the target formulation. Compare matched virgin, damaged and healed specimens before expanding the candidate study. |
+
+[14-stage progress report](workspace/SHC-Research/multiphysics/RESEARCH_COMPLETION_20261129/FOURTEEN_STAGE_STATUS.md) · [Experimental and numerical tasks](workspace/SELF_HEALING_RESEARCH_PAPER/consolidated/REMAINING_RESEARCH_TASKS.md)
 
 ## Check the register
 
