@@ -2,7 +2,7 @@
 
 Private research archive for the existing epoxy composite project with spherical PMMA microcapsules, owned by **varakalavasanthroy-create**.
 
-**Publication status: UPLOAD IN PROGRESS.** This initial commit establishes the destination. It does not mean that all local files or large simulation results have been uploaded.
+**Publication status: APPROVED CONTENT TRANSFERRED.** All approved release parts have verified GitHub SHA-256 receipts. Consult `PUBLICATION_STATUS.json` and the exclusion/hold catalog for the exact coverage.
 
 The publication scope is the existing `vasanth_25mem4r27` research workspace and its `D:/SHC-Research-Backups` native-evidence archive. Original dated folders, versioned campaigns, candidate identities, numerical results, rejected cases and scientific limitations are to be retained. Uploading evidence does not change its scientific admission or experimental-validation status.
 
